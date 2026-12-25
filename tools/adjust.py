@@ -18,6 +18,8 @@ for name, g in by.items():
     for k, r in enumerate(g):
         rows.append(dict(name=name, role=r['role'], med=r['med'], asc=r['asc'], lg=np.log1p(k)))
 df = pd.DataFrame(rows)
+SKIP = int(os.environ.get('SKIP', 0))
+if SKIP: df = df[df.lg >= np.log1p(SKIP)].reset_index(drop=True)
 roles = sorted(df.role.unique())
 rng = np.random.default_rng(1)
 gh_x, gh_w = np.polynomial.hermite_e.hermegauss(40); gh_w = gh_w / gh_w.sum()
@@ -51,4 +53,4 @@ for y in ('med', 'asc'):
     print(y, 'player sd', round(sd, 2), 'practice', round(fe[-1], 3))
     for r in sorted(res_roles, key=lambda k: -res_roles[k]['rate']):
         v = res_roles[r]; print(f'  {r:4} {v["rate"]:.2f}  [{v["lo"]:.2f}, {v["hi"]:.2f}]')
-json.dump(out, open('data/adjusted.json', 'w'), indent=1)
+json.dump(out, open(os.environ.get('OUT', 'data/adjusted.json'), 'w'), indent=1)
