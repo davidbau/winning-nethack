@@ -88,7 +88,7 @@ def note(side, cy, lines, tx, ty):
 top = TY - 22 - 32
 b += f'<text x="{TX - 10}" y="{top - 19}" font-size="{NOTE}" fill="{INK}" font-weight="700">Autopickup took the gold and the scroll, and left the armor</text>'
 b += f'<text x="{TX - 10}" y="{top}" font-size="{NOTE}" fill="{INK}">It takes $ " = / ? ! ( % but not chests, rocks, helmets, cloaks, gloves or boots</text>'
-b += f'<line x1="{px(51) + 4:.0f}" y1="{top + 6}" x2="{px(51) + 4:.0f}" y2="{py(0) - 6:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
+b += f'<line x1="{px(24):.0f}" y1="{top + 7}" x2="{px(24):.0f}" y2="{py(0) - 6:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
 b += note('R', py(5), ['A cursed item you wear:', 'red and underlined'], px(X + 40) + 4, py(5))
 b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
 b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
