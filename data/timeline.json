@@ -95,36 +95,6 @@
    }
   },
   {
-   "key": "sokoprize",
-   "label": "Sokoban prize",
-   "n": 336,
-   "other": {
-    "n": 462,
-    "p25": 9675.5,
-    "med": 13510.5,
-    "p75": 17711.0
-   },
-   "p10": 8776.7,
-   "p25": 11394.25,
-   "med": 14824.5,
-   "p75": 21512.75,
-   "p90": 25434.4,
-   "bins": {
-    "fast": {
-     "asc": 84,
-     "other": 172
-    },
-    "typical": {
-     "asc": 168,
-     "other": 221
-    },
-    "slow": {
-     "asc": 84,
-     "other": 69
-    }
-   }
-  },
-  {
    "key": "luckstone",
    "label": "Mines' End luckstone",
    "n": 338,
@@ -151,6 +121,36 @@
     "slow": {
      "asc": 84,
      "other": 91
+    }
+   }
+  },
+  {
+   "key": "sokoprize",
+   "label": "Sokoban prize",
+   "n": 336,
+   "other": {
+    "n": 462,
+    "p25": 9675.5,
+    "med": 13510.5,
+    "p75": 17711.0
+   },
+   "p10": 8776.7,
+   "p25": 11394.25,
+   "med": 14824.5,
+   "p75": 21512.75,
+   "p90": 25434.4,
+   "bins": {
+    "fast": {
+     "asc": 84,
+     "other": 172
+    },
+    "typical": {
+     "asc": 168,
+     "other": 221
+    },
+    "slow": {
+     "asc": 84,
+     "other": 69
     }
    }
   },

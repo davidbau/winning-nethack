@@ -8,8 +8,8 @@ for line in open('data/xlogfile.nh500', errors='replace'):
     r = dict(f.split('=', 1) for f in line.rstrip('\n').split('\t') if '=' in f)
     if 'name' in r: x[(r['name'], r['starttime'])] = r
 MS = [('mines', 'Enter the Mines', r'entered the Gnomish Mines'), ('minetown', 'Reach Minetown', r'reached Mine Town'),
-      ('soko', 'Enter Sokoban', r'entered Sokoban'), ('sokoprize', 'Sokoban prize', r'acquired the Sokoban'),
-      ('luckstone', "Mines' End luckstone", r"acquired the Mines' End luckstone"), ('bigroom', 'Bigroom', r'entered the Bigroom'),
+      ('soko', 'Enter Sokoban', r'entered Sokoban'), ('luckstone', "Mines' End luckstone", r"acquired the Mines' End luckstone"),
+      ('sokoprize', 'Sokoban prize', r'acquired the Sokoban'), ('bigroom', 'Bigroom', r'entered the Bigroom'),
       ('quest', 'Enter the Quest', r'entered Home 1, the Quest'), ('medusa', 'Kill Medusa', r'killed Medusa'),
       ('gehennom', 'Enter Gehennom', r'entered Gehennom')]
 G = []
