@@ -7,8 +7,8 @@ ACCENT = '#f07818'
 
 FS, CW, LH = 15, 9.03, 19          # terminal font size, character width, line height
 COLS = 70
-TX, TY = 225, 66                    # origin of column 0 / baseline of row 0
-W, H = 1082, 474
+TX, TY = 225, 100                    # origin of column 0 / baseline of row 0
+W, H = 1082, 508
 NOTE = 14.5
 C = dict(gray='#c8c8c8', cyan='#4fd6d6', red='#ff5555', green='#4fd65f', yellow='#f2e04a', orange='#f29a3c',
          brown='#c89a4f', white='#ffffff')
@@ -85,7 +85,10 @@ def note(side, cy, lines, tx, ty):
     return out
 
 # right: the pickup message, inventory and status
-b += note('R', py(0.2), ['Autopickup took the gold and', 'the scroll, and left the armor.', 'It takes $ " = / ? ! ( %', 'but not chests, rocks, helmets,', 'cloaks, gloves or boots'], px(51) + 4, py(0))
+top = TY - 22 - 14
+b += f'<text x="{TX - 10}" y="{top - 19}" font-size="{NOTE}" fill="{INK}" font-weight="700">Autopickup took the gold and the scroll, and left the armor</text>'
+b += f'<text x="{TX - 10}" y="{top}" font-size="{NOTE}" fill="{INK}">It takes $ " = / ? ! ( % but not chests, rocks, helmets, cloaks, gloves or boots</text>'
+b += f'<line x1="{px(51) + 4:.0f}" y1="{top + 6}" x2="{px(51) + 4:.0f}" y2="{py(0) - 8:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
 b += note('R', py(5), ['A cursed item you wear:', 'red and underlined'], px(X + 40) + 4, py(5))
 b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
 b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
