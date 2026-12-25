@@ -16,13 +16,13 @@ Valkyrie and Wizard are by far the most played roles: 8,052 of the 17,558 games 
 
 {{figure:roles-games}}
 
-Raw rates would mislead here, because the role is chosen by the player. Valkyrie is the role beginners pick and Caveman is a role experts pick for fun, so a role's raw rate partly measures who plays it. The two plots below take the player out. Each fits the role together with the player's own skill and how many games they have played, and shows what a typical player of this pool would achieve with that role. The hollow circle is the raw rate for comparison.
+Raw rates would mislead here, because the role is chosen by the player. Valkyrie is the role beginners pick and Caveman is rarely a beginner's choice, so a role's raw rate partly measures who plays it. The two plots below take the player out. Each fits the role together with the player's own skill and how many games they have played, and shows what a typical player of this pool would achieve with that role. The hollow circle is the raw rate for comparison.
 
 {{figure:roles-medusa}}
 
 {{figure:roles-ascend}}
 
-Samurai and Barbarian are the best at reaching Medusa, with a human Valkyrie close behind: her raw 3.9% becomes 5.2%, because so many of her games are first games. Wizard, Archeologist and Healer are the weakest. Caveman looks best at ascending in the raw numbers, but nearly all of its ascensions came from players who had ascended other roles; adjusted, it falls into the pack with Tourist, Samurai, Rogue and Barbarian at about 2.3% to 2.7%. Archeologist is last at 0.9%. The intervals overlap through the middle, so I would only separate the top few and the bottom few.
+Samurai and Barbarian are the best at reaching Medusa, with Valkyrie close behind: her raw 3.9% becomes 5.2%, because so many of her games are first games. Wizard, Archeologist and Healer are the weakest. Caveman looks best at ascending in the raw numbers, but nearly all of its ascensions came from players who had ascended other roles; adjusted, it falls into the pack with Tourist, Samurai, Rogue and Barbarian at about 2.3% to 2.7%. Archeologist is last at 0.9%. The intervals overlap through the middle, so I would only separate the top few and the bottom few.
 
 ### Race
 

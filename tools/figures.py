@@ -31,7 +31,7 @@ put('roles-medusa', adjusted('med', lambda r: r['medusa_pct'], 'Chance of killin
     'a typical player of the pool; line is a 95% interval, hollow circle is the raw rate', 10,
     'Adjusted for who plays each role and for practice.'))
 put('roles-ascend', adjusted('asc', lambda r: 100 * r['ascended'] / r['committed'], 'Chance of ascending, by role',
-    'a typical player of the pool; line is a 95% interval, hollow circle is the raw rate', 5,
+    'a typical player of the pool; line is a 95% interval, hollow circle is the raw rate', 5.6,
     'Adjusted for who plays each role and for practice.'))
 
 # where games end
