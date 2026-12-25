@@ -1,8 +1,8 @@
 # Before You Play
 
-## Your options file
+## The nethackrc {#nethackrc}
 
-Download [**nethackrc**](nethackrc), save it as `.nethackrc` in your home directory, and play with it. A well-chosen options file does more for a mid-level player than most tactics in this book: it keeps cursed armor and loadstones out of your pack, shows you which items are blessed or cursed at a glance, and turns your status line red before you are in trouble, not after.
+Download [**nethackrc**](nethackrc), save it as `.nethackrc` in your home directory, and play with it. A good nethackrc does more for a mid-level player than most tactics in this book: it keeps cursed armor and loadstones out of your pack, shows you which items are blessed or cursed at a glance, and turns your status line red before you are in trouble, not after.
 
 <!-- audit
 2026-12-25: every option below checked against the 5.0 option table and source.
@@ -15,9 +15,9 @@ Download [**nethackrc**](nethackrc), save it as `.nethackrc` in your home direct
 - "reroll" lets you reroll your starting inventory after character creation and flags the game; the game records an "unrerolled" achievement/conduct for games without it (topten.c). 325 of the 335 ascensions in the NAO cohort (see the data section) kept it.
 -->
 
-### What I changed from the site default
+### How it differs from the site default
 
-The file is the default options file of the Teleport site, with three changes:
+This is the default nethackrc of the Teleport site, with three changes:
 
 - The extension line is gone. It enables a site-only module that stock NetHack doesn't have.
 - `reroll` is gone. It lets you reroll your starting inventory, and the game marks the game as rerolled. Nearly every ascender didn't use it, and you shouldn't either.

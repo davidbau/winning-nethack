@@ -1,5 +1,5 @@
 # .nethackrc for the NetHack Briefing (NetHack 5.0.1)
-# The Teleport site default, without its extension line. Explained in the book chapter "Your options file".
+# The Teleport site default, without its extension line. Explained in the book chapter "The nethackrc".
 # Where this goes: ~/.nethackrc on Unix and macOS, or the options file your build reads.
 OPTIONS=name:Hero
 # Choose your own character. (The site default picks all four at random.)
