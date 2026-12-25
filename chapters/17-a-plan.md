@@ -23,14 +23,14 @@ Before the first move, put the book's file in place: [the nethackrc](#nethackrc)
 - Samurai are human and lawful only (role.c)
 -->
 {{figure:roles-ascend}}
-*Share of games that end in ascension, by role.*
+*Chance of ascending, by role, for a typical player of the pool. Hollow circles are the raw rates.*
 
 {{figure:roles-medusa}}
-*Share of games that kill Medusa, by role.*
+*Chance of killing Medusa, by role, for a typical player of the pool. Hollow circles are the raw rates.*
 
-Take a human Samurai. You are fast from turn 1 (only Monks share that), you begin in splint mail, and the katana can be trained to Expert. The bow and a stack of ya let you kill floating eyes, cockatrices and gas spores from a distance, which is how you want to meet all three ([the opening turns](#the-opening-turns)). Samurai ascend in 3.0% of committed games, against 1.3% for Valkyries and 1.1% for Wizards, and kill Medusa more often than any role but Monk. The charts mix role with player: Valkyries are the role beginners pick, so part of the gap is a gap in players. I would still choose speed and a real weapon, and take a Valkyrie second.
+Take a human Samurai. You are fast from turn 1 (only Monks share that), you begin in splint mail, and the katana can be trained to Expert. The bow and a stack of ya let you kill floating eyes, cockatrices and gas spores from a distance, which is how you want to meet all three ([the opening turns](#the-opening-turns)). For a typical player Samurai reach Medusa more often than any other role (7.1%, against 5.2% for Valkyries and 2.8% for Wizards) and ascend in about 2.7% of games, against 1.9% for Valkyries and 1.4% for Wizards. The raw numbers make the Valkyrie look worse than she is, because she is the role beginners pick. I would still choose speed and a real weapon, and take a Valkyrie second.
 
-Caveman tops the first chart at 5.0%, on only 317 games, which is too few to rank. Wizards make up the most ascensions (54) because so many people play them, not because they win often.
+Caveman's raw 5.0% ascension rate comes from 317 games and from players who had already ascended other roles; adjusted for the player, it is about the same as Samurai, Rogue and Barbarian. Wizards make up the most ascensions (54) because so many people play them, not because they win often.
 
 ### The first twenty thousand turns belong to Dlvl 1 through 8
 

@@ -42,11 +42,13 @@ def dots(rows, t, sub=None, width=700, label_w=130, hi=None, note=None, unit='%'
     while g <= hi:
         b += f'<line x1="{sx(g):.1f}" y1="{top - 10}" x2="{sx(g):.1f}" y2="{top + len(rows) * rh - 4}" stroke="{RULE}" stroke-width=".6"/>'
         b += text(sx(g), top - 14, f'{g}{unit}', 11.5, MUTED, 'middle'); g += step
-    for i, (lab, v, lo, up, n) in enumerate(rows):
+    for i, row_ in enumerate(rows):
+        lab, v, lo, up, n = row_[:5]; raw = row_[5] if len(row_) > 5 else None
         y = top + i * rh + 10
         b += text(label_w - 10, y + 4, lab, 14, anchor='end')
         b += f'<line x1="{sx(lo):.1f}" y1="{y}" x2="{sx(up):.1f}" y2="{y}" stroke="{ACCENT}" stroke-width="2" opacity=".55"/>'
         b += f'<circle cx="{sx(v):.1f}" cy="{y}" r="4.6" fill="{ACCENT}"/>'
+        if raw is not None: b += f'<circle cx="{sx(raw):.1f}" cy="{y}" r="4" fill="none" stroke="{INK}" stroke-width="1.5"/>'
         b += text(width - 8, y + 4, f'n={n:,}', 11.5, MUTED, 'end')
     if note: b += text(label_w, h - 8, note, 12, MUTED, style='font-style="italic"')
     return svg(width, h, b, t)

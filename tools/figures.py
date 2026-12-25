@@ -16,14 +16,23 @@ put('funnel', hbars(rows, 'How far games get', f'share of {n:,} games that laste
 put('roles-games', hbars([(k, v['committed']) for k, v in sorted(D['roles'].items(), key=lambda x: -x[1]['committed'])],
     'Games played', f'by role; {n:,} games that lasted 1,000+ turns', max_v=5000, label_w=120, unit='', fmt='{:,.0f}', bar_h=16, gap=5))
 
-# who reaches Medusa's death, by role
-R = sorted(D['roles'].items(), key=lambda x: -x[1]['medusa_pct'])
-put('roles-medusa', dots([(k, v['medusa_pct'], v['medusa_ci'][0], v['medusa_ci'][1], v['committed']) for k, v in R],
-    'Share of games that kill Medusa', 'by role, with 95% intervals; games of 1,000+ turns', hi=10,
-    note='Medusa is about halfway down: the first serious test of a character.'))
-put('roles-ascend', dots([(k, v['ascended'] / v['committed'] * 100, v['ascend_ci'][0], v['ascend_ci'][1], v['committed'])
-    for k, v in sorted(D['roles'].items(), key=lambda x: -x[1]['ascended'] / x[1]['committed'])],
-    'Share of games that end in ascension', 'by role, with 95% intervals; games of 1,000+ turns', hi=9))
+# adjusted rates: a typical player of the pool, with the raw rate as a hollow circle
+A = json.load(open('data/adjusted.json'))
+CODE = {v['code']: k for k, v in D['roles'].items()}
+def adjusted(key, raw_of, title_, sub, hi, note):
+    rr = A[key]['roles']
+    rows = []
+    for code, v in rr.items():
+        name = CODE[code]; R_ = D['roles'][name]
+        rows.append((name, v['rate'], v['lo'], v['hi'], R_['committed'], raw_of(R_)))
+    rows.sort(key=lambda r: -r[1])
+    return dots(rows, title_, sub, hi=hi, note=note)
+put('roles-medusa', adjusted('med', lambda r: r['medusa_pct'], 'Chance of killing Medusa, by role',
+    'a typical player of the pool; line is a 95% interval, hollow circle is the raw rate', 10,
+    'Adjusted for who plays each role and for practice.'))
+put('roles-ascend', adjusted('asc', lambda r: 100 * r['ascended'] / r['committed'], 'Chance of ascending, by role',
+    'a typical player of the pool; line is a 95% interval, hollow circle is the raw rate', 5,
+    'Adjusted for who plays each role and for practice.'))
 
 # where games end
 ml = dict((int(a), b) for a, b in D['maxlvl_hist']); tot = sum(ml.values())
