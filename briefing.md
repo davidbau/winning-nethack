@@ -8,17 +8,7 @@
 <p style="text-align: center; font-style: italic; margin: 1.5em 0;">Updated for NetHack 5.0.1</p>
 ```
 
-## Read this first
-
-This is a short book for someone who already knows how to play. It leaves out the commands, the item lists and the tour of the monsters, because you can get all of that from the Guidebook and from a few hours of play. It keeps three things: the facts that experienced players get wrong, the numbers from thousands of real games, and an opinion about what to do.
-
-The facts have been checked against the 5.0 source. Where 5.0 behaves differently from the 3.4.3 and 3.6 you may remember, the book says so, because that is where old experience misleads. When a rule has changed, a plain statement of the new rule is worth more than a lecture on the old one.
-
-The numbers come from NAO, the public server at alt.org, which has recorded every 5.0 game it has hosted. The book uses the games that lasted at least a thousand turns, from players who didn't play more than a hundred such games, which leaves 17,558 games and 335 ascensions. The first part explains what those games show. They are a record of players who chose to play on a public server. They say what happened, not what would happen to you, and the book points out the places where that difference matters.
-
-The opinions are mine. They aren't the only defensible ones, and where good players disagree I say so and pick a side.
-
-Start with [the nethackrc](#nethackrc). The rest of the book is in the order of a game: the numbers, the first two thousand turns, building a character, and the deep dungeon, then a list of mistakes and a plan.
+This is a short book for someone who already knows how to play, built from the 5.0 source and from the records of thousands of real NAO games. The numbers come first and the advice follows, but start with the nethackrc.
 
 # Before You Play
 
@@ -45,9 +35,7 @@ Pickup is automatic, and the rules are tuned to be safe. You collect gold, scrol
 
 # Part One: The Numbers
 
-## Who wins
-
-Every player has a favorite role, and every guide has a ranking. This one has the records: 146,517 games played on NAO since 5.0 went up, of which 17,558 lasted at least 1,000 turns and came from accounts that played no more than a hundred such games. Those are the games counted here. They contain 335 ascensions, 696 Medusa kills, and enough of every role to say something about each.
+## What is the strongest character?
 
 <!-- audit
 2026-12-25: data source is the public NAO 5.0 xlogfile (alt.org/nethack/xlogfile.nh500, downloaded 2026-12-25, 146,517 rows, versions 5.0.0 and 5.0.1). Cohort and queries are in tools/analyze.py.
@@ -57,75 +45,53 @@ Every player has a favorite role, and every guide has a ranking. This one has th
 - intervals are 95% Wilson intervals.
 -->
 
-A warning first. These are NAO players, not a random sample of everyone who might play, and the character is picked by the player. A role that looks strong may be strong, or may be chosen by strong players. Where I can separate the two, I do.
+Valkyrie and Wizard are by far the most played roles. Of 17,558 games on NAO that lasted at least 1,000 turns, the two make up almost half. Here is how many games each role played, and how many of those games killed Medusa and went on to ascend.
 
-### Medusa is the best single measure
+| Role | Games | Killed Medusa | Ascended |
+|---|---:|---:|---:|
+| Wizard | 4,853 | 119 | 54 |
+| Valkyrie | 3,199 | 125 | 43 |
+| Archeologist | 1,434 | 39 | 18 |
+| Barbarian | 1,165 | 70 | 30 |
+| Rogue | 1,041 | 41 | 25 |
+| Tourist | 995 | 49 | 37 |
+| Priest | 920 | 37 | 24 |
+| Knight | 900 | 45 | 19 |
+| Samurai | 792 | 52 | 24 |
+| Monk | 744 | 51 | 17 |
+| Healer | 618 | 23 | 13 |
+| Ranger | 580 | 25 | 15 |
+| Caveman | 317 | 20 | 16 |
+| **All** | **17,558** | **696** | **335** |
 
-An ascension is rare enough (1.9% of games here) that a role with a few hundred games has a very wide range of plausible rates. Killing Medusa is twice as common, and Medusa sits about halfway down the dungeon, past the point where a character has to be properly equipped. If you want to compare roles, this is the number with enough data behind it.
+Now the other way around: the share of each role's games that reach each milestone, and the share of Medusa killers who finish the game.
 
-```{=html}
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 444" role="img" aria-label="Share of games that kill Medusa" style="display:block;margin:1.2em auto;max-width:700px;width:100%;height:auto;font-family:'EB Garamond','Garamond','Georgia',serif;"><text x="350.0" y="22.0" font-size="18" fill="#6b2c2c" text-anchor="middle" font-weight="700" >Share of games that kill Medusa</text><text x="350.0" y="40.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" font-style="italic">by role, with 95% intervals; games of 1,000+ turns</text><line x1="130.0" y1="66" x2="130.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="130.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="232.0" y1="66" x2="232.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="232.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >2%</text><line x1="334.0" y1="66" x2="334.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="334.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >4%</text><line x1="436.0" y1="66" x2="436.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="436.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >6%</text><line x1="538.0" y1="66" x2="538.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="538.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >8%</text><line x1="640.0" y1="66" x2="640.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="640.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >10%</text><text x="120.0" y="90.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Monk</text><line x1="397.8" y1="86" x2="583.9" y2="86" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="479.4" cy="86" r="4.6" fill="#6b2c2c"/><text x="692.0" y="90.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=744</text><text x="120.0" y="116.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Samurai</text><line x1="387.0" y1="112" x2="564.0" y2="112" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="465.1" cy="112" r="4.6" fill="#6b2c2c"/><text x="692.0" y="116.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=792</text><text x="120.0" y="142.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Caveman</text><line x1="340.1" y1="138" x2="616.5" y2="138" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="451.8" cy="138" r="4.6" fill="#6b2c2c"/><text x="692.0" y="142.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=317</text><text x="120.0" y="168.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Barbarian</text><line x1="373.8" y1="164" x2="513.5" y2="164" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="436.5" cy="164" r="4.6" fill="#6b2c2c"/><text x="692.0" y="168.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,165</text><text x="120.0" y="194.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Knight</text><line x1="321.8" y1="190" x2="467.6" y2="190" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="385.0" cy="190" r="4.6" fill="#6b2c2c"/><text x="692.0" y="194.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=900</text><text x="120.0" y="220.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Tourist</text><line x1="320.7" y1="216" x2="458.9" y2="216" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="380.9" cy="216" r="4.6" fill="#6b2c2c"/><text x="692.0" y="220.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=995</text><text x="120.0" y="246.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Ranger</text><line x1="279.9" y1="242" x2="450.8" y2="242" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="349.8" cy="242" r="4.6" fill="#6b2c2c"/><text x="692.0" y="246.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=580</text><text x="120.0" y="272.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Priest</text><line x1="279.4" y1="268" x2="410.0" y2="268" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="335.0" cy="268" r="4.6" fill="#6b2c2c"/><text x="692.0" y="272.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=920</text><text x="120.0" y="298.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Rogue</text><line x1="278.9" y1="294" x2="400.3" y2="294" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="330.9" cy="294" r="4.6" fill="#6b2c2c"/><text x="692.0" y="298.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,041</text><text x="120.0" y="324.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Valkyrie</text><line x1="297.8" y1="320" x2="366.6" y2="320" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="329.4" cy="320" r="4.6" fill="#6b2c2c"/><text x="692.0" y="324.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=3,199</text><text x="120.0" y="350.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Healer</text><line x1="257.0" y1="346" x2="411.5" y2="346" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="319.7" cy="346" r="4.6" fill="#6b2c2c"/><text x="692.0" y="350.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=618</text><text x="120.0" y="376.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Archeologist</text><line x1="232.0" y1="372" x2="318.7" y2="372" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="268.7" cy="372" r="4.6" fill="#6b2c2c"/><text x="692.0" y="376.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,434</text><text x="120.0" y="402.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Wizard</text><line x1="234.6" y1="398" x2="279.4" y2="398" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="254.9" cy="398" r="4.6" fill="#6b2c2c"/><text x="692.0" y="402.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=4,853</text><text x="130.0" y="436.0" font-size="12" fill="#6b6358" text-anchor="start" font-weight="400" font-style="italic">Medusa is about halfway down: the first serious test of a character.</text></svg>
-```
+| Role | Killed Medusa | Ascended | Of Medusa killers, ascended |
+|---|---:|---:|---:|
+| Monk | 6.9% | 2.3% | 33% |
+| Samurai | 6.6% | 3.0% | 46% |
+| Caveman | 6.3% | 5.0% | 80% |
+| Barbarian | 6.0% | 2.6% | 43% |
+| Knight | 5.0% | 2.1% | 42% |
+| Tourist | 4.9% | 3.7% | 76% |
+| Ranger | 4.3% | 2.6% | 60% |
+| Priest | 4.0% | 2.6% | 65% |
+| Valkyrie | 3.9% | 1.3% | 34% |
+| Rogue | 3.9% | 2.4% | 61% |
+| Healer | 3.7% | 2.1% | 57% |
+| Archeologist | 2.7% | 1.3% | 46% |
+| Wizard | 2.5% | 1.1% | 45% |
+| **All** | **4.0%** | **1.9%** | **48%** |
 
-*Roles by the share of games that kill Medusa. Lines are 95% intervals; they overlap widely in the middle.*
+Monk, Samurai, Caveman and Barbarian reach Medusa most often. Wizard and Archeologist reach her least. The middle of the list is too close to rank. Past Medusa the roles separate: Caveman, Tourist and Priest finish about two thirds of the time or better, Monk and Valkyrie a third. The samples behind those last numbers are small, 20 to 125 Medusa kills per role, so single rows can move a lot.
 
-The ends are clear and the middle is not. Monk, Samurai, Caveman and Barbarian kill Medusa in 6% to 7% of their games. Wizard (2.5%) and Archeologist (2.7%) manage fewer than half of that, and their intervals don't reach the leaders'. Everything between, from Healer to Tourist, runs 3.7% to 5.0%, and I would not rank one of those above another on this evidence.
+The most popular roles are not the strongest ones. The two most played also have the lowest ascension rates among the big roles, and Valkyrie is the usual advice to beginners, so her numbers include a lot of first games. These players choose their own character, so a role that does well may be strong or may just attract strong players.
 
-The most-played role is not a good guide. Valkyrie, the usual recommendation for a first game, was 28% of the games from accounts with five or fewer committed games, so the Valkyrie numbers lean toward newer players.
+### Race
 
-### Experience is mixed into every role
+Human characters kill Medusa in 4.5% of games, against 2.9% to 4.0% for the other races. The clearest case is the Valkyrie: human Valkyries killed Medusa in 5.4% of 1,563 games and ascended 28 times, and dwarvish Valkyries in 2.5% of 1,636 games and ascended 15 times. If you are choosing for a first ascension, take the human Valkyrie.
 
-Accounts with at least six committed games should be a better look at what a role can do. Taking only those, the order barely changes: Monk 7.2%, Samurai 7.1%, Caveman 6.8%, Barbarian 6.5% at the top, then Tourist, Knight and Ranger near 5%, then a bunch near 4%, and Wizard last at 2.5% with 4,531 games behind it. A weak role that attracts beginners would have risen when beginners were removed. Wizard and Archeologist did not.
-
-Ascensions per game show the same ends but are noisier.
-
-```{=html}
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 432" role="img" aria-label="Share of games that end in ascension" style="display:block;margin:1.2em auto;max-width:700px;width:100%;height:auto;font-family:'EB Garamond','Garamond','Georgia',serif;"><text x="350.0" y="22.0" font-size="18" fill="#6b2c2c" text-anchor="middle" font-weight="700" >Share of games that end in ascension</text><text x="350.0" y="40.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" font-style="italic">by role, with 95% intervals; games of 1,000+ turns</text><line x1="130.0" y1="66" x2="130.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="130.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="243.3" y1="66" x2="243.3" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="243.3" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >2%</text><line x1="356.7" y1="66" x2="356.7" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="356.7" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >4%</text><line x1="470.0" y1="66" x2="470.0" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="470.0" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >6%</text><line x1="583.3" y1="66" x2="583.3" y2="410" stroke="#c4a882" stroke-width=".6"/><text x="583.3" y="62.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >8%</text><text x="120.0" y="90.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Caveman</text><line x1="307.4" y1="86" x2="585.6" y2="86" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="416.0" cy="86" r="4.6" fill="#6b2c2c"/><text x="692.0" y="90.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=317</text><text x="120.0" y="116.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Tourist</text><line x1="283.6" y1="112" x2="417.9" y2="112" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="340.7" cy="112" r="4.6" fill="#6b2c2c"/><text x="692.0" y="116.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=995</text><text x="120.0" y="142.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Samurai</text><line x1="245.6" y1="138" x2="383.3" y2="138" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="301.7" cy="138" r="4.6" fill="#6b2c2c"/><text x="692.0" y="142.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=792</text><text x="120.0" y="168.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Priest</text><line x1="229.7" y1="164" x2="348.2" y2="164" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="277.8" cy="164" r="4.6" fill="#6b2c2c"/><text x="692.0" y="168.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=920</text><text x="120.0" y="194.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Ranger</text><line x1="219.0" y1="190" x2="369.1" y2="190" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="276.6" cy="190" r="4.6" fill="#6b2c2c"/><text x="692.0" y="194.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=580</text><text x="120.0" y="220.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Barbarian</text><line x1="232.6" y1="216" x2="336.8" y2="216" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="275.9" cy="216" r="4.6" fill="#6b2c2c"/><text x="692.0" y="220.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,165</text><text x="120.0" y="246.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Rogue</text><line x1="222.4" y1="242" x2="329.5" y2="242" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="266.1" cy="242" r="4.6" fill="#6b2c2c"/><text x="692.0" y="246.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,041</text><text x="120.0" y="272.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Monk</text><line x1="211.0" y1="268" x2="335.7" y2="268" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="259.5" cy="268" r="4.6" fill="#6b2c2c"/><text x="692.0" y="272.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=744</text><text x="120.0" y="298.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Knight</text><line x1="207.1" y1="294" x2="315.3" y2="294" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="249.6" cy="294" r="4.6" fill="#6b2c2c"/><text x="692.0" y="298.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=900</text><text x="120.0" y="324.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Healer</text><line x1="199.7" y1="320" x2="332.3" y2="320" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="249.2" cy="320" r="4.6" fill="#6b2c2c"/><text x="692.0" y="324.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=618</text><text x="120.0" y="350.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Valkyrie</text><line x1="186.7" y1="346" x2="232.6" y2="346" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="206.2" cy="346" r="4.6" fill="#6b2c2c"/><text x="692.0" y="350.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=3,199</text><text x="120.0" y="376.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Archeologist</text><line x1="175.3" y1="372" x2="242.2" y2="372" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="201.1" cy="372" r="4.6" fill="#6b2c2c"/><text x="692.0" y="376.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=1,434</text><text x="120.0" y="402.0" font-size="14" fill="#1a1a1a" text-anchor="end" font-weight="400" >Wizard</text><line x1="178.2" y1="398" x2="212.2" y2="398" stroke="#6b2c2c" stroke-width="2" opacity=".55"/><circle cx="193.1" cy="398" r="4.6" fill="#6b2c2c"/><text x="692.0" y="402.0" font-size="11.5" fill="#6b6358" text-anchor="end" font-weight="400" >n=4,853</text></svg>
-```
-
-*Roles by the share of games that end in ascension. Caveman's wide interval comes from only 317 games.*
-
-### Where roles differ is after Medusa
-
-Of the 696 games that killed Medusa, 335 went on to ascend: 48%. The rate by role is more spread than anything before Medusa.
-
-| Role | Killed Medusa | Went on to ascend |
-|---|---:|---:|
-| Caveman | 20 | 80% |
-| Tourist | 49 | 76% |
-| Priest | 37 | 65% |
-| Rogue | 41 | 61% |
-| Ranger | 25 | 60% |
-| Healer | 23 | 57% |
-| Archeologist | 39 | 46% |
-| Samurai | 52 | 46% |
-| Wizard | 119 | 44% |
-| Barbarian | 70 | 43% |
-| Knight | 45 | 42% |
-| Monk | 51 | 33% |
-| Valkyrie | 125 | 34% |
-
-The samples are small (20 to 125), so single rows can move a lot. What stands out is the spread. Caveman, Tourist and Priest convert about two thirds of the time or better, while Monk and Valkyrie convert a third. Part of that is who plays those roles: a player who finishes a Tourist game has shown some care. The rest is a warning that killing Medusa is no proof of readiness for what follows. A character that gets this far on hit points alone still has to be built for the Castle and the Valley. The [deep chapters](#medusa-the-castle-and-the-way-down) are about that.
-
-### Races: human, and not much else
-
-Human characters kill Medusa in 4.5% of games, against 2.9% to 4.0% for the other races. Humans are also most of the sample (10,917 of 17,558), and most players who choose human choose it on purpose.
-
-The clearest case is the Valkyrie, who can be human or dwarvish. Human Valkyries killed Medusa in 5.4% of 1,563 games and ascended 28 times. Dwarvish Valkyries killed Medusa in 2.5% of 1,636 games and ascended 15 times. The Wizard splits the same way between human (2.6%), elf (2.5%), gnome (1.9%) and orc (2.0%), but there the gaps are small.
-
-I can't say from the data why the dwarvish Valkyrie does worse. Players may choose dwarves for reasons that correlate with skill, and the data doesn't separate that out. If you are choosing for a first ascension, I would pick human for a Valkyrie and take the extra Medusa chances.
-
-### Alignment and gender don't matter
-
-Lawful games killed Medusa in 4.2% of cases, neutral 3.8% and chaotic 3.8%. Female characters did 4.2% and male 3.8%. Those differences are within the intervals. Some roles are tied to an alignment or a gender anyway, and the rest is not a strategy question.
-
-### What to do with this
-
-- If this is your first ascension attempt, pick **Samurai, Barbarian or a human Valkyrie**. They give you strong fighting from turn one, and the numbers say they get to Medusa about twice as often as Wizards do.
-- If you are experienced and want a challenge, a **Tourist or Caveman** who survives the early game converts to ascensions better than any other role in these records.
-- The weakest results belong to **Wizard and Archeologist**. That is not a reason to avoid them, but a reason to expect a longer, more careful opening.
-
-All of these are tendencies in a sample of players. The rest of this book is about what a character of any role needs to survive each stage.
+Alignment and gender make no measurable difference: lawful 4.2%, neutral 3.8% and chaotic 3.8% killed Medusa, and female 4.2% against male 3.8%.
 
 ## How far games go
 
