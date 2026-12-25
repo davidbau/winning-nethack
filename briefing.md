@@ -153,7 +153,7 @@ Most games end early, and they end the same way. Of the 17,558 games in the data
 
 *Share of games that reach each depth. The Mines and Sokoban count by their level numbers.*
 
-Three games in five reach Dlvl 6, one in three reaches Dlvl 8, and one in six reaches Dlvl 10. After that the curve flattens: of the games that make it past 12, about half go on to Dlvl 25 or deeper. The dungeon above Dlvl 10 is where nearly everything is decided.
+Three games in five reach Dlvl 6, one in three reaches Dlvl 8, and one in six reaches Dlvl 10. After that the curve flattens: of the games that make it past 12, about four in ten go on to Dlvl 25 or deeper. The dungeon above Dlvl 10 is where nearly everything is decided.
 
 ### The funnel
 
@@ -183,7 +183,7 @@ The pattern changes as you go down. On Dlvl 9 to 12 the leading killers are leoc
 
 ### How the 696 Medusa-killers fell short
 
-Of the 696 games that killed Medusa, 131 (19%) never entered Gehennom. They died between Dlvl 18 and 29, mostly in the 25-to-29 range: the Castle and the levels just above it. The leading causes were minotaurs (21), the Castle's collapsing drawbridge (11), rock trolls and giant eels. Reaching Medusa and crossing the Castle are two different skills. The [chapter on the Castle](#medusa-the-castle-and-the-way-down) covers what is needed.
+Of the 696 games that killed Medusa, 131 (19%) never entered Gehennom. They died between Dlvl 18 and 29, mostly on 25 to 29: the maze levels above the Castle and the Castle itself. The leading causes were minotaurs (21), the Castle's collapsing drawbridge (11), rock trolls and giant eels. Reaching Medusa and crossing the Castle are two different skills. The [chapter on the Castle](#medusa-the-castle-and-the-way-down) covers what is needed.
 
 ### The last gate
 
@@ -206,7 +206,7 @@ A normal ascension takes about 57,000 game turns. The shortest on record took 21
 
 *Game turns of 335 ascensions. The shortest are around 21,000.*
 
-The distribution has a long right tail. Most ascensions are slow and careful: 40,000 to 80,000 turns, with a hump near 50,000. Compare that to the median game, which ends at 2,800 turns. When the data says "a thousand turns" it means a game that got through the first level or two. An ascension is twenty times longer.
+The distribution has a long right tail. Most ascensions are slow and careful: 40,000 to 80,000 turns, with most between 40,000 and 60,000. Compare that to the median game, which ends at 2,800 turns. When the data says "a thousand turns" it means a game that got through the first level or two. An ascension is twenty times longer.
 
 That matters for how you spend time. Ascenders aren't racing the clock, because there isn't one apart from hunger, and a character that is speeding to the bottom tends to arrive early and die. The human ascenders in the NAO records studied for the [plan chapter](#a-plan-for-a-first-ascension) spend the first 20,000 to 25,000 turns on Dlvl 1 to 8.
 
@@ -220,7 +220,7 @@ Only 26 of 335 ascensions made no wish. The median was five, and the most common
 
 *Wishes made in each ascension. One game with 208 wishes is left off the right edge.*
 
-That says something about 5.0. A character who ascends isn't relying on one lucky wand: wishes come from several sources, and good players use all of them. The [chapter on wishes](#wishes) covers where they come from and what to ask for.
+Wishes are part of the normal route, not a fluke. The [chapter on wishes](#wishes) covers where they come from and what to ask for.
 
 ### The conducts
 
@@ -236,8 +236,8 @@ The game also records the conducts a character kept.
 | Never genocided | 41 | 12% |
 | Never wished at all | 26 | 8% |
 | Vegetarian | 8 | 2% |
-| Atheist | 5 | 1% |
+| Atheist | 5 | 1.5% |
 
-A few of these are interesting. About a third of ascenders broke a Sokoban rule at some point, which says that the Luck penalty for it isn't fatal to a run: the [Sokoban section](#mines-sokoban-and-the-order-to-do-them) says what it costs. Most players polymorph themselves at some point, but a majority of ascenders don't. Almost nobody keeps a food-restricted conduct on the way to an ascension.
+A few of these are interesting. At most a third of ascenders broke a Sokoban rule, so the Luck penalty for it doesn't end a run: the [Sokoban section](#mines-sokoban-and-the-order-to-do-them) says what it costs. A majority never polymorphed themselves. Almost nobody keeps a food-restricted conduct all the way.
 
 The one thing to read from the first row is that the ordinary way to play, with no reroll, is also the way almost everybody ascends. The nethackrc in this book leaves reroll off.

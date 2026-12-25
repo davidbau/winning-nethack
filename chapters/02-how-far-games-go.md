@@ -13,7 +13,7 @@ Most games end early, and they end the same way. Of the 17,558 games in the data
 
 *Share of games that reach each depth. The Mines and Sokoban count by their level numbers.*
 
-Three games in five reach Dlvl 6, one in three reaches Dlvl 8, and one in six reaches Dlvl 10. After that the curve flattens: of the games that make it past 12, about half go on to Dlvl 25 or deeper. The dungeon above Dlvl 10 is where nearly everything is decided.
+Three games in five reach Dlvl 6, one in three reaches Dlvl 8, and one in six reaches Dlvl 10. After that the curve flattens: of the games that make it past 12, about four in ten go on to Dlvl 25 or deeper. The dungeon above Dlvl 10 is where nearly everything is decided.
 
 ### The funnel
 
@@ -41,7 +41,7 @@ The pattern changes as you go down. On Dlvl 9 to 12 the leading killers are leoc
 
 ### How the 696 Medusa-killers fell short
 
-Of the 696 games that killed Medusa, 131 (19%) never entered Gehennom. They died between Dlvl 18 and 29, mostly in the 25-to-29 range: the Castle and the levels just above it. The leading causes were minotaurs (21), the Castle's collapsing drawbridge (11), rock trolls and giant eels. Reaching Medusa and crossing the Castle are two different skills. The [chapter on the Castle](#medusa-the-castle-and-the-way-down) covers what is needed.
+Of the 696 games that killed Medusa, 131 (19%) never entered Gehennom. They died between Dlvl 18 and 29, mostly on 25 to 29: the maze levels above the Castle and the Castle itself. The leading causes were minotaurs (21), the Castle's collapsing drawbridge (11), rock trolls and giant eels. Reaching Medusa and crossing the Castle are two different skills. The [chapter on the Castle](#medusa-the-castle-and-the-way-down) covers what is needed.
 
 ### The last gate
 
