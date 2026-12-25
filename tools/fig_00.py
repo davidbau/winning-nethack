@@ -23,7 +23,7 @@ def row(r, segs):
         if 'b' in st: extra += ' font-weight="700"'
         if 'u' in st: extra += ' text-decoration="underline"'
         if 'i' in st:
-            out += f'<rect x="{x:.1f}" y="{y - FS + 3:.1f}" width="{len(s) * CW:.1f}" height="{LH}" fill="{fill}"/>'; fill = '#000'
+            out += f'<rect x="{x:.1f}" y="{y - FS + 0.5:.1f}" width="{len(s) * CW:.1f}" height="{LH}" fill="{fill}"/>'; fill = '#000'
         out += f'<text x="{x:.1f}" y="{y:.1f}" font-size="{FS}" fill="{fill}"{extra} xml:space="preserve" {MONO}>{esc(s)}</text>'
     return out
 
