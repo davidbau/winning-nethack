@@ -94,7 +94,7 @@ def flow(nodes, edges, t, sub=None, width=720, colw=150, rowh=64, boxw=132, boxh
         if len(e) > 2: b += text(mx, (y1 + y2) / 2 - 4, e[2], 11, MUTED, 'middle', style='font-style="italic"')
     for k, v in nodes.items():
         x, y = pos[k]; kind = v[3] if len(v) > 3 else 'item'
-        fill, stroke, tc = {'goal': (ACCENT, ACCENT, '#fff'), 'gate': (PALE, ACCENT, INK), 'item': ('#fffff8', RULE, INK)}[kind]
+        fill, stroke, tc = {'goal': (ACCENT, ACCENT, '#fff'), 'gate': (PALE, ACCENT, INK), 'item': ('#fffff8', RULE, INK), 'kill': ('#f1e0dc', ACCENT, INK)}[kind]
         b += f'<rect x="{x:.1f}" y="{y}" width="{boxw}" height="{boxh}" rx="5" fill="{fill}" stroke="{stroke}" stroke-width="1.4"/>'
         lines = v[2].split('\n'); lh = 14
         for i, ln in enumerate(lines):

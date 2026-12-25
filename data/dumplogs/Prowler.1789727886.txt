@@ -1,0 +1,886 @@
+Unix NetHack Version 5.0.0-0 post-release - last build Sep 14 2026 22:56:21 (3af7342110100065d7740acbe0c3fe0d1cf975b1,branch:main).
+
+Game began 2026-09-18 10:38:06, ended 2026-09-20 15:42:57.
+
+Prowler, neutral male human Tourist
+
+                               -----------------
+                               |...............|
+                             ---...----.----...---
+                             |....--.......--....|
+                       -------...--.....%...--...-------
+            -----      |....%....| ....)%%.. |......[..|      -----
+    TA       A..|      |...------- ....%.%.. -------...|      |...
+    A---------..--   ----.---       ...%%0.-       --%----   --..---------
+     |.......|@..-- --.......-    -----%-----      ...%..-- --...|.......|
+     |.......|).%.---..)%%[...- ---....)))..---    .......---....|.......|
+     |...@@..%A&)%.).....)/.... |.....%%[.....|     ...%..)[.$[......_)..|
+     |%@.))..|....---.........- |. ----.---- .|       ....---.)[.|.......|
+    A|$......|...-- --...%...-- |  |.......|  |        ..-- --...|..%....|
+     ---------..--   ---------     |...%...|            -    --..---------
+   @         ...|                  |..._...|                  |...
+            -----                  |.......|                  -----
+                                   |.......|
+                                   ---------
+
+Prowler the Explorer        St:18/82 Dx:21 Co:17 In:20 Wi:22 Ch:18  Neutral
+Astral Plane $:914 HP:305(314) Pw:107(138) AC:-35 Xp:28/80032381 T:68099 
+
+Latest messages:
+ You hear a chugging sound.
+ Wait!  There's something there you can't see!
+ You hit it.
+ You destroy it!
+ A nearby voice intones:
+ "Pilgrim, you enter a sacred place!"
+ You try to feel what is lying here on the doorway.
+ The priest of Offler casts a spell!
+ What do you want to use or apply? [bdegjknpsuvABIKLPQY or ?*]
+ You can see again.
+ The Angel swings his long sword at Ken the invisible Chieftain.
+ The Angel hits Ken the invisible Chieftain.
+ The Angel swings his long sword at Ken the invisible Chieftain.
+ The Angel hits Ken the invisible Chieftain.
+ The Angel hits Ken the invisible Chieftain.
+ Ken the invisible Chieftain thrusts one of his spears at the Angel.
+ Ken the invisible Chieftain hits the Angel.
+ Ken the invisible Chieftain thrusts one of his spears at the Angel.
+ Ken the invisible Chieftain hits the Angel.
+ The high priestess swings her mace at the renegade priestess of The Lady.
+ The high priestess hits the renegade priestess of The Lady.
+ The high priestess hits the renegade priestess of The Lady.
+ The high priestess of The Lady swings her mace at the renegade priestess of The Lady.
+ The high priestess of The Lady hits the renegade priestess of The Lady.
+ The renegade priestess of The Lady is killed!
+ Death picks up a potion.
+ The priest of Offler throws a runed dagger!
+ A runed dagger misses you.
+ The high priestess of The Lady casts a spell!
+ The high priestess of The Lady looks better.
+ The high priestess of The Lady swings her mace.
+ The high priestess of The Lady hits!
+ The high priestess of The Lady kicks!
+ The high priestess of The Lady swings her mace.
+ The high priestess of The Lady hits!
+ The high priestess of The Lady kicks!
+ There is a high altar to The Lady (neutral) here.
+ #
+ What do you want to sacrifice? [o or ?*]
+ You offer the Amulet of Yendor to The Lady...
+ An invisible choir sings, and you are bathed in radiance...
+ The voice of The Lady booms: "Mortal, thou hast done well!"
+ "In return for thy service, I grant thee the gift of Immortality!"
+ You ascend to the status of Demigod...
+ Do you want your possessions identified? [ynq] (y)
+ Do you want to see your attributes? [ynq] (y)
+ Do you want an account of creatures vanquished? [ynaq] (y)
+ Do you want a list of species genocided and extinct? [ynaq] (y)
+ Do you want to see your conduct and achievements? [ynq] (y)
+ Do you want to see the dungeon overview? [ynq] (y)
+
+Inventory:
+ Coins    ('$')
+  $ - 914 gold pieces
+ Amulets  ('"')
+  T - a blessed amulet of life saving (being worn)
+  h - a blessed amulet of magical breathing
+  E - the blessed Eye of the Aethiopica
+ Weapons  (')')
+  G - a blessed +7 silver saber (wielded in left hand)
+  w - the blessed rustproof +7 Vorpal Blade (wielded in right hand)
+ Armor    ('[')
+  f - a blessed tempered +4 helm of brilliance (being worn)
+  r - a blessed fireproof +4 pair of gauntlets of dexterity (being worn)
+  z - a cursed fireproof +4 pair of water walking boots (being worn)
+  O - a blessed fireproof +4 cloak of magic resistance (being worn)
+  l - a blessed +4 Hawaiian shirt with a bird of paradise motif (being worn)
+  S - a blessed +4 blue dragon scale mail (being worn)
+ Comestibles  ('%')
+  X - a cursed food ration
+  F - 8 uncursed K-rations
+  a - an uncursed lembas wafer
+  x - 2 uncursed sprigs of wolfsbane
+  J - a blessed homemade tin of nurse meat
+  t - an uncursed partly eaten lizard corpse
+  y - an uncursed lizard corpse
+ Spellbooks  ('+')
+  j - the cursed Book of the Dead
+ Potions  ('!')
+  M - a blessed diluted potion of full healing
+ Rings    ('=')
+  C - a blessed ring of conflict (on left hand)
+  i - a blessed ring of free action (on right hand)
+  V - a blessed ring of levitation
+  U - a blessed ring of sustain ability
+ Wands    ('/')
+  P - a blessed wand of death (2:6)
+  v - a blessed wand of death (0:0)
+  d - an uncursed wand of digging (0:0)
+  n - an uncursed wand of fire (0:8)
+  g - an uncursed wand of striking (3:6)
+  p - an uncursed wand of teleportation (0:7)
+  b - an uncursed wand of teleportation (0:2)
+  A - an uncursed wand of teleportation (0:1)
+ Tools    ('(')
+  K - a blessed bag of holding containing 34 items
+  Q - a blessed oilskin sack containing 7 items
+  I - the uncursed Bell of Opening (0:0)
+  e - the blessed Candelabrum of Invocation (0 of 7 candles attached)
+  L - a blessed magic lamp (lit)
+  Y - the blessed Platinum Yendorian Express Card
+  k - a blessed skeleton key named (all)
+  s - a blessed stethoscope
+  B - a blessed wet towel
+  u - a blessed +0 unicorn horn
+ Gems/Stones  ('*')
+  D - 3 uncursed jasper stones
+  q - the blessed Heart of Ahriman
+  R - a blessed luckstone named +10
+
+Contents of the bag of holding:
+  9574 gold pieces
+  an uncursed amulet of unchanging
+  2 blessed tins of nurse meat
+  3 potions of holy water
+  an uncursed ring of polymorph control
+  an uncursed ring of teleport control
+  an uncursed wand of cold (0:2)
+  an uncursed wand of digging (0:8)
+  an uncursed wand of digging (0:8)
+  an uncursed wand of digging (0:7)
+  an uncursed wand of digging (0:7)
+  an uncursed wand of stasis (1:11)
+  an uncursed wand of teleportation (0:3)
+  an uncursed wand of wishing (1:1)
+  a blessed magic lamp
+  an uncursed magic marker (1:50)
+  a blessed tinning kit (0:22)
+  6 uncursed agate stones
+  4 uncursed amber stones
+  5 uncursed amethyst stones
+  5 uncursed aquamarine stones
+  an uncursed black opal
+  2 uncursed chrysoberyl stones
+  an uncursed citrine stone
+  2 uncursed diamonds
+  an uncursed dilithium crystal
+  11 uncursed emeralds
+  3 uncursed fluorite stones
+  an uncursed jade stone
+  6 uncursed jasper stones
+  4 uncursed jet stones
+  9 uncursed opals
+  3 uncursed rubies
+  2 uncursed turquoise stones
+
+Contents of the oilskin sack:
+  3 blessed scrolls of charging
+  3 uncursed scrolls of gold detection
+  3 uncursed scrolls of magic mapping
+  2 blessed scrolls of remove curse
+  a blessed scroll of scare monster
+  3 cursed scrolls of teleportation
+  2 blessed diluted potions of full healing
+
+Prowler the Tourist's attributes:
+
+Background:
+ You were an Explorer, a level 28 male human Tourist.
+ You were neutral, on a mission for The Lady
+ who was opposed by Blind Io (lawful) and Offler (chaotic).
+ You were right-handed.
+ You were in the endgame, on the Astral Plane.
+ You entered the dungeon 68099 turns ago.
+ You had 80032381 experience points, 9967619 more were needed for level 29.
+
+Basics:
+ You had 305 out of 314 hit points.
+ You had 107 out of 138 energy points (spell power).
+ Your armor class was -35.
+ Your wallet contained 914 zorkmids, and
+ you had 9574 more stashed away in your pack.
+ Autopickup was on for '$' plus thrown.
+
+Final Characteristics:
+ Your strength was 18/82 (limit:18/100).
+ Your dexterity was 21 (base:17, peak:18, innate limit:18).
+ Your constitution was 17 (peak:18, limit:18).
+ Your intelligence was 20 (base:16, innate limit:18).
+ Your wisdom was 22 (base:18, innate limit:18).
+ Your charisma was 18 (limit:18).
+
+Final Status:
+ You weren't hungry.
+ You were unencumbered.
+ You were wielding two weapons at once.
+ Your two weapon skill was limited by being basic with long sword.
+ You were skilled in saber and two weapons.
+
+Final Attributes:
+ You were piously aligned.
+ You were magic-protected.
+ You were fire resistant.
+ You were cold resistant.
+ You were sleep resistant.
+ You were disintegration resistant.
+ You were shock resistant.
+ Your items were protected from electric shocks.
+ You were poison resistant.
+ You saw invisible.
+ You were telepathic.
+ You had automatic searching.
+ You were stealthy.
+ You caused conflict.
+ You could walk on water.
+ You had a moderate defense bonus (+8).
+ You were warded.
+ You took half spell damage.
+ You were very fast.
+ You had free action.
+ Your life would have been saved.
+ You were extremely lucky.
+ You had extra luck.
+ Good luck did not time out for you.
+ You survived after being killed once.
+
+Miscellaneous:
+ You didn't encounter any bones levels.
+ Total elapsed playing time was 8 hours, 5 minutes and 19 seconds.
+
+Major events:
+ Turn
+    1: Prowler the neutral male human Tourist entered the dungeon
+  514: entered the Gnomish Mines
+ 1109: averted death (killed by a hobbit)
+ 1377: attained the rank of Sightseer (level 3)
+ 2993: attained the rank of Excursionist (level 6)
+ 3122: reached Mine Town
+11451: acquired the Mines' End luckstone
+13311: attained the rank of Peregrinator (level 10)
+14995: entered Sokoban
+17589: entered the Bigroom
+19350: completed 1st Sokoban level
+19917: completed 2nd Sokoban level
+20161: completed 3rd Sokoban level
+20961: completed 4th Sokoban level
+21422: acquired the Sokoban bag of holding
+24443: entered Home 1, the Quest
+29724: attained the rank of Traveler (level 14)
+35573: Twoflower has granted access to proceed deeper into the quest
+35592: entered Home 2, the Quest
+35634: entered Home 3, the Quest
+37230: entered Home 4, the Quest
+40095: killed Medusa
+43332: attained the rank of Journeyer (level 18)
+47018: made his first wish - "blessed eye of the aethiopica", got "an oval amulet named the Eye of the Aethiopica"
+47067: entered Gehennom
+47934: entered Home 5, the Quest
+48285: performed his first genocide (class L)
+48592: killed the Master of Thieves
+48592: found the Platinum Yendorian Express Card carried by a monster
+48593: acquired the Bell of Opening
+55099: was bestowed with Vorpal Blade by The Lady
+55343: attained the rank of Voyager (level 22)
+55345: attained the rank of Explorer (level 26)
+55923: bribed Asmodeus with 7 zorkmids for safe passage
+56527: killed Juiblex
+57842: bribed Baalzebub with 5 zorkmids for safe passage
+60424: destroyed Vlad the Impaler
+60425: acquired the Candelabrum of Invocation
+60952: killed Orcus
+63582: killed Yeenoghu
+65199: genocided class a
+65199: genocided class S
+65362: killed the Wizard of Yendor
+65365: killed the Wizard of Yendor (2nd time)
+65367: acquired the Book of the Dead
+65383: performed the invocation
+65509: killed the high priest of Moloch
+65513: acquired The Amulet of Yendor
+65514: wished for "blessed the heart of ahriman", got "a luckstone named the Heart of Ahriman"
+65572: killed the Wizard of Yendor (3rd time)
+67285: killed the Wizard of Yendor (5th time)
+67702: entered the Elemental Planes
+67702: entered Plane of Earth
+67751: entered Plane of Air
+67873: entered Plane of Fire
+67908: entered Plane of Water
+67948: entered the Astral Plane
+67959: killed Death
+67966: Death has been killed (2nd time)
+67995: killed Death (3rd time)
+68012: killed Famine
+68015: found Mjollnir carried by a monster
+68033: Famine has been killed (2nd time)
+68050: killed Famine (3rd time)
+68089: killed Pestilence
+68099: ascended
+
+Spells:
+ Name                 Level Category     Fail Retention
+ magic missile          2   attack         0%  76%-100%
+ stone to flesh         3   healing        0%    (gone)
+ cure sickness          3   healing        0%  76%-100%
+ detect monsters        1   divination     0%   81%-90%
+ slow monster           2   enchantment    0%    (gone)
+ cause fear             3   enchantment    0%    (gone)
+ cure blindness         2   healing        0%    (gone)
+ extra healing          3   healing        0%  76%-100%
+ identify               3   divination     0%   81%-90%
+ jumping                1   escape         0%  76%-100%
+ wizard lock            2   matter         0%  76%-100%
+ haste self             3   escape         0%    1%-25%
+ clairvoyance           3   divination     0%   81%-90%
+ light                  1   divination     0%    (gone)
+ create monster         2   clerical       0%    (gone)
+ remove curse           3   clerical       0%  76%-100%
+ restore ability        4   healing       61%  76%-100%
+
+Skills:
+ Fighting Skills
+   bare handed combat [Unskilled]
+   two weapon combat  [Skilled]
+   riding             [Unskilled]
+ Weapon Skills
+   dagger             [Unskilled]
+   knife              [Unskilled]
+   axe                [Unskilled]
+   pick-axe           [Unskilled]
+   short sword        [Expert]
+   broadsword         [Unskilled]
+   long sword         [Basic]
+   two-handed sword   [Unskilled]
+   saber              [Skilled]
+   mace               [Unskilled]
+   morning star       [Unskilled]
+   flail              [Unskilled]
+   hammer             [Unskilled]
+   quarterstaff       [Unskilled]
+   polearms           [Unskilled]
+   spear              [Unskilled]
+   trident            [Unskilled]
+   lance              [Unskilled]
+   bow                [Unskilled]
+   sling              [Unskilled]
+   crossbow           [Unskilled]
+   dart               [Expert]
+   shuriken           [Unskilled]
+   boomerang          [Unskilled]
+   whip               [Unskilled]
+   unicorn horn       [Unskilled]
+ Spellcasting Skills
+   divination spells  [Basic]
+   enchantment spells [Unskilled]
+   escape spells      [Unskilled]
+
+Voluntary challenges:
+ Character rerolling was not enabled.
+ You genocided 16 types of monsters.
+ You never changed form.
+ You used 2 wishes (both for artifacts).
+ You violated the special Sokoban rules once.
+Achievements:
+ You entered the Gnomish Mines.
+ You entered a shop.
+ You attained the rank of Sightseer.
+ You attained the rank of Excursionist.
+ You entered Minetown.
+ You entered a temple.
+ You completed the Gnomish Mines.
+ You attained the rank of Peregrinator.
+ You entered Sokoban.
+ You entered the Big Room.
+ You completed Sokoban.
+ You attained the rank of Traveler.
+ You defeated Medusa.
+ You attained the rank of Journeyer.
+ You entered Gehennom.
+ You had the Bell of Opening.
+ You attained the rank of Voyager.
+ You attained the rank of Explorer.
+ You had the Candelabrum of Invocation.
+ You had the Book of the Dead.
+ You gained access to Moloch's Sanctum.
+ You reached the Elemental Planes.
+ You reached the Astral Plane.
+ You delivered the Amulet of Yendor.
+ You ascended!
+
+ The Elemental Planes:
+    Astral Plane: <- You are here.
+       Many temples and many altars.
+    Plane of Water:
+    Plane of Fire:
+    Plane of Air:
+    Plane of Earth:
+ The Dungeons of Doom: levels 1 to 27
+    Level 1:
+       An altar to The Lady.
+       One way stairs up to The Elemental Planes.
+    Level 2:
+       A potion shop.
+       Stairs down to The Gnomish Mines.
+    Level 3:
+       A general store, a sink.
+    Level 4:
+       A potion shop.
+    Level 5:
+       Some fountains.
+    Level 6:
+       Many fountains.
+    Level 7:
+       A fountain.
+       Stairs up to Sokoban, level 6.
+    Level 8:
+       A fountain.
+    Level 9:
+    Level 10: "stash"
+       A temple and an altar.
+    Level 11:
+       Some fountains.
+    Level 12:
+       A very big room.
+    Level 13:
+       An armor shop, a fountain.
+       Summoned by Twoflower.
+       Portal to The Quest.
+    Level 14:
+    Level 15:
+       A temple and an altar, a fountain.
+    Level 16:
+       A primitive area.
+    Level 17:
+       Many graves.
+    Level 18:
+       A fountain.
+    Level 19:
+       A sink.
+    Level 20: "wraiths"
+       A fountain, many graves.
+    Level 21:
+       A fountain.
+    Level 22:
+       A fountain.
+    Level 23:
+    Level 24: "gray uni"
+    Level 25:
+    Level 26:
+    Level 27:
+       A fountain.
+       The castle.
+       Connection to Gehennom.
+ Gehennom: levels 28 to 51
+    Level 28:
+       A temple and an altar, many graves.
+       Valley of the Dead.
+    Level 29:
+    Level 30:
+    Level 31:
+    Level 32:
+       Some fountains.
+    Level 33:
+    Level 34:
+    Level 35:
+    Level 36:
+       Stairs up to Vlad's Tower, level 35.
+    Level 37:
+    Level 38:
+       Some shops, an altar, many graves.
+    Level 39:
+    Level 40:
+    Level 41:
+    Level 42:
+    Level 43:
+    Level 44:
+    Level 45:
+    Level 46:
+    Level 47:
+    Level 48: "portal to Tower"
+    Level 49:
+    Level 50:
+    Level 51:
+       A temple and an altar, many graves.
+       Moloch's Sanctum.
+ The Gnomish Mines: levels 3 to 11
+    Level 3:
+    Level 4:
+    Level 5:
+    Level 6:
+       A lighting shop, a temple and an altar, some fountains, a sink.
+    Level 7:
+    Level 8:
+    Level 9:
+    Level 10:
+    Level 11:
+       A fountain.
+ The Quest: levels 1 to 5
+    Level 1:
+       Many graves.
+       Given quest by Twoflower.
+    Level 2:
+    Level 3:
+       Some shops, a temple, many graves.
+    Level 4:
+    Level 5:
+       Some shops, many graves.
+ Sokoban: levels 6 up to 3
+    Level 3:
+       Solved.
+    Level 4:
+       Solved.
+    Level 5: "gray uni"
+       Solved.
+    Level 6:
+       Solved.
+ Vlad's Tower: levels 35 up to 33
+    Level 33:
+       A throne.
+    Level 34:
+    Level 35:
+
+
+Vanquished creatures:
+    Orcus
+    Yeenoghu
+    Juiblex
+the Wizard of Yendor (9 times)
+    Death (4 times)
+    Pestilence
+    Famine (thrice)
+    Vlad the Impaler
+  a high cleric
+    Medusa
+  5 krakens
+the Master of Thieves
+  6 iron golems
+  2 storm giants
+  a titan
+  2 glass golems
+  9 balrogs
+  4 purple worms
+  3 gray dragons
+  2 gold dragons
+  8 red dragons
+  2 white dragons
+  3 orange dragons
+  7 black dragons
+ 10 blue dragons
+  a green dragon
+  2 yellow dragons
+ 30 minotaurs
+  4 jabberwocks
+  3 baluchitheria
+ 16 Angels
+  3 demiliches
+  5 stone golems
+  9 master mind flayers
+ 10 Olog-hai
+  4 Nazgul
+  9 pit fiends
+  2 sandestins
+  7 hell hounds
+  2 displacer beasts
+  7 titanotheres
+  3 trappers
+  a baby gold dragon
+  a baby red dragon
+  3 guardian nagas
+  a genetic engineer
+  a disenchanter
+ 30 vampire leaders
+  6 skeletons
+ 27 aligned clerics
+  5 captains
+  6 shades
+  2 liches
+  3 clay golems
+  8 nurses
+ 10 ice devils
+  9 nalfeshnees
+  6 lurkers above
+  3 frost giants
+  5 ettins
+  3 golden nagas
+ 18 black puddings
+ 33 vampires
+ 11 lieutenants
+ 45 ghosts
+  a barbarian
+  a healer
+  2 queen bees
+  5 winged gargoyles
+  7 mind flayers
+ 12 giant mimics
+  9 long worms
+ 11 zruties
+  9 fire giants
+  6 ogre tyrants
+  4 ice trolls
+  7 rock trolls
+  4 umber hulks
+  7 flesh golems
+  4 elven monarchs
+  5 doppelgangers
+ 14 hezrous
+ 13 bone devils
+  6 large mimics
+  5 wumpuses
+ 10 fire vortices
+  7 couatls
+ 17 stalkers
+ 15 air elementals
+  8 fire elementals
+  7 earth elementals
+  3 water elementals
+  4 hill giants
+  8 giant mummies
+  3 black nagas
+ 15 xorns
+ 22 giant zombies
+ 16 elf-nobles
+ 33 sergeants
+  3 barbed devils
+ 21 vrocks
+  9 salamanders
+ 12 wargs
+  2 winter wolves
+ 11 hell hound pups
+ 22 small mimics
+  2 glass piercers
+ 10 warhorses
+  8 steam vortices
+ 17 xans
+  4 ettin mummies
+  5 ogre leaders
+ 11 quantum mechanics
+ 10 trolls
+  3 sasquatches
+  3 wood golems
+  8 mariliths
+  2 djinn
+  3 sharks
+  6 electric eels
+ 14 gelatinous cubes
+ 12 pyrolisks
+  3 large dogs
+  5 freezing spheres
+ 17 flaming spheres
+  8 shocking spheres
+  6 large cats
+ 21 tigers
+  4 gargoyles
+  a dwarf ruler
+ 16 tengu
+ 15 ochre jellies
+  7 leocrottas
+ 11 energy vortices
+  2 mountain centaurs
+ 15 stone giants
+  3 elf mummies
+ 10 human mummies
+  7 red nagas
+  2 green slimes
+  2 pythons
+  4 pit vipers
+  9 cobras
+ 67 wraiths
+  3 carnivorous apes
+ 15 ettin zombies
+  9 leather golems
+ 17 Grey-elves
+120 soldiers
+  3 watchmen
+ 14 amorous demons
+  3 horned devils
+  6 chameleons
+  4 crocodiles
+ 11 giant beetles
+ 10 quivering blobs
+ 15 cockatrices
+ 18 wolves
+ 10 winter wolf cubs
+  7 lynxes
+  6 panthers
+  9 gremlins
+  4 spotted jellies
+ 32 leprechauns
+  3 orc-captains
+  4 iron piercers
+  3 mumakil
+134 giant spiders
+ 12 scorpions
+  6 horses
+  2 ice vortices
+  a baby long worm
+ 11 black lights
+  8 vampire bats
+ 33 forest centaurs
+  5 gnome rulers
+  2 orc mummies
+  5 dwarf mummies
+ 16 ogres
+  2 brown puddings
+ 11 rust monsters
+ 11 owlbears
+ 18 yetis
+  a gold golem
+  4 werewolves
+ 13 Green-elves
+  2 piranha
+  4 giant eels
+ 16 lizards
+  6 chickatrices
+  6 dingoes
+  a dog
+  4 housecats
+ 11 jaguars
+  5 dwarf leaders
+ 10 blue jellies
+  6 white unicorns
+  a gray unicorn
+  2 black unicorns
+  7 dust vortices
+ 14 ravens
+  5 plains centaurs
+  a Kop Kaptain
+  5 gnome mummies
+  9 snakes
+ 10 apes
+ 26 human zombies
+  2 rope golems
+ 18 Woodland-elves
+ 15 soldier ants
+  7 fire ants
+  3 bugbears
+  2 imps
+  3 lemures
+  7 quasits
+  8 wood nymphs
+  6 water nymphs
+  7 mountain nymphs
+ 19 Mordor orcs
+ 12 Uruk-hai
+ an orc shaman
+  9 rock piercers
+  8 rock moles
+  9 ponies
+ 10 fog clouds
+ 19 yellow lights
+  3 shriekers
+ 10 violet fungi
+ 21 gnome leaders
+  8 gnomish wizards
+  4 Kop Lieutenants
+  4 kobold mummies
+  2 guardian naga hatchlings
+  3 gray oozes
+  5 barrow wights
+ 23 elf zombies
+ 16 ghouls
+  7 straw golems
+  6 paper golems
+  2 jellyfish
+ 14 giant ants
+  3 little dogs
+ 20 floating eyes
+  a kitten
+ 32 dwarves
+  8 homunculi
+  3 kobold leaders
+  8 kobold shamans
+ 49 hill orcs
+ 33 rothes
+  6 rabid rats
+ 11 centipedes
+  6 giant bats
+ 10 monkeys
+ 27 orc zombies
+ 23 dwarf zombies
+  4 wererats
+  4 werejackals
+ 15 iguanas
+ 85 killer bees
+  7 acid blobs
+  5 coyotes
+  4 gas spores
+ 13 hobbits
+ 18 manes
+  6 large kobolds
+  6 hobgoblins
+ 11 giant rats
+ 21 cave spiders
+  3 brown molds
+  8 yellow molds
+  4 red molds
+ 81 gnomes
+  7 Keystone Kops
+ 30 garter snakes
+ 26 gnome zombies
+ 18 geckos
+ 16 jackals
+  4 foxes
+  5 kobolds
+  6 goblins
+  7 sewer rats
+ 23 grid bugs
+  3 bats
+  9 lichens
+ 27 kobold zombies
+ 14 newts
+2970 creatures vanquished.
+
+Genocided or extinct species:
+ arch-liches
+ master liches
+ demiliches
+ liches
+ queen bees
+ pythons
+ pit vipers
+ cobras
+ soldiers (extinct)
+ giant beetles
+ giant spiders (extinct)
+ snakes
+ water moccasins
+ soldier ants
+ fire ants
+ giant ants
+ killer bees
+ garter snakes
+16 species genocided.
+2 species extinct.
+
+Aloha Prowler the Demigod...
+
+You went to your reward with 3504310 points,
+The Candelabrum of Invocation (worth 5000 zorkmids and 12500 points)
+The Book of the Dead (worth 10000 zorkmids and 25000 points)
+The Heart of Ahriman (worth 2500 zorkmids and 6250 points)
+Vorpal Blade (worth 4000 zorkmids and 10000 points)
+The Eye of the Aethiopica (worth 4000 zorkmids and 10000 points)
+The Bell of Opening (worth 5000 zorkmids and 12500 points)
+The Platinum Yendorian Express Card (worth 7000 zorkmids and 17500 points)
+      11 emeralds (worth 27500 zorkmids),
+       9 opals (worth 7200 zorkmids),
+       9 jasper stones (worth 4500 zorkmids),
+       6 agate stones (worth 1200 zorkmids),
+       5 aquamarine stones (worth 7500 zorkmids),
+       5 amethyst stones (worth 3000 zorkmids),
+       4 amber stones (worth 4000 zorkmids),
+       4 jet stones (worth 3400 zorkmids),
+       3 rubies (worth 10500 zorkmids),
+       3 fluorite stones (worth 1200 zorkmids),
+       2 diamonds (worth 8000 zorkmids),
+       2 turquoise stones (worth 4000 zorkmids),
+       2 chrysoberyl stones (worth 1400 zorkmids),
+       1 dilithium crystal (worth 4500 zorkmids),
+       1 black opal (worth 2500 zorkmids),
+       1 citrine stone (worth 1500 zorkmids),
+       1 jade stone (worth 300 zorkmids),
+       1 amulet of life saving (worth 150 zorkmids),
+       1 amulet of unchanging (worth 150 zorkmids),
+       1 amulet of magical breathing (worth 150 zorkmids),
+and 10488 pieces of gold, after 68099 moves.
+You were level 28 with a maximum of 314 hit points when you ascended.
+
