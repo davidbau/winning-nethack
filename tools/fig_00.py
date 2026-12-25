@@ -7,8 +7,8 @@ ACCENT = '#f07818'
 
 FS, CW, LH = 15, 9.03, 19          # terminal font size, character width, line height
 COLS = 70
-TX, TY = 225, 40                    # origin of column 0 / baseline of row 0
-W, H = 1082, 410
+TX, TY = 225, 66                    # origin of column 0 / baseline of row 0
+W, H = 1082, 436
 NOTE = 14.5
 C = dict(gray='#c8c8c8', cyan='#4fd6d6', red='#ff5555', green='#4fd65f', yellow='#f2e04a', orange='#f29a3c',
          brown='#c89a4f', white='#ffffff')
@@ -40,8 +40,10 @@ b += f'<rect x="{TX - 10}" y="{TY - 22}" width="{COLS * CW + 20:.0f}" height="{1
 
 # map: DECgraphics walls, a pet, a pile, gold, a door
 walls = ['┌' + '─' * 18 + '┐', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '└' + '─' * 18 + '┘']
+walls[3] = walls[3][:-1]                                # the door takes the place of the wall glyph
 for i, l in enumerate(walls):
     b += row(2 + i, [(2, l, 'gray', '')])
+b += row(0, [(0, '$ - 41 gold pieces.  h - a scroll labeled FOOBIE.', 'gray', '')])
 b += row(3, [(2 + 1 + 15, '$', 'yellow', '')])
 b += row(4, [(2 + 1 + 5, 'd', 'white', 'u')])          # pet, underlined
 b += row(5, [(2 + 1 + 10, '@', 'white', 'b')])          # hero
@@ -55,6 +57,7 @@ inv = [('Weapons', 'gray', 'b'), ('a - a blessed +1 katana (weapon in hand)', 'g
        ('c - a cursed -1 dented pot (being worn)', 'red', 'u'),
        ('Potions', 'gray', 'b'), ('d - a blessed potion of holy water', 'cyan', 'b'),
        ('e - 2 uncursed potions of healing', 'gray', ''), ('f - a cursed potion of sleeping', 'red', ''),
+       ('Scrolls', 'gray', 'b'), ('h - a scroll labeled FOOBIE', 'gray', ''),
        ('Tools', 'gray', 'b'), ('g - an elven dagger named Sting', 'yellow', 'b')]
 for i, (s, col, st) in enumerate(inv):
     b += row(1 + i, [(X, s, col, st)])
@@ -81,7 +84,8 @@ def note(side, cy, lines, tx, ty):
                 f'text-anchor="{anchor}" font-weight="{700 if i == 0 else 400}">{esc(l)}</text>')
     return out
 
-# right: inventory and status
+# right: the pickup message, inventory and status
+b += note('R', py(0.2), ['Autopickup took the gold and', 'the scroll, and left the armor.', 'It takes $ " = / ? ! ( %', 'but not chests, rocks, helmets,', 'cloaks, gloves or boots'], px(51) + 4, py(0))
 b += note('R', py(5), ['A cursed item you wear:', 'red and underlined'], px(X + 40) + 4, py(5))
 b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
 b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
