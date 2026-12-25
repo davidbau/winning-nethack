@@ -8,7 +8,7 @@ ACCENT = '#f07818'
 FS, CW, LH = 15, 9.03, 19          # terminal font size, character width, line height
 COLS = 70
 TX, TY = 225, 66                    # origin of column 0 / baseline of row 0
-W, H = 1082, 436
+W, H = 1082, 474
 NOTE = 14.5
 C = dict(gray='#c8c8c8', cyan='#4fd6d6', red='#ff5555', green='#4fd65f', yellow='#f2e04a', orange='#f29a3c',
          brown='#c89a4f', white='#ffffff')
@@ -93,6 +93,12 @@ b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color 
 b += note('L', py(1.6), ['DECgraphics', 'walls drawn as', 'connected lines'], px(2) - 3, py(3.2))
 b += note('L', py(5.2), ['Your pet', 'underlined'], px(2 + 1 + 5) - 4, py(4))
 b += note('L', py(8.6), ['A pile of objects', 'inverse video'], px(2 + 1 + 13) - 3, py(6.2))
+
+# below: the turn counter
+cx = px(47.5); ry = TY - 22 + 19 * LH + 10
+b += f'<line x1="{cx:.0f}" y1="{ry + 12:.0f}" x2="{cx:.0f}" y2="{py(17) + 9:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
+b += f'<text x="{cx:.0f}" y="{ry + 30:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle" font-weight="700">time and showexp</text>'
+b += f'<text x="{cx:.0f}" y="{ry + 49:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle">T is the turn count; every turn number in this book is this one</text>'
 
 body = b
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A game screen with the nethackrc applied" '
