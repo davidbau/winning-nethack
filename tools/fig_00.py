@@ -2,12 +2,13 @@
 Notes to the left (map: pet, pile, DECgraphics) and right (inventory and status) of the terminal."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from svgkit import ACCENT, INK, esc, FONT
+from svgkit import INK, esc, FONT
+ACCENT = '#f07818'
 
 FS, CW, LH = 15, 9.03, 19          # terminal font size, character width, line height
 COLS = 70
-TX, TY = 190, 40                    # origin of column 0 / baseline of row 0
-W, H = 1060, 410
+TX, TY = 225, 40                    # origin of column 0 / baseline of row 0
+W, H = 1082, 410
 NOTE = 14.5
 C = dict(gray='#c8c8c8', cyan='#4fd6d6', red='#ff5555', green='#4fd65f', yellow='#f2e04a', orange='#f29a3c',
          brown='#c89a4f', white='#ffffff')
