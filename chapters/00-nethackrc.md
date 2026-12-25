@@ -2,7 +2,9 @@
 
 ## The nethackrc {#nethackrc}
 
-Download [**nethackrc**](nethackrc), save it as `.nethackrc` in your home directory, and play with it. A good one does more for a mid-level player than most tactics in this book. It shows what is blessed or cursed at a glance, warns you in color before you are in trouble, and keeps the things that ruin games out of your pack.
+The options file can build a lot of improvements into the display that strong players rely on: autopickup rules, colors, and extra information on the screen. Together they do more for a mid-level player than most tactics in this book.
+
+Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It includes settings that mark what is blessed or cursed at a glance, warn you in color before you are in trouble, draw the walls as connected lines, show the turn count, and keep the things that ruin games out of your pack.
 
 {{figure:rc-screen}}
 
