@@ -1,0 +1,248 @@
+{
+ "n_asc": 383,
+ "n_other": 571,
+ "ludios_asc": 183,
+ "ludios_other": 191,
+ "rows": [
+  {
+   "key": "mines",
+   "label": "Enter the Mines",
+   "n": 382,
+   "p10": 498.3,
+   "p25": 716.25,
+   "med": 1160.5,
+   "p75": 1883.25,
+   "p90": 3077.0,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 132
+    },
+    "typical": {
+     "asc": 192,
+     "other": 283
+    },
+    "slow": {
+     "asc": 95,
+     "other": 154
+    }
+   }
+  },
+  {
+   "key": "minetown",
+   "label": "Reach Minetown",
+   "n": 382,
+   "p10": 1766.5,
+   "p25": 2462.0,
+   "med": 3502.0,
+   "p75": 5118.25,
+   "p90": 7432.0,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 174
+    },
+    "typical": {
+     "asc": 192,
+     "other": 263
+    },
+    "slow": {
+     "asc": 95,
+     "other": 131
+    }
+   }
+  },
+  {
+   "key": "soko",
+   "label": "Enter Sokoban",
+   "n": 380,
+   "p10": 4402.0,
+   "p25": 6461.75,
+   "med": 9500.5,
+   "p75": 13956.75,
+   "p90": 19621.6,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 200
+    },
+    "typical": {
+     "asc": 190,
+     "other": 284
+    },
+    "slow": {
+     "asc": 95,
+     "other": 76
+    }
+   }
+  },
+  {
+   "key": "sokoprize",
+   "label": "Sokoban prize",
+   "n": 336,
+   "p10": 8776.7,
+   "p25": 11394.25,
+   "med": 14824.5,
+   "p75": 21512.75,
+   "p90": 25434.4,
+   "bins": {
+    "fast": {
+     "asc": 84,
+     "other": 172
+    },
+    "typical": {
+     "asc": 168,
+     "other": 221
+    },
+    "slow": {
+     "asc": 84,
+     "other": 69
+    }
+   }
+  },
+  {
+   "key": "luckstone",
+   "label": "Mines' End luckstone",
+   "n": 338,
+   "p10": 6819.6,
+   "p25": 9569.5,
+   "med": 13784.5,
+   "p75": 19586.5,
+   "p90": 26975.7,
+   "bins": {
+    "fast": {
+     "asc": 84,
+     "other": 148
+    },
+    "typical": {
+     "asc": 170,
+     "other": 214
+    },
+    "slow": {
+     "asc": 84,
+     "other": 91
+    }
+   }
+  },
+  {
+   "key": "bigroom",
+   "label": "Bigroom",
+   "n": 172,
+   "p10": 7513.5,
+   "p25": 11414.25,
+   "med": 15392.5,
+   "p75": 20425.0,
+   "p90": 26380.3,
+   "bins": {
+    "fast": {
+     "asc": 43,
+     "other": 66
+    },
+    "typical": {
+     "asc": 86,
+     "other": 106
+    },
+    "slow": {
+     "asc": 43,
+     "other": 32
+    }
+   }
+  },
+  {
+   "key": "quest",
+   "label": "Enter the Quest",
+   "n": 382,
+   "p10": 14776.7,
+   "p25": 17746.0,
+   "med": 24053.5,
+   "p75": 32367.75,
+   "p90": 41265.7,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 201
+    },
+    "typical": {
+     "asc": 192,
+     "other": 233
+    },
+    "slow": {
+     "asc": 95,
+     "other": 79
+    }
+   }
+  },
+  {
+   "key": "medusa",
+   "label": "Kill Medusa",
+   "n": 379,
+   "p10": 21729.0,
+   "p25": 25994.0,
+   "med": 31825.0,
+   "p75": 40235.0,
+   "p90": 50432.0,
+   "bins": {
+    "fast": {
+     "asc": 94,
+     "other": 217
+    },
+    "typical": {
+     "asc": 191,
+     "other": 246
+    },
+    "slow": {
+     "asc": 94,
+     "other": 85
+    }
+   }
+  },
+  {
+   "key": "gehennom",
+   "label": "Enter Gehennom",
+   "n": 382,
+   "p10": 25729.6,
+   "p25": 30668.75,
+   "med": 37284.0,
+   "p75": 46994.25,
+   "p90": 58936.8,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 140
+    },
+    "typical": {
+     "asc": 192,
+     "other": 182
+    },
+    "slow": {
+     "asc": 95,
+     "other": 55
+    }
+   }
+  },
+  {
+   "key": "end",
+   "label": "Ascend",
+   "n": 383,
+   "p10": 38781.8,
+   "p25": 45276.0,
+   "med": 56381.0,
+   "p75": 68946.0,
+   "p90": 87017.4,
+   "bins": {
+    "fast": {
+     "asc": 95,
+     "other": 0
+    },
+    "typical": {
+     "asc": 193,
+     "other": 0
+    },
+    "slow": {
+     "asc": 95,
+     "other": 0
+    }
+   }
+  }
+ ]
+}
