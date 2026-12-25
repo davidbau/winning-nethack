@@ -10,47 +10,21 @@
 - intervals are 95% Wilson intervals.
 -->
 
-Valkyrie and Wizard are by far the most played roles. Of 17,558 games on NAO that lasted at least 1,000 turns, the two make up almost half. Here is how many games each role played, and how many of those games killed Medusa and went on to ascend.
+Valkyrie and Wizard are by far the most played roles: 8,052 of the 17,558 games on NAO that lasted at least 1,000 turns. Together they killed Medusa 244 times and ascended 97 times.
 
-| Role | Games | Killed Medusa | Ascended |
-|---|---:|---:|---:|
-| Wizard | 4,853 | 119 | 54 |
-| Valkyrie | 3,199 | 125 | 43 |
-| Archeologist | 1,434 | 39 | 18 |
-| Barbarian | 1,165 | 70 | 30 |
-| Rogue | 1,041 | 41 | 25 |
-| Tourist | 995 | 49 | 37 |
-| Priest | 920 | 37 | 24 |
-| Knight | 900 | 45 | 19 |
-| Samurai | 792 | 52 | 24 |
-| Monk | 744 | 51 | 17 |
-| Healer | 618 | 23 | 13 |
-| Ranger | 580 | 25 | 15 |
-| Caveman | 317 | 20 | 16 |
-| **All** | **17,558** | **696** | **335** |
+{{figure:roles-games}}
 
-Now the other way around: the share of each role's games that reach each milestone, and the share of Medusa killers who finish the game.
+Now the other way around: the share of each role's games that kill Medusa, and the share that ascend.
 
-| Role | Killed Medusa | Ascended | Of Medusa killers, ascended |
-|---|---:|---:|---:|
-| Monk | 6.9% | 2.3% | 33% |
-| Samurai | 6.6% | 3.0% | 46% |
-| Caveman | 6.3% | 5.0% | 80% |
-| Barbarian | 6.0% | 2.6% | 43% |
-| Knight | 5.0% | 2.1% | 42% |
-| Tourist | 4.9% | 3.7% | 76% |
-| Ranger | 4.3% | 2.6% | 60% |
-| Priest | 4.0% | 2.6% | 65% |
-| Valkyrie | 3.9% | 1.3% | 34% |
-| Rogue | 3.9% | 2.4% | 61% |
-| Healer | 3.7% | 2.1% | 57% |
-| Archeologist | 2.7% | 1.3% | 46% |
-| Wizard | 2.5% | 1.1% | 45% |
-| **All** | **4.0%** | **1.9%** | **48%** |
+{{figure:roles-medusa}}
 
-Monk, Samurai, Caveman and Barbarian reach Medusa most often. Wizard and Archeologist reach her least. The middle of the list is too close to rank. Past Medusa the roles separate: Caveman, Tourist and Priest finish about two thirds of the time or better, Monk and Valkyrie a third. The samples behind those last numbers are small, 20 to 125 Medusa kills per role, so single rows can move a lot.
+{{figure:roles-ascend}}
 
-The most popular roles are not the strongest ones. The two most played also have the lowest ascension rates among the big roles, and Valkyrie is the usual advice to beginners, so her numbers include a lot of first games. These players choose their own character, so a role that does well may be strong or may just attract strong players.
+*Lines are 95% intervals; they overlap widely in the middle.*
+
+Monk, Samurai, Caveman and Barbarian reach Medusa most often. Wizard and Archeologist reach her least. The middle of the list is too close to rank, and the most played roles are not the strongest ones: Valkyrie is the usual advice to beginners, so her numbers include a lot of first games. These players choose their own character, so a role that does well may be strong or may just attract strong players. Caveman's wide interval comes from only 317 games.
+
+Overall 696 games killed Medusa (4.0%) and 335 ascended (1.9%).
 
 ### Race
 

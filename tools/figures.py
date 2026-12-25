@@ -12,6 +12,10 @@ rows = [(f['label'], f['pct']) for f in D['funnel']]
 put('funnel', hbars(rows, 'How far games get', f'share of {n:,} games that lasted 1,000+ turns', max_v=80, label_w=200,
     note='Achievements recorded by the game. Bigroom exists in only some dungeons.'))
 
+# games played, by role
+put('roles-games', hbars([(k, v['committed']) for k, v in sorted(D['roles'].items(), key=lambda x: -x[1]['committed'])],
+    'Games played', f'by role; {n:,} games that lasted 1,000+ turns', max_v=5000, label_w=120, unit='', fmt='{:,.0f}', bar_h=16, gap=5))
+
 # who reaches Medusa's death, by role
 R = sorted(D['roles'].items(), key=lambda x: -x[1]['medusa_pct'])
 put('roles-medusa', dots([(k, v['medusa_pct'], v['medusa_ci'][0], v['medusa_ci'][1], v['committed']) for k, v in R],

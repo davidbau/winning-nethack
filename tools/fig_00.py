@@ -1,92 +1,95 @@
-"""figures/rc-screen.svg: an annotated game screen showing what the nethackrc turns on."""
+"""figures/rc-screen.svg: an annotated game screen showing what the nethackrc turns on.
+Notes to the left (map: pet, pile, DECgraphics) and right (inventory and status) of the terminal."""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from svgkit import svg, text, ACCENT, INK, MUTED
+from svgkit import ACCENT, INK, esc, FONT
 
-CW, LH, FS = 7.83, 17, 13           # character width, line height, font size
-TX, TY, COLS = 18, 18, 80           # terminal origin and width in columns
-W, H = 880, 330
-
+FS, CW, LH = 15, 9.03, 19          # terminal font size, character width, line height
+COLS = 70
+TX, TY = 190, 40                    # origin of column 0 / baseline of row 0
+W, H = 1060, 410
+NOTE = 14.5
 C = dict(gray='#c8c8c8', cyan='#4fd6d6', red='#ff5555', green='#4fd65f', yellow='#f2e04a', orange='#f29a3c',
-         brown='#c89a4f', white='#ffffff', blue='#6f8cff', dim='#808080')
+         brown='#c89a4f', white='#ffffff')
+MONO = "font-family=\"'DejaVu Sans Mono',Menlo,Consolas,monospace\""
 
-def row(y, segs, mono=True):
-    """segs: [(col, string, color, style)] where style may include 'b' bold, 'u' underline, 'i' inverse"""
+def row(r, segs):
+    """segs: (col, string, color, style); style letters: b bold, u underline, i inverse"""
     out = ''
     for col, s, color, st in segs:
-        x = TX + col * CW; yy = TY + y * LH
+        x = TX + col * CW; y = TY + r * LH
         fill = C[color]; extra = ''
         if 'b' in st: extra += ' font-weight="700"'
         if 'u' in st: extra += ' text-decoration="underline"'
         if 'i' in st:
-            out += f'<rect x="{x:.1f}" y="{yy - FS + 2:.1f}" width="{len(s) * CW:.1f}" height="{LH - 2}" fill="{fill}"/>'; fill = '#000'
-        out += f'<text x="{x:.1f}" y="{yy:.1f}" font-size="{FS}" fill="{fill}"{extra} xml:space="preserve" ' \
-               f'font-family="\'DejaVu Sans Mono\',Menlo,Consolas,monospace">{s.replace("&", "&amp;").replace("<", "&lt;")}</text>'
+            out += f'<rect x="{x:.1f}" y="{y - FS + 3:.1f}" width="{len(s) * CW:.1f}" height="{LH}" fill="{fill}"/>'; fill = '#000'
+        out += f'<text x="{x:.1f}" y="{y:.1f}" font-size="{FS}" fill="{fill}"{extra} xml:space="preserve" {MONO}>{esc(s)}</text>'
     return out
 
-def build():
-    body = f'<rect x="8" y="6" width="{COLS * CW + 20:.0f}" height="{TY + 19 * LH - 6 + 6:.0f}" rx="6" fill="#000"/>'
-    body += row(0, [(0, 'There is a doorway here.', 'gray', '')])
-    # map, left 36 columns
-    m = ['  --------------------',
-         '  |..................|',
-         '  |....d.......[..$..|',
-         '  |.........@........+',
-         '  |..................|',
-         '  --------------------']
-    for i, l in enumerate(m):
-        body += row(2 + i, [(0, l, 'brown' if i in (0, 5) else 'gray', '')])
-    # re-draw the pet underlined, hero bold white, items
-    body += row(4, [(7, 'd', 'white', 'u')])
-    body += row(5, [(12, '@', 'white', 'b')])
-    # perm inventory, right
-    X = 33
-    inv = [
-        ('Weapons', 'gray', 'b'),
-        ('a - a blessed +1 katana (weapon in hand)', 'green', ''),
-        ('Armor', 'gray', 'b'),
-        ('b - an uncursed +0 small shield (being worn)', 'green', ''),
-        ('c - a cursed -1 dented pot (being worn)', 'red', 'u'),
-        ('Potions', 'gray', 'b'),
-        ('d - a blessed potion of holy water', 'cyan', 'b'),
-        ('e - 2 uncursed potions of healing', 'gray', ''),
-        ('f - a cursed potion of sleeping', 'red', ''),
-        ('Tools', 'gray', 'b'),
-        ('g - an elven dagger named Sting', 'yellow', 'b'),
-    ]
-    for i, (s, col, st) in enumerate(inv):
-        body += row(1 + i, [(X, s, col, st)])
-    # status lines
-    body += row(16, [(0, 'Hero the Hatamoto', 'gray', ''), (30, 'St:18/32 Dx:14 Co:18 In:8 Wi:9 Ch:7 Neutral', 'gray', '')])
-    body += row(17, [(0, 'Dlvl:5 $:132 ', 'gray', ''), (13, 'HP:11(28)', 'orange', ''), (22, ' Pw:2(2) AC:4 Xp:5/84 T:2310 ', 'gray', ''),
-                     (52, 'Hungry', 'orange', ''), (59, ' ', 'gray', ''), (60, 'Burdened', 'yellow', '')])
-    return body
+def seq(r, parts):
+    """parts: (string, color, style) laid end to end"""
+    col, segs = 0, []
+    for s, color, st in parts:
+        segs.append((col, s, color, st)); col += len(s)
+    return row(r, segs)
 
-def callout(x, y, w, lines, tx, ty):
-    """note box at (x, y) with a leader line to (tx, ty)"""
-    h = 18 * len(lines) + 8
-    b = f'<line x1="{x}" y1="{y + h / 2:.0f}" x2="{tx}" y2="{ty}" stroke="{ACCENT}" stroke-width="1.4" marker-end="url(#ra)"/>'
-    for i, l in enumerate(lines):
-        b += text(x + 8, y + 17 + i * 18, l, 13.5, INK, weight=600 if i == 0 else 400)
-    return b
+b = ''
+b += f'<defs><marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="{ACCENT}"/></marker></defs>'
+b += f'<rect x="{TX - 10}" y="{TY - 22}" width="{COLS * CW + 20:.0f}" height="{19 * LH + 10}" rx="6" fill="#000"/>'
 
-X = 33
-term_w = COLS * CW + 20
-nx = term_w + 26
-def yrow(r): return TY + r * LH - 5
-def xend(col): return TX + col * CW + 6
-b = f'<defs><marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="{ACCENT}"/></marker><marker id="rd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8c9a0"/></marker></defs>'
-b += build()
-def note(cy, lines, tx, ty):
-    h = 18 * len(lines); y0 = cy - h / 2
-    out = f'<line x1="{nx}" y1="{cy:.0f}" x2="{tx:.0f}" y2="{ty:.0f}" stroke="{ACCENT}" stroke-width="1.4" marker-end="url(#ra)"/>'
+# map: DECgraphics walls, a pet, a pile, gold, a door
+walls = ['┌' + '─' * 18 + '┐', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '│' + '.' * 18 + '│', '└' + '─' * 18 + '┘']
+for i, l in enumerate(walls):
+    b += row(2 + i, [(2, l, 'gray', '')])
+b += row(3, [(2 + 1 + 15, '$', 'yellow', '')])
+b += row(4, [(2 + 1 + 5, 'd', 'white', 'u')])          # pet, underlined
+b += row(5, [(2 + 1 + 10, '@', 'white', 'b')])          # hero
+b += row(6, [(2 + 1 + 13, '[', 'cyan', 'i')])           # pile: inverse video
+b += row(5, [(2 + 19, '+', 'brown', '')])               # door on the right wall
+
+# inventory
+X = 25
+inv = [('Weapons', 'gray', 'b'), ('a - a blessed +1 katana (weapon in hand)', 'green', ''),
+       ('Armor', 'gray', 'b'), ('b - an uncursed +0 small shield (being worn)', 'green', ''),
+       ('c - a cursed -1 dented pot (being worn)', 'red', 'u'),
+       ('Potions', 'gray', 'b'), ('d - a blessed potion of holy water', 'cyan', 'b'),
+       ('e - 2 uncursed potions of healing', 'gray', ''), ('f - a cursed potion of sleeping', 'red', ''),
+       ('Tools', 'gray', 'b'), ('g - an elven dagger named Sting', 'yellow', 'b')]
+for i, (s, col, st) in enumerate(inv):
+    b += row(1 + i, [(X, s, col, st)])
+
+# status
+b += row(16, [(0, 'Hero the Hatamoto', 'gray', ''), (22, 'St:18/32 Dx:14 Co:18 In:8 Wi:9 Ch:7 Neutral', 'gray', '')])
+b += seq(17, [('Dlvl:5 $:132 ', 'gray', ''), ('HP:11(28)', 'orange', ''), (' Pw:2(2) AC:4 Xp:5/84 T:2310 ', 'gray', ''),
+              ('Hungry', 'orange', ''), (' ', 'gray', ''), ('Burdened', 'yellow', 'b')])
+
+def px(col): return TX + col * CW
+def py(r): return TY + r * LH - 5
+
+def note(side, cy, lines, tx, ty):
+    """a note to the left or right of the terminal, centered on y=cy, arrow to (tx, ty)"""
+    h = 19 * len(lines)
+    y0 = cy - h / 2
+    if side == 'R':
+        x = TX + COLS * CW + 18; anchor = 'start'; ax = x - 4
+    else:
+        x = TX - 26; anchor = 'end'; ax = x + 4
+    out = f'<line x1="{ax:.0f}" y1="{cy:.0f}" x2="{tx:.0f}" y2="{ty:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
     for i, l in enumerate(lines):
-        out += text(nx + 8, y0 + 14 + i * 18, l, 13.5, INK, weight=700 if i == 0 else 400)
+        out += (f'<text x="{x + (6 if side == "R" else 0):.1f}" y="{y0 + 14 + i * 19:.1f}" font-size="{NOTE}" fill="{INK}" '
+                f'text-anchor="{anchor}" font-weight="{700 if i == 0 else 400}">{esc(l)}</text>')
     return out
-b += note(yrow(4.2), ['A cursed item you wear:', 'red and underlined'], xend(X + 40), yrow(5))
-b += note(yrow(9.2), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], xend(X + 36), yrow(8))
-b += note(yrow(15.3), ['statushilites', 'HP, hunger and load change', 'color as they worsen'], xend(66), yrow(17))
-# pet note inside the terminal, below the map
-b += f'<text x="{TX + 2 * CW:.0f}" y="{yrow(10):.0f}" font-size="13" fill="{C["gray"]}" font-family="\'DejaVu Sans Mono\',Menlo,monospace">your pet, underlined</text>'
-b += f'<line x1="{TX + 7.5 * CW:.0f}" y1="{yrow(9.6):.0f}" x2="{TX + 7.5 * CW:.0f}" y2="{yrow(4) + 8:.0f}" stroke="#e8c9a0" stroke-width="1.2" marker-end="url(#rd)"/>'
-open('figures/rc-screen.svg', 'w').write(svg(W, H, b, 'A game screen with the nethackrc applied'))
+
+# right: inventory and status
+b += note('R', py(5), ['A cursed item you wear:', 'red and underlined'], px(X + 40) + 4, py(5))
+b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
+b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
+# left: the map
+b += note('L', py(1.6), ['DECgraphics', 'walls drawn as', 'connected lines'], px(2) - 3, py(3.2))
+b += note('L', py(5.2), ['Your pet', 'underlined'], px(2 + 1 + 5) - 4, py(4))
+b += note('L', py(8.6), ['A pile of objects', 'inverse video'], px(2 + 1 + 13) - 3, py(6.2))
+
+body = b
+svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A game screen with the nethackrc applied" '
+       f'style="display:block;position:relative;left:50%;transform:translateX(-50%);margin:1.2em 0;width:min(56em,94vw);max-width:none;height:auto;font-family:{FONT};">{body}</svg>')
+open('figures/rc-screen.svg', 'w').write(svg)
