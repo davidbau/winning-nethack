@@ -40,9 +40,12 @@ def row(key, label, val):
         if t is None: continue
         b = 'fast' if t < q4[0] else 'typical' if t <= q4[2] else 'slow'
         bins[b][0 if g['asc'] else 1] += 1
-    out['rows'].append(dict(key=key, label=label, n=len(v), p10=q[0], p25=q4[0], med=q4[1], p75=q4[2], p90=q[8],
+    vo = [val(g) for g in G if not g['asc']]; vo = [a for a in vo if a is not None]
+    qo = statistics.quantiles(vo, n=4) if len(vo) >= 8 else None
+    other = dict(n=len(vo), p25=qo[0], med=qo[1], p75=qo[2]) if qo else None
+    out['rows'].append(dict(key=key, label=label, n=len(v), other=other, p10=q[0], p25=q4[0], med=q4[1], p75=q4[2], p90=q[8],
                             bins={b: dict(asc=c[0], other=c[1]) for b, c in bins.items()}))
 for k, lab, _ in MS: row(k, lab, lambda g, k=k: g['ev'].get(k))
-row('end', 'Ascend', lambda g: g['turns'] if g['asc'] else None)
+row('end', 'Game ends', lambda g: g['turns'])
 json.dump(out, open('data/timeline.json', 'w'), indent=1)
 print(json.dumps({k: v for k, v in out.items() if k != 'rows'}))

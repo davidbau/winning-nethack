@@ -31,13 +31,15 @@ Two parts of this deserve a closer look.
 
 **The ascenders did the optional things.** All 335 ascenders entered the Mines. Of them, 297 (89%) took the Sokoban prize and 296 (88%) got the Mines' End luckstone. Among all games, those two milestones are 6% and 7%. Every one of the 696 Medusa-killers reached Minetown, and 99% of them entered a temple. A player who does the whole early route is a different player from one who skips it, and I can't say how much of the difference is the route and how much is the care it shows. But nobody on these records got to the end by skipping all of it.
 
-### A typical ascension
+### A successful game and an unsuccessful one
 
-The game's own milestone list has no turn counts, so for timing I used the dumplogs of 954 games that got deep: 383 ascensions and 571 that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend. Each dumplog lists the turn of every major event.
+The game's own milestone list has no turn counts, so for timing I used the dumplogs of 954 games that got deep: 383 ascensions, and 571 that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend. Each dumplog lists the turn of every major event.
 
 {{figure:ascension-timeline}}
 
 A typical ascension takes about 56,000 turns, and the middle half run from 45,000 to 69,000. The median ascender enters the Mines at turn 1,200, reaches Minetown at 3,500, enters Sokoban at 9,500, finishes it at 14,800, kills Medusa at 31,800 and enters Gehennom at 37,300. Half the game is over before Medusa.
+
+The unsuccessful games are faster at every milestone from Sokoban on, by 1,300 to 3,800 turns, and they end sooner: a median of 40,000 turns against 56,000. The two groups look the same through the Mines. They move through Sokoban, the Quest and Medusa a little quicker and then die, and the ones that ascend take their time.
 
 The right side of the plot splits the same games by pace: faster than a quarter of the ascenders at that milestone, in the middle half, or slower than three quarters. From Sokoban on, the faster games ascend less often than the slower ones. Of the games that reached Medusa in under 26,000 turns, 30% ascended; of those that took more than 40,000, 53% did. The same shape holds at the Quest and Gehennom. A likely reading is that the slow games spent the extra turns building the character, and the fast games more often arrived at Medusa under-built; this data can't confirm that. The plot only includes games that got deep, so it cannot show how many fast games died earlier, which would make rushing look worse still.
 

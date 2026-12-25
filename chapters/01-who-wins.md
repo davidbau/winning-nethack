@@ -22,7 +22,11 @@ Raw rates would mislead here, because the role is chosen by the player. Valkyrie
 
 {{figure:roles-ascend}}
 
-Samurai and Barbarian are the best at reaching Medusa, with Valkyrie close behind: her raw 3.9% becomes 5.2%, because so many of her games are first games. Wizard, Archeologist and Healer are the weakest. Caveman looks best at ascending in the raw numbers, but nearly all of its ascensions came from players who had ascended other roles; adjusted, it falls into the pack with Tourist, Samurai, Rogue and Barbarian at about 2.3% to 2.7%. Archeologist is last at 0.9%. The intervals overlap through the middle, so I would only separate the top few and the bottom few.
+According to our models, Samurai and Barbarian make slightly easier games than Valkyrie: 7.1% and 6.5% of their games kill Medusa, against 5.2%, and 2.7% and 2.3% ascend, against 1.9%. The intervals overlap, so this is a lean, not a ranking. All three are tanky fighters, and the edges are small. The Samurai is Fast from turn 1 and has a bow with a stack of ya. The Barbarian starts poison resistant, which takes the poison instadeath out of the early dungeon. The Valkyrie gets cold resistance and stealth by experience level 3 but no speed until level 7, and she is the role most beginners pick.
+
+Contrary to popular belief, the Tourist is not the hardest ascension. By our calculations that honor belongs to the Archeologist, who ascends in under 1% of games, last of the 13 roles. The Tourist's hard part is the midgame, and 64% of Tourists die before turn 5,000. A Tourist who survives has gold for early protection from a Minetown priest, and later the Platinum Yendorian Express Card, which gives magic resistance and can recharge wands. Those serve it well in the endgame, and Tourists convert Medusa kills into ascensions better than any role but Caveman. The Archeologist starts weak and stays weak: 37% die on Dlvl 1 to 4, and its knowledge of scrolls and gems does not turn into strength later.
+
+The most popular character, the Wizard, is also one of the hardest to play well. Only 14% of Wizards reach Sokoban and 3% get the Mines' End luckstone. The 54 who ascended all reached Minetown and a temple, 98% entered Sokoban, 91% took its prize and 93% brought home the luckstone. Almost all of them (61 of 66 in the dumplogs) ended with Magicbane, and they used more wishes than any other role to build the character, 8.1 on average against 4.4 to 5.9. A Wizard who does the whole early route is a different player from the other 99% of Wizards.
 
 ### Race
 
