@@ -26,7 +26,7 @@ Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests
 
 Early death does not decide who wins. Cavemen ascend most often (3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%). Wizards (0.7%) and Archeologists (1.0%) ascend least, and Valkyries, the safest of the common roles, only 1.1%. Overall 1.3% of games that last past turn 100 end in an ascension.
 
-Players choose their roles, so these rates mix skill with role: pick the role you enjoy and use the early-death figures only to know how careful to be in the first 2,000 turns.
+Of course, these statistics are confounded by selection effects.
 
 ### How fast the character grows
 
