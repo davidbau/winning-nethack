@@ -9,6 +9,7 @@ squares after (same test as pet_trip_h).  Original pet = letter lineage of the s
 Kni u, others the first flagged d/f seen) while the original is believed alive and with the hero (see state code)."""
 import json, os, re, sys, collections
 EVERY = os.environ.get('EVERY') == '1'   # count every descent from each Dlvl, not only the first
+GROUPS = os.environ.get('PET_GROUPS', 'ascended').split(',')   # ascended, near
 RAWN = os.path.expanduser('~/nao/events/rawN')
 DEATH = re.compile(r'You have a sad feeling for a moment|^\W*Your [a-z][a-z -]*? is (?:killed|destroyed)!|You hear the shrieks of anguish|You murderer!')
 ROLE_LETTER = {'Cav': 'd', 'Ran': 'd', 'Sam': 'd', 'Wiz': 'f', 'Kni': 'u'}
@@ -16,7 +17,7 @@ def load():
     m = json.load(open(RAWN + '/MANIFEST.json'))
     games = collections.defaultdict(list)
     for e in m:
-        if e['group'] == 'ascended' and e['layout_class'] in ('tty', 'curses'):
+        if e['group'] in GROUPS and e['layout_class'] in ('tty', 'curses'):
             games[tuple(e['game'])].append(e)
     return games
 def flagged(c): return 'u' in c[2] or 'r' in c[2]

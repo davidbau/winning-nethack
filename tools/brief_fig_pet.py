@@ -21,7 +21,7 @@ out = {'definition': 'every descent from each Dlvl by an ascender game (pet high
        'fromstart_only': {d: c for d, c in raw['by_dlvl']['start'].items() if int(d) <= 14}}
 json.dump(out, open('data/pet-accompany.json', 'w'), indent=1)
 md = ['# Pet accompaniment by Dlvl (ascenders)', '',
-      f"Ascender games in rawN (tty and curses layouts): {raw['games_total']}; with the pet drawn highlighted: {raw['games_highlight']} ({raw['games_highlight_fromstart']} recorded from the start). "
+      f"Ascender and near-ascender games in rawN (PET_GROUPS=ascended,near) (tty and curses layouts): {raw['games_total']}; with the pet drawn highlighted: {raw['games_highlight']} ({raw['games_highlight_fromstart']} recorded from the start). "
       'Unit: every descent from each Dlvl N to a deeper level, first or later (EVERY=1 in tools/pet_accompany.py). Accompanied: a highlighted adjacent monster at departure and a highlighted monster within 4 squares on arrival (the pet_trip_h test, tools/events_fix.py). '
       'Original pet: letter lineage of the starting pet (Cav/Ran/Sam d, Wiz f, Kni u in 5.0 role.c; others the first highlighted d/f seen by Dlvl 4) while no death message (sad feeling, Your X is killed, shrieks of anguish) has been seen and the pet was with the hero or left on the level the hero is leaving. Any other accompanying pet is new. '
       f'Bars with fewer than {MIN_N} descents are left out.', '',
@@ -34,7 +34,7 @@ open('data/pet-accompany.md', 'w').write('\n'.join(md) + '\n')
 W = 700; x0 = 52; x1 = 680; top = 92; H = 190
 NEWC = '#c4a882'
 nb = len(rows); bw = (x1 - x0) / nb
-b = title(W, 'Your pet leaves you quickly', 'Share of descents with a pet along, by the level you go down from')
+b = title(W, 'Your pet leaves you quickly', 'Share of descents with a pet along, by the level you go down from, ascenders and near-ascenders')
 b += f'<rect x="{x0}" y="46" width="11" height="11" fill="{ACCENT}" rx="2"/>' + text(x0 + 16, 56, 'your original pet', 12.5)
 b += f'<rect x="{x0 + 140}" y="46" width="11" height="11" fill="{NEWC}" rx="2"/>' + text(x0 + 156, 56, 'a new pet', 12.5)
 for v in (0, 25, 50, 75, 100):
@@ -50,6 +50,6 @@ for i, r in enumerate(rows):
     if r['dlvl'] % 5 == 0 or r['dlvl'] == 1:
         b += text(x + w / 2, top + H + 15, r['dlvl'], 11, MUTED, 'middle')
 b += text((x0 + x1) / 2, top + H + 33, 'Dlvl the hero goes down from', 12, MUTED, 'middle')
-b += text(x0, top + H + 52, 'Ascender games where the pet is drawn highlighted; every descent counted, first or later; levels with fewer than 15 descents left out.', 11.5, MUTED, style='font-style="italic"')
-open('brief/figures/pet-accompany.svg', 'w').write(svg(W, top + H + 62, b, 'Share of ascenders accompanied by their original pet or a new pet when going down, by Dlvl'))
+b += text(x0, top + H + 52, 'Ascender and near-ascender games where the pet is drawn highlighted; every descent counted, first or later; levels with fewer than 15 descents left out.', 11.5, MUTED, style='font-style="italic"')
+open('brief/figures/pet-accompany.svg', 'w').write(svg(W, top + H + 62, b, 'Share of descents accompanied by their original pet or a new pet when going down, by Dlvl'))
 for r in rows: print(r['dlvl'], r['n'], r['pct_original'], r['pct_new'])
