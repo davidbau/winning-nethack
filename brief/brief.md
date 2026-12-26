@@ -916,11 +916,7 @@ Roles are very unevenly played. Wizards are more than a quarter of all games tha
 
 ### Which role is hardest
 
-Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests (52%) and Rogues (52%) do worst, Wizards (48%) are a little above average, and Barbarians, Valkyries and Monks do best, at about 36%. Knights, Samurai, Tourists and Archeologists fall in between.
-
-Early death does not decide who wins. Cavemen ascend most often (3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%). Wizards (0.7%) and Archeologists (1.0%) ascend least, and Valkyries, the safest of the common roles, only 1.1%. Overall 1.3% of games that last past turn 100 end in an ascension.
-
-Of course, these statistics are confounded by selection effects.
+Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests (52%) and Rogues (52%) do worst, Wizards (48%) are a little above average, and Barbarians, Valkyries and Monks do best, at about 36%. Knights, Samurai, Tourists and Archeologists fall in between. Early death does not decide who wins. Cavemen ascend most often (3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%). Wizards (0.7%) and Archeologists (1.0%) ascend least, and Valkyries, the safest of the common roles, only 1.1%. Overall 1.3% of games that last past turn 100 end in an ascension. Of course, these statistics are confounded by selection effects.
 
 ### How fast the character grows
 
