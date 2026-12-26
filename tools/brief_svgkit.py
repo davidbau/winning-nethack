@@ -167,16 +167,16 @@ def stackbars(groups, cats, colors, t, sub, note=None, pw=532, x0=150):
 # ---- rate_dots: median rates on a log-like axis with share columns ----
 RW = 860
 
-def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05, near=True):
+def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05, near=True, axis='uses per 1,000 turns, median account'):
     """rows: [(label, rate_a, rate_n, rate_o, share_a, share_n, share_o)]. Plain version: dots on a log-like axis,
     no title, no number columns; the picture carries the stats."""
     sx = lambda v: x0 + (x1 - x0) * math.log(1 + v / c) / math.log(1 + vmax / c)
     n = len(rows); W = 600
     top = 30; gbot = top + 26 * n
     b = ''
-    for v in (0, 0.1, 0.3, 1, 3, 10):
+    for v in ((0, 0.1, 0.3, 1, 3, 10) + ((30,) if vmax > 14 else ())):
         b += f'<line x1="{sx(v):.1f}" y1="{top}" x2="{sx(v):.1f}" y2="{gbot}" stroke="{RULE}" stroke-width=".6"/>' + text(sx(v), top - 8, f'{v:g}', 12, MUTED, 'middle')
-    b += text((x0 + x1) / 2, gbot + 22, 'uses per 1,000 turns, median account', 13, INK, 'middle')
+    b += text((x0 + x1) / 2, gbot + 22, axis, 13, INK, 'middle')
     for i, (lab, ra, rn, ro, sa, sn, so) in enumerate(rows):
         y = top + 13 + 26 * i
         b += text(200, y + 5, lab, 15, anchor='end')
