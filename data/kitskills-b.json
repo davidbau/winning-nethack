@@ -1,0 +1,2890 @@
+{
+ "caps": {
+  "Arc": {
+   "dagger": 2,
+   "knife": 2,
+   "pick-axe": 4,
+   "short sword": 2,
+   "saber": 4,
+   "club": 3,
+   "quarterstaff": 3,
+   "sling": 3,
+   "dart": 2,
+   "boomerang": 4,
+   "whip": 4,
+   "unicorn horn": 3,
+   "attack spells": 2,
+   "healing spells": 2,
+   "divination spells": 4,
+   "matter spells": 2,
+   "riding": 2,
+   "two weapon combat": 2,
+   "bare handed combat": 4
+  },
+  "Bar": {
+   "dagger": 2,
+   "axe": 4,
+   "pick-axe": 3,
+   "short sword": 4,
+   "broadsword": 3,
+   "long sword": 3,
+   "two-handed sword": 4,
+   "saber": 3,
+   "club": 3,
+   "mace": 3,
+   "morning star": 3,
+   "flail": 2,
+   "hammer": 4,
+   "quarterstaff": 2,
+   "spear": 3,
+   "trident": 3,
+   "bow": 2,
+   "attack spells": 2,
+   "escape spells": 2,
+   "riding": 2,
+   "two weapon combat": 2,
+   "bare handed combat": 5
+  },
+  "Cav": {
+   "dagger": 2,
+   "knife": 3,
+   "axe": 3,
+   "pick-axe": 2,
+   "club": 4,
+   "mace": 4,
+   "morning star": 2,
+   "flail": 3,
+   "hammer": 3,
+   "quarterstaff": 4,
+   "polearms": 3,
+   "spear": 4,
+   "trident": 3,
+   "bow": 3,
+   "sling": 4,
+   "attack spells": 2,
+   "matter spells": 3,
+   "boomerang": 4,
+   "unicorn horn": 2,
+   "bare handed combat": 5
+  },
+  "Hea": {
+   "dagger": 3,
+   "knife": 4,
+   "short sword": 3,
+   "saber": 2,
+   "club": 3,
+   "mace": 2,
+   "quarterstaff": 4,
+   "polearms": 2,
+   "spear": 2,
+   "trident": 2,
+   "sling": 3,
+   "dart": 4,
+   "shuriken": 3,
+   "unicorn horn": 4,
+   "healing spells": 4,
+   "bare handed combat": 2
+  },
+  "Kni": {
+   "dagger": 2,
+   "knife": 2,
+   "axe": 3,
+   "pick-axe": 2,
+   "short sword": 3,
+   "broadsword": 3,
+   "long sword": 4,
+   "two-handed sword": 3,
+   "saber": 3,
+   "club": 2,
+   "mace": 3,
+   "morning star": 3,
+   "flail": 2,
+   "hammer": 2,
+   "polearms": 3,
+   "spear": 3,
+   "trident": 2,
+   "lance": 4,
+   "bow": 2,
+   "crossbow": 3,
+   "attack spells": 3,
+   "healing spells": 3,
+   "clerical spells": 3,
+   "riding": 4,
+   "two weapon combat": 3,
+   "bare handed combat": 4
+  },
+  "Mon": {
+   "quarterstaff": 2,
+   "spear": 2,
+   "crossbow": 2,
+   "shuriken": 2,
+   "attack spells": 2,
+   "healing spells": 4,
+   "divination spells": 2,
+   "enchantment spells": 2,
+   "clerical spells": 3,
+   "escape spells": 3,
+   "matter spells": 2,
+   "martial arts": 6
+  },
+  "Pri": {
+   "club": 4,
+   "mace": 4,
+   "morning star": 4,
+   "flail": 4,
+   "hammer": 4,
+   "quarterstaff": 4,
+   "polearms": 3,
+   "spear": 3,
+   "trident": 3,
+   "lance": 2,
+   "bow": 2,
+   "sling": 2,
+   "crossbow": 2,
+   "dart": 2,
+   "shuriken": 2,
+   "boomerang": 2,
+   "unicorn horn": 3,
+   "healing spells": 4,
+   "divination spells": 4,
+   "clerical spells": 4,
+   "bare handed combat": 2
+  },
+  "Rog": {
+   "dagger": 4,
+   "knife": 4,
+   "short sword": 4,
+   "broadsword": 3,
+   "long sword": 3,
+   "two-handed sword": 2,
+   "saber": 3,
+   "club": 3,
+   "mace": 3,
+   "morning star": 2,
+   "flail": 2,
+   "hammer": 2,
+   "polearms": 2,
+   "spear": 2,
+   "crossbow": 4,
+   "dart": 4,
+   "shuriken": 3,
+   "divination spells": 3,
+   "escape spells": 3,
+   "matter spells": 3,
+   "riding": 2,
+   "two weapon combat": 4,
+   "bare handed combat": 4
+  },
+  "Ran": {
+   "dagger": 4,
+   "knife": 3,
+   "axe": 3,
+   "pick-axe": 2,
+   "short sword": 2,
+   "morning star": 2,
+   "flail": 3,
+   "hammer": 2,
+   "quarterstaff": 2,
+   "polearms": 3,
+   "spear": 4,
+   "trident": 2,
+   "bow": 4,
+   "sling": 4,
+   "crossbow": 4,
+   "dart": 4,
+   "shuriken": 3,
+   "boomerang": 4,
+   "whip": 2,
+   "healing spells": 2,
+   "divination spells": 4,
+   "escape spells": 2,
+   "riding": 2,
+   "bare handed combat": 2
+  },
+  "Sam": {
+   "dagger": 2,
+   "knife": 3,
+   "short sword": 4,
+   "broadsword": 3,
+   "long sword": 4,
+   "two-handed sword": 4,
+   "saber": 2,
+   "flail": 3,
+   "quarterstaff": 2,
+   "polearms": 3,
+   "spear": 3,
+   "lance": 3,
+   "bow": 4,
+   "shuriken": 4,
+   "attack spells": 2,
+   "divination spells": 2,
+   "clerical spells": 3,
+   "riding": 3,
+   "two weapon combat": 4,
+   "martial arts": 5
+  },
+  "Tou": {
+   "dagger": 4,
+   "knife": 3,
+   "axe": 2,
+   "pick-axe": 2,
+   "short sword": 4,
+   "broadsword": 2,
+   "long sword": 2,
+   "two-handed sword": 2,
+   "saber": 3,
+   "mace": 2,
+   "morning star": 2,
+   "flail": 2,
+   "hammer": 2,
+   "quarterstaff": 2,
+   "polearms": 2,
+   "spear": 2,
+   "trident": 2,
+   "lance": 2,
+   "bow": 2,
+   "sling": 2,
+   "crossbow": 2,
+   "dart": 4,
+   "shuriken": 2,
+   "boomerang": 2,
+   "whip": 2,
+   "unicorn horn": 3,
+   "divination spells": 2,
+   "enchantment spells": 2,
+   "escape spells": 3,
+   "riding": 2,
+   "two weapon combat": 3,
+   "bare handed combat": 3
+  },
+  "Val": {
+   "dagger": 4,
+   "axe": 4,
+   "pick-axe": 3,
+   "short sword": 3,
+   "broadsword": 3,
+   "long sword": 4,
+   "two-handed sword": 4,
+   "saber": 2,
+   "hammer": 4,
+   "quarterstaff": 2,
+   "polearms": 3,
+   "spear": 4,
+   "trident": 2,
+   "lance": 3,
+   "sling": 2,
+   "attack spells": 2,
+   "escape spells": 2,
+   "riding": 3,
+   "two weapon combat": 3,
+   "bare handed combat": 4
+  },
+  "Wiz": {
+   "dagger": 4,
+   "knife": 3,
+   "axe": 3,
+   "short sword": 2,
+   "club": 3,
+   "mace": 2,
+   "quarterstaff": 4,
+   "polearms": 3,
+   "spear": 2,
+   "trident": 2,
+   "sling": 3,
+   "dart": 4,
+   "shuriken": 2,
+   "attack spells": 4,
+   "healing spells": 3,
+   "divination spells": 4,
+   "enchantment spells": 3,
+   "clerical spells": 3,
+   "escape spells": 4,
+   "matter spells": 4,
+   "riding": 2,
+   "bare handed combat": 2
+  }
+ },
+ "roles": {
+  "Arc": {
+   "ascended": {
+    "n": 34,
+    "exp_share": {
+     "saber": 68,
+     "pick-axe": 18,
+     "divination spells": 21
+    },
+    "cap_share": {
+     "two weapon combat": 88,
+     "saber": 68,
+     "healing spells": 56,
+     "attack spells": 53,
+     "dagger": 38,
+     "club": 12,
+     "pick-axe": 18,
+     "dart": 21,
+     "divination spells": 21,
+     "matter spells": 18
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 21,
+    "top_weapon": [
+     [
+      "saber",
+      22
+     ],
+     [
+      "pick-axe",
+      6
+     ],
+     [
+      "club",
+      2
+     ],
+     [
+      "whip",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      23
+     ],
+     [
+      "wielding a saber.",
+      3
+     ],
+     [
+      "empty handed.",
+      2
+     ],
+     [
+      "wielding a quarterstaff.",
+      1
+     ],
+     [
+      "wielding a dagger.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Grayswandir",
+      17
+     ],
+     [
+      "Werebane",
+      3
+     ],
+     [
+      "Vorpal Blade",
+      2
+     ],
+     [
+      "Excalibur",
+      2
+     ],
+     [
+      "Mjollnir",
+      2
+     ],
+     [
+      "Frost Brand",
+      2
+     ]
+    ],
+    "twowep": {
+     "Basic": 30,
+     "Unskilled": 4
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 16,
+      "Basic": 18
+     },
+     "healing spells": {
+      "Basic": 19,
+      "Unskilled": 15
+     },
+     "divination spells": {
+      "Skilled": 12,
+      "Basic": 10,
+      "Unskilled": 5,
+      "Expert": 7
+     },
+     "matter spells": {
+      "Unskilled": 28,
+      "Basic": 6
+     }
+    }
+   },
+   "near": {
+    "n": 40,
+    "exp_share": {
+     "divination spells": 18,
+     "saber": 55,
+     "pick-axe": 25,
+     "whip": 15
+    },
+    "cap_share": {
+     "two weapon combat": 45,
+     "divination spells": 18,
+     "saber": 55,
+     "pick-axe": 25,
+     "dagger": 20,
+     "whip": 15,
+     "healing spells": 12,
+     "dart": 10,
+     "attack spells": 25
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 8,
+    "top_weapon": [
+     [
+      "saber",
+      22
+     ],
+     [
+      "pick-axe",
+      10
+     ],
+     [
+      "whip",
+      5
+     ],
+     [
+      "boomerang",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a saber.",
+      11
+     ],
+     [
+      "wielding two weapons at once.",
+      9
+     ],
+     [
+      "wielding a corpse.",
+      5
+     ],
+     [
+      "wielding a long sword.",
+      3
+     ],
+     [
+      "wielding a mattock.",
+      3
+     ]
+    ],
+    "artifacts": [
+     [
+      "Grayswandir",
+      11
+     ],
+     [
+      "Werebane",
+      4
+     ],
+     [
+      "Excalibur",
+      2
+     ],
+     [
+      "Fire Brand",
+      1
+     ],
+     [
+      "Ogresmasher",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Basic": 18,
+     "Unskilled": 22
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 30,
+      "Basic": 10
+     },
+     "healing spells": {
+      "Unskilled": 35,
+      "Basic": 5
+     },
+     "divination spells": {
+      "Expert": 7,
+      "Unskilled": 19,
+      "Skilled": 10,
+      "Basic": 4
+     },
+     "matter spells": {
+      "Unskilled": 37,
+      "Basic": 3
+     }
+    }
+   }
+  },
+  "Bar": {
+   "ascended": {
+    "n": 27,
+    "exp_share": {
+     "axe": 67,
+     "two-handed sword": 11
+    },
+    "cap_share": {
+     "axe": 67,
+     "broadsword": 33,
+     "two weapon combat": 70,
+     "saber": 44,
+     "dagger": 41,
+     "club": 11,
+     "mace": 15,
+     "bow": 11,
+     "two-handed sword": 11,
+     "long sword": 26
+    },
+    "n_expert_med": 1,
+    "unspent_share": 15,
+    "top_weapon": [
+     [
+      "axe",
+      20
+     ],
+     [
+      "two-handed sword",
+      2
+     ],
+     [
+      "mace",
+      1
+     ],
+     [
+      "long sword",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      10
+     ],
+     [
+      "wielding an axe.",
+      6
+     ],
+     [
+      "wielding a saber.",
+      6
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "wielding a mace.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Stormbringer",
+      6
+     ],
+     [
+      "Grayswandir",
+      5
+     ],
+     [
+      "Vorpal Blade",
+      4
+     ],
+     [
+      "Fire Brand",
+      2
+     ],
+     [
+      "Demonbane",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Unskilled": 8,
+     "Basic": 19
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 25,
+      "Basic": 2
+     },
+     "escape spells": {
+      "Unskilled": 27
+     }
+    }
+   },
+   "near": {
+    "n": 56,
+    "exp_share": {
+     "axe": 70,
+     "two-handed sword": 12
+    },
+    "cap_share": {
+     "two weapon combat": 41,
+     "axe": 70,
+     "two-handed sword": 12,
+     "long sword": 27,
+     "saber": 14,
+     "dagger": 14,
+     "broadsword": 16
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 11,
+    "top_weapon": [
+     [
+      "axe",
+      43
+     ],
+     [
+      "two-handed sword",
+      3
+     ],
+     [
+      "long sword",
+      2
+     ],
+     [
+      "mace",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding an axe.",
+      30
+     ],
+     [
+      "wielding two weapons at once.",
+      12
+     ],
+     [
+      "wielding a long sword.",
+      6
+     ],
+     [
+      "wielding a corpse.",
+      3
+     ],
+     [
+      "wielding a saber.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Frost Brand",
+      5
+     ],
+     [
+      "Stormbringer",
+      5
+     ],
+     [
+      "Mjollnir",
+      3
+     ],
+     [
+      "Fire Brand",
+      3
+     ],
+     [
+      "Vorpal Blade",
+      2
+     ],
+     [
+      "Magicbane",
+      1
+     ]
+    ],
+    "twowep": {
+     "Basic": 23,
+     "Unskilled": 33
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 54,
+      "Basic": 2
+     },
+     "escape spells": {
+      "Unskilled": 56
+     }
+    }
+   }
+  },
+  "Cav": {
+   "ascended": {
+    "n": 17,
+    "exp_share": {
+     "mace": 94,
+     "club": 47
+    },
+    "cap_share": {
+     "mace": 94,
+     "morning star": 12,
+     "club": 47,
+     "attack spells": 18,
+     "dagger": 24,
+     "hammer": 18
+    },
+    "n_expert_med": 1,
+    "unspent_share": 0,
+    "top_weapon": [
+     [
+      "mace",
+      9
+     ],
+     [
+      "club",
+      8
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a mace.",
+      13
+     ],
+     [
+      "wielding a long sword.",
+      1
+     ],
+     [
+      "wielding a tin.",
+      1
+     ],
+     [
+      "wielding a corpse.",
+      1
+     ],
+     [
+      "wielding a hammer.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Sceptre of Might",
+      14
+     ],
+     [
+      "Mjollnir",
+      1
+     ],
+     [
+      "Excalibur",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Unskilled": 14,
+      "Basic": 3
+     },
+     "matter spells": {
+      "Unskilled": 17
+     }
+    }
+   },
+   "near": {
+    "n": 8,
+    "exp_share": {
+     "spear": 25,
+     "mace": 75,
+     "club": 38
+    },
+    "cap_share": {
+     "spear": 25,
+     "dagger": 12,
+     "mace": 75,
+     "unicorn horn": 12,
+     "pick-axe": 25,
+     "hammer": 12,
+     "axe": 12,
+     "club": 38
+    },
+    "n_expert_med": 1.5,
+    "unspent_share": 0,
+    "top_weapon": [
+     [
+      "mace",
+      3
+     ],
+     [
+      "club",
+      3
+     ],
+     [
+      "spear",
+      1
+     ],
+     [
+      "hammer",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a mace.",
+      3
+     ],
+     [
+      "wielding a hammer.",
+      2
+     ],
+     [
+      "wielding a spear.",
+      1
+     ],
+     [
+      "bare handed.",
+      1
+     ],
+     [
+      "wielding a long sword.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Demonbane",
+      2
+     ],
+     [
+      "Sceptre of Might",
+      1
+     ],
+     [
+      "Mjollnir",
+      1
+     ],
+     [
+      "Fire Brand",
+      1
+     ],
+     [
+      "Ogresmasher",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Unskilled": 8
+     },
+     "matter spells": {
+      "Unskilled": 8
+     }
+    }
+   }
+  },
+  "Hea": {
+   "ascended": {
+    "n": 22,
+    "exp_share": {
+     "quarterstaff": 86,
+     "unicorn horn": 14,
+     "healing spells": 55,
+     "knife": 14
+    },
+    "cap_share": {
+     "saber": 32,
+     "club": 18,
+     "quarterstaff": 86,
+     "dagger": 68,
+     "unicorn horn": 14,
+     "healing spells": 55,
+     "knife": 14
+    },
+    "n_expert_med": 2.0,
+    "unspent_share": 5,
+    "top_weapon": [
+     [
+      "quarterstaff",
+      15
+     ],
+     [
+      "knife",
+      4
+     ],
+     [
+      "dart",
+      2
+     ],
+     [
+      "dagger",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a quarterstaff.",
+      19
+     ],
+     [
+      "wielding a dagger.",
+      1
+     ],
+     [
+      "wielding a long sword.",
+      1
+     ],
+     [
+      "wielding a saber.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      3
+     ],
+     [
+      "Dragonbane",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ],
+     [
+      "Demonbane",
+      1
+     ],
+     [
+      "Grayswandir",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Basic": 3,
+      "Expert": 12,
+      "Skilled": 7
+     }
+    }
+   },
+   "near": {
+    "n": 18,
+    "exp_share": {
+     "knife": 17,
+     "quarterstaff": 72,
+     "healing spells": 44
+    },
+    "cap_share": {
+     "knife": 17,
+     "quarterstaff": 72,
+     "healing spells": 44,
+     "dagger": 67,
+     "saber": 28,
+     "club": 11
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 6,
+    "top_weapon": [
+     [
+      "quarterstaff",
+      12
+     ],
+     [
+      "knife",
+      3
+     ],
+     [
+      "dagger",
+      3
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a quarterstaff.",
+      9
+     ],
+     [
+      "wielding a long sword.",
+      5
+     ],
+     [
+      "wielding a dagger.",
+      3
+     ],
+     [
+      "bare handed.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      5
+     ],
+     [
+      "Vorpal Blade",
+      4
+     ],
+     [
+      "Fire Brand",
+      2
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Expert": 8,
+      "Skilled": 9,
+      "Basic": 1
+     }
+    }
+   }
+  },
+  "Kni": {
+   "ascended": {
+    "n": 22,
+    "exp_share": {
+     "long sword": 82
+    },
+    "cap_share": {
+     "two weapon combat": 95,
+     "long sword": 82,
+     "attack spells": 50,
+     "healing spells": 23,
+     "clerical spells": 18,
+     "dagger": 23,
+     "saber": 59,
+     "club": 18
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 14,
+    "top_weapon": [
+     [
+      "long sword",
+      18
+     ],
+     [
+      "lance",
+      3
+     ],
+     [
+      "saber",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      19
+     ],
+     [
+      "wielding a corpse.",
+      1
+     ],
+     [
+      "wielding potions.",
+      1
+     ],
+     [
+      "wielding a saber.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Excalibur",
+      15
+     ],
+     [
+      "Fire Brand",
+      3
+     ],
+     [
+      "Grayswandir",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Skilled": 21,
+     "Unskilled": 1
+    },
+    "spells": {
+     "attack spells": {
+      "Skilled": 11,
+      "Unskilled": 5,
+      "Basic": 6
+     },
+     "healing spells": {
+      "Skilled": 5,
+      "Unskilled": 7,
+      "Basic": 10
+     },
+     "clerical spells": {
+      "Unskilled": 9,
+      "Skilled": 4,
+      "Basic": 9
+     }
+    }
+   },
+   "near": {
+    "n": 32,
+    "exp_share": {
+     "long sword": 91,
+     "lance": 16
+    },
+    "cap_share": {
+     "two weapon combat": 44,
+     "long sword": 91,
+     "saber": 31,
+     "lance": 16,
+     "attack spells": 16
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 6,
+    "top_weapon": [
+     [
+      "long sword",
+      26
+     ],
+     [
+      "lance",
+      5
+     ],
+     [
+      "saber",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a long sword.",
+      18
+     ],
+     [
+      "wielding two weapons at once.",
+      11
+     ],
+     [
+      "wielding a saber.",
+      2
+     ],
+     [
+      "wielding a mace.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Excalibur",
+      25
+     ],
+     [
+      "Frost Brand",
+      1
+     ],
+     [
+      "Demonbane",
+      1
+     ],
+     [
+      "Fire Brand",
+      1
+     ],
+     [
+      "Grayswandir",
+      1
+     ]
+    ],
+    "twowep": {
+     "Skilled": 14,
+     "Basic": 1,
+     "Unskilled": 17
+    },
+    "spells": {
+     "attack spells": {
+      "Basic": 6,
+      "Unskilled": 21,
+      "Skilled": 5
+     },
+     "healing spells": {
+      "Unskilled": 26,
+      "Basic": 5,
+      "Skilled": 1
+     },
+     "clerical spells": {
+      "Skilled": 1,
+      "Unskilled": 26,
+      "Basic": 5
+     }
+    }
+   }
+  },
+  "Mon": {
+   "ascended": {
+    "n": 19,
+    "exp_share": {
+     "martial arts": 89,
+     "healing spells": 11
+    },
+    "cap_share": {
+     "martial arts": 84,
+     "shuriken": 37,
+     "attack spells": 84,
+     "divination spells": 74,
+     "enchantment spells": 37,
+     "clerical spells": 21,
+     "matter spells": 16,
+     "crossbow": 26,
+     "healing spells": 11
+    },
+    "n_expert_med": 1,
+    "unspent_share": 0,
+    "top_weapon": [],
+    "wield": [
+     [
+      "empty handed.",
+      8
+     ],
+     [
+      "wielding a dagger.",
+      2
+     ],
+     [
+      "wielding a broadsword.",
+      2
+     ],
+     [
+      "wielding a long sword.",
+      2
+     ],
+     [
+      "wielding a saber.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      2
+     ],
+     [
+      "Stormbringer",
+      2
+     ],
+     [
+      "Grayswandir",
+      2
+     ],
+     [
+      "Mjollnir",
+      2
+     ],
+     [
+      "Vorpal Blade",
+      1
+     ],
+     [
+      "Fire Brand",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Basic": 16,
+      "Unskilled": 3
+     },
+     "healing spells": {
+      "Skilled": 6,
+      "Basic": 10,
+      "Expert": 2,
+      "Unskilled": 1
+     },
+     "divination spells": {
+      "Basic": 14,
+      "Unskilled": 5
+     },
+     "enchantment spells": {
+      "Basic": 7,
+      "Unskilled": 12
+     },
+     "clerical spells": {
+      "Unskilled": 7,
+      "Skilled": 4,
+      "Basic": 8
+     },
+     "escape spells": {
+      "Unskilled": 15,
+      "Basic": 3,
+      "Skilled": 1
+     },
+     "matter spells": {
+      "Unskilled": 16,
+      "Basic": 3
+     }
+    }
+   },
+   "near": {
+    "n": 48,
+    "exp_share": {
+     "martial arts": 96
+    },
+    "cap_share": {
+     "martial arts": 90,
+     "attack spells": 60,
+     "divination spells": 44,
+     "enchantment spells": 17,
+     "clerical spells": 10
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 2,
+    "top_weapon": [],
+    "wield": [
+     [
+      "empty handed.",
+      28
+     ],
+     [
+      "wielding a saber.",
+      5
+     ],
+     [
+      "wielding a long sword.",
+      4
+     ],
+     [
+      "wielding a dagger.",
+      3
+     ],
+     [
+      "wielding a broadsword.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Grayswandir",
+      5
+     ],
+     [
+      "Magicbane",
+      3
+     ],
+     [
+      "Excalibur",
+      2
+     ],
+     [
+      "Mjollnir",
+      2
+     ],
+     [
+      "Dragonbane",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Basic": 29,
+      "Unskilled": 19
+     },
+     "healing spells": {
+      "Basic": 35,
+      "Unskilled": 1,
+      "Skilled": 11,
+      "Expert": 1
+     },
+     "divination spells": {
+      "Basic": 21,
+      "Unskilled": 27
+     },
+     "enchantment spells": {
+      "Unskilled": 40,
+      "Basic": 8
+     },
+     "clerical spells": {
+      "Basic": 8,
+      "Unskilled": 35,
+      "Skilled": 5
+     },
+     "escape spells": {
+      "Unskilled": 45,
+      "Skilled": 1,
+      "Basic": 2
+     },
+     "matter spells": {
+      "Unskilled": 44,
+      "Basic": 4
+     }
+    }
+   }
+  },
+  "Pri": {
+   "ascended": {
+    "n": 23,
+    "exp_share": {
+     "club": 30,
+     "mace": 78,
+     "healing spells": 26,
+     "divination spells": 22,
+     "clerical spells": 17
+    },
+    "cap_share": {
+     "club": 30,
+     "mace": 78,
+     "healing spells": 26,
+     "divination spells": 22,
+     "clerical spells": 17,
+     "bare handed combat": 13,
+     "dart": 22,
+     "shuriken": 13
+    },
+    "n_expert_med": 2,
+    "unspent_share": 4,
+    "top_weapon": [
+     [
+      "mace",
+      13
+     ],
+     [
+      "club",
+      7
+     ],
+     [
+      "hammer",
+      1
+     ],
+     [
+      "quarterstaff",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a mace.",
+      11
+     ],
+     [
+      "wielding a broadsword.",
+      4
+     ],
+     [
+      "wielding a long sword.",
+      3
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "bare handed.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Demonbane",
+      12
+     ],
+     [
+      "Sceptre of Might",
+      2
+     ],
+     [
+      "Excalibur",
+      2
+     ],
+     [
+      "Vorpal Blade",
+      1
+     ],
+     [
+      "Stormbringer",
+      1
+     ],
+     [
+      "Trollsbane",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Unskilled": 5,
+      "Expert": 6,
+      "Skilled": 5,
+      "Basic": 7
+     },
+     "divination spells": {
+      "Skilled": 15,
+      "Expert": 5,
+      "Unskilled": 2,
+      "Basic": 1
+     },
+     "clerical spells": {
+      "Skilled": 10,
+      "Expert": 4,
+      "Basic": 9
+     }
+    }
+   },
+   "near": {
+    "n": 30,
+    "exp_share": {
+     "mace": 87,
+     "divination spells": 37,
+     "healing spells": 13
+    },
+    "cap_share": {
+     "mace": 87,
+     "divination spells": 37,
+     "healing spells": 13
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 7,
+    "top_weapon": [
+     [
+      "mace",
+      27
+     ],
+     [
+      "hammer",
+      1
+     ],
+     [
+      "club",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a mace.",
+      19
+     ],
+     [
+      "wielding a broadsword.",
+      6
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "wielding a hammer.",
+      1
+     ],
+     [
+      "wielding a quarterstaff.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Demonbane",
+      17
+     ],
+     [
+      "Stormbringer",
+      3
+     ],
+     [
+      "Mjollnir",
+      1
+     ],
+     [
+      "Sceptre of Might",
+      1
+     ],
+     [
+      "Excalibur",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Unskilled": 10,
+      "Skilled": 4,
+      "Basic": 12,
+      "Expert": 4
+     },
+     "divination spells": {
+      "Skilled": 10,
+      "Unskilled": 5,
+      "Basic": 4,
+      "Expert": 11
+     },
+     "clerical spells": {
+      "Skilled": 14,
+      "Basic": 15,
+      "Expert": 1
+     }
+    }
+   }
+  },
+  "Ran": {
+   "ascended": {
+    "n": 14,
+    "exp_share": {
+     "dagger": 57,
+     "divination spells": 21,
+     "bow": 79,
+     "spear": 14
+    },
+    "cap_share": {
+     "dagger": 57,
+     "divination spells": 21,
+     "short sword": 14,
+     "bow": 79,
+     "healing spells": 36,
+     "escape spells": 14,
+     "spear": 14
+    },
+    "n_expert_med": 2.0,
+    "unspent_share": 0,
+    "top_weapon": [
+     [
+      "bow",
+      11
+     ],
+     [
+      "dagger",
+      1
+     ],
+     [
+      "crossbow",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a broadsword.",
+      5
+     ],
+     [
+      "wielding a saber.",
+      2
+     ],
+     [
+      "wielding a long sword.",
+      2
+     ],
+     [
+      "wielding an axe.",
+      1
+     ],
+     [
+      "wielding a corpse.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Longbow of Diana",
+      9
+     ],
+     [
+      "Grayswandir",
+      2
+     ],
+     [
+      "Dragonbane",
+      1
+     ],
+     [
+      "Vorpal Blade",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Unskilled": 9,
+      "Basic": 5
+     },
+     "divination spells": {
+      "Expert": 3,
+      "Basic": 2,
+      "Unskilled": 2,
+      "Skilled": 7
+     },
+     "escape spells": {
+      "Unskilled": 12,
+      "Basic": 2
+     }
+    }
+   },
+   "near": {
+    "n": 10,
+    "exp_share": {
+     "bow": 70,
+     "dagger": 50,
+     "crossbow": 10
+    },
+    "cap_share": {
+     "bow": 70,
+     "short sword": 10,
+     "dagger": 50,
+     "healing spells": 30,
+     "riding": 10,
+     "pick-axe": 10,
+     "morning star": 10,
+     "crossbow": 10
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 0,
+    "top_weapon": [
+     [
+      "bow",
+      7
+     ],
+     [
+      "dagger",
+      2
+     ],
+     [
+      "crossbow",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a long sword.",
+      3
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "wielding a bow.",
+      2
+     ],
+     [
+      "wielding a broadsword.",
+      1
+     ],
+     [
+      "wielding a saber.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Longbow of Diana",
+      3
+     ],
+     [
+      "Stormbringer",
+      2
+     ],
+     [
+      "Vorpal Blade",
+      2
+     ],
+     [
+      "Werebane",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "healing spells": {
+      "Unskilled": 7,
+      "Basic": 3
+     },
+     "divination spells": {
+      "Skilled": 4,
+      "Unskilled": 5,
+      "Basic": 1
+     },
+     "escape spells": {
+      "Unskilled": 10
+     }
+    }
+   }
+  },
+  "Rog": {
+   "ascended": {
+    "n": 23,
+    "exp_share": {
+     "two weapon combat": 43,
+     "dagger": 100
+    },
+    "cap_share": {
+     "two weapon combat": 43,
+     "dagger": 100,
+     "broadsword": 61,
+     "long sword": 43,
+     "saber": 61,
+     "divination spells": 30
+    },
+    "n_expert_med": 1,
+    "unspent_share": 26,
+    "top_weapon": [
+     [
+      "dagger",
+      23
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      18
+     ],
+     [
+      "wielding a corpse.",
+      3
+     ],
+     [
+      "wielding a long sword.",
+      1
+     ],
+     [
+      "wielding a broadsword.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Stormbringer",
+      6
+     ],
+     [
+      "Grayswandir",
+      3
+     ],
+     [
+      "Magicbane",
+      3
+     ],
+     [
+      "Fire Brand",
+      2
+     ],
+     [
+      "Dragonbane",
+      2
+     ],
+     [
+      "Frost Brand",
+      2
+     ]
+    ],
+    "twowep": {
+     "Expert": 10,
+     "Unskilled": 3,
+     "Skilled": 10
+    },
+    "spells": {
+     "divination spells": {
+      "Unskilled": 14,
+      "Basic": 2,
+      "Skilled": 7
+     },
+     "escape spells": {
+      "Basic": 2,
+      "Unskilled": 19,
+      "Skilled": 2
+     },
+     "matter spells": {
+      "Unskilled": 22,
+      "Skilled": 1
+     }
+    }
+   },
+   "near": {
+    "n": 31,
+    "exp_share": {
+     "dagger": 65,
+     "two weapon combat": 32
+    },
+    "cap_share": {
+     "dagger": 65,
+     "broadsword": 29,
+     "two weapon combat": 32,
+     "saber": 48,
+     "divination spells": 16,
+     "long sword": 39
+    },
+    "n_expert_med": 1,
+    "unspent_share": 23,
+    "top_weapon": [
+     [
+      "dagger",
+      26
+     ],
+     [
+      "broadsword",
+      3
+     ],
+     [
+      "long sword",
+      2
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      17
+     ],
+     [
+      "wielding a long sword.",
+      5
+     ],
+     [
+      "wielding a dagger.",
+      4
+     ],
+     [
+      "wielding a saber.",
+      2
+     ],
+     [
+      "bare handed.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Stormbringer",
+      7
+     ],
+     [
+      "Excalibur",
+      3
+     ],
+     [
+      "Frost Brand",
+      3
+     ],
+     [
+      "Grayswandir",
+      2
+     ],
+     [
+      "Magicbane",
+      2
+     ],
+     [
+      "Dragonbane",
+      1
+     ]
+    ],
+    "twowep": {
+     "Skilled": 11,
+     "Expert": 10,
+     "Unskilled": 8,
+     "Basic": 2
+    },
+    "spells": {
+     "divination spells": {
+      "Unskilled": 24,
+      "Skilled": 5,
+      "Basic": 2
+     },
+     "escape spells": {
+      "Unskilled": 29,
+      "Basic": 2
+     },
+     "matter spells": {
+      "Unskilled": 31
+     }
+    }
+   }
+  },
+  "Sam": {
+   "ascended": {
+    "n": 26,
+    "exp_share": {
+     "two weapon combat": 77,
+     "long sword": 100,
+     "bow": 15
+    },
+    "cap_share": {
+     "two weapon combat": 77,
+     "long sword": 100,
+     "saber": 50,
+     "divination spells": 58,
+     "dagger": 19,
+     "clerical spells": 12,
+     "attack spells": 27,
+     "bow": 15
+    },
+    "n_expert_med": 2.0,
+    "unspent_share": 12,
+    "top_weapon": [
+     [
+      "long sword",
+      22
+     ],
+     [
+      "bow",
+      4
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      18
+     ],
+     [
+      "wielding a long sword.",
+      5
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "wielding a tool.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Snickersnee",
+      9
+     ],
+     [
+      "Excalibur",
+      8
+     ],
+     [
+      "Grayswandir",
+      3
+     ],
+     [
+      "Sunsword",
+      1
+     ],
+     [
+      "Frost Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Expert": 20,
+     "Unskilled": 2,
+     "Skilled": 1,
+     "Basic": 3
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 19,
+      "Basic": 7
+     },
+     "divination spells": {
+      "Unskilled": 11,
+      "Basic": 15
+     },
+     "clerical spells": {
+      "Unskilled": 20,
+      "Skilled": 3,
+      "Basic": 3
+     }
+    }
+   },
+   "near": {
+    "n": 43,
+    "exp_share": {
+     "martial arts": 14,
+     "two weapon combat": 60,
+     "long sword": 79
+    },
+    "cap_share": {
+     "martial arts": 12,
+     "two weapon combat": 60,
+     "long sword": 79,
+     "saber": 12,
+     "divination spells": 12
+    },
+    "n_expert_med": 2,
+    "unspent_share": 14,
+    "top_weapon": [
+     [
+      "long sword",
+      35
+     ],
+     [
+      "bow",
+      1
+     ],
+     [
+      "broadsword",
+      1
+     ],
+     [
+      "two-handed sword",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      17
+     ],
+     [
+      "wielding a long sword.",
+      13
+     ],
+     [
+      "empty handed.",
+      5
+     ],
+     [
+      "wielding a two-handed sword.",
+      3
+     ],
+     [
+      "bare handed.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Snickersnee",
+      17
+     ],
+     [
+      "Excalibur",
+      11
+     ],
+     [
+      "Werebane",
+      1
+     ],
+     [
+      "Fire Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Unskilled": 13,
+     "Expert": 26,
+     "Skilled": 4
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 41,
+      "Basic": 2
+     },
+     "divination spells": {
+      "Unskilled": 38,
+      "Basic": 5
+     },
+     "clerical spells": {
+      "Unskilled": 42,
+      "Basic": 1
+     }
+    }
+   }
+  },
+  "Tou": {
+   "ascended": {
+    "n": 40,
+    "exp_share": {
+     "dagger": 38,
+     "dart": 28,
+     "short sword": 12
+    },
+    "cap_share": {
+     "two weapon combat": 75,
+     "pick-axe": 15,
+     "long sword": 68,
+     "hammer": 20,
+     "divination spells": 82,
+     "saber": 80,
+     "dagger": 38,
+     "enchantment spells": 22,
+     "dart": 28,
+     "riding": 10,
+     "short sword": 12,
+     "bow": 12
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 15,
+    "top_weapon": [
+     [
+      "dagger",
+      16
+     ],
+     [
+      "dart",
+      15
+     ],
+     [
+      "saber",
+      6
+     ],
+     [
+      "short sword",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      32
+     ],
+     [
+      "wielding a long sword.",
+      3
+     ],
+     [
+      "wielding a corpse.",
+      2
+     ],
+     [
+      "wielding a saber.",
+      2
+     ],
+     [
+      "wielding a hammer.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Grayswandir",
+      11
+     ],
+     [
+      "Vorpal Blade",
+      9
+     ],
+     [
+      "Fire Brand",
+      7
+     ],
+     [
+      "Magicbane",
+      3
+     ],
+     [
+      "Mjollnir",
+      3
+     ],
+     [
+      "Frost Brand",
+      2
+     ]
+    ],
+    "twowep": {
+     "Skilled": 30,
+     "Unskilled": 3,
+     "Basic": 7
+    },
+    "spells": {
+     "divination spells": {
+      "Basic": 33,
+      "Unskilled": 7
+     },
+     "enchantment spells": {
+      "Unskilled": 31,
+      "Basic": 9
+     },
+     "escape spells": {
+      "Unskilled": 36,
+      "Skilled": 3,
+      "Basic": 1
+     }
+    }
+   },
+   "near": {
+    "n": 23,
+    "exp_share": {
+     "dagger": 52,
+     "dart": 17
+    },
+    "cap_share": {
+     "two weapon combat": 39,
+     "dagger": 52,
+     "saber": 61,
+     "hammer": 35,
+     "divination spells": 43,
+     "riding": 17,
+     "pick-axe": 22,
+     "long sword": 74,
+     "morning star": 17,
+     "enchantment spells": 17,
+     "bare handed combat": 13,
+     "dart": 17,
+     "trident": 13
+    },
+    "n_expert_med": 1,
+    "unspent_share": 4,
+    "top_weapon": [
+     [
+      "dagger",
+      15
+     ],
+     [
+      "dart",
+      6
+     ],
+     [
+      "knife",
+      1
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      8
+     ],
+     [
+      "wielding a long sword.",
+      6
+     ],
+     [
+      "wielding a saber.",
+      4
+     ],
+     [
+      "empty handed.",
+      1
+     ],
+     [
+      "wielding a hammer.",
+      1
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      3
+     ],
+     [
+      "Vorpal Blade",
+      3
+     ],
+     [
+      "Fire Brand",
+      3
+     ],
+     [
+      "Frost Brand",
+      2
+     ],
+     [
+      "Mjollnir",
+      2
+     ],
+     [
+      "Grayswandir",
+      2
+     ]
+    ],
+    "twowep": {
+     "Skilled": 9,
+     "Unskilled": 11,
+     "Basic": 2
+    },
+    "spells": {
+     "divination spells": {
+      "Basic": 10,
+      "Unskilled": 12
+     },
+     "enchantment spells": {
+      "Unskilled": 18,
+      "Basic": 4
+     },
+     "escape spells": {
+      "Unskilled": 19,
+      "Basic": 3
+     }
+    }
+   }
+  },
+  "Val": {
+   "ascended": {
+    "n": 50,
+    "exp_share": {
+     "long sword": 40,
+     "spear": 36,
+     "dagger": 20,
+     "hammer": 50
+    },
+    "cap_share": {
+     "two weapon combat": 60,
+     "long sword": 40,
+     "spear": 36,
+     "dagger": 20,
+     "hammer": 50,
+     "saber": 62,
+     "attack spells": 18
+    },
+    "n_expert_med": 2.0,
+    "unspent_share": 22,
+    "top_weapon": [
+     [
+      "hammer",
+      25
+     ],
+     [
+      "long sword",
+      10
+     ],
+     [
+      "dagger",
+      10
+     ],
+     [
+      "spear",
+      2
+     ]
+    ],
+    "wield": [
+     [
+      "wielding two weapons at once.",
+      27
+     ],
+     [
+      "wielding a hammer.",
+      9
+     ],
+     [
+      "wielding a long sword.",
+      5
+     ],
+     [
+      "wielding a corpse.",
+      4
+     ],
+     [
+      "wielding a saber.",
+      2
+     ]
+    ],
+    "artifacts": [
+     [
+      "Mjollnir",
+      21
+     ],
+     [
+      "Excalibur",
+      14
+     ],
+     [
+      "Vorpal Blade",
+      3
+     ],
+     [
+      "Grayswandir",
+      2
+     ],
+     [
+      "Frost Brand",
+      2
+     ],
+     [
+      "Fire Brand",
+      1
+     ]
+    ],
+    "twowep": {
+     "Skilled": 30,
+     "Basic": 4,
+     "Unskilled": 16
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 41,
+      "Basic": 9
+     },
+     "escape spells": {
+      "Unskilled": 48,
+      "Basic": 2
+     }
+    }
+   },
+   "near": {
+    "n": 112,
+    "exp_share": {
+     "long sword": 28,
+     "hammer": 56,
+     "spear": 37
+    },
+    "cap_share": {
+     "saber": 19,
+     "long sword": 28,
+     "hammer": 56,
+     "spear": 37,
+     "two weapon combat": 24
+    },
+    "n_expert_med": 1.0,
+    "unspent_share": 13,
+    "top_weapon": [
+     [
+      "hammer",
+      62
+     ],
+     [
+      "spear",
+      21
+     ],
+     [
+      "long sword",
+      14
+     ],
+     [
+      "dagger",
+      11
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a hammer.",
+      52
+     ],
+     [
+      "wielding two weapons at once.",
+      21
+     ],
+     [
+      "wielding a long sword.",
+      19
+     ],
+     [
+      "wielding a corpse.",
+      4
+     ],
+     [
+      "wielding a saber.",
+      4
+     ]
+    ],
+    "artifacts": [
+     [
+      "Mjollnir",
+      55
+     ],
+     [
+      "Excalibur",
+      23
+     ],
+     [
+      "Fire Brand",
+      6
+     ],
+     [
+      "Frost Brand",
+      4
+     ],
+     [
+      "Magicbane",
+      1
+     ],
+     [
+      "Werebane",
+      1
+     ]
+    ],
+    "twowep": {
+     "Unskilled": 79,
+     "Skilled": 27,
+     "Basic": 6
+    },
+    "spells": {
+     "attack spells": {
+      "Unskilled": 108,
+      "Basic": 4
+     },
+     "escape spells": {
+      "Unskilled": 110,
+      "Basic": 2
+     }
+    }
+   }
+  },
+  "Wiz": {
+   "ascended": {
+    "n": 66,
+    "exp_share": {
+     "dagger": 89,
+     "attack spells": 88,
+     "divination spells": 41,
+     "escape spells": 26,
+     "matter spells": 33,
+     "quarterstaff": 14
+    },
+    "cap_share": {
+     "dagger": 89,
+     "attack spells": 88,
+     "healing spells": 45,
+     "divination spells": 41,
+     "enchantment spells": 42,
+     "clerical spells": 53,
+     "escape spells": 26,
+     "matter spells": 33,
+     "bare handed combat": 11,
+     "quarterstaff": 14
+    },
+    "n_expert_med": 3.0,
+    "unspent_share": 5,
+    "top_weapon": [
+     [
+      "dagger",
+      60
+     ],
+     [
+      "quarterstaff",
+      3
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a dagger.",
+      40
+     ],
+     [
+      "wielding a corpse.",
+      6
+     ],
+     [
+      "wielding a broadsword.",
+      6
+     ],
+     [
+      "wielding a quarterstaff.",
+      5
+     ],
+     [
+      "wielding a long sword.",
+      4
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      42
+     ],
+     [
+      "Stormbringer",
+      4
+     ],
+     [
+      "Sting",
+      2
+     ],
+     [
+      "Fire Brand",
+      1
+     ],
+     [
+      "Vorpal Blade",
+      1
+     ],
+     [
+      "Grayswandir",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Expert": 58,
+      "Basic": 3,
+      "Skilled": 5
+     },
+     "healing spells": {
+      "Skilled": 30,
+      "Unskilled": 13,
+      "Basic": 23
+     },
+     "divination spells": {
+      "Expert": 27,
+      "Unskilled": 3,
+      "Basic": 5,
+      "Skilled": 31
+     },
+     "enchantment spells": {
+      "Skilled": 28,
+      "Basic": 38
+     },
+     "clerical spells": {
+      "Skilled": 35,
+      "Unskilled": 16,
+      "Basic": 15
+     },
+     "escape spells": {
+      "Expert": 17,
+      "Skilled": 9,
+      "Unskilled": 30,
+      "Basic": 10
+     },
+     "matter spells": {
+      "Expert": 22,
+      "Unskilled": 20,
+      "Basic": 8,
+      "Skilled": 16
+     }
+    }
+   },
+   "near": {
+    "n": 120,
+    "exp_share": {
+     "attack spells": 71,
+     "dagger": 79,
+     "divination spells": 20,
+     "matter spells": 15,
+     "quarterstaff": 15
+    },
+    "cap_share": {
+     "attack spells": 71,
+     "clerical spells": 20,
+     "dagger": 79,
+     "healing spells": 21,
+     "divination spells": 20,
+     "matter spells": 15,
+     "enchantment spells": 20,
+     "quarterstaff": 15
+    },
+    "n_expert_med": 2.0,
+    "unspent_share": 7,
+    "top_weapon": [
+     [
+      "dagger",
+      104
+     ],
+     [
+      "quarterstaff",
+      11
+     ]
+    ],
+    "wield": [
+     [
+      "wielding a dagger.",
+      72
+     ],
+     [
+      "wielding a quarterstaff.",
+      10
+     ],
+     [
+      "wielding a corpse.",
+      9
+     ],
+     [
+      "wielding a long sword.",
+      8
+     ],
+     [
+      "bare handed.",
+      6
+     ]
+    ],
+    "artifacts": [
+     [
+      "Magicbane",
+      76
+     ],
+     [
+      "Werebane",
+      2
+     ],
+     [
+      "Frost Brand",
+      2
+     ],
+     [
+      "Sting",
+      1
+     ],
+     [
+      "Fire Brand",
+      1
+     ],
+     [
+      "Excalibur",
+      1
+     ]
+    ],
+    "twowep": {},
+    "spells": {
+     "attack spells": {
+      "Expert": 85,
+      "Basic": 14,
+      "Skilled": 21
+     },
+     "healing spells": {
+      "Unskilled": 52,
+      "Basic": 43,
+      "Skilled": 25
+     },
+     "divination spells": {
+      "Skilled": 56,
+      "Basic": 19,
+      "Expert": 24,
+      "Unskilled": 21
+     },
+     "enchantment spells": {
+      "Basic": 96,
+      "Skilled": 24
+     },
+     "clerical spells": {
+      "Unskilled": 76,
+      "Skilled": 24,
+      "Basic": 20
+     },
+     "escape spells": {
+      "Unskilled": 90,
+      "Basic": 14,
+      "Skilled": 11,
+      "Expert": 5
+     },
+     "matter spells": {
+      "Unskilled": 76,
+      "Skilled": 17,
+      "Expert": 18,
+      "Basic": 9
+     }
+    }
+   }
+  }
+ },
+ "overall": {
+  "ascended": {
+   "n": 383,
+   "unspent": 12,
+   "two_weapon_active": 38,
+   "twowep_ge_skilled": 32,
+   "riding_gt_unskilled": 9,
+   "expert_any": 88
+  },
+  "near": {
+   "n": 571,
+   "unspent": 9,
+   "two_weapon_active": 17,
+   "twowep_ge_skilled": 18,
+   "riding_gt_unskilled": 8,
+   "expert_any": 89
+  }
+ }
+}

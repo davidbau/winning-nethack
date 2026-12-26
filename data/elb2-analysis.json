@@ -1,0 +1,755 @@
+{
+ "n_pieces": 1892,
+ "strata": {
+  "all": {
+   "ascended": {
+    "accts": 64,
+    "events": 4521,
+    "turns": 1449510,
+    "pooled": 3.119,
+    "ci": [
+     0.278,
+     6.397
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.266
+   },
+   "near": {
+    "accts": 165,
+    "events": 6413,
+    "turns": 2167608,
+    "pooled": 2.959,
+    "ci": [
+     0.822,
+     5.921
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.394
+   },
+   "other": {
+    "accts": 211,
+    "events": 8225,
+    "turns": 3315008,
+    "pooled": 2.481,
+    "ci": [
+     1.35,
+     3.706
+    ],
+    "median_acct": 0.129,
+    "share_any": 0.545
+   },
+   "ratio_vs_other": [
+    0.1,
+    3.21
+   ],
+   "ratio_vs_near": [
+    0.07,
+    4.71
+   ]
+  },
+  "0-5k": {
+   "ascended": {
+    "accts": 16,
+    "events": 1483,
+    "turns": 162038,
+    "pooled": 9.152,
+    "ci": [
+     0.981,
+     16.509
+    ],
+    "median_acct": 0.637,
+    "share_any": 0.625
+   },
+   "near": {
+    "accts": 100,
+    "events": 4285,
+    "turns": 775353,
+    "pooled": 5.527,
+    "ci": [
+     1.221,
+     12.086
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.47
+   },
+   "other": {
+    "accts": 193,
+    "events": 5783,
+    "turns": 2201114,
+    "pooled": 2.627,
+    "ci": [
+     1.292,
+     4.188
+    ],
+    "median_acct": 0.135,
+    "share_any": 0.534
+   },
+   "ratio_vs_other": [
+    0.34,
+    8.54
+   ],
+   "ratio_vs_near": [
+    0.14,
+    9.29
+   ]
+  },
+  "5-10k": {
+   "ascended": {
+    "accts": 11,
+    "events": 1057,
+    "turns": 106134,
+    "pooled": 9.959,
+    "ci": [
+     0.374,
+     17.268
+    ],
+    "median_acct": 0.4,
+    "share_any": 0.636
+   },
+   "near": {
+    "accts": 56,
+    "events": 873,
+    "turns": 371389,
+    "pooled": 2.351,
+    "ci": [
+     1.008,
+     4.174
+    ],
+    "median_acct": 0.123,
+    "share_any": 0.518
+   },
+   "other": {
+    "accts": 117,
+    "events": 2197,
+    "turns": 771052,
+    "pooled": 2.849,
+    "ci": [
+     1.187,
+     4.954
+    ],
+    "median_acct": 0.172,
+    "share_any": 0.513
+   },
+   "ratio_vs_other": [
+    0.12,
+    8.71
+   ],
+   "ratio_vs_near": [
+    0.15,
+    10.66
+   ]
+  },
+  "10-15k": {
+   "ascended": {
+    "accts": 10,
+    "events": 778,
+    "turns": 86462,
+    "pooled": 8.998,
+    "ci": [
+     0.34,
+     17.888
+    ],
+    "median_acct": 0.1,
+    "share_any": 0.5
+   },
+   "near": {
+    "accts": 33,
+    "events": 384,
+    "turns": 180673,
+    "pooled": 2.125,
+    "ci": [
+     0.438,
+     4.674
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.485
+   },
+   "other": {
+    "accts": 30,
+    "events": 150,
+    "turns": 165668,
+    "pooled": 0.905,
+    "ci": [
+     0.292,
+     1.992
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.4
+   },
+   "ratio_vs_other": [
+    0.28,
+    36.15
+   ],
+   "ratio_vs_near": [
+    0.14,
+    23.54
+   ]
+  },
+  "15-30k": {
+   "ascended": {
+    "accts": 12,
+    "events": 689,
+    "turns": 210247,
+    "pooled": 3.277,
+    "ci": [
+     0.408,
+     6.961
+    ],
+    "median_acct": 0.314,
+    "share_any": 0.583
+   },
+   "near": {
+    "accts": 47,
+    "events": 692,
+    "turns": 346609,
+    "pooled": 1.996,
+    "ci": [
+     0.477,
+     5.038
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.383
+   },
+   "other": {
+    "accts": 21,
+    "events": 43,
+    "turns": 129663,
+    "pooled": 0.332,
+    "ci": [
+     0.121,
+     0.646
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.333
+   },
+   "ratio_vs_other": [
+    1.06,
+    33.42
+   ],
+   "ratio_vs_near": [
+    0.13,
+    9.58
+   ]
+  },
+  "30k+": {
+   "ascended": {
+    "accts": 60,
+    "events": 514,
+    "turns": 883352,
+    "pooled": 0.582,
+    "ci": [
+     0.083,
+     1.369
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.183
+   },
+   "near": {
+    "accts": 80,
+    "events": 175,
+    "turns": 478301,
+    "pooled": 0.366,
+    "ci": [
+     0.107,
+     0.71
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.175
+   },
+   "other": {
+    "accts": 3,
+    "events": 1,
+    "turns": 19546,
+    "pooled": 0.051,
+    "ci": null,
+    "median_acct": 0.0,
+    "share_any": 0.333
+   },
+   "ratio_vs_other": null,
+   "ratio_vs_near": [
+    0.15,
+    7.19
+   ]
+  },
+  "Dlvl 1-4": {
+   "ascended": {
+    "accts": 36,
+    "events": 1343,
+    "turns": 262850,
+    "pooled": 5.109,
+    "ci": [
+     0.269,
+     9.9
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.306
+   },
+   "near": {
+    "accts": 99,
+    "events": 1498,
+    "turns": 593407,
+    "pooled": 2.524,
+    "ci": [
+     0.79,
+     4.333
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.384
+   },
+   "other": {
+    "accts": 195,
+    "events": 3994,
+    "turns": 1949664,
+    "pooled": 2.049,
+    "ci": [
+     0.808,
+     3.491
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.431
+   },
+   "ratio_vs_other": [
+    0.11,
+    6.91
+   ],
+   "ratio_vs_near": [
+    0.09,
+    5.8
+   ]
+  },
+  "Dlvl 5-9": {
+   "ascended": {
+    "accts": 21,
+    "events": 1899,
+    "turns": 322459,
+    "pooled": 5.889,
+    "ci": [
+     0.568,
+     11.262
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.476
+   },
+   "near": {
+    "accts": 81,
+    "events": 3531,
+    "turns": 748242,
+    "pooled": 4.719,
+    "ci": [
+     1.168,
+     10.003
+    ],
+    "median_acct": 0.255,
+    "share_any": 0.531
+   },
+   "other": {
+    "accts": 160,
+    "events": 4064,
+    "turns": 1180558,
+    "pooled": 3.442,
+    "ci": [
+     1.692,
+     5.826
+    ],
+    "median_acct": 0.201,
+    "share_any": 0.537
+   },
+   "ratio_vs_other": [
+    0.14,
+    3.97
+   ],
+   "ratio_vs_near": [
+    0.1,
+    6.07
+   ]
+  },
+  "Dlvl 10-14": {
+   "ascended": {
+    "accts": 17,
+    "events": 736,
+    "turns": 144579,
+    "pooled": 5.091,
+    "ci": [
+     0.333,
+     11.386
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.412
+   },
+   "near": {
+    "accts": 49,
+    "events": 604,
+    "turns": 250423,
+    "pooled": 2.412,
+    "ci": [
+     0.454,
+     6.264
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.388
+   },
+   "other": {
+    "accts": 36,
+    "events": 123,
+    "turns": 145468,
+    "pooled": 0.846,
+    "ci": [
+     0.255,
+     1.378
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.25
+   },
+   "ratio_vs_other": [
+    0.34,
+    22.79
+   ],
+   "ratio_vs_near": [
+    0.09,
+    14.6
+   ]
+  },
+  "Dlvl 15-19": {
+   "ascended": {
+    "accts": 14,
+    "events": 214,
+    "turns": 83419,
+    "pooled": 2.565,
+    "ci": [
+     0.141,
+     6.123
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.357
+   },
+   "near": {
+    "accts": 38,
+    "events": 385,
+    "turns": 128470,
+    "pooled": 2.997,
+    "ci": [
+     0.24,
+     9.671
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.316
+   },
+   "other": {
+    "accts": 3,
+    "events": 0,
+    "turns": 5936,
+    "pooled": 0.0,
+    "ci": null,
+    "median_acct": 0.0,
+    "share_any": 0.0
+   },
+   "ratio_vs_other": null,
+   "ratio_vs_near": [
+    0.03,
+    13.85
+   ]
+  },
+  "Dlvl 20-25": {
+   "ascended": {
+    "accts": 12,
+    "events": 18,
+    "turns": 79733,
+    "pooled": 0.226,
+    "ci": [
+     0.013,
+     0.492
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.25
+   },
+   "near": {
+    "accts": 50,
+    "events": 331,
+    "turns": 145812,
+    "pooled": 2.27,
+    "ci": [
+     1.047,
+     3.99
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.28
+   },
+   "other": {
+    "accts": 0,
+    "events": 0,
+    "turns": 0,
+    "pooled": null,
+    "ci": null,
+    "median_acct": null,
+    "share_any": null
+   },
+   "ratio_vs_other": null,
+   "ratio_vs_near": [
+    0.01,
+    0.3
+   ]
+  },
+  "Dlvl 26+": {
+   "ascended": {
+    "accts": 43,
+    "events": 308,
+    "turns": 477151,
+    "pooled": 0.645,
+    "ci": [
+     0.075,
+     1.521
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.209
+   },
+   "near": {
+    "accts": 52,
+    "events": 35,
+    "turns": 201139,
+    "pooled": 0.174,
+    "ci": [
+     0.051,
+     0.345
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.154
+   },
+   "other": {
+    "accts": 0,
+    "events": 0,
+    "turns": 0,
+    "pooled": null,
+    "ci": null,
+    "median_acct": null,
+    "share_any": null
+   },
+   "ratio_vs_other": null,
+   "ratio_vs_near": [
+    0.31,
+    16.48
+   ]
+  },
+  "0-15k": {
+   "ascended": {
+    "accts": 16,
+    "events": 3318,
+    "turns": 355772,
+    "pooled": 9.326,
+    "ci": [
+     0.746,
+     17.15
+    ],
+    "median_acct": 0.683,
+    "share_any": 0.688
+   },
+   "near": {
+    "accts": 102,
+    "events": 5544,
+    "turns": 1332669,
+    "pooled": 4.16,
+    "ci": [
+     1.154,
+     8.155
+    ],
+    "median_acct": 0.0,
+    "share_any": 0.49
+   },
+   "other": {
+    "accts": 206,
+    "events": 8180,
+    "turns": 3163550,
+    "pooled": 2.586,
+    "ci": [
+     1.376,
+     4.171
+    ],
+    "median_acct": 0.126,
+    "share_any": 0.549
+   },
+   "ratio_vs_other": [
+    0.26,
+    8.61
+   ],
+   "ratio_vs_near": [
+    0.14,
+    9.15
+   ]
+  }
+ },
+ "context": {
+  "ascended": {
+   "n": 4522,
+   "accounts": 18,
+   "hp_le_third": 0.047,
+   "hp_le_half": 0.109,
+   "hp_median": 1.0,
+   "n_hp": 321,
+   "medium": {
+    "dust": 3991,
+    "burn": 242,
+    "engrave": 289
+   },
+   "full_text_share": 0.99,
+   "flee10_share": 0.371,
+   "read5_share": 0.257,
+   "pray_within_40_turns_share": 0.002,
+   "XL_median": 8.0,
+   "Dlvl_median": 7.0,
+   "tools": {
+    "your fingertip": 188,
+    "?": 167,
+    "an uncursed wand of digging": 46,
+    "a blessed wand of digging": 25,
+    "an uncursed glass wand": 20,
+    "a wand of digging": 19,
+    "a wand of lightning": 15,
+    "an uncursed wand of fire": 14
+   },
+   "low_hp_n": 15,
+   "low_hp_pray40": 0.0,
+   "first_turn_fromstart": {
+    "n": 31,
+    "median": 893,
+    "q1": 235,
+    "q3": 2137
+   },
+   "per_piece_with_any": {
+    "n": 89,
+    "median": 6,
+    "q3": 30,
+    "max": 566
+   },
+   "pieces_with_engrave_and_prayer": 45,
+   "pieces_first_engrave_before_first_prayer": 32
+  },
+  "near": {
+   "n": 6442,
+   "accounts": 73,
+   "hp_le_third": 0.058,
+   "hp_le_half": 0.147,
+   "hp_median": 0.98,
+   "n_hp": 1740,
+   "medium": {
+    "marker": 3,
+    "dust": 6206,
+    "burn": 42,
+    "engrave": 191
+   },
+   "full_text_share": 0.982,
+   "flee10_share": 0.664,
+   "read5_share": 0.439,
+   "pray_within_40_turns_share": 0.019,
+   "XL_median": 3.0,
+   "Dlvl_median": 7.0,
+   "tools": {
+    "?": 108,
+    "the blessed rustproof +2 Magicbane": 42,
+    "a wand of digging": 26,
+    "a wand of fire": 20,
+    "the blessed rustproof +3 Magicbane": 10,
+    "an uncursed wand of lightning": 8,
+    "an uncursed wand of fire": 6,
+    "an uncursed rustproof athame named": 3
+   },
+   "low_hp_n": 101,
+   "low_hp_pray40": 0.02,
+   "first_turn_fromstart": {
+    "n": 91,
+    "median": 1342,
+    "q1": 424,
+    "q3": 2884
+   },
+   "per_piece_with_any": {
+    "n": 137,
+    "median": 5,
+    "q3": 16,
+    "max": 2089
+   },
+   "pieces_with_engrave_and_prayer": 82,
+   "pieces_first_engrave_before_first_prayer": 42
+  },
+  "other": {
+   "n": 8280,
+   "accounts": 119,
+   "hp_le_third": 0.061,
+   "hp_le_half": 0.106,
+   "hp_median": 1.0,
+   "n_hp": 2782,
+   "medium": {
+    "dust": 7767,
+    "burn": 154,
+    "engrave": 353,
+    "marker": 6
+   },
+   "full_text_share": 0.989,
+   "flee10_share": 0.566,
+   "read5_share": 0.455,
+   "pray_within_40_turns_share": 0.061,
+   "XL_median": 4.0,
+   "Dlvl_median": 5.0,
+   "tools": {
+    "?": 148,
+    "a wand of digging": 80,
+    "your fingertip": 53,
+    "a wand of fire": 40,
+    "a blessed rustproof athame named M": 40,
+    "a yellowish brown gem named hard": 30,
+    "a blessed athame named Magicbane": 25,
+    "a wand of lightning": 23
+   },
+   "low_hp_n": 169,
+   "low_hp_pray40": 0.089,
+   "first_turn_fromstart": {
+    "n": 212,
+    "median": 1504,
+    "q1": 421,
+    "q3": 2916
+   },
+   "per_piece_with_any": {
+    "n": 241,
+    "median": 5,
+    "q3": 16,
+    "max": 1519
+   },
+   "pieces_with_engrave_and_prayer": 154,
+   "pieces_first_engrave_before_first_prayer": 89
+  }
+ },
+ "old": {
+  "ascended": {
+   "pieces": 205,
+   "observed_turns": 356144,
+   "engrave_elb": 208,
+   "engrave_dust": 2918,
+   "elb_read": 2507,
+   "accounts_with_old_elb": 1,
+   "old_elb_per_1000": 0.584,
+   "dust_per_1000": 8.193
+  },
+  "near": {
+   "pieces": 0,
+   "observed_turns": 0,
+   "engrave_elb": 0,
+   "engrave_dust": 0,
+   "elb_read": 0,
+   "accounts_with_old_elb": 0,
+   "old_elb_per_1000": null,
+   "dust_per_1000": null
+  },
+  "other": {
+   "pieces": 686,
+   "observed_turns": 3176875,
+   "engrave_elb": 147,
+   "engrave_dust": 12166,
+   "elb_read": 14107,
+   "accounts_with_old_elb": 17,
+   "old_elb_per_1000": 0.046,
+   "dust_per_1000": 3.83
+  }
+ },
+ "flee_baseline_per_1000": {
+  "near": 7.11,
+  "ascended": 28.79,
+  "other": 5.92
+ }
+}

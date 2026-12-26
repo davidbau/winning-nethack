@@ -1,0 +1,531 @@
+{
+ "groups": {
+  "base": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav",
+    "Mon"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc",
+    "Hea"
+   ]
+  },
+  "monk_casters": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri",
+    "Mon"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc",
+    "Hea"
+   ]
+  },
+  "monk_alone": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc",
+    "Hea"
+   ],
+   "Monk": [
+    "Mon"
+   ]
+  },
+  "priest_fighters": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav",
+    "Mon",
+    "Pri"
+   ],
+   "Casters": [
+    "Wiz"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc",
+    "Hea"
+   ]
+  },
+  "healer_casters": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav",
+    "Mon"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri",
+    "Hea"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc"
+   ]
+  },
+  "arc_skirmishers": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav",
+    "Mon"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri"
+   ],
+   "Skirmishers": [
+    "Rog",
+    "Ran",
+    "Arc"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Hea"
+   ]
+  },
+  "ranger_fighters": {
+   "Fighters": [
+    "Val",
+    "Sam",
+    "Bar",
+    "Kni",
+    "Cav",
+    "Mon",
+    "Ran"
+   ],
+   "Casters": [
+    "Wiz",
+    "Pri"
+   ],
+   "Skirmishers": [
+    "Rog"
+   ],
+   "Weak starts": [
+    "Tou",
+    "Arc",
+    "Hea"
+   ]
+  }
+ },
+ "metrics": {
+  "base": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.0935787550934384,
+    "Ascensions per 100 deep games": 29.330708661417322,
+    "Speed boots, asc %": 76.05633802816901,
+    "Dragon scale mail, asc %": 91.54929577464789,
+    "Two-weapon active, asc %": 46.478873239436616,
+    "Marker carried, asc %": 79.5774647887324,
+    "Ascension turn, median": 54769.0,
+    "Travel median ratio asc/ord": 12.023272055928462,
+    "Farlook median ratio asc/ord": 13.693503776449733,
+    "Swap median ratio asc/ord": 3.1634474562535875
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.3511172700502339,
+    "Ascensions per 100 deep games": 38.048780487804876,
+    "Speed boots, asc %": 77.02702702702703,
+    "Dragon scale mail, asc %": 97.2972972972973,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 87.83783783783784,
+    "Ascension turn, median": 58665.0,
+    "Travel median ratio asc/ord": 16.311028092151044,
+    "Farlook median ratio asc/ord": 2.6880931765740033,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4676125848241828,
+    "Ascensions per 100 deep games": 43.01075268817204,
+    "Speed boots, asc %": 65.71428571428571,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 45.714285714285715,
+    "Marker carried, asc %": 91.42857142857143,
+    "Ascension turn, median": 58704,
+    "Travel median ratio asc/ord": 1.6915598762704376,
+    "Farlook median ratio asc/ord": 10.629865348201138,
+    "Swap median ratio asc/ord": 10.535346097201765
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.231703314735806,
+    "Ascensions per 100 deep games": 50.0,
+    "Speed boots, asc %": 74.6268656716418,
+    "Dragon scale mail, asc %": 97.01492537313433,
+    "Two-weapon active, asc %": 62.68656716417911,
+    "Marker carried, asc %": 77.61194029850746,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 25.44436095692852,
+    "Swap median ratio asc/ord": 11.119551566356058
+   }
+  },
+  "monk_casters": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.071238035462106,
+    "Ascensions per 100 deep games": 30.484988452655887,
+    "Speed boots, asc %": 75.39682539682539,
+    "Dragon scale mail, asc %": 97.61904761904762,
+    "Two-weapon active, asc %": 52.38095238095239,
+    "Marker carried, asc %": 79.36507936507937,
+    "Ascension turn, median": 54879.5,
+    "Travel median ratio asc/ord": 21.037454992650055,
+    "Farlook median ratio asc/ord": 3.6106867332083286,
+    "Swap median ratio asc/ord": 2.3209254342423207
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.4577259475218658,
+    "Ascensions per 100 deep games": 33.92857142857143,
+    "Speed boots, asc %": 77.77777777777779,
+    "Dragon scale mail, asc %": 87.77777777777777,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 86.66666666666667,
+    "Ascension turn, median": 57458.0,
+    "Travel median ratio asc/ord": 15.167564003955608,
+    "Farlook median ratio asc/ord": 2.8343243071849837,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4676125848241828,
+    "Ascensions per 100 deep games": 43.01075268817204,
+    "Speed boots, asc %": 65.71428571428571,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 45.714285714285715,
+    "Marker carried, asc %": 91.42857142857143,
+    "Ascension turn, median": 58704,
+    "Travel median ratio asc/ord": 1.6915598762704376,
+    "Farlook median ratio asc/ord": 10.629865348201138,
+    "Swap median ratio asc/ord": 10.535346097201765
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.231703314735806,
+    "Ascensions per 100 deep games": 50.0,
+    "Speed boots, asc %": 74.6268656716418,
+    "Dragon scale mail, asc %": 97.01492537313433,
+    "Two-weapon active, asc %": 62.68656716417911,
+    "Marker carried, asc %": 77.61194029850746,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 25.44436095692852,
+    "Swap median ratio asc/ord": 11.119551566356058
+   }
+  },
+  "monk_alone": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.071238035462106,
+    "Ascensions per 100 deep games": 30.484988452655887,
+    "Speed boots, asc %": 75.39682539682539,
+    "Dragon scale mail, asc %": 97.61904761904762,
+    "Two-weapon active, asc %": 52.38095238095239,
+    "Marker carried, asc %": 79.36507936507937,
+    "Ascension turn, median": 54879.5,
+    "Travel median ratio asc/ord": 21.037454992650055,
+    "Farlook median ratio asc/ord": 3.6106867332083286,
+    "Swap median ratio asc/ord": 2.3209254342423207
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.3511172700502339,
+    "Ascensions per 100 deep games": 38.048780487804876,
+    "Speed boots, asc %": 77.02702702702703,
+    "Dragon scale mail, asc %": 97.2972972972973,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 87.83783783783784,
+    "Ascension turn, median": 58665.0,
+    "Travel median ratio asc/ord": 16.311028092151044,
+    "Farlook median ratio asc/ord": 2.6880931765740033,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4676125848241828,
+    "Ascensions per 100 deep games": 43.01075268817204,
+    "Speed boots, asc %": 65.71428571428571,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 45.714285714285715,
+    "Marker carried, asc %": 91.42857142857143,
+    "Ascension turn, median": 58704,
+    "Travel median ratio asc/ord": 1.6915598762704376,
+    "Farlook median ratio asc/ord": 10.629865348201138,
+    "Swap median ratio asc/ord": 10.535346097201765
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.231703314735806,
+    "Ascensions per 100 deep games": 50.0,
+    "Speed boots, asc %": 74.6268656716418,
+    "Dragon scale mail, asc %": 97.01492537313433,
+    "Two-weapon active, asc %": 62.68656716417911,
+    "Marker carried, asc %": 77.61194029850746,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 25.44436095692852,
+    "Swap median ratio asc/ord": 11.119551566356058
+   },
+   "Monk": {
+    "Ascensions per 100 games": 2.28494623655914,
+    "Ascensions per 100 deep games": 22.666666666666668,
+    "Speed boots, asc %": 81.25,
+    "Dragon scale mail, asc %": 43.75,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 81.25,
+    "Ascension turn, median": 51943.0,
+    "Travel median ratio asc/ord": 2.796924477747462,
+    "Farlook median ratio asc/ord": 4.882375490380331,
+    "Swap median ratio asc/ord": null
+   }
+  },
+  "priest_fighters": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.1525444817718054,
+    "Ascensions per 100 deep games": 31.340579710144926,
+    "Speed boots, asc %": 75.60975609756098,
+    "Dragon scale mail, asc %": 92.6829268292683,
+    "Two-weapon active, asc %": 40.243902439024396,
+    "Marker carried, asc %": 80.48780487804879,
+    "Ascension turn, median": 54769.0,
+    "Travel median ratio asc/ord": 10.58891002597027,
+    "Farlook median ratio asc/ord": 9.608901525261942,
+    "Swap median ratio asc/ord": 3.9620634670776225
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.1127137852874511,
+    "Ascensions per 100 deep games": 33.54037267080745,
+    "Speed boots, asc %": 78.84615384615384,
+    "Dragon scale mail, asc %": 96.15384615384616,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 88.46153846153845,
+    "Ascension turn, median": 59866.0,
+    "Travel median ratio asc/ord": 16.416119816269614,
+    "Farlook median ratio asc/ord": 2.0668520321364445,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4676125848241828,
+    "Ascensions per 100 deep games": 43.01075268817204,
+    "Speed boots, asc %": 65.71428571428571,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 45.714285714285715,
+    "Marker carried, asc %": 91.42857142857143,
+    "Ascension turn, median": 58704,
+    "Travel median ratio asc/ord": 1.6915598762704376,
+    "Farlook median ratio asc/ord": 10.629865348201138,
+    "Swap median ratio asc/ord": 10.535346097201765
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.231703314735806,
+    "Ascensions per 100 deep games": 50.0,
+    "Speed boots, asc %": 74.6268656716418,
+    "Dragon scale mail, asc %": 97.01492537313433,
+    "Two-weapon active, asc %": 62.68656716417911,
+    "Marker carried, asc %": 77.61194029850746,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 25.44436095692852,
+    "Swap median ratio asc/ord": 11.119551566356058
+   }
+  },
+  "healer_casters": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.0935787550934384,
+    "Ascensions per 100 deep games": 29.330708661417322,
+    "Speed boots, asc %": 76.05633802816901,
+    "Dragon scale mail, asc %": 91.54929577464789,
+    "Two-weapon active, asc %": 46.478873239436616,
+    "Marker carried, asc %": 79.5774647887324,
+    "Ascension turn, median": 54769.0,
+    "Travel median ratio asc/ord": 12.023272055928462,
+    "Farlook median ratio asc/ord": 13.693503776449733,
+    "Swap median ratio asc/ord": 3.1634474562535875
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.4238773274917853,
+    "Ascensions per 100 deep games": 38.559322033898304,
+    "Speed boots, asc %": 77.01149425287356,
+    "Dragon scale mail, asc %": 97.70114942528735,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 86.20689655172413,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": 28.42684189389206,
+    "Farlook median ratio asc/ord": 4.556857401796377,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4676125848241828,
+    "Ascensions per 100 deep games": 43.01075268817204,
+    "Speed boots, asc %": 65.71428571428571,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 45.714285714285715,
+    "Marker carried, asc %": 91.42857142857143,
+    "Ascension turn, median": 58704,
+    "Travel median ratio asc/ord": 1.6915598762704376,
+    "Farlook median ratio asc/ord": 10.629865348201138,
+    "Swap median ratio asc/ord": 10.535346097201765
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.2643062988884313,
+    "Ascensions per 100 deep games": 52.38095238095238,
+    "Speed boots, asc %": 74.07407407407408,
+    "Dragon scale mail, asc %": 96.29629629629629,
+    "Two-weapon active, asc %": 77.77777777777779,
+    "Marker carried, asc %": 77.77777777777779,
+    "Ascension turn, median": 59178.5,
+    "Travel median ratio asc/ord": 20.716224187966453,
+    "Farlook median ratio asc/ord": 11.753873919450578,
+    "Swap median ratio asc/ord": 4.095819464907091
+   }
+  },
+  "arc_skirmishers": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.0935787550934384,
+    "Ascensions per 100 deep games": 29.330708661417322,
+    "Speed boots, asc %": 76.05633802816901,
+    "Dragon scale mail, asc %": 91.54929577464789,
+    "Two-weapon active, asc %": 46.478873239436616,
+    "Marker carried, asc %": 79.5774647887324,
+    "Ascension turn, median": 54769.0,
+    "Travel median ratio asc/ord": 12.023272055928462,
+    "Farlook median ratio asc/ord": 13.693503776449733,
+    "Swap median ratio asc/ord": 3.1634474562535875
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.3511172700502339,
+    "Ascensions per 100 deep games": 38.048780487804876,
+    "Speed boots, asc %": 77.02702702702703,
+    "Dragon scale mail, asc %": 97.2972972972973,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 87.83783783783784,
+    "Ascension turn, median": 58665.0,
+    "Travel median ratio asc/ord": 16.311028092151044,
+    "Farlook median ratio asc/ord": 2.6880931765740033,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 1.8985270049099838,
+    "Ascensions per 100 deep games": 42.028985507246375,
+    "Speed boots, asc %": 66.0377358490566,
+    "Dragon scale mail, asc %": 98.11320754716981,
+    "Two-weapon active, asc %": 54.71698113207547,
+    "Marker carried, asc %": 81.13207547169812,
+    "Ascension turn, median": 58728,
+    "Travel median ratio asc/ord": 1.8751491061862349,
+    "Farlook median ratio asc/ord": 5.797845160027731,
+    "Swap median ratio asc/ord": 4.729799754844866
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 3.0998140111593306,
+    "Ascensions per 100 deep games": 54.94505494505494,
+    "Speed boots, asc %": 77.55102040816327,
+    "Dragon scale mail, asc %": 97.95918367346938,
+    "Two-weapon active, asc %": 59.183673469387756,
+    "Marker carried, asc %": 83.6734693877551,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 99.69360308355468,
+    "Swap median ratio asc/ord": null
+   }
+  },
+  "ranger_fighters": {
+   "Fighters": {
+    "Ascensions per 100 games": 2.1307002728335718,
+    "Ascensions per 100 deep games": 30.540037243947857,
+    "Speed boots, asc %": 73.71794871794873,
+    "Dragon scale mail, asc %": 92.3076923076923,
+    "Two-weapon active, asc %": 42.30769230769231,
+    "Marker carried, asc %": 80.76923076923077,
+    "Ascension turn, median": 55278.0,
+    "Travel median ratio asc/ord": 7.945535150995633,
+    "Farlook median ratio asc/ord": 12.828897695086406,
+    "Swap median ratio asc/ord": 2.590717843062239
+   },
+   "Casters": {
+    "Ascensions per 100 games": 1.3511172700502339,
+    "Ascensions per 100 deep games": 38.048780487804876,
+    "Speed boots, asc %": 77.02702702702703,
+    "Dragon scale mail, asc %": 97.2972972972973,
+    "Two-weapon active, asc %": 0.0,
+    "Marker carried, asc %": 87.83783783783784,
+    "Ascension turn, median": 58665.0,
+    "Travel median ratio asc/ord": 16.311028092151044,
+    "Farlook median ratio asc/ord": 2.6880931765740033,
+    "Swap median ratio asc/ord": null
+   },
+   "Skirmishers": {
+    "Ascensions per 100 games": 2.4015369836695486,
+    "Ascensions per 100 deep games": 39.0625,
+    "Speed boots, asc %": 76.19047619047619,
+    "Dragon scale mail, asc %": 100.0,
+    "Two-weapon active, asc %": 76.19047619047619,
+    "Marker carried, asc %": 90.47619047619048,
+    "Ascension turn, median": 54184,
+    "Travel median ratio asc/ord": 4.017883403736706,
+    "Farlook median ratio asc/ord": 3.178799018332885,
+    "Swap median ratio asc/ord": 13.400066669401044
+   },
+   "Weak starts": {
+    "Ascensions per 100 games": 2.231703314735806,
+    "Ascensions per 100 deep games": 50.0,
+    "Speed boots, asc %": 74.6268656716418,
+    "Dragon scale mail, asc %": 97.01492537313433,
+    "Two-weapon active, asc %": 62.68656716417911,
+    "Marker carried, asc %": 77.61194029850746,
+    "Ascension turn, median": 59030,
+    "Travel median ratio asc/ord": null,
+    "Farlook median ratio asc/ord": 25.44436095692852,
+    "Swap median ratio asc/ord": 11.119551566356058
+   }
+  }
+ }
+}

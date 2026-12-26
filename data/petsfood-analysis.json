@@ -1,0 +1,6688 @@
+{
+ "n_games": {
+  "ascended": 334,
+  "near": 460,
+  "other": 700
+ },
+ "n_acct": {
+  "ascended": 124,
+  "near": 213,
+  "other": 244
+ },
+ "first": {
+  "pet kills a monster in view": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 32,
+    "median": 174,
+    "q1": 10,
+    "q3": 540,
+    "median_ci": [
+     10,
+     498.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.572
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 185,
+    "median": 220,
+    "q1": 58,
+    "q3": 697,
+    "median_ci": [
+     166,
+     303
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.648
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 512,
+    "median": 262,
+    "q1": 54,
+    "q3": 707,
+    "median_ci": [
+     209,
+     308
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.804
+   }
+  },
+  "pet eats a corpse": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 29,
+    "median": 344,
+    "q1": 146,
+    "q3": 842,
+    "median_ci": [
+     230,
+     655
+    ],
+    "dlvl_med": 2,
+    "xl_med": 1,
+    "share_any_all": 0.293
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 158,
+    "median": 292,
+    "q1": 86,
+    "q3": 587,
+    "median_ci": [
+     258,
+     355
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.483
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 445,
+    "median": 322,
+    "q1": 109,
+    "q3": 759,
+    "median_ci": [
+     290.0,
+     357
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.699
+   }
+  },
+  "pet eats non-corpse food (fed)": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 20,
+    "median": 1294,
+    "q1": 319,
+    "q3": 1747,
+    "median_ci": [
+     342,
+     1378
+    ],
+    "dlvl_med": 3,
+    "xl_med": 3,
+    "share_any_all": 0.087
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 109,
+    "median": 1403,
+    "q1": 514,
+    "q3": 2568,
+    "median_ci": [
+     1096,
+     1781.5
+    ],
+    "dlvl_med": 3,
+    "xl_med": 3,
+    "share_any_all": 0.289
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 274,
+    "median": 1106,
+    "q1": 501,
+    "q3": 2289,
+    "median_ci": [
+     1006.5,
+     1307.0
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.417
+   }
+  },
+  "first swap places with pet": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 25,
+    "median": 15,
+    "q1": 1,
+    "q3": 61,
+    "median_ci": [
+     1,
+     37.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.275
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 170,
+    "median": 26,
+    "q1": 4,
+    "q3": 76,
+    "median_ci": [
+     20.0,
+     36
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.507
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 457,
+    "median": 25,
+    "q1": 4,
+    "q3": 72,
+    "median_ci": [
+     19.0,
+     30.5
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.714
+   }
+  },
+  "pet grows up": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 19,
+    "median": 2484,
+    "q1": 1474,
+    "q3": 3781,
+    "median_ci": [
+     1993,
+     3781.0
+    ],
+    "dlvl_med": 4,
+    "xl_med": 4,
+    "share_any_all": 0.075
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 68,
+    "median": 2409,
+    "q1": 1360,
+    "q3": 3846,
+    "median_ci": [
+     2045,
+     2826.0
+    ],
+    "dlvl_med": 5,
+    "xl_med": 5,
+    "share_any_all": 0.17
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 178,
+    "median": 2522,
+    "q1": 1956,
+    "q3": 3758,
+    "median_ci": [
+     2367.0,
+     2632
+    ],
+    "dlvl_med": 4,
+    "xl_med": 5,
+    "share_any_all": 0.264
+   }
+  },
+  "sad feeling (pet died out of sight)": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 7,
+    "median": 13335,
+    "q1": 8339,
+    "q3": 51018,
+    "median_ci": [
+     6749.5,
+     51018
+    ],
+    "dlvl_med": 5,
+    "xl_med": 10,
+    "share_any_all": 0.132
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 18,
+    "median": 6369,
+    "q1": 1240,
+    "q3": 8427,
+    "median_ci": [
+     1336,
+     7508.0
+    ],
+    "dlvl_med": 6,
+    "xl_med": 8,
+    "share_any_all": 0.067
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 32,
+    "median": 3705,
+    "q1": 1826,
+    "q3": 6383,
+    "median_ci": [
+     2052,
+     5152.5
+    ],
+    "dlvl_med": 5,
+    "xl_med": 5,
+    "share_any_all": 0.056
+   }
+  },
+  "hero eats a corpse": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 31,
+    "median": 455,
+    "q1": 230,
+    "q3": 1060,
+    "median_ci": [
+     282,
+     739.0
+    ],
+    "dlvl_med": 2,
+    "xl_med": 2,
+    "share_any_all": 0.386
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 193,
+    "median": 380,
+    "q1": 120,
+    "q3": 842,
+    "median_ci": [
+     307,
+     639.0
+    ],
+    "dlvl_med": 2,
+    "xl_med": 1,
+    "share_any_all": 0.726
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 546,
+    "median": 251,
+    "q1": 76,
+    "q3": 658,
+    "median_ci": [
+     226,
+     305.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.879
+   }
+  },
+  "hero finishes a meal": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 32,
+    "median": 462,
+    "q1": 230,
+    "q3": 743,
+    "median_ci": [
+     282,
+     730
+    ],
+    "dlvl_med": 2,
+    "xl_med": 1,
+    "share_any_all": 0.455
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 198,
+    "median": 363,
+    "q1": 115,
+    "q3": 742,
+    "median_ci": [
+     264,
+     501.0
+    ],
+    "dlvl_med": 2,
+    "xl_med": 1,
+    "share_any_all": 0.785
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 554,
+    "median": 240,
+    "q1": 76,
+    "q3": 612,
+    "median_ci": [
+     210.5,
+     277
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.897
+   }
+  },
+  "eat prompt (inventory)": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 33,
+    "median": 733,
+    "q1": 584,
+    "q3": 935,
+    "median_ci": [
+     670.0,
+     811.5
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.497
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 180,
+    "median": 791,
+    "q1": 694,
+    "q3": 1083,
+    "median_ci": [
+     757.5,
+     847.5
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.713
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 503,
+    "median": 837,
+    "q1": 704,
+    "q3": 1208,
+    "median_ci": [
+     802,
+     889
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.81
+   }
+  },
+  "first Hungry": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 31,
+    "median": 737,
+    "q1": 728,
+    "q3": 1051,
+    "median_ci": [
+     732,
+     973
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.461
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 179,
+    "median": 820,
+    "q1": 736,
+    "q3": 1124,
+    "median_ci": [
+     758,
+     921.0
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.672
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 503,
+    "median": 931,
+    "q1": 739,
+    "q3": 1240,
+    "median_ci": [
+     852.0,
+     972.0
+    ],
+    "dlvl_med": 3,
+    "xl_med": 2,
+    "share_any_all": 0.809
+   }
+  },
+  "first Weak": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 20,
+    "median": 5870,
+    "q1": 2839,
+    "q3": 11244,
+    "median_ci": [
+     3807,
+     16761.0
+    ],
+    "dlvl_med": 5,
+    "xl_med": 7,
+    "share_any_all": 0.213
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 114,
+    "median": 1653,
+    "q1": 1082,
+    "q3": 2857,
+    "median_ci": [
+     1434,
+     2015.0
+    ],
+    "dlvl_med": 4,
+    "xl_med": 4,
+    "share_any_all": 0.359
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 329,
+    "median": 1658,
+    "q1": 1077,
+    "q3": 2857,
+    "median_ci": [
+     1466.0,
+     1897.0
+    ],
+    "dlvl_med": 3,
+    "xl_med": 4,
+    "share_any_all": 0.521
+   }
+  },
+  "Fainting": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 2,
+    "median": 51662,
+    "q1": 1989,
+    "q3": 51662,
+    "median_ci": null,
+    "dlvl_med": 35,
+    "xl_med": 18,
+    "share_any_all": 0.021
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 36,
+    "median": 2914,
+    "q1": 1969,
+    "q3": 4490,
+    "median_ci": [
+     2486.0,
+     3540.5
+    ],
+    "dlvl_med": 5,
+    "xl_med": 5,
+    "share_any_all": 0.093
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 109,
+    "median": 2761,
+    "q1": 1365,
+    "q3": 4292,
+    "median_ci": [
+     2181,
+     3251.0
+    ],
+    "dlvl_med": 3,
+    "xl_med": 5,
+    "share_any_all": 0.174
+   }
+  },
+  "hero kills a monster": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 35,
+    "median": 26,
+    "q1": 11,
+    "q3": 109,
+    "median_ci": [
+     17.0,
+     50.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.614
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 201,
+    "median": 27,
+    "q1": 5,
+    "q3": 75,
+    "median_ci": [
+     19.0,
+     34.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.948
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 584,
+    "median": 25,
+    "q1": 3,
+    "q3": 80,
+    "median_ci": [
+     19,
+     30.0
+    ],
+    "dlvl_med": 1,
+    "xl_med": 1,
+    "share_any_all": 0.953
+   }
+  },
+  "mount a steed": {
+   "ascended": {
+    "n_fromstart": 36,
+    "n_event": 2,
+    "median": 2822,
+    "q1": 1017,
+    "q3": 2822,
+    "median_ci": null,
+    "dlvl_med": 3,
+    "xl_med": 5,
+    "share_any_all": 0.018
+   },
+   "near": {
+    "n_fromstart": 210,
+    "n_event": 11,
+    "median": 1133,
+    "q1": 920,
+    "q3": 6799,
+    "median_ci": [
+     402,
+     6799.0
+    ],
+    "dlvl_med": 4,
+    "xl_med": 3,
+    "share_any_all": 0.035
+   },
+   "other": {
+    "n_fromstart": 608,
+    "n_event": 2,
+    "median": 3008,
+    "q1": 37,
+    "q3": 3008,
+    "median_ci": null,
+    "dlvl_med": 3,
+    "xl_med": 5,
+    "share_any_all": 0.003
+   }
+  }
+ },
+ "rates": {
+  "pet kills (monster-killed lines)": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 5.53,
+     "pooled_ci": [
+      2.53,
+      8.05
+     ],
+     "median": 2.52,
+     "median_ci": [
+      1.53,
+      5.13
+     ],
+     "share_any": 0.875,
+     "top_share": 0.57
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 5.37,
+     "pooled_ci": [
+      1.49,
+      7.95
+     ],
+     "median": 1.67,
+     "median_ci": [
+      0.36,
+      3.33
+     ],
+     "share_any": 0.8,
+     "top_share": 0.69
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 3.22,
+     "pooled_ci": [
+      1.67,
+      4.81
+     ],
+     "median": 2.1,
+     "median_ci": [
+      0.6,
+      4.96
+     ],
+     "share_any": 1.0,
+     "top_share": 0.4
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 2.14,
+     "pooled_ci": [
+      1.21,
+      3.5
+     ],
+     "median": 2.14,
+     "median_ci": [
+      0.64,
+      5.51
+     ],
+     "share_any": 1.0,
+     "top_share": 0.3
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 6.64,
+     "pooled_ci": [
+      5.24,
+      8.74
+     ],
+     "median": 6.57,
+     "median_ci": [
+      4.76,
+      11.78
+     ],
+     "share_any": 0.967,
+     "top_share": 0.1
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 3.47,
+     "pooled_ci": [
+      2.85,
+      4.12
+     ],
+     "median": 2.0,
+     "median_ci": [
+      1.56,
+      2.62
+     ],
+     "share_any": 0.94,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 3.03,
+     "pooled_ci": [
+      2.36,
+      3.84
+     ],
+     "median": 1.37,
+     "median_ci": [
+      1.01,
+      2.24
+     ],
+     "share_any": 0.849,
+     "top_share": 0.1
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 1.36,
+     "pooled_ci": [
+      1.08,
+      1.71
+     ],
+     "median": 0.69,
+     "median_ci": [
+      0.38,
+      1.04
+     ],
+     "share_any": 0.828,
+     "top_share": 0.17
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.72,
+     "pooled_ci": [
+      0.38,
+      1.3
+     ],
+     "median": 0.38,
+     "median_ci": [
+      0.19,
+      0.53
+     ],
+     "share_any": 0.681,
+     "top_share": 0.27
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 1.74,
+     "pooled_ci": [
+      1.1,
+      2.64
+     ],
+     "median": 0.56,
+     "median_ci": [
+      0.37,
+      1.2
+     ],
+     "share_any": 0.7,
+     "top_share": 0.11
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 2.83,
+     "pooled_ci": [
+      2.41,
+      3.36
+     ],
+     "median": 2.5,
+     "median_ci": [
+      2.23,
+      3.0
+     ],
+     "share_any": 0.941,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 2.63,
+     "pooled_ci": [
+      2.2,
+      3.11
+     ],
+     "median": 1.94,
+     "median_ci": [
+      1.68,
+      2.5
+     ],
+     "share_any": 0.901,
+     "top_share": 0.08
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 1.97,
+     "pooled_ci": [
+      1.49,
+      2.64
+     ],
+     "median": 1.41,
+     "median_ci": [
+      1.16,
+      2.23
+     ],
+     "share_any": 0.821,
+     "top_share": 0.09
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.61,
+     "pooled_ci": [
+      0.25,
+      1.38
+     ],
+     "median": 0.39,
+     "median_ci": [
+      0.06,
+      0.7
+     ],
+     "share_any": 0.714,
+     "top_share": 0.32
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "hero kills": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 16.64,
+     "pooled_ci": [
+      12.56,
+      21.88
+     ],
+     "median": 17.18,
+     "median_ci": [
+      14.53,
+      22.31
+     ],
+     "share_any": 1.0,
+     "top_share": 0.3
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 18.02,
+     "pooled_ci": [
+      14.89,
+      23.03
+     ],
+     "median": 20.34,
+     "median_ci": [
+      13.33,
+      25.0
+     ],
+     "share_any": 1.0,
+     "top_share": 0.25
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 21.45,
+     "pooled_ci": [
+      18.68,
+      25.67
+     ],
+     "median": 25.2,
+     "median_ci": [
+      19.0,
+      27.18
+     ],
+     "share_any": 1.0,
+     "top_share": 0.28
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 22.29,
+     "pooled_ci": [
+      17.45,
+      27.17
+     ],
+     "median": 23.3,
+     "median_ci": [
+      14.7,
+      29.59
+     ],
+     "share_any": 0.917,
+     "top_share": 0.23
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 53.9,
+     "pooled_ci": [
+      48.43,
+      59.88
+     ],
+     "median": 57.26,
+     "median_ci": [
+      49.49,
+      61.58
+     ],
+     "share_any": 1.0,
+     "top_share": 0.2
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 16.87,
+     "pooled_ci": [
+      15.53,
+      18.26
+     ],
+     "median": 16.51,
+     "median_ci": [
+      15.78,
+      17.51
+     ],
+     "share_any": 0.98,
+     "top_share": 0.07
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 21.93,
+     "pooled_ci": [
+      19.36,
+      24.26
+     ],
+     "median": 20.67,
+     "median_ci": [
+      16.24,
+      22.81
+     ],
+     "share_any": 0.945,
+     "top_share": 0.09
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 23.25,
+     "pooled_ci": [
+      21.19,
+      25.55
+     ],
+     "median": 20.87,
+     "median_ci": [
+      18.2,
+      22.9
+     ],
+     "share_any": 0.948,
+     "top_share": 0.13
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 21.63,
+     "pooled_ci": [
+      15.6,
+      29.44
+     ],
+     "median": 27.85,
+     "median_ci": [
+      22.93,
+      30.16
+     ],
+     "share_any": 0.957,
+     "top_share": 0.19
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 31.15,
+     "pooled_ci": [
+      25.61,
+      37.62
+     ],
+     "median": 34.47,
+     "median_ci": [
+      28.41,
+      39.53
+     ],
+     "share_any": 0.975,
+     "top_share": 0.12
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 14.04,
+     "pooled_ci": [
+      13.11,
+      14.96
+     ],
+     "median": 14.01,
+     "median_ci": [
+      13.39,
+      14.54
+     ],
+     "share_any": 0.995,
+     "top_share": 0.04
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 16.68,
+     "pooled_ci": [
+      15.0,
+      18.21
+     ],
+     "median": 15.98,
+     "median_ci": [
+      13.67,
+      17.13
+     ],
+     "share_any": 0.987,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 17.42,
+     "pooled_ci": [
+      15.61,
+      19.29
+     ],
+     "median": 17.45,
+     "median_ci": [
+      16.09,
+      18.6
+     ],
+     "share_any": 0.992,
+     "top_share": 0.1
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 17.14,
+     "pooled_ci": [
+      12.77,
+      23.58
+     ],
+     "median": 20.35,
+     "median_ci": [
+      10.0,
+      21.66
+     ],
+     "share_any": 0.952,
+     "top_share": 0.2
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 7.16,
+     "pooled_ci": [
+      1.5,
+      18.09
+     ],
+     "median": 17.19,
+     "median_ci": [
+      0.0,
+      19.45
+     ],
+     "share_any": 0.667,
+     "top_share": 0.73
+    }
+   }
+  },
+  "pet fed (non-corpse eaten)": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.48,
+     "pooled_ci": [
+      0.32,
+      0.63
+     ],
+     "median": 0.28,
+     "median_ci": [
+      0.0,
+      0.72
+     ],
+     "share_any": 0.562,
+     "top_share": 0.36
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.3,
+     "pooled_ci": [
+      0.13,
+      0.41
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.3
+     ],
+     "share_any": 0.333,
+     "top_share": 0.46
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.33,
+     "pooled_ci": [
+      0.17,
+      0.44
+     ],
+     "median": 0.2,
+     "median_ci": [
+      0.0,
+      0.35
+     ],
+     "share_any": 0.727,
+     "top_share": 0.59
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.08,
+     "pooled_ci": [
+      0.01,
+      0.17
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.07
+     ],
+     "share_any": 0.333,
+     "top_share": 0.59
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.133,
+     "top_share": 0.21
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.41,
+     "pooled_ci": [
+      0.33,
+      0.49
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.27
+     ],
+     "share_any": 0.47,
+     "top_share": 0.09
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.25,
+     "pooled_ci": [
+      0.17,
+      0.34
+     ],
+     "median": 0.08,
+     "median_ci": [
+      0.0,
+      0.2
+     ],
+     "share_any": 0.534,
+     "top_share": 0.12
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.12,
+     "pooled_ci": [
+      0.08,
+      0.17
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.08
+     ],
+     "share_any": 0.414,
+     "top_share": 0.19
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.16,
+     "pooled_ci": [
+      0.05,
+      0.38
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.234,
+     "top_share": 0.5
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.09,
+     "pooled_ci": [
+      0.04,
+      0.18
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.15,
+     "top_share": 0.38
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.38,
+     "pooled_ci": [
+      0.32,
+      0.44
+     ],
+     "median": 0.21,
+     "median_ci": [
+      0.07,
+      0.25
+     ],
+     "share_any": 0.567,
+     "top_share": 0.06
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.2,
+     "pooled_ci": [
+      0.16,
+      0.24
+     ],
+     "median": 0.1,
+     "median_ci": [
+      0.0,
+      0.17
+     ],
+     "share_any": 0.533,
+     "top_share": 0.07
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.17,
+     "pooled_ci": [
+      0.13,
+      0.23
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.415,
+     "top_share": 0.12
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.08,
+     "pooled_ci": [
+      0.01,
+      0.21
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.19,
+     "top_share": 0.6
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "pet eats corpse": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 3.3,
+     "pooled_ci": [
+      2.47,
+      4.13
+     ],
+     "median": 2.5,
+     "median_ci": [
+      1.28,
+      3.71
+     ],
+     "share_any": 0.812,
+     "top_share": 0.28
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 3.35,
+     "pooled_ci": [
+      1.7,
+      4.11
+     ],
+     "median": 0.33,
+     "median_ci": [
+      0.0,
+      4.41
+     ],
+     "share_any": 0.533,
+     "top_share": 0.5
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 2.55,
+     "pooled_ci": [
+      1.62,
+      3.71
+     ],
+     "median": 1.97,
+     "median_ci": [
+      0.0,
+      5.9
+     ],
+     "share_any": 0.727,
+     "top_share": 0.27
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 1.07,
+     "pooled_ci": [
+      0.44,
+      1.84
+     ],
+     "median": 0.28,
+     "median_ci": [
+      0.0,
+      1.56
+     ],
+     "share_any": 0.583,
+     "top_share": 0.32
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.87,
+     "pooled_ci": [
+      0.51,
+      1.38
+     ],
+     "median": 0.04,
+     "median_ci": [
+      0.0,
+      0.21
+     ],
+     "share_any": 0.517,
+     "top_share": 0.21
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 1.99,
+     "pooled_ci": [
+      1.65,
+      2.29
+     ],
+     "median": 1.88,
+     "median_ci": [
+      1.5,
+      2.0
+     ],
+     "share_any": 0.86,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 1.77,
+     "pooled_ci": [
+      1.48,
+      2.09
+     ],
+     "median": 1.5,
+     "median_ci": [
+      1.08,
+      2.0
+     ],
+     "share_any": 0.795,
+     "top_share": 0.06
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.85,
+     "pooled_ci": [
+      0.62,
+      1.12
+     ],
+     "median": 0.4,
+     "median_ci": [
+      0.27,
+      0.82
+     ],
+     "share_any": 0.655,
+     "top_share": 0.1
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.56,
+     "pooled_ci": [
+      0.29,
+      1.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.22
+     ],
+     "share_any": 0.383,
+     "top_share": 0.16
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.67,
+     "pooled_ci": [
+      0.43,
+      1.08
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.35,
+     "top_share": 0.14
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 1.64,
+     "pooled_ci": [
+      1.45,
+      1.84
+     ],
+     "median": 1.66,
+     "median_ci": [
+      1.46,
+      1.83
+     ],
+     "share_any": 0.888,
+     "top_share": 0.04
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 1.74,
+     "pooled_ci": [
+      1.5,
+      2.0
+     ],
+     "median": 1.96,
+     "median_ci": [
+      1.67,
+      2.33
+     ],
+     "share_any": 0.789,
+     "top_share": 0.04
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 1.44,
+     "pooled_ci": [
+      1.12,
+      1.81
+     ],
+     "median": 1.57,
+     "median_ci": [
+      1.01,
+      1.84
+     ],
+     "share_any": 0.707,
+     "top_share": 0.06
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.37,
+     "pooled_ci": [
+      0.14,
+      0.89
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.8
+     ],
+     "share_any": 0.476,
+     "top_share": 0.23
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "swap places": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 8.51,
+     "pooled_ci": [
+      6.14,
+      11.97
+     ],
+     "median": 7.77,
+     "median_ci": [
+      3.0,
+      11.6
+     ],
+     "share_any": 0.812,
+     "top_share": 0.29
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 3.84,
+     "pooled_ci": [
+      2.31,
+      5.94
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      4.67
+     ],
+     "share_any": 0.467,
+     "top_share": 0.23
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 3.79,
+     "pooled_ci": [
+      1.45,
+      7.53
+     ],
+     "median": 1.1,
+     "median_ci": [
+      0.0,
+      4.8
+     ],
+     "share_any": 0.636,
+     "top_share": 0.48
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 1.25,
+     "pooled_ci": [
+      0.29,
+      2.55
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      2.97
+     ],
+     "share_any": 0.417,
+     "top_share": 0.49
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 1.77,
+     "pooled_ci": [
+      0.84,
+      3.13
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.57
+     ],
+     "share_any": 0.483,
+     "top_share": 0.32
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 9.78,
+     "pooled_ci": [
+      8.2,
+      11.31
+     ],
+     "median": 8.16,
+     "median_ci": [
+      7.14,
+      10.51
+     ],
+     "share_any": 0.86,
+     "top_share": 0.07
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 5.11,
+     "pooled_ci": [
+      3.92,
+      6.43
+     ],
+     "median": 2.62,
+     "median_ci": [
+      2.0,
+      4.57
+     ],
+     "share_any": 0.726,
+     "top_share": 0.13
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 3.05,
+     "pooled_ci": [
+      1.94,
+      4.36
+     ],
+     "median": 1.63,
+     "median_ci": [
+      0.6,
+      3.43
+     ],
+     "share_any": 0.672,
+     "top_share": 0.1
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 2.09,
+     "pooled_ci": [
+      0.82,
+      4.36
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.383,
+     "top_share": 0.43
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 1.45,
+     "pooled_ci": [
+      0.87,
+      2.25
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.338,
+     "top_share": 0.19
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 8.91,
+     "pooled_ci": [
+      7.83,
+      10.2
+     ],
+     "median": 10.09,
+     "median_ci": [
+      8.0,
+      11.93
+     ],
+     "share_any": 0.829,
+     "top_share": 0.04
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 5.33,
+     "pooled_ci": [
+      4.42,
+      6.39
+     ],
+     "median": 4.95,
+     "median_ci": [
+      3.45,
+      6.33
+     ],
+     "share_any": 0.743,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 3.8,
+     "pooled_ci": [
+      2.69,
+      5.27
+     ],
+     "median": 2.92,
+     "median_ci": [
+      1.37,
+      5.25
+     ],
+     "share_any": 0.667,
+     "top_share": 0.1
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 2.24,
+     "pooled_ci": [
+      0.74,
+      6.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      7.56
+     ],
+     "share_any": 0.429,
+     "top_share": 0.34
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "pet grows up": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.2,
+     "pooled_ci": [
+      0.07,
+      0.31
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.18
+     ],
+     "share_any": 0.312,
+     "top_share": 0.53
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.31,
+     "pooled_ci": [
+      0.05,
+      0.48
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.33
+     ],
+     "share_any": 0.4,
+     "top_share": 0.74
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.0,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.05
+     ],
+     "share_any": 0.273,
+     "top_share": 0.33
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.0,
+      0.06
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.167,
+     "top_share": 0.8
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.15,
+     "top_share": 0.29
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.12,
+     "pooled_ci": [
+      0.06,
+      0.18
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.16,
+     "top_share": 0.2
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.14,
+     "pooled_ci": [
+      0.1,
+      0.19
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.384,
+     "top_share": 0.14
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.05,
+     "pooled_ci": [
+      0.03,
+      0.07
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.259,
+     "top_share": 0.11
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.03,
+     "pooled_ci": [
+      0.01,
+      0.06
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.17,
+     "top_share": 0.18
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.075,
+     "top_share": 0.29
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.08,
+     "pooled_ci": [
+      0.05,
+      0.12
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.166,
+     "top_share": 0.2
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.15,
+     "pooled_ci": [
+      0.12,
+      0.18
+     ],
+     "median": 0.06,
+     "median_ci": [
+      0.0,
+      0.15
+     ],
+     "share_any": 0.526,
+     "top_share": 0.06
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.06,
+     "pooled_ci": [
+      0.04,
+      0.09
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.252,
+     "top_share": 0.17
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "sad feeling": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.067,
+     "top_share": 1.0
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.03,
+     "pooled_ci": [
+      0.0,
+      0.05
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.182,
+     "top_share": 0.83
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.13,
+     "pooled_ci": [
+      0.07,
+      0.23
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.01
+     ],
+     "share_any": 0.4,
+     "top_share": 0.24
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.05
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.07,
+     "top_share": 0.33
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.014,
+     "top_share": 1.0
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.121,
+     "top_share": 0.23
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.085,
+     "top_share": 0.4
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.19,
+     "pooled_ci": [
+      0.02,
+      0.53
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.125,
+     "top_share": 0.84
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.053,
+     "top_share": 0.24
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.059,
+     "top_share": 0.29
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.122,
+     "top_share": 0.19
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.048,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "hungry": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 1.31,
+     "pooled_ci": [
+      0.91,
+      1.58
+     ],
+     "median": 1.0,
+     "median_ci": [
+      0.5,
+      1.42
+     ],
+     "share_any": 0.812,
+     "top_share": 0.34
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 1.61,
+     "pooled_ci": [
+      1.11,
+      1.88
+     ],
+     "median": 1.33,
+     "median_ci": [
+      1.0,
+      1.67
+     ],
+     "share_any": 0.867,
+     "top_share": 0.46
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 1.41,
+     "pooled_ci": [
+      1.03,
+      1.67
+     ],
+     "median": 1.0,
+     "median_ci": [
+      0.76,
+      1.9
+     ],
+     "share_any": 1.0,
+     "top_share": 0.39
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 1.7,
+     "pooled_ci": [
+      1.18,
+      2.1
+     ],
+     "median": 1.35,
+     "median_ci": [
+      0.47,
+      2.25
+     ],
+     "share_any": 0.917,
+     "top_share": 0.29
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 2.07,
+     "pooled_ci": [
+      1.66,
+      2.64
+     ],
+     "median": 2.08,
+     "median_ci": [
+      1.29,
+      2.79
+     ],
+     "share_any": 0.917,
+     "top_share": 0.15
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 1.25,
+     "pooled_ci": [
+      1.12,
+      1.36
+     ],
+     "median": 1.14,
+     "median_ci": [
+      1.0,
+      1.35
+     ],
+     "share_any": 0.93,
+     "top_share": 0.06
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 1.38,
+     "pooled_ci": [
+      1.26,
+      1.52
+     ],
+     "median": 1.33,
+     "median_ci": [
+      1.22,
+      1.5
+     ],
+     "share_any": 0.959,
+     "top_share": 0.08
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 1.13,
+     "pooled_ci": [
+      0.92,
+      1.3
+     ],
+     "median": 1.01,
+     "median_ci": [
+      0.9,
+      1.18
+     ],
+     "share_any": 0.948,
+     "top_share": 0.22
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 1.03,
+     "pooled_ci": [
+      0.74,
+      1.2
+     ],
+     "median": 0.79,
+     "median_ci": [
+      0.57,
+      1.08
+     ],
+     "share_any": 0.766,
+     "top_share": 0.38
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 1.14,
+     "pooled_ci": [
+      0.9,
+      1.42
+     ],
+     "median": 1.04,
+     "median_ci": [
+      0.72,
+      1.27
+     ],
+     "share_any": 0.8,
+     "top_share": 0.18
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 1.17,
+     "pooled_ci": [
+      1.08,
+      1.27
+     ],
+     "median": 1.04,
+     "median_ci": [
+      1.0,
+      1.25
+     ],
+     "share_any": 0.936,
+     "top_share": 0.05
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 1.47,
+     "pooled_ci": [
+      1.39,
+      1.54
+     ],
+     "median": 1.46,
+     "median_ci": [
+      1.33,
+      1.58
+     ],
+     "share_any": 0.961,
+     "top_share": 0.06
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 1.28,
+     "pooled_ci": [
+      1.16,
+      1.41
+     ],
+     "median": 1.13,
+     "median_ci": [
+      1.03,
+      1.3
+     ],
+     "share_any": 0.927,
+     "top_share": 0.12
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.91,
+     "pooled_ci": [
+      0.64,
+      1.08
+     ],
+     "median": 0.65,
+     "median_ci": [
+      0.42,
+      1.05
+     ],
+     "share_any": 0.857,
+     "top_share": 0.31
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 1.64,
+     "pooled_ci": [
+      1.54,
+      1.81
+     ],
+     "median": 1.54,
+     "median_ci": [
+      1.54,
+      1.85
+     ],
+     "share_any": 1.0,
+     "top_share": 0.56
+    }
+   }
+  },
+  "weak": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.12,
+     "pooled_ci": [
+      0.02,
+      0.2
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.188,
+     "top_share": 0.78
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.23,
+     "pooled_ci": [
+      0.04,
+      0.36
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.17
+     ],
+     "share_any": 0.333,
+     "top_share": 0.75
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.18,
+     "pooled_ci": [
+      0.02,
+      0.31
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.1
+     ],
+     "share_any": 0.455,
+     "top_share": 0.88
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.12,
+     "pooled_ci": [
+      0.05,
+      0.19
+     ],
+     "median": 0.07,
+     "median_ci": [
+      0.0,
+      0.13
+     ],
+     "share_any": 0.583,
+     "top_share": 0.38
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.31,
+     "pooled_ci": [
+      0.16,
+      0.54
+     ],
+     "median": 0.09,
+     "median_ci": [
+      0.04,
+      0.2
+     ],
+     "share_any": 0.65,
+     "top_share": 0.36
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.32,
+     "pooled_ci": [
+      0.24,
+      0.41
+     ],
+     "median": 0.11,
+     "median_ci": [
+      0.0,
+      0.25
+     ],
+     "share_any": 0.51,
+     "top_share": 0.12
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.38,
+     "pooled_ci": [
+      0.29,
+      0.49
+     ],
+     "median": 0.11,
+     "median_ci": [
+      0.0,
+      0.33
+     ],
+     "share_any": 0.548,
+     "top_share": 0.09
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.27,
+     "pooled_ci": [
+      0.17,
+      0.36
+     ],
+     "median": 0.02,
+     "median_ci": [
+      0.0,
+      0.19
+     ],
+     "share_any": 0.5,
+     "top_share": 0.32
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.3,
+     "pooled_ci": [
+      0.08,
+      0.47
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.277,
+     "top_share": 0.7
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.26,
+     "pooled_ci": [
+      0.16,
+      0.35
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.07
+     ],
+     "share_any": 0.425,
+     "top_share": 0.33
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.32,
+     "pooled_ci": [
+      0.26,
+      0.39
+     ],
+     "median": 0.08,
+     "median_ci": [
+      0.0,
+      0.15
+     ],
+     "share_any": 0.519,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.52,
+     "pooled_ci": [
+      0.43,
+      0.6
+     ],
+     "median": 0.33,
+     "median_ci": [
+      0.24,
+      0.48
+     ],
+     "share_any": 0.664,
+     "top_share": 0.06
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.51,
+     "pooled_ci": [
+      0.42,
+      0.6
+     ],
+     "median": 0.33,
+     "median_ci": [
+      0.14,
+      0.43
+     ],
+     "share_any": 0.618,
+     "top_share": 0.14
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.39,
+     "pooled_ci": [
+      0.15,
+      0.53
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.26
+     ],
+     "share_any": 0.381,
+     "top_share": 0.52
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.87,
+     "pooled_ci": [
+      0.29,
+      1.19
+     ],
+     "median": 1.02,
+     "median_ci": [
+      0.17,
+      1.2
+     ],
+     "share_any": 1.0,
+     "top_share": 0.82
+    }
+   }
+  },
+  "faint": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.05
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.062,
+     "top_share": 1.0
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.091,
+     "top_share": 1.0
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.083,
+     "top_share": 0.58
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.04,
+     "pooled_ci": [
+      0.02,
+      0.06
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.09,
+     "top_share": 0.21
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.08,
+     "pooled_ci": [
+      0.05,
+      0.11
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.219,
+     "top_share": 0.16
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.05,
+     "pooled_ci": [
+      0.02,
+      0.1
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.172,
+     "top_share": 0.3
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.087,
+     "top_share": 0.3
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.06,
+     "pooled_ci": [
+      0.04,
+      0.1
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.166,
+     "top_share": 0.22
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.09,
+     "pooled_ci": [
+      0.07,
+      0.12
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.27,
+     "top_share": 0.1
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.23,
+     "pooled_ci": [
+      0.13,
+      0.39
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.285,
+     "top_share": 0.26
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.05,
+     "pooled_ci": [
+      0.0,
+      0.08
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.09
+     ],
+     "share_any": 0.333,
+     "top_share": 1.0
+    }
+   }
+  },
+  "hero corpse meals": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 3.11,
+     "pooled_ci": [
+      2.33,
+      4.12
+     ],
+     "median": 2.77,
+     "median_ci": [
+      2.11,
+      4.56
+     ],
+     "share_any": 1.0,
+     "top_share": 0.3
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 3.2,
+     "pooled_ci": [
+      2.01,
+      4.1
+     ],
+     "median": 3.0,
+     "median_ci": [
+      1.67,
+      4.4
+     ],
+     "share_any": 0.867,
+     "top_share": 0.47
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 2.53,
+     "pooled_ci": [
+      1.58,
+      3.2
+     ],
+     "median": 2.11,
+     "median_ci": [
+      1.07,
+      3.68
+     ],
+     "share_any": 1.0,
+     "top_share": 0.5
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 1.72,
+     "pooled_ci": [
+      0.92,
+      2.55
+     ],
+     "median": 1.64,
+     "median_ci": [
+      0.33,
+      3.0
+     ],
+     "share_any": 0.833,
+     "top_share": 0.43
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 1.54,
+     "pooled_ci": [
+      1.09,
+      2.04
+     ],
+     "median": 1.37,
+     "median_ci": [
+      1.07,
+      1.93
+     ],
+     "share_any": 0.917,
+     "top_share": 0.24
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 2.62,
+     "pooled_ci": [
+      2.27,
+      2.98
+     ],
+     "median": 2.5,
+     "median_ci": [
+      2.13,
+      2.6
+     ],
+     "share_any": 0.98,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 2.78,
+     "pooled_ci": [
+      2.39,
+      3.17
+     ],
+     "median": 2.67,
+     "median_ci": [
+      2.33,
+      3.14
+     ],
+     "share_any": 0.973,
+     "top_share": 0.06
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 2.27,
+     "pooled_ci": [
+      1.88,
+      2.73
+     ],
+     "median": 2.0,
+     "median_ci": [
+      1.76,
+      2.79
+     ],
+     "share_any": 0.966,
+     "top_share": 0.06
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 1.79,
+     "pooled_ci": [
+      1.31,
+      2.46
+     ],
+     "median": 2.07,
+     "median_ci": [
+      1.67,
+      2.36
+     ],
+     "share_any": 0.915,
+     "top_share": 0.1
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 1.6,
+     "pooled_ci": [
+      1.28,
+      2.0
+     ],
+     "median": 1.34,
+     "median_ci": [
+      0.97,
+      1.73
+     ],
+     "share_any": 0.825,
+     "top_share": 0.24
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 2.7,
+     "pooled_ci": [
+      2.46,
+      2.93
+     ],
+     "median": 2.35,
+     "median_ci": [
+      2.07,
+      2.5
+     ],
+     "share_any": 0.957,
+     "top_share": 0.05
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 2.95,
+     "pooled_ci": [
+      2.64,
+      3.27
+     ],
+     "median": 2.62,
+     "median_ci": [
+      2.21,
+      2.99
+     ],
+     "share_any": 0.961,
+     "top_share": 0.07
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 2.51,
+     "pooled_ci": [
+      2.17,
+      2.85
+     ],
+     "median": 2.56,
+     "median_ci": [
+      2.41,
+      2.88
+     ],
+     "share_any": 0.959,
+     "top_share": 0.09
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 1.78,
+     "pooled_ci": [
+      1.23,
+      2.59
+     ],
+     "median": 2.08,
+     "median_ci": [
+      0.98,
+      3.14
+     ],
+     "share_any": 0.952,
+     "top_share": 0.18
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 1.33,
+     "pooled_ci": [
+      0.16,
+      3.47
+     ],
+     "median": 2.05,
+     "median_ci": [
+      0.0,
+      3.71
+     ],
+     "share_any": 0.667,
+     "top_share": 0.85
+    }
+   }
+  },
+  "eat prompts": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 2.0,
+     "pooled_ci": [
+      1.39,
+      2.5
+     ],
+     "median": 1.38,
+     "median_ci": [
+      0.5,
+      2.2
+     ],
+     "share_any": 0.875,
+     "top_share": 0.35
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 2.57,
+     "pooled_ci": [
+      1.73,
+      3.1
+     ],
+     "median": 2.43,
+     "median_ci": [
+      1.33,
+      3.0
+     ],
+     "share_any": 0.867,
+     "top_share": 0.48
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 2.02,
+     "pooled_ci": [
+      1.42,
+      2.41
+     ],
+     "median": 1.8,
+     "median_ci": [
+      0.76,
+      2.33
+     ],
+     "share_any": 0.909,
+     "top_share": 0.46
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 2.58,
+     "pooled_ci": [
+      1.84,
+      3.21
+     ],
+     "median": 2.73,
+     "median_ci": [
+      0.99,
+      3.6
+     ],
+     "share_any": 0.917,
+     "top_share": 0.24
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 2.92,
+     "pooled_ci": [
+      2.3,
+      3.72
+     ],
+     "median": 2.33,
+     "median_ci": [
+      1.89,
+      3.24
+     ],
+     "share_any": 0.95,
+     "top_share": 0.15
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 1.82,
+     "pooled_ci": [
+      1.61,
+      2.04
+     ],
+     "median": 1.5,
+     "median_ci": [
+      1.5,
+      1.85
+     ],
+     "share_any": 0.91,
+     "top_share": 0.07
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 2.0,
+     "pooled_ci": [
+      1.77,
+      2.31
+     ],
+     "median": 1.67,
+     "median_ci": [
+      1.56,
+      2.0
+     ],
+     "share_any": 0.945,
+     "top_share": 0.09
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 1.6,
+     "pooled_ci": [
+      1.37,
+      1.82
+     ],
+     "median": 1.46,
+     "median_ci": [
+      1.32,
+      1.72
+     ],
+     "share_any": 0.983,
+     "top_share": 0.19
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 1.13,
+     "pooled_ci": [
+      0.88,
+      1.41
+     ],
+     "median": 1.04,
+     "median_ci": [
+      0.91,
+      1.47
+     ],
+     "share_any": 0.915,
+     "top_share": 0.29
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 1.55,
+     "pooled_ci": [
+      1.29,
+      1.9
+     ],
+     "median": 1.35,
+     "median_ci": [
+      0.99,
+      1.57
+     ],
+     "share_any": 0.838,
+     "top_share": 0.13
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 1.42,
+     "pooled_ci": [
+      1.29,
+      1.54
+     ],
+     "median": 1.39,
+     "median_ci": [
+      1.24,
+      1.5
+     ],
+     "share_any": 0.904,
+     "top_share": 0.06
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 1.81,
+     "pooled_ci": [
+      1.71,
+      1.92
+     ],
+     "median": 1.79,
+     "median_ci": [
+      1.67,
+      2.0
+     ],
+     "share_any": 0.954,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 1.57,
+     "pooled_ci": [
+      1.34,
+      1.82
+     ],
+     "median": 1.54,
+     "median_ci": [
+      1.36,
+      1.72
+     ],
+     "share_any": 0.911,
+     "top_share": 0.14
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 1.0,
+     "pooled_ci": [
+      0.72,
+      1.39
+     ],
+     "median": 1.04,
+     "median_ci": [
+      0.76,
+      1.71
+     ],
+     "share_any": 0.952,
+     "top_share": 0.24
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 1.33,
+     "pooled_ci": [
+      0.83,
+      2.34
+     ],
+     "median": 2.19,
+     "median_ci": [
+      0.69,
+      2.56
+     ],
+     "share_any": 1.0,
+     "top_share": 0.5
+    }
+   }
+  },
+  "eat from floor prompts": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 3.67,
+     "pooled_ci": [
+      2.65,
+      5.27
+     ],
+     "median": 3.5,
+     "median_ci": [
+      3.0,
+      6.76
+     ],
+     "share_any": 1.0,
+     "top_share": 0.29
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 4.3,
+     "pooled_ci": [
+      2.88,
+      5.43
+     ],
+     "median": 4.33,
+     "median_ci": [
+      2.33,
+      6.04
+     ],
+     "share_any": 0.933,
+     "top_share": 0.43
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 4.54,
+     "pooled_ci": [
+      3.15,
+      5.52
+     ],
+     "median": 4.25,
+     "median_ci": [
+      2.43,
+      5.98
+     ],
+     "share_any": 1.0,
+     "top_share": 0.45
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 3.35,
+     "pooled_ci": [
+      1.76,
+      5.0
+     ],
+     "median": 2.54,
+     "median_ci": [
+      0.9,
+      5.93
+     ],
+     "share_any": 0.917,
+     "top_share": 0.44
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 3.64,
+     "pooled_ci": [
+      2.62,
+      4.76
+     ],
+     "median": 3.27,
+     "median_ci": [
+      2.84,
+      4.34
+     ],
+     "share_any": 0.967,
+     "top_share": 0.24
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 3.13,
+     "pooled_ci": [
+      2.71,
+      3.59
+     ],
+     "median": 3.0,
+     "median_ci": [
+      2.5,
+      3.5
+     ],
+     "share_any": 0.95,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 4.34,
+     "pooled_ci": [
+      3.72,
+      5.0
+     ],
+     "median": 4.67,
+     "median_ci": [
+      3.6,
+      5.17
+     ],
+     "share_any": 0.973,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 3.93,
+     "pooled_ci": [
+      3.22,
+      4.75
+     ],
+     "median": 4.62,
+     "median_ci": [
+      3.33,
+      5.32
+     ],
+     "share_any": 0.983,
+     "top_share": 0.08
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 4.21,
+     "pooled_ci": [
+      2.88,
+      6.04
+     ],
+     "median": 4.41,
+     "median_ci": [
+      3.68,
+      5.02
+     ],
+     "share_any": 0.915,
+     "top_share": 0.12
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 3.79,
+     "pooled_ci": [
+      3.04,
+      4.74
+     ],
+     "median": 3.23,
+     "median_ci": [
+      2.8,
+      3.99
+     ],
+     "share_any": 0.95,
+     "top_share": 0.23
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 3.46,
+     "pooled_ci": [
+      3.11,
+      3.82
+     ],
+     "median": 3.0,
+     "median_ci": [
+      2.53,
+      3.34
+     ],
+     "share_any": 0.952,
+     "top_share": 0.06
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 4.56,
+     "pooled_ci": [
+      3.95,
+      5.28
+     ],
+     "median": 3.67,
+     "median_ci": [
+      3.33,
+      4.24
+     ],
+     "share_any": 0.967,
+     "top_share": 0.09
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 4.27,
+     "pooled_ci": [
+      3.7,
+      4.85
+     ],
+     "median": 4.27,
+     "median_ci": [
+      3.78,
+      4.79
+     ],
+     "share_any": 0.967,
+     "top_share": 0.08
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 3.42,
+     "pooled_ci": [
+      2.18,
+      5.3
+     ],
+     "median": 3.81,
+     "median_ci": [
+      2.23,
+      5.61
+     ],
+     "share_any": 1.0,
+     "top_share": 0.18
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 1.94,
+     "pooled_ci": [
+      0.44,
+      4.98
+     ],
+     "median": 4.55,
+     "median_ci": [
+      0.0,
+      5.63
+     ],
+     "share_any": 0.667,
+     "top_share": 0.71
+    }
+   }
+  },
+  "meals finished": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 4.04,
+     "pooled_ci": [
+      3.09,
+      4.81
+     ],
+     "median": 3.91,
+     "median_ci": [
+      3.0,
+      5.29
+     ],
+     "share_any": 1.0,
+     "top_share": 0.37
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 4.92,
+     "pooled_ci": [
+      3.37,
+      6.06
+     ],
+     "median": 4.0,
+     "median_ci": [
+      3.33,
+      6.61
+     ],
+     "share_any": 1.0,
+     "top_share": 0.47
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 4.24,
+     "pooled_ci": [
+      2.8,
+      5.36
+     ],
+     "median": 3.8,
+     "median_ci": [
+      2.3,
+      5.3
+     ],
+     "share_any": 1.0,
+     "top_share": 0.52
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 3.18,
+     "pooled_ci": [
+      1.85,
+      4.63
+     ],
+     "median": 2.23,
+     "median_ci": [
+      1.32,
+      3.73
+     ],
+     "share_any": 1.0,
+     "top_share": 0.46
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 2.57,
+     "pooled_ci": [
+      1.76,
+      3.53
+     ],
+     "median": 2.03,
+     "median_ci": [
+      1.56,
+      2.33
+     ],
+     "share_any": 0.983,
+     "top_share": 0.29
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 3.45,
+     "pooled_ci": [
+      3.14,
+      3.78
+     ],
+     "median": 3.18,
+     "median_ci": [
+      3.0,
+      3.79
+     ],
+     "share_any": 1.0,
+     "top_share": 0.06
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 3.99,
+     "pooled_ci": [
+      3.63,
+      4.39
+     ],
+     "median": 4.01,
+     "median_ci": [
+      3.33,
+      4.67
+     ],
+     "share_any": 1.0,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 3.17,
+     "pooled_ci": [
+      2.82,
+      3.6
+     ],
+     "median": 3.34,
+     "median_ci": [
+      2.68,
+      3.76
+     ],
+     "share_any": 1.0,
+     "top_share": 0.09
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 2.48,
+     "pooled_ci": [
+      1.85,
+      3.43
+     ],
+     "median": 2.65,
+     "median_ci": [
+      1.77,
+      3.19
+     ],
+     "share_any": 0.957,
+     "top_share": 0.1
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 2.17,
+     "pooled_ci": [
+      1.82,
+      2.59
+     ],
+     "median": 1.72,
+     "median_ci": [
+      1.55,
+      2.23
+     ],
+     "share_any": 0.938,
+     "top_share": 0.2
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 3.61,
+     "pooled_ci": [
+      3.33,
+      3.89
+     ],
+     "median": 3.32,
+     "median_ci": [
+      3.02,
+      3.5
+     ],
+     "share_any": 1.0,
+     "top_share": 0.04
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 4.14,
+     "pooled_ci": [
+      3.81,
+      4.47
+     ],
+     "median": 3.94,
+     "median_ci": [
+      3.49,
+      4.08
+     ],
+     "share_any": 0.993,
+     "top_share": 0.05
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 3.55,
+     "pooled_ci": [
+      3.2,
+      3.94
+     ],
+     "median": 3.78,
+     "median_ci": [
+      3.4,
+      4.06
+     ],
+     "share_any": 1.0,
+     "top_share": 0.08
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 2.46,
+     "pooled_ci": [
+      1.63,
+      3.79
+     ],
+     "median": 2.87,
+     "median_ci": [
+      2.07,
+      3.51
+     ],
+     "share_any": 1.0,
+     "top_share": 0.24
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 1.84,
+     "pooled_ci": [
+      0.59,
+      4.27
+     ],
+     "median": 4.04,
+     "median_ci": [
+      0.26,
+      4.61
+     ],
+     "share_any": 1.0,
+     "top_share": 0.67
+    }
+   }
+  },
+  "tin opened": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.27,
+     "pooled_ci": [
+      0.08,
+      0.42
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.34
+     ],
+     "share_any": 0.375,
+     "top_share": 0.55
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.18,
+     "pooled_ci": [
+      0.08,
+      0.27
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.32
+     ],
+     "share_any": 0.467,
+     "top_share": 0.56
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.26,
+     "pooled_ci": [
+      0.12,
+      0.36
+     ],
+     "median": 0.2,
+     "median_ci": [
+      0.0,
+      0.44
+     ],
+     "share_any": 0.636,
+     "top_share": 0.57
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.58,
+     "pooled_ci": [
+      0.27,
+      0.83
+     ],
+     "median": 0.21,
+     "median_ci": [
+      0.0,
+      0.73
+     ],
+     "share_any": 0.667,
+     "top_share": 0.33
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.41,
+     "pooled_ci": [
+      0.26,
+      0.55
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.07
+     ],
+     "share_any": 0.45,
+     "top_share": 0.24
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.2,
+     "pooled_ci": [
+      0.15,
+      0.24
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.38,
+     "top_share": 0.1
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.15,
+     "pooled_ci": [
+      0.11,
+      0.2
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.37,
+     "top_share": 0.08
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.2,
+     "pooled_ci": [
+      0.16,
+      0.24
+     ],
+     "median": 0.09,
+     "median_ci": [
+      0.0,
+      0.18
+     ],
+     "share_any": 0.534,
+     "top_share": 0.18
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.14,
+     "pooled_ci": [
+      0.09,
+      0.22
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.03
+     ],
+     "share_any": 0.383,
+     "top_share": 0.12
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.19,
+     "pooled_ci": [
+      0.13,
+      0.26
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.01
+     ],
+     "share_any": 0.412,
+     "top_share": 0.23
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.14,
+     "pooled_ci": [
+      0.11,
+      0.17
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.321,
+     "top_share": 0.08
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.14,
+     "pooled_ci": [
+      0.11,
+      0.17
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.408,
+     "top_share": 0.09
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.14,
+     "pooled_ci": [
+      0.09,
+      0.19
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.333,
+     "top_share": 0.25
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.08,
+     "pooled_ci": [
+      0.04,
+      0.14
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.286,
+     "top_share": 0.45
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.05,
+     "pooled_ci": [
+      0.0,
+      0.08
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.09
+     ],
+     "share_any": 0.333,
+     "top_share": 1.0
+    }
+   }
+  },
+  "tainted corpse": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.03,
+     "pooled_ci": [
+      0.0,
+      0.11
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.062,
+     "top_share": 1.0
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.067,
+     "top_share": 1.0
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.05,
+     "top_share": 0.58
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.04,
+     "top_share": 0.25
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.041,
+     "top_share": 0.33
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.017,
+     "top_share": 1.0
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.021,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.025,
+     "top_share": 0.5
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.037,
+     "top_share": 0.3
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.026,
+     "top_share": 0.56
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.01,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.073,
+     "top_share": 0.18
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.048,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "rotten food": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.71,
+     "pooled_ci": [
+      0.44,
+      0.95
+     ],
+     "median": 0.54,
+     "median_ci": [
+      0.37,
+      1.0
+     ],
+     "share_any": 0.75,
+     "top_share": 0.42
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.83,
+     "pooled_ci": [
+      0.45,
+      1.06
+     ],
+     "median": 0.53,
+     "median_ci": [
+      0.33,
+      0.95
+     ],
+     "share_any": 0.8,
+     "top_share": 0.53
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.72,
+     "pooled_ci": [
+      0.34,
+      0.97
+     ],
+     "median": 0.38,
+     "median_ci": [
+      0.2,
+      0.73
+     ],
+     "share_any": 0.909,
+     "top_share": 0.59
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.75,
+     "pooled_ci": [
+      0.51,
+      0.96
+     ],
+     "median": 0.55,
+     "median_ci": [
+      0.33,
+      0.97
+     ],
+     "share_any": 0.917,
+     "top_share": 0.36
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.66,
+     "pooled_ci": [
+      0.49,
+      0.86
+     ],
+     "median": 0.64,
+     "median_ci": [
+      0.47,
+      0.73
+     ],
+     "share_any": 0.867,
+     "top_share": 0.2
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.63,
+     "pooled_ci": [
+      0.53,
+      0.76
+     ],
+     "median": 0.5,
+     "median_ci": [
+      0.5,
+      0.6
+     ],
+     "share_any": 0.73,
+     "top_share": 0.09
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.77,
+     "pooled_ci": [
+      0.68,
+      0.87
+     ],
+     "median": 0.69,
+     "median_ci": [
+      0.67,
+      0.9
+     ],
+     "share_any": 0.863,
+     "top_share": 0.07
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.59,
+     "pooled_ci": [
+      0.51,
+      0.7
+     ],
+     "median": 0.62,
+     "median_ci": [
+      0.47,
+      0.74
+     ],
+     "share_any": 0.897,
+     "top_share": 0.09
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.52,
+     "pooled_ci": [
+      0.33,
+      0.77
+     ],
+     "median": 0.36,
+     "median_ci": [
+      0.19,
+      0.57
+     ],
+     "share_any": 0.638,
+     "top_share": 0.14
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.59,
+     "pooled_ci": [
+      0.48,
+      0.74
+     ],
+     "median": 0.51,
+     "median_ci": [
+      0.39,
+      0.63
+     ],
+     "share_any": 0.738,
+     "top_share": 0.1
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.55,
+     "pooled_ci": [
+      0.5,
+      0.61
+     ],
+     "median": 0.5,
+     "median_ci": [
+      0.46,
+      0.5
+     ],
+     "share_any": 0.754,
+     "top_share": 0.04
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.71,
+     "pooled_ci": [
+      0.65,
+      0.78
+     ],
+     "median": 0.66,
+     "median_ci": [
+      0.51,
+      0.67
+     ],
+     "share_any": 0.882,
+     "top_share": 0.04
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.63,
+     "pooled_ci": [
+      0.57,
+      0.72
+     ],
+     "median": 0.58,
+     "median_ci": [
+      0.53,
+      0.64
+     ],
+     "share_any": 0.797,
+     "top_share": 0.06
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.39,
+     "pooled_ci": [
+      0.25,
+      0.6
+     ],
+     "median": 0.42,
+     "median_ci": [
+      0.26,
+      0.76
+     ],
+     "share_any": 0.762,
+     "top_share": 0.2
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.41,
+     "pooled_ci": [
+      0.14,
+      1.22
+     ],
+     "median": 0.67,
+     "median_ci": [
+      0.0,
+      2.05
+     ],
+     "share_any": 0.667,
+     "top_share": 0.5
+    }
+   }
+  },
+  "cannibal": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.017,
+     "top_share": 1.0
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.01,
+     "top_share": 1.0
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.014,
+     "top_share": 1.0
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.021,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.037,
+     "top_share": 0.5
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.026,
+     "top_share": 0.25
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.024,
+     "top_share": 0.6
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "dog food (hero ate)": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.273,
+     "top_share": 0.33
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.05,
+     "top_share": 0.56
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.02,
+     "top_share": 0.5
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.027,
+     "top_share": 0.5
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.086,
+     "top_share": 0.33
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.021,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.013,
+     "top_share": 1.0
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.032,
+     "top_share": 0.38
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.086,
+     "top_share": 0.19
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.01,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.065,
+     "top_share": 0.29
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.048,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  },
+  "deathly sick": {
+   "ascended": {
+    "0-2k": {
+     "n_acc": 16,
+     "pooled": 0.03,
+     "pooled_ci": [
+      0.0,
+      0.11
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.062,
+     "top_share": 1.0
+    },
+    "2-5k": {
+     "n_acc": 15,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.04
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.067,
+     "top_share": 1.0
+    },
+    "5-15k": {
+     "n_acc": 11,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    },
+    "15-30k": {
+     "n_acc": 12,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.083,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 60,
+     "pooled": 0.22,
+     "pooled_ci": [
+      0.13,
+      0.36
+     ],
+     "median": 0.03,
+     "median_ci": [
+      0.0,
+      0.07
+     ],
+     "share_any": 0.517,
+     "top_share": 0.21
+    }
+   },
+   "near": {
+    "0-2k": {
+     "n_acc": 100,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.04,
+     "top_share": 0.25
+    },
+    "2-5k": {
+     "n_acc": 73,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.01
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.041,
+     "top_share": 0.33
+    },
+    "5-15k": {
+     "n_acc": 58,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.052,
+     "top_share": 0.5
+    },
+    "15-30k": {
+     "n_acc": 47,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.064,
+     "top_share": 0.33
+    },
+    "30k+": {
+     "n_acc": 80,
+     "pooled": 0.11,
+     "pooled_ci": [
+      0.05,
+      0.18
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.212,
+     "top_share": 0.26
+    }
+   },
+   "other": {
+    "0-2k": {
+     "n_acc": 187,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.037,
+     "top_share": 0.3
+    },
+    "2-5k": {
+     "n_acc": 152,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.026,
+     "top_share": 0.56
+    },
+    "5-15k": {
+     "n_acc": 123,
+     "pooled": 0.02,
+     "pooled_ci": [
+      0.01,
+      0.03
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.089,
+     "top_share": 0.25
+    },
+    "15-30k": {
+     "n_acc": 21,
+     "pooled": 0.01,
+     "pooled_ci": [
+      0.0,
+      0.02
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.048,
+     "top_share": 1.0
+    },
+    "30k+": {
+     "n_acc": 3,
+     "pooled": 0.0,
+     "pooled_ci": [
+      0.0,
+      0.0
+     ],
+     "median": 0.0,
+     "median_ci": [
+      0.0,
+      0.0
+     ],
+     "share_any": 0.0,
+     "top_share": null
+    }
+   }
+  }
+ },
+ "misc": {
+  "ascended_fromstart": 36,
+  "near_fromstart": 210,
+  "other_fromstart": 608
+ },
+ "early_kills": {
+  "XL1-5": {
+   "ascended": {
+    "pet": 754,
+    "hero": 1624,
+    "pooled_pet_share": 0.317,
+    "median_acct_share": 0.095,
+    "n_acc": 16
+   },
+   "near": {
+    "pet": 2255,
+    "hero": 7797,
+    "pooled_pet_share": 0.224,
+    "median_acct_share": 0.118,
+    "n_acc": 97
+   },
+   "other": {
+    "pet": 5887,
+    "hero": 23937,
+    "pooled_pet_share": 0.197,
+    "median_acct_share": 0.144,
+    "n_acc": 184
+   }
+  },
+  "XL6-10": {
+   "ascended": {
+    "pet": 945,
+    "hero": 5750,
+    "pooled_pet_share": 0.141,
+    "median_acct_share": 0.026,
+    "n_acc": 15
+   },
+   "near": {
+    "pet": 1029,
+    "hero": 19939,
+    "pooled_pet_share": 0.049,
+    "median_acct_share": 0.027,
+    "n_acc": 71
+   },
+   "other": {
+    "pet": 2216,
+    "hero": 28626,
+    "pooled_pet_share": 0.072,
+    "median_acct_share": 0.073,
+    "n_acc": 144
+   }
+  },
+  "XL11+": {
+   "ascended": {
+    "pet": 6535,
+    "hero": 52739,
+    "pooled_pet_share": 0.11,
+    "median_acct_share": 0.154,
+    "n_acc": 74
+   },
+   "near": {
+    "pet": 1162,
+    "hero": 23734,
+    "pooled_pet_share": 0.047,
+    "median_acct_share": 0.017,
+    "n_acc": 124
+   },
+   "other": {
+    "pet": 24,
+    "hero": 739,
+    "pooled_pet_share": 0.031,
+    "median_acct_share": 0.009,
+    "n_acc": 10
+   }
+  }
+ },
+ "text": {
+  "ascended": {
+   "pet_ate_noncorpse": [
+    [
+     "tripe ration",
+     61
+    ],
+    [
+     "egg",
+     31
+    ],
+    [
+     "uncursed apple",
+     25
+    ],
+    [
+     "uncursed carrot",
+     25
+    ],
+    [
+     "uncursed tripe ration",
+     6
+    ],
+    [
+     "iron chain",
+     2
+    ],
+    [
+     "sprig of wolfsbane",
+     2
+    ],
+    [
+     "caveman corpse named Andy the Wayfarer",
+     1
+    ],
+    [
+     "tourist corpse named Eric the Journeyer",
+     1
+    ],
+    [
+     "uncursed meatball",
+     1
+    ],
+    [
+     "orange",
+     1
+    ],
+    [
+     "slime mold",
+     1
+    ],
+    [
+     "apple",
+     1
+    ],
+    [
+     "samurai corpse named yimby",
+     1
+    ]
+   ],
+   "pet_grow": [
+    [
+     "queen bee",
+     22
+    ],
+    [
+     "housecat",
+     11
+    ],
+    [
+     "dog",
+     8
+    ],
+    [
+     "large cat",
+     8
+    ],
+    [
+     "warhorse",
+     7
+    ],
+    [
+     "large dog",
+     6
+    ],
+    [
+     "horse",
+     5
+    ]
+   ],
+   "swap_noun": [
+    [
+     "your arch-lich",
+     427
+    ],
+    [
+     "your purple worm",
+     404
+    ],
+    [
+     "your minotaur",
+     318
+    ],
+    [
+     "your large cat",
+     244
+    ],
+    [
+     "your kitten",
+     223
+    ],
+    [
+     "Flump",
+     169
+    ],
+    [
+     "Snuffles",
+     163
+    ],
+    [
+     "Muttley",
+     134
+    ]
+   ],
+   "hero_corpse": [
+    [
+     "wraith",
+     178
+    ],
+    [
+     "lichen",
+     136
+    ],
+    [
+     "rothe",
+     118
+    ],
+    [
+     "gnome",
+     101
+    ],
+    [
+     "troll",
+     69
+    ],
+    [
+     "newt",
+     67
+    ],
+    [
+     "dwarf",
+     66
+    ],
+    [
+     "floating eye",
+     63
+    ],
+    [
+     "jackal",
+     60
+    ],
+    [
+     "lizard",
+     54
+    ],
+    [
+     "flesh golem",
+     49
+    ],
+    [
+     "hill giant",
+     45
+    ],
+    [
+     "rock troll",
+     42
+    ],
+    [
+     "gnome lord",
+     41
+    ],
+    [
+     "owlbear",
+     40
+    ],
+    [
+     "yeti",
+     37
+    ],
+    [
+     "stone giant",
+     37
+    ],
+    [
+     "storm giant",
+     36
+    ],
+    [
+     "fire giant",
+     34
+    ],
+    [
+     "leocrotta",
+     34
+    ]
+   ],
+   "meal_finished": [
+    [
+     "food ration",
+     1067
+    ],
+    [
+     "rothe corpse",
+     142
+    ],
+    [
+     "lichen corpse",
+     134
+    ],
+    [
+     "gelatinous cube corpse",
+     118
+    ],
+    [
+     "lembas wafer",
+     110
+    ],
+    [
+     "cram ration",
+     93
+    ],
+    [
+     "gnome corpse",
+     88
+    ],
+    [
+     "jackal corpse",
+     78
+    ],
+    [
+     "floating eye corpse",
+     76
+    ],
+    [
+     "troll corpse",
+     73
+    ],
+    [
+     "newt corpse",
+     73
+    ],
+    [
+     "dwarf corpse",
+     72
+    ],
+    [
+     "hill giant corpse",
+     58
+    ],
+    [
+     "flesh golem corpse",
+     57
+    ],
+    [
+     "gunyoki",
+     57
+    ],
+    [
+     "rock troll corpse",
+     56
+    ]
+   ],
+   "mon_killed_by_pet": [
+    [
+     "giant ant",
+     683
+    ],
+    [
+     "giant beetle",
+     602
+    ],
+    [
+     "soldier ant",
+     461
+    ],
+    [
+     "killer bee",
+     430
+    ],
+    [
+     "fire ant",
+     381
+    ],
+    [
+     "gnome",
+     210
+    ],
+    [
+     "dwarf",
+     114
+    ],
+    [
+     "vampire bat",
+     114
+    ],
+    [
+     "newt",
+     109
+    ],
+    [
+     "soldier",
+     87
+    ],
+    [
+     "wraith",
+     84
+    ],
+    [
+     "grid bug",
+     82
+    ]
+   ]
+  },
+  "near": {
+   "pet_ate_noncorpse": [
+    [
+     "tripe ration",
+     140
+    ],
+    [
+     "egg",
+     87
+    ],
+    [
+     "uncursed apple",
+     37
+    ],
+    [
+     "uncursed tripe ration",
+     34
+    ],
+    [
+     "meatball",
+     27
+    ],
+    [
+     "uncursed carrot",
+     21
+    ],
+    [
+     "uncursed meatball",
+     17
+    ],
+    [
+     "food ration",
+     9
+    ],
+    [
+     "uncursed food ration",
+     8
+    ],
+    [
+     "cursed tripe ration",
+     7
+    ],
+    [
+     "cockatrice egg (laid by you)",
+     6
+    ],
+    [
+     "carrot",
+     6
+    ],
+    [
+     "fortune cookie",
+     3
+    ],
+    [
+     "uncursed egg",
+     3
+    ]
+   ],
+   "pet_grow": [
+    [
+     "dog",
+     34
+    ],
+    [
+     "large cat",
+     28
+    ],
+    [
+     "housecat",
+     26
+    ],
+    [
+     "large dog",
+     23
+    ],
+    [
+     "queen bee",
+     23
+    ],
+    [
+     "horse",
+     10
+    ],
+    [
+     "warhorse",
+     10
+    ],
+    [
+     "silver dragon",
+     1
+    ]
+   ],
+   "swap_noun": [
+    [
+     "your kitten",
+     1756
+    ],
+    [
+     "your little dog",
+     952
+    ],
+    [
+     "your large cat",
+     687
+    ],
+    [
+     "your large dog",
+     559
+    ],
+    [
+     "Hachi",
+     495
+    ],
+    [
+     "your housecat",
+     418
+    ],
+    [
+     "Polar",
+     376
+    ],
+    [
+     "your dog",
+     305
+    ]
+   ],
+   "hero_corpse": [
+    [
+     "gnome",
+     371
+    ],
+    [
+     "lichen",
+     335
+    ],
+    [
+     "rothe",
+     264
+    ],
+    [
+     "jackal",
+     218
+    ],
+    [
+     "floating eye",
+     187
+    ],
+    [
+     "newt",
+     156
+    ],
+    [
+     "gnome lord",
+     145
+    ],
+    [
+     "dwarf",
+     122
+    ],
+    [
+     "wraith",
+     110
+    ],
+    [
+     "goblin",
+     106
+    ],
+    [
+     "troll",
+     97
+    ],
+    [
+     "lizard",
+     92
+    ],
+    [
+     "hill orc",
+     86
+    ],
+    [
+     "gecko",
+     83
+    ],
+    [
+     "iguana",
+     70
+    ],
+    [
+     "cave spider",
+     64
+    ],
+    [
+     "owlbear",
+     63
+    ],
+    [
+     "wolf",
+     63
+    ],
+    [
+     "giant ant",
+     62
+    ],
+    [
+     "bugbear",
+     60
+    ]
+   ],
+   "meal_finished": [
+    [
+     "food ration",
+     1015
+    ],
+    [
+     "gnome corpse",
+     345
+    ],
+    [
+     "lichen corpse",
+     334
+    ],
+    [
+     "rothe corpse",
+     286
+    ],
+    [
+     "jackal corpse",
+     261
+    ],
+    [
+     "gunyoki",
+     199
+    ],
+    [
+     "floating eye corpse",
+     190
+    ],
+    [
+     "newt corpse",
+     163
+    ],
+    [
+     "gnome lord corpse",
+     137
+    ],
+    [
+     "goblin corpse",
+     118
+    ],
+    [
+     "dwarf corpse",
+     114
+    ],
+    [
+     "gelatinous cube corpse",
+     100
+    ],
+    [
+     "gecko corpse",
+     91
+    ],
+    [
+     "troll corpse",
+     91
+    ],
+    [
+     "lizard corpse",
+     85
+    ],
+    [
+     "lembas wafer",
+     85
+    ]
+   ],
+   "mon_killed_by_pet": [
+    [
+     "gnome",
+     525
+    ],
+    [
+     "newt",
+     215
+    ],
+    [
+     "grid bug",
+     185
+    ],
+    [
+     "dwarf",
+     184
+    ],
+    [
+     "jackal",
+     165
+    ],
+    [
+     "lichen",
+     145
+    ],
+    [
+     "gnome lord",
+     98
+    ],
+    [
+     "giant ant",
+     96
+    ],
+    [
+     "gecko",
+     91
+    ],
+    [
+     "hobbit",
+     84
+    ],
+    [
+     "goblin",
+     80
+    ],
+    [
+     "giant rat",
+     78
+    ]
+   ]
+  },
+  "other": {
+   "pet_ate_noncorpse": [
+    [
+     "tripe ration",
+     344
+    ],
+    [
+     "egg",
+     196
+    ],
+    [
+     "uncursed tripe ration",
+     57
+    ],
+    [
+     "uncursed apple",
+     56
+    ],
+    [
+     "uncursed carrot",
+     26
+    ],
+    [
+     "food ration",
+     24
+    ],
+    [
+     "uncursed egg",
+     19
+    ],
+    [
+     "uncursed food ration",
+     12
+    ],
+    [
+     "enormous meatball",
+     7
+    ],
+    [
+     "cursed apple",
+     5
+    ],
+    [
+     "uncursed fortune cookie",
+     5
+    ],
+    [
+     "carrot",
+     4
+    ],
+    [
+     "lembas wafer",
+     4
+    ],
+    [
+     "cram ration",
+     4
+    ]
+   ],
+   "pet_grow": [
+    [
+     "housecat",
+     115
+    ],
+    [
+     "dog",
+     69
+    ],
+    [
+     "large cat",
+     68
+    ],
+    [
+     "large dog",
+     41
+    ],
+    [
+     "warhorse",
+     13
+    ],
+    [
+     "horse",
+     11
+    ],
+    [
+     "queen bee",
+     2
+    ],
+    [
+     "blue dragon",
+     1
+    ]
+   ],
+   "swap_noun": [
+    [
+     "your kitten",
+     5598
+    ],
+    [
+     "your little dog",
+     2532
+    ],
+    [
+     "your large cat",
+     1495
+    ],
+    [
+     "your housecat",
+     1194
+    ],
+    [
+     "your dog",
+     1027
+    ],
+    [
+     "your large dog",
+     845
+    ],
+    [
+     "Sirius",
+     713
+    ],
+    [
+     "Hachi",
+     557
+    ]
+   ],
+   "hero_corpse": [
+    [
+     "lichen",
+     977
+    ],
+    [
+     "gnome",
+     877
+    ],
+    [
+     "jackal",
+     823
+    ],
+    [
+     "newt",
+     641
+    ],
+    [
+     "rothe",
+     561
+    ],
+    [
+     "floating eye",
+     374
+    ],
+    [
+     "dwarf",
+     351
+    ],
+    [
+     "goblin",
+     332
+    ],
+    [
+     "gnome lord",
+     317
+    ],
+    [
+     "gecko",
+     267
+    ],
+    [
+     "hill orc",
+     257
+    ],
+    [
+     "giant rat",
+     200
+    ],
+    [
+     "iguana",
+     194
+    ],
+    [
+     "hobbit",
+     189
+    ],
+    [
+     "cave spider",
+     144
+    ],
+    [
+     "hobgoblin",
+     120
+    ],
+    [
+     "giant ant",
+     120
+    ],
+    [
+     "sewer rat",
+     114
+    ],
+    [
+     "coyote",
+     111
+    ],
+    [
+     "fox",
+     108
+    ]
+   ],
+   "meal_finished": [
+    [
+     "food ration",
+     1882
+    ],
+    [
+     "lichen corpse",
+     966
+    ],
+    [
+     "jackal corpse",
+     926
+    ],
+    [
+     "gnome corpse",
+     860
+    ],
+    [
+     "newt corpse",
+     686
+    ],
+    [
+     "rothe corpse",
+     600
+    ],
+    [
+     "floating eye corpse",
+     389
+    ],
+    [
+     "goblin corpse",
+     388
+    ],
+    [
+     "dwarf corpse",
+     357
+    ],
+    [
+     "gnome lord corpse",
+     300
+    ],
+    [
+     "gecko corpse",
+     290
+    ],
+    [
+     "hill orc corpse",
+     265
+    ],
+    [
+     "hobbit corpse",
+     215
+    ],
+    [
+     "giant rat corpse",
+     212
+    ],
+    [
+     "iguana corpse",
+     208
+    ],
+    [
+     "cram ration",
+     196
+    ]
+   ],
+   "mon_killed_by_pet": [
+    [
+     "gnome",
+     1064
+    ],
+    [
+     "jackal",
+     550
+    ],
+    [
+     "grid bug",
+     486
+    ],
+    [
+     "newt",
+     481
+    ],
+    [
+     "dwarf",
+     365
+    ],
+    [
+     "lichen",
+     331
+    ],
+    [
+     "gecko",
+     242
+    ],
+    [
+     "goblin",
+     232
+    ],
+    [
+     "gnome lord",
+     223
+    ],
+    [
+     "hobbit",
+     199
+    ],
+    [
+     "sewer rat",
+     187
+    ],
+    [
+     "giant rat",
+     185
+    ]
+   ]
+  }
+ },
+ "first_corpse": {
+  "ascended": [
+   [
+    "newt",
+    9
+   ],
+   [
+    "lichen",
+    7
+   ],
+   [
+    "jackal",
+    5
+   ],
+   [
+    "gnome",
+    2
+   ],
+   [
+    "sewer rat",
+    2
+   ],
+   [
+    "floating eye",
+    2
+   ],
+   [
+    "hobbit",
+    1
+   ],
+   [
+    "goblin",
+    1
+   ],
+   [
+    "brown mold",
+    1
+   ],
+   [
+    "orc",
+    1
+   ]
+  ],
+  "near": [
+   [
+    "lichen",
+    50
+   ],
+   [
+    "jackal",
+    41
+   ],
+   [
+    "newt",
+    31
+   ],
+   [
+    "goblin",
+    20
+   ],
+   [
+    "fox",
+    9
+   ],
+   [
+    "floating eye",
+    7
+   ],
+   [
+    "sewer rat",
+    5
+   ],
+   [
+    "gnome",
+    4
+   ],
+   [
+    "red mold",
+    3
+   ],
+   [
+    "shrieker",
+    3
+   ]
+  ],
+  "other": [
+   [
+    "jackal",
+    130
+   ],
+   [
+    "newt",
+    128
+   ],
+   [
+    "lichen",
+    114
+   ],
+   [
+    "goblin",
+    79
+   ],
+   [
+    "fox",
+    24
+   ],
+   [
+    "sewer rat",
+    15
+   ],
+   [
+    "giant rat",
+    9
+   ],
+   [
+    "gecko",
+    8
+   ],
+   [
+    "hobbit",
+    5
+   ],
+   [
+    "brown mold",
+    5
+   ]
+  ]
+ },
+ "hunger": {
+  "ascended": {
+   "0-2k": {
+    "hungry": 98,
+    "weak": 9,
+    "faint": 1,
+    "weak_per_hungry": 0.092,
+    "accounts_obs": 16,
+    "accounts_with_weak": 3
+   },
+   "2-5k": {
+    "hungry": 140,
+    "weak": 20,
+    "faint": 0,
+    "weak_per_hungry": 0.143,
+    "accounts_obs": 15,
+    "accounts_with_weak": 5
+   },
+   "5-15k": {
+    "hungry": 272,
+    "weak": 34,
+    "faint": 1,
+    "weak_per_hungry": 0.125,
+    "accounts_obs": 12,
+    "accounts_with_weak": 5
+   },
+   "15-30k": {
+    "hungry": 359,
+    "weak": 26,
+    "faint": 0,
+    "weak_per_hungry": 0.072,
+    "accounts_obs": 13,
+    "accounts_with_weak": 7
+   },
+   "30k+": {
+    "hungry": 1836,
+    "weak": 279,
+    "faint": 12,
+    "weak_per_hungry": 0.152,
+    "accounts_obs": 64,
+    "accounts_with_weak": 37
+   }
+  },
+  "near": {
+   "0-2k": {
+    "hungry": 461,
+    "weak": 119,
+    "faint": 14,
+    "weak_per_hungry": 0.258,
+    "accounts_obs": 102,
+    "accounts_with_weak": 51
+   },
+   "2-5k": {
+    "hungry": 561,
+    "weak": 151,
+    "faint": 31,
+    "weak_per_hungry": 0.269,
+    "accounts_obs": 76,
+    "accounts_with_weak": 40
+   },
+   "5-15k": {
+    "hungry": 626,
+    "weak": 148,
+    "faint": 30,
+    "weak_per_hungry": 0.236,
+    "accounts_obs": 63,
+    "accounts_with_weak": 30
+   },
+   "15-30k": {
+    "hungry": 375,
+    "weak": 107,
+    "faint": 1,
+    "weak_per_hungry": 0.285,
+    "accounts_obs": 56,
+    "accounts_with_weak": 15
+   },
+   "30k+": {
+    "hungry": 568,
+    "weak": 131,
+    "faint": 10,
+    "weak_per_hungry": 0.231,
+    "accounts_obs": 89,
+    "accounts_with_weak": 34
+   }
+  },
+  "other": {
+   "0-2k": {
+    "hungry": 1216,
+    "weak": 332,
+    "faint": 67,
+    "weak_per_hungry": 0.273,
+    "accounts_obs": 197,
+    "accounts_with_weak": 97
+   },
+   "2-5k": {
+    "hungry": 1700,
+    "weak": 603,
+    "faint": 111,
+    "weak_per_hungry": 0.355,
+    "accounts_obs": 163,
+    "accounts_with_weak": 106
+   },
+   "5-15k": {
+    "hungry": 1255,
+    "weak": 491,
+    "faint": 230,
+    "weak_per_hungry": 0.391,
+    "accounts_obs": 141,
+    "accounts_with_weak": 79
+   },
+   "15-30k": {
+    "hungry": 124,
+    "weak": 52,
+    "faint": 0,
+    "weak_per_hungry": 0.419,
+    "accounts_obs": 21,
+    "accounts_with_weak": 8
+   },
+   "30k+": {
+    "hungry": 32,
+    "weak": 17,
+    "faint": 1,
+    "weak_per_hungry": 0.531,
+    "accounts_obs": 3,
+    "accounts_with_weak": 3
+   }
+  }
+ },
+ "pet_late": {
+  "ascended": {
+   "5-15k": {
+    "games_obs": 22,
+    "with_swap": 11,
+    "with_pet_eat": 15
+   },
+   "15-30k": {
+    "games_obs": 22,
+    "with_swap": 7,
+    "with_pet_eat": 8
+   },
+   "30k+": {
+    "games_obs": 131,
+    "with_swap": 53,
+    "with_pet_eat": 54
+   }
+  },
+  "near": {
+   "5-15k": {
+    "games_obs": 108,
+    "with_swap": 57,
+    "with_pet_eat": 55
+   },
+   "15-30k": {
+    "games_obs": 79,
+    "with_swap": 24,
+    "with_pet_eat": 26
+   },
+   "30k+": {
+    "games_obs": 129,
+    "with_swap": 36,
+    "with_pet_eat": 38
+   }
+  },
+  "other": {
+   "5-15k": {
+    "games_obs": 303,
+    "with_swap": 147,
+    "with_pet_eat": 164
+   },
+   "15-30k": {
+    "games_obs": 28,
+    "with_swap": 9,
+    "with_pet_eat": 10
+   },
+   "30k+": {
+    "games_obs": 3,
+    "with_swap": 0,
+    "with_pet_eat": 0
+   }
+  }
+ },
+ "mount": {
+  "ascended": {
+   "Wiz": [
+    1,
+    54
+   ],
+   "Kni": [
+    5,
+    16
+   ]
+  },
+  "near": {
+   "Val": [
+    3,
+    111
+   ],
+   "Sam": [
+    1,
+    40
+   ],
+   "Wiz": [
+    2,
+    86
+   ],
+   "Kni": [
+    9,
+    21
+   ],
+   "Tou": [
+    1,
+    24
+   ]
+  },
+  "other": {
+   "Rog": [
+    1,
+    49
+   ],
+   "Kni": [
+    1,
+    10
+   ]
+  }
+ }
+}

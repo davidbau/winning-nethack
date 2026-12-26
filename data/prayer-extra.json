@@ -1,0 +1,591 @@
+{
+ "rate_ratio": {
+  "asc_vs_ord": [
+   0.5,
+   [
+    0.27,
+    0.81
+   ]
+  ],
+  "near_vs_ord": [
+   0.82,
+   [
+    0.58,
+    1.08
+   ]
+  ]
+ },
+ "altar": {
+  "ascended": {
+   "prayers": 198,
+   "altar_water_prayers": 111,
+   "accounts_with_prayers": 22,
+   "accounts_with_altar_water_prayer": 16,
+   "accounts_with_3plus": 7,
+   "top_account_share_of_altar_prayers": 0.586,
+   "median_prayers_per_account": 2.0
+  },
+  "near": {
+   "prayers": 489,
+   "altar_water_prayers": 83,
+   "accounts_with_prayers": 99,
+   "accounts_with_altar_water_prayer": 38,
+   "accounts_with_3plus": 8,
+   "top_account_share_of_altar_prayers": 0.133,
+   "median_prayers_per_account": 2
+  },
+  "other": {
+   "prayers": 903,
+   "altar_water_prayers": 60,
+   "accounts_with_prayers": 153,
+   "accounts_with_altar_water_prayer": 31,
+   "accounts_with_3plus": 8,
+   "top_account_share_of_altar_prayers": 0.117,
+   "median_prayers_per_account": 3
+  }
+ },
+ "bad": {
+  "ascended": [],
+  "near": [
+   {
+    "T": 38312,
+    "D": 19,
+    "XL": 13,
+    "HP": 154,
+    "MHP": 201,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 6282,
+    "D": 10,
+    "XL": 9,
+    "HP": 4,
+    "MHP": 73,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish",
+     "fix_sick"
+    ]
+   },
+   {
+    "T": 8052,
+    "D": 6,
+    "XL": 9,
+    "HP": 99,
+    "MHP": 99,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 29282,
+    "D": 13,
+    "XL": 14,
+    "HP": 106,
+    "MHP": 106,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 6250,
+    "D": 8,
+    "XL": 9,
+    "HP": 3,
+    "MHP": 86,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish",
+     "fix_hp",
+     "fix_sick"
+    ]
+   },
+   {
+    "T": 6182,
+    "D": 4,
+    "XL": 9,
+    "HP": 9,
+    "MHP": 87,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 11682,
+    "D": 14,
+    "XL": 11,
+    "HP": 74,
+    "MHP": 79,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 36823,
+    "D": 30,
+    "XL": 19,
+    "HP": 98,
+    "MHP": 98,
+    "hs": "",
+    "out": [
+     "angered",
+     "finish",
+     "fry",
+     "gehennom"
+    ]
+   },
+   {
+    "T": 13245,
+    "D": 16,
+    "XL": 9,
+    "HP": 72,
+    "MHP": 97,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   }
+  ],
+  "other": [
+   {
+    "T": 5640,
+    "D": 5,
+    "XL": 8,
+    "HP": 11,
+    "MHP": 47,
+    "hs": "",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 5279,
+    "D": 4,
+    "XL": 6,
+    "HP": 61,
+    "MHP": 61,
+    "hs": "F",
+    "out": [
+     "finish",
+     "fix_blind",
+     "relearn"
+    ]
+   },
+   {
+    "T": 6765,
+    "D": 4,
+    "XL": 6,
+    "HP": 52,
+    "MHP": 66,
+    "hs": "F",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 551,
+    "D": 1,
+    "XL": 2,
+    "HP": 14,
+    "MHP": 11,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 1559,
+    "D": 1,
+    "XL": 3,
+    "HP": 44,
+    "MHP": 44,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 11459,
+    "D": 11,
+    "XL": 9,
+    "HP": 74,
+    "MHP": 74,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 3642,
+    "D": 3,
+    "XL": 4,
+    "HP": 33,
+    "MHP": 33,
+    "hs": "",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 7542,
+    "D": 3,
+    "XL": 7,
+    "HP": 42,
+    "MHP": 42,
+    "hs": "F",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 5688,
+    "D": 7,
+    "XL": 7,
+    "HP": 2,
+    "MHP": 46,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 3058,
+    "D": 6,
+    "XL": 7,
+    "HP": 38,
+    "MHP": 38,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 4772,
+    "D": 7,
+    "XL": 7,
+    "HP": 2,
+    "MHP": 61,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 1829,
+    "D": 2,
+    "XL": 6,
+    "HP": 4,
+    "MHP": 48,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 8014,
+    "D": 6,
+    "XL": 5,
+    "HP": 40,
+    "MHP": 40,
+    "hs": "W",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 25550,
+    "D": 8,
+    "XL": 10,
+    "HP": 71,
+    "MHP": 73,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 7925,
+    "D": 7,
+    "XL": 7,
+    "HP": 60,
+    "MHP": 60,
+    "hs": "W",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 5615,
+    "D": 1,
+    "XL": 5,
+    "HP": 39,
+    "MHP": 39,
+    "hs": "H",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 7248,
+    "D": 2,
+    "XL": 6,
+    "HP": 46,
+    "MHP": 46,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 8956,
+    "D": 4,
+    "XL": 10,
+    "HP": 98,
+    "MHP": 98,
+    "hs": "W",
+    "out": [
+     "altar_pot",
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 6557,
+    "D": 1,
+    "XL": 8,
+    "HP": 68,
+    "MHP": 68,
+    "hs": "F",
+    "out": [
+     "displeased",
+     "finish",
+     "fix_blind"
+    ]
+   },
+   {
+    "T": 5828,
+    "D": 3,
+    "XL": 7,
+    "HP": 52,
+    "MHP": 52,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 2751,
+    "D": 5,
+    "XL": 5,
+    "HP": 8,
+    "MHP": 8,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish",
+     "fix_sick"
+    ]
+   },
+   {
+    "T": 5369,
+    "D": 7,
+    "XL": 7,
+    "HP": 28,
+    "MHP": 55,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 4986,
+    "D": 1,
+    "XL": 5,
+    "HP": 38,
+    "MHP": 38,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 8568,
+    "D": 5,
+    "XL": 9,
+    "HP": 86,
+    "MHP": 88,
+    "hs": "F",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 8155,
+    "D": 10,
+    "XL": 9,
+    "HP": 49,
+    "MHP": 61,
+    "hs": "",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 17,
+    "D": 1,
+    "XL": 1,
+    "HP": 15,
+    "MHP": 15,
+    "hs": "",
+    "out": [
+     "finish",
+     "relearn"
+    ]
+   },
+   {
+    "T": 5076,
+    "D": 6,
+    "XL": 6,
+    "HP": 50,
+    "MHP": 50,
+    "hs": "H",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 5696,
+    "D": 5,
+    "XL": 7,
+    "HP": 12,
+    "MHP": 50,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 6212,
+    "D": 6,
+    "XL": 6,
+    "HP": 42,
+    "MHP": 72,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 6365,
+    "D": 5,
+    "XL": 6,
+    "HP": 73,
+    "MHP": 73,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 9271,
+    "D": 5,
+    "XL": 7,
+    "HP": 53,
+    "MHP": 53,
+    "hs": "W",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   },
+   {
+    "T": 9494,
+    "D": 5,
+    "XL": 7,
+    "HP": 53,
+    "MHP": 53,
+    "hs": "F",
+    "out": [
+     "angered",
+     "displeased",
+     "finish",
+     "fry",
+     "minion",
+     "relearn"
+    ]
+   },
+   {
+    "T": 8438,
+    "D": 9,
+    "XL": 7,
+    "HP": 48,
+    "MHP": 48,
+    "hs": "",
+    "out": [
+     "displeased",
+     "finish"
+    ]
+   }
+  ]
+ },
+ "accounts": {
+  "ascended": {
+   "prayers_with_hp": 198,
+   "frac_ge_0.99": 0.732,
+   "frac_le_0.34": 0.091,
+   "weak_or_faint_state": 0.03
+  },
+  "near": {
+   "prayers_with_hp": 489,
+   "frac_ge_0.99": 0.521,
+   "frac_le_0.34": 0.252,
+   "weak_or_faint_state": 0.266
+  },
+  "other": {
+   "prayers_with_hp": 903,
+   "frac_ge_0.99": 0.476,
+   "frac_le_0.34": 0.347,
+   "weak_or_faint_state": 0.311
+  }
+ }
+}

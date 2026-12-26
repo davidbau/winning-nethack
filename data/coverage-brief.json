@@ -1,0 +1,1447 @@
+[
+ {
+  "id": "pet_keep_starting_pet",
+  "name": "Keep the starting pet alive and with you",
+  "group": "pets",
+  "imp": 2,
+  "hits": {
+   "02": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "pet_curse_test",
+  "name": "Drop-and-watch pet curse test",
+  "group": "pets",
+  "imp": 1,
+  "hits": {
+   "03": 2,
+   "11": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "pet_magic_whistle",
+  "name": "Use a magic whistle to pull the pet along",
+  "group": "pets",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pet_feed_tripe",
+  "name": "Feed the pet (tripe, meat) to keep it tame and grow it",
+  "group": "pets",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pet_shoplift",
+  "name": "Pet-shoplifting",
+  "group": "pets",
+  "imp": 1,
+  "hits": {
+   "03": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "pet_new_tame",
+  "name": "Tame new pets (taming scroll/spell, thrown food)",
+  "group": "pets",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pet_polymorph_upgrade",
+  "name": "Polymorph the pet into a stronger form",
+  "group": "pets",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pet_altar_revival",
+  "name": "Revive a dead pet at a co-aligned altar by praying",
+  "group": "pets",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pet_riding",
+  "name": "Ride a steed (Knight pony, saddled warhorse)",
+  "group": "pets",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "mines_early_entry",
+  "name": "Enter the Gnomish Mines",
+  "group": "branches",
+  "imp": 2,
+  "hits": {
+   "00": 2,
+   "02": 2,
+   "03": 2,
+   "04": 1,
+   "06": 1,
+   "07": 10,
+   "08": 1,
+   "09": 1,
+   "11": 1,
+   "12": 2,
+   "13": 3,
+   "90": 1
+  },
+  "total": 27
+ },
+ {
+  "id": "minetown_visit",
+  "name": "Reach Minetown (temple, shops, altar)",
+  "group": "branches",
+  "imp": 2,
+  "hits": {
+   "00": 2,
+   "02": 2,
+   "04": 3,
+   "06": 8,
+   "07": 12,
+   "08": 4,
+   "10": 1,
+   "12": 2,
+   "90": 1
+  },
+  "total": 35
+ },
+ {
+  "id": "mines_end_luckstone",
+  "name": "Get the Mines' End luckstone",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "00": 3,
+   "01": 1,
+   "07": 5,
+   "08": 1,
+   "09": 3,
+   "12": 4
+  },
+  "total": 17
+ },
+ {
+  "id": "sokoban_climb",
+  "name": "Climb Sokoban",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "00": 7,
+   "02": 1,
+   "09": 10,
+   "13": 8,
+   "14": 1,
+   "90": 1
+  },
+  "total": 28
+ },
+ {
+  "id": "sokoban_prize_choice",
+  "name": "Which Sokoban prize: bag of holding vs amulet of reflection",
+  "group": "branches",
+  "imp": 1,
+  "hits": {
+   "00": 3,
+   "09": 12
+  },
+  "total": 15
+ },
+ {
+  "id": "sokoban_rules_clean",
+  "name": "Solve Sokoban without breaking rules",
+  "group": "branches",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "oracle_consult",
+  "name": "Consult the Oracle",
+  "group": "branches",
+  "imp": 1,
+  "hits": {
+   "15": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "quest_early_entry",
+  "name": "Do the Quest early (portal at XL 14, quest leader access)",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "00": 5,
+   "06": 3,
+   "10": 2,
+   "15": 16,
+   "16": 3,
+   "90": 1
+  },
+  "total": 30
+ },
+ {
+  "id": "fort_ludios",
+  "name": "Visit Fort Ludios",
+  "group": "branches",
+  "imp": 1,
+  "hits": {
+   "03": 1,
+   "07": 1
+  },
+  "total": 2
+ },
+ {
+  "id": "medusa_reflection",
+  "name": "Kill Medusa with reflection (or by reflecting her gaze)",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "17": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "medusa_blindfold",
+  "name": "Cross to Medusa blindfolded (or with telepathy)",
+  "group": "branches",
+  "imp": 2,
+  "hits": {
+   "03": 1,
+   "17": 5
+  },
+  "total": 6
+ },
+ {
+  "id": "medusa_water_crossing",
+  "name": "Cross Medusa's water (levitation, water walking, ice, earth)",
+  "group": "branches",
+  "imp": 1,
+  "hits": {
+   "17": 3
+  },
+  "total": 3
+ },
+ {
+  "id": "perseus_statue",
+  "name": "Break the Perseus statue for its gear",
+  "group": "branches",
+  "imp": 2,
+  "hits": {
+   "17": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "castle_wand_of_wishing",
+  "name": "Take the Castle wand of wishing (and wrest/recharge it)",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "12": 1,
+   "16": 1,
+   "18": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "castle_tune",
+  "name": "Learn the Castle drawbridge tune (Mastermind or prayer)",
+  "group": "branches",
+  "imp": 1,
+  "hits": {
+   "18": 5
+  },
+  "total": 5
+ },
+ {
+  "id": "demon_prince_bribe",
+  "name": "Bribe a demon prince for safe passage",
+  "group": "branches",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "vlad_tower_candelabrum",
+  "name": "Kill Vlad for the Candelabrum",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "19": 2,
+   "20": 5
+  },
+  "total": 7
+ },
+ {
+  "id": "amulet_pickup_wish",
+  "name": "Take the free wish when picking up the Amulet of Yendor",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {
+   "16": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "invocation_ritual",
+  "name": "Perform the invocation and reach the Sanctum",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "00": 5,
+   "14": 1,
+   "15": 1,
+   "19": 10,
+   "20": 13,
+   "90": 1
+  },
+  "total": 31
+ },
+ {
+  "id": "ascension_run_planes",
+  "name": "Ascend through the Elemental Planes to the Astral",
+  "group": "branches",
+  "imp": 3,
+  "hits": {
+   "00": 4,
+   "19": 1,
+   "20": 10
+  },
+  "total": 15
+ },
+ {
+  "id": "shop_price_identify",
+  "name": "Price-identify items by shopkeeper quotes",
+  "group": "shops",
+  "imp": 3,
+  "hits": {
+   "03": 1,
+   "07": 10,
+   "12": 8
+  },
+  "total": 19
+ },
+ {
+  "id": "shop_sell_for_gold_big",
+  "name": "Sell more than N zorkmids to shopkeepers (gold funding)",
+  "group": "shops",
+  "imp": 2,
+  "hits": {
+   "02": 1,
+   "03": 9,
+   "07": 3,
+   "11": 1,
+   "12": 2
+  },
+  "total": 16
+ },
+ {
+  "id": "shop_buy_big",
+  "name": "Buy expensive items (over N zorkmids)",
+  "group": "shops",
+  "imp": 2,
+  "hits": {
+   "02": 1,
+   "03": 11,
+   "06": 1,
+   "07": 12,
+   "11": 2,
+   "12": 1,
+   "14": 1
+  },
+  "total": 29
+ },
+ {
+  "id": "shop_credit_bank",
+  "name": "Use shop credit or sell to a broke shopkeeper",
+  "group": "shops",
+  "imp": 1,
+  "hits": {
+   "03": 16,
+   "07": 2
+  },
+  "total": 18
+ },
+ {
+  "id": "shop_gem_sale_id",
+  "name": "Identify gems by offering them to shopkeepers",
+  "group": "shops",
+  "imp": 1,
+  "hits": {
+   "03": 7,
+   "07": 2,
+   "08": 1,
+   "12": 5,
+   "14": 1
+  },
+  "total": 16
+ },
+ {
+  "id": "shop_steal_dig_out",
+  "name": "Rob a shop (dig out / teleport out)",
+  "group": "shops",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "shopkeeper_kill",
+  "name": "Kill a shopkeeper",
+  "group": "shops",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "shop_pick_axe_entry",
+  "name": "Digging in shops / pick-axe handling",
+  "group": "shops",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "vault_gold_guard_out",
+  "name": "Take vault gold and follow the guard out",
+  "group": "vault",
+  "imp": 2,
+  "hits": {
+   "03": 3,
+   "05": 24,
+   "07": 1,
+   "90": 1
+  },
+  "total": 29
+ },
+ {
+  "id": "vault_dig_in",
+  "name": "Dig into the vault with a pick-axe or wand of digging",
+  "group": "vault",
+  "imp": 1,
+  "hits": {
+   "05": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "ad_aerarium_vault_teleporter",
+  "name": "Use an \"ad aerarium\" closet (vault teleporter)",
+  "group": "vault",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "priest_donate_protection",
+  "name": "Buy protection from a temple priest",
+  "group": "temple",
+  "imp": 3,
+  "hits": {
+   "00": 1,
+   "03": 1,
+   "05": 2,
+   "06": 1,
+   "07": 11,
+   "14": 1
+  },
+  "total": 17
+ },
+ {
+  "id": "protection_donation_early_stacking",
+  "name": "Donate repeatedly at Minetown each Mines trip",
+  "group": "temple",
+  "imp": 2,
+  "hits": {
+   "07": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "pray_emergency",
+  "name": "Pray when HP < 1/7 or other major trouble",
+  "group": "temple",
+  "imp": 3,
+  "hits": {
+   "02": 12,
+   "06": 5,
+   "08": 17,
+   "09": 2,
+   "13": 4,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "18": 3,
+   "19": 3
+  },
+  "total": 49
+ },
+ {
+  "id": "pray_gehennom_failure",
+  "name": "Praying in Gehennom (a mistake)",
+  "group": "temple",
+  "imp": 1,
+  "hits": {
+   "19": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "prayer_timeout_knowledge",
+  "name": "Learn the prayer timeout from sacrifice messages",
+  "group": "temple",
+  "imp": 2,
+  "hits": {
+   "02": 1,
+   "06": 2,
+   "08": 1,
+   "13": 2,
+   "15": 1,
+   "16": 1
+  },
+  "total": 8
+ },
+ {
+  "id": "sacrifice_for_artifact",
+  "name": "Sacrifice fresh corpses for an artifact gift",
+  "group": "altars",
+  "imp": 3,
+  "hits": {
+   "00": 1,
+   "06": 5,
+   "13": 9
+  },
+  "total": 15
+ },
+ {
+  "id": "sacrifice_first_gift_time",
+  "name": "First artifact gift by turn N",
+  "group": "altars",
+  "imp": 2,
+  "hits": {
+   "00": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "altar_buc_test",
+  "name": "BUC-test items on an altar",
+  "group": "identification",
+  "imp": 3,
+  "hits": {
+   "06": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "holy_water_making",
+  "name": "Make holy water at an altar (pray with water on it)",
+  "group": "altars",
+  "imp": 3,
+  "hits": {
+   "00": 3,
+   "04": 2,
+   "06": 2,
+   "07": 2,
+   "08": 19,
+   "09": 1,
+   "10": 2,
+   "11": 1,
+   "13": 2,
+   "14": 3,
+   "90": 1
+  },
+  "total": 38
+ },
+ {
+  "id": "holy_water_dip_bless",
+  "name": "Dip items into holy water (bless/uncurse)",
+  "group": "altars",
+  "imp": 3,
+  "hits": {
+   "07": 1,
+   "08": 4
+  },
+  "total": 5
+ },
+ {
+  "id": "altar_conversion",
+  "name": "Convert an altar",
+  "group": "altars",
+  "imp": 1,
+  "hits": {
+   "06": 9,
+   "07": 1,
+   "15": 1
+  },
+  "total": 11
+ },
+ {
+  "id": "crowning",
+  "name": "Get crowned by your god (alignment 20+, Luck 10+ prayer)",
+  "group": "altars",
+  "imp": 3,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "excalibur_dip",
+  "name": "Dip a long sword in a fountain for Excalibur (XL 5, lawful)",
+  "group": "altars",
+  "imp": 3,
+  "hits": {
+   "04": 8,
+   "19": 1
+  },
+  "total": 9
+ },
+ {
+  "id": "fountain_quaff_wish",
+  "name": "Quaff from fountains hoping for a water demon wish",
+  "group": "wishes",
+  "imp": 1,
+  "hits": {
+   "04": 2,
+   "08": 1,
+   "10": 1,
+   "16": 1
+  },
+  "total": 5
+ },
+ {
+  "id": "throne_sit",
+  "name": "Sit on thrones hoping for wishes/genocide",
+  "group": "wishes",
+  "imp": 1,
+  "hits": {
+   "16": 1,
+   "18": 4
+  },
+  "total": 5
+ },
+ {
+  "id": "vlad_throne_wish",
+  "name": "Sit on Vlad's throne for a guaranteed wish",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "magic_lamp_wish",
+  "name": "Rub a blessed magic lamp for a wish",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {
+   "16": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "wish_choices",
+  "name": "What was wished for (dragon scale mail, speed boots, etc.)",
+  "group": "wishes",
+  "imp": 3,
+  "hits": {
+   "00": 4,
+   "01": 1,
+   "03": 1,
+   "04": 1,
+   "10": 7,
+   "11": 6,
+   "12": 2,
+   "14": 1,
+   "16": 32,
+   "18": 5,
+   "20": 3,
+   "90": 1
+  },
+  "total": 64
+ },
+ {
+  "id": "wish_magic_marker",
+  "name": "Wish for a magic marker",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {
+   "01": 1,
+   "10": 3,
+   "16": 5
+  },
+  "total": 9
+ },
+ {
+  "id": "wish_artifact",
+  "name": "Wish for an artifact (e.g. Grayswandir)",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "wish_charging_recharge_wand",
+  "name": "Scroll of charging used on the wand of wishing (once)",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {
+   "10": 4,
+   "12": 1,
+   "14": 1,
+   "16": 2,
+   "20": 1
+  },
+  "total": 9
+ },
+ {
+  "id": "engrave_test_wands",
+  "name": "Engrave-test unknown wands",
+  "group": "identification",
+  "imp": 3,
+  "hits": {
+   "12": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "sink_ring_test",
+  "name": "Identify rings by dropping them down a sink",
+  "group": "identification",
+  "imp": 2,
+  "hits": {
+   "04": 13,
+   "08": 2,
+   "12": 7,
+   "19": 1
+  },
+  "total": 23
+ },
+ {
+  "id": "sink_potion_dip",
+  "name": "Dip potions into a sink for hints",
+  "group": "identification",
+  "imp": 1,
+  "hits": {
+   "04": 13,
+   "08": 2,
+   "12": 7,
+   "19": 1
+  },
+  "total": 23
+ },
+ {
+  "id": "sink_kick",
+  "name": "Kick sinks for a ring or black pudding",
+  "group": "identification",
+  "imp": 1,
+  "hits": {
+   "04": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "gray_stone_tests",
+  "name": "Test gray stones (kick, price, rub) before picking up",
+  "group": "identification",
+  "imp": 2,
+  "hits": {
+   "01": 1,
+   "02": 5,
+   "07": 3,
+   "12": 6
+  },
+  "total": 15
+ },
+ {
+  "id": "call_and_name_items",
+  "name": "Name and call identified items (#name / call)",
+  "group": "identification",
+  "imp": 1,
+  "hits": {
+   "01": 2,
+   "10": 2,
+   "12": 1
+  },
+  "total": 5
+ },
+ {
+  "id": "level_annotate",
+  "name": "Annotate levels with #annotate (stash, altar, etc.)",
+  "group": "identification",
+  "imp": 1,
+  "hits": {
+   "01": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "autopickup_options",
+  "name": "Tune autopickup and options",
+  "group": "identification",
+  "imp": 1,
+  "hits": {
+   "01": 3
+  },
+  "total": 3
+ },
+ {
+  "id": "genocide_liches",
+  "name": "Genocide liches (class L) with blessed scroll",
+  "group": "genocide",
+  "imp": 3,
+  "hits": {
+   "16": 6,
+   "20": 1
+  },
+  "total": 7
+ },
+ {
+  "id": "genocide_sea_monsters",
+  "name": "Genocide ; (sea monsters) for the Plane of Water",
+  "group": "genocide",
+  "imp": 2,
+  "hits": {
+   "16": 3,
+   "20": 1
+  },
+  "total": 4
+ },
+ {
+  "id": "genocide_mind_flayers",
+  "name": "Genocide mind flayers (and masters)",
+  "group": "genocide",
+  "imp": 2,
+  "hits": {
+   "16": 5,
+   "18": 1
+  },
+  "total": 6
+ },
+ {
+  "id": "genocide_disenchanters",
+  "name": "Genocide disenchanters / class R",
+  "group": "genocide",
+  "imp": 2,
+  "hits": {
+   "16": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "genocide_other_choices",
+  "name": "Other genocide targets (green slimes, nagas, vortices, etc.)",
+  "group": "genocide",
+  "imp": 1,
+  "hits": {
+   "00": 1,
+   "10": 9,
+   "11": 2,
+   "12": 1,
+   "16": 11,
+   "18": 2,
+   "20": 2
+  },
+  "total": 28
+ },
+ {
+  "id": "genocide_first_time",
+  "name": "Time of first genocide",
+  "group": "genocide",
+  "imp": 1,
+  "hits": {
+   "16": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "genocide_blessed_vs_cursed_reverse",
+  "name": "Reverse genocide (cursed scroll) for wraiths/pets",
+  "group": "genocide",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "wraith_farming",
+  "name": "Farm wraiths for experience levels",
+  "group": "combat",
+  "imp": 1,
+  "hits": {
+   "14": 3
+  },
+  "total": 3
+ },
+ {
+  "id": "scroll_scare_monster",
+  "name": "Stand on a scroll of scare monster (never pick it up twice)",
+  "group": "items",
+  "imp": 2,
+  "hits": {
+   "01": 1,
+   "09": 1,
+   "10": 1,
+   "12": 1,
+   "18": 2
+  },
+  "total": 6
+ },
+ {
+  "id": "elbereth_engrave",
+  "name": "Engrave Elbereth in the dust",
+  "group": "combat",
+  "imp": 3,
+  "hits": {
+   "02": 3,
+   "09": 1,
+   "13": 4,
+   "14": 4,
+   "18": 2,
+   "19": 1
+  },
+  "total": 15
+ },
+ {
+  "id": "cockatrice_weapon",
+  "name": "Use a cockatrice corpse as a weapon (with gloves)",
+  "group": "combat",
+  "imp": 1,
+  "hits": {
+   "09": 1,
+   "17": 2,
+   "18": 1,
+   "19": 2
+  },
+  "total": 6
+ },
+ {
+  "id": "stoning_cure_lizard",
+  "name": "Carry a lizard corpse for stoning",
+  "group": "combat",
+  "imp": 3,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "amulet_life_saving",
+  "name": "Wear an amulet of life saving",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "01": 1,
+   "15": 1,
+   "16": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "gather_reflection",
+  "name": "Have reflection",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "09": 1,
+   "11": 1,
+   "16": 1,
+   "17": 5
+  },
+  "total": 8
+ },
+ {
+  "id": "gather_magic_resistance",
+  "name": "Have magic resistance",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "11": 4,
+   "16": 2,
+   "20": 3
+  },
+  "total": 9
+ },
+ {
+  "id": "gather_core_resistances",
+  "name": "Complete resistance set (fire, cold, shock, sleep, poison, disintegration)",
+  "group": "items",
+  "imp": 2,
+  "hits": {
+   "11": 4,
+   "12": 2,
+   "16": 2,
+   "17": 1,
+   "19": 2,
+   "20": 4
+  },
+  "total": 15
+ },
+ {
+  "id": "gather_speed",
+  "name": "Be very fast (speed boots, potion, DSM)",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "03": 1,
+   "11": 4,
+   "16": 1
+  },
+  "total": 6
+ },
+ {
+  "id": "gather_free_action",
+  "name": "Have free action",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "12": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "gather_telepathy",
+  "name": "Eat a floating eye corpse for telepathy",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "15": 1,
+   "17": 1
+  },
+  "total": 2
+ },
+ {
+  "id": "ring_of_conflict",
+  "name": "Wear a ring of conflict in tough fights",
+  "group": "items",
+  "imp": 2,
+  "hits": {
+   "12": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "bag_of_holding_use",
+  "name": "Use a bag of holding (and avoid blowing it up)",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "09": 2,
+   "16": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "magic_marker_writing",
+  "name": "Write scrolls with a magic marker",
+  "group": "items",
+  "imp": 3,
+  "hits": {
+   "00": 2,
+   "01": 1,
+   "03": 1,
+   "04": 2,
+   "08": 2,
+   "10": 16,
+   "11": 2,
+   "14": 6,
+   "16": 9,
+   "90": 1
+  },
+  "total": 42
+ },
+ {
+  "id": "unicorn_horn_blessed",
+  "name": "Carry and bless a unicorn horn",
+  "group": "items",
+  "imp": 3,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "unicorn_gem_luck",
+  "name": "Throw gems to co-aligned unicorns for Luck",
+  "group": "luck",
+  "imp": 3,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "luckstone_carry_and_bless",
+  "name": "Carry a (blessed) luckstone out of containers",
+  "group": "luck",
+  "imp": 3,
+  "hits": {
+   "09": 2
+  },
+  "total": 2
+ },
+ {
+  "id": "luck_calendar",
+  "name": "Play on full moon / avoid Friday the 13th",
+  "group": "luck",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "scroll_charging_use",
+  "name": "Read scroll of charging for wands/tools",
+  "group": "items",
+  "imp": 2,
+  "hits": {
+   "10": 4,
+   "12": 1,
+   "14": 1,
+   "16": 2,
+   "20": 1
+  },
+  "total": 9
+ },
+ {
+  "id": "wand_wresting",
+  "name": "Wrest a last charge from an empty wand",
+  "group": "wishes",
+  "imp": 2,
+  "hits": {
+   "12": 1,
+   "16": 1
+  },
+  "total": 2
+ },
+ {
+  "id": "wand_of_digging_descend",
+  "name": "Dig down with a wand of digging or pick-axe",
+  "group": "movement",
+  "imp": 3,
+  "hits": {
+   "05": 1,
+   "07": 2,
+   "17": 2,
+   "18": 1,
+   "19": 2
+  },
+  "total": 8
+ },
+ {
+  "id": "trapdoor_hole_descend",
+  "name": "Use trap doors and holes to descend",
+  "group": "movement",
+  "imp": 2,
+  "hits": {
+   "16": 1,
+   "18": 4
+  },
+  "total": 5
+ },
+ {
+  "id": "level_teleport_trick",
+  "name": "Use cursed or confused scrolls of teleportation for level teleport",
+  "group": "movement",
+  "imp": 2,
+  "hits": {
+   "01": 1,
+   "07": 1,
+   "19": 1,
+   "20": 1
+  },
+  "total": 4
+ },
+ {
+  "id": "teleport_control_use",
+  "name": "Have teleport control",
+  "group": "movement",
+  "imp": 2,
+  "hits": {
+   "12": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "polypile_items",
+  "name": "Polymorph objects (polypiling) with wand/trap",
+  "group": "items",
+  "imp": 2,
+  "hits": {
+   "00": 1,
+   "14": 6,
+   "90": 1
+  },
+  "total": 8
+ },
+ {
+  "id": "self_polymorph",
+  "name": "Polymorph yourself (control / traps / wand)",
+  "group": "items",
+  "imp": 2,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "pudding_farming",
+  "name": "Farm puddings for XP and items",
+  "group": "combat",
+  "imp": 1,
+  "hits": {
+   "04": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "two_weapon_combat",
+  "name": "Two-weapon combat",
+  "group": "combat",
+  "imp": 2,
+  "hits": {
+   "01": 3
+  },
+  "total": 3
+ },
+ {
+  "id": "skill_enhancement_choices",
+  "name": "Enhance skills to Expert/Skilled",
+  "group": "combat",
+  "imp": 2,
+  "hits": {
+   "01": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "spellcasting_attack",
+  "name": "Learn and use attack spells (force bolt, finger of death, chain lightning)",
+  "group": "combat",
+  "imp": 2,
+  "hits": {
+   "09": 1,
+   "17": 1,
+   "18": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "armor_proofing",
+  "name": "Grease, rustproof or fireproof armor and weapons",
+  "group": "armor",
+  "imp": 2,
+  "hits": {
+   "04": 2,
+   "16": 1,
+   "17": 3
+  },
+  "total": 6
+ },
+ {
+  "id": "armor_ac_stacking",
+  "name": "Stack AC (low AC build)",
+  "group": "armor",
+  "imp": 2,
+  "hits": {
+   "02": 1,
+   "07": 1,
+   "15": 2
+  },
+  "total": 4
+ },
+ {
+  "id": "dragon_scale_mail",
+  "name": "Wear dragon scale mail (gray, silver)",
+  "group": "armor",
+  "imp": 3,
+  "hits": {
+   "10": 1,
+   "11": 6,
+   "16": 1
+  },
+  "total": 8
+ },
+ {
+  "id": "weapon_artifact_use",
+  "name": "Wield a strong artifact (Excalibur, Mjollnir, etc.)",
+  "group": "combat",
+  "imp": 3,
+  "hits": {
+   "04": 8,
+   "19": 1
+  },
+  "total": 9
+ },
+ {
+  "id": "name_sting_orcrist",
+  "name": "Name an elven dagger/broadsword Sting/Orcrist",
+  "group": "combat",
+  "imp": 2,
+  "hits": {
+   "01": 1,
+   "03": 1,
+   "06": 1,
+   "07": 1,
+   "12": 1,
+   "13": 3,
+   "16": 1
+  },
+  "total": 9
+ },
+ {
+  "id": "read_discworld_novel",
+  "name": "Read a Discworld novel (tribute achievement)",
+  "group": "meta",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "enter_big_room",
+  "name": "Enter the Big Room",
+  "group": "branches",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "conduct_atheist",
+  "name": "Never pray (atheist) vs praying",
+  "group": "conducts",
+  "imp": 3,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "conduct_weaponless_pacifist",
+  "name": "Weaponless / pacifist styles",
+  "group": "conducts",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "conduct_vegetarian",
+  "name": "Vegetarian/vegan eating",
+  "group": "conducts",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "conduct_illiterate_wishless_genocideless",
+  "name": "Other restrictive conducts (illiterate, wishless, genocideless, petless, pauper)",
+  "group": "conducts",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "bones_levels",
+  "name": "Visit (and loot) bones levels",
+  "group": "meta",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "turn_undead",
+  "name": "Use #turn undead (Knights, Priests)",
+  "group": "combat",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "potion_of_speed_and_gain_ability",
+  "name": "Save potions of gain ability/speed; bless them first",
+  "group": "items",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "healing_potion_hoarding",
+  "name": "Hoard extra/full healing for Gehennom",
+  "group": "items",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "alchemy_potion_chain",
+  "name": "Alchemy by dipping (potions to holy water / healing chain)",
+  "group": "items",
+  "imp": 1,
+  "hits": {},
+  "total": 0
+ },
+ {
+  "id": "stinking_cloud_use",
+  "name": "Read stinking cloud for crowd control",
+  "group": "combat",
+  "imp": 1,
+  "hits": {
+   "12": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "magic_mapping_use",
+  "name": "Read magic mapping in mazes",
+  "group": "items",
+  "imp": 1,
+  "hits": {
+   "03": 1,
+   "10": 2,
+   "12": 1
+  },
+  "total": 4
+ },
+ {
+  "id": "enchant_armor_weapon_cap",
+  "name": "Enchant armor/weapon up to safe caps (+3 armor, +5 weapon)",
+  "group": "armor",
+  "imp": 2,
+  "hits": {
+   "08": 2,
+   "10": 6,
+   "11": 6,
+   "12": 1,
+   "16": 1
+  },
+  "total": 16
+ },
+ {
+  "id": "remove_curse_stock",
+  "name": "Carry remove curse/holy water",
+  "group": "items",
+  "imp": 1,
+  "hits": {
+   "08": 1,
+   "10": 1,
+   "12": 1
+  },
+  "total": 3
+ },
+ {
+  "id": "use_of_boulder_fort",
+  "name": "Boulder fort (surround with boulders using scroll of earth)",
+  "group": "combat",
+  "imp": 1,
+  "hits": {
+   "09": 1
+  },
+  "total": 1
+ },
+ {
+  "id": "use_travel_and_shortcuts",
+  "name": "Use travel, counts and shortcuts",
+  "group": "meta",
+  "imp": 1,
+  "hits": {
+   "01": 4
+  },
+  "total": 4
+ }
+]
