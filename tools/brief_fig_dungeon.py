@@ -46,10 +46,9 @@ lx = 20
 for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('S', 'Sokoban'), ('E', "Mines' End luckstone"), ('P', 'Sokoban prize')]:
     ch, col = KIND[k]
     b += f'<circle cx="{lx + 9}" cy="{y}" r="9" fill="{col}"/>' + text(lx + 9, y + 5, ch, 12.5, '#fffff8', 'middle', 700)
-    b += text(lx + 24, y + 5, nm, 15.5)
-    lx += 24 + 7.3 * len(nm) + 14
-b += f'<line x1="20" y1="{y + 27}" x2="50" y2="{y + 27}" stroke="{INK}" stroke-width="1.4" opacity=".6" stroke-dasharray="5 4"/>' + text(58, y + 32, 'dashed: back in the main dungeon in between', 15.5)
-y += 24
+    b += text(lx + 22, y + 5, nm, 14.5)
+    lx += 22 + 6.9 * len(nm) + 11
+b += f'<line x1="{lx + 2}" y1="{y}" x2="{lx + 30}" y2="{y}" stroke="{INK}" stroke-width="1.4" opacity=".6" stroke-dasharray="5 4"/>' + text(lx + 36, y + 5, 'Back in main dungeon', 14.5)
 y += 28
 top = y
 rh = 70
