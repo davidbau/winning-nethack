@@ -8,6 +8,44 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Code+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+<style>
+/* Scenes: screenshots and short animations from NAO ttyrecs, in the book's terminal style. */
+.scene { margin: 1.2em auto; max-width: 46em; }
+.scene pre.frame {
+  font-family: "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", Menlo, Consolas, monospace;
+  font-size: 0.82rem; line-height: 1.22; letter-spacing: 0;
+  background: #000; color: #c8c8c8; border-radius: 6px; padding: 0.7em 0.9em;
+  margin: 0; overflow-x: auto; white-space: pre; tab-size: 8;
+}
+.scene pre.frame span.cur { outline: 1px solid #f2e04a; outline-offset: -1px; }
+.scene .cap { font-style: italic; font-size: 0.92rem; color: #6b6358; margin: 0.5em 0 0; text-align: center; }
+/* wide terminals: shrink so the frame fits the column */
+.scene.wide pre.frame { font-size: 0.72rem; }
+.scene.xwide pre.frame { font-size: 0.62rem; }
+/* panels: 'then' sequences laid out in a column, each with a small label */
+.scene.static .panel + .panel { margin-top: 0.5em; }
+.scene .plab { font-size: 0.78rem; color: #6b6358; margin: 0 0 0.15em 0.2em; font-variant: small-caps; }
+/* animations: without JS only the first frame shows; with JS the .on frame shows */
+.scene.anim pre.frame { display: none; }
+.scene.anim:not(.js) pre.frame:first-of-type { display: block; }
+.scene.anim.js pre.frame.on { display: block; }
+.scene .ctl { display: flex; gap: 0.4em; align-items: center; margin-top: 0.4em; font-size: 0.82rem; }
+.scene .ctl button { font: inherit; padding: 0.1em 0.7em; border: 1px solid #c4a882; background: #f5f0e8; color: #1a1a1a; border-radius: 3px; cursor: pointer; }
+.scene .ctl .pos { color: #6b6358; margin-left: 0.5em; }
+.scene.anim:not(.js) .ctl { display: none; }
+@media print {
+  .scene .ctl { display: none; }
+  .scene.anim pre.frame, .scene.anim.js pre.frame.on { display: none; }
+  .scene.anim pre.frame.key { display: block; }
+  .scene pre.frame { overflow: visible; font-size: 0.66rem; }
+}
+header.book-title { text-align: center; margin: 1.5em 0 1em; }
+header.book-title h1 { font-size: 2.8rem; margin: 0; }
+header.book-title .subtitle { font-style: italic; font-size: 1.2rem; color: #6b6358; margin: .3em 0 0; }
+svg a.ms { cursor: pointer; }
+svg a.ms:hover text { fill: #6b2a2a; text-decoration: underline; }
+svg a.ms:hover rect { fill-opacity: .05; fill: #c4a882; }
+</style>
 </head>
 <body>
 <nav id="sidebar-toc" aria-label="Table of contents">
