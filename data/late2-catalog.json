@@ -1,0 +1,2261 @@
+{
+ "note": "detectors for late-game stages; message text from raw top-line tables; rates per 1000 observed turns in stage domain",
+ "detectors": [
+  {
+   "id": "valley_arrival",
+   "stage": "valley",
+   "regex": "You arrive at the Valley of the Dead",
+   "c_source": "do.c:1863",
+   "events": {
+    "ascended": 78,
+    "near": 51
+   },
+   "rate": {
+    "domain": "Valley",
+    "asc": {
+     "events": 71,
+     "obs_turns": 25713,
+     "per_1000": 2.761
+    },
+    "near": {
+     "events": 35,
+     "obs_turns": 12368,
+     "per_1000": 2.83
+    },
+    "ratio": [
+     0.98,
+     0.64,
+     1.58
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "valley_groans",
+   "stage": "valley",
+   "regex": "You hear groans and moans everywhere",
+   "c_source": "do.c:1869",
+   "events": {
+    "ascended": 54,
+    "near": 33
+   },
+   "rate": {
+    "domain": "Valley",
+    "asc": {
+     "events": 46,
+     "obs_turns": 25713,
+     "per_1000": 1.789
+    },
+    "near": {
+     "events": 21,
+     "obs_turns": 12368,
+     "per_1000": 1.698
+    },
+    "ratio": [
+     1.05,
+     0.6,
+     1.98
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "geh_hot",
+   "stage": "gehennom",
+   "regex": "It is hot here\\.",
+   "c_source": "do.c hellish_smoke_mesg ~2001",
+   "events": {
+    "ascended": 684,
+    "near": 196
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 561,
+     "obs_turns": 267828,
+     "per_1000": 2.095
+    },
+    "near": {
+     "events": 183,
+     "obs_turns": 128794,
+     "per_1000": 1.421
+    },
+    "ratio": [
+     1.47,
+     1.05,
+     2.07
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "geh_smoke",
+   "stage": "gehennom",
+   "regex": "You (?:smell|sense) smoke\\.\\.\\.",
+   "c_source": "do.c hellish_smoke_mesg ~2005",
+   "events": {
+    "ascended": 558,
+    "near": 177
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 544,
+     "obs_turns": 267828,
+     "per_1000": 2.031
+    },
+    "near": {
+     "events": 175,
+     "obs_turns": 128794,
+     "per_1000": 1.359
+    },
+    "ratio": [
+     1.49,
+     1.05,
+     2.17
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "geh_prayer_blocked",
+   "stage": "gehennom",
+   "regex": "Since you are in Gehennom, .{1,40}(?:can't|won't) help you",
+   "c_source": "pray.c:2308,2451",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "pray_begin",
+   "stage": "any",
+   "regex": "You begin praying to",
+   "c_source": "pray.c:2223",
+   "events": {
+    "ascended": 253,
+    "near": 281
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 5,
+     "obs_turns": 128794,
+     "per_1000": 0.039
+    },
+    "ratio": null
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "dig_pit",
+   "stage": "gehennom",
+   "regex": "You dig a pit in the (?:floor|ground)",
+   "c_source": "dig.c:707",
+   "events": {
+    "ascended": 43,
+    "near": 99
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 16,
+     "obs_turns": 267828,
+     "per_1000": 0.06
+    },
+    "near": {
+     "events": 6,
+     "obs_turns": 128794,
+     "per_1000": 0.047
+    },
+    "ratio": [
+     1.28,
+     0.44,
+     5.21
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "dig_hole",
+   "stage": "gehennom",
+   "regex": "You dig a hole through the (?:floor|ground)",
+   "c_source": "dig.c:707",
+   "events": {
+    "ascended": 53,
+    "near": 103
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 31,
+     "obs_turns": 267828,
+     "per_1000": 0.116
+    },
+    "near": {
+     "events": 11,
+     "obs_turns": 128794,
+     "per_1000": 0.085
+    },
+    "ratio": [
+     1.36,
+     0.52,
+     4.63
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "dig_adjacent",
+   "stage": "gehennom",
+   "regex": "You dig an adjacent (?:pit|hole)",
+   "c_source": "dig.c:705",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "fall_through",
+   "stage": "gehennom",
+   "regex": "You fall through\\.\\.\\.",
+   "c_source": "dig.c fall-through ~785; trap.c fall_through",
+   "events": {
+    "ascended": 31,
+    "near": 37
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 20,
+     "obs_turns": 267828,
+     "per_1000": 0.075
+    },
+    "near": {
+     "events": 6,
+     "obs_turns": 128794,
+     "per_1000": 0.047
+    },
+    "ratio": [
+     1.6,
+     0.51,
+     8.27
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "floor_too_hard",
+   "stage": "gehennom",
+   "regex": "(?:floor|ground) here is too hard to dig in",
+   "c_source": "dig.c:916,973",
+   "events": {
+    "ascended": 5,
+    "near": 5
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 4,
+     "obs_turns": 267828,
+     "per_1000": 0.015
+    },
+    "near": {
+     "events": 3,
+     "obs_turns": 128794,
+     "per_1000": 0.023
+    },
+    "ratio": [
+     0.64,
+     0.11,
+     1.46
+    ]
+   },
+   "spot_checked": 7
+  },
+  {
+   "id": "trapdoor",
+   "stage": "gehennom",
+   "regex": "A trap door opens up under you!|There's a gaping hole under you!",
+   "c_source": "trap.c:626,628",
+   "events": {
+    "ascended": 133,
+    "near": 140
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 20,
+     "obs_turns": 267828,
+     "per_1000": 0.075
+    },
+    "near": {
+     "events": 20,
+     "obs_turns": 128794,
+     "per_1000": 0.155
+    },
+    "ratio": [
+     0.48,
+     0.15,
+     1.31
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "levelport_trap",
+   "stage": "gehennom",
+   "regex": "You (?:\\w+ )?(?:step |trigger |float |fly )?(?:onto )?a level teleport trap",
+   "c_source": "teleport.c level_tele_trap 1544",
+   "events": {
+    "ascended": 112,
+    "near": 91
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 41,
+     "obs_turns": 267828,
+     "per_1000": 0.153
+    },
+    "near": {
+     "events": 21,
+     "obs_turns": 128794,
+     "per_1000": 0.163
+    },
+    "ratio": [
+     0.94,
+     0.54,
+     2.34
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "levelport_arrive",
+   "stage": "gehennom",
+   "regex": "You materialize on a different level",
+   "c_source": "teleport.c:1427",
+   "events": {
+    "ascended": 198,
+    "near": 66
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 113,
+     "obs_turns": 267828,
+     "per_1000": 0.422
+    },
+    "near": {
+     "events": 15,
+     "obs_turns": 128794,
+     "per_1000": 0.116
+    },
+    "ratio": [
+     3.62,
+     1.45,
+     11.7
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wrenching",
+   "stage": "gehennom",
+   "regex": "You feel a wrenching sensation",
+   "c_source": "teleport.c level_tele_trap 1549",
+   "events": {
+    "ascended": 116,
+    "near": 110
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 53,
+     "obs_turns": 267828,
+     "per_1000": 0.198
+    },
+    "near": {
+     "events": 40,
+     "obs_turns": 128794,
+     "per_1000": 0.311
+    },
+    "ratio": [
+     0.64,
+     0.41,
+     1.17
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "magic_mapping",
+   "stage": "gehennom",
+   "regex": "A map coalesces in your mind!",
+   "c_source": "read.c:2142",
+   "events": {
+    "ascended": 214,
+    "near": 89
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 137,
+     "obs_turns": 267828,
+     "per_1000": 0.512
+    },
+    "near": {
+     "events": 48,
+     "obs_turns": 128794,
+     "per_1000": 0.373
+    },
+    "ratio": [
+     1.37,
+     0.64,
+     3.7
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "mapping_blocked",
+   "stage": "gehennom",
+   "regex": "Unfortunately, you can't grasp the details",
+   "c_source": "read.c:2151",
+   "events": {
+    "ascended": 1,
+    "near": 1
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 1,
+     "obs_turns": 267828,
+     "per_1000": 0.004
+    },
+    "near": {
+     "events": 1,
+     "obs_turns": 128794,
+     "per_1000": 0.008
+    },
+    "ratio": [
+     0.48,
+     0.17,
+     1.4
+    ]
+   },
+   "spot_checked": 3
+  },
+  {
+   "id": "lava_burn",
+   "stage": "gehennom",
+   "regex": "lava here burns you|You (?:fall|dive|land|sink) (?:deeper )?into the lava|sink deeper into the lava",
+   "c_source": "trap.c:6873,6993",
+   "events": {
+    "ascended": 3,
+    "near": 18
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 3,
+     "obs_turns": 267828,
+     "per_1000": 0.011
+    },
+    "near": {
+     "events": 18,
+     "obs_turns": 128794,
+     "per_1000": 0.14
+    },
+    "ratio": [
+     0.08,
+     0.02,
+     0.38
+    ]
+   },
+   "spot_checked": 9
+  },
+  {
+   "id": "engrave_prompt",
+   "stage": "any",
+   "regex": "What do you want to (?:write|engrave|burn|scribble|scrawl|etch)[^?]{0,60}here\\?",
+   "c_source": "engrave.c:1187",
+   "events": {
+    "ascended": 638,
+    "near": 632
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 18,
+     "obs_turns": 267828,
+     "per_1000": 0.067
+    },
+    "near": {
+     "events": 26,
+     "obs_turns": 128794,
+     "per_1000": 0.202
+    },
+    "ratio": [
+     0.33,
+     0.15,
+     0.66
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "demon_demands",
+   "stage": "lair",
+   "regex": "demands (\\d+) .{0,12}for safe passage",
+   "c_source": "minion.c:330",
+   "events": {
+    "ascended": 7,
+    "near": 12
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 6,
+     "obs_turns": 267828,
+     "per_1000": 0.022
+    },
+    "near": {
+     "events": 12,
+     "obs_turns": 128794,
+     "per_1000": 0.093
+    },
+    "ratio": [
+     0.24,
+     0.07,
+     0.55
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "demon_vanishes_bribed",
+   "stage": "lair",
+   "regex": "vanishes, laughing about cowardly mortals",
+   "c_source": "minion.c:337",
+   "events": {
+    "ascended": 6,
+    "near": 5
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 6,
+     "obs_turns": 267828,
+     "per_1000": 0.022
+    },
+    "near": {
+     "events": 5,
+     "obs_turns": 128794,
+     "per_1000": 0.039
+    },
+    "ratio": [
+     0.58,
+     0.19,
+     2.12
+    ]
+   },
+   "spot_checked": 7
+  },
+  {
+   "id": "demon_scowls",
+   "stage": "lair",
+   "regex": "scowls at you menacingly, then vanishes",
+   "c_source": "minion.c:341",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "demon_angry",
+   "stage": "lair",
+   "regex": "gets angry\\.\\.\\.",
+   "c_source": "minion.c:344",
+   "events": {
+    "ascended": 3,
+    "near": 4
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 3,
+     "obs_turns": 267828,
+     "per_1000": 0.011
+    },
+    "near": {
+     "events": 4,
+     "obs_turns": 128794,
+     "per_1000": 0.031
+    },
+    "ratio": [
+     0.36,
+     0.11,
+     1.22
+    ]
+   },
+   "spot_checked": 6
+  },
+  {
+   "id": "demon_goodhunting",
+   "stage": "lair",
+   "regex": "says, \"Good hunting,",
+   "c_source": "minion.c:301",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "demon_gold_given",
+   "stage": "lair",
+   "regex": "You give (?:Asmodeus|Baalzebub|Orcus|Juiblex|Yeenoghu|Demogorgon|Dispater|Geryon|Ymir) (?:all your gold|(\\d+) zorkmids)",
+   "c_source": "minion.c:380-383",
+   "events": {
+    "ascended": 12,
+    "near": 10
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 11,
+     "obs_turns": 267828,
+     "per_1000": 0.041
+    },
+    "near": {
+     "events": 10,
+     "obs_turns": 128794,
+     "per_1000": 0.078
+    },
+    "ratio": [
+     0.53,
+     0.18,
+     1.55
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "demon_summon_pay",
+   "stage": "lair",
+   "regex": "Thou shalt pay for thine indiscretion!",
+   "c_source": "minion.c:249",
+   "events": {
+    "ascended": 2,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 1
+  },
+  {
+   "id": "wiz_revive_taunt",
+   "stage": "wizard",
+   "regex": "So thou thought thou couldst (?:kill|destroy|\\w+) me, fool",
+   "c_source": "wizard.c:777",
+   "events": {
+    "ascended": 217,
+    "near": 37
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 59,
+     "obs_turns": 267828,
+     "per_1000": 0.22
+    },
+    "near": {
+     "events": 15,
+     "obs_turns": 128794,
+     "per_1000": 0.116
+    },
+    "ratio": [
+     1.89,
+     0.99,
+     4.35
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_panic",
+   "stage": "wizard",
+   "regex": "Even now thy life force ebbs|Savor thy breath",
+   "c_source": "wizard.c:859-860",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "wiz_return",
+   "stage": "wizard",
+   "regex": "I shall return\\.|I'll be back\\.",
+   "c_source": "wizard.c:864",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "wiz_relinquish",
+   "stage": "wizard",
+   "regex": "Relinquish the amulet",
+   "c_source": "wizard.c:855",
+   "events": {
+    "ascended": 2,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 2
+  },
+  {
+   "id": "wiz_laugh",
+   "stage": "wizard",
+   "regex": "laughs fiendishly",
+   "c_source": "wizard.c:852",
+   "events": {
+    "ascended": 17,
+    "near": 3
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 4,
+     "obs_turns": 267828,
+     "per_1000": 0.015
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_curse_glow",
+   "stage": "wizard",
+   "regex": "You notice a (?:black|\\w+) glow surrounding you",
+   "c_source": "wizard.c:797 (intervene)",
+   "events": {
+    "ascended": 259,
+    "near": 63
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 103,
+     "obs_turns": 267828,
+     "per_1000": 0.385
+    },
+    "near": {
+     "events": 33,
+     "obs_turns": 128794,
+     "per_1000": 0.256
+    },
+    "ratio": [
+     1.5,
+     0.81,
+     3.31
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_nervous",
+   "stage": "wizard",
+   "regex": "You feel vaguely nervous",
+   "c_source": "wizard.c intervene case 0-1",
+   "events": {
+    "ascended": 492,
+    "near": 85
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 176,
+     "obs_turns": 267828,
+     "per_1000": 0.657
+    },
+    "near": {
+     "events": 37,
+     "obs_turns": 128794,
+     "per_1000": 0.287
+    },
+    "ratio": [
+     2.29,
+     1.43,
+     4.02
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "book_pickup",
+   "stage": "wizard",
+   "regex": "\\b[a-zA-Z] - (?:(?:an? |the )?(?:blessed |uncursed |cursed )?)?(?:Book of the Dead|[a-z ]*spellbook called .*Book of the Dead)",
+   "c_source": "invent.c prinv",
+   "events": {
+    "ascended": 166,
+    "near": 24
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 50,
+     "obs_turns": 267828,
+     "per_1000": 0.187
+    },
+    "near": {
+     "events": 14,
+     "obs_turns": 128794,
+     "per_1000": 0.109
+    },
+    "ratio": [
+     1.72,
+     0.81,
+     4.7
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "candelabrum_pickup",
+   "stage": "vlad",
+   "regex": "\\b[a-zA-Z] - (?:.{0,30})Candelabrum of Invocation",
+   "c_source": "invent.c prinv",
+   "events": {
+    "ascended": 175,
+    "near": 18
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 45,
+     "obs_turns": 267828,
+     "per_1000": 0.168
+    },
+    "near": {
+     "events": 11,
+     "obs_turns": 128794,
+     "per_1000": 0.085
+    },
+    "ratio": [
+     1.97,
+     0.76,
+     4.51
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "bell_pickup",
+   "stage": "vlad",
+   "regex": "\\b[a-zA-Z] - (?:.{0,30})Bell of Opening",
+   "c_source": "invent.c prinv",
+   "events": {
+    "ascended": 163,
+    "near": 33
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 58,
+     "obs_turns": 267828,
+     "per_1000": 0.217
+    },
+    "near": {
+     "events": 18,
+     "obs_turns": 128794,
+     "per_1000": 0.14
+    },
+    "ratio": [
+     1.55,
+     0.79,
+     3.23
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "candles_seven",
+   "stage": "vlad",
+   "regex": "now has seven(?: lit)? candles attached",
+   "c_source": "apply.c:1456",
+   "events": {
+    "ascended": 5,
+    "near": 3
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 4,
+     "obs_turns": 267828,
+     "per_1000": 0.015
+    },
+    "near": {
+     "events": 3,
+     "obs_turns": 128794,
+     "per_1000": 0.023
+    },
+    "ratio": [
+     0.64,
+     0.18,
+     2.05
+    ]
+   },
+   "spot_checked": 8
+  },
+  {
+   "id": "candles_ignite",
+   "stage": "vlad",
+   "regex": "The new candles? magically ignites?|The new candles? magically ignite",
+   "c_source": "apply.c:1442",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 0,
+     "obs_turns": 267828,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 128794,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "vibrating_square",
+   "stage": "invocation",
+   "regex": "You feel a strange vibration (?:under your|beneath)",
+   "c_source": "hack.c:3079",
+   "events": {
+    "ascended": 106,
+    "near": 27
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 98,
+     "obs_turns": 11671,
+     "per_1000": 8.397
+    },
+    "near": {
+     "events": 18,
+     "obs_turns": 4561,
+     "per_1000": 3.947
+    },
+    "ratio": [
+     2.13,
+     1.27,
+     4.28
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "candelabrum_glows",
+   "stage": "invocation",
+   "regex": "glows with a strange light!|throbs palpably|radiates? a strange warmth",
+   "c_source": "hack.c:3081; apply.c:1383",
+   "events": {
+    "ascended": 38,
+    "near": 11
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 26,
+     "obs_turns": 11671,
+     "per_1000": 2.228
+    },
+    "near": {
+     "events": 9,
+     "obs_turns": 4561,
+     "per_1000": 1.973
+    },
+    "ratio": [
+     1.13,
+     0.5,
+     4.46
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "bell_ring",
+   "stage": "invocation",
+   "regex": "You ring the Bell of Opening",
+   "c_source": "apply.c:1211",
+   "events": {
+    "ascended": 66,
+    "near": 15
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 52,
+     "obs_turns": 11671,
+     "per_1000": 4.455
+    },
+    "near": {
+     "events": 10,
+     "obs_turns": 4561,
+     "per_1000": 2.193
+    },
+    "ratio": [
+     2.03,
+     1.11,
+     3.93
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "bell_shrill",
+   "stage": "invocation",
+   "regex": "issues? an unsettling shrill sound",
+   "c_source": "apply.c:1272",
+   "events": {
+    "ascended": 39,
+    "near": 8
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 28,
+     "obs_turns": 11671,
+     "per_1000": 2.399
+    },
+    "near": {
+     "events": 6,
+     "obs_turns": 4561,
+     "per_1000": 1.316
+    },
+    "ratio": [
+     1.82,
+     0.77,
+     5.76
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "book_read",
+   "stage": "invocation",
+   "regex": "You turn the pages of the Book of the Dead",
+   "c_source": "spell.c:236",
+   "events": {
+    "ascended": 69,
+    "near": 13
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 58,
+     "obs_turns": 11671,
+     "per_1000": 4.97
+    },
+    "near": {
+     "events": 11,
+     "obs_turns": 4561,
+     "per_1000": 2.412
+    },
+    "ratio": [
+     2.06,
+     1.2,
+     4.1
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "invocation_fails",
+   "stage": "invocation",
+   "regex": "The invocation fails!|At least one of your relics is cursed",
+   "c_source": "spell.c:288-289",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 0,
+     "obs_turns": 11671,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 4561,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "invocation_amiss",
+   "stage": "invocation",
+   "regex": "You have a feeling that .{1,20} is amiss",
+   "c_source": "spell.c:301",
+   "events": {
+    "ascended": 2,
+    "near": 1
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 2,
+     "obs_turns": 11671,
+     "per_1000": 0.171
+    },
+    "near": {
+     "events": 1,
+     "obs_turns": 4561,
+     "per_1000": 0.219
+    },
+    "ratio": [
+     0.78,
+     0.18,
+     1.69
+    ]
+   },
+   "spot_checked": 3
+  },
+  {
+   "id": "invocation_chill",
+   "stage": "invocation",
+   "regex": "A chill runs down your spine|Vlad\\'s doppelganger is amused|You hear a faint chime",
+   "c_source": "spell.c:251-257",
+   "events": {
+    "ascended": 0,
+    "near": 0
+   },
+   "rate": {
+    "domain": "Vibrating square level",
+    "asc": {
+     "events": 0,
+     "obs_turns": 11671,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 4561,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 0
+  },
+  {
+   "id": "sanctum_enter",
+   "stage": "sanctum",
+   "regex": "Infidel, you have entered Moloch's Sanctum|You desecrate this place by your presence",
+   "c_source": "priest.c:451,459",
+   "events": {
+    "ascended": 45,
+    "near": 9
+   },
+   "rate": {
+    "domain": "Sanctum",
+    "asc": {
+     "events": 45,
+     "obs_turns": 21751,
+     "per_1000": 2.069
+    },
+    "near": {
+     "events": 9,
+     "obs_turns": 9889,
+     "per_1000": 0.91
+    },
+    "ratio": [
+     2.27,
+     1.47,
+     4.76
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "moloch_priest_intones",
+   "stage": "sanctum",
+   "regex": "(?:priest|priestess|High Priest\\w*) of Moloch intones",
+   "c_source": "priest.c:440",
+   "events": {
+    "ascended": 112,
+    "near": 44
+   },
+   "rate": {
+    "domain": "Sanctum",
+    "asc": {
+     "events": 0,
+     "obs_turns": 21751,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 9889,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "moloch_temple_sound",
+   "stage": "valley",
+   "regex": "You hear someone (?:praising|beseeching|beseaching) Moloch",
+   "c_source": "sounds.c temple_sounds",
+   "events": {
+    "ascended": 66,
+    "near": 38
+   },
+   "rate": {
+    "domain": "Valley",
+    "asc": {
+     "events": 58,
+     "obs_turns": 25713,
+     "per_1000": 2.256
+    },
+    "near": {
+     "events": 31,
+     "obs_turns": 12368,
+     "per_1000": 2.506
+    },
+    "ratio": [
+     0.9,
+     0.53,
+     1.48
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "moloch_donation",
+   "stage": "sanctum",
+   "regex": "You give the (?:high )?(?:priest|priestess) of Moloch (\\d+) zorkmids",
+   "c_source": "priest.c priest_talk",
+   "events": {
+    "ascended": 46,
+    "near": 12
+   },
+   "rate": {
+    "domain": "Sanctum",
+    "asc": {
+     "events": 0,
+     "obs_turns": 21751,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 9889,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "protection_reward",
+   "stage": "any",
+   "regex": "Thou hast been rewarded for thy devotion",
+   "c_source": "priest.c:701",
+   "events": {
+    "ascended": 41,
+    "near": 37
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 8,
+     "obs_turns": 267828,
+     "per_1000": 0.03
+    },
+    "near": {
+     "events": 2,
+     "obs_turns": 128794,
+     "per_1000": 0.016
+    },
+    "ratio": [
+     1.92,
+     0.24,
+     6.79
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "angel_curses",
+   "stage": "sanctum",
+   "regex": "Angel of Moloch points at you, then curses",
+   "c_source": "mhitu.c castmu cursing",
+   "events": {
+    "ascended": 860,
+    "near": 239
+   },
+   "rate": {
+    "domain": "Sanctum",
+    "asc": {
+     "events": 0,
+     "obs_turns": 21751,
+     "per_1000": 0.0
+    },
+    "near": {
+     "events": 0,
+     "obs_turns": 9889,
+     "per_1000": 0.0
+    },
+    "ratio": null
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "priest_summons_insects",
+   "stage": "sanctum",
+   "regex": "(?:priest|priestess) of Moloch summons insects",
+   "c_source": "mcastu.c summon insects",
+   "events": {
+    "ascended": 709,
+    "near": 124
+   },
+   "rate": {
+    "domain": "Sanctum",
+    "asc": {
+     "events": 363,
+     "obs_turns": 21751,
+     "per_1000": 16.689
+    },
+    "near": {
+     "events": 71,
+     "obs_turns": 9889,
+     "per_1000": 7.18
+    },
+    "ratio": [
+     2.32,
+     1.11,
+     5.41
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "portal_activated",
+   "stage": "wizard",
+   "regex": "You activated a magic portal!",
+   "c_source": "trap.c magic portal",
+   "events": {
+    "ascended": 656,
+    "near": 162
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 109,
+     "obs_turns": 267828,
+     "per_1000": 0.407
+    },
+    "near": {
+     "events": 35,
+     "obs_turns": 128794,
+     "per_1000": 0.272
+    },
+    "ratio": [
+     1.5,
+     0.94,
+     2.67
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "fire_trap",
+   "stage": "gehennom",
+   "regex": "A tower of flame erupts from the floor!",
+   "c_source": "trap.c dofiretrap",
+   "events": {
+    "ascended": 293,
+    "near": 112
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 280,
+     "obs_turns": 267828,
+     "per_1000": 1.045
+    },
+    "near": {
+     "events": 95,
+     "obs_turns": 128794,
+     "per_1000": 0.738
+    },
+    "ratio": [
+     1.42,
+     0.96,
+     2.18
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "book_scorched",
+   "stage": "gehennom",
+   "regex": "Book of the Dead glows a strange dark red, but remains intact",
+   "c_source": "trap.c fire_damage ~4581",
+   "events": {
+    "ascended": 153,
+    "near": 57
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 91,
+     "obs_turns": 267828,
+     "per_1000": 0.34
+    },
+    "near": {
+     "events": 44,
+     "obs_turns": 128794,
+     "per_1000": 0.342
+    },
+    "ratio": [
+     0.99,
+     0.32,
+     5.26
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "lava_freezes",
+   "stage": "gehennom",
+   "regex": "The lava cools and solidifies",
+   "c_source": "zap.c cold ray",
+   "events": {
+    "ascended": 75,
+    "near": 24
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 60,
+     "obs_turns": 267828,
+     "per_1000": 0.224
+    },
+    "near": {
+     "events": 21,
+     "obs_turns": 128794,
+     "per_1000": 0.163
+    },
+    "ratio": [
+     1.37,
+     0.7,
+     3.09
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "boulder_lava",
+   "stage": "gehennom",
+   "regex": "large splash as the boulder falls into the molten lava",
+   "c_source": "do.c boulder_hits_pool",
+   "events": {
+    "ascended": 92,
+    "near": 79
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 75,
+     "obs_turns": 267828,
+     "per_1000": 0.28
+    },
+    "near": {
+     "events": 72,
+     "obs_turns": 128794,
+     "per_1000": 0.559
+    },
+    "ratio": [
+     0.5,
+     0.24,
+     1.78
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "elbereth_read",
+   "stage": "any",
+   "regex": "You read: \"Elbereth\"",
+   "c_source": "engrave.c read_engr_at",
+   "events": {
+    "ascended": 897,
+    "near": 377
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 51,
+     "obs_turns": 267828,
+     "per_1000": 0.19
+    },
+    "near": {
+     "events": 9,
+     "obs_turns": 128794,
+     "per_1000": 0.07
+    },
+    "ratio": [
+     2.73,
+     0.3,
+     39.02
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "conflict_on",
+   "stage": "any",
+   "regex": "ring of conflict \\(on (?:right|left) hand\\)\\.",
+   "c_source": "invent.c prinv",
+   "events": {
+    "ascended": 371,
+    "near": 113
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 151,
+     "obs_turns": 267828,
+     "per_1000": 0.564
+    },
+    "near": {
+     "events": 36,
+     "obs_turns": 128794,
+     "per_1000": 0.28
+    },
+    "ratio": [
+     2.02,
+     1.16,
+     4.05
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "conflict_off",
+   "stage": "any",
+   "regex": "You were wearing .*ring of conflict",
+   "c_source": "invent.c",
+   "events": {
+    "ascended": 191,
+    "near": 51
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 89,
+     "obs_turns": 267828,
+     "per_1000": 0.332
+    },
+    "near": {
+     "events": 16,
+     "obs_turns": 128794,
+     "per_1000": 0.124
+    },
+    "ratio": [
+     2.67,
+     1.54,
+     6.05
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_appears",
+   "stage": "wizard",
+   "regex": "Wizard of Yendor suddenly appears next to you",
+   "c_source": "wizard.c tactics",
+   "events": {
+    "ascended": 265,
+    "near": 52
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 89,
+     "obs_turns": 267828,
+     "per_1000": 0.332
+    },
+    "near": {
+     "events": 30,
+     "obs_turns": 128794,
+     "per_1000": 0.233
+    },
+    "ratio": [
+     1.43,
+     0.79,
+     2.83
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_blinks",
+   "stage": "wizard",
+   "regex": "Wizard of Yendor vanishes and reappears",
+   "c_source": "wizard.c tactics",
+   "events": {
+    "ascended": 423,
+    "near": 292
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 199,
+     "obs_turns": 267828,
+     "per_1000": 0.743
+    },
+    "near": {
+     "events": 154,
+     "obs_turns": 128794,
+     "per_1000": 1.196
+    },
+    "ratio": [
+     0.62,
+     0.21,
+     2.08
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "wiz_killed_msg",
+   "stage": "wizard",
+   "regex": "You (?:kill|destroy) the (?:invisible )?Wizard of Yendor",
+   "c_source": "mon.c xkilled",
+   "events": {
+    "ascended": 336,
+    "near": 68
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 127,
+     "obs_turns": 267828,
+     "per_1000": 0.474
+    },
+    "near": {
+     "events": 32,
+     "obs_turns": 128794,
+     "per_1000": 0.248
+    },
+    "ratio": [
+     1.91,
+     1.19,
+     3.55
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "vlad_killed_msg",
+   "stage": "vlad",
+   "regex": "You (?:kill|destroy) (?:the invisible )?Vlad the Impaler",
+   "c_source": "mon.c xkilled",
+   "events": {
+    "ascended": 13,
+    "near": 1
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 12,
+     "obs_turns": 267828,
+     "per_1000": 0.045
+    },
+    "near": {
+     "events": 1,
+     "obs_turns": 128794,
+     "per_1000": 0.008
+    },
+    "ratio": [
+     5.77,
+     1.87,
+     8.62
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "vlad_seen",
+   "stage": "vlad",
+   "regex": "Vlad the Impaler",
+   "c_source": "monst.c",
+   "events": {
+    "ascended": 444,
+    "near": 51
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 409,
+     "obs_turns": 267828,
+     "per_1000": 1.527
+    },
+    "near": {
+     "events": 51,
+     "obs_turns": 128794,
+     "per_1000": 0.396
+    },
+    "ratio": [
+     3.86,
+     1.31,
+     21.4
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "juiblex_engulfs",
+   "stage": "lair",
+   "regex": "Juiblex engulfs you",
+   "c_source": "mhitu.c AD_SLIM/engulf",
+   "events": {
+    "ascended": 9,
+    "near": 11
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 9,
+     "obs_turns": 267828,
+     "per_1000": 0.034
+    },
+    "near": {
+     "events": 10,
+     "obs_turns": 128794,
+     "per_1000": 0.078
+    },
+    "ratio": [
+     0.43,
+     0.18,
+     1.06
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "prince_fight_asmodeus",
+   "stage": "lair",
+   "regex": "\\bAsmodeus (?:hits|bites|casts|swings|misses)",
+   "c_source": "monst.c",
+   "events": {
+    "ascended": 30,
+    "near": 98
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 24,
+     "obs_turns": 267828,
+     "per_1000": 0.09
+    },
+    "near": {
+     "events": 98,
+     "obs_turns": 128794,
+     "per_1000": 0.761
+    },
+    "ratio": [
+     0.12,
+     0.03,
+     0.39
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "prince_fight_baalzebub",
+   "stage": "lair",
+   "regex": "\\bBaalzebub (?:hits|bites|casts|swings|misses)",
+   "c_source": "monst.c",
+   "events": {
+    "ascended": 42,
+    "near": 33
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 42,
+     "obs_turns": 267828,
+     "per_1000": 0.157
+    },
+    "near": {
+     "events": 33,
+     "obs_turns": 128794,
+     "per_1000": 0.256
+    },
+    "ratio": [
+     0.61,
+     0.21,
+     3.0
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "prince_fight_orcus",
+   "stage": "lair",
+   "regex": "\\bOrcus (?:hits|casts|swings|misses)",
+   "c_source": "monst.c",
+   "events": {
+    "ascended": 136,
+    "near": 156
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 135,
+     "obs_turns": 267828,
+     "per_1000": 0.504
+    },
+    "near": {
+     "events": 156,
+     "obs_turns": 128794,
+     "per_1000": 1.211
+    },
+    "ratio": [
+     0.42,
+     0.15,
+     1.75
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "prince_fight_yeenoghu",
+   "stage": "lair",
+   "regex": "\\bYeenoghu (?:hits|swings|misses)",
+   "c_source": "monst.c",
+   "events": {
+    "ascended": 185,
+    "near": 334
+   },
+   "rate": {
+    "domain": "Gehennom (Valley to Sanctum)",
+    "asc": {
+     "events": 181,
+     "obs_turns": 267828,
+     "per_1000": 0.676
+    },
+    "near": {
+     "events": 265,
+     "obs_turns": 128794,
+     "per_1000": 2.058
+    },
+    "ratio": [
+     0.33,
+     0.14,
+     0.75
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "death_touch",
+   "stage": "planes",
+   "regex": "Death reaches out with its deadly touch",
+   "c_source": "mhitu.c AD_DETH",
+   "events": {
+    "ascended": 148,
+    "near": 39
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 148,
+     "obs_turns": 66320,
+     "per_1000": 2.232
+    },
+    "near": {
+     "events": 39,
+     "obs_turns": 13321,
+     "per_1000": 2.928
+    },
+    "ratio": [
+     0.76,
+     0.3,
+     2.98
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "pestilence_touch",
+   "stage": "planes",
+   "regex": "Pestilence reaches out, and you feel fever and chills",
+   "c_source": "mhitu.c AD_PEST",
+   "events": {
+    "ascended": 56,
+    "near": 28
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 56,
+     "obs_turns": 66320,
+     "per_1000": 0.844
+    },
+    "near": {
+     "events": 28,
+     "obs_turns": 13321,
+     "per_1000": 2.102
+    },
+    "ratio": [
+     0.4,
+     0.11,
+     4.81
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "rider_killed_msg",
+   "stage": "planes",
+   "regex": "You kill (?:the invisible )?(Death|Famine|Pestilence)!",
+   "c_source": "mon.c xkilled",
+   "events": {
+    "ascended": 508,
+    "near": 60
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 504,
+     "obs_turns": 66320,
+     "per_1000": 7.6
+    },
+    "near": {
+     "events": 60,
+     "obs_turns": 13321,
+     "per_1000": 4.504
+    },
+    "ratio": [
+     1.69,
+     0.89,
+     3.0
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "elemental_killed",
+   "stage": "planes",
+   "regex": "You kill the (?:fire|earth|air|water) elemental",
+   "c_source": "mon.c xkilled",
+   "events": {
+    "ascended": 1581,
+    "near": 457
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 1181,
+     "obs_turns": 66320,
+     "per_1000": 17.808
+    },
+    "near": {
+     "events": 164,
+     "obs_turns": 13321,
+     "per_1000": 12.311
+    },
+    "ratio": [
+     1.45,
+     1.04,
+     2.42
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "plane_earth",
+   "stage": "planes",
+   "regex": "Well done, mortal!|Prove thyself worthy or perish",
+   "c_source": "dat/earth.lua:17-19",
+   "events": {
+    "ascended": 152,
+    "near": 21
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 144,
+     "obs_turns": 66320,
+     "per_1000": 2.171
+    },
+    "near": {
+     "events": 20,
+     "obs_turns": 13321,
+     "per_1000": 1.501
+    },
+    "ratio": [
+     1.45,
+     0.84,
+     2.55
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "plane_air",
+   "stage": "planes",
+   "regex": "What a strange feeling!|no gravity here",
+   "c_source": "dat/air.lua:12-13",
+   "events": {
+    "ascended": 107,
+    "near": 15
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 106,
+     "obs_turns": 66320,
+     "per_1000": 1.598
+    },
+    "near": {
+     "events": 15,
+     "obs_turns": 13321,
+     "per_1000": 1.126
+    },
+    "ratio": [
+     1.42,
+     0.94,
+     2.15
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "plane_water",
+   "stage": "planes",
+   "regex": "suspended in an air bubble surrounded by water",
+   "c_source": "dat/water.lua:10",
+   "events": {
+    "ascended": 93,
+    "near": 10
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 92,
+     "obs_turns": 66320,
+     "per_1000": 1.387
+    },
+    "near": {
+     "events": 10,
+     "obs_turns": 13321,
+     "per_1000": 0.751
+    },
+    "ratio": [
+     1.85,
+     1.19,
+     3.28
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "plane_astral",
+   "stage": "planes",
+   "regex": "You arrive on the Astral Plane!|High Temple of .{1,20} is located|sense alarm, hostility, and excitement",
+   "c_source": "dat/astral.lua:10-12",
+   "events": {
+    "ascended": 202,
+    "near": 27
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 195,
+     "obs_turns": 66320,
+     "per_1000": 2.94
+    },
+    "near": {
+     "events": 27,
+     "obs_turns": 13321,
+     "per_1000": 2.027
+    },
+    "ratio": [
+     1.45,
+     0.83,
+     2.87
+    ]
+   },
+   "spot_checked": 10
+  },
+  {
+   "id": "drowning",
+   "stage": "planes",
+   "regex": "You (?:drown|try to crawl out of the water)",
+   "c_source": "trap.c drown()",
+   "events": {
+    "ascended": 34,
+    "near": 17
+   },
+   "rate": {
+    "domain": "Planes",
+    "asc": {
+     "events": 7,
+     "obs_turns": 66320,
+     "per_1000": 0.106
+    },
+    "near": {
+     "events": 1,
+     "obs_turns": 13321,
+     "per_1000": 0.075
+    },
+    "ratio": [
+     1.41,
+     0.3,
+     2.27
+    ]
+   },
+   "spot_checked": 10
+  }
+ ]
+}

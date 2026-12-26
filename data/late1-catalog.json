@@ -1,0 +1,231 @@
+{
+ "generated": "2026-12-25",
+ "note": "C paths are relative to the repo checkout at teleport/maud/nethack-c/upstream; message strings checked there",
+ "detectors": [
+  {
+   "id": "quest_text:*",
+   "stage": "quest",
+   "description": "Quest leader/nemesis/goal/artifact dialogue by key (leader_first, assignquest, badlevel, locate_first, goal_first, nemesis_first/next/other, killed_nemesis, gotit, quest_portal*)",
+   "detection_rule": "message contains a >=18-char literal run (split at %-placeholders, lowercase) taken from dat/quest.lua that is unique to one key across all 13 roles; quest_portal* runs matched on any level, others on loc \"Home N\"",
+   "c_source": "teleport/maud/nethack-c/upstream/dat/quest.lua (per-role tables, common.quest_portal*); teleport/maud/nethack-c/upstream/src/quest.c on_start/on_locate/on_goal/chat_with_leader/nemdead/artitouch",
+   "detectability": "high on Quest levels, recorded text boxes arrive as separate message lines; partial pieces miss the text",
+   "expected_importance": "high"
+  },
+  {
+   "id": "quest_arrival",
+   "stage": "quest",
+   "description": "First arrival on Home 1 (turn, XL, HP, AC, pet adjacent, Dlvl of portal level)",
+   "detection_rule": "L record to loc \"Home 1\" from a numeric level",
+   "c_source": "teleport/maud/nethack-c/upstream/src/quest.c, src/do.c (portal use)",
+   "detectability": "high where the piece covers the move",
+   "expected_importance": "high"
+  },
+  {
+   "id": "quest_access_livelog",
+   "stage": "quest",
+   "description": "Leader grants access / expels / artifact found / Bell acquired / nemesis killed (whole-game turn stamps)",
+   "detection_rule": "dumplog Major events: \"has granted access to proceed deeper into the quest\", \"has expelled you from the quest\", \"found/acquired the <artifact>\", \"acquired the Bell of Opening\", preceding \"killed <nemesis>\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/quest.c chat_with_leader (livelog), src/artifact.c, src/invent.c",
+   "detectability": "complete for all 954 dumplog games",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_gaze_reflected",
+   "stage": "medusa",
+   "description": "Medusa gaze reflected by the hero",
+   "detection_rule": "\"Medusa's gaze is reflected by your\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/mhitu.c:1726",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_stoned_by_gaze",
+   "stage": "medusa",
+   "description": "Medusa killed by reflected gaze",
+   "detection_rule": "\"Medusa is turned to stone\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/mhitu.c:1739",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_hero_meets_gaze",
+   "stage": "medusa",
+   "description": "Hero meets the gaze unprotected",
+   "detection_rule": "\"You meet Medusa's gaze\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/mhitu.c:1738-1753",
+   "detectability": "high, rare",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "med_kill_msg",
+   "stage": "medusa",
+   "description": "Hero kills Medusa",
+   "detection_rule": "\"You kill Medusa\" / \"You destroy Medusa\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/mon.c xkilled",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_wear_blindfold",
+   "stage": "medusa",
+   "description": "Blindfold or towel put on on the Medusa level",
+   "detection_rule": "\"You are now wearing a blindfold|towel ... \" restricted to the resolved Medusa level",
+   "c_source": "teleport/maud/nethack-c/upstream/src/do_wear.c Blindf_on",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_wear_reflection",
+   "stage": "medusa",
+   "description": "Reflection source worn on Medusa level",
+   "detection_rule": "\"You are now wearing ... shield of reflection|silver dragon scale\" or inventory line \"amulet of reflection (being worn)\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/do_wear.c",
+   "detectability": "medium (inventory lines are state, not events)",
+   "expected_importance": "high"
+  },
+  {
+   "id": "inv_ring_lev / inv_levboots / inv_waterwalk / inv_amulet_flying",
+   "stage": "medusa",
+   "description": "Crossing equipment visible on the Medusa level",
+   "detection_rule": "inventory or removal text naming the item as worn; status-line conditions Lev and Fly counted per level",
+   "c_source": "teleport/maud/nethack-c/upstream/src/do_wear.c, src/botl.c",
+   "detectability": "medium: \"You were wearing\" lines are weak evidence, Lev/Fly conditions are strong",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_float_up",
+   "stage": "medusa",
+   "description": "Levitation start/stop evidence",
+   "detection_rule": "\"You float up\" / \"You start to float in the air!\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/trap.c:3943,3964,3988",
+   "detectability": "high",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "med_dig_pit_hole / med_fall_through",
+   "stage": "medusa",
+   "description": "Digging down on the Medusa island or elsewhere",
+   "detection_rule": "\"You dig a pit in the\" / \"You dig a hole through the\" / \"You fall through...\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/dig.c (dighole, dig()), src/trap.c fall_through",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "med_water_fall / med_eel_grab / med_eel_drown / med_helper_kill",
+   "stage": "medusa",
+   "description": "Water hazards and sea monsters",
+   "detection_rule": "\"You fall/plunge into the water\", \"You try to crawl out of the water\", \"(giant eel|electric eel|kraken) swings/coils itself around you\", \"drowns you\", \"You kill the giant eel|kraken|shark|jellyfish\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/trap.c:5110-5171, src/uhitm.c:3386,3396, src/mhitu.c",
+   "detectability": "high",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "med_perseus",
+   "stage": "medusa",
+   "description": "Perseus statue seen or lifted",
+   "detection_rule": "\"statue of a knight named Perseus\"",
+   "c_source": "teleport/maud/nethack-c/upstream/dat/medusa-1.lua..medusa-4.lua",
+   "detectability": "high",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "med_pickup / med_cockatrice",
+   "stage": "medusa",
+   "description": "Medusa-level pickups (reflection, sack, cockatrice corpse)",
+   "detection_rule": "pickup line \"x - <item>\" restricted to Medusa level",
+   "c_source": "teleport/maud/nethack-c/upstream/src/pickup.c",
+   "detectability": "medium",
+   "expected_importance": "low"
+  },
+  {
+   "id": "castle_bridge_*",
+   "stage": "castle",
+   "description": "Drawbridge opened/closed seen or heard; destroyed",
+   "detection_rule": "\"You see a drawbridge coming/going down|up\", \"gears turning and chains rattling\", \"portcullis of the drawbridge falls into the\", \"drawbridge collapses into\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/dbridge.c:786-796,850-858,913-919",
+   "detectability": "high when on screen",
+   "expected_importance": "high"
+  },
+  {
+   "id": "castle_tumblers / castle_gears",
+   "stage": "castle",
+   "description": "Mastermind tune hints",
+   "detection_rule": "\"You hear N tumbler(s) click\" / \"N gear(s) turn\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/music.c:847-885",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "castle_instrument",
+   "stage": "castle",
+   "description": "Instrument played near the Castle",
+   "detection_rule": "\"You extract a strange sound from the <bugle|flute|horn|drum>\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/music.c do_play_instrument",
+   "detectability": "high",
+   "expected_importance": "high"
+  },
+  {
+   "id": "castle_wand_wishing / castle_wish_prompt / castle_wrest",
+   "stage": "castle",
+   "description": "Wand of wishing in inventory text, wish prompt, wrest",
+   "detection_rule": "\"wand of wishing\", \"For what do you wish?\", \"You wrest one last charge from the worn-out wand\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/zap.c:2519,6329",
+   "detectability": "high; Castle ones counted only on the resolved Castle level",
+   "expected_importance": "high"
+  },
+  {
+   "id": "castle_soldier_kill / castle_dragon_kill / castle_sea_kill",
+   "stage": "castle",
+   "description": "Garrison, dragons and moat monsters killed",
+   "detection_rule": "\"You kill the soldier|sergeant|lieutenant|captain\", \"... dragon\", \"giant eel|electric eel|kraken|shark\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/mon.c xkilled",
+   "detectability": "high",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "castle_gold / castle_pickup",
+   "stage": "castle",
+   "description": "Storeroom loot",
+   "detection_rule": "\"$ - N gold pieces\" and \"x - <item>\" on the Castle level",
+   "c_source": "teleport/maud/nethack-c/upstream/src/pickup.c",
+   "detectability": "high",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "castle_moat_fall / castle_elbereth / castle_trapdoor_here",
+   "stage": "castle",
+   "description": "Moat accidents, Elbereth reads, trap door",
+   "detection_rule": "water messages, \"You read: \\\"Elbereth\\\"\", \"There is a trap door here\"",
+   "c_source": "teleport/maud/nethack-c/upstream/src/trap.c, src/engrave.c",
+   "detectability": "medium",
+   "expected_importance": "low"
+  },
+  {
+   "id": "castle_descent",
+   "stage": "castle",
+   "description": "Castle to Valley transition by trap door or other",
+   "detection_rule": "L record from castle depth to castle+1, with fall message in the previous four messages",
+   "c_source": "teleport/maud/nethack-c/upstream/src/trap.c fall_through, src/do.c goto_level",
+   "detectability": "medium",
+   "expected_importance": "medium"
+  },
+  {
+   "id": "arrival tables",
+   "stage": "all",
+   "description": "Per-stage first arrival: turn, XL, HP, max HP, AC, pet adjacent",
+   "detection_rule": "L record plus next message record on the arrival level",
+   "c_source": "status line fields",
+   "detectability": "high where recorded",
+   "expected_importance": "high"
+  },
+  {
+   "id": "stage timings (livelog)",
+   "stage": "all",
+   "description": "Turn stamp of Quest entry/access/artifact/Bell, Medusa kill, Gehennom entry, Vlad, Wizard, Astral; rank-level XL lower bound",
+   "detection_rule": "dumplog Major events",
+   "c_source": "teleport/maud/nethack-c/upstream/src/insight.c livelog calls",
+   "detectability": "complete for dumplog games",
+   "expected_importance": "high"
+  }
+ ]
+}
