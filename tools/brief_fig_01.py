@@ -12,15 +12,15 @@ dm = json.load(open(os.path.join(ROOT, 'data', 'v2', 'cmds-rates-median.json')))
 dp = json.load(open(os.path.join(ROOT, 'data', 'v2', 'cmds-rates.json')))['rows']
 # menu titles are read on tty pieces only: use the tty-only medians (analysis-compare.md); the all-piece medians are 0
 dm['overview'] = {'ascended': [0.116, 0.62, 50], 'near': [0.0563, 0.519, 79], 'other': [0.0, 0.40, 135]}
-def med(label, k):
-    v = dm[k]; return (label, v['ascended'][0], v['ascended'][0], v['other'][0], 0, 0, 0)
-def avg(label, k):
-    v = dp[k]; return (label, v['ascended']['rate'], v['ascended']['rate'], v['other']['rate'], 0, 0, 0)
+def med(label, k, h):
+    v = dm[k]; return (label, v['ascended'][0], v['ascended'][0], v['other'][0], 0, 0, 0, h)
+def avg(label, k, h):
+    v = dp[k]; return (label, v['ascended']['rate'], v['ascended']['rate'], v['other']['rate'], 0, 0, 0, h)
 # median account for every command used by most accounts; two-weapon fighting is used by under half of accounts, so its median is 0
 # and it shows the pooled average (all uses / all observed turns: 0.96 vs 0.01).
-rows = [med('travel (_)', 'travel'), med('farlook (;)', 'farlook'), med('look at an object (;o)', 'fl:floor_obj'),
-        med('swap weapons (x)', 'swap'), med('name or call (#name)', 'callmon'), med('overview (^O)', 'overview'),
-        med('fire (f)', 'multishot'), avg('two-weapon fighting (X)', 'cmd:twoweap_on')]
+rows = [med('travel (_)', 'travel', 'travel'), med('farlook (;)', 'farlook', 'farlook'), med('look at an object (;o)', 'fl:floor_obj', 'farlook'),
+        med('swap weapons (x)', 'swap', 'two-weapons'), med('name or call (#name)', 'callmon', 'naming'), med('overview (^O)', 'overview', 'overview'),
+        med('fire (f)', 'multishot', 'fire'), avg('two-weapon fighting (X)', 'cmd:twoweap_on', 'two-weapons')]
 rows.sort(key=lambda r: -r[1])
 open(os.path.join(ROOT, 'brief', 'figures', 'command-rates.svg'), 'w').write(
     rate_dots(rows, 'Commands ascenders use more', 'median account, 72 ascender and 169 ordinary-game accounts',

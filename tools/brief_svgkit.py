@@ -177,8 +177,10 @@ def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05, near=
     for v in ((0, 0.1, 0.3, 1, 3, 10) + ((30,) if vmax > 14 else ())):
         b += f'<line x1="{sx(v):.1f}" y1="{top}" x2="{sx(v):.1f}" y2="{gbot}" stroke="{RULE}" stroke-width=".6"/>' + text(sx(v), top - 8, f'{v:g}', 12, MUTED, 'middle')
     b += text((x0 + x1) / 2, gbot + 22, axis, 13, INK, 'middle')
-    for i, (lab, ra, rn, ro, sa, sn, so) in enumerate(rows):
+    for i, (lab, ra, rn, ro, sa, sn, so, *hr) in enumerate(rows):
         y = top + 13 + 26 * i
+        if hr and hr[0]:
+            b += f'<a class="ms" href="#{hr[0]}">'
         b += text(200, y + 5, lab, 15, anchor='end')
         xs = [sx(ra), sx(rn), sx(ro)] if near else [sx(ra), sx(ro)]
         b += f'<line x1="{min(xs):.1f}" y1="{y}" x2="{max(xs):.1f}" y2="{y}" stroke="{RULE}" stroke-width="2"/>'
@@ -186,6 +188,8 @@ def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05, near=
         if near:
             b += f'<circle cx="{sx(rn):.1f}" cy="{y}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>'
         b += f'<circle cx="{sx(ra):.1f}" cy="{y}" r="5.4" fill="{ACCENT}" stroke="#fffff8" stroke-width="1.2"/>'
+        if hr and hr[0]:
+            b += f'<rect x="20" y="{y - 12}" width="{x1 + 40 - 20:.0f}" height="24" fill="none" pointer-events="all"/></a>'
     ly = gbot + 48
     b += f'<circle cx="150" cy="{ly}" r="5.4" fill="{ACCENT}"/>' + text(160, ly + 5, 'ascenders', 13)
     if near:

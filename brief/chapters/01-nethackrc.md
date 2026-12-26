@@ -31,8 +31,7 @@ First: strong players use a handful of commands much more often than beginners.
 
 *How often each command is used by strong players compared to average play.*
 
-Use `_` to walk to a distant destination: `_` then `>` or `<` puts the cursor on the stairs down or up, and `_` again puts it on an altar; press `.` to go. The `;` command is farlook: it tells you what any symbol on the map is, and `;o` jumps straight to the nearest object. `^O` or `#overview` lists every shop, temple and altar you have seen across levels. `x` swaps your two weapons, and `X` fights with both at once. `f` fires a volley from your quiver. `C` and `#name` let you give names to monsters, objects or levels.
-
+Each of these commands is discussed below.
 
 The second thing to know: experienced players use a detailed nethackrc file to warn you about danger and to tune autopickup so that bad items stay out of your pack. Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines and shows the turn count.
 
@@ -48,31 +47,39 @@ The `@` command toggles autopickup, which speeds you up by picking items up as s
 
 **Gray stones.** Most unidentified gray stones are **flint** (worthless; hobbits' sling stacks of three or more), but one may be a **touchstone** (rub a gem on it: a real gem leaves a colored streak, glass only scratches), a **luckstone** (the prize, since it freezes your Luck and adds 3; the Mines' End one is never cursed) or a **loadstone** (always cursed, 500 weight, and it cannot be dropped). So kick each one first with `^D` toward open floor: a loadstone only goes "Thump!", the others slide, and you can `#name` that kind of stone "safe".
 
-### Travel: type `_`
+### Travel: type `_` {#travel}
 
 `_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it three to six times as often as the rest.
 
 At the prompt you move the cursor, then press `.` or `,` to go. Typing a map symbol jumps to the next one on screen: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination, so `_` then `.` finishes it. Travel never picks anything up, even where it ends: press `,` there.
 
-### Look at things with `;`
+### Look at things with `;` {#farlook}
 
 Press `;` and look at every object you cannot name before you walk over it, and every monster you do not recognize. It costs no time. Strong players farlook two to three times as often as others.
 
 At the prompt the same hotkeys work, so `;o` puts the cursor on the nearest object and `;m` on the nearest monster; `.` reads what is there. A monster's description tells you whether it is peaceful, tame or hostile, which matters before you attack anything in a shop or temple. An unknown item on the floor gives its appearance ("gray stone", "ruby ring") for free, which is often enough to decide whether it is worth the walk.
 
-### `^O` and `#name`
+### Overview: `^O` {#overview}
 
-Press `^O` when you enter a level and whenever you want an altar. The overview lists every shop, temple, altar and fountain you have seen, by level, with your own notes. It shows "to" and your god only if every altar on that level is your alignment, so it answers "where is my altar?" in one screen. `#terrain` draws the level without monsters and objects, and `#chronicle` lists the major events so far.
+Press `^O` (or `#overview`) when you enter a level and whenever you want an altar. It lists every shop, temple, altar and fountain you have seen, by level, with your own notes. It shows "to" and your god only if every altar on that level is your alignment, so it answers "where is my altar?" in one screen. `#terrain` draws the level without monsters and objects, and `#chronicle` lists the major events so far.
 
-`#name` looks like a command for naming potions, but nearly all ascender uses are something else: a note on the level. Choose the last menu line and type "shop, Izchak" or "co-aligned temple". The note appears in the overview, and if you have a controlled level teleport, the prompt accepts it as a destination. Name objects too: call a potion kind "healing?" as soon as you have a reason to, and call a class of gray stone after you have kicked it.
+### Naming things: `#name` {#naming}
 
-### Two weapons, `x` and `X`
+`C` and `#name` are the same command, and its menu offers five kinds of name, each useful in its own way:
+
+- **The level.** By far what ascenders use it for. Choose the last menu line and type "shop, Izchak" or "co-aligned temple". The note appears in the overview, and if you have a controlled level teleport, the prompt accepts it as a destination.
+- **A kind of object.** Call a potion, scroll, wand or ring type after what you suspect or learned: "healing?", "tele", "wish". The name shows in your pack and on the floor wherever you meet that kind again, and the nethackrc's autopickup lines key off these names: a wand you called "tele" or "death" is picked up automatically, one you called "nothing" is left alone.
+- **A gray stone.** Call a kind "safe" after you have kicked it, so you recognize it later.
+- **One particular object.** Mark a single item: the sack that holds the scare monster scroll, the cursed ring you are saving, a wand you have engraved-tested.
+- **A monster.** Name a pet or any monster you want to keep track of. It costs nothing and makes a pet easy to find in a crowd.
+
+### Two weapons, `x` and `X` {#two-weapons}
 
 Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. If the wielded weapon is cursed it will not let go. Get in the habit of setting the alternate to what you will need next: a silver weapon for the demon you just saw, or the launcher before you fire.
 
 `#twoweapon` (`X`) is more of a gamble. It fails with a shield, a two-handed weapon, an artifact as the second weapon (it resists), or a cursed second weapon (it drops). Starting costs your turn with a chance of (20 minus Dexterity) in 20, about one in ten at Dexterity 18; stopping is free. The price is to-hit: minus 9 unskilled, 7 at basic, 5 skilled and 3 expert, using the lower of your two-weapon skill and the skill of the weapon you swing. Many ascenders end the game fighting with two weapons, but some roles do this more and also ascend more, so I would not call it a winning habit. Train the skill with `#enhance` first, and keep the second weapon known and uncursed.
 
-### Fire: `f`
+### Fire: `f` {#fire}
 
 `f` fires whatever is in your quiver, and if you wield the right launcher (a bow with arrows, a sling with stones) it fires a volley of up to several at once, which is how strong players kill things at range without taking a hit. Fill the quiver with `Q` before the fight, not during it. Daggers thrown from the quiver also fly in volleys when your skill is high enough. After the fight, walk over the line of fire and pick the missiles back up: autopickup does not take weapons.
 
