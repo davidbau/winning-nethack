@@ -132,6 +132,7 @@ winning NetHack. Click one to go to the section on it.</p>
 2026-12-26 gray stones, scare monster, autopickup and travel text added at the user's request; checked in 5.0 source: apply.c use_stone (touchstone: real gem streaks, glass scratch; blessed or Archeologist/gnome uncursed identifies; cursed shatters; non-touchstone scratches on non-flimsy items), timeout.c and attrib.c (luckstone rules, LUCKADD 3), pickup.c (scare monster pickup), monmove.c onscary (scroll exempts: Wizard, uniques, @, Angels, Riders, lawful minions, shopkeepers/priests in own place; not minotaurs), dokick.c Thump!, minend-1/2/3.lua (luckstone buc not-cursed), makemon.c (hobbit sling flint 1 in 4), getpos.c (symbol jump, m o d x a hotkeys). Two-weapon: the detector (message 'You begin two-weapon combat') is right; the median per-account rate is 0 because under half of accounts use X (pooled rate 0.96 / 0.24 / 0.01 per 1,000 turns); the 'off' pattern in tools/cmds_scan.py is stale ('You switch to your primary weapon' in 5.0).
 2026-12-26 command-rates figure switched from median account to pooled rate (all uses / all observed turns, data/v2/cmds-rates.json; ascenders vs all ordinary-game accounts, near-ascenders dropped). Rows: travel 21.2 vs 7.4, farlook 5.2 vs 2.9, floor objects 3.0 vs 1.8, #name 2.3 vs 0.8, X 0.96 vs 0.01. Dropped: swap 1.7 vs 1.9, fire 2.9 vs 1.9 (CI 1.3-5.9 vs 1.0-3.1), overview 0.16 vs 0.10 (menus unreadable in curses): ascenders not clearly above ordinary games on these.
 2026-12-26 command-rates figure: median account again for all rows (swap 0.55 vs 0.13, travel 9.4 vs 1.5, farlook 2.2 vs 0.6, floor objects 1.5 vs 0.5, #name 0.19 vs 0.02, overview tty-only 0.12 vs 0, fire 0.05 vs 0); X shows the pooled average (0.96 vs 0.01) because its median is 0. Pooled swap is 1.7 vs 1.9 because a few ordinary accounts swap constantly.
+2026-12-26 two-weapon paragraph rewritten; checked: u_init.c skill tables (two-weapon max: Archeologist and Barbarian Basic, Knight/Tourist/Valkyrie Skilled, Rogue/Samurai Expert; other roles none), weapon.c weapon_hit_bonus (-9/-7/-5/-3) and weapon_dam_bonus (-3/-1/0/+1) using the lower of two-weapon and weapon skill, wield.c can_twoweapon and TWOWEAPOK.
 -->
 <p>There are a couple of things about the game that you should know.</p>
 <p>First: strong players use a handful of commands much more often than
@@ -900,17 +901,27 @@ bow or a silver weapon. If the wielded weapon is cursed it will not let
 go. Get in the habit of setting the alternate to what you will need
 next: a silver weapon for the demon you just saw, or the launcher before
 you fire.</p>
-<p><code>#twoweapon</code> (<code>X</code>) is more of a gamble. It
-fails with a shield, a two-handed weapon, an artifact as the second
-weapon (it resists), or a cursed second weapon (it drops). Starting
-costs your turn with a chance of (20 minus Dexterity) in 20, about one
-in ten at Dexterity 18; stopping is free. The price is to-hit: minus 9
-unskilled, 7 at basic, 5 skilled and 3 expert, using the lower of your
-two-weapon skill and the skill of the weapon you swing. Many ascenders
-end the game fighting with two weapons, but some roles do this more and
-also ascend more, so I would not call it a winning habit. Train the
-skill with <code>#enhance</code> first, and keep the second weapon known
-and uncursed.</p>
+<p><code>#twoweapon</code> (<code>X</code>) fights with both weapons at
+once, and it is a specialty, not a default. Hitting with two weapons is
+a skill that takes practice and some dexterity, and only seven roles can
+get good at it: Rogues and Samurai reach Expert, Knights, Tourists and
+Valkyries reach Skilled, and Archeologists and Barbarians stop at Basic.
+Everyone else cannot advance it, and fights at the worst penalty. The
+skill also limits you through the weapons: both attacks use the lower of
+your two-weapon skill and the skill in the weapon you swing. The cost is
+to-hit, minus 9 unskilled, 7 at Basic, 5 Skilled and 3 Expert, and
+damage, minus 3, 1, 0 and plus 1. Each weapon rolls its own attack, so
+you get two blows a turn for that price. Train it with
+<code>#enhance</code> as soon as you can afford the slot, and fight this
+way often enough to earn the training.</p>
+<p>Both weapons must be one-handed melee weapons or weapon-tools such as
+a pick-axe, not a bow, arrows, darts or other missiles. You cannot wear
+a shield, the second weapon cannot be an artifact (it resists), and a
+cursed second weapon drops out of your hand. Starting takes a turn with
+a chance of (20 minus Dexterity) in 20, about one in ten at Dexterity
+18, and stopping is free. A common setup is a main weapon and a short
+sword or dagger as the alternate, so <code>x</code> and <code>X</code>
+work together.</p>
 </section>
 <section id="fire" class="level3">
 <h3>Fire: <code>f</code></h3>
