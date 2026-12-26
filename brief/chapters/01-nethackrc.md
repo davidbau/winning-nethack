@@ -53,11 +53,9 @@ The `@` command toggles autopickup, which speeds you up by picking items up as s
 
 {{scene:travel}}
 
-### Look at things with `;` {#farlook}
+### Farlook with `;` {#farlook}
 
-Press `;` and look at every object you cannot name before you walk over it, and every monster you do not recognize. It costs no time. Strong players farlook two to three times as often as others.
-
-At the prompt the same hotkeys work, so `;o` puts the cursor on the nearest object and `;m` on the nearest monster; `.` reads what is there. A monster's description tells you whether it is peaceful, tame or hostile, which matters before you attack anything in a shop or temple. An unknown item on the floor gives its appearance ("gray stone", "ruby ring") for free, which is often enough to decide whether it is worth the walk.
+Press `;` to examine objects from a distance and to check any monster you do not recognize. It costs no time. The hotkeys are the same as travel, so `;o` looks at the nearest object and `;m` the nearest monster, telling you whether it is peaceful, tame or hostile.
 
 ### Overview: `^O` {#overview}
 
@@ -65,13 +63,7 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 ### Naming things: `#name` {#naming}
 
-`C` and `#name` are the same command, and its menu offers five kinds of name, each useful in its own way:
-
-- **The level.** By far what ascenders use it for. Choose the last menu line and type "shop, Izchak" or "co-aligned temple". The note appears in the overview, and if you have a controlled level teleport, the prompt accepts it as a destination.
-- **A kind of object.** Call a potion, scroll, wand or ring type after what you suspect or learned: "healing?", "tele", "wish". The name shows in your pack and on the floor wherever you meet that kind again, and the nethackrc's autopickup lines key off these names: a wand you called "tele" or "death" is picked up automatically, one you called "nothing" is left alone.
-- **A gray stone.** Call a kind "safe" after you have kicked it, so you recognize it later.
-- **One particular object.** Mark a single item: the sack that holds the scare monster scroll, the cursed ring you are saving, a wand you have engraved-tested.
-- **A monster.** Name a pet or any monster you want to keep track of. It costs nothing and makes a pet easy to find in a crowd.
+`C` and `#name` (the same command) name five kinds of thing. Ascenders mostly name **levels**: choose the last menu line and type "shop, Izchak" or "co-aligned temple", and the note shows in the `^O` overview and works as a destination at a controlled level teleport. Name a **kind of object** after what you suspect or learned ("healing?", "tele", "wish") and the name follows that kind everywhere in your pack and on the floor; the nethackrc's autopickup lines key off these names. Name a **gray stone** kind "safe" once you have kicked it, a **particular object** to mark it (the sack that holds your scare monster scroll), and a **pet** so you can find it in a crowd.
 
 ### Two weapons, `x` and `X` {#two-weapons}
 

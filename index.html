@@ -239,17 +239,12 @@ Dlvl:9 $:56 HP:99(99) Pw:36(36) AC:0 Xp:9 T:5700                               <
 Dlvl:9 $:56 HP:99(99) Pw:36(36) AC:0 Xp:9 T:5700                               </pre><p class="cap">Travel: press underscore, move the cursor, press the dot or comma, and the hero walks there.</p></div>
 </section>
 <section id="farlook" class="level3">
-<h3>Look at things with <code>;</code></h3>
-<p>Press <code>;</code> and look at every object you cannot name before
-you walk over it, and every monster you do not recognize. It costs no
-time. Strong players farlook two to three times as often as others.</p>
-<p>At the prompt the same hotkeys work, so <code>;o</code> puts the
-cursor on the nearest object and <code>;m</code> on the nearest monster;
-<code>.</code> reads what is there. A monster’s description tells you
-whether it is peaceful, tame or hostile, which matters before you attack
-anything in a shop or temple. An unknown item on the floor gives its
-appearance (“gray stone”, “ruby ring”) for free, which is often enough
-to decide whether it is worth the walk.</p>
+<h3>Farlook with <code>;</code></h3>
+<p>Press <code>;</code> to examine objects from a distance and to check
+any monster you do not recognize. It costs no time. The hotkeys are the
+same as travel, so <code>;o</code> looks at the nearest object and
+<code>;m</code> the nearest monster, telling you whether it is peaceful,
+tame or hostile.</p>
 </section>
 <section id="overview" class="level3">
 <h3>Overview: <code>^O</code></h3>
@@ -263,28 +258,18 @@ lists the major events so far.</p>
 </section>
 <section id="naming" class="level3">
 <h3>Naming things: <code>#name</code></h3>
-<p><code>C</code> and <code>#name</code> are the same command, and its
-menu offers five kinds of name, each useful in its own way:</p>
-<ul>
-<li><strong>The level.</strong> By far what ascenders use it for. Choose
-the last menu line and type “shop, Izchak” or “co-aligned temple”. The
-note appears in the overview, and if you have a controlled level
-teleport, the prompt accepts it as a destination.</li>
-<li><strong>A kind of object.</strong> Call a potion, scroll, wand or
-ring type after what you suspect or learned: “healing?”, “tele”, “wish”.
-The name shows in your pack and on the floor wherever you meet that kind
-again, and the nethackrc’s autopickup lines key off these names: a wand
-you called “tele” or “death” is picked up automatically, one you called
-“nothing” is left alone.</li>
-<li><strong>A gray stone.</strong> Call a kind “safe” after you have
-kicked it, so you recognize it later.</li>
-<li><strong>One particular object.</strong> Mark a single item: the sack
-that holds the scare monster scroll, the cursed ring you are saving, a
-wand you have engraved-tested.</li>
-<li><strong>A monster.</strong> Name a pet or any monster you want to
-keep track of. It costs nothing and makes a pet easy to find in a
-crowd.</li>
-</ul>
+<p><code>C</code> and <code>#name</code> (the same command) name five
+kinds of thing. Ascenders mostly name <strong>levels</strong>: choose
+the last menu line and type “shop, Izchak” or “co-aligned temple”, and
+the note shows in the <code>^O</code> overview and works as a
+destination at a controlled level teleport. Name a <strong>kind of
+object</strong> after what you suspect or learned (“healing?”, “tele”,
+“wish”) and the name follows that kind everywhere in your pack and on
+the floor; the nethackrc’s autopickup lines key off these names. Name a
+<strong>gray stone</strong> kind “safe” once you have kicked it, a
+<strong>particular object</strong> to mark it (the sack that holds your
+scare monster scroll), and a <strong>pet</strong> so you can find it in
+a crowd.</p>
 </section>
 <section id="two-weapons" class="level3">
 <h3>Two weapons, <code>x</code> and <code>X</code></h3>
