@@ -1,0 +1,59 @@
+{
+ "near": {
+  "weight": "observed turns (cmds scan)",
+  "layout_share": {
+   "small": 0.002,
+   "tty": 0.811,
+   "curses": 0.17,
+   "none": 0.006,
+   "tty3": 0.011
+  },
+  "curses_share": 0.17,
+  "unknown_share": 0.006,
+  "tty_messages_with_tail_beyond_col80": 0.065,
+  "width_share": {
+   "<=80": 0.001,
+   "81-120": 0.4,
+   "121-160": 0.326,
+   "161+": 0.272
+  }
+ },
+ "ascended": {
+  "weight": "observed turns (cmds scan)",
+  "layout_share": {
+   "tty": 0.661,
+   "curses": 0.321,
+   "none": 0.016,
+   "tty3": 0.002,
+   "small": 0.0
+  },
+  "curses_share": 0.321,
+  "unknown_share": 0.016,
+  "tty_messages_with_tail_beyond_col80": 0.073,
+  "width_share": {
+   "<=80": 0.001,
+   "81-120": 0.242,
+   "121-160": 0.353,
+   "161+": 0.404
+  }
+ },
+ "ordinary": {
+  "weight": "observed turns (cmds scan)",
+  "layout_share": {
+   "tty": 0.708,
+   "curses": 0.206,
+   "none": 0.0,
+   "small": 0.072,
+   "tty3": 0.013
+  },
+  "curses_share": 0.206,
+  "unknown_share": 0.0,
+  "tty_messages_with_tail_beyond_col80": 0.057,
+  "width_share": {
+   "<=80": 0.003,
+   "81-120": 0.46,
+   "121-160": 0.301,
+   "161+": 0.236
+  }
+ }
+}

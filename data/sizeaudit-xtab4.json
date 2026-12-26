@@ -1,0 +1,70 @@
+{
+ "tty|<=80": {
+  "pieces": 13,
+  "m_std": 9102,
+  "m_native": 9102
+ },
+ "tty|81-120": {
+  "pieces": 38,
+  "m_std": 80651,
+  "m_native": 79971,
+  "long_native": 1535,
+  "box_std": 85
+ },
+ "tty|121-160": {
+  "pieces": 26,
+  "m_std": 47535,
+  "m_native": 46439,
+  "long_native": 4324,
+  "box_std": 98
+ },
+ "small|81-120": {
+  "pieces": 14,
+  "m_std": 23523,
+  "m_native": 23458,
+  "long_native": 402
+ },
+ "tty|161+": {
+  "pieces": 20,
+  "m_std": 35505,
+  "m_native": 37064,
+  "long_native": 4692,
+  "box_std": 37
+ },
+ "tty3|161+": {
+  "pieces": 2,
+  "m_std": 2536,
+  "box_std": 3,
+  "m_native": 2580,
+  "long_native": 430
+ },
+ "small|121-160": {
+  "pieces": 3,
+  "m_std": 3058,
+  "box_std": 1752,
+  "m_native": 558,
+  "box_native": 451,
+  "long_native": 556
+ },
+ "tty3|81-120": {
+  "pieces": 1,
+  "m_std": 1770,
+  "m_native": 1770
+ },
+ "curses|161+": {
+  "pieces": 4,
+  "m_std": 2869,
+  "box_std": 2377,
+  "m_native": 1179,
+  "box_native": 1179,
+  "long_native": 822
+ },
+ "curses|121-160": {
+  "pieces": 7,
+  "m_std": 6969,
+  "box_std": 4752,
+  "m_native": 2057,
+  "box_native": 2057,
+  "long_native": 349
+ }
+}
