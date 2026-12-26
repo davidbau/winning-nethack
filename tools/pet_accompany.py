@@ -33,6 +33,7 @@ HOSTILE_ON = os.environ.get('PET_HOSTILE') == '1'
 PT = []   # (turn, letter) of pet-only messages (Your X ..., swap places with your X)
 RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a message within this many turns before the descent
 ALLRECENT = os.environ.get('PET_ALLRECENT') == '1'   # d, f, u pets too need a recent pet-only message
+CAND = []; CURGAME = [None]
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
 MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
@@ -104,6 +105,7 @@ def classify(recs, role, fromstart):
             if RECENT and (pl not in 'dfu' or ALLRECENT) and not any(tp is not None and t - RECENT <= tp <= t and lp == pl for tp, lp in PT): acc = False
             else: acc = pl in after
             acc = acc and not (HOSTILE_ON and any(t <= th <= t + 8 and hl == pl for th, hl in HT))
+            if acc and td > fd and fd >= 15: CAND.append((CURGAME[0], t, fd, td, pl, role))
         else:
             acc = False
             if state == 'with': state = 'left'; left = fd
@@ -122,6 +124,7 @@ def main():
         if MSG:
             global GAMELET
             GAMELET = pet_letters(pieces, pieces[0]['role']) | ({ROLE_LETTER[pieces[0]['role']]} if pieces[0]['role'] in ROLE_LETTER else set('df'))
+        CURGAME[0] = g
         recs, hil = run_game(pieces)
         if LETTERS: hil = HIL_SET is None or g in HIL_SET   # letter rule: all games, or only those in the highlighted set
         if not hil: continue
@@ -139,6 +142,7 @@ def main():
                 stats[(scope, d)]['n'] += 1
                 if adj: stats[(scope, d)]['adj'] += 1
     if os.environ.get('PET_DUMP_HIL'): json.dump([list(g) for g in hilgames], open(os.environ['PET_DUMP_HIL'], 'w'))
+    if os.environ.get('PET_DUMP_CAND'): json.dump(CAND, open(os.environ['PET_DUMP_CAND'], 'w'))
     out = {'games_total': ng, 'games_highlight': nh, 'games_highlight_fromstart': ns,
            'by_dlvl': {s: {str(d): dict(stats[(s, d)]) for (sc, d) in sorted(stats) if sc == s} for s in ('all', 'start')}}
     out['new_pet_letters'] = dict(NEWLET); out['orig_pet_letters'] = {r + ':' + l: n for (r, l), n in ORIGLET.items()}
