@@ -55,9 +55,3 @@ About 2 to 3% of untested pieces found on the floor and worn turned out cursed. 
 
 Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 
-### What to do
-
-- Strip to the one piece you are enchanting.
-- Read at +3, never above, and read blessed.
-- Put your first wish into dragon scale mail ([Wishes and genocide](#wishes-and-genocide)).
-- Keep the cloak of magic resistance as the outer layer, and take it off when you read.

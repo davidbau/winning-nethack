@@ -59,15 +59,6 @@ Strong players bought a couple of hundred armor pieces in all, a third of them f
 
 The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and steps onto one anyway only about once in 13 times the number of uncursed squares around it. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
 
-### What to do
-
-- Visit every shop on Dlvl 2 to 8 with the pet at your heels and your gold in your pack.
-- Price-identify what you find, and sell the Mines helmets and cloaks on the way out.
-- Keep gems until you can name them, then sell.
-- Buy a lamp, a few identify scrolls and any water you can find cheaply.
-- Stand at the door and let the pet shop.
-- Below Dlvl 10, do not go out of your way for a shop.
-
 ### On screen
 
 {{scene:pet-theft}}

@@ -54,10 +54,6 @@ A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse 
 
 Nurse dancing is the third. With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
 
-### What to do
-
-If you have a wand of polymorph, uncurse a pile of junk, keep stacks small and zap it somewhere with room to retreat. Do not polypile the thing you cannot replace. Expect to do it around turn 20,000, not before you have a wand to spare. Everything else on the list is optional, except the marker.
-
 ### On screen
 
 {{scene:polypile}}

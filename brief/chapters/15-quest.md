@@ -44,12 +44,6 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
 
 Ascenders enter the Quest at a median of turn 24,050. The leader accepts them at about turn 32,400, and once accepted the Quest takes about 1,300 turns to the Bell. Many go through the portal, see the leader and come back later when they are ready. Most ascenders kill Medusa first, and about a third go down to the Valley with the Bell still to fetch.
 
-### What to do
-
-Stand in front of the leader once when you find the portal, then forget the Quest until you are XL 14 or better and in good standing; below XL 14 you gain nothing by going down. Go stronger than that if you can.
-
-Fetch the Bell before you go below the Castle. The Valley is on Dlvl 26 to 30 and the portal on 11 to 16, so from the Valley it is a climb of 10 to 19 levels to get back to it. Never offer a corpse at another god's altar.
-
 ### On screen
 
 {{scene:takauji}}

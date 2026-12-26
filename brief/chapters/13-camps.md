@@ -39,8 +39,3 @@ Ascenders engrave Elbereth to work, not to heal: reading, writing or casting whi
 
 It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
 
-### What to do
-
-- Camp where something is being made: an altar with fresh corpses, or a level of Sokoban.
-- Do not camp to wait or search.
-- Plan an altar stay around the prayer timeout and the gift roll, and leave when it stops producing anything.

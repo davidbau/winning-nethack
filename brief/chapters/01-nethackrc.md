@@ -83,10 +83,6 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 
 `f` fires whatever is in your quiver, and if you wield the right launcher (a bow with arrows, a sling with stones) it fires a volley of up to several at once, which is how strong players kill things at range without taking a hit. Fill the quiver with `Q` before the fight, not during it. Daggers thrown from the quiver also fly in volleys when your skill is high enough. After the fight, walk over the line of fire and pick the missiles back up: autopickup does not take weapons.
 
-### What to do
-
-Install the file before turn 1. Kick every unidentified gray stone before you carry it. Lay a scare monster scroll down once and leave it there. Walk with `_`. Farlook floor items and unknown monsters. Press `^O` on arriving at a level. Annotate any level you will want again. Learn `x` if you fight with more than one weapon, and `f` if you have a launcher.
-
 ### On screen
 
 {{scene:travel}}

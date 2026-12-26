@@ -65,10 +65,3 @@ Drop an item on any altar, of any god, and it tells you its curse state: amber f
 
 Walking into a temple is a second test, on alignment. "You have a forbidding feeling" means the priest and shrine are not yours, or your alignment record is bad. "You experience a sense of peace" means the temple is yours and you are in good standing.
 
-### What to do
-
-- Sacrifice wherever you have a co-aligned altar. Minetown's is early and convenient, but most long camps are elsewhere.
-- If the Minetown altar is not yours, find a co-aligned one before you spend effort.
-- Do not offer on another god's altar: it costs the kill and can cost Luck, and in a temple it turns the priest hostile.
-- Use every altar you pass to test unknown items: drop the pack, read the flashes, pick it up.
-

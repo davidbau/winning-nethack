@@ -36,10 +36,3 @@ Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1
 
 Digging down on the up-stairs island is possible: the floor is not hard. You skip Medusa and drop to the level below at a random spot, but any climb back up comes out on her island with the water between you and the up stairs. Weaker players do this about twice as often as ascenders.
 
-### What to do
-
-Cross by levitation and put on a blindfold before you land on her island, unless you have reflection. Flying is better than levitation, because it does not stop you using the stairs. If you levitate, take the item off before you go down.
-
-If you have reflection let her gaze kill her; otherwise fight her blindfolded, with telepathy or by feel, and away from the water's edge, where eels cannot reach you. A greased cloak is the cheap answer to the eels.
-
-Digging down skips her, but the climb back arrives on her island. Keep a crossing item (levitation, water walking or flying) for the return.

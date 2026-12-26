@@ -53,8 +53,3 @@ Deaths here spread over the whole descent: some above the Valley, many on the fi
 
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
-### What to do
-
-Go in with fire resistance and the best armor and hit points you have, and do not count on prayer. Carry a digger and a way over lava. Take the Candelabrum from Vlad's tower and the Book from the Wizard: the invocation needs both. Pay the princes if you have some gold, rather than fighting.
-
-Do not dawdle after the Wizard dies. The next chapter is [the invocation](#invocation-and-planes).

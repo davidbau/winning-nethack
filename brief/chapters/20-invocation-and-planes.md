@@ -46,8 +46,3 @@ The median ascender reaches the Astral Plane about 2,100 turns after taking the 
 
 Only about one game in six that reached Astral did not ascend. The recorded killers there are the Riders first, evenly split among Death, Pestilence and Famine, then priests and Angels. Some players ended the game by escaping in celestial disgrace, at the wrong altar.
 
-### What to do
-
-Collect everything first. Take the Candelabrum and the Book, check the Book, make up seven candles, and arrive at the vibrating square with the Bell charged and unrung. Ring and read immediately. Wear your best armor and arrive with full hit points.
-
-Carry magic resistance into the endgame: it turns the worst of Death's touches into a drain. Do not wander the Astral Plane: go to the altar of your own alignment and finish.

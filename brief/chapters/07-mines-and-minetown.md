@@ -69,12 +69,3 @@ A gray stone you cannot lift is a loadstone: kick it first, and never pick up a 
 
 Minetown has fountains, and dipping is how you make water for [holy water](#holy-water). The watch notices. A dip dries the fountain with a chance between 1 in 6 and 1 in 3. The first time that would happen, a watchman who can see you yells "Hey, stop using that fountain!" and the fountain is marked. After that, the next dip that gets that far dries it and the watch turns hostile. Dip somewhere else.
 
-### What to do
-
-- Go through the Mines early, as ascenders do, and test everything unknown on the temple altar.
-- Plan to buy protection. Keep gold in a bag. To buy, take out 500 gold for each level you have reached (the dearest the quote can be) and no more, chat, and offer the larger quoted number.
-- Never offer 0 and never escape out of the prompt: both raise every later quote from that priest by 40 gold per level.
-- Any temple will do, yours or not. Buying earlier is cheaper, since the price follows your highest level, but strong players mostly buy late, so do not scrape for it.
-- Do not dip in Minetown fountains. If the altar is yours, sacrifice there; if not, read [Altars](#altars) before you convert it.
-
-<!-- TODO-data: how long ascenders stay on each Mines level, whether they clear Mines level 1 and 2 before Minetown, shop and temple visits on arrival, what is sold off; no recorded counts of pick-axe sourcing from dwarves or hostile gnome fights. The events table has timing but not these behaviours; they need a frame or message-context pass. -->

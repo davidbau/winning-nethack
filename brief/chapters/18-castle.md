@@ -44,8 +44,3 @@ Strong players do not linger. Most spend under a hundred turns on the level, and
 
 Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collapsing or exploding), a giant eel or a lieutenant. On the maze levels above it, minotaurs again lead, then the drawbridge, a cockatrice, a giant eel, an Olog-hai and a mind flayer.
 
-### What to do
-
-Arrive with a way to open the bridge: knock, a wand of opening or an instrument. Or arrive with levitation or flying. Never destroy the bridge while you stand on it or in front of the portcullis.
-
-Take the wand: it is one wish, a second if you charge it once, as described in [Wishes and genocide](#wishes-and-genocide). Then use the trap doors, and read [Gehennom](#gehennom).

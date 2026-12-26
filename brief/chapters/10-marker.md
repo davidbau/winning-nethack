@@ -64,13 +64,6 @@ Dip scrolls in a fountain. Each dip blanks the whole stack you dip, and it alway
 
 Dip stacks, not single scrolls. Dip the junk first: identified scrolls you have no use for, the second copy of anything you have already read. Dilute potions the same way; a second dip turns a potion into plain water, which is where [holy water](#holy-water) starts.
 
-### What to do
-
-- Wish for the marker second, unless you already have one.
-- Write the expensive scroll first: genocide, then enchant armor until each piece is at +4 and no further, then charging.
-- Write by label or by a name you gave, never by a guess.
-- Do not start a scroll the marker cannot pay for.
-
 ### On screen
 
 {{scene:marker-write}}

@@ -51,16 +51,6 @@ Do not dip into water whose state you do not know. If it is uncursed water, your
 
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
 
-### What to do
-
-- Make your first batch once you have a co-aligned altar, a safe prayer (timeout expired, Luck 0 or better) and a few potions of water. You can dilute potions much earlier; the prayer is the bottleneck.
-- Pick a time when you will not need an emergency heal for the next thousand turns.
-- Hold two or three back for uncursing a cursed levitation item or amulet, or blessing a luckstone.
-- Bless in bulk. Pile unwanted potions into stacks of identical ones, dilute each stack twice at one fountain (not in Minetown), drop the water on the altar, pray, then dip your scrolls and armor in one sitting. Bless an enchant armor stack before you read it. See [Armor and enchantment](#armor-and-enchantment).
-- Check the altar's alignment first. A prayer on the wrong altar costs more than the batch is worth.
-
-<!-- TODO-data: where the 98% end-state holy water comes from when only 20 of 32 well-covered ascender games show a making event (found, bought, or made in unrecorded stretches); stack sizes of the water blessed; whether "potion" dips were water. -->
-
 ### On screen
 
 {{scene:holy-water-altar}}

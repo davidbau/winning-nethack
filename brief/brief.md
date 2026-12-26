@@ -122,10 +122,6 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 
 `f` fires whatever is in your quiver, and if you wield the right launcher (a bow with arrows, a sling with stones) it fires a volley of up to several at once, which is how strong players kill things at range without taking a hit. Fill the quiver with `Q` before the fight, not during it. Daggers thrown from the quiver also fly in volleys when your skill is high enough. After the fight, walk over the line of fire and pick the missiles back up: autopickup does not take weapons.
 
-### What to do
-
-Install the file before turn 1. Kick every unidentified gray stone before you carry it. Lay a scare monster scroll down once and leave it there. Walk with `_`. Farlook floor items and unknown monsters. Press `^O` on arriving at a level. Annotate any level you will want again. Learn `x` if you fight with more than one weapon, and `f` if you have a launcher.
-
 ### On screen
 
 ```{=html}
@@ -257,10 +253,6 @@ Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful mon
 ### A gray stone is a gamble
 
 A loadstone is always cursed and cannot be dropped. Kick any gray stone: a loadstone does not move and says "Thump!", and the others slide away.
-
-### What to do
-
-Keep the pet beside you until Minetown. Pray when you are Weak or your hit points are under the line above, and not otherwise. Use Elbereth to stop for a breath, not to fight. Kick gray stones and leave the heavy one. The [timeline](#timeline) shows where the rest of the list begins.
 
 ### On screen
 
@@ -545,15 +537,6 @@ Strong players bought a couple of hundred armor pieces in all, a third of them f
 
 The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and steps onto one anyway only about once in 13 times the number of uncursed squares around it. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
 
-### What to do
-
-- Visit every shop on Dlvl 2 to 8 with the pet at your heels and your gold in your pack.
-- Price-identify what you find, and sell the Mines helmets and cloaks on the way out.
-- Keep gems until you can name them, then sell.
-- Buy a lamp, a few identify scrolls and any water you can find cheaply.
-- Stand at the door and let the pet shop.
-- Below Dlvl 10, do not go out of your way for a shop.
-
 ### On screen
 
 ```{=html}
@@ -781,16 +764,6 @@ A sink looks like a fountain but is white, and it is not worth much. Kicking one
 
 A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, about one in five of the rest is buried at the sink (you can dig it up), and about three times in four it is gone for good. Do it with a ring you can spare.
 
-### What to do
-
-- Dip stacks of potions twice to get water, and stacks of scrolls once to get blank paper, on a level where you can fight what comes up. Do it early, while you can use the blank scrolls and holy water.
-- Do not quaff.
-- If you are a Knight with a long sword and XL 5 or more, dip it.
-- Another lawful character can try: about one fountain in eight pays.
-- Not in Minetown: the first dry-up warns the watch, and the next one or an Excalibur dip turns them hostile (see [The Mines and Minetown](#the-mines-and-minetown)).
-- If you are not lawful, do not dip a long sword once you reach XL 5. The roll that would give a lawful character Excalibur gives you a cursed sword.
-- Ignore sinks unless a ring is worth a few kicks.
-
 ### On screen
 
 ```{=html}
@@ -962,13 +935,6 @@ Every turn on a level with a vault there is a one in two hundred chance of a vau
 
 The guard is on a timer. The clock counts turns you spend inside the vault and starts again from zero whenever you step out. At 30 turns he arrives, then again every 15. A dug entrance and a fast exit stay under the timer; that is the heist. If you are caught inside, he asks who you are, and the traditional answer is the right one: say "Croesus" and he apologises and leaves, unless Croesus is dead, in which case the guard is hostile. A lawful character who gives a name other than their own loses a point of alignment for the lie.
 
-### What to do
-
-- When you hear counting and you carry something that digs, go for it.
-- Dig in by the nearest wall, pick the gold up square by square, and walk out with fewer than 30 turns spent inside.
-- If the guard comes, answer "Croesus".
-- If you cannot dig, skip it. A vault is not worth a trip back for a pick-axe, but a wand of digging is worth zapping for one.
-
 ### Fort Ludios {#fort-ludios}
 
 Half of all ascenders visit Fort Ludios, and almost all of them kill Croesus there. Its soldiers carry rations, so go there when you want food as well as gold. Do not go before you are strong.
@@ -980,13 +946,6 @@ About 48 in 100 ascenders visit, and 95 in 100 of those kill Croesus. The median
 The fort allows no teleporting and no digging. You arrive in a small chamber on the west side. The fort itself is a ring of moat with no drawbridge, and its walls have secret doors: search for the door, then cross the water by levitating, flying, pushing a boulder in, or freezing it. Giant eels live in the moat, so do not stand next to it.
 
 Inside are about 45,000 gold in the treasury, with a third of the squares trapped and some of those land mines. Croesus sits on a throne in the middle. Four dragons, sleeping monsters near the arrival chamber and a barracks of about 37 soldiers fill the rest. Each soldier carries a K-ration one time in three and a C-ration one time in two, so killing the barracks gives you a dozen K-rations and a score of C-rations. The Castle has as many, so you will not starve without Ludios.
-
-#### What to do
-
-- Check every closed vault below Dlvl 10 and above Medusa for a magic portal.
-- Go in with levitation or another way over water, and with enough armor and hit points for dragons and soldiers.
-- Search the fort walls for the secret door, then clear the barracks and take the rations.
-- Gold you carry out is yours; expect land mines in the treasury.
 
 ### On screen
 
@@ -1300,13 +1259,6 @@ Drop an item on any altar, of any god, and it tells you its curse state: amber f
 
 Walking into a temple is a second test, on alignment. "You have a forbidding feeling" means the priest and shrine are not yours, or your alignment record is bad. "You experience a sense of peace" means the temple is yours and you are in good standing.
 
-### What to do
-
-- Sacrifice wherever you have a co-aligned altar. Minetown's is early and convenient, but most long camps are elsewhere.
-- If the Minetown altar is not yours, find a co-aligned one before you spend effort.
-- Do not offer on another god's altar: it costs the kill and can cost Luck, and in a temple it turns the priest hostile.
-- Use every altar you pass to test unknown items: drop the pack, read the flashes, pick it up.
-
 ## The Mines and Minetown
 
 <!-- audit
@@ -1380,16 +1332,6 @@ A gray stone you cannot lift is a loadstone: kick it first, and never pick up a 
 
 Minetown has fountains, and dipping is how you make water for [holy water](#holy-water). The watch notices. A dip dries the fountain with a chance between 1 in 6 and 1 in 3. The first time that would happen, a watchman who can see you yells "Hey, stop using that fountain!" and the fountain is marked. After that, the next dip that gets that far dries it and the watch turns hostile. Dip somewhere else.
 
-### What to do
-
-- Go through the Mines early, as ascenders do, and test everything unknown on the temple altar.
-- Plan to buy protection. Keep gold in a bag. To buy, take out 500 gold for each level you have reached (the dearest the quote can be) and no more, chat, and offer the larger quoted number.
-- Never offer 0 and never escape out of the prompt: both raise every later quote from that priest by 40 gold per level.
-- Any temple will do, yours or not. Buying earlier is cheaper, since the price follows your highest level, but strong players mostly buy late, so do not scrape for it.
-- Do not dip in Minetown fountains. If the altar is yours, sacrifice there; if not, read [Altars](#altars) before you convert it.
-
-<!-- TODO-data: how long ascenders stay on each Mines level, whether they clear Mines level 1 and 2 before Minetown, shop and temple visits on arrival, what is sold off; no recorded counts of pick-axe sourcing from dwarves or hostile gnome fights. The events table has timing but not these behaviours; they need a frame or message-context pass. -->
-
 ## Holy water
 
 <!-- audit
@@ -1444,16 +1386,6 @@ Dip into holy water and a cursed item becomes uncursed (an amber glow), and an u
 Do not dip into water whose state you do not know. If it is uncursed water, your scroll fades, your potion dilutes and your sword rusts, with no luck save. Drop the potion on any altar first: an amber flash is holy, black is unholy, and "lands on the altar" means plain water you would be dipping into.
 
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
-
-### What to do
-
-- Make your first batch once you have a co-aligned altar, a safe prayer (timeout expired, Luck 0 or better) and a few potions of water. You can dilute potions much earlier; the prayer is the bottleneck.
-- Pick a time when you will not need an emergency heal for the next thousand turns.
-- Hold two or three back for uncursing a cursed levitation item or amulet, or blessing a luckstone.
-- Bless in bulk. Pile unwanted potions into stacks of identical ones, dilute each stack twice at one fountain (not in Minetown), drop the water on the altar, pray, then dip your scrolls and armor in one sitting. Bless an enchant armor stack before you read it. See [Armor and enchantment](#armor-and-enchantment).
-- Check the altar's alignment first. A prayer on the wrong altar costs more than the batch is worth.
-
-<!-- TODO-data: where the 98% end-state holy water comes from when only 20 of 32 well-covered ascender games show a making event (found, bought, or made in unrecorded stretches); stack sizes of the water blessed; whether "potion" dips were water. -->
 
 ### On screen
 
@@ -1595,13 +1527,6 @@ The prize lies on a square with a burned Elbereth and a cursed scroll of scare m
 
 Put the amulet on at once. Keep wands of cancellation, bags of tricks and other bags of holding out of the bag of holding. Any of them blows it up and takes everything inside.
 
-### What to do
-
-- Go in around turn 9,500 or later, with a way to kill at range and a way to get out.
-- Push boulders straight. Leave the earth scrolls alone.
-- Carry a blessed luckstone so the odd mistake heals.
-- Take the prize from the menu, leave the scroll, and leave.
-
 ## The marker
 
 <!-- audit
@@ -1669,13 +1594,6 @@ New scrolls inherit blessing. A blessed blank scroll in an uncursed marker comes
 Dip scrolls in a fountain. Each dip blanks the whole stack you dip, and it always works on scrolls (except mail and paper that is already blank). After a dip that damages something, half the time nothing else happens. The other half you roll for a fountain event (a curse on the dipped item, a water nymph, a swarm of snakes, a water demon, each one chance in thirty), and then the fountain dries up one time in three. In total about one dip in six dries it up. In Minetown the Watch warns you the first time a dip would dry it up. After that warning the next dip that gets past the first half-chance dries it for certain, and the Watch turns hostile.
 
 Dip stacks, not single scrolls. Dip the junk first: identified scrolls you have no use for, the second copy of anything you have already read. Dilute potions the same way; a second dip turns a potion into plain water, which is where [holy water](#holy-water) starts.
-
-### What to do
-
-- Wish for the marker second, unless you already have one.
-- Write the expensive scroll first: genocide, then enchant armor until each piece is at +4 and no further, then charging.
-- Write by label or by a name you gave, never by a guess.
-- Do not start a scroll the marker cannot pay for.
 
 ### On screen
 
@@ -1956,13 +1874,6 @@ About 2 to 3% of untested pieces found on the floor and worn turned out cursed. 
 
 Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 
-### What to do
-
-- Strip to the one piece you are enchanting.
-- Read at +3, never above, and read blessed.
-- Put your first wish into dragon scale mail ([Wishes and genocide](#wishes-and-genocide)).
-- Keep the cloak of magic resistance as the outer layer, and take it off when you read.
-
 ## Prices, stones and wands
 
 <!-- audit
@@ -2025,14 +1936,6 @@ A ring dropped down a sink names many ring types by what the sink does, and cost
 
 Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
-### What to do
-
-- Kick gray stones toward open floor before you pick them up.
-- Engrave-test every wand in a safe place.
-- Read the quote against the base price before you read an unknown scroll, and do not price-check gems.
-- Drop rings down a sink if you can spare them.
-- Keep an identify scroll for amulets, which have no cheap test.
-
 ## Camps and long stays
 
 <!-- audit
@@ -2075,12 +1978,6 @@ A successful prayer resets the timeout to a random number around 350, and making
 Ascenders engrave Elbereth to work, not to heal: reading, writing or casting while standing on it, or backing off from something. Stays are short, five or six turns, and few start below half HP. Nobody in the data used more than five engravings in a row.
 
 It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
-
-### What to do
-
-- Camp where something is being made: an altar with fresh corpses, or a level of Sokoban.
-- Do not camp to wait or search.
-- Plan an altar stay around the prayer timeout and the gift roll, and leave when it stops producing anything.
 
 ## Polypiling and the other pipelines {#polypiling-and-the-other-pipelines}
 
@@ -2139,10 +2036,6 @@ Make holy water early: it blesses scrolls and uncurses armor. The recipe and the
 A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse revives about three times in four unless it is eaten, tinned or iced, so one troll can be killed several times for the experience, though past the twentieth kill the reward is cut in half repeatedly.
 
 Nurse dancing is the third. With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
-
-### What to do
-
-If you have a wand of polymorph, uncurse a pile of junk, keep stacks small and zap it somewhere with room to retreat. Do not polypile the thing you cannot replace. Expect to do it around turn 20,000, not before you have a wand to spare. Everything else on the list is optional, except the marker.
 
 ### On screen
 
@@ -2457,12 +2350,6 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
 ### Timing
 
 Ascenders enter the Quest at a median of turn 24,050. The leader accepts them at about turn 32,400, and once accepted the Quest takes about 1,300 turns to the Bell. Many go through the portal, see the leader and come back later when they are ready. Most ascenders kill Medusa first, and about a third go down to the Valley with the Bell still to fetch.
-
-### What to do
-
-Stand in front of the leader once when you find the portal, then forget the Quest until you are XL 14 or better and in good standing; below XL 14 you gain nothing by going down. Go stronger than that if you can.
-
-Fetch the Bell before you go below the Castle. The Valley is on Dlvl 26 to 30 and the portal on 11 to 16, so from the Valley it is a climb of 10 to 19 levels to get back to it. Never offer a corpse at another god's altar.
 
 ### On screen
 
@@ -2813,12 +2700,6 @@ The reasons are in the game. Master liches and arch-liches are made only in Gehe
 
 A blessed scroll genocides a class, an uncursed one a single species, and a cursed one makes the monsters instead. Read an uncursed scroll while confused and it genocides you. Type the class as its symbol: five wrong answers use the scroll up.
 
-### What to do
-
-Armor with the first wish. Then the marker, because a marker keeps paying while a wand has two charges; that is my view. See [The marker](#the-marker).
-
-Genocide L before you go down the Castle trap doors, and `;` before Medusa if you can get a scroll that early. Never name @: every player role is in that class, and the scroll kills you. Never name your own race's symbol either (h for a dwarf, G for a gnome, o for an orc, @ for a human or elf). Name mind flayers and master mind flayers one by one with an uncursed scroll: with a blessed one, a monster name typed at the class prompt is turned into its whole class, so "mind flayer" removes every h. A scroll you write comes out blessed only if the marker or the blank scroll is blessed and neither is cursed, so bless one of them first. Write a scroll you have identified or at least seen by its label; for one you have never seen the marker succeeds about 1 time in 15, and the ink and paper are lost. A genocide scroll costs 15 to 29 charges.
-
 ## Medusa {#medusa}
 
 <!-- audit
@@ -2858,14 +2739,6 @@ Every version has jellyfish in the water. Three have giant eels, and one of thos
 Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1 in 4 in the other), levitation boots (the reverse), a blessed +2 scimitar half the time and a sack half the time. The statue stands on Medusa's square, so you reach it by killing her first; break it with force bolt or a pick-axe. The shield is cursed and +0.
 
 Digging down on the up-stairs island is possible: the floor is not hard. You skip Medusa and drop to the level below at a random spot, but any climb back up comes out on her island with the water between you and the up stairs. Weaker players do this about twice as often as ascenders.
-
-### What to do
-
-Cross by levitation and put on a blindfold before you land on her island, unless you have reflection. Flying is better than levitation, because it does not stop you using the stairs. If you levitate, take the item off before you go down.
-
-If you have reflection let her gaze kill her; otherwise fight her blindfolded, with telepathy or by feel, and away from the water's edge, where eels cannot reach you. A greased cloak is the cheap answer to the eels.
-
-Digging down skips her, but the climb back arrives on her island. Keep a crossing item (levitation, water walking or flying) for the return.
 
 ## The Castle {#castle}
 
@@ -2914,12 +2787,6 @@ Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A sc
 Strong players do not linger. Most spend under a hundred turns on the level, and every exit seen was by a trap door or hole. Soldiers are the most common kill there.
 
 Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collapsing or exploding), a giant eel or a lieutenant. On the maze levels above it, minotaurs again lead, then the drawbridge, a cockatrice, a giant eel, an Olog-hai and a mind flayer.
-
-### What to do
-
-Arrive with a way to open the bridge: knock, a wand of opening or an instrument. Or arrive with levitation or flying. Never destroy the bridge while you stand on it or in front of the portcullis.
-
-Take the wand: it is one wish, a second if you charge it once, as described in [Wishes and genocide](#wishes-and-genocide). Then use the trap doors, and read [Gehennom](#gehennom).
 
 ## Gehennom {#gehennom}
 
@@ -2978,12 +2845,6 @@ Deaths here spread over the whole descent: some above the Valley, many on the fi
 
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
-### What to do
-
-Go in with fire resistance and the best armor and hit points you have, and do not count on prayer. Carry a digger and a way over lava. Take the Candelabrum from Vlad's tower and the Book from the Wizard: the invocation needs both. Pay the princes if you have some gold, rather than fighting.
-
-Do not dawdle after the Wizard dies. The next chapter is [the invocation](#invocation-and-planes).
-
 ## The invocation and the planes {#invocation-and-planes}
 
 <!-- audit
@@ -3033,12 +2894,6 @@ Each touch of Death that hits: 12 times in 20 it drains some of your maximum hit
 The median ascender reaches the Astral Plane about 2,100 turns after taking the Amulet. Most of that is the climb back up through the Dungeons. The four planes before it are quick: roughly 70, 80, 40 and 90 turns for Earth, Air, Fire and Water. The median ascender ascends about 120 turns after reaching Astral.
 
 Only about one game in six that reached Astral did not ascend. The recorded killers there are the Riders first, evenly split among Death, Pestilence and Famine, then priests and Angels. Some players ended the game by escaping in celestial disgrace, at the wrong altar.
-
-### What to do
-
-Collect everything first. Take the Candelabrum and the Book, check the Book, make up seven candles, and arrive at the vibrating square with the Bell charged and unrung. Ring and read immediately. Wear your best armor and arrive with full hit points.
-
-Carry magic resistance into the endgame: it turns the worst of Death's touches into a drain. Do not wander the Astral Plane: go to the altar of your own alignment and finish.
 
 ## How to read the numbers {#how-to-read-the-numbers}
 

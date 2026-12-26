@@ -69,10 +69,6 @@ Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful mon
 
 A loadstone is always cursed and cannot be dropped. Kick any gray stone: a loadstone does not move and says "Thump!", and the others slide away.
 
-### What to do
-
-Keep the pet beside you until Minetown. Pray when you are Weak or your hit points are under the line above, and not otherwise. Use Elbereth to stop for a breath, not to fight. Kick gray stones and leave the heavy one. The [timeline](#timeline) shows where the rest of the list begins.
-
 ### On screen
 
 {{scene:elbereth}}

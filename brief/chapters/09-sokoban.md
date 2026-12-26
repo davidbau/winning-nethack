@@ -61,9 +61,3 @@ The prize lies on a square with a burned Elbereth and a cursed scroll of scare m
 
 Put the amulet on at once. Keep wands of cancellation, bags of tricks and other bags of holding out of the bag of holding. Any of them blows it up and takes everything inside.
 
-### What to do
-
-- Go in around turn 9,500 or later, with a way to kill at range and a way to get out.
-- Push boulders straight. Leave the earth scrolls alone.
-- Carry a blessed luckstone so the odd mistake heals.
-- Take the prize from the menu, leave the scroll, and leave.

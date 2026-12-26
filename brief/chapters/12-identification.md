@@ -58,10 +58,3 @@ A ring dropped down a sink names many ring types by what the sink does, and cost
 
 Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
-### What to do
-
-- Kick gray stones toward open floor before you pick them up.
-- Engrave-test every wand in a safe place.
-- Read the quote against the base price before you read an unknown scroll, and do not price-check gems.
-- Drop rings down a sink if you can spare them.
-- Keep an identify scroll for amulets, which have no cheap test.

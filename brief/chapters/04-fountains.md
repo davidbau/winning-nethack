@@ -50,16 +50,6 @@ A sink looks like a fountain but is white, and it is not worth much. Kicking one
 
 A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, about one in five of the rest is buried at the sink (you can dig it up), and about three times in four it is gone for good. Do it with a ring you can spare.
 
-### What to do
-
-- Dip stacks of potions twice to get water, and stacks of scrolls once to get blank paper, on a level where you can fight what comes up. Do it early, while you can use the blank scrolls and holy water.
-- Do not quaff.
-- If you are a Knight with a long sword and XL 5 or more, dip it.
-- Another lawful character can try: about one fountain in eight pays.
-- Not in Minetown: the first dry-up warns the watch, and the next one or an Excalibur dip turns them hostile (see [The Mines and Minetown](#the-mines-and-minetown)).
-- If you are not lawful, do not dip a long sword once you reach XL 5. The roll that would give a lawful character Excalibur gives you a cursed sword.
-- Ignore sinks unless a ring is worth a few kicks.
-
 ### On screen
 
 {{scene:excalibur}}

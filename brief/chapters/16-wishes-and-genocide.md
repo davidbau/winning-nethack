@@ -56,8 +56,3 @@ The reasons are in the game. Master liches and arch-liches are made only in Gehe
 
 A blessed scroll genocides a class, an uncursed one a single species, and a cursed one makes the monsters instead. Read an uncursed scroll while confused and it genocides you. Type the class as its symbol: five wrong answers use the scroll up.
 
-### What to do
-
-Armor with the first wish. Then the marker, because a marker keeps paying while a wand has two charges; that is my view. See [The marker](#the-marker).
-
-Genocide L before you go down the Castle trap doors, and `;` before Medusa if you can get a scroll that early. Never name @: every player role is in that class, and the scroll kills you. Never name your own race's symbol either (h for a dwarf, G for a gnome, o for an orc, @ for a human or elf). Name mind flayers and master mind flayers one by one with an uncursed scroll: with a blessed one, a monster name typed at the class prompt is turned into its whole class, so "mind flayer" removes every h. A scroll you write comes out blessed only if the marker or the blank scroll is blessed and neither is cursed, so bless one of them first. Write a scroll you have identified or at least seen by its label; for one you have never seen the marker succeeds about 1 time in 15, and the ink and paper are lost. A genocide scroll costs 15 to 29 charges.
