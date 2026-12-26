@@ -15,7 +15,7 @@ def row(label, k):
 # pooled rate: all uses divided by all observed turns. Swap, fire and overview are left out: ascenders are not clearly above ordinary games
 # (confidence ranges overlap; overview menus are unreadable in curses pieces).
 rows = [row('travel (_)', 'cmd:travel'), row('farlook (;)', 'cmd:farlook'), row('look at an object (;o)', 'farlook:floor_obj'),
-        row('name or call (#name)', 'cmd:callmon'), row('two-weapon fighting (X)', 'cmd:twoweap_on')]
+        row('swap weapons (x)', 'cmd:swap'), row('name or call (#name)', 'cmd:callmon'), row('two-weapon fighting (X)', 'cmd:twoweap_on')]
 rows.sort(key=lambda r: -r[1])
 open(os.path.join(ROOT, 'brief', 'figures', 'command-rates.svg'), 'w').write(
     rate_dots(rows, 'Commands ascenders use more', 'uses per 1,000 turns, 72 ascender and 169 ordinary-game accounts',
