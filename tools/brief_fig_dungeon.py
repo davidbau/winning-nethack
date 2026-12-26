@@ -48,7 +48,7 @@ for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('E', "Mines' End luckstone"), 
     b += f'<circle cx="{lx + 9}" cy="{y}" r="9" fill="{col}"/>' + text(lx + 9, y + 5, ch, 12.5, '#fffff8', 'middle', 700)
     b += text(lx + 22, y + 5, nm, 14.5)
     lx += 22 + 6.9 * len(nm) + 11
-b += f'<line x1="{lx + 2}" y1="{y}" x2="{lx + 30}" y2="{y}" stroke="{INK}" stroke-width="1.4" opacity=".6" stroke-dasharray="5 4"/>' + text(lx + 36, y + 5, 'Back in main dungeon', 14.5)
+b += f'<line x1="{lx + 2}" y1="{y}" x2="{lx + 30}" y2="{y}" stroke="{INK}" stroke-width="1.4" opacity=".6" stroke-dasharray="5 4"/>' + text(lx + 36, y + 5, 'Between branches', 14.5)
 y += 28
 top = y
 rh = 70
