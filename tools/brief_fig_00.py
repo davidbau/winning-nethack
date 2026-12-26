@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from brief_svgkit_timeline import strip
 
 D = lambda p: json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', p)))
-ep, tl, fs = D('events-progression.json'), D('late2-timeline.json'), D('firsts-summary.json')
+ep, tl, fs = D('events-progression.json'), D('late2-timeline.json'), D('v2/firsts-summary.json')
 NA, NN = 383, 571
 
 def q(xs):
@@ -71,7 +71,7 @@ rows = [
 
 SH = {'first Elbereth (users)': .90, 'first shop purchase': .90, 'first shop sale': .80, 'first prayer': .99,
       'altar conversion tried': .12, 'first holy water': .62, 'first altar offering': .93,
-      'first marker scroll written': .44, 'first artifact': .98, 'first sacrifice gift': .92,
+      'first marker scroll written': .85, 'first artifact': .98, 'first sacrifice gift': .92,
       'first priest protection': .87, 'first polypile (zap, hard evidence)': .50}
 for r in rows:
     if r['label'] in SH: r['share'] = SH[r['label']]

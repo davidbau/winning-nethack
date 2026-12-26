@@ -10,17 +10,18 @@
 - Elbereth (onscary): ignored by humans (@), unique monsters, minotaurs, shopkeepers in shop, guards, priests in temple, blind or peaceful monsters, and not in Gehennom or the endgame; Angels, lawful minions, the Wizard and Riders are never scared. Attacking with a melee or other attack while standing on it erases it (setmangry: "You feel like a hypocrite", -5 alignment, "The engraving beneath you fades"). A scared monster flees for rnd(10), one time in 7 rnd(100) turns.
 Left out: why near-ascenders camp more in the Mines (a few accounts); reasons for the deep camps below Dlvl 25 (labels not in the summary); median camp length by group.
 2026-12-26 rewritten for readers: cut from visible text: camp counts, account counts, label shares, ratios, intervals, first-offering and first-Elbereth dates, recording caveats, near-ascender comparisons, 12.8k gift date.. Heading ids unchanged.
+2026-12-26 v2 rerun (native-size tty + curses; camps are 2,500+ turns on one level, so they are not message counts, but curses pieces add camps: tty-only 41 ascender, 53 near): ascender camps 62 (21 accounts) -> 81 (24), near 55 (26 accounts) -> 59 (27). Main labels ascender: Sokoban puzzle work 21 -> 40, altar or temple 18 -> 25, fighting 7 -> 2, protection 4 -> 2, shop trading 2 -> 8, unexplained 5 -> 0; near: altar 28 -> 30, Sokoban 14, fighting 6 -> 5. Branch ascender: Sokoban 20 -> 39, Mines 20 -> 30, main 1-9 8, main 10-25 5 -> 2, Castle/Valley 5 -> 1, Gehennom 3 -> 1; near Mines 28 -> 34, Sokoban 14. Visible: 'a third each' -> Sokoban about half (49%), altar a third (31%), Mines 37%. The old 'five camps at the Castle or in the Valley, three in Gehennom' (not in the visible text) no longer holds (one and one). Busiest account is now an ascender (29 of 81 ascender camps; 15 of the 41 Sokoban work camps are one player's), near choedev 16; six longest camps still Mines. Elbereth-cluster ratio 0.48 (0.3-0.9) -> 0.63 (0.35-1.14), now includes 1, so no 'half as often' claim (none was in the visible text; also removed from ch14). Altar sacrifice runs 0.92 -> 0.81 (0.30-2.78); Elbereth runs of five or more 42 of 214 / 55 of 308 -> 52 of 231 / 63 of 323, ratio 0.78 (0.34-2.09): still equal. Resting or searching camps: 4 of 62 -> 2 of 81 (Elbereth rest). Extras-based Elbereth stay lengths and the 5-in-a-row limit (visible) could not be rerun (needs a native-size 3-square replay of 1,000+ pieces) and are unchanged.
 -->
 
 {{figure:camps}}
 
-*Ascenders spend their long stays on Sokoban puzzle work and altar work, about a third each, and a third of them in the Mines.*
+*Ascenders spend their long stays mostly on Sokoban puzzle work, then altar work, and a third of them in the Mines.*
 
 Ascenders stay put only when something is being made: Sokoban puzzle work and altar work are most of their long stays. Almost none of them camp to rest or search. Camp where you are producing something, and leave when it stops.
 
 ### Where the stays are
 
-Sokoban and the Mines are a third each of ascender long stays. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple, the altar work below.
+Sokoban is about half of ascender long stays and the Mines a third. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple, the altar work below.
 
 ### An altar camp is a timeout drain, then a gift roll
 

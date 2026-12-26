@@ -17,6 +17,7 @@
 - Carried over from the old chapter's audit of 2026-12-25 (re-read today, unchanged): the boulder's default symbol is the rock-class backtick; "<" and ">" prefixes; the "+" in disclose means show without asking; with implicit_uncursed off a known-uncursed item always says "uncursed"; 325 of 335 NAO ascensions kept the starting inventory unrerolled.
 - Left out as unverifiable here: that the options themselves help win (the data shows no difference between groups; see the text); getpos hotkeys and shift-run use (not observable in the recordings).
 - 2026-12-26 rewritten for readers: cut from visible text the per-1,000-turn rates and account shares, the 60%/38%/19% two-weapon end-state percentages and confounding discussion, the Dlvl/ranges of rc-file sampling, the scare-monster and pickup details kept shorter, source function names. Removed the claim that ascenders open the overview 2x as often (kept in audit rates). Two-weapon text keeps only the role-confound caveat.
+- 2026-12-26 v2 refresh (rawN native-size data, tty plus curses, legacy 80x24 pieces out; data/v2/cmds-rates-median.json, analysis-compare.md): accounts 45/104/170 -> 72/106/169. Travel median 13.3/2.98/1.68 -> 9.43/3.23/1.54 per 1,000 turns (tty only 4.9/0.27/0.30; ratio over 2.5 in every version), visible "about four times as often" -> "three to six times". Farlook 4.32/1.43/0.84 -> 2.18/1.21/0.62 (tty only 1.6/0.6/0.5), "about three times" -> "two to three times". Floor objects 2.41/0.75/0.34 -> 1.48/0.72/0.47: no longer a larger gap than farlook overall, so "floor objects most of all" dropped. Swap x 0.78/0.47/0.14 -> 0.55/0.47/0.13 (near gap closes). Two-weapon begun: share of accounts 60/20/7% -> 47/20/7%, medians 0 in all groups, so that row is dropped from the figure (nothing in the text rests on it). #overview: all-piece medians are 0 (menus are not read in curses), figure uses the tty-only medians 0.116/0.056/0 (old 0.236/0.117/0). #name 0.287/0.121/0.046 -> 0.194/0.147/0.022. Fire 0.05/0/0 unchanged. rc files: 27/59/53 accounts, autopickup 44/47/42%, exceptions 26/34/4% (old 38% near came from a script that looked for Medusa in achieveX); no visible text uses them. Curses counts are upper bounds (message-window repaint); rates and ratios used.
 -->
 
 There are a couple of things about the game that you should know.
@@ -43,13 +44,13 @@ Pickup is automatic and strict. You take gold, scrolls, potions, rings, wands, a
 
 ### Travel: type `_`
 
-`_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it about four times as often as the rest.
+`_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it three to six times as often as the rest.
 
 In the prompt, `<` and `>` jump to a staircase, and `m`, `o`, `d`, `x` and `a` step through monsters, objects, doors, unexplored spots and anything notable. Pressing `m` before `_` lists the interesting places in view as a menu. If something interrupts a trip, the cursor starts on the old destination, so `_` then `.` finishes it. Travel never picks anything up, even where it ends: press `,` there.
 
 ### Look at things with `;`
 
-Press `;` and look at every object you cannot name before you walk over it, and every monster you do not recognize. It costs no time. Strong players farlook about three times as often as others, and floor objects most of all.
+Press `;` and look at every object you cannot name before you walk over it, and every monster you do not recognize. It costs no time. Strong players farlook two to three times as often as others, floor objects included.
 
 In the prompt, `o` jumps the cursor to the nearest object (`O` goes back), `m` to the next monster, `d` to doors, `x` to unexplored places and `a` to anything of interest; `.` reads what is there.
 

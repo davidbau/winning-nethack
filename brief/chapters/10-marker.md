@@ -15,17 +15,18 @@
 - polymorph keeps magic marker recharged=1 (zap.c poly_obj).
 Left out: price of markers at shops (not checked); wishing for a marker's starting ink.
 2026-12-26 rewritten for readers: cut from visible text: depth-matched ratio intervals and game counts, recording caveats, episode counts. Marker carried at end is 82% of 318 ascender dumplogs (data/rolegroups-summary.md; brief quotes about 83%), but writing seen in only 14 of 32 well-covered ascender games (44%); the two are not equated.. Heading ids unchanged.
+2026-12-26 v2 rerun (native-size, dd; tty-only control in brackets): first scroll written, games recorded from the start: ascender median 9,900 -> 12,233 (tty 9,654; IQR 6,117 to 18,729; n 15 -> 23; Dlvl 6 -> 5, XL 9), near 8,055 -> 7,138 (n 22); the figure row uses the dd value, visible prose 12,200. Well-covered games with a marker write 14 of 32 / 16 of 63 -> 18 of 20 / 16 of 45: the old visible sentence 'writing shows up in only about 44% of ascender games' is dropped (it no longer holds; carried at end 82% is dumplog and unchanged). Depth-matched write_prompt ratio 3.17 (1.64-6.18) -> 3.75 (2.33-6.74), games 102 / 61; marker_dry 3.79 -> 4.38 (2.71-8.55), games 37 / 12; blank-scroll runs 17/6, 3.74 -> 22/9, 3.22 (1.37-10.97); marker-writing runs 32/8 (7.15, 2.9-19.4) -> 42/9, 7.50 (3.99-15.95) of 231 / 323 games. Write types shares are unchanged (enchant armor 30%, charging 15%, genocide 9% of 1,363 ascender writes). The timeline chart row (data/kitmile) was left alone.
 -->
 
 {{figure:marker}}
 
-*Ascenders write about three times as much as near-ascenders at the same depth, and the first scroll comes near turn 10,000.*
+*Ascenders write about four times as much as near-ascenders at the same depth, and the first scroll comes near turn 12,000.*
 
-Most ascenders end the game carrying a magic marker (about 83%), but carrying is not writing. Where we could watch closely, writing shows up in only about 44% of ascender games. Treat the marker as a mid-game tool that the best players use heavily, not as something every winner leans on. At the same depth ascenders write about three times as often as near-ascenders. Wish for one as your second wish.
+Most ascenders end the game carrying a magic marker (about 83%), and most of the ascenders we could watch closely used it. Treat the marker as a mid-game tool that the best players use heavily. At the same depth ascenders write nearly four times as often as near-ascenders. Wish for one as your second wish.
 
 ### When it starts, and when it matters
 
-The first scroll comes around turn 9,900, at about Dlvl 6 and experience level 9. Near-ascenders start about as early. The difference is that ascenders keep writing: runs of four or more scrolls in a short stretch turn up several times as often in their games.
+The first scroll comes around turn 12,200, at about Dlvl 5 and experience level 9. Near-ascenders start no later. The difference is that ascenders keep writing: runs of four or more scrolls in a short stretch turn up several times as often in their games.
 
 So the marker is a mid-game habit that continues late. It is the commonest request for the second, third and fourth wish (17%, 26% and 30% of them), after dragon scale mail. Sixty-two percent of ascenders wished for one at least once. See [Wishes and genocide](#wishes-and-genocide).
 

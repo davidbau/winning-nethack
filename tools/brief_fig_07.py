@@ -1,6 +1,6 @@
 """Lead figure for the Mines and Minetown chapter.
 Data: data/events-progression.json (stages: Mines, Minetown, luckstone; matched.priest_protection.first_from_start)
-and data/gold-audit-protection-rows.json (every protection purchase: offer, XL, Dlvl).
+and data/v2/gold-audit-protection-rows.json (repeat rows removed); first protection from data/v2/group1/events-matched.json (every protection purchase: offer, XL, Dlvl).
 Panel A: median turn of milestones, ascenders with interquartile bar, others as a hollow dot.
 Panel B: what each purchase cost against experience level, with the 300 to 500 gold per level band (log scale)."""
 import os, sys, json, math
@@ -8,7 +8,16 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit_altars import *
 ROOT = os.path.dirname(HERE)
 ev = json.load(open(os.path.join(ROOT, 'data/events-progression.json')))
-rows = json.load(open(os.path.join(ROOT, 'data/gold-audit-protection-rows.json')))
+rows = json.load(open(os.path.join(ROOT, 'data/v2/gold-audit-protection-rows.json')))
+# curses pieces repeat a purchase when the message window repaints: drop a row that repeats game, offer, level and Dlvl within 300 turns
+for k in rows:
+    keep, last = [], {}
+    for r in sorted(rows[k], key=lambda r: (r['game'], r['t'])):
+        key = (r['game'], r['offer'], r['xl'], r['d'])
+        if key in last and r['t'] - last[key] < 300: continue
+        last[key] = r['t']; keep.append(r)
+    rows[k] = keep
+evm = json.load(open(os.path.join(ROOT, 'data/v2/group1/events-matched.json')))
 st = {s['key']: s for s in ev['stages']}
 W = 760
 b = title(W, 'The Mines and Minetown: when ascenders arrive, and what the priest costs',
@@ -26,7 +35,7 @@ for key, lab in (('mines', 'Enter the Mines'), ('minetown', 'Reach Minetown'), (
     b += dot(sx(s['others_turn_median']), y + 9, 'near', 5.4)
     b += text(W - 20, y + 13, f"n={s['others_n']:,}", 11.5, MUTED, 'end')
     y += 38
-pp = ev['matched']['priest_protection']['first_from_start']
+pp = evm['tricks']['priest_protection']['first_from_start']  # rerun on rawN; stage medians above are dumplog based
 b += text(x0 - 14, y + 4, 'First priest protection*', 13.5, INK, 'end')
 b += dot(sx(pp['ascended']['turn']), y - 9, 'asc', 5.4) + text(W - 20, y - 5, f"n={pp['ascended']['n']}", 11.5, MUTED, 'end')
 b += dot(sx(pp['near']['turn']), y + 9, 'near', 5.4) + text(W - 20, y + 13, f"n={pp['near']['n']}", 11.5, MUTED, 'end')
@@ -60,6 +69,6 @@ b += text(bx1 - 8, by1 - 90, f"Inside the band: ascenders {inb['ascended']} of {
 b += text(bx1 - 8, by1 - 72, 'Vertical axis is logarithmic.', 11, MUTED, 'end', style='font-style="italic"')
 H = 690
 b += text(24, 664, 'Shaded band: the price of one unit of protection, 300 to 500 gold per level reached. Level is the level at the purchase; the price follows the highest level ever reached.', 11, MUTED, style='font-style="italic"')
-b += text(24, 680, 'Purchases come from about 22 ascender and 31 other players.', 11, MUTED, style='font-style="italic"')
+b += text(24, 680, 'Purchases come from about 23 ascender and 37 other players.', 11, MUTED, style='font-style="italic"')
 open(os.path.join(ROOT, 'brief/figures/mines-minetown.svg'), 'w').write(svg(W, H, b, 'Median arrival turns in the Mines and Minetown, and protection purchases by experience level'))
 print('ok', clip, inb)

@@ -1,14 +1,14 @@
 """Lead figure for the shops chapter: buy, sell and pet-theft rates per 1,000 observed turns by Dlvl.
-Data: data/shopgold2-tables.json (loop windows removed)."""
+Data: data/v2/shopgold2-tables.json (loop windows removed)."""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit import heatstrip
 ROOT = os.path.dirname(HERE)
-d = json.load(open(os.path.join(ROOT, 'data/shopgold2-tables.json')))
+d = json.load(open(os.path.join(ROOT, 'data/v2/shopgold2-tables.json')))
 levels = list(range(2, 15)); panels = []; marks = set()
 for pi, (kind, name) in enumerate((('ascended', 'Ascenders'), ('near', 'Near-ascenders'))):
     dl = d['dlvl'][kind]; rows = []
-    for key, lab, vmax, fmt in (('buy_items_per1k', 'items bought', 2.1, '{:.1f}'), ('sell_items_per1k', 'items sold', 2.1, '{:.1f}'), ('pet_thefts', 'pet thefts (count)', 18, '{:.0f}')):
+    for key, lab, vmax, fmt in (('buy_items_per1k', 'items bought', 2.4, '{:.1f}'), ('sell_items_per1k', 'items sold', 2.4, '{:.1f}'), ('pet_thefts', 'pet thefts (count)', 22, '{:.0f}')):
         vals = []
         for L in levels:
             r = dl.get(str(L))

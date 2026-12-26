@@ -1,7 +1,7 @@
 """Lead figure for the holy water chapter.
-Data: data/firsts-summary.json (hw_made rows; first holy water made by an altar prayer or a dip into holy water,
+Data: data/v2/group1/firsts-summary.json (hw_made rows; first holy water made by an altar prayer or a dip into holy water,
 games recorded from the start only), data/events-progression.json (milestone medians),
-data/armor-summary.json (holy water dips by target, ascenders).
+data/v2/armor-summary.json (holy water dips by target, ascenders).
 Panel A: first holy water per game on the turn axis, with median and interquartile bar, milestone ticks above.
 Panel B: what ascenders dipped into holy water."""
 import os, sys, json, random, statistics
@@ -9,9 +9,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit_altars import *
 from svgkit import hbars
 ROOT = os.path.dirname(HERE)
-f = json.load(open(os.path.join(ROOT, 'data/firsts-summary.json')))
+f = json.load(open(os.path.join(ROOT, 'data/v2/group1/firsts-summary.json')))
 ev = json.load(open(os.path.join(ROOT, 'data/events-progression.json')))
-ar = json.load(open(os.path.join(ROOT, 'data/armor-summary.json')))['enchant']['asc']
+ar = json.load(open(os.path.join(ROOT, 'data/v2/armor-summary.json')))['enchant']['asc']
 st = {s['key']: s for s in ev['stages']}
 W = 760
 b = title(W, 'Holy water: when it first shows up, and what it is used on',
@@ -44,7 +44,7 @@ b += text(x1, 337, f"Off the right edge: {clip['ascended|hw_made']} ascender and
 b += panel_label(24, 372, f'B. What {ar["dip_bless_total"]:,} holy water dips were aimed at, ascenders ({ar["games_with_dip_bless"]} games)')
 names = {'potion': 'a potion', 'other scroll': 'another scroll', 'weapon/other': 'weapon or other', 'ring/amulet': 'ring or amulet', 'tool': 'a tool',
          'scroll of remove curse': 'scroll of remove curse', 'scroll of enchant armor': 'scroll of enchant armor',
-         'scroll of enchant weapon': 'scroll of enchant weapon', 'stone/gem': 'stone or gem', 'container': 'a container'}
+         'scroll of enchant weapon': 'scroll of enchant weapon', 'stone/gem': 'stone or gem', 'wand': 'a wand', 'container': 'a container'}
 tot = ar['dip_bless_total']; ys = 394; xl, xb, mxv = 200, 640, 40
 b += text(xl + 0, ys - 4, '', 1)
 for i, ((_, tgt), n) in enumerate(ar['dips'][:10]):

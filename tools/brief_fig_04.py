@@ -1,5 +1,5 @@
-"""Lead figure for the fountains chapter. Data: data/optional-summary.md (cell-use table, copied below with its
-90% intervals) and data/optional-fs-units.json (distinct dip prompts per fountain cell, classed by item)."""
+"""Lead figure for the fountains chapter. Data: data/v2/optional-summary.md (cell-use table, copied below with its
+90% intervals) and data/v2/optional-fs-units.json (distinct dip prompts per fountain cell, classed by item)."""
 import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit import dumbbell, stackbars, NEAR
@@ -17,7 +17,7 @@ def classify(p):
     if 'weapon in' in s or 'katana' in s or 'dagger' in s or 'sword' in s or 'axe' in s: return 'other weapon'
     return 'other'
 
-units = json.load(open(os.path.join(ROOT, 'data/optional-fs-units.json')))['units']
+units = json.load(open(os.path.join(ROOT, 'data/v2/optional-fs-units.json')))['units']
 counts = {'ascended': collections.Counter(), 'near': collections.Counter()}
 for u in units:
     if u['feat'] != 'fountain': continue
@@ -32,11 +32,11 @@ json.dump({k: dict(v) for k, v in counts.items()}, open(os.path.join(ROOT, 'brie
 
 # panel 1: share of fountain cells (90% intervals from optional-summary.md)
 rows = [
- ('cell walked onto', (33.5, 26, 39, 1524), (37.8, 33, 42, 2165)),
- ('cell used at all', (12.1, 7, 17, 1524), (12.3, 8, 16, 2165)),
- ('dipped into', (11.5, 6, 16, 1524), (10.1, 7, 14, 2165)),
- ('quaffed from', (0.6, 0, 1, 1524), (2.5, 1, 4, 2165)),
- ('sink cell used', (3.4, 1, 7, 233), (6.3, 3, 11, 302)),
+ ('cell walked onto', (39.1, 32, 45, 2022), (41.1, 37, 45, 2336)),
+ ('cell used at all', (14.2, 10, 19, 2022), (13.0, 9, 16, 2336)),
+ ('dipped into', (13.7, 9, 18, 2022), (10.4, 7, 14, 2336)),
+ ('quaffed from', (0.7, 0, 1, 2022), (2.4, 1, 4, 2336)),
+ ('sink cell used', (4.7, 2, 8, 295), (7.5, 4, 11, 293)),
 ]
 base = dumbbell(rows, 'Fountain and sink cells: how much gets used', 'Share of cells seen at least 8 turns; 90% intervals from resampling players. n = cells.', hi=45,
                 note='Fountains and sinks share one map symbol; colour tells them apart. Partial recordings: lower bounds.')

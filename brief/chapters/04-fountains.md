@@ -11,6 +11,7 @@
 2026-12-26 rechecked by the revision pass. Excalibur odds simulated from dipfountain and dryup: per dip, Lady with probability 1/6 (Knight) or 1/30; else water_damage on a plain long sword rusts it for the first three dips (a change, so half the time the dip ends before dryup), after that nothing changes and dryup runs every dip at 1/3; the Lady branch also removes the fountain for a non-lawful hero. 400,000 trials each: Knight 0.488, others 0.131, so about one in two and one in eight (a rustproof sword would give 0.376 and 0.093). The fountain also dries up in town only after a warning, and a successful Excalibur dip in town angers the watch (in_town test at the end of the Lady branch). dosinkring: 1/20 returns, of the rest 1/5 is buried (about 19% overall, diggable), the rest (about 76%) is used up. water_damage destroys potions of acid. Diluted share of potion prompts recomputed: 117 of 272 = 43%. Early-summary: ascenders dipped 14.6 times as often as ordinary games in turns 5,000 to 10,000 (interval 2.0 to 55.4, 12 ascender accounts against 145).
 Left out as unverified or not in the data: Excalibur by role (the recordings do not give the role of the seven who got it); water-moccasin and nymph rates among ascenders (counts of prompts only).
 2026-12-26 rewritten for readers: cut cell counts, step and use percentages with intervals, use-by-depth and XL splits, early-summary 15x claim, dip-prompt counts, the ascender and near-ascender Excalibur counts and median XL, sink-use percentages; heading id changed from fountains to fountains-and-sinks (08-holy-water links to it). Black pudding and amorous demon odds dropped from prose (kept above).
+2026-12-26 v2 refresh (data/v2/optional-summary.md Part B, optional-fs-units.json, shops-compare.md; rawN native-size tty plus curses, legacy 80x24 out, 277 ascender / 431 near games): ascender fountain cells 1,524 -> 2,022, walked onto 33.5% -> 39.1% (32 to 45), interacted 12.1% -> 14.2% (10 to 19; "one in eight" -> "one in seven"), dipped 11.5% -> 13.7%, quaffed 0.6% -> 0.7% (1 in 170 -> 1 in 140); near 12.3% -> 13.0% interacted, quaffed 2.5% -> 2.4%. Use by Dlvl (ascender) 1-4 24.3 -> 25.6%, 5-9 20.6 -> 23.7%, 10-14 15.6 -> 23.1%, 15-19 10.8 -> 10.6%, 20+ 10.9 -> 10.0%: "a tenth" now starts at Dlvl 15, sentence changed to Dlvl 1 to 14 / deeper. Dip prompts (ascender) 383 -> 597, potions 70.8% -> 74.5% ("seven in ten" -> "three in four"), scrolls 11.6% now ahead of long swords 6.2% (9.4% before), so "long swords and scrolls" -> "scrolls and long swords"; diluted share of potion prompts 43% -> 42% (unchanged in text, "over two in five"). Sink cells interacted: ascender 3.4% -> 4.7% (9 of 70 games), near 6.3% -> 7.5%: "almost never used" -> "rarely used". Excalibur counts (data note): ascender 12 of 277 games (was 10 of 334, 9 blessed, median XL 11), near 16 of 431 (was 15 of 460); not in visible text. Figure panels use these values; the dip-class panel is rebuilt from the v2 units file. Cell and prompt counts from curses pieces are upper bounds (message-window repaint); shares used.
 -->
 
 <!-- TODO-data: roles and XL of the seven ascender Excalibur games; dip-prompt counts by dip outcome (how many dips ended in blank scrolls vs water) -->
@@ -19,15 +20,15 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 
 *Fountains are walked past, dipped into sometimes and almost never drunk from.*
 
-Dip, do not quaff. Strong players use about one fountain in eight, nearly always by dipping something into it, and they drink from one about once in 170. If you are a Knight with a long sword and experience level 5 or more, a fountain gives you Excalibur about one time in two.
+Dip, do not quaff. Strong players use about one fountain in seven, nearly always by dipping something into it, and they drink from one about once in 140. If you are a Knight with a long sword and experience level 5 or more, a fountain gives you Excalibur about one time in two.
 
-Use drops with depth: levels on Dlvl 1 to 9 get used a fifth to a quarter of the time, deep ones about a tenth. The reasons to dip are to dilute potions, to blank scrolls and, if you are lawful with a long sword, to try for Excalibur. Sinks look the same and are almost never used.
+Use drops with depth: levels on Dlvl 1 to 14 get used a fifth to a quarter of the time, deeper ones about a tenth. The reasons to dip are to dilute potions, to blank scrolls and, if you are lawful with a long sword, to try for Excalibur. Sinks look the same and are rarely used.
 
 {{figure:fountains-dipped}}
 
-*Seven in ten dip prompts are potions.*
+*Three in four dip prompts are potions.*
 
-Most of what players dip is potions, then long swords and scrolls. Over two in five of the potion dips are potions already diluted: the players are making water.
+Most of what players dip is potions, then scrolls and long swords. Over two in five of the potion dips are potions already diluted: the players are making water.
 
 ### Dipping potions and scrolls
 

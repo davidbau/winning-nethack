@@ -1,4 +1,4 @@
-"""Lead figure for the altars chapter. Data: data/altar2-analysis.json (altars list, attempts, C_denominators).
+"""Lead figure for the altars chapter. Data: data/v2/group1/altar2-analysis.json (altars list, attempts, C_denominators).
 Panel A: one dot per altar with 4 or more offerings, by Dlvl; dot area grows with the number of offerings (labelled when 50 or more);
 Minetown temple altars in green, main-dungeon temples as diamonds, plain altars as dots.
 (Revised 2026-12-26: dot size by offerings, temples marked, expected try rate and 90% interval wording in the footnote.)
@@ -7,7 +7,7 @@ import os, sys, json, collections, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit_altars import *
 ROOT = os.path.dirname(HERE)
-d = json.load(open(os.path.join(ROOT, 'data/altar2-analysis.json')))
+d = json.load(open(os.path.join(ROOT, 'data/v2/group1/altar2-analysis.json')))
 W = 760; b = title(W, 'Altars: where the heavy offering happens, and who converts one',
                    'Ascenders filled, near-ascenders hollow. Recordings are partial: every count is a floor.')
 # ---- panel A

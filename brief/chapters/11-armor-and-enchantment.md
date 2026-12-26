@@ -12,6 +12,7 @@ data/armorbuy-summary.md: 53 bought pieces in 34 ascender games, 14 kept; median
 - dogmove.c: pets avoid a cursed object's square when another is open and print "steps reluctantly onto" when they take it anyway.
 Helm and shirt +5: the scroll rules do explain it (see the second-pass note), but whether that is why is a likely reason, not shown by the data.
 2026-12-26 rewritten for readers: cut from visible text: sample sizes, recording counts, strip-habit and read counts, slot-by-slot shares, buy/sell counts, put-on counts. Dropped the 43% at +7 weapon figure from visible text and the "likely reason" hedges.. Heading ids unchanged.
+2026-12-26 v2 rerun (native-size tty + curses; data/v2/armor-summary.md, armorbuy-summary.md; the end-of-game slot tables and the figure are dumplog based and unchanged): CAVEAT on reads: enchant armor reads seen, ascenders 116 in 31 games -> 721 in 78 games (261 games with snapshots, median 64 snapshots per game against 30), near 403 in 91; more than half of the ascender reads come from four accounts (Prowler 195, antsy 97) and curses pieces repeat message lines, so read counts are upper bounds and are no longer quoted or used for 'ascenders read more' beyond the direction (reads per game still higher). Confused (proofing) reads 54 in 22 games vs 11 in 9 -> 132 in 36 vs 73 in 17 (count gap 5x -> 1.8x): visible 'Ascenders do it more' dropped. Armor-purchase CAVEAT: bought pieces 53 in 34 games, 14 kept, 169 sold -> 183 in 51 games, 22 kept, 268 sold (near 426 / 61 / 551); the rise is bag buy-back loops and shop-trading accounts (Lemni, Katti, Prowler; three accounts hold a third), not typical play, so the visible text keeps no purchase counts and the 'cheap boots and cloaks on Dlvl 4' detail (median Dlvl 4, price 67 from the old run) is dropped. 'Steps reluctantly onto': 28 episodes with 0 worn afterward -> 70 dungeon episodes with 2 worn afterward: sentence 'none of those pieces was worn afterward' dropped. Cursed among worn pieces with a recorded pickup: untested 11/395 -> 11/506 (ascender), 12/382 -> 16/509 (near); altar-tested 1/117 -> 2/254 (asc), 3/174 -> 7/265 (near); 'about 3% against about 1%' -> 2% against 1% for ascenders and 3% against 3% for near, so the altar advantage is not visible among near-ascenders: the comparison is dropped. Matched-by-depth ench_armor_read ratio 1.34 (0.55-3.6) -> 1.59 (1.19-2.16). Mithril to silver dragon scale mail swaps 10 / 0 unchanged.
 -->
 
 {{figure:armor-ladder}}
@@ -30,7 +31,7 @@ One surprise: ascenders wear a shield in only a third of games. At the end 38% o
 
 ### Everyone strips; ascenders read more
 
-The habit is the same in both groups: take everything off but the piece you want, and read a blessed scroll. What separates them is how many scrolls they read, and [the marker](#the-marker) is one way to get that many.
+The habit is the same in both groups: take everything off but the piece you want, and read a blessed scroll. What separates them is how many scrolls they read: ascenders read more, though I cannot say how many more, since a few players supply much of what can be counted. [The marker](#the-marker) is one way to get that many.
 
 The game picks the piece for you. A scroll goes to your cloak. With no cloak, it goes to the suit, and without that the shirt. Then each of helm, gloves, boots and shield has a one in four chance of taking over. To enchant what you actually want, take off everything else.
 
@@ -46,13 +47,13 @@ Weapons are looser. A weapon is safe to read at +5 or lower, so it can reach +6;
 
 Dragon scales are worth a scroll: wear them, take off the cloak, read any non-cursed scroll, and they merge into mail (a blessed scroll adds a point).
 
-A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Ascenders do it more. Do it to the iron you will wear for the rest of the game, before you start enchanting.
+A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Do it to the iron you will wear for the rest of the game, before you start enchanting.
 
 ### Test cheap armor before you wear it
 
-About 3% of untested pieces found on the floor and worn turned out cursed, against about 1% of those tested on an altar. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". In the games where that message appeared, none of those pieces was worn afterward. The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
+About 2 to 3% of untested pieces found on the floor and worn turned out cursed. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
 
-Ascenders buy little armor, mostly cheap boots and cloaks on Dlvl 4, and keep few of them. They sell far more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
+Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 
 ### What to do
 

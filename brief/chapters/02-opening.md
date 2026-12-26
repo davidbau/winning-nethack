@@ -14,6 +14,7 @@
 - Early killers (xlogfile cohort, dead before turn 2,000, 5,416 games): giant bat 295, dwarf 291, gnome 214, gnome lord 204, small mimic 193, rothe 161, hobbit 135, giant ant 118, little dog 118, kitten 118. The 394 quits before turn 2,000 are in the denominator (games reaching turn 1,000) but not counted as deaths.
 - Two measures of Elbereth, both true: per engraving prompt, matched by depth, ratio 0.44 (0.2 to 1.2, events-progression.md); counted as clusters of three or more engravings on one square, ratio 0.5 (0.3 to 0.9, pipelines-summary.md; the camps chapter).
 - 2026-12-26 rewritten for readers: cut the sixteen-account caveat, temple/Sokoban/altar/fountain/shop rate ratios, pet-trip percentages (96/95/99), prayer-rate and Elbereth-rate ratios and intervals, sale/purchase turns, game counts in the table, early-killer counts, role ascension percentages and cohort definitions. Dropped as unverified in visible text: that Tourists ascend more than Valkyries/Wizards is kept only as a direction (3.7% vs 1.3%/1.1%); "Strong players eat before they are Weak" rests on the Weak-message ratio 0.1; "most have found a temple" is 68% by turn 5,000; "kick before they pick up" is from 18 kicks vs 83 pickups and is weak (dropped as a claim of habit).
+- 2026-12-26 v2 refresh (data/v2/analysis-compare.md, early-summary.md, group1-compare.md; rawN, legacy 80x24 out): pace table old -> new (ascender / ordinary): 2,000 5/45/2 / 4/32/6 -> 4/35/3 / 4/35/6 (n 113 / 467); 5,000 7/57.5/-0.5 / 7/50/2 -> 7/53.5/-1 / 7/53/2; 10,000 9/80.5/-3 / 9/62/-1 -> 9/75/-6 / 8.5/66.5/-0.5; 15,000 10/88/-4 / 9/61/1 -> 10/88.5/-6.5 / 9/66.5/0.5. The one-level and +13 HP lead at 2,000 is gone, only AC (three points) remains; sentence rewritten. Weak ratio 0.1 -> 0.43 (0.21 to 0.81), Faint 0.09; "almost never Weak" -> "less than half as often". First prayer median 2,300 -> 2,445 (1,484 to 5,404, 78 games; ordinary 2,248), visible "around 2,400". "Rarely an emergency" dropped: low-HP prayers 4% -> 16% of ascender prayers (ordinary 25%), Weak 14%, direction only. First Elbereth 1,200 -> 1,092 (events), 1,190 (elb2), visible "1,100 to 1,200"; ascender engravings 87% on Dlvl 1 to 10 (223 + 361 of 675), still "mostly". Temples by 5,000: 68% -> 61% of ascender games vs 33%: "most" holds. Elbereth/prayer depth-matched ratios 0.44/0.67 -> 0.62/(see group1) with intervals including 1, not in visible text. Pet-trip panel of the figure now from data/v2/group1/events-report.json (pet_trip_h): ascenders 96/95/94% -> 98/97/97% (Dlvl 1-4, 5-9, 10-14), near 99/95/90% -> 99/97/93%; trip counts inflated by curses re-emission, shares not. Mines entry 1,160, early-death panel (xlog) unchanged. Sixteen-account caveat now 67 accounts, flag off. Dropped nothing else; the fountain/altar/shop rate ratios (altar 3.0, fountain 1.8, purchases 1.8, last two include 1) were never in visible text.
 -->
 <!-- TODO-data: n and quartiles for the first purchase, sale and Elbereth turns (only the medians survive in events-story.md, from recordings that begin the game: 128 ascender and 201 near-ascender games). -->
 
@@ -25,22 +26,22 @@ Of the characters that reach turn 1,000, about three in ten are dead before turn
 
 ### How fast the character grows
 
-By turn 2,000 a strong player is about one experience level ahead of an ordinary one and almost never Weak from hunger. These are typical values to measure yourself against:
+By turn 2,000 a strong player has the same level and hit points as an ordinary one, but about three points better armor class, and is Weak from hunger less than half as often. The hit point lead opens after turn 5,000. These are typical values to measure yourself against:
 
 | Turn | | XL | Max HP | AC |
 |---|---|---|---|---|
-| 2,000 | ascenders | 5 | 45 | 2 |
-| | ordinary | 4 | 32 | 6 |
-| 5,000 | ascenders | 7 | 57.5 | -0.5 |
-| | ordinary | 7 | 50 | 2 |
-| 10,000 | ascenders | 9 | 80.5 | -3 |
-| | ordinary | 9 | 62 | -1 |
-| 15,000 | ascenders | 10 | 88 | -4 |
-| | ordinary | 9 | 61 | 1 |
+| 2,000 | ascenders | 4 | 35 | 3 |
+| | ordinary | 4 | 35 | 6 |
+| 5,000 | ascenders | 7 | 53.5 | -1 |
+| | ordinary | 7 | 53 | 2 |
+| 10,000 | ascenders | 9 | 75 | -6 |
+| | ordinary | 8.5 | 66.5 | -0.5 |
+| 15,000 | ascenders | 10 | 88.5 | -6.5 |
+| | ordinary | 9 | 66.5 | 0.5 |
 
 *Typical character at each turn. Ordinary players who last to 10,000 turns are a third of their group, so the later rows compare ascenders with the strongest of the rest.*
 
-Strong players eat before they are Weak, and by turn 5,000 most have found a temple. They do not rush the Mines: the typical entry is around turn 1,160, which is the same for players who die before reaching Minetown. The first prayer comes around turn 2,300, and it is rarely an emergency.
+Strong players eat before they are Weak, and by turn 5,000 most have found a temple. They do not rush the Mines: the typical entry is around turn 1,160, which is the same for players who die before reaching Minetown. The first prayer comes around turn 2,400.
 
 ### What kills early characters
 
@@ -62,7 +63,7 @@ Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 y
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
 
-Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
+Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,100 to 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
 
 ### A gray stone is a gamble
 

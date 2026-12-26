@@ -15,6 +15,7 @@ LEFT OUT as unverified: which quest monsters kill near-ascenders (kill tables co
 TODO-data: none needed for the text as written. Samurai nemesis question answered from data/nemesis-summary.md: too few fights on tape (6) for statistics, text says so.
 2026-12-26 nemesis created carrying the Bell, killed at median turn 34,400 (supplied by the editor; not found in data/*.md).
 2026-12-26 rewritten for readers: cut sample sizes, group ratios, recording caveats and death tables from the visible text; kept in the audit above.
+2026-12-26 v2 rerun (data/v2/group1/late1-summary.json, native-size dd; stage tables, timings and the top figure panel are dumplog based and unchanged): recorded arrival at Home 1, ascender n 22 -> 31, XL 15 -> 14, AC -21.5 -> -18, first-seen turn 35,500 -> 26,800 (tty n 17); near unchanged (XL 13, AC -10, n 51). Nemesis fights (data/v2/nemesis-summary.md): ascender arrival AC -21 -> -19, near -16 unchanged; fight turns 162 -> 131 and 146 -> 99; usable fights 11 / 14; visible 'near AC -20' -> -19. Quest-level hit points below a third (near, games below / games): level 5 10 of 31 -> 4 of 24, level 6 9 of 11 -> 6 of 9, level 3 5 of 25, ascenders 1 of 21 at level 5 and 0 elsewhere (tty 3 and 4 for near levels 5 and 6); the figure bottom panel is regenerated; visible 'the last two levels' -> 'the deepest levels' because level 5 is no longer high. No 10-of-31 or 9-of-11 appears in the visible text.
 -->
 
 {{figure:quest-progress}}
@@ -35,7 +36,7 @@ One thing is not forgiven. If your alignment has changed, the leader banishes yo
 
 The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep; carrying it back to the leader identifies it and ends the Quest.
 
-The nemesis is a hard fight, and the last two levels are where hit points collapse. Strong players arrive near AC -20 and stay near full hit points; weaker ones arrive around -16 and many die there. Go as strong as you can.
+The nemesis is a hard fight, and the deepest levels are where hit points collapse. Strong players arrive near AC -19 and stay near full hit points; weaker ones arrive around -16 and many die there. Go as strong as you can.
 
 The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if it lies on the floor and wields it, and teleports to the hero again and again. Each hit with the Tsurugi cuts a normal-size hero in half one time in twenty, whatever the armor, and an amulet of life saving is the only thing that stops it.
 

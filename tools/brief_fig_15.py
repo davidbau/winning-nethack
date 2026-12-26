@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from brief_svgkit_late import *
 from brief_late_data import *
 
-L = late1()
+L = j('v2/group1/late1-summary.json')  # native-size rerun (2026-12-26); dumplog sections are identical to data/late1-summary.json
 def w(k, n): p, lo, hi = wilson(k, n); return (p, lo, hi, n)
 nn = L['stages']['quest_enter']['near']['reached']['n']
 fun = []

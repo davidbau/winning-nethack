@@ -1,5 +1,5 @@
 """brief/figures/opening-lead.svg: (top) share of staircase trips taken with the pet beside the hero, Dlvl bands,
-ascenders against near-ascenders (data/events-progression.json, pet_trip_h); (bottom) games that reached turn 1,000
+ascenders against near-ascenders (data/v2/group1/events-report.json, pet_trip_h); (bottom) games that reached turn 1,000
 and were dead before turn 2,000, by role, with 95% Wilson intervals (data/xlogfile.nh500, the book's cohort)."""
 import os, sys, json, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..')
@@ -10,7 +10,7 @@ from cohort_util import load
 os.chdir(ROOT)
 
 W = 960; LW = 150
-ep = json.load(open('data/events-progression.json'))['report']['pet_trip_h']
+ep = json.load(open('data/v2/group1/events-report.json'))['pet_trip_h']
 C = load()
 NAMES = dict(Arc='Archeologist', Bar='Barbarian', Cav='Caveman', Hea='Healer', Kni='Knight', Mon='Monk', Pri='Priest',
              Rog='Rogue', Ran='Ranger', Sam='Samurai', Tou='Tourist', Val='Valkyrie', Wiz='Wizard')

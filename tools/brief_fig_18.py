@@ -3,7 +3,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from brief_svgkit_late import *
 from brief_late_data import *
-L = late1()
+L = j('v2/group1/late1-summary.json')  # native-size rerun (2026-12-26); dumplog sections are identical to data/late1-summary.json
 def w(k, n): p, lo, hi = wilson(k, n); return (p, lo, hi, n)
 ca, cn = L['castle_games']['ascended'], L['castle_games']['near']
 def row(lab, key): return (lab, w(ca[key]['k'], ca[key]['n']), w(cn[key]['k'], cn[key]['n']))
@@ -23,5 +23,5 @@ blocks = [legend(),
           bar_block(wide, 'Wider band: 155 deaths on Dungeon levels whose depth could not be resolved (top eight killers)', label_w=250, max_v=40)]
 open('brief/figures/castle-kit.svg', 'w').write(compose(blocks, 'The Castle',
     'ascenders (filled) against near-ascenders (ring); the two bottom panels count near-ascenders only',
-    note='Recordings of the Castle level are short (median 85 observed turns for ascenders, 126 for near-ascenders), so the middle panels give lower bounds.\nIncluding 9 deaths in the wide band, 12 near-ascenders were crushed by a collapsing drawbridge and 2 by an exploding one.\nThe wide band can include any Dungeon level from Dlvl 20 to the Castle, so it says what kills near-ascenders near the Castle, not at it.',
+    note='Recordings of the Castle level are short (median 76 observed turns for ascenders, 98 for near-ascenders), so the middle panels give lower bounds.\nIncluding 9 deaths in the wide band, 12 near-ascenders were crushed by a collapsing drawbridge and 2 by an exploding one.\nThe wide band can include any Dungeon level from Dlvl 20 to the Castle, so it says what kills near-ascenders near the Castle, not at it.',
     label='Castle events and what kills near-ascenders'))

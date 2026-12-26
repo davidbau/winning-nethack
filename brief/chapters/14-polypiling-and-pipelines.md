@@ -14,13 +14,14 @@ data/pipelines-summary.md (games of 1,000+ observed turns: 214 ascender, 308 nea
 Left out: wand of polymorph at the end; polymorph traps (they do not polymorph objects); pudding farming (1 ascender game); item yields per pile (not in the data).
 2026-12-26 polypile: data/polypile2-summary.md: the old 84% is the polyless conduct (upper bound); deliberate pile zaps about 50% of ascenders (range 35-70), first pile zap median 20,200, median 23 stacks, 3 zaps per game.
 2026-12-26 rewritten for readers: cut sample sizes, group ratios, recording caveats and death tables from the visible text; kept in the audit above.
+2026-12-26 v2 rerun (native-size, dd; games with 1,000+ observed turns 214 / 308 -> 231 / 323, counts of games with a run are upper bounds because curses pieces repeat lines; tty-only in brackets): first pile zap by hard evidence 22,400 (Dlvl 10, XL 12, 9 games) -> 20,228 (tty 17,316; Dlvl 5, XL 13, n 10; IQR 15,122 to 31,606), union 16,458; 12 of 32 / 7 of 63 -> 11 of 20 / 7 of 45 well-covered games. Near-ascender hard-evidence median 37,514 -> 18,355 and union 10,627 -> 4,730 (thin-recording artefact): any 'near-ascenders polypile later' claim is dropped (none was in the visible text); figure shows no near bar. Run counts (asc of 231 / near of 323): marker 32/8 -> 42/9 ratio 7.5 (3.99-15.95); blank 17/6 -> 22/9, 3.22; dilute 57/60 -> 77/73, 1.56 (0.98-2.57); holy water 15/11 -> 14/6, 3.45 (0.83-10.5; tty 5.16, 12 vs 5), interval includes 1 so holy water is dropped from the 'about as much' list (it is not claimed either way); altar 42/55 -> 47/49, 0.81; troll 14/11 -> 18/19, 1.06; wraith 13/8 -> 15/11, 0.96; protection 7/12 -> 16/22, 0.89; Elbereth clusters 32/62 -> 55/72, ratio 0.48 (0.3-0.9) -> 0.63 (0.35-1.14): includes 1, so the visible sentence 'they engrave Elbereth less often, partly because they are in less trouble' is deleted and nothing replaces it; figure note about the Elbereth gap removed. Marker first scroll 9,900 -> 12,233, holy water first made 6,800 -> 6,257 (n 45, tty 4,458); figure panel C updated. Nurse episodes 40 of 57 -> 40 of 66 (near increase is curses re-emission; tty 40 / 17); near unicorn-gift games 8 -> 26 and werebeast-summon games 12 -> 27 are probably re-emission (tty 19 and 13); pudding farm 1 -> 0. None of those counts is in the visible text. Pile size ('20 or more stacks') and repeat counts are from the polypile scan and were not rerun.
 -->
 
 {{figure:pipelines}}
 
 *About half of ascenders polymorph piles of items with a wand on purpose; the other pipelines are used about as often by strong players and weak ones, except the marker, which ascenders use more.*
 
-About half of ascenders deliberately polymorph piles of items with a wand, and they do it late: the first pile zap is at about turn 20,000, usually on Dlvl 10 or so at experience level 12. They do it big (a typical pile is 20 or more stacks) and they repeat it, about three pile zaps in a game that has any. Apply the same idea: collect the rings, amulets, wands and spellbooks you cannot use, pile them, and zap.
+About half of ascenders deliberately polymorph piles of items with a wand, and they do it late: the first pile zap is at about turn 20,000, at around experience level 13. They do it big (a typical pile is 20 or more stacks) and they repeat it, about three pile zaps in a game that has any. Apply the same idea: collect the rings, amulets, wands and spellbooks you cannot use, pile them, and zap.
 
 ### How a polypile works
 
@@ -41,9 +42,9 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 ### Marker, blank paper, Elbereth
 
-Ascenders write with the marker far more than others do, and they make more blank scrolls to write on. See [The marker](#the-marker). They engrave Elbereth less often, partly because they are in less trouble: see [Camps and long stays](#camps-and-long-stays).
+Ascenders write with the marker far more than others do, and they make more blank scrolls to write on. See [The marker](#the-marker).
 
-Diluting potions, holy-water batches, altar sacrifice, protection purchases, wraith corpses and troll revival are used about as much by both groups, so there is no sign that doing more of them helps.
+Diluting potions, altar sacrifice, protection purchases, wraith corpses, troll revival are used about as much by both groups, so there is no sign that doing more of them helps.
 
 ### Holy water, wraiths, trolls and nurses
 

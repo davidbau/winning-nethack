@@ -11,11 +11,12 @@
 - engrave.c: engraving with a wand uses a charge; a cursed wand explodes 1 time in 100; light, secret door detection, create monster, enlightenment, stasis and wishing are zapped as if read (zapnodir); slow monster and speed monster: "The bugs on the <floor> slow down / speed up"; sleep and death: bugs "stop moving"; striking: "wand unsuccessfully fights your attempt to write"; magic missile: "floor is riddled by bullet holes"; cold: "A few ice cubes drop from the wand"; digging, fire, lightning: engrave deeper and name themselves; cancellation, make invisible, teleportation: "The engraving on the floor vanishes" and polymorph rewrites it, but only if an engraving is already there; opening, locking, probing, undead turning, nothing: no message.
 Not verified, left out: gem identification by unicorn or touchstone; how many price quotes players actually read (the text scan cannot tell reading from looking).
 2026-12-26 rewritten for readers: cut from visible text: account/accounts shares, per-1,000-turn rates, pickup/kick counts, hedging. Link #sinks changed to #fountains-and-sinks.. Heading ids unchanged.
+2026-12-26 v2 rerun (native-size tty + curses, per-account medians per 1,000 turns, 72 / 106 / 169 accounts; data/v2/cmds-summary.md): #name/#call 0.29 / 0.12 / 0.05 -> 0.19 / 0.15 / 0.02, share of accounts 88 / 56 / 54% -> 72 / 56 / 52%; farlook at a floor object 2.4 / 0.75 / 0.34 -> 1.48 / 0.72 / 0.47; any farlook 4.3 / 1.4 / 0.8 -> 2.2 / 1.2 / 0.6; travel 13.3 / 3.0 / 1.7 -> 9.4 / 3.2 / 1.5 (tty only 4.9 / 0.27 / 0.30; the ascender excess holds in every variant, its size does not). The near-ascender naming gap closes (0.19 against 0.15): 'far more than other players' now holds against ordinary players only; the visible sentence says 'more'. 'Three times as often' at floor objects now holds against ordinary players only (two times near). Gray stones (events-matched, dd): kicks 18 / 31 -> 28 / 40, pickups 83 / 120 -> 200 / 185, so kicked-first share 18% / 21% -> 12% / 18% (shares overlap; counts are upper bounds because curses repeats lines); kick ratio asc/near 0.71 (0.47-1.04). loadstone_stuck 4 events in 2 ascender games vs 2 in 2 near games (old 4 / 2 and 2 / 2, unchanged): the visible claim 'two near-ascenders got stuck, no ascender' is dropped because the event table shows ascender games too. Price/engrave/ring sections unchanged (source rules). Matched cure_stun 1.67 -> 1.69, cure_confusion 1.55 -> 1.65 unchanged in meaning.
 -->
 
 ### Gray stones: kick first, and not at a wall
 
-Most players pick up a gray stone without testing it, ascenders included. Two near-ascenders ended with a cursed loadstone, no ascender did. Kick first.
+Most players pick up a gray stone without testing it, ascenders included. Kick first.
 
 A loadstone is always created cursed, and a cursed loadstone cannot be dropped. It weighs 500, so for almost everyone a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a luckstone kicked at a wall or a closed door also says "Thump!". A martial artist with very high Strength can shift a loadstone, so for them "it moved" is not proof. A pet is a second test: it walks over an uncursed stone and avoids a cursed one, and every loadstone is cursed.
 
@@ -55,7 +56,7 @@ A ring dropped down a sink names many ring types by what the sink does, and cost
 
 *Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
 
-Ascenders use the call and name command far more than other players and farlook at floor objects about three times as often. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
+Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
 ### What to do
 

@@ -12,6 +12,7 @@
 2026-12-26 rechecked by the revision pass: sellobj (shkmoney == 0 offers credit at offer*9/10; offer > shkmoney pays only what he has, "offers only"); set_cost (unidentified gems (otyp - first gem) % (6 - m_id % 3) + 3 zm each; other unidentified goods 3/4 of the offer when m_id % 4 == 0; Tourist threshold XL 15); costly_gold (credit smaller than the gold in a bag picked up in the shop becomes debit and loan, "You owe"); dog_move (cursed square avoided unless rn2(13 x uncursed squares) is 0; message names the top item of the pile; cursed food is not "reluctant"). Rate per Dlvl 2 to 9 recomputed from the per-Dlvl table: 547 bought and 670 sold in 798,636 turns = 0.68 and 0.84 per 1,000. Armor sold: 28/26/19 are the loop-free counts (armorbuy-summary has 47/28/24 with loops). Credit games: 5 clear cases and 6 candidates (credclone table). Early-summary: bought 5.1x ordinary in turns 5,000 to 10,000 (12 ascender accounts, 145 ordinary).
 Left out as unverified: that a shopkeeper charges nothing for goods a pet carries (the recordings show items outside with no unpaid tag; I did not trace the code path); protection prices (not this chapter).
 2026-12-26 rewritten for readers: cut from the visible text the cohort sizes, per-1,000-turn rates, intervals, per-depth and per-category counts, the 10-game early sample, credit-loop case counts and shares, the no-pet credit loop, armor-pieces-sold counts, reluctant-step episode counts and the altar-test count; dropped the early-summary 5.1x claim and the 90%-share-of-gold statements that rest on few games.
+2026-12-26 v2 refresh (data/v2/shopgold2-summary.md, shopgold2-detail.md, shops-compare.md, armorbuy-summary.md; rawN, legacy 80x24 out, cohort 277 ascender / 431 near games, was 334 / 460): median sale 23 -> 25 (purchase 67 unchanged, near 60 -> 50). Ascender purchase shares potion 21%, tool 18%, scroll 18%, armor 15% (was 9%), food 11% (13%): order "armor and food" swapped. Gems 11% -> 12% of sales and 61% -> 66% of sale gold ("a tenth" -> "an eighth", "well over half" -> "two thirds"). Sales as share of new gold 3.3% -> 4.9% (90% 2.2 to 8.7), of protection money 4.2% -> 6.4%: "3% / 4%" -> "5% / 6%". Armor worn at the end (dumplog, 2,301 pieces unchanged): bought 8 -> 23, pet-stolen 2 -> 3, wished 185. Armor bought 53 in 34 games -> 183 in 51 games, kept 14 -> 22; most of the rise is bag buy-back and shop-trading accounts (Lemni, Katti, Prowler hold a third), so the visible text says "a couple of hundred, a third from three players" and drops median Dlvl 4 / price 67 (not recomputed). Pet theft: ascender games with pet in shop 95, thefts in 27 (28%, unchanged "one in four"; near 36%); theft items now scroll 14, armor 13, food 7, potion 6, spellbook 3, ring 2 of 54 (wand, gem, amulet dropped from the sentence); median XL 2.5; max thefts in one game nine -> ten (LJY0408). Per visit with pet inside, ascenders 7.6/4.5% -> 6.6/2.4% on Dlvl 1-4 / 5-9: "4 to 8%" -> "2 to 7%". Credit loops: strong games (8+ rounds) 5 games/3 accounts -> 10/6, rounds 5-13 -> 8-25, credit 17,000-50,000 -> 6,000-77,000; strict clone games 11 -> 27 (ascender 3 -> 7), still rare. Rates: ascender buys per 1,000 turns Dlvl 1-4 0.56 -> 0.83, sells 0.65 -> 0.62 (buys now exceed sells: sign flip, not in visible text); the buy rise is curses games (1.98 per 1,000 observed turns against 0.64 tty-only), so the rates are curses-weighted. Figure: tables from data/v2/shopgold2-tables.json, scale maxima raised to 2.4 (rates) and 22 (thefts) so that Dlvl 2 cells do not clip; theft counts are upper bounds (curses repaint).
 -->
 
 {{figure:shops-by-dlvl}}
@@ -24,37 +25,37 @@ Shops matter in the first third of the game and hardly at all after it. Strong p
 
 ### Buying and selling
 
-A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 23. General stores are the most common place to buy.
+A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
 
-Potions, tools and scrolls are each about a fifth of what players buy, then food and armor. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
+Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
 
-What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in gems, which are a tenth of the sales and well over half of the sale gold, mostly rubies and diamonds.
+What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
 
 A shopkeeper pays half the base price for something you have identified. For a gem you have not identified he pays 3 to 8 zorkmids whatever it is, so identify first, or keep it. Other unidentified goods fetch three quarters of the usual offer from one shopkeeper in four, so a low first offer may be the shopkeeper, not the item. He also pays only what he has: a shopkeeper short of cash offers what is left, and one with none offers credit at nine tenths of the price. Sell big items to a rich shop, or take the credit and spend it there.
 
 ### Shops are not where the money comes from
 
-Honest sales are about 3% of the new gold a strong player picks up, and 4% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 8 were bought and 2 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
+Honest sales are about 5% of the new gold a strong player picks up, and 6% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 23 were bought and 3 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
 
 ### The pet walks out with it
 
-About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls, then armor and spellbooks, occasionally a wand, gem or amulet. One player pulled it off nine times in one game.
+About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls and armor, then food, potions and spellbooks. One player pulled it off ten times in one game.
 
 Almost none of it is staged. In most thefts the hero was standing at the door or outside when the pet picked the item up. That fits how a pet decides: it picks things up more readily when you are far away and drops them more readily when you are close. A pet in the shop with you adjacent mostly leaves things alone. A pet left inside while you wait just outside carries items to you.
 
-Any one visit pays off only 4 to 8% of the time, so treat it as a bonus. I could not confirm how a shopkeeper treats goods a pet carries out, so do not count on them being free.
+Any one visit pays off only 2 to 7% of the time, so treat it as a bonus. I could not confirm how a shopkeeper treats goods a pet carries out, so do not count on them being free.
 
 ### The credit trick
 
 A few players use something stronger. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 
-The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 5 to 13 rounds early in the game, around Dlvl 2 to 7, and mint 17,000 to 50,000 credit.
+The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 8 to 25 rounds early in the game, around Dlvl 2 to 7, and mint 6,000 to 77,000 credit.
 
 It is rare among winners, and it takes dozens of turns of the same keystrokes. Do not plan an early game around it.
 
 ### Armor, and the pet as a curse detector
 
-Strong players bought about fifty armor pieces in all, at median Dlvl 4 and a median price of 67. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
+Strong players bought a couple of hundred armor pieces in all, a third of them from three players who trade in bulk. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
 
 The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and steps onto one anyway only about once in 13 times the number of uncursed squares around it. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
 

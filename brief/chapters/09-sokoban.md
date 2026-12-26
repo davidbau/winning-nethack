@@ -16,6 +16,7 @@
 - Companion/ch05 error found: the "bag three times in four" claim is only half right (see above).
 Left out as unverified: where the two mimics stand; how much the zoo's monsters differ by entry depth.
 2026-12-26 rewritten for readers: cut from visible text: sample sizes, intervals, killer counts, dumplog shares, camp counts, pet remark. Heading ids unchanged.
+2026-12-26 v2 rerun (native-size tty + curses, dd): camps ascender 62 -> 81, Sokoban puzzle work 21 of 62 (34%) -> 40 of 81 (49%), Sokoban branch 39 of 81; visible 'a third of the long stays' -> 'about half'. Prowler supplies 15 of the 41 Sokoban camps (26 of 52 without: 50%). Figure and all Sokoban shares are dumplog/xlog based: unchanged. scroll_earth depth-matched ratio 0.62 -> 0.91 (0.38-1.69), not quoted in the text.
 -->
 
 {{figure:sokoban}}
@@ -32,7 +33,7 @@ A third of the games that enter Sokoban end inside it, at a median of turn 6,961
 
 Seven in ten ascenders who entered never broke a Sokoban rule. A break costs one point of Luck, which matters only if you need Luck soon. Rule breakers also ascend, so this is a cheap habit, not a requirement.
 
-Sokoban is also where players park: a third of the long stays by ascenders were puzzle work in the branch. See [Camps and long stays](#camps-and-long-stays).
+Sokoban is also where players park: about half of the long stays by ascenders were puzzle work in the branch. See [Camps and long stays](#camps-and-long-stays).
 
 ### What breaks the rules, and what it costs
 

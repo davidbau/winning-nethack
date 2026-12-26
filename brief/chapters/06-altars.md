@@ -12,6 +12,7 @@
 - pray.c water_prayer and can_pray: see the holy water chapter.
 2026-12-26 (second pass) rechecked after review: pray.c offer_different_alignment_altar read again. A NEGATIVE alignment record (ugod_is_angry) takes the other branch: the first time (alignment base unchanged) it converts the HERO (Luck -3, prayer timeout +300); if the hero has already converted once, or the altar is Moloch's in Gehennom, it rejects (anger +3, alignment -5, Wis -2, Luck -5, angrygods). A non-negative record gets the altar-conversion rite. quest.c is_pure: a changed alignment base gives purity -1, so the Quest leader refuses for good (ch15). Minion: rnl(XL) > 6 needs XL 8 or more; also record above 3/4 (success) or 7/8 (failure) of ALIGNLIM (10 + turn/200). pray.c sacrifice_your_race, offer_corpse (pet: alignment -3, permanent aggravate), eval_offering (unicorn of the altar's alignment: Wis -1, god upset) read for the offering warnings. do.c drop and D read for the BUC test. Numbers rechecked against data/altar2-analysis.json: 60 and 101 heavy altars, 35 of 93 and 11 of 71 (ascenders), 25 of 67 and 18 of 108 (near-ascenders) camping at main-dungeon and Mines altars, max offerings 70 (placed), 240 (unplaced), 283 (near-ascender plain altar), conversions 18 games, 30 tries, 10 games succeeded, 15 of 28 clear tries, median turn 8,009, XL 8; 0 hero conversions found; 0 priest attacks after 5 ascender and 4 near-ascender temple tries. The strip in ch00 uses events-progression (17 games, turn 5,960, 22 of 50 tries): a different detector; the chapter keeps the altar2 counts and says so. Gift counts: altar2/altar-summary 277 of 312 (89%), first at turn 12,815; ch00 uses the dumplog stage 13,100 (92%, 383 games). early-summary.md: holy-altar use in turns 5,000 to 10,000 is 24 times as frequent for ascenders (interval 2.2 to 132, account-resampled) but rests on 156 against 47 events; not used in the text beyond the first-offering line.
 LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded temple conversions: the detector found no priest attack, but I cannot tell if it could (TODO-data below); (2) any reading of "kill within 5 turns" as "killed at the altar": the data only say a kill preceded the offering by 5 turns or less, and the summary does not say whether the share is per streak or per offering (I wrote per streak); (3) heavy-altar rates by role.
+2026-12-26 v2 refresh (data/v2/group1/altar2-analysis.json, altar-summary.json, group1-compare.md ch06; rawN, legacy 80x24 out, 277 ascender / 431 near games; dd variant): games with an offering 103 of 334 -> 117 of 277, near 153 -> 154 of 431; first offering KM median 7,243 -> 5,980 (Dlvl 4, XL 5 -> 6, 73 observed; tty 4,270), near 6,045 -> 5,870: visible "around turn 7,000 ... XL 5" -> "around turn 6,000 ... XL 6". Streaks 464 -> 527; len median 2, share of 4+ 25% -> 23%, 10+ 7.8% -> 7.4%, kill within 5 turns 50% -> 52% (visible "a quarter", "half" hold). Games with one altar of 4+ offerings 49 -> 63 of 117 (54%), 10+ 31 -> 37 (32%): "half" and "a third" hold. Heavy altars 60 -> 76 (near 101 -> 112): Main altar 40 -> 50, Minetown 11 -> 16, Main temple 4 -> 5. Class detail: Main altar median 11 offerings, start turn 22,224, XL 10.5 (was about 12, 22,300); Minetown temple median 9.5 offerings, start 4,615, XL 7, span 4,433 turns (was about 12, 6,000, 3,800). Camped at a main-dungeon altar 35 of 93 -> 46 of 115 (40%), at a Mines altar 11 of 71 -> 16 of 93 (17%). Gifts: share 88.8% -> 88.0%, 2.2 per game, first gift median 12,815 -> 13,118. Conversion (figure panel B, not in visible text): tries 30 -> 91 in 49 games, 53 of 91 tries worked (obs 0.582 vs expected 0.58; near 0.663 vs 0.593), share of games with a cross-aligned altar that tried 11% -> 25% (near 20% -> 33%), converted 6% -> 20% (near 15% -> 28%); tty 26%/20% and 37%/32%. The ascender attempt share more than doubles, so any "ascenders try conversion half as often as near-ascenders" line would no longer hold (none in visible text). Figure regenerated from the v2 file; altar classes still come from dumplog overviews as before. Offering counts from curses pieces are upper bounds.
 -->
 <!-- 2026-12-26 rewritten for readers: cut placement caveats, sample counts, per-near-ascender figures, heavy-altar table (now bullets), streak statistics; kept all mechanics and the C-source audit. -->
 
@@ -19,25 +20,25 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 *Ascenders camp at one altar for a dozen offerings, usually a plain altar they return to late, sometimes Minetown's early.*
 
-Nine in ten ascenders who sacrificed were given at least one artifact, the first around turn 12,800. Offer fresh kills at a co-aligned altar, and offer them once your prayer timeout has run down.
+Nine in ten ascenders who sacrificed were given at least one artifact, the first around turn 13,100. Offer fresh kills at a co-aligned altar, and offer them once your prayer timeout has run down.
 
 ### Who offers, and when
 
-Ascenders start offering early, around turn 7,000 on Dlvl 4 at XL 5. A visit is short: two offerings is typical, and a quarter of visits reach four. Half the time a kill came within 5 turns of the offering, so they kill next to the altar or carry the corpse in.
+Ascenders start offering early, around turn 6,000 on Dlvl 4 at XL 6. A visit is short: two offerings is typical, and a quarter of visits reach four. Half the time a kill came within 5 turns of the offering, so they kill next to the altar or carry the corpse in.
 
 ### Camps
 
 Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The longest runs are 70 offerings at one placed altar and a few hundred at unplaced ones. Typical heavy camps:
 
-- A plain altar in the main dungeon: most of them, about 12 offerings, begun late (turn 22,300, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
-- The Minetown temple: about 12 offerings, begun early (turn 6,000, XL 7) and finished in about 3,800 turns.
+- A plain altar in the main dungeon: most of them, about 11 offerings, begun late (turn 22,200, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
+- The Minetown temple: about 10 offerings, begun early (turn 4,600, XL 7) and finished in about 4,400 turns.
 - A temple on Dlvl 15 to 21: a few, begun very late.
 
-Most heavy camps are not in Minetown. About 38% of ascenders who saw a main-dungeon altar camped at one, against 15% of those who saw a Mines altar. I cannot show that either place pays better.
+Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar. I cannot show that either place pays better.
 
 ### What it pays
 
-Gifts. Of ascender games with recorded offerings, 89% were given an artifact by sacrifice, 2.2 on average, the first at median turn 12,800.
+Gifts. Of ascender games with recorded offerings, 89% were given an artifact by sacrifice, 2.2 on average, the first at median turn 13,100.
 
 ### Sacrificing well
 
