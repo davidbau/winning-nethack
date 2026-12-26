@@ -1,0 +1,11 @@
+{
+ "accounts": {"beginnerplayer": "ascender, two games (starts 1786740578 and 1787381954)", "bobapplepie": "near-ascender, start 1786281139"},
+ "mechanism": "bag holding gold dropped in shop -> gold counted as credit (sellobj/donate_gold); large cat carries bag out of shop, hero picks it up outside, credit stays (costly_gold never runs); hero re-enters and drops the bag again -> credit minted again. Each round: sell bag contents for cash (1/4 of buy-back price), pick bag up (credit for gold removed), buy contents back with credit. Cash +101..113, credit -411..458 per round, 3 game turns. Stops when the shopkeeper offers almost nothing; hero banks cash in the bag and goes to the next shop.",
+ "bp2_game_1787381954": {"rounds_observed": 140, "bursts": 21, "sales_gold": 15599, "sales_gold_before_protection": 12763, "protection_donations": [8241, 2091, 2181], "turn_of_donations": 4871, "gold_on_hand_before_donations": 14423},
+ "bp1_game_1786740578": {"rounds_observed": 58, "bursts": 18, "sales_gold": 12222, "protection_donation": 5113, "turn_of_donation": 7031, "gold_on_hand_before_donation": 9893},
+ "bob": {"rounds_observed": 37, "sales_gold": 13814, "note": "sack of gems at Akureyri's general store, Minetown"},
+ "pet_bag_events": {"bp2": 25, "bp1": 24, "bob": 35},
+ "timing_seconds_per_round": {"bp2_quartiles_10_50_90": [2.3, 2.96, 5.55], "bp1": [4.66, 6.21, 6.96]},
+ "teleport_hypotheses": "no teleport of bag, hero or shopkeeper found; hero stays on the same square during rounds; no trap door, no cancel/poly, no bag of tricks, no ice box involvement",
+ "caveats": "credit-add messages parsed in 52 of 140 bp2 drops; sales totals include non-loop sales; coverage partial"
+}

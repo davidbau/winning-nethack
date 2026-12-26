@@ -1,0 +1,1191 @@
+{
+ "ascended": {
+  "purchases": 562,
+  "games_with_purchase": 85,
+  "accounts": 40,
+  "median_price": 67.0,
+  "by_band": {
+   "1-4": 228,
+   "5-9": 301,
+   "10-14": 18,
+   "15+": 15
+  },
+  "class_count": {
+   "tool": {
+    "n": 120,
+    "share": 0.21352313167259787,
+    "ci": [
+     0.18613861386138614,
+     0.25183374083129584
+    ]
+   },
+   "potion": {
+    "n": 117,
+    "share": 0.20818505338078291,
+    "ci": [
+     0.1574074074074074,
+     0.24619640387275243
+    ]
+   },
+   "scroll": {
+    "n": 107,
+    "share": 0.1903914590747331,
+    "ci": [
+     0.14603960396039603,
+     0.22523584905660377
+    ]
+   },
+   "food": {
+    "n": 83,
+    "share": 0.14768683274021352,
+    "ci": [
+     0.10554803788903924,
+     0.20165745856353592
+    ]
+   },
+   "armor": {
+    "n": 45,
+    "share": 0.0800711743772242,
+    "ci": [
+     0.05569620253164557,
+     0.11888111888111888
+    ]
+   },
+   "spellbook": {
+    "n": 25,
+    "share": 0.04448398576512456,
+    "ci": [
+     0.022099447513812154,
+     0.06294964028776978
+    ]
+   },
+   "wand": {
+    "n": 22,
+    "share": 0.03914590747330961,
+    "ci": [
+     0.02608695652173913,
+     0.054441260744985676
+    ]
+   },
+   "ring": {
+    "n": 13,
+    "share": 0.023131672597864767,
+    "ci": [
+     0.012048192771084338,
+     0.036020583190394515
+    ]
+   },
+   "amulet": {
+    "n": 6,
+    "share": 0.010676156583629894,
+    "ci": [
+     0.002105263157894737,
+     0.02111324376199616
+    ]
+   },
+   "weapon": {
+    "n": 11,
+    "share": 0.019572953736654804,
+    "ci": [
+     0.008174386920980926,
+     0.034013605442176874
+    ]
+   },
+   "gem": {
+    "n": 4,
+    "share": 0.0071174377224199285,
+    "ci": [
+     0.001564945226917058,
+     0.015151515151515152
+    ]
+   },
+   "other": {
+    "n": 9,
+    "share": 0.01601423487544484,
+    "ci": [
+     0.0078125,
+     0.02476780185758514
+    ]
+   }
+  },
+  "class_gold": {
+   "tool": {
+    "gold": 5579,
+    "share": 0.09753496503496503,
+    "ci": [
+     0.07327009485771344,
+     0.13834094237229735
+    ]
+   },
+   "potion": {
+    "gold": 15682,
+    "share": 0.27416083916083916,
+    "ci": [
+     0.19404703576678098,
+     0.3327934598179855
+    ]
+   },
+   "scroll": {
+    "gold": 11317,
+    "share": 0.19784965034965035,
+    "ci": [
+     0.14118654095492253,
+     0.2423371343264619
+    ]
+   },
+   "food": {
+    "gold": 3576,
+    "share": 0.06251748251748251,
+    "ci": [
+     0.04135226905249542,
+     0.09388209976174007
+    ]
+   },
+   "armor": {
+    "gold": 2887,
+    "share": 0.050472027972027975,
+    "ci": [
+     0.025875245651066307,
+     0.09645583284073093
+    ]
+   },
+   "spellbook": {
+    "gold": 7004,
+    "share": 0.12244755244755244,
+    "ci": [
+     0.06513526578697652,
+     0.16828168004820612
+    ]
+   },
+   "wand": {
+    "gold": 3941,
+    "share": 0.06889860139860139,
+    "ci": [
+     0.04405322656617994,
+     0.11022808186140524
+    ]
+   },
+   "ring": {
+    "gold": 2923,
+    "share": 0.051101398601398604,
+    "ci": [
+     0.024070520736364155,
+     0.08516868906502069
+    ]
+   },
+   "amulet": {
+    "gold": 1034,
+    "share": 0.018076923076923077,
+    "ci": [
+     0.004984216647283602,
+     0.032582289334540084
+    ]
+   },
+   "weapon": {
+    "gold": 532,
+    "share": 0.009300699300699301,
+    "ci": [
+     0.0023571611580835254,
+     0.018999494694290044
+    ]
+   },
+   "gem": {
+    "gold": 2113,
+    "share": 0.03694055944055944,
+    "ci": [
+     0.000658598830987075,
+     0.10020928027206435
+    ]
+   },
+   "other": {
+    "gold": 612,
+    "share": 0.010699300699300699,
+    "ci": [
+     0.004516050286830221,
+     0.02039078393338695
+    ]
+   }
+  },
+  "class_by_band": {
+   "1-4": {
+    "wand": 9,
+    "food": 25,
+    "tool": 33,
+    "potion": 54,
+    "scroll": 55,
+    "armor": 25,
+    "weapon": 3,
+    "ring": 6,
+    "other": 5,
+    "spellbook": 10,
+    "amulet": 1,
+    "gem": 2
+   },
+   "5-9": {
+    "food": 56,
+    "tool": 86,
+    "armor": 16,
+    "ring": 5,
+    "scroll": 46,
+    "potion": 57,
+    "amulet": 2,
+    "weapon": 8,
+    "spellbook": 8,
+    "wand": 12,
+    "other": 3,
+    "gem": 2
+   },
+   "10-14": {
+    "amulet": 2,
+    "ring": 1,
+    "tool": 1,
+    "spellbook": 7,
+    "scroll": 5,
+    "potion": 2
+   },
+   "15+": {
+    "armor": 4,
+    "wand": 1,
+    "amulet": 1,
+    "potion": 4,
+    "ring": 1,
+    "scroll": 1,
+    "food": 2,
+    "other": 1
+   }
+  },
+  "bag_types": {
+   "A buy-back of own container after selling it": 131,
+   "D contents unknown": 1,
+   "B2 basket partly identified": 3
+  },
+  "bag_by_account": {
+   "beginnerplayer": 133,
+   "efot": 2
+  },
+  "bag_total": 135,
+  "top_bag_account": [
+   "beginnerplayer",
+   133
+  ],
+  "shops": {
+   "general store": 256,
+   "hardware store": 66,
+   "unknown": 48,
+   "second-hand bookstore": 43,
+   "lighting store": 36,
+   "delicatessen": 35,
+   "liquor emporium": 34,
+   "used armor dealership": 18,
+   "rare books": 16,
+   "jewelers": 4
+  },
+  "izchak_lighting": 36,
+  "dlvl5_8": 290,
+  "visits": 314,
+  "median_items_per_visit": 1.0,
+  "median_spend_per_visit": 89.0
+ },
+ "near": {
+  "purchases": 1023,
+  "games_with_purchase": 145,
+  "accounts": 76,
+  "median_price": 54,
+  "by_band": {
+   "1-4": 296,
+   "5-9": 630,
+   "10-14": 58,
+   "15+": 39
+  },
+  "class_count": {
+   "tool": {
+    "n": 309,
+    "share": 0.3020527859237537,
+    "ci": [
+     0.22246941045606228,
+     0.3837579617834395
+    ]
+   },
+   "potion": {
+    "n": 139,
+    "share": 0.13587487781036167,
+    "ci": [
+     0.09632446134347275,
+     0.17792068595927116
+    ]
+   },
+   "scroll": {
+    "n": 158,
+    "share": 0.1544477028347996,
+    "ci": [
+     0.11401425178147269,
+     0.19840364880273662
+    ]
+   },
+   "food": {
+    "n": 176,
+    "share": 0.17204301075268819,
+    "ci": [
+     0.14302325581395348,
+     0.2032520325203252
+    ]
+   },
+   "armor": {
+    "n": 109,
+    "share": 0.10654936461388075,
+    "ci": [
+     0.08304195804195805,
+     0.13215400624349635
+    ]
+   },
+   "spellbook": {
+    "n": 35,
+    "share": 0.03421309872922776,
+    "ci": [
+     0.02251552795031056,
+     0.04803921568627451
+    ]
+   },
+   "wand": {
+    "n": 26,
+    "share": 0.02541544477028348,
+    "ci": [
+     0.014231499051233396,
+     0.036345776031434185
+    ]
+   },
+   "ring": {
+    "n": 12,
+    "share": 0.011730205278592375,
+    "ci": [
+     0.0048375950241879755,
+     0.019837691614066726
+    ]
+   },
+   "amulet": {
+    "n": 10,
+    "share": 0.009775171065493646,
+    "ci": [
+     0.005044136191677175,
+     0.014976958525345621
+    ]
+   },
+   "weapon": {
+    "n": 18,
+    "share": 0.017595307917888565,
+    "ci": [
+     0.011614401858304297,
+     0.024305555555555556
+    ]
+   },
+   "gem": {
+    "n": 10,
+    "share": 0.009775171065493646,
+    "ci": [
+     0.0022197558268590455,
+     0.020522388059701493
+    ]
+   },
+   "other": {
+    "n": 21,
+    "share": 0.020527859237536656,
+    "ci": [
+     0.01279317697228145,
+     0.03015075376884422
+    ]
+   }
+  },
+  "class_gold": {
+   "tool": {
+    "gold": 16202,
+    "share": 0.17859347442680776,
+    "ci": [
+     0.11505150030732553,
+     0.2628755020080321
+    ]
+   },
+   "potion": {
+    "gold": 17561,
+    "share": 0.1935736331569665,
+    "ci": [
+     0.13852442299194398,
+     0.2555019750679731
+    ]
+   },
+   "scroll": {
+    "gold": 15213,
+    "share": 0.16769179894179895,
+    "ci": [
+     0.12389735812023954,
+     0.20986664129090143
+    ]
+   },
+   "food": {
+    "gold": 7085,
+    "share": 0.07809744268077601,
+    "ci": [
+     0.05468070297546546,
+     0.10863090791374072
+    ]
+   },
+   "armor": {
+    "gold": 6935,
+    "share": 0.07644400352733687,
+    "ci": [
+     0.05235942632280725,
+     0.10599101599959622
+    ]
+   },
+   "spellbook": {
+    "gold": 8778,
+    "share": 0.09675925925925925,
+    "ci": [
+     0.060879981366666294,
+     0.13930645601361621
+    ]
+   },
+   "wand": {
+    "gold": 5155,
+    "share": 0.056823192239858905,
+    "ci": [
+     0.03088165657754969,
+     0.08035995696166763
+    ]
+   },
+   "ring": {
+    "gold": 1752,
+    "share": 0.019312169312169312,
+    "ci": [
+     0.009428516451799115,
+     0.0303631696534677
+    ]
+   },
+   "amulet": {
+    "gold": 1875,
+    "share": 0.02066798941798942,
+    "ci": [
+     0.010969976905311778,
+     0.03224161717953332
+    ]
+   },
+   "weapon": {
+    "gold": 1308,
+    "share": 0.014417989417989418,
+    "ci": [
+     0.004245887963343419,
+     0.02782248349636197
+    ]
+   },
+   "gem": {
+    "gold": 7315,
+    "share": 0.08063271604938271,
+    "ci": [
+     0.0009400895986629837,
+     0.182987848463188
+    ]
+   },
+   "other": {
+    "gold": 1541,
+    "share": 0.016986331569664902,
+    "ci": [
+     0.009237875288683603,
+     0.02625485441318577
+    ]
+   }
+  },
+  "class_by_band": {
+   "1-4": {
+    "food": 54,
+    "armor": 70,
+    "scroll": 47,
+    "potion": 43,
+    "tool": 43,
+    "ring": 7,
+    "gem": 3,
+    "other": 9,
+    "weapon": 7,
+    "spellbook": 8,
+    "wand": 4,
+    "amulet": 1
+   },
+   "5-9": {
+    "food": 110,
+    "other": 10,
+    "tool": 266,
+    "scroll": 82,
+    "potion": 60,
+    "weapon": 11,
+    "armor": 31,
+    "spellbook": 24,
+    "amulet": 5,
+    "ring": 5,
+    "wand": 19,
+    "gem": 7
+   },
+   "10-14": {
+    "potion": 23,
+    "scroll": 17,
+    "food": 4,
+    "armor": 7,
+    "amulet": 2,
+    "wand": 3,
+    "spellbook": 2
+   },
+   "15+": {
+    "scroll": 12,
+    "other": 2,
+    "spellbook": 1,
+    "amulet": 2,
+    "food": 8,
+    "armor": 1,
+    "potion": 13
+   }
+  },
+  "bag_types": {
+   "C container only (price = container price)": 4,
+   "B basket identified (put-ins sum to price)": 3,
+   "B2 basket partly identified": 2,
+   "A buy-back of own container after selling it": 16,
+   "D contents unknown": 2
+  },
+  "bag_by_account": {
+   "bobapplepie": 11,
+   "Arakanox": 3,
+   "Brudee": 2,
+   "Lemni": 2,
+   "choedev": 2,
+   "efot": 2
+  },
+  "bag_total": 27,
+  "top_bag_account": [
+   "bobapplepie",
+   11
+  ],
+  "shops": {
+   "general store": 354,
+   "hardware store": 176,
+   "unknown": 122,
+   "lighting store": 102,
+   "delicatessen": 100,
+   "used armor dealership": 57,
+   "second-hand bookstore": 44,
+   "liquor emporium": 37,
+   "health food store": 12,
+   "antique weapons outlet": 8
+  },
+  "izchak_lighting": 102,
+  "dlvl5_8": 613,
+  "visits": 485,
+  "median_items_per_visit": 1,
+  "median_spend_per_visit": 83
+ },
+ "without_beginnerplayer": {
+  "ascended": {
+   "purchases": 518,
+   "class_share": {
+    "tool": 0.212,
+    "potion": 0.21,
+    "scroll": 0.193,
+    "food": 0.149,
+    "armor": 0.085,
+    "spellbook": 0.042,
+    "wand": 0.039,
+    "ring": 0.021,
+    "amulet": 0.012,
+    "weapon": 0.014,
+    "gem": 0.008,
+    "other": 0.015
+   },
+   "gold_share": {
+    "tool": 0.099,
+    "potion": 0.276,
+    "scroll": 0.199,
+    "food": 0.063,
+    "armor": 0.054,
+    "spellbook": 0.118,
+    "wand": 0.069,
+    "ring": 0.049,
+    "amulet": 0.02,
+    "weapon": 0.005,
+    "gem": 0.04,
+    "other": 0.01
+   }
+  },
+  "near": {
+   "purchases": 941,
+   "class_share": {
+    "tool": 0.258,
+    "potion": 0.147,
+    "scroll": 0.168,
+    "food": 0.184,
+    "armor": 0.112,
+    "spellbook": 0.037,
+    "wand": 0.021,
+    "ring": 0.013,
+    "amulet": 0.011,
+    "weapon": 0.018,
+    "gem": 0.011,
+    "other": 0.021
+   },
+   "gold_share": {
+    "tool": 0.141,
+    "potion": 0.205,
+    "scroll": 0.179,
+    "food": 0.082,
+    "armor": 0.079,
+    "spellbook": 0.103,
+    "wand": 0.051,
+    "ring": 0.021,
+    "amulet": 0.022,
+    "weapon": 0.015,
+    "gem": 0.086,
+    "other": 0.017
+   }
+  }
+ },
+ "non_loop_bag_purchases": [
+  {
+   "game": "Arakanox",
+   "t": 2735,
+   "d": 8,
+   "shop": "Wonotobo's general store",
+   "item": "an unpaid unlocked large box and its contents",
+   "amount": 12,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Arakanox",
+   "t": 13134,
+   "d": 5,
+   "shop": null,
+   "item": "an unpaid unlocked large box and its contents",
+   "amount": 8,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Arakanox",
+   "t": 5024,
+   "d": 5,
+   "shop": null,
+   "item": "the contents of your bag called BoH",
+   "amount": 12,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a brass lantern",
+     12
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "Brudee",
+   "t": 3038,
+   "d": 6,
+   "shop": "Pasawahan's delicatessen",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 408,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a +0 pair of combat boots",
+     38
+    ],
+    [
+     "2 sprigs of wolfsbane",
+     10
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "Brudee",
+   "t": 5464,
+   "d": 8,
+   "shop": "Pasawahan's delicatessen",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 35,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a small mimic corpse",
+     35
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "DrabEmordnilap",
+   "t": 9472,
+   "d": 11,
+   "shop": "Sarangan's delicatessen",
+   "item": "an ice box and its contents",
+   "amount": 134,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 5613,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5613,
+     "the contents of an unlocked large box",
+     782
+    ],
+    [
+     5613,
+     "the contents of an unlocked large box",
+     239
+    ],
+    [
+     5613,
+     "the contents of your unlocked large box",
+     4
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 5613,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5613,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     5613,
+     "the contents of an unlocked large box",
+     125
+    ],
+    [
+     5613,
+     "the contents of an unlocked large box",
+     125
+    ]
+   ]
+  },
+  {
+   "game": "MayrWil",
+   "t": 20645,
+   "d": 3,
+   "shop": "Narodnaja's liquor emporium",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 2504,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a smoky potion",
+     100
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "PawnOfGerald",
+   "t": 32038,
+   "d": 8,
+   "shop": "Boyabai's used armor dealership",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 20,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "ShayB3gorr4h",
+   "t": 2999,
+   "d": 5,
+   "shop": "Tsurphu's health food store",
+   "item": "an unpaid sack and its contents",
+   "amount": 3,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "a scroll called DF s40",
+     107
+    ],
+    [
+     "a scroll called GD 267",
+     267
+    ],
+    [
+     "a scroll called DF s40",
+     107
+    ],
+    [
+     "a scroll called GD 267",
+     267
+    ]
+   ],
+   "sold": [
+    [
+     2999,
+     "the contents of your uncursed sack",
+     1
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5253,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 4577,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5215,
+     "the contents of your uncursed sack",
+     235
+    ],
+    [
+     5253,
+     "the contents of your uncursed sack",
+     1685
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5300,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 4577,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5299,
+     "the contents of your uncursed sack",
+     1685
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5529,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5525,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5535,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5530,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5541,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5537,
+     "the contents of an uncursed sack",
+     490
+    ],
+    [
+     5538,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5577,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5543,
+     "the contents of an uncursed sack",
+     490
+    ],
+    [
+     5574,
+     "the contents of an uncursed sack",
+     20
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6097,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6092,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6098,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6097,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6101,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6099,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6106,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6103,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6108,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6107,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "choedev",
+   "t": 5227,
+   "d": 4,
+   "shop": "Wonotobo's general store",
+   "item": "an unpaid bag called holding and its contents",
+   "amount": 100,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "choedev",
+   "t": 11384,
+   "d": 4,
+   "shop": "Wonotobo's general store",
+   "item": "a bag called oilskin and its contents",
+   "amount": 153,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 5105,
+   "d": 8,
+   "shop": "Enrobwem's hardware store",
+   "item": "the contents of your uncursed sack",
+   "amount": 178,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a key",
+     13
+    ],
+    [
+     "a looking glass",
+     18
+    ],
+    [
+     "a clear potion",
+     178
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 34962,
+   "d": 4,
+   "shop": "Annootok's general store",
+   "item": "the contents of your uncursed sack",
+   "amount": 285,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a violet spellbook",
+     267
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 2733,
+   "d": 4,
+   "shop": "Kabalebo's general store",
+   "item": "the contents of your uncursed sack",
+   "amount": 274,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "8 crossbow bolts",
+     24
+    ],
+    [
+     "a crude dagger",
+     5
+    ]
+   ],
+   "sold": [
+    [
+     2714,
+     "the contents of an uncursed sack",
+     53
+    ],
+    [
+     2719,
+     "the contents of an uncursed sack",
+     53
+    ],
+    [
+     2727,
+     "the contents of an uncursed sack",
+     103
+    ]
+   ]
+  },
+  {
+   "game": "efot",
+   "t": 4418,
+   "d": 7,
+   "shop": "Kabalebo's general store",
+   "item": "an uncursed sack and its contents",
+   "amount": 3159,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     4379,
+     "the contents of your uncursed sack",
+     1002
+    ],
+    [
+     4412,
+     "the contents of your uncursed sack",
+     1180
+    ],
+    [
+     4416,
+     "the contents of your uncursed sack",
+     1098
+    ]
+   ]
+  },
+  {
+   "game": "magnolian",
+   "t": 9713,
+   "d": 14,
+   "shop": "Holmavik's general store",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 267,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a scroll of taming",
+     267
+    ]
+   ],
+   "sold": []
+  }
+ ]
+}

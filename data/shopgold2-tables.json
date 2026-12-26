@@ -1,0 +1,4127 @@
+{
+ "bands": {
+  "ascended": {
+   "1-4": {
+    "obs": 448594,
+    "buy_items": 250,
+    "buy_gold": 26743,
+    "basket_items": 1,
+    "basket_gold": 285,
+    "sell_items": 292,
+    "sell_gold": 29758,
+    "sellbag_n": 11,
+    "sellbag_gold": 5156,
+    "pet_thefts": 22,
+    "hero_stole": 0,
+    "games_observed": 254,
+    "games_buy": 63,
+    "games_sell": 51,
+    "games_steal": 10,
+    "buy_items_per1k": 0.557,
+    "buy_items_ci": [
+     0.388,
+     0.749
+    ],
+    "buy_gold_per1k": 59.615,
+    "buy_gold_ci": [
+     37.307,
+     87.649
+    ],
+    "sell_items_per1k": 0.651,
+    "sell_items_ci": [
+     0.436,
+     0.938
+    ],
+    "sell_gold_per1k": 66.336,
+    "sell_gold_ci": [
+     37.38,
+     98.012
+    ],
+    "pet_thefts_per1k": 0.049,
+    "pet_thefts_ci": [
+     0.019,
+     0.095
+    ],
+    "accounts": 124
+   },
+   "5-9": {
+    "obs": 461999,
+    "buy_items": 297,
+    "buy_gold": 28743,
+    "basket_items": 1,
+    "basket_gold": 178,
+    "sell_items": 378,
+    "sell_gold": 32955,
+    "sellbag_n": 14,
+    "sellbag_gold": 3855,
+    "pet_thefts": 7,
+    "hero_stole": 1,
+    "games_observed": 218,
+    "games_buy": 55,
+    "games_sell": 45,
+    "games_steal": 7,
+    "buy_items_per1k": 0.643,
+    "buy_items_ci": [
+     0.49,
+     0.845
+    ],
+    "buy_gold_per1k": 62.214,
+    "buy_gold_ci": [
+     39.86,
+     93.022
+    ],
+    "sell_items_per1k": 0.818,
+    "sell_items_ci": [
+     0.566,
+     1.173
+    ],
+    "sell_gold_per1k": 71.331,
+    "sell_gold_ci": [
+     41.294,
+     105.36
+    ],
+    "pet_thefts_per1k": 0.015,
+    "pet_thefts_ci": [
+     0.006,
+     0.028
+    ],
+    "accounts": 124
+   },
+   "10-14": {
+    "obs": 158321,
+    "buy_items": 18,
+    "buy_gold": 3866,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 11,
+    "sell_gold": 2798,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 145,
+    "games_buy": 8,
+    "games_sell": 3,
+    "games_steal": 1,
+    "buy_items_per1k": 0.114,
+    "buy_items_ci": [
+     0.033,
+     0.181
+    ],
+    "buy_gold_per1k": 24.419,
+    "buy_gold_ci": [
+     7.391,
+     44.139
+    ],
+    "sell_items_per1k": 0.069,
+    "sell_items_ci": [
+     0.0,
+     0.142
+    ],
+    "sell_gold_per1k": 17.673,
+    "sell_gold_ci": [
+     1.484,
+     45.926
+    ],
+    "pet_thefts_per1k": 0.006,
+    "pet_thefts_ci": [
+     0.0,
+     0.018
+    ],
+    "accounts": 124
+   },
+   "15+": {
+    "obs": 587492,
+    "buy_items": 18,
+    "buy_gold": 1553,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 2,
+    "sell_gold": 1751,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 118,
+    "games_buy": 6,
+    "games_sell": 1,
+    "games_steal": 0,
+    "buy_items_per1k": 0.031,
+    "buy_items_ci": [
+     0.01,
+     0.053
+    ],
+    "buy_gold_per1k": 2.643,
+    "buy_gold_ci": [
+     0.905,
+     4.458
+    ],
+    "sell_items_per1k": 0.003,
+    "sell_items_ci": [
+     0.0,
+     0.01
+    ],
+    "sell_gold_per1k": 2.98,
+    "sell_gold_ci": [
+     0.0,
+     8.173
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "all": {
+    "obs": 1656406,
+    "buy_items": 583,
+    "buy_gold": 60905,
+    "basket_items": 2,
+    "basket_gold": 463,
+    "sell_items": 683,
+    "sell_gold": 67262,
+    "sellbag_n": 25,
+    "sellbag_gold": 9011,
+    "pet_thefts": 30,
+    "hero_stole": 1,
+    "games_observed": 262,
+    "games_buy": 85,
+    "games_sell": 78,
+    "games_steal": 17,
+    "buy_items_per1k": 0.352,
+    "buy_items_ci": [
+     0.275,
+     0.446
+    ],
+    "buy_gold_per1k": 36.769,
+    "buy_gold_ci": [
+     25.738,
+     51.754
+    ],
+    "sell_items_per1k": 0.412,
+    "sell_items_ci": [
+     0.287,
+     0.588
+    ],
+    "sell_gold_per1k": 40.607,
+    "sell_gold_ci": [
+     23.318,
+     60.423
+    ],
+    "pet_thefts_per1k": 0.018,
+    "pet_thefts_ci": [
+     0.009,
+     0.032
+    ],
+    "accounts": 124
+   }
+  },
+  "near": {
+   "1-4": {
+    "obs": 559272,
+    "buy_items": 270,
+    "buy_gold": 20638,
+    "basket_items": 3,
+    "basket_gold": 2757,
+    "sell_items": 576,
+    "sell_gold": 28295,
+    "sellbag_n": 14,
+    "sellbag_gold": 6038,
+    "pet_thefts": 32,
+    "hero_stole": 2,
+    "games_observed": 249,
+    "games_buy": 87,
+    "games_sell": 93,
+    "games_steal": 23,
+    "buy_items_per1k": 0.483,
+    "buy_items_ci": [
+     0.377,
+     0.603
+    ],
+    "buy_gold_per1k": 36.902,
+    "buy_gold_ci": [
+     25.372,
+     52.029
+    ],
+    "sell_items_per1k": 1.03,
+    "sell_items_ci": [
+     0.677,
+     1.44
+    ],
+    "sell_gold_per1k": 50.593,
+    "sell_gold_ci": [
+     33.881,
+     71.393
+    ],
+    "pet_thefts_per1k": 0.057,
+    "pet_thefts_ci": [
+     0.033,
+     0.089
+    ],
+    "accounts": 213
+   },
+   "5-9": {
+    "obs": 687955,
+    "buy_items": 486,
+    "buy_gold": 47361,
+    "basket_items": 8,
+    "basket_gold": 535,
+    "sell_items": 790,
+    "sell_gold": 50680,
+    "sellbag_n": 22,
+    "sellbag_gold": 12680,
+    "pet_thefts": 8,
+    "hero_stole": 0,
+    "games_observed": 239,
+    "games_buy": 97,
+    "games_sell": 80,
+    "games_steal": 8,
+    "buy_items_per1k": 0.706,
+    "buy_items_ci": [
+     0.535,
+     0.941
+    ],
+    "buy_gold_per1k": 68.843,
+    "buy_gold_ci": [
+     50.594,
+     93.173
+    ],
+    "sell_items_per1k": 1.148,
+    "sell_items_ci": [
+     0.739,
+     1.715
+    ],
+    "sell_gold_per1k": 73.668,
+    "sell_gold_ci": [
+     47.344,
+     112.475
+    ],
+    "pet_thefts_per1k": 0.012,
+    "pet_thefts_ci": [
+     0.006,
+     0.018
+    ],
+    "accounts": 213
+   },
+   "10-14": {
+    "obs": 212618,
+    "buy_items": 58,
+    "buy_gold": 6305,
+    "basket_items": 2,
+    "basket_gold": 401,
+    "sell_items": 20,
+    "sell_gold": 1758,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 169,
+    "games_buy": 20,
+    "games_sell": 6,
+    "games_steal": 0,
+    "buy_items_per1k": 0.273,
+    "buy_items_ci": [
+     0.167,
+     0.405
+    ],
+    "buy_gold_per1k": 29.654,
+    "buy_gold_ci": [
+     14.757,
+     48.989
+    ],
+    "sell_items_per1k": 0.094,
+    "sell_items_ci": [
+     0.021,
+     0.209
+    ],
+    "sell_gold_per1k": 8.268,
+    "sell_gold_ci": [
+     0.621,
+     21.53
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "15+": {
+    "obs": 481790,
+    "buy_items": 40,
+    "buy_gold": 3810,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 2,
+    "sell_gold": 86,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 230,
+    "games_buy": 11,
+    "games_sell": 2,
+    "games_steal": 1,
+    "buy_items_per1k": 0.083,
+    "buy_items_ci": [
+     0.035,
+     0.128
+    ],
+    "buy_gold_per1k": 7.908,
+    "buy_gold_ci": [
+     2.997,
+     12.773
+    ],
+    "sell_items_per1k": 0.004,
+    "sell_items_ci": [
+     0.0,
+     0.011
+    ],
+    "sell_gold_per1k": 0.179,
+    "sell_gold_ci": [
+     0.0,
+     0.484
+    ],
+    "pet_thefts_per1k": 0.002,
+    "pet_thefts_ci": [
+     0.0,
+     0.006
+    ],
+    "accounts": 213
+   },
+   "all": {
+    "obs": 1941635,
+    "buy_items": 854,
+    "buy_gold": 78114,
+    "basket_items": 13,
+    "basket_gold": 3693,
+    "sell_items": 1388,
+    "sell_gold": 80819,
+    "sellbag_n": 36,
+    "sellbag_gold": 18718,
+    "pet_thefts": 41,
+    "hero_stole": 2,
+    "games_observed": 410,
+    "games_buy": 145,
+    "games_sell": 136,
+    "games_steal": 29,
+    "buy_items_per1k": 0.44,
+    "buy_items_ci": [
+     0.356,
+     0.536
+    ],
+    "buy_gold_per1k": 40.231,
+    "buy_gold_ci": [
+     30.693,
+     52.704
+    ],
+    "sell_items_per1k": 0.715,
+    "sell_items_ci": [
+     0.501,
+     0.99
+    ],
+    "sell_gold_per1k": 41.624,
+    "sell_gold_ci": [
+     28.29,
+     57.787
+    ],
+    "pet_thefts_per1k": 0.021,
+    "pet_thefts_ci": [
+     0.013,
+     0.031
+    ],
+    "accounts": 213
+   }
+  }
+ },
+ "dlvl": {
+  "ascended": {
+   "1": {
+    "obs": 111957,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 222,
+    "games_buy": 0,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "2": {
+    "obs": 89007,
+    "buy_items": 101,
+    "buy_gold": 11576,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 100,
+    "sell_gold": 14554,
+    "sellbag_n": 7,
+    "sellbag_gold": 3463,
+    "pet_thefts": 18,
+    "hero_stole": 0,
+    "games_observed": 220,
+    "games_buy": 29,
+    "games_sell": 24,
+    "games_steal": 7,
+    "buy_items_per1k": 1.135,
+    "buy_items_ci": [
+     0.697,
+     1.672
+    ],
+    "buy_gold_per1k": 130.057,
+    "buy_gold_ci": [
+     64.356,
+     214.769
+    ],
+    "sell_items_per1k": 1.124,
+    "sell_items_ci": [
+     0.706,
+     1.601
+    ],
+    "sell_gold_per1k": 163.515,
+    "sell_gold_ci": [
+     65.285,
+     277.967
+    ],
+    "pet_thefts_per1k": 0.202,
+    "pet_thefts_ci": [
+     0.053,
+     0.408
+    ],
+    "accounts": 124
+   },
+   "3": {
+    "obs": 115482,
+    "buy_items": 76,
+    "buy_gold": 7935,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 143,
+    "sell_gold": 11460,
+    "sellbag_n": 4,
+    "sellbag_gold": 1693,
+    "pet_thefts": 3,
+    "hero_stole": 0,
+    "games_observed": 215,
+    "games_buy": 30,
+    "games_sell": 23,
+    "games_steal": 2,
+    "buy_items_per1k": 0.658,
+    "buy_items_ci": [
+     0.418,
+     0.989
+    ],
+    "buy_gold_per1k": 68.712,
+    "buy_gold_ci": [
+     38.023,
+     111.379
+    ],
+    "sell_items_per1k": 1.238,
+    "sell_items_ci": [
+     0.585,
+     2.114
+    ],
+    "sell_gold_per1k": 99.236,
+    "sell_gold_ci": [
+     32.785,
+     205.483
+    ],
+    "pet_thefts_per1k": 0.026,
+    "pet_thefts_ci": [
+     0.0,
+     0.07
+    ],
+    "accounts": 124
+   },
+   "4": {
+    "obs": 132148,
+    "buy_items": 73,
+    "buy_gold": 7232,
+    "basket_items": 1,
+    "basket_gold": 285,
+    "sell_items": 49,
+    "sell_gold": 3744,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 212,
+    "games_buy": 26,
+    "games_sell": 15,
+    "games_steal": 1,
+    "buy_items_per1k": 0.552,
+    "buy_items_ci": [
+     0.335,
+     0.806
+    ],
+    "buy_gold_per1k": 54.727,
+    "buy_gold_ci": [
+     27.052,
+     88.169
+    ],
+    "sell_items_per1k": 0.371,
+    "sell_items_ci": [
+     0.143,
+     0.708
+    ],
+    "sell_gold_per1k": 28.332,
+    "sell_gold_ci": [
+     9.757,
+     53.562
+    ],
+    "pet_thefts_per1k": 0.008,
+    "pet_thefts_ci": [
+     0.0,
+     0.024
+    ],
+    "accounts": 124
+   },
+   "5": {
+    "obs": 156684,
+    "buy_items": 78,
+    "buy_gold": 7736,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 98,
+    "sell_gold": 4926,
+    "sellbag_n": 1,
+    "sellbag_gold": 100,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 205,
+    "games_buy": 17,
+    "games_sell": 13,
+    "games_steal": 1,
+    "buy_items_per1k": 0.498,
+    "buy_items_ci": [
+     0.244,
+     0.893
+    ],
+    "buy_gold_per1k": 49.373,
+    "buy_gold_ci": [
+     12.86,
+     113.95
+    ],
+    "sell_items_per1k": 0.625,
+    "sell_items_ci": [
+     0.207,
+     1.356
+    ],
+    "sell_gold_per1k": 31.439,
+    "sell_gold_ci": [
+     12.872,
+     62.282
+    ],
+    "pet_thefts_per1k": 0.006,
+    "pet_thefts_ci": [
+     0.0,
+     0.021
+    ],
+    "accounts": 124
+   },
+   "6": {
+    "obs": 105333,
+    "buy_items": 106,
+    "buy_gold": 11420,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 116,
+    "sell_gold": 16804,
+    "sellbag_n": 1,
+    "sellbag_gold": 4,
+    "pet_thefts": 3,
+    "hero_stole": 1,
+    "games_observed": 189,
+    "games_buy": 25,
+    "games_sell": 20,
+    "games_steal": 4,
+    "buy_items_per1k": 1.006,
+    "buy_items_ci": [
+     0.681,
+     1.38
+    ],
+    "buy_gold_per1k": 108.418,
+    "buy_gold_ci": [
+     61.868,
+     164.542
+    ],
+    "sell_items_per1k": 1.101,
+    "sell_items_ci": [
+     0.559,
+     1.663
+    ],
+    "sell_gold_per1k": 159.532,
+    "sell_gold_ci": [
+     80.697,
+     234.454
+    ],
+    "pet_thefts_per1k": 0.028,
+    "pet_thefts_ci": [
+     0.008,
+     0.062
+    ],
+    "accounts": 124
+   },
+   "7": {
+    "obs": 75639,
+    "buy_items": 69,
+    "buy_gold": 5337,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 156,
+    "sell_gold": 10836,
+    "sellbag_n": 4,
+    "sellbag_gold": 588,
+    "pet_thefts": 3,
+    "hero_stole": 0,
+    "games_observed": 164,
+    "games_buy": 18,
+    "games_sell": 14,
+    "games_steal": 2,
+    "buy_items_per1k": 0.912,
+    "buy_items_ci": [
+     0.599,
+     1.238
+    ],
+    "buy_gold_per1k": 70.559,
+    "buy_gold_ci": [
+     36.905,
+     109.26
+    ],
+    "sell_items_per1k": 2.062,
+    "sell_items_ci": [
+     0.991,
+     3.398
+    ],
+    "sell_gold_per1k": 143.259,
+    "sell_gold_ci": [
+     62.446,
+     234.984
+    ],
+    "pet_thefts_per1k": 0.04,
+    "pet_thefts_ci": [
+     0.0,
+     0.094
+    ],
+    "accounts": 124
+   },
+   "8": {
+    "obs": 72762,
+    "buy_items": 29,
+    "buy_gold": 2273,
+    "basket_items": 1,
+    "basket_gold": 178,
+    "sell_items": 7,
+    "sell_gold": 384,
+    "sellbag_n": 8,
+    "sellbag_gold": 3163,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 157,
+    "games_buy": 6,
+    "games_sell": 5,
+    "games_steal": 0,
+    "buy_items_per1k": 0.399,
+    "buy_items_ci": [
+     0.119,
+     0.77
+    ],
+    "buy_gold_per1k": 31.239,
+    "buy_gold_ci": [
+     8.266,
+     61.295
+    ],
+    "sell_items_per1k": 0.096,
+    "sell_items_ci": [
+     0.028,
+     0.165
+    ],
+    "sell_gold_per1k": 5.277,
+    "sell_gold_ci": [
+     1.119,
+     8.724
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "9": {
+    "obs": 51581,
+    "buy_items": 15,
+    "buy_gold": 1977,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 1,
+    "sell_gold": 5,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 142,
+    "games_buy": 2,
+    "games_sell": 1,
+    "games_steal": 0,
+    "buy_items_per1k": 0.291,
+    "buy_items_ci": [
+     0.0,
+     0.605
+    ],
+    "buy_gold_per1k": 38.328,
+    "buy_gold_ci": [
+     0.0,
+     84.905
+    ],
+    "sell_items_per1k": 0.019,
+    "sell_items_ci": [
+     0.0,
+     0.056
+    ],
+    "sell_gold_per1k": 0.097,
+    "sell_gold_ci": [
+     0.0,
+     0.276
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "10": {
+    "obs": 48115,
+    "buy_items": 12,
+    "buy_gold": 2953,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 11,
+    "sell_gold": 2798,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 137,
+    "games_buy": 6,
+    "games_sell": 3,
+    "games_steal": 1,
+    "buy_items_per1k": 0.249,
+    "buy_items_ci": [
+     0.077,
+     0.519
+    ],
+    "buy_gold_per1k": 61.374,
+    "buy_gold_ci": [
+     15.392,
+     139.205
+    ],
+    "sell_items_per1k": 0.229,
+    "sell_items_ci": [
+     0.048,
+     0.553
+    ],
+    "sell_gold_per1k": 58.152,
+    "sell_gold_ci": [
+     3.95,
+     174.527
+    ],
+    "pet_thefts_per1k": 0.021,
+    "pet_thefts_ci": [
+     0.0,
+     0.068
+    ],
+    "accounts": 124
+   },
+   "11": {
+    "obs": 36896,
+    "buy_items": 2,
+    "buy_gold": 213,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 129,
+    "games_buy": 1,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.054,
+    "buy_items_ci": [
+     0.0,
+     0.131
+    ],
+    "buy_gold_per1k": 5.773,
+    "buy_gold_ci": [
+     0.0,
+     13.623
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "12": {
+    "obs": 34414,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 123,
+    "games_buy": 0,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "13": {
+    "obs": 17176,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 113,
+    "games_buy": 0,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "14": {
+    "obs": 21720,
+    "buy_items": 4,
+    "buy_gold": 700,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 111,
+    "games_buy": 1,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.184,
+    "buy_items_ci": [
+     0.0,
+     0.508
+    ],
+    "buy_gold_per1k": 32.228,
+    "buy_gold_ci": [
+     0.0,
+     89.331
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   },
+   "15": {
+    "obs": 12464,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 103,
+    "games_buy": 0,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 124
+   }
+  },
+  "near": {
+   "1": {
+    "obs": 100554,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 216,
+    "games_buy": 0,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "2": {
+    "obs": 128270,
+    "buy_items": 93,
+    "buy_gold": 5490,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 260,
+    "sell_gold": 10931,
+    "sellbag_n": 5,
+    "sellbag_gold": 1857,
+    "pet_thefts": 15,
+    "hero_stole": 1,
+    "games_observed": 214,
+    "games_buy": 37,
+    "games_sell": 47,
+    "games_steal": 12,
+    "buy_items_per1k": 0.725,
+    "buy_items_ci": [
+     0.45,
+     1.03
+    ],
+    "buy_gold_per1k": 42.8,
+    "buy_gold_ci": [
+     25.815,
+     64.739
+    ],
+    "sell_items_per1k": 2.027,
+    "sell_items_ci": [
+     1.351,
+     2.811
+    ],
+    "sell_gold_per1k": 85.219,
+    "sell_gold_ci": [
+     55.742,
+     119.852
+    ],
+    "pet_thefts_per1k": 0.117,
+    "pet_thefts_ci": [
+     0.056,
+     0.195
+    ],
+    "accounts": 213
+   },
+   "3": {
+    "obs": 163020,
+    "buy_items": 98,
+    "buy_gold": 9866,
+    "basket_items": 1,
+    "basket_gold": 2504,
+    "sell_items": 216,
+    "sell_gold": 11458,
+    "sellbag_n": 3,
+    "sellbag_gold": 1594,
+    "pet_thefts": 11,
+    "hero_stole": 0,
+    "games_observed": 219,
+    "games_buy": 42,
+    "games_sell": 40,
+    "games_steal": 6,
+    "buy_items_per1k": 0.601,
+    "buy_items_ci": [
+     0.397,
+     0.828
+    ],
+    "buy_gold_per1k": 60.52,
+    "buy_gold_ci": [
+     29.448,
+     100.592
+    ],
+    "sell_items_per1k": 1.325,
+    "sell_items_ci": [
+     0.728,
+     2.103
+    ],
+    "sell_gold_per1k": 70.286,
+    "sell_gold_ci": [
+     31.566,
+     124.737
+    ],
+    "pet_thefts_per1k": 0.067,
+    "pet_thefts_ci": [
+     0.021,
+     0.125
+    ],
+    "accounts": 213
+   },
+   "4": {
+    "obs": 167428,
+    "buy_items": 79,
+    "buy_gold": 5282,
+    "basket_items": 2,
+    "basket_gold": 253,
+    "sell_items": 100,
+    "sell_gold": 5906,
+    "sellbag_n": 6,
+    "sellbag_gold": 2587,
+    "pet_thefts": 6,
+    "hero_stole": 1,
+    "games_observed": 216,
+    "games_buy": 28,
+    "games_sell": 22,
+    "games_steal": 7,
+    "buy_items_per1k": 0.472,
+    "buy_items_ci": [
+     0.33,
+     0.654
+    ],
+    "buy_gold_per1k": 31.548,
+    "buy_gold_ci": [
+     19.476,
+     47.462
+    ],
+    "sell_items_per1k": 0.597,
+    "sell_items_ci": [
+     0.26,
+     1.049
+    ],
+    "sell_gold_per1k": 35.275,
+    "sell_gold_ci": [
+     15.196,
+     59.653
+    ],
+    "pet_thefts_per1k": 0.036,
+    "pet_thefts_ci": [
+     0.015,
+     0.064
+    ],
+    "accounts": 213
+   },
+   "5": {
+    "obs": 162209,
+    "buy_items": 116,
+    "buy_gold": 7512,
+    "basket_items": 2,
+    "basket_gold": 20,
+    "sell_items": 161,
+    "sell_gold": 7539,
+    "sellbag_n": 4,
+    "sellbag_gold": 1682,
+    "pet_thefts": 4,
+    "hero_stole": 0,
+    "games_observed": 213,
+    "games_buy": 24,
+    "games_sell": 24,
+    "games_steal": 4,
+    "buy_items_per1k": 0.715,
+    "buy_items_ci": [
+     0.501,
+     0.929
+    ],
+    "buy_gold_per1k": 46.311,
+    "buy_gold_ci": [
+     28.878,
+     62.225
+    ],
+    "sell_items_per1k": 0.993,
+    "sell_items_ci": [
+     0.519,
+     1.586
+    ],
+    "sell_gold_per1k": 46.477,
+    "sell_gold_ci": [
+     24.362,
+     73.913
+    ],
+    "pet_thefts_per1k": 0.025,
+    "pet_thefts_ci": [
+     0.007,
+     0.044
+    ],
+    "accounts": 213
+   },
+   "6": {
+    "obs": 187980,
+    "buy_items": 139,
+    "buy_gold": 17632,
+    "basket_items": 1,
+    "basket_gold": 408,
+    "sell_items": 271,
+    "sell_gold": 15500,
+    "sellbag_n": 4,
+    "sellbag_gold": 3589,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 204,
+    "games_buy": 33,
+    "games_sell": 30,
+    "games_steal": 1,
+    "buy_items_per1k": 0.739,
+    "buy_items_ci": [
+     0.459,
+     1.139
+    ],
+    "buy_gold_per1k": 93.797,
+    "buy_gold_ci": [
+     48.896,
+     168.482
+    ],
+    "sell_items_per1k": 1.442,
+    "sell_items_ci": [
+     0.707,
+     2.522
+    ],
+    "sell_gold_per1k": 82.456,
+    "sell_gold_ci": [
+     40.821,
+     144.21
+    ],
+    "pet_thefts_per1k": 0.005,
+    "pet_thefts_ci": [
+     0.0,
+     0.018
+    ],
+    "accounts": 213
+   },
+   "7": {
+    "obs": 170853,
+    "buy_items": 130,
+    "buy_gold": 12937,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 249,
+    "sell_gold": 15680,
+    "sellbag_n": 14,
+    "sellbag_gold": 7409,
+    "pet_thefts": 2,
+    "hero_stole": 0,
+    "games_observed": 192,
+    "games_buy": 39,
+    "games_sell": 28,
+    "games_steal": 2,
+    "buy_items_per1k": 0.761,
+    "buy_items_ci": [
+     0.466,
+     1.261
+    ],
+    "buy_gold_per1k": 75.72,
+    "buy_gold_ci": [
+     45.749,
+     132.881
+    ],
+    "sell_items_per1k": 1.457,
+    "sell_items_ci": [
+     0.747,
+     2.592
+    ],
+    "sell_gold_per1k": 91.775,
+    "sell_gold_ci": [
+     46.833,
+     170.28
+    ],
+    "pet_thefts_per1k": 0.012,
+    "pet_thefts_ci": [
+     0.0,
+     0.023
+    ],
+    "accounts": 213
+   },
+   "8": {
+    "obs": 101994,
+    "buy_items": 84,
+    "buy_gold": 6588,
+    "basket_items": 5,
+    "basket_gold": 107,
+    "sell_items": 107,
+    "sell_gold": 9956,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 171,
+    "games_buy": 21,
+    "games_sell": 16,
+    "games_steal": 0,
+    "buy_items_per1k": 0.824,
+    "buy_items_ci": [
+     0.532,
+     1.179
+    ],
+    "buy_gold_per1k": 64.592,
+    "buy_gold_ci": [
+     40.967,
+     93.68
+    ],
+    "sell_items_per1k": 1.049,
+    "sell_items_ci": [
+     0.514,
+     1.811
+    ],
+    "sell_gold_per1k": 97.614,
+    "sell_gold_ci": [
+     32.81,
+     182.461
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "9": {
+    "obs": 64919,
+    "buy_items": 17,
+    "buy_gold": 2692,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 2,
+    "sell_gold": 2005,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 156,
+    "games_buy": 5,
+    "games_sell": 1,
+    "games_steal": 1,
+    "buy_items_per1k": 0.262,
+    "buy_items_ci": [
+     0.095,
+     0.445
+    ],
+    "buy_gold_per1k": 41.467,
+    "buy_gold_ci": [
+     9.721,
+     70.169
+    ],
+    "sell_items_per1k": 0.031,
+    "sell_items_ci": [
+     0.0,
+     0.09
+    ],
+    "sell_gold_per1k": 30.885,
+    "sell_gold_ci": [
+     0.0,
+     89.194
+    ],
+    "pet_thefts_per1k": 0.015,
+    "pet_thefts_ci": [
+     0.0,
+     0.042
+    ],
+    "accounts": 213
+   },
+   "10": {
+    "obs": 54724,
+    "buy_items": 16,
+    "buy_gold": 2170,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 13,
+    "sell_gold": 1415,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 149,
+    "games_buy": 6,
+    "games_sell": 2,
+    "games_steal": 0,
+    "buy_items_per1k": 0.292,
+    "buy_items_ci": [
+     0.093,
+     0.55
+    ],
+    "buy_gold_per1k": 39.654,
+    "buy_gold_ci": [
+     3.795,
+     91.569
+    ],
+    "sell_items_per1k": 0.238,
+    "sell_items_ci": [
+     0.0,
+     0.68
+    ],
+    "sell_gold_per1k": 25.857,
+    "sell_gold_ci": [
+     0.0,
+     80.783
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "11": {
+    "obs": 46214,
+    "buy_items": 13,
+    "buy_gold": 898,
+    "basket_items": 1,
+    "basket_gold": 134,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 134,
+    "games_buy": 5,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.281,
+    "buy_items_ci": [
+     0.066,
+     0.59
+    ],
+    "buy_gold_per1k": 19.431,
+    "buy_gold_ci": [
+     5.851,
+     36.852
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "12": {
+    "obs": 42573,
+    "buy_items": 7,
+    "buy_gold": 760,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 125,
+    "games_buy": 4,
+    "games_sell": 0,
+    "games_steal": 0,
+    "buy_items_per1k": 0.164,
+    "buy_items_ci": [
+     0.028,
+     0.322
+    ],
+    "buy_gold_per1k": 17.852,
+    "buy_gold_ci": [
+     1.961,
+     38.638
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "13": {
+    "obs": 40825,
+    "buy_items": 12,
+    "buy_gold": 1081,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 4,
+    "sell_gold": 154,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 115,
+    "games_buy": 5,
+    "games_sell": 3,
+    "games_steal": 0,
+    "buy_items_per1k": 0.294,
+    "buy_items_ci": [
+     0.068,
+     0.578
+    ],
+    "buy_gold_per1k": 26.479,
+    "buy_gold_ci": [
+     3.931,
+     57.903
+    ],
+    "sell_items_per1k": 0.098,
+    "sell_items_ci": [
+     0.02,
+     0.219
+    ],
+    "sell_gold_per1k": 3.772,
+    "sell_gold_ci": [
+     0.018,
+     11.692
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "14": {
+    "obs": 28282,
+    "buy_items": 10,
+    "buy_gold": 1396,
+    "basket_items": 1,
+    "basket_gold": 267,
+    "sell_items": 3,
+    "sell_gold": 189,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 0,
+    "hero_stole": 0,
+    "games_observed": 108,
+    "games_buy": 3,
+    "games_sell": 1,
+    "games_steal": 0,
+    "buy_items_per1k": 0.354,
+    "buy_items_ci": [
+     0.0,
+     0.958
+    ],
+    "buy_gold_per1k": 49.36,
+    "buy_gold_ci": [
+     0.0,
+     128.925
+    ],
+    "sell_items_per1k": 0.106,
+    "sell_items_ci": [
+     0.0,
+     0.309
+    ],
+    "sell_gold_per1k": 6.683,
+    "sell_gold_ci": [
+     0.0,
+     20.344
+    ],
+    "pet_thefts_per1k": 0.0,
+    "pet_thefts_ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 213
+   },
+   "15": {
+    "obs": 21482,
+    "buy_items": 4,
+    "buy_gold": 165,
+    "basket_items": 0,
+    "basket_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "sellbag_n": 0,
+    "sellbag_gold": 0,
+    "pet_thefts": 1,
+    "hero_stole": 0,
+    "games_observed": 106,
+    "games_buy": 3,
+    "games_sell": 0,
+    "games_steal": 1,
+    "buy_items_per1k": 0.186,
+    "buy_items_ci": [
+     0.038,
+     0.384
+    ],
+    "buy_gold_per1k": 7.681,
+    "buy_gold_ci": [
+     0.654,
+     16.3
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "pet_thefts_per1k": 0.047,
+    "pet_thefts_ci": [
+     0.0,
+     0.145
+    ],
+    "accounts": 213
+   }
+  }
+ },
+ "trick": {
+  "Brudee|1791843761|clone": {
+   "game": "Brudee|1791843761",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 1,
+   "turns": 43,
+   "credit_minted": 1536,
+   "cash_drained": 2286,
+   "sale_gold_in_windows": 1143,
+   "sells": 1,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4
+   ]
+  },
+  "Lemni|1792524112|clone": {
+   "game": "Lemni|1792524112",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 1,
+   "turns": 43,
+   "credit_minted": 17823,
+   "cash_drained": 1982,
+   "sale_gold_in_windows": 2086,
+   "sells": 16,
+   "bought_n": 7,
+   "bought_gold": 2433,
+   "bagbuy_n": 4,
+   "levels": [
+    7
+   ]
+  },
+  "Perugi|1796640244|clone": {
+   "game": "Perugi|1796640244",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 4,
+   "turns": 334,
+   "credit_minted": 4632,
+   "cash_drained": 24,
+   "sale_gold_in_windows": 2104,
+   "sells": 17,
+   "bought_n": 16,
+   "bought_gold": 3662,
+   "bagbuy_n": 0,
+   "levels": [
+    2,
+    3,
+    4
+   ]
+  },
+  "Terpander|1795878419|clone": {
+   "game": "Terpander|1795878419",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 10,
+   "turns": 833,
+   "credit_minted": 43054,
+   "cash_drained": 507,
+   "sale_gold_in_windows": 3604,
+   "sells": 205,
+   "bought_n": 77,
+   "bought_gold": 3023,
+   "bagbuy_n": 0,
+   "levels": [
+    2,
+    3,
+    5
+   ]
+  },
+  "Terpander|1795878419|resale": {
+   "game": "Terpander|1795878419",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 16,
+   "turns": 1777,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 684,
+   "sells": 33,
+   "bought_n": 16,
+   "bought_gold": 408,
+   "bagbuy_n": 0,
+   "levels": [
+    5
+   ]
+  },
+  "beginnerplayer|1785292177|clone": {
+   "game": "beginnerplayer|1785292177",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 3,
+   "turns": 430,
+   "credit_minted": 17569,
+   "cash_drained": 450,
+   "sale_gold_in_windows": 2684,
+   "sells": 100,
+   "bought_n": 113,
+   "bought_gold": 6708,
+   "bagbuy_n": 0,
+   "levels": [
+    5
+   ]
+  },
+  "beginnerplayer|1785292177|resale": {
+   "game": "beginnerplayer|1785292177",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 11,
+   "turns": 827,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 211,
+   "sells": 7,
+   "bought_n": 4,
+   "bought_gold": 216,
+   "bagbuy_n": 0,
+   "levels": [
+    5
+   ]
+  },
+  "beginnerplayer|1786740578|clone": {
+   "game": "beginnerplayer|1786740578",
+   "mech": "clone",
+   "kind": "ascended",
+   "windows": 5,
+   "turns": 764,
+   "credit_minted": 37511,
+   "cash_drained": 12165,
+   "sale_gold_in_windows": 8691,
+   "sells": 50,
+   "bought_n": 48,
+   "bought_gold": 18281,
+   "bagbuy_n": 38,
+   "levels": [
+    2,
+    6
+   ]
+  },
+  "beginnerplayer|1786740578|resale": {
+   "game": "beginnerplayer|1786740578",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 3,
+   "turns": 328,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 0,
+   "sells": 0,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": []
+  },
+  "beginnerplayer|1787381954|clone": {
+   "game": "beginnerplayer|1787381954",
+   "mech": "clone",
+   "kind": "ascended",
+   "windows": 8,
+   "turns": 1161,
+   "credit_minted": 49819,
+   "cash_drained": 16732,
+   "sale_gold_in_windows": 15002,
+   "sells": 159,
+   "bought_n": 130,
+   "bought_gold": 43711,
+   "bagbuy_n": 94,
+   "levels": [
+    5,
+    7
+   ]
+  },
+  "beginnerplayer|1787381954|resale": {
+   "game": "beginnerplayer|1787381954",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 5,
+   "turns": 622,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 0,
+   "sells": 0,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": []
+  },
+  "bobapplepie|1786281139|clone": {
+   "game": "bobapplepie|1786281139",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 8,
+   "turns": 758,
+   "credit_minted": 50629,
+   "cash_drained": 17879,
+   "sale_gold_in_windows": 15264,
+   "sells": 24,
+   "bought_n": 14,
+   "bought_gold": 16048,
+   "bagbuy_n": 11,
+   "levels": [
+    4,
+    5
+   ]
+  },
+  "bobapplepie|1786281139|resale": {
+   "game": "bobapplepie|1786281139",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 3,
+   "turns": 210,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 0,
+   "sells": 0,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": []
+  },
+  "iab|1778195215|clone": {
+   "game": "iab|1778195215",
+   "mech": "clone",
+   "kind": "ascended",
+   "windows": 3,
+   "turns": 342,
+   "credit_minted": 129,
+   "cash_drained": 0,
+   "sale_gold_in_windows": 101,
+   "sells": 9,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    3
+   ]
+  },
+  "iab|1778195215|resale": {
+   "game": "iab|1778195215",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 1,
+   "turns": 56,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 0,
+   "sells": 0,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": []
+  },
+  "khawaga|1797159730|clone": {
+   "game": "khawaga|1797159730",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 2,
+   "turns": 86,
+   "credit_minted": 19774,
+   "cash_drained": 1100,
+   "sale_gold_in_windows": 2294,
+   "sells": 28,
+   "bought_n": 19,
+   "bought_gold": 2948,
+   "bagbuy_n": 0,
+   "levels": [
+    2,
+    6
+   ]
+  },
+  "vikingjs|1784403180|clone": {
+   "game": "vikingjs|1784403180",
+   "mech": "clone",
+   "kind": "near",
+   "windows": 4,
+   "turns": 212,
+   "credit_minted": 500,
+   "cash_drained": 904,
+   "sale_gold_in_windows": 994,
+   "sells": 10,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    7
+   ]
+  },
+  "Brudee|1789802483|resale": {
+   "game": "Brudee|1789802483",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 3,
+   "turns": 669,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 3192,
+   "sells": 21,
+   "bought_n": 1,
+   "bought_gold": 90,
+   "bagbuy_n": 0,
+   "levels": [
+    2,
+    3
+   ]
+  },
+  "Brudee|1789870583|resale": {
+   "game": "Brudee|1789870583",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 1,
+   "turns": 161,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 3000,
+   "sells": 5,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    2
+   ]
+  },
+  "Lemni|1784240799|resale": {
+   "game": "Lemni|1784240799",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 1,
+   "turns": 116,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 496,
+   "sells": 4,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4
+   ]
+  },
+  "Sathar|1781799028|resale": {
+   "game": "Sathar|1781799028",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 1,
+   "turns": 136,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 500,
+   "sells": 5,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4
+   ]
+  },
+  "SlipperyJim|1780167992|resale": {
+   "game": "SlipperyJim|1780167992",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 5,
+   "turns": 747,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 3371,
+   "sells": 30,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4,
+    5
+   ]
+  },
+  "choedev|1796539601|resale": {
+   "game": "choedev|1796539601",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 1,
+   "turns": 61,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 3310,
+   "sells": 5,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    3
+   ]
+  },
+  "choedev|1797420135|resale": {
+   "game": "choedev|1797420135",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 1,
+   "turns": 97,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 2260,
+   "sells": 8,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    2
+   ]
+  },
+  "efot|1779716713|resale": {
+   "game": "efot|1779716713",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 3,
+   "turns": 268,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 6514,
+   "sells": 31,
+   "bought_n": 1,
+   "bought_gold": 113,
+   "bagbuy_n": 0,
+   "levels": [
+    7
+   ]
+  },
+  "efot|1780185659|resale": {
+   "game": "efot|1780185659",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 4,
+   "turns": 293,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 5307,
+   "sells": 45,
+   "bought_n": 1,
+   "bought_gold": 19,
+   "bagbuy_n": 0,
+   "levels": [
+    4,
+    8
+   ]
+  },
+  "efot|1780621924|resale": {
+   "game": "efot|1780621924",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 1,
+   "turns": 52,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 1936,
+   "sells": 4,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    6
+   ]
+  },
+  "efot|1784196324|resale": {
+   "game": "efot|1784196324",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 1,
+   "turns": 88,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 1750,
+   "sells": 5,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    3
+   ]
+  },
+  "efot|1791729823|resale": {
+   "game": "efot|1791729823",
+   "mech": "resale",
+   "kind": "near",
+   "windows": 3,
+   "turns": 294,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 6795,
+   "sells": 46,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4,
+    7
+   ]
+  },
+  "levoittiel|1779949755|resale": {
+   "game": "levoittiel|1779949755",
+   "mech": "resale",
+   "kind": "ascended",
+   "windows": 1,
+   "turns": 108,
+   "credit_minted": null,
+   "cash_drained": null,
+   "sale_gold_in_windows": 800,
+   "sells": 4,
+   "bought_n": 0,
+   "bought_gold": 0,
+   "bagbuy_n": 0,
+   "levels": [
+    4
+   ]
+  }
+ },
+ "trick_totals": {
+  "ascended": {
+   "clone": {
+    "credit_minted": 87459,
+    "cash_drained": 28897,
+    "sale_gold_in_windows": 23794,
+    "sells": 218,
+    "bought_n": 178,
+    "bought_gold": 61992,
+    "bagbuy_n": 132,
+    "games": 3,
+    "accounts": 2
+   },
+   "resale": {
+    "credit_minted": 0,
+    "cash_drained": 0,
+    "sale_gold_in_windows": 21428,
+    "sells": 124,
+    "bought_n": 2,
+    "bought_gold": 132,
+    "bagbuy_n": 0,
+    "games": 10,
+    "accounts": 7
+   }
+  },
+  "near": {
+   "clone": {
+    "credit_minted": 155517,
+    "cash_drained": 25132,
+    "sale_gold_in_windows": 30173,
+    "sells": 401,
+    "bought_n": 246,
+    "bought_gold": 34822,
+    "bagbuy_n": 15,
+    "games": 8,
+    "accounts": 8
+   },
+   "resale": {
+    "credit_minted": 0,
+    "cash_drained": 0,
+    "sale_gold_in_windows": 18698,
+    "sells": 129,
+    "bought_n": 21,
+    "bought_gold": 714,
+    "bagbuy_n": 0,
+    "games": 9,
+    "accounts": 7
+   }
+  }
+ },
+ "trick_share": {
+  "ascended": {
+   "None": {
+    "buys": 586,
+    "buy_gold": 61874,
+    "sell_items": 708,
+    "sell_gold": 76273,
+    "buybag": 3
+   },
+   "clone": {
+    "buys": 178,
+    "buy_gold": 61992,
+    "sell_items": 218,
+    "sell_gold": 23794,
+    "buybag": 132
+   },
+   "resale": {
+    "buys": 2,
+    "buy_gold": 132,
+    "sell_items": 124,
+    "sell_gold": 21428,
+    "buybag": 0
+   }
+  },
+  "near": {
+   "None": {
+    "buys": 870,
+    "buy_gold": 85243,
+    "sell_items": 1424,
+    "sell_gold": 99537,
+    "buybag": 16
+   },
+   "clone": {
+    "buys": 246,
+    "buy_gold": 34822,
+    "sell_items": 401,
+    "sell_gold": 30173,
+    "buybag": 15
+   },
+   "resale": {
+    "buys": 21,
+    "buy_gold": 714,
+    "sell_items": 129,
+    "sell_gold": 18698,
+    "buybag": 0
+   }
+  }
+ },
+ "items": {
+  "ascended": {
+   "info": {
+    "buybacks_removed": 1,
+    "baskets_expanded": 0,
+    "baskets_not_expanded": 2
+   },
+   "buys": 583,
+   "sells": 683,
+   "buy_gold": 60905,
+   "sell_gold": 67262,
+   "buy_accounts": 40,
+   "sell_accounts": 44,
+   "top_bought_n": [
+    [
+     "food ration",
+     30
+    ],
+    [
+     "potion",
+     29
+    ],
+    [
+     "lamp",
+     20
+    ],
+    [
+     "scroll",
+     17
+    ],
+    [
+     "clear potion",
+     16
+    ],
+    [
+     "key",
+     14
+    ],
+    [
+     "scroll of identify",
+     14
+    ],
+    [
+     "tin",
+     13
+    ],
+    [
+     "potion of healing",
+     12
+    ],
+    [
+     "tripe ration",
+     12
+    ],
+    [
+     "blindfold",
+     10
+    ],
+    [
+     "magic marker",
+     8
+    ],
+    [
+     "scroll of magic mapping",
+     8
+    ],
+    [
+     "brass lantern",
+     8
+    ],
+    [
+     "scroll of enchant armor",
+     7
+    ],
+    [
+     "empty bag",
+     7
+    ],
+    [
+     "candle",
+     7
+    ],
+    [
+     "wooden shield",
+     6
+    ],
+    [
+     "scroll of light",
+     6
+    ],
+    [
+     "opera cloak",
+     5
+    ]
+   ],
+   "top_sold_n": [
+    [
+     "orcish helm",
+     28
+    ],
+    [
+     "pair of iron shoes",
+     26
+    ],
+    [
+     "dagger",
+     19
+    ],
+    [
+     "dwarvish cloak",
+     19
+    ],
+    [
+     "dart",
+     17
+    ],
+    [
+     "arrow",
+     12
+    ],
+    [
+     "whistle",
+     11
+    ],
+    [
+     "scroll",
+     11
+    ],
+    [
+     "crossbow bolts",
+     11
+    ],
+    [
+     "wand",
+     10
+    ],
+    [
+     "potion",
+     9
+    ],
+    [
+     "scimitar",
+     9
+    ],
+    [
+     "vellum spellbook",
+     9
+    ],
+    [
+     "ruby",
+     8
+    ],
+    [
+     "bow",
+     8
+    ],
+    [
+     "orcish dagger",
+     8
+    ],
+    [
+     "chrysoberyl stone",
+     7
+    ],
+    [
+     "crossbow",
+     7
+    ],
+    [
+     "dwarvish short sword",
+     6
+    ],
+    [
+     "yellow potion",
+     6
+    ]
+   ],
+   "top_bought_gold": [
+    [
+     "potion",
+     4061
+    ],
+    [
+     "food ration",
+     2368
+    ],
+    [
+     "scroll",
+     2001
+    ],
+    [
+     "ring",
+     1445
+    ],
+    [
+     "scroll of create monster",
+     1201
+    ],
+    [
+     "scroll of magic mapping",
+     1148
+    ],
+    [
+     "red gems",
+     1050
+    ],
+    [
+     "potion of paralysis",
+     1000
+    ],
+    [
+     "potion of gain level",
+     1000
+    ],
+    [
+     "potion of gain ability",
+     1000
+    ],
+    [
+     "lamp",
+     993
+    ],
+    [
+     "dark blue spellbook",
+     933
+    ],
+    [
+     "chrysoberyl stone",
+     933
+    ],
+    [
+     "potion of oil",
+     834
+    ],
+    [
+     "purple-red potion",
+     785
+    ]
+   ],
+   "top_sold_gold": [
+    [
+     "ruby",
+     12840
+    ],
+    [
+     "diamond",
+     10000
+    ],
+    [
+     "black opals",
+     2500
+    ],
+    [
+     "chrysoberyl stone",
+     2283
+    ],
+    [
+     "amethyst stones",
+     2100
+    ],
+    [
+     "garnet stone",
+     1750
+    ],
+    [
+     "citrine stones",
+     1500
+    ],
+    [
+     "sapphire",
+     1500
+    ],
+    [
+     "topaz stone",
+     1350
+    ],
+    [
+     "crystal plate mail",
+     1260
+    ],
+    [
+     "emerald",
+     1250
+    ],
+    [
+     "vellum spellbook",
+     1230
+    ],
+    [
+     "amethyst stone",
+     1200
+    ],
+    [
+     "dark potion",
+     812
+    ],
+    [
+     "citrine stone",
+     750
+    ]
+   ],
+   "buy_classes": {
+    "tool": {
+     "n": 115,
+     "share": 0.19725557461406518,
+     "share_ci": [
+      0.1632183908045977,
+      0.2388663967611336
+     ],
+     "gold": 5380,
+     "gold_share": 0.08833429110910435,
+     "gold_ci": [
+      0.06226682104721472,
+      0.13401148066858012
+     ]
+    },
+    "potion": {
+     "n": 136,
+     "share": 0.2332761578044597,
+     "share_ci": [
+      0.16981132075471697,
+      0.2871452420701169
+     ],
+     "gold": 18384,
+     "gold_share": 0.3018471389869469,
+     "gold_ci": [
+      0.20438747137716715,
+      0.3624463453986423
+     ]
+    },
+    "scroll": {
+     "n": 114,
+     "share": 0.1955403087478559,
+     "share_ci": [
+      0.14285714285714285,
+      0.24096385542168675
+     ],
+     "gold": 12662,
+     "gold_share": 0.207897545357524,
+     "gold_ci": [
+      0.14015679296278266,
+      0.2582315743567379
+     ]
+    },
+    "food": {
+     "n": 77,
+     "share": 0.1320754716981132,
+     "share_ci": [
+      0.0891812865497076,
+      0.19237147595356552
+     ],
+     "gold": 3324,
+     "gold_share": 0.05457679993432395,
+     "gold_ci": [
+      0.03192097119733397,
+      0.08701022438756605
+     ]
+    },
+    "armor": {
+     "n": 53,
+     "share": 0.09090909090909091,
+     "share_ci": [
+      0.061046511627906974,
+      0.1382636655948553
+     ],
+     "gold": 3338,
+     "gold_share": 0.05480666611936623,
+     "gold_ci": [
+      0.025085910652920963,
+      0.09305176641226647
+     ]
+    },
+    "spellbook": {
+     "n": 28,
+     "share": 0.048027444253859346,
+     "share_ci": [
+      0.023758099352051837,
+      0.06635071090047394
+     ],
+     "gold": 6938,
+     "gold_share": 0.11391511370166653,
+     "gold_ci": [
+      0.061810563785016405,
+      0.1588392109071521
+     ]
+    },
+    "wand": {
+     "n": 22,
+     "share": 0.03773584905660377,
+     "share_ci": [
+      0.024128686327077747,
+      0.05240174672489083
+     ],
+     "gold": 3941,
+     "gold_share": 0.06470733108940152,
+     "gold_ci": [
+      0.04075752118443252,
+      0.10376462461684584
+     ]
+    },
+    "ring": {
+     "n": 13,
+     "share": 0.022298456260720412,
+     "share_ci": [
+      0.01125703564727955,
+      0.035555555555555556
+     ],
+     "gold": 2923,
+     "gold_share": 0.04799277563418439,
+     "gold_ci": [
+      0.02092809582685829,
+      0.08795404453237535
+     ]
+    },
+    "amulet": {
+     "n": 7,
+     "share": 0.012006861063464836,
+     "share_ci": [
+      0.002369668246445498,
+      0.02411873840445269
+     ],
+     "gold": 1134,
+     "gold_share": 0.018619160988424595,
+     "gold_ci": [
+      0.0051473426843392095,
+      0.033534462752378744
+     ]
+    },
+    "weapon": {
+     "n": 6,
+     "share": 0.010291595197255575,
+     "share_ci": [
+      0.004552352048558422,
+      0.019083969465648856
+     ],
+     "gold": 236,
+     "gold_share": 0.0038748871192841312,
+     "gold_ci": [
+      0.0009000571657929625,
+      0.008028710966405209
+     ]
+    },
+    "gem": {
+     "n": 4,
+     "share": 0.00686106346483705,
+     "share_ci": [
+      0.0,
+      0.013824884792626729
+     ],
+     "gold": 2113,
+     "gold_share": 0.03469337492816682,
+     "gold_ci": [
+      0.0,
+      0.09732040910526443
+     ]
+    },
+    "other": {
+     "n": 8,
+     "share": 0.0137221269296741,
+     "share_ci": [
+      0.0052173913043478265,
+      0.023504273504273504
+     ],
+     "gold": 532,
+     "gold_share": 0.0087349150316066,
+     "gold_ci": [
+      0.0030516476978292998,
+      0.01816244161262528
+     ]
+    }
+   },
+   "sell_classes": {
+    "tool": {
+     "n": 53,
+     "share": 0.07759882869692533,
+     "share_ci": [
+      0.048154093097913325,
+      0.11094224924012158
+     ],
+     "gold": 888,
+     "gold_share": 0.013202105200559007,
+     "gold_ci": [
+      0.006823633940470902,
+      0.026635736046284133
+     ]
+    },
+    "potion": {
+     "n": 36,
+     "share": 0.0527086383601757,
+     "share_ci": [
+      0.017167381974248927,
+      0.09119170984455958
+     ],
+     "gold": 2870,
+     "gold_share": 0.042668966132437335,
+     "gold_ci": [
+      0.015119413525906917,
+      0.09336672556049197
+     ]
+    },
+    "scroll": {
+     "n": 46,
+     "share": 0.06734992679355783,
+     "share_ci": [
+      0.03829160530191458,
+      0.1027900146842878
+     ],
+     "gold": 2701,
+     "gold_share": 0.040156403318366986,
+     "gold_ci": [
+      0.020124167738872996,
+      0.08277584771311264
+     ]
+    },
+    "food": {
+     "n": 18,
+     "share": 0.02635431918008785,
+     "share_ci": [
+      0.011816838995568686,
+      0.044964028776978415
+     ],
+     "gold": 308,
+     "gold_share": 0.004579108560554251,
+     "gold_ci": [
+      0.0008706144705289365,
+      0.012178036426339045
+     ]
+    },
+    "armor": {
+     "n": 135,
+     "share": 0.19765739385065886,
+     "share_ci": [
+      0.12012987012987013,
+      0.28144329896907216
+     ],
+     "gold": 3645,
+     "gold_share": 0.05419107371175404,
+     "gold_ci": [
+      0.022846321664691745,
+      0.11484496795426988
+     ]
+    },
+    "spellbook": {
+     "n": 86,
+     "share": 0.1259150805270864,
+     "share_ci": [
+      0.07631160572337042,
+      0.1872146118721461
+     ],
+     "gold": 9659,
+     "gold_share": 0.14360262852725164,
+     "gold_ci": [
+      0.0774239528329392,
+      0.2615205307513
+     ]
+    },
+    "wand": {
+     "n": 27,
+     "share": 0.03953147877013177,
+     "share_ci": [
+      0.02356902356902357,
+      0.06093189964157706
+     ],
+     "gold": 2012,
+     "gold_share": 0.02991287799946478,
+     "gold_ci": [
+      0.017748734558356797,
+      0.052998666287688304
+     ]
+    },
+    "ring": {
+     "n": 29,
+     "share": 0.0424597364568082,
+     "share_ci": [
+      0.027737226277372264,
+      0.06726457399103139
+     ],
+     "gold": 2338,
+     "gold_share": 0.034759596800570905,
+     "gold_ci": [
+      0.019629422483627115,
+      0.062085196516827486
+     ]
+    },
+    "amulet": {
+     "n": 1,
+     "share": 0.0014641288433382138,
+     "share_ci": [
+      0.0,
+      0.0048543689320388345
+     ],
+     "gold": 38,
+     "gold_share": 0.0005649549522761738,
+     "gold_ci": [
+      0.0,
+      0.0022091310751104565
+     ]
+    },
+    "weapon": {
+     "n": 158,
+     "share": 0.23133235724743778,
+     "share_ci": [
+      0.14751552795031056,
+      0.3017964071856287
+     ],
+     "gold": 1584,
+     "gold_share": 0.023549701168564717,
+     "gold_ci": [
+      0.009750598844582218,
+      0.04681423595112152
+     ]
+    },
+    "gem": {
+     "n": 73,
+     "share": 0.10688140556368961,
+     "share_ci": [
+      0.05785123966942149,
+      0.17537313432835822
+     ],
+     "gold": 41034,
+     "gold_share": 0.6100621450447504,
+     "gold_ci": [
+      0.3208892867800657,
+      0.7417869075348602
+     ]
+    },
+    "other": {
+     "n": 21,
+     "share": 0.03074670571010249,
+     "share_ci": [
+      0.01971090670170828,
+      0.041928721174004195
+     ],
+     "gold": 185,
+     "gold_share": 0.0027504385834497933,
+     "gold_ci": [
+      0.0009825219264640928,
+      0.006156473284500966
+     ]
+    }
+   },
+   "buy_median": 67,
+   "sell_median": 23,
+   "visits": 474,
+   "visit_median_buy_items": 1,
+   "visit_median_sell_items": 2,
+   "shop_types_buy": [
+    [
+     "general store",
+     254,
+     26439
+    ],
+    [
+     "hardware store",
+     66,
+     3924
+    ],
+    [
+     "second-hand bookstore",
+     54,
+     7990
+    ],
+    [
+     "unknown",
+     49,
+     4542
+    ],
+    [
+     "liquor emporium",
+     46,
+     6664
+    ],
+    [
+     "lighting store",
+     35,
+     2822
+    ],
+    [
+     "delicatessen",
+     34,
+     1470
+    ],
+    [
+     "used armor dealership",
+     20,
+     2040
+    ]
+   ],
+   "shop_types_sell": [
+    [
+     "general store",
+     549,
+     47535
+    ],
+    [
+     "unknown",
+     39,
+     13344
+    ],
+    [
+     "used armor dealership",
+     26,
+     518
+    ],
+    [
+     "rare books",
+     20,
+     2025
+    ],
+    [
+     "hardware store",
+     18,
+     272
+    ],
+    [
+     "lighting store",
+     12,
+     1843
+    ],
+    [
+     "second-hand bookstore",
+     10,
+     777
+    ],
+    [
+     "delicatessen",
+     5,
+     72
+    ]
+   ],
+   "buy_class_by_band": {
+    "1-4": {
+     "wand": 9,
+     "food": 25,
+     "tool": 35,
+     "potion": 63,
+     "scroll": 60,
+     "armor": 29,
+     "weapon": 2,
+     "ring": 6,
+     "other": 5,
+     "spellbook": 13,
+     "amulet": 1,
+     "gem": 2
+    },
+    "5-9": {
+     "food": 50,
+     "tool": 79,
+     "armor": 19,
+     "ring": 5,
+     "scroll": 48,
+     "potion": 66,
+     "amulet": 2,
+     "weapon": 4,
+     "spellbook": 8,
+     "wand": 12,
+     "gem": 2,
+     "other": 2
+    },
+    "10-14": {
+     "amulet": 2,
+     "ring": 1,
+     "tool": 1,
+     "spellbook": 7,
+     "scroll": 5,
+     "potion": 2
+    },
+    "15+": {
+     "armor": 5,
+     "wand": 1,
+     "amulet": 2,
+     "potion": 5,
+     "ring": 1,
+     "scroll": 1,
+     "food": 2,
+     "other": 1
+    }
+   }
+  },
+  "near": {
+   "info": {
+    "buybacks_removed": 3,
+    "baskets_expanded": 3,
+    "baskets_not_expanded": 10
+   },
+   "buys": 857,
+   "sells": 1388,
+   "buy_gold": 78428,
+   "sell_gold": 80819,
+   "buy_accounts": 75,
+   "sell_accounts": 72,
+   "top_bought_n": [
+    [
+     "scroll of identify",
+     51
+    ],
+    [
+     "lamp",
+     49
+    ],
+    [
+     "food ration",
+     47
+    ],
+    [
+     "tin",
+     35
+    ],
+    [
+     "potion",
+     30
+    ],
+    [
+     "tripe ration",
+     24
+    ],
+    [
+     "key",
+     23
+    ],
+    [
+     "candle",
+     21
+    ],
+    [
+     "scroll",
+     20
+    ],
+    [
+     "clear potion",
+     18
+    ],
+    [
+     "potion of healing",
+     16
+    ],
+    [
+     "empty bag",
+     15
+    ],
+    [
+     "scroll of enchant armor",
+     13
+    ],
+    [
+     "blindfold",
+     12
+    ],
+    [
+     "magic marker",
+     12
+    ],
+    [
+     "lock pick",
+     8
+    ],
+    [
+     "towel",
+     8
+    ],
+    [
+     "whistle",
+     7
+    ],
+    [
+     "scroll of enchant weapon",
+     7
+    ],
+    [
+     "pair of combat boots",
+     7
+    ]
+   ],
+   "top_sold_n": [
+    [
+     "dagger",
+     51
+    ],
+    [
+     "dwarvish cloak",
+     50
+    ],
+    [
+     "arrow",
+     44
+    ],
+    [
+     "dart",
+     39
+    ],
+    [
+     "orcish helm",
+     33
+    ],
+    [
+     "bow",
+     32
+    ],
+    [
+     "pair of iron shoes",
+     28
+    ],
+    [
+     "whistle",
+     24
+    ],
+    [
+     "orcish dagger",
+     23
+    ],
+    [
+     "crossbow bolts",
+     22
+    ],
+    [
+     "crossbow",
+     20
+    ],
+    [
+     "scroll",
+     19
+    ],
+    [
+     "sling",
+     14
+    ],
+    [
+     "spellbook of healing",
+     12
+    ],
+    [
+     "aklys",
+     12
+    ],
+    [
+     "scroll of charging",
+     12
+    ],
+    [
+     "flail",
+     11
+    ],
+    [
+     "short sword",
+     10
+    ],
+    [
+     "ring mail",
+     10
+    ],
+    [
+     "spear",
+     10
+    ]
+   ],
+   "top_bought_gold": [
+    [
+     "amber stone",
+     3999
+    ],
+    [
+     "food ration",
+     3945
+    ],
+    [
+     "potion",
+     3552
+    ],
+    [
+     "lamp",
+     2947
+    ],
+    [
+     "scroll of enchant armor",
+     2096
+    ],
+    [
+     "scroll",
+     2057
+    ],
+    [
+     "potion of gain ability",
+     1850
+    ],
+    [
+     "jade stones",
+     1600
+    ],
+    [
+     "empty bag",
+     1408
+    ],
+    [
+     "scroll of identify",
+     1344
+    ],
+    [
+     "candle",
+     1301
+    ],
+    [
+     "bronze spellbook",
+     989
+    ],
+    [
+     "smoky potion",
+     934
+    ],
+    [
+     "scroll of genocide",
+     933
+    ],
+    [
+     "scroll of charging",
+     900
+    ]
+   ],
+   "top_sold_gold": [
+    [
+     "diamond",
+     4818
+    ],
+    [
+     "turquoise stone",
+     2528
+    ],
+    [
+     "arrow",
+     2344
+    ],
+    [
+     "amber stone",
+     1924
+    ],
+    [
+     "scroll of charging",
+     1697
+    ],
+    [
+     "some items inside the contents of an uncursed sack",
+     1538
+    ],
+    [
+     "cloth spellbook",
+     1450
+    ],
+    [
+     "plate mail",
+     1410
+    ],
+    [
+     "dwarvish cloak",
+     1305
+    ],
+    [
+     "scroll",
+     1285
+    ],
+    [
+     "black opal",
+     1250
+    ],
+    [
+     "spellbook of stone to flesh",
+     1200
+    ],
+    [
+     "elven mithril-coat",
+     1080
+    ],
+    [
+     "pink spellbook",
+     1050
+    ],
+    [
+     "spellbook of haste self",
+     1050
+    ]
+   ],
+   "buy_classes": {
+    "tool": {
+     "n": 194,
+     "share": 0.22637106184364061,
+     "share_ci": [
+      0.19855595667870035,
+      0.25605095541401274
+     ],
+     "gold": 10329,
+     "gold_share": 0.13170041311776406,
+     "gold_ci": [
+      0.0949201212425078,
+      0.1710198431010614
+     ]
+    },
+    "potion": {
+     "n": 138,
+     "share": 0.16102683780630106,
+     "share_ci": [
+      0.125,
+      0.20166898470097358
+     ],
+     "gold": 16946,
+     "gold_share": 0.2160707910440149,
+     "gold_ci": [
+      0.15902250170637008,
+      0.27926366027077043
+     ]
+    },
+    "scroll": {
+     "n": 153,
+     "share": 0.17852975495915985,
+     "share_ci": [
+      0.14067278287461774,
+      0.21631205673758866
+     ],
+     "gold": 14378,
+     "gold_share": 0.18332738307747234,
+     "gold_ci": [
+      0.13754182467097925,
+      0.2369768374302193
+     ]
+    },
+    "food": {
+     "n": 156,
+     "share": 0.18203033838973162,
+     "share_ci": [
+      0.15311004784688995,
+      0.21428571428571427
+     ],
+     "gold": 6554,
+     "gold_share": 0.08356709338501556,
+     "gold_ci": [
+      0.0583612187389926,
+      0.1117472128699252
+     ]
+    },
+    "armor": {
+     "n": 102,
+     "share": 0.11901983663943991,
+     "share_ci": [
+      0.09268292682926829,
+      0.1491891891891892
+     ],
+     "gold": 5889,
+     "gold_share": 0.07508797878308768,
+     "gold_ci": [
+      0.05257183041993169,
+      0.10187091891511343
+     ]
+    },
+    "spellbook": {
+     "n": 29,
+     "share": 0.0338389731621937,
+     "share_ci": [
+      0.0219256434699714,
+      0.04519774011299435
+     ],
+     "gold": 6716,
+     "gold_share": 0.08563268220533483,
+     "gold_ci": [
+      0.052912788693553946,
+      0.12388739998826268
+     ]
+    },
+    "wand": {
+     "n": 19,
+     "share": 0.022170361726954493,
+     "share_ci": [
+      0.010638297872340425,
+      0.03343782654127482
+     ],
+     "gold": 4157,
+     "gold_share": 0.05300402917325445,
+     "gold_ci": [
+      0.029054966749792185,
+      0.08173639780639595
+     ]
+    },
+    "ring": {
+     "n": 7,
+     "share": 0.008168028004667444,
+     "share_ci": [
+      0.0035842293906810036,
+      0.013186813186813187
+     ],
+     "gold": 1417,
+     "gold_share": 0.018067526903656858,
+     "gold_ci": [
+      0.008926486946729472,
+      0.03016176726387198
+     ]
+    },
+    "amulet": {
+     "n": 11,
+     "share": 0.012835472578763127,
+     "share_ci": [
+      0.007194244604316547,
+      0.018633540372670808
+     ],
+     "gold": 2025,
+     "gold_share": 0.025819860253990922,
+     "gold_ci": [
+      0.01355937456416296,
+      0.0379602006009474
+     ]
+    },
+    "weapon": {
+     "n": 16,
+     "share": 0.01866977829638273,
+     "share_ci": [
+      0.011764705882352941,
+      0.02653631284916201
+     ],
+     "gold": 1231,
+     "gold_share": 0.015695924924771766,
+     "gold_ci": [
+      0.004152541219077183,
+      0.03084691152461374
+     ]
+    },
+    "gem": {
+     "n": 9,
+     "share": 0.010501750291715286,
+     "share_ci": [
+      0.0023391812865497076,
+      0.0244173140954495
+     ],
+     "gold": 7235,
+     "gold_share": 0.09225021675932064,
+     "gold_ci": [
+      3.503076869183433e-05,
+      0.19140589466023833
+     ]
+    },
+    "other": {
+     "n": 23,
+     "share": 0.026837806301050177,
+     "share_ci": [
+      0.017421602787456445,
+      0.03687943262411347
+     ],
+     "gold": 1551,
+     "gold_share": 0.01977610037231601,
+     "gold_ci": [
+      0.010610679750392989,
+      0.028676924510500506
+     ]
+    }
+   },
+   "sell_classes": {
+    "tool": {
+     "n": 127,
+     "share": 0.0914985590778098,
+     "share_ci": [
+      0.07284299858557285,
+      0.1120162932790224
+     ],
+     "gold": 4110,
+     "gold_share": 0.05085437830213192,
+     "gold_ci": [
+      0.020262362235443285,
+      0.09001731102135026
+     ]
+    },
+    "potion": {
+     "n": 49,
+     "share": 0.035302593659942365,
+     "share_ci": [
+      0.01981833195706028,
+      0.05399568034557235
+     ],
+     "gold": 3233,
+     "gold_share": 0.04000296959873297,
+     "gold_ci": [
+      0.023255813953488372,
+      0.06301124744376278
+     ]
+    },
+    "scroll": {
+     "n": 139,
+     "share": 0.10014409221902017,
+     "share_ci": [
+      0.06428571428571428,
+      0.13971880492091387
+     ],
+     "gold": 9424,
+     "gold_share": 0.11660624358133607,
+     "gold_ci": [
+      0.07298858966603392,
+      0.179157394485724
+     ]
+    },
+    "food": {
+     "n": 24,
+     "share": 0.01729106628242075,
+     "share_ci": [
+      0.010869565217391304,
+      0.026019690576652602
+     ],
+     "gold": 289,
+     "gold_share": 0.0035758918076194955,
+     "gold_ci": [
+      0.0018869365094946718,
+      0.0060759409385247945
+     ]
+    },
+    "armor": {
+     "n": 270,
+     "share": 0.19452449567723343,
+     "share_ci": [
+      0.15483383685800603,
+      0.2297486033519553
+     ],
+     "gold": 8440,
+     "gold_share": 0.10443088877615413,
+     "gold_ci": [
+      0.07741319276525777,
+      0.14547921921263296
+     ]
+    },
+    "spellbook": {
+     "n": 222,
+     "share": 0.15994236311239193,
+     "share_ci": [
+      0.12373225152129817,
+      0.20586275816122585
+     ],
+     "gold": 25945,
+     "gold_share": 0.32102599636224155,
+     "gold_ci": [
+      0.25290063852982403,
+      0.3960778767736765
+     ]
+    },
+    "wand": {
+     "n": 30,
+     "share": 0.021613832853025938,
+     "share_ci": [
+      0.01296456352636128,
+      0.030035335689045935
+     ],
+     "gold": 2113,
+     "gold_share": 0.02614484217820067,
+     "gold_ci": [
+      0.014168905501693727,
+      0.03964621792564406
+     ]
+    },
+    "ring": {
+     "n": 51,
+     "share": 0.03674351585014409,
+     "share_ci": [
+      0.0231023102310231,
+      0.051258992805755396
+     ],
+     "gold": 3917,
+     "gold_share": 0.04846632598770091,
+     "gold_ci": [
+      0.03156129795837854,
+      0.06870461993188974
+     ]
+    },
+    "amulet": {
+     "n": 7,
+     "share": 0.005043227665706052,
+     "share_ci": [
+      0.0016778523489932886,
+      0.008946322067594433
+     ],
+     "gold": 508,
+     "gold_share": 0.006285650651455722,
+     "gold_ci": [
+      0.0024892292963140258,
+      0.01105629570269458
+     ]
+    },
+    "weapon": {
+     "n": 377,
+     "share": 0.2716138328530259,
+     "share_ci": [
+      0.21735849056603773,
+      0.3201196709050112
+     ],
+     "gold": 7414,
+     "gold_share": 0.09173585419270221,
+     "gold_ci": [
+      0.05260643610938201,
+      0.13552738501543962
+     ]
+    },
+    "gem": {
+     "n": 44,
+     "share": 0.03170028818443804,
+     "share_ci": [
+      0.020626432391138275,
+      0.04548736462093863
+     ],
+     "gold": 14799,
+     "gold_share": 0.18311288187183708,
+     "gold_ci": [
+      0.0790564129335378,
+      0.2671943058435737
+     ]
+    },
+    "other": {
+     "n": 48,
+     "share": 0.0345821325648415,
+     "share_ci": [
+      0.026807084729535663,
+      0.04437140509449466
+     ],
+     "gold": 627,
+     "gold_share": 0.007758076689887279,
+     "gold_ci": [
+      0.004421983575489577,
+      0.012016305670479436
+     ]
+    }
+   },
+   "buy_median": 60,
+   "sell_median": 25.0,
+   "visits": 765,
+   "visit_median_buy_items": 1.0,
+   "visit_median_sell_items": 2,
+   "shop_types_buy": [
+    [
+     "general store",
+     345,
+     40513
+    ],
+    [
+     "unknown",
+     126,
+     10487
+    ],
+    [
+     "hardware store",
+     101,
+     5856
+    ],
+    [
+     "delicatessen",
+     81,
+     3805
+    ],
+    [
+     "lighting store",
+     52,
+     3599
+    ],
+    [
+     "second-hand bookstore",
+     45,
+     3929
+    ],
+    [
+     "used armor dealership",
+     43,
+     2774
+    ],
+    [
+     "liquor emporium",
+     34,
+     4025
+    ]
+   ],
+   "shop_types_sell": [
+    [
+     "general store",
+     938,
+     56798
+    ],
+    [
+     "used armor dealership",
+     131,
+     3347
+    ],
+    [
+     "unknown",
+     91,
+     5972
+    ],
+    [
+     "hardware store",
+     85,
+     1588
+    ],
+    [
+     "second-hand bookstore",
+     40,
+     2988
+    ],
+    [
+     "rare books",
+     34,
+     5036
+    ],
+    [
+     "antique weapons outlet",
+     29,
+     296
+    ],
+    [
+     "lighting store",
+     16,
+     414
+    ]
+   ],
+   "buy_class_by_band": {
+    "1-4": {
+     "food": 53,
+     "armor": 70,
+     "scroll": 42,
+     "potion": 40,
+     "tool": 32,
+     "ring": 3,
+     "gem": 3,
+     "other": 11,
+     "weapon": 7,
+     "spellbook": 4,
+     "wand": 4,
+     "amulet": 1
+    },
+    "5-9": {
+     "food": 91,
+     "other": 10,
+     "tool": 162,
+     "scroll": 81,
+     "potion": 62,
+     "weapon": 9,
+     "armor": 24,
+     "spellbook": 22,
+     "amulet": 5,
+     "wand": 12,
+     "gem": 6,
+     "ring": 4
+    },
+    "10-14": {
+     "potion": 23,
+     "scroll": 18,
+     "food": 4,
+     "armor": 7,
+     "amulet": 2,
+     "wand": 3,
+     "spellbook": 2
+    },
+    "15+": {
+     "scroll": 12,
+     "other": 2,
+     "spellbook": 1,
+     "amulet": 3,
+     "food": 8,
+     "armor": 1,
+     "potion": 13
+    }
+   }
+  }
+ },
+ "remaining_bag_credit_accounts": [
+  {
+   "account": "efot",
+   "games": 9,
+   "sellbag": 42,
+   "buybag": 4,
+   "cradd": 52,
+   "crred": 2,
+   "sellbag_gold": 18455,
+   "cradd_gold": 206229
+  },
+  {
+   "account": "choedev",
+   "games": 5,
+   "sellbag": 5,
+   "buybag": 2,
+   "cradd": 35,
+   "crred": 1,
+   "sellbag_gold": 1848,
+   "cradd_gold": 40635
+  },
+  {
+   "account": "nnnet",
+   "games": 1,
+   "sellbag": 0,
+   "buybag": 0,
+   "cradd": 11,
+   "crred": 1,
+   "sellbag_gold": 0,
+   "cradd_gold": 6956
+  },
+  {
+   "account": "Brudee",
+   "games": 3,
+   "sellbag": 5,
+   "buybag": 2,
+   "cradd": 1,
+   "crred": 0,
+   "sellbag_gold": 6567,
+   "cradd_gold": 25
+  },
+  {
+   "account": "Lemni",
+   "games": 1,
+   "sellbag": 2,
+   "buybag": 0,
+   "cradd": 5,
+   "crred": 2,
+   "sellbag_gold": 134,
+   "cradd_gold": 20721
+  },
+  {
+   "account": "Arakanox",
+   "games": 3,
+   "sellbag": 0,
+   "buybag": 3,
+   "cradd": 0,
+   "crred": 0,
+   "sellbag_gold": 0,
+   "cradd_gold": 0
+  },
+  {
+   "account": "PawnOfGerald",
+   "games": 1,
+   "sellbag": 0,
+   "buybag": 3,
+   "cradd": 0,
+   "crred": 0,
+   "sellbag_gold": 0,
+   "cradd_gold": 0
+  }
+ ],
+ "remaining_visits": [
+  [
+   "nnnet|1785161421",
+   6,
+   "Pakka Pakka's general store",
+   5400,
+   {
+    "sell": 21,
+    "cradd": 5,
+    "buy": 2
+   }
+  ],
+  [
+   "Brudee|1789186867",
+   6,
+   null,
+   3000,
+   {
+    "buy": 4,
+    "buybag": 1,
+    "sellbag": 2,
+    "sell": 3
+   }
+  ],
+  [
+   "efot|1781393377",
+   2,
+   "Tuktoyaktuk's general store",
+   600,
+   {
+    "cradd": 3,
+    "sellbag": 2,
+    "buy": 3
+   }
+  ],
+  [
+   "efot|1791729823",
+   4,
+   "Touverac's antique weapons outlet",
+   2640,
+   {
+    "cradd": 2,
+    "sellbag": 3,
+    "crred": 1,
+    "buybag": 1,
+    "buy": 1
+   }
+  ],
+  [
+   "choedev|1795878313",
+   7,
+   null,
+   1920,
+   {
+    "cradd": 5,
+    "sell": 1,
+    "buy": 1
+   }
+  ],
+  [
+   "efot|1780185659",
+   8,
+   "Pengalengan's delicatessen",
+   5160,
+   {
+    "cradd": 3,
+    "sellbag": 4
+   }
+  ],
+  [
+   "efot|1791729823",
+   7,
+   "Kabalebo's general store",
+   4320,
+   {
+    "cradd": 2,
+    "sellbag": 3,
+    "buy": 1,
+    "buybag": 1
+   }
+  ],
+  [
+   "choedev|1796539601",
+   2,
+   null,
+   960,
+   {
+    "cradd": 3,
+    "sellbag": 3
+   }
+  ],
+  [
+   "efot|1791037683",
+   3,
+   "Inuvik's general store",
+   3000,
+   {
+    "cradd": 3,
+    "sellbag": 3
+   }
+  ],
+  [
+   "efot|1791729823",
+   7,
+   "Ymla's hardware store",
+   3240,
+   {
+    "cradd": 2,
+    "sellbag": 4
+   }
+  ],
+  [
+   "nnnet|1785161421",
+   6,
+   "Pakka Pakka's general store",
+   5520,
+   {
+    "cradd": 4,
+    "buy": 1
+   }
+  ],
+  [
+   "choedev|1797420135",
+   7,
+   "Ouiatchouane's general store",
+   2280,
+   {
+    "cradd": 4
+   }
+  ],
+  [
+   "PawnOfGerald|1797854293",
+   8,
+   null,
+   31920,
+   {
+    "buybag": 3
+   }
+  ],
+  [
+   "efot|1791729823",
+   7,
+   "Enniscorthy's rare books",
+   4560,
+   {
+    "sellbag": 3
+   }
+  ]
+ ]
+}

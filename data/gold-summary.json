@@ -1,0 +1,5183 @@
+{
+ "method_notes": {
+  "ledger games": 794
+ },
+ "ascended": {
+  "games": 334,
+  "accounts": 124,
+  "observed_turns_total": 1490824,
+  "game_turns_total": 20427567,
+  "observed_share_of_all_turns": 0.073,
+  "median_game_coverage": 0.023,
+  "games_cov_ge_50": 9,
+  "games_cov_ge_90": 3,
+  "games_with_any_gold_obs": 234,
+  "external_in_total": 2337245,
+  "external_in_per_1000_obs_turns": 1567.8,
+  "external_in_mix": {
+   "floor gold": 0.714,
+   "unlabelled rise": 0.189,
+   "monster drop (kill nearby)": 0.046,
+   "sale: container contents": 0.019,
+   "sale: other items": 0.011,
+   "sale: gems": 0.011,
+   "vault gold": 0.01,
+   "credit/refund": 0.001,
+   "priest ale": 0.0
+  },
+  "external_in_mix_ci": {
+   "floor gold": [
+    0.582,
+    0.817
+   ],
+   "unlabelled rise": [
+    0.083,
+    0.335
+   ],
+   "sale: other items": [
+    0.007,
+    0.017
+   ],
+   "sale: gems": [
+    0.002,
+    0.025
+   ],
+   "monster drop (kill nearby)": [
+    0.02,
+    0.075
+   ],
+   "priest ale": [
+    0.0,
+    0.0
+   ],
+   "sale: container contents": [
+    0.0,
+    0.037
+   ],
+   "credit/refund": [
+    0.0,
+    0.003
+   ]
+  },
+  "external_out_total": 2236253,
+  "external_out_mix": {
+   "priest donation": 0.484,
+   "unlabelled fall": 0.336,
+   "dropped": 0.159,
+   "theft (leprechaun/nymph)": 0.016,
+   "shop purchase": 0.005
+  },
+  "container_moves": {
+   "put_in": 2535664,
+   "taken_out": 2452101
+  },
+  "by_band": {
+   "1-4": {
+    "obs_turns": 414430,
+    "in_per_1000": 466.0,
+    "mix": {
+     "floor gold": 0.641,
+     "unlabelled rise": 0.17,
+     "sale: other items": 0.077,
+     "sale: gems": 0.047,
+     "sale: container contents": 0.038
+    }
+   },
+   "5-9": {
+    "obs_turns": 439528,
+    "in_per_1000": 1139.3,
+    "mix": {
+     "floor gold": 0.658,
+     "unlabelled rise": 0.194,
+     "sale: container contents": 0.074,
+     "monster drop (kill nearby)": 0.026,
+     "sale: gems": 0.023
+    }
+   },
+   "10-14": {
+    "obs_turns": 143960,
+    "in_per_1000": 1840.7,
+    "mix": {
+     "floor gold": 0.892,
+     "monster drop (kill nearby)": 0.044,
+     "unlabelled rise": 0.039,
+     "vault gold": 0.014,
+     "sale: gems": 0.008
+    }
+   },
+   "15-19": {
+    "obs_turns": 56286,
+    "in_per_1000": 3144.7,
+    "mix": {
+     "floor gold": 0.756,
+     "unlabelled rise": 0.117,
+     "monster drop (kill nearby)": 0.079,
+     "vault gold": 0.038,
+     "sale: gems": 0.01
+    }
+   },
+   "20-24": {
+    "obs_turns": 61977,
+    "in_per_1000": 4519.2,
+    "mix": {
+     "floor gold": 0.812,
+     "monster drop (kill nearby)": 0.123,
+     "vault gold": 0.039,
+     "unlabelled rise": 0.025
+    }
+   },
+   "25-29": {
+    "obs_turns": 82179,
+    "in_per_1000": 1491.6,
+    "mix": {
+     "floor gold": 0.734,
+     "unlabelled rise": 0.254,
+     "monster drop (kill nearby)": 0.012
+    }
+   },
+   "30+": {
+    "obs_turns": 230832,
+    "in_per_1000": 1700.3,
+    "mix": {
+     "unlabelled rise": 0.583,
+     "floor gold": 0.386,
+     "monster drop (kill nearby)": 0.031
+    }
+   }
+  },
+  "by_stage_thousand_turns": {
+   "0": {
+    "floor gold": 153053,
+    "unlabelled rise": 50175,
+    "sale: container contents": 44325,
+    "sale: other items": 23560
+   },
+   "10": {
+    "floor gold": 224003,
+    "unlabelled rise": 66854,
+    "sale: gems": 16971,
+    "monster drop (kill nearby)": 14401
+   },
+   "20": {
+    "floor gold": 354636,
+    "unlabelled rise": 22044,
+    "vault gold": 10977,
+    "monster drop (kill nearby)": 10170
+   },
+   "30": {
+    "floor gold": 683896,
+    "unlabelled rise": 125024,
+    "monster drop (kill nearby)": 32006,
+    "sale: other items": 793
+   },
+   "40": {
+    "floor gold": 126571,
+    "unlabelled rise": 61113,
+    "monster drop (kill nearby)": 23858,
+    "sale: other items": 15
+   },
+   "50": {
+    "floor gold": 50534,
+    "unlabelled rise": 30571,
+    "monster drop (kill nearby)": 2438,
+    "vault gold": 622
+   },
+   "60": {
+    "unlabelled rise": 76649,
+    "floor gold": 31393,
+    "monster drop (kill nearby)": 5745
+   },
+   "70": {
+    "floor gold": 44110,
+    "monster drop (kill nearby)": 12263,
+    "unlabelled rise": 8899,
+    "priest ale": 2
+   }
+  },
+  "sales": {
+   "share_of_external_in": 0.0404,
+   "share_ci": [
+    0.019,
+    0.064
+   ],
+   "amount": {
+    "sale: other items": 25312,
+    "sale: gems": 24770,
+    "sale: container contents": 44325
+   },
+   "count": {
+    "sale: other items": 381,
+    "sale: gems": 37,
+    "sale: container contents": 271
+   }
+  },
+  "deep_floor_vault_drop_share": 0.4,
+  "deep_share_ci": [
+   0.3,
+   0.507
+  ],
+  "n_cov50": 9,
+  "cov50_median_external_in": 73303,
+  "cov50_median_by_source": {
+   "floor gold": 51600,
+   "unlabelled rise": 6229,
+   "sale: other items": 77,
+   "sale: gems": 0,
+   "monster drop (kill nearby)": 602,
+   "priest ale": 0,
+   "sale: container contents": 0,
+   "credit/refund": 0,
+   "vault gold": 0
+  },
+  "peak_carried_gold_median": 871,
+  "containers": {
+   "games_with_gold_put": 93,
+   "put_total_observed": 2535664,
+   "take_total_observed": 399806,
+   "games_with_look_inside": 112,
+   "games_with_menu_gold_anchor": 19,
+   "median_looks_per_game_with_container": 4.0
+  },
+  "end_state": {
+   "games_with_dumplog": 323,
+   "median_carried": 0,
+   "median_in_containers": 171,
+   "median_total": 393,
+   "median_xlog_gold": 393,
+   "share_more_in_containers_than_carried": 0.545,
+   "share_with_container_gold_ge_1000": 0.424,
+   "xlog_vs_carried_equal_share": 0.44,
+   "carried_ci": [
+    0,
+    0.0
+   ],
+   "container_ci": [
+    0,
+    1585
+   ]
+  },
+  "big_spends_ge500": {
+   "dropped": {
+    "n": 121,
+    "total": 339086,
+    "median": 1592,
+    "max": 30000
+   },
+   "put into container": {
+    "n": 451,
+    "total": 2454166,
+    "median": 2278,
+    "max": 104904
+   },
+   "priest donation": {
+    "n": 137,
+    "total": 1079502,
+    "median": 5832,
+    "max": 44982
+   },
+   "unlabelled fall": {
+    "n": 135,
+    "total": 709259,
+    "median": 1721,
+    "max": 71003
+   },
+   "theft (leprechaun/nymph)": {
+    "n": 14,
+    "total": 31932,
+    "median": 1167.5,
+    "max": 9589
+   },
+   "shop purchase": {
+    "n": 1,
+    "total": 600,
+    "median": 600,
+    "max": 600
+   }
+  },
+  "largest_spends": [
+   [
+    104904,
+    "put into container",
+    24,
+    17
+   ],
+   [
+    78352,
+    "put into container",
+    4,
+    29
+   ],
+   [
+    71003,
+    "unlabelled fall",
+    30,
+    27
+   ],
+   [
+    71003,
+    "put into container",
+    22,
+    27
+   ],
+   [
+    65382,
+    "unlabelled fall",
+    31,
+    21
+   ],
+   [
+    62156,
+    "unlabelled fall",
+    43,
+    26
+   ],
+   [
+    59426,
+    "unlabelled fall",
+    21,
+    22
+   ],
+   [
+    54023,
+    "put into container",
+    0,
+    18
+   ]
+  ]
+ },
+ "near": {
+  "games": 460,
+  "accounts": 213,
+  "observed_turns_total": 1938176,
+  "game_turns_total": 17328492,
+  "observed_share_of_all_turns": 0.112,
+  "median_game_coverage": 0.058,
+  "games_cov_ge_50": 43,
+  "games_cov_ge_90": 19,
+  "games_with_any_gold_obs": 347,
+  "external_in_total": 2411547,
+  "external_in_per_1000_obs_turns": 1244.2,
+  "external_in_mix": {
+   "floor gold": 0.648,
+   "unlabelled rise": 0.196,
+   "monster drop (kill nearby)": 0.066,
+   "vault gold": 0.046,
+   "sale: other items": 0.019,
+   "sale: container contents": 0.017,
+   "credit/refund": 0.005,
+   "sale: gems": 0.003
+  },
+  "external_in_mix_ci": {
+   "floor gold": [
+    0.55,
+    0.74
+   ],
+   "unlabelled rise": [
+    0.111,
+    0.301
+   ],
+   "monster drop (kill nearby)": [
+    0.042,
+    0.094
+   ],
+   "sale: other items": [
+    0.013,
+    0.026
+   ],
+   "sale: container contents": [
+    0.004,
+    0.036
+   ],
+   "sale: gems": [
+    0.001,
+    0.006
+   ],
+   "vault gold": [
+    0.024,
+    0.069
+   ],
+   "credit/refund": [
+    0.0,
+    0.013
+   ]
+  },
+  "external_out_total": 1614100,
+  "external_out_mix": {
+   "unlabelled fall": 0.365,
+   "priest donation": 0.359,
+   "dropped": 0.198,
+   "theft (leprechaun/nymph)": 0.059,
+   "shop purchase": 0.018
+  },
+  "container_moves": {
+   "put_in": 1827261,
+   "taken_out": 1105590
+  },
+  "by_band": {
+   "1-4": {
+    "obs_turns": 549042,
+    "in_per_1000": 572.4,
+    "mix": {
+     "floor gold": 0.56,
+     "unlabelled rise": 0.145,
+     "monster drop (kill nearby)": 0.134,
+     "sale: other items": 0.062,
+     "sale: container contents": 0.052
+    }
+   },
+   "5-9": {
+    "obs_turns": 689859,
+    "in_per_1000": 901.2,
+    "mix": {
+     "floor gold": 0.67,
+     "unlabelled rise": 0.165,
+     "sale: container contents": 0.041,
+     "sale: other items": 0.041,
+     "monster drop (kill nearby)": 0.031
+    }
+   },
+   "10-14": {
+    "obs_turns": 210194,
+    "in_per_1000": 1967.9,
+    "mix": {
+     "floor gold": 0.76,
+     "unlabelled rise": 0.126,
+     "monster drop (kill nearby)": 0.06,
+     "vault gold": 0.052,
+     "credit/refund": 0.002
+    }
+   },
+   "15-19": {
+    "obs_turns": 132679,
+    "in_per_1000": 1948.6,
+    "mix": {
+     "floor gold": 0.756,
+     "unlabelled rise": 0.093,
+     "monster drop (kill nearby)": 0.079,
+     "vault gold": 0.072,
+     "sale: other items": 0.0
+    }
+   },
+   "20-24": {
+    "obs_turns": 118320,
+    "in_per_1000": 3531.3,
+    "mix": {
+     "floor gold": 0.443,
+     "unlabelled rise": 0.438,
+     "vault gold": 0.069,
+     "monster drop (kill nearby)": 0.05
+    }
+   },
+   "25-29": {
+    "obs_turns": 82088,
+    "in_per_1000": 1225.1,
+    "mix": {
+     "floor gold": 0.461,
+     "unlabelled rise": 0.351,
+     "vault gold": 0.127,
+     "monster drop (kill nearby)": 0.061
+    }
+   },
+   "30+": {
+    "obs_turns": 102466,
+    "in_per_1000": 854.3,
+    "mix": {
+     "floor gold": 0.692,
+     "monster drop (kill nearby)": 0.165,
+     "unlabelled rise": 0.143
+    }
+   }
+  },
+  "by_stage_thousand_turns": {
+   "0": {
+    "floor gold": 479933,
+    "unlabelled rise": 138838,
+    "monster drop (kill nearby)": 56188,
+    "sale: other items": 43589
+   },
+   "10": {
+    "floor gold": 324467,
+    "vault gold": 49904,
+    "unlabelled rise": 48702,
+    "monster drop (kill nearby)": 45192
+   },
+   "20": {
+    "floor gold": 322695,
+    "unlabelled rise": 63147,
+    "monster drop (kill nearby)": 32148,
+    "vault gold": 9817
+   },
+   "30": {
+    "floor gold": 167337,
+    "unlabelled rise": 22337,
+    "vault gold": 14013,
+    "monster drop (kill nearby)": 3747
+   },
+   "40": {
+    "floor gold": 212430,
+    "unlabelled rise": 34401,
+    "monster drop (kill nearby)": 17387
+   },
+   "50": {
+    "unlabelled rise": 154476,
+    "floor gold": 22036,
+    "monster drop (kill nearby)": 1764
+   },
+   "60": {
+    "floor gold": 19657,
+    "monster drop (kill nearby)": 2718,
+    "unlabelled rise": 115
+   },
+   "70": {
+    "floor gold": 13015,
+    "unlabelled rise": 11706,
+    "monster drop (kill nearby)": 105
+   }
+  },
+  "sales": {
+   "share_of_external_in": 0.0392,
+   "share_ci": [
+    0.022,
+    0.062
+   ],
+   "amount": {
+    "sale: other items": 45323,
+    "sale: container contents": 42118,
+    "sale: gems": 7002
+   },
+   "count": {
+    "sale: other items": 843,
+    "sale: container contents": 125,
+    "sale: gems": 23
+   }
+  },
+  "deep_floor_vault_drop_share": 0.402,
+  "deep_share_ci": [
+   0.334,
+   0.481
+  ],
+  "n_cov50": 43,
+  "cov50_median_external_in": 18892,
+  "cov50_median_by_source": {
+   "floor gold": 9227,
+   "unlabelled rise": 277,
+   "monster drop (kill nearby)": 523,
+   "sale: other items": 100,
+   "sale: container contents": 0,
+   "sale: gems": 0,
+   "vault gold": 0,
+   "credit/refund": 0
+  },
+  "peak_carried_gold_median": 1190.0,
+  "containers": {
+   "games_with_gold_put": 146,
+   "put_total_observed": 1827261,
+   "take_total_observed": 206880,
+   "games_with_look_inside": 158,
+   "games_with_menu_gold_anchor": 20,
+   "median_looks_per_game_with_container": 2.0
+  },
+  "end_state": {
+   "games_with_dumplog": 257,
+   "median_carried": 0,
+   "median_in_containers": 1423,
+   "median_total": 2195,
+   "median_xlog_gold": 179,
+   "share_more_in_containers_than_carried": 0.568,
+   "share_with_container_gold_ge_1000": 0.533,
+   "xlog_vs_carried_equal_share": 0.444,
+   "carried_ci": [
+    0.0,
+    0
+   ],
+   "container_ci": [
+    588,
+    2449.0
+   ]
+  },
+  "big_spends_ge500": {
+   "theft (leprechaun/nymph)": {
+    "n": 36,
+    "total": 82941,
+    "median": 1066.0,
+    "max": 9064
+   },
+   "dropped": {
+    "n": 56,
+    "total": 308698,
+    "median": 2024.5,
+    "max": 112285
+   },
+   "put into container": {
+    "n": 405,
+    "total": 1737798,
+    "median": 2020,
+    "max": 66550
+   },
+   "priest donation": {
+    "n": 110,
+    "total": 568734,
+    "median": 3992.0,
+    "max": 61114
+   },
+   "unlabelled fall": {
+    "n": 150,
+    "total": 534243,
+    "median": 1576.0,
+    "max": 50720
+   },
+   "shop purchase": {
+    "n": 5,
+    "total": 4671,
+    "median": 500,
+    "max": 2504
+   }
+  },
+  "largest_spends": [
+   [
+    112285,
+    "dropped",
+    37,
+    16
+   ],
+   [
+    66550,
+    "put into container",
+    11,
+    13
+   ],
+   [
+    61114,
+    "priest donation",
+    21,
+    1
+   ],
+   [
+    56518,
+    "put into container",
+    7,
+    17
+   ],
+   [
+    50720,
+    "unlabelled fall",
+    10,
+    17
+   ],
+   [
+    46209,
+    "put into container",
+    24,
+    12
+   ],
+   [
+    39497,
+    "put into container",
+    22,
+    12
+   ],
+   [
+    32777,
+    "priest donation",
+    26,
+    17
+   ]
+  ]
+ },
+ "protection": {
+  "contacts": 322,
+  "by_status": {
+   "ascended/probable": 72,
+   "near/confirmed": 58,
+   "near/probable": 49,
+   "ascended/other": 39,
+   "ascended/confirmed": 36,
+   "near/other": 30,
+   "ascended/no gain (generous msg)": 23,
+   "near/no gain (generous msg)": 15
+  },
+  "ascended": {
+   "purchases_confirmed": 36,
+   "purchases_confirmed_or_probable": 108,
+   "games_with_purchase": 37,
+   "accounts": 22,
+   "median_offer": 6132.5,
+   "median_xl": 14.0,
+   "median_turn": 27831.0,
+   "median_dlvl": 12.0,
+   "median_gold_on_hand_before": 7595.5,
+   "median_offer_per_xl": 441.1,
+   "median_suggested_unit": 3059.5,
+   "share_gold_before_covers_offer": 0.704,
+   "median_container_known_at_purchase": 0.0,
+   "share_container_gold_known_positive": 0.278,
+   "ci_median_offer": [
+    5736.0,
+    7208.0
+   ],
+   "purchases_per_game_median": 2,
+   "purchases_per_game_max": 11,
+   "median_turns_between_purchases": 4731,
+   "matched_to_ledger": 86,
+   "matched_from_game_start_piece": 28,
+   "origin_all_matched": {
+    "floor gold": 0.802,
+    "monster drop (kill nearby)": 0.051,
+    "sale: container contents": 0.042,
+    "unlabelled rise": 0.035,
+    "sale: gems": 0.027,
+    "sale: other items": 0.019,
+    "vault gold": 0.016,
+    "credit/refund": 0.004,
+    "held_at_piece_start": 0.003
+   },
+   "origin_game_start_pieces": {
+    "floor gold": 0.71,
+    "sale: container contents": 0.103,
+    "sale: gems": 0.058,
+    "sale: other items": 0.047,
+    "unlabelled rise": 0.044,
+    "vault gold": 0.013,
+    "monster drop (kill nearby)": 0.012,
+    "credit/refund": 0.009,
+    "held_at_piece_start": 0.003
+   },
+   "carried_sources_since_prev_big": {
+    "take-out of container": 0.828,
+    "floor gold": 0.152,
+    "unlabelled rise": 0.012,
+    "sale: other items": 0.004,
+    "monster drop (kill nearby)": 0.002,
+    "sale: container contents": 0.002
+   }
+  },
+  "near": {
+   "purchases_confirmed": 58,
+   "purchases_confirmed_or_probable": 107,
+   "games_with_purchase": 45,
+   "accounts": 31,
+   "median_offer": 3600,
+   "median_xl": 9,
+   "median_turn": 7561,
+   "median_dlvl": 7,
+   "median_gold_on_hand_before": 4585,
+   "median_offer_per_xl": 421.6666666666667,
+   "median_suggested_unit": 1782,
+   "share_gold_before_covers_offer": 0.916,
+   "median_container_known_at_purchase": 0,
+   "share_container_gold_known_positive": 0.187,
+   "ci_median_offer": [
+    2510.0,
+    4401.0
+   ],
+   "purchases_per_game_median": 2,
+   "purchases_per_game_max": 9,
+   "median_turns_between_purchases": 1073.5,
+   "matched_to_ledger": 76,
+   "matched_from_game_start_piece": 46,
+   "origin_all_matched": {
+    "floor gold": 0.732,
+    "sale: container contents": 0.065,
+    "monster drop (kill nearby)": 0.061,
+    "unlabelled rise": 0.056,
+    "vault gold": 0.034,
+    "sale: other items": 0.015,
+    "credit/refund": 0.002,
+    "sale: gems": 0.0,
+    "held_at_piece_start": 0.036
+   },
+   "origin_game_start_pieces": {
+    "floor gold": 0.575,
+    "sale: container contents": 0.131,
+    "monster drop (kill nearby)": 0.113,
+    "unlabelled rise": 0.112,
+    "sale: other items": 0.028,
+    "vault gold": 0.019,
+    "sale: gems": 0.0,
+    "credit/refund": 0.0,
+    "held_at_piece_start": 0.021
+   },
+   "carried_sources_since_prev_big": {
+    "take-out of container": 0.662,
+    "floor gold": 0.266,
+    "unlabelled rise": 0.033,
+    "vault gold": 0.024,
+    "sale: other items": 0.01,
+    "monster drop (kill nearby)": 0.003,
+    "credit/refund": 0.002,
+    "sale: container contents": 0.001,
+    "sale: gems": 0.0
+   }
+  }
+ },
+ "protection_rows": [
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1787528622",
+   "t": 5959,
+   "d": 7,
+   "xl": 8,
+   "offer": 3328,
+   "suggested": 1664,
+   "suggested2": 3328,
+   "gold_before": 6921,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 3834,
+    "sale: other items": 200,
+    "unlabelled rise": 2642,
+    "monster drop (kill nearby)": 2911
+   },
+   "since_prev": {
+    "take-out of container": 6921
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1787528622",
+   "t": 5961,
+   "d": 7,
+   "xl": 8,
+   "offer": 3088,
+   "suggested": 1544,
+   "suggested2": 3088,
+   "gold_before": 3593,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 3834,
+    "sale: other items": 200,
+    "unlabelled rise": 2642,
+    "monster drop (kill nearby)": 2911
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1789186867",
+   "t": 5069,
+   "d": 8,
+   "xl": 6,
+   "offer": 2304,
+   "suggested": 1152,
+   "suggested2": 2304,
+   "gold_before": 5303,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 117,
+    "unlabelled rise": 5665,
+    "sale: container contents": 2437,
+    "monster drop (kill nearby)": 1550,
+    "sale: gems": 1
+   },
+   "since_prev": {
+    "sale: gems": 1,
+    "unlabelled rise": 285,
+    "take-out of container": 5022
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1789186867",
+   "t": 5071,
+   "d": 8,
+   "xl": 6,
+   "offer": 2964,
+   "suggested": 1482,
+   "suggested2": 2964,
+   "gold_before": 2999,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 117,
+    "unlabelled rise": 5665,
+    "sale: container contents": 2437,
+    "monster drop (kill nearby)": 1550,
+    "sale: gems": 1
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1789186867",
+   "t": 9010,
+   "d": 8,
+   "xl": 9,
+   "offer": 4338,
+   "suggested": 2169,
+   "suggested2": 4338,
+   "gold_before": 4529,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 576,
+    "unlabelled rise": 5942,
+    "sale: container contents": 2437,
+    "monster drop (kill nearby)": 1654,
+    "sale: gems": 1
+   },
+   "since_prev": {
+    "floor gold": 459,
+    "unlabelled rise": 277,
+    "monster drop (kill nearby)": 104,
+    "take-out of container": 4349
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1789802483",
+   "t": 2678,
+   "d": 5,
+   "xl": 6,
+   "offer": 2748,
+   "suggested": 1374,
+   "suggested2": 2748,
+   "gold_before": 4035,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 135,
+    "unlabelled rise": 1940,
+    "sale: other items": 2152
+   },
+   "since_prev": {
+    "floor gold": 135,
+    "unlabelled rise": 1940,
+    "sale: other items": 2152
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Brudee",
+   "start": "1789870583",
+   "t": 14414,
+   "d": 9,
+   "xl": 10,
+   "offer": 3040,
+   "suggested": 1520,
+   "suggested2": 3040,
+   "gold_before": 7962,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 15785,
+    "unlabelled rise": 5292,
+    "monster drop (kill nearby)": 916,
+    "sale: other items": 3212
+   },
+   "since_prev": {
+    "floor gold": 7962
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Brudee",
+   "start": "1789870583",
+   "t": 14417,
+   "d": 9,
+   "xl": 10,
+   "offer": 4620,
+   "suggested": 2310,
+   "suggested2": 4620,
+   "gold_before": 4922,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 15785,
+    "unlabelled rise": 5292,
+    "monster drop (kill nearby)": 916,
+    "sale: other items": 3212
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "Brudee",
+   "start": "1789870583",
+   "t": 15946,
+   "d": 9,
+   "xl": 11,
+   "offer": 4708,
+   "suggested": 2354,
+   "suggested2": 4708,
+   "gold_before": 6064,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 47411,
+    "unlabelled rise": 5293,
+    "monster drop (kill nearby)": 2754,
+    "sale: other items": 3212
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 1210,
+    "floor gold": 9562
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Brudee",
+   "start": "1789870583",
+   "t": 15946,
+   "d": 9,
+   "xl": 11,
+   "offer": 3476,
+   "suggested": 1738,
+   "suggested2": 3476,
+   "gold_before": 6064,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 47411,
+    "unlabelled rise": 5293,
+    "monster drop (kill nearby)": 2754,
+    "sale: other items": 3212
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1791843761",
+   "t": 3060,
+   "d": 6,
+   "xl": 4,
+   "offer": 3056,
+   "suggested": 1528,
+   "suggested2": 3056,
+   "gold_before": 4585,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 391,
+    "sale: other items": 100,
+    "unlabelled rise": 1100
+   },
+   "since_prev": {
+    "floor gold": 391,
+    "sale: other items": 100,
+    "take-out of container": 3485,
+    "unlabelled rise": 1100
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1792372807",
+   "t": 7076,
+   "d": 9,
+   "xl": 10,
+   "offer": 4160,
+   "suggested": 2080,
+   "suggested2": 4160,
+   "gold_before": 8136,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 16009,
+    "sale: other items": 72,
+    "unlabelled rise": 217,
+    "monster drop (kill nearby)": 51
+   },
+   "since_prev": {
+    "floor gold": 8136
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1792372807",
+   "t": 7077,
+   "d": 9,
+   "xl": 10,
+   "offer": 3680,
+   "suggested": 1840,
+   "suggested2": 3680,
+   "gold_before": 3976,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 16009,
+    "sale: other items": 72,
+    "unlabelled rise": 217,
+    "monster drop (kill nearby)": 51
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1792372807",
+   "t": 12295,
+   "d": 11,
+   "xl": 10,
+   "offer": 6760,
+   "suggested": 3380,
+   "suggested2": 6760,
+   "gold_before": 11286,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Brudee",
+   "start": "1792372807",
+   "t": 12296,
+   "d": 11,
+   "xl": 10,
+   "offer": 4440,
+   "suggested": 2220,
+   "suggested2": 4440,
+   "gold_before": 4526,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Burrrrp",
+   "start": "1791097687",
+   "t": 45330,
+   "d": 29,
+   "xl": 17,
+   "offer": 7416,
+   "suggested": 3708,
+   "suggested2": 7416,
+   "gold_before": 8504,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 2773,
+    "unlabelled rise": 100
+   },
+   "since_prev": {
+    "floor gold": 2773,
+    "unlabelled rise": 100,
+    "take-out of container": 8504
+   }
+  },
+  {
+   "kind": "near",
+   "name": "DaveT",
+   "start": "1784035399",
+   "t": 7551,
+   "d": 7,
+   "xl": 9,
+   "offer": 4464,
+   "suggested": 2232,
+   "suggested2": 4464,
+   "gold_before": 7791,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 15541,
+    "unlabelled rise": 277
+   },
+   "since_prev": {
+    "floor gold": 7791
+   }
+  },
+  {
+   "kind": "near",
+   "name": "DaveT",
+   "start": "1784035399",
+   "t": 9350,
+   "d": 7,
+   "xl": 10,
+   "offer": 5000,
+   "suggested": 2500,
+   "suggested2": 5000,
+   "gold_before": 8503,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 39220,
+    "unlabelled rise": 277
+   },
+   "since_prev": {
+    "floor gold": 16564
+   }
+  },
+  {
+   "kind": "near",
+   "name": "DaveT",
+   "start": "1784035399",
+   "t": 9350,
+   "d": 7,
+   "xl": 10,
+   "offer": 4720,
+   "suggested": 2360,
+   "suggested2": 4720,
+   "gold_before": 8503,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 39220,
+    "unlabelled rise": 277
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "Drastanta",
+   "start": "1795185841",
+   "t": 21483,
+   "d": 21,
+   "xl": 12,
+   "offer": 5232,
+   "suggested": 2616,
+   "suggested2": 5232,
+   "gold_before": 8277,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 40
+   },
+   "since_prev": {
+    "floor gold": 40,
+    "take-out of container": 8114
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Hamfist",
+   "start": "1788067153",
+   "t": 3753,
+   "d": 6,
+   "xl": 7,
+   "offer": 2366,
+   "suggested": 1183,
+   "suggested2": 2366,
+   "gold_before": 4712,
+   "container_known": 3749,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 1753,
+    "unlabelled rise": 755,
+    "sale: other items": 4,
+    "monster drop (kill nearby)": 1554,
+    "vault gold": 2244
+   },
+   "since_prev": {
+    "take-out of container": 4712
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 14913,
+   "d": 6,
+   "xl": 10,
+   "offer": 3400,
+   "suggested": 1680,
+   "suggested2": 3360,
+   "gold_before": 6719,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 4444,
+    "monster drop (kill nearby)": 408,
+    "sale: gems": 2094,
+    "unlabelled rise": 11124
+   },
+   "since_prev": {
+    "unlabelled rise": 6719
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 15811,
+   "d": 6,
+   "xl": 10,
+   "offer": 5000,
+   "suggested": 2450,
+   "suggested2": 4900,
+   "gold_before": 7463,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 4444,
+    "monster drop (kill nearby)": 408,
+    "sale: gems": 5844,
+    "unlabelled rise": 11124
+   },
+   "since_prev": {
+    "take-out of container": 7463
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 34281,
+   "d": 6,
+   "xl": 15,
+   "offer": 7300,
+   "suggested": 3645,
+   "suggested2": 7290,
+   "gold_before": 9074,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 82
+   },
+   "since_prev": {
+    "floor gold": 82,
+    "take-out of container": 9000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 34283,
+   "d": 6,
+   "xl": 15,
+   "offer": 6000,
+   "suggested": 2970,
+   "suggested2": 5940,
+   "gold_before": 9774,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 82
+   },
+   "since_prev": {
+    "take-out of container": 8000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 39167,
+   "d": 29,
+   "xl": 15,
+   "offer": 7250,
+   "suggested": 3615,
+   "suggested2": 7230,
+   "gold_before": 10348,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 7489,
+    "sale: other items": 4
+   },
+   "since_prev": {
+    "take-out of container": 10348
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 39169,
+   "d": 29,
+   "xl": 15,
+   "offer": 6750,
+   "suggested": 3360,
+   "suggested2": 6720,
+   "gold_before": 596,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 7489,
+    "sale: other items": 4
+   },
+   "since_prev": {
+    "take-out of container": 4248
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 48423,
+   "d": 29,
+   "xl": 17,
+   "offer": 7210,
+   "suggested": 3604,
+   "suggested2": 7208,
+   "gold_before": 13304,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 16668,
+    "monster drop (kill nearby)": 1881
+   },
+   "since_prev": {
+    "floor gold": 304,
+    "take-out of container": 13000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "KnightLite",
+   "start": "1783995100",
+   "t": 48425,
+   "d": 29,
+   "xl": 17,
+   "offer": 6000,
+   "suggested": 2907,
+   "suggested2": 5814,
+   "gold_before": 9094,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 16668,
+    "monster drop (kill nearby)": 1881
+   },
+   "since_prev": {
+    "take-out of container": 6788
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Lanfaedhe",
+   "start": "1787252961",
+   "t": 39961,
+   "d": 26,
+   "xl": 16,
+   "offer": 6080,
+   "suggested": 3040,
+   "suggested2": 6080,
+   "gold_before": 1920,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 24429,
+    "monster drop (kill nearby)": 362
+   },
+   "since_prev": {
+    "take-out of container": 8000
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Lanfaedhe",
+   "start": "1787252961",
+   "t": 39962,
+   "d": 26,
+   "xl": 16,
+   "offer": 6240,
+   "suggested": 3120,
+   "suggested2": 6240,
+   "gold_before": 7920,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 24429,
+    "monster drop (kill nearby)": 362
+   },
+   "since_prev": {
+    "take-out of container": 6000
+   }
+  },
+  {
+   "kind": "near",
+   "name": "LemurUNC",
+   "start": "1795635381",
+   "t": 2309,
+   "d": 6,
+   "xl": 5,
+   "offer": 2000,
+   "suggested": 980,
+   "suggested2": 1960,
+   "gold_before": 5055,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5055
+   },
+   "since_prev": {
+    "floor gold": 5055
+   }
+  },
+  {
+   "kind": "near",
+   "name": "LemurUNC",
+   "start": "1795635381",
+   "t": 2310,
+   "d": 6,
+   "xl": 5,
+   "offer": 2000,
+   "suggested": 765,
+   "suggested2": 1530,
+   "gold_before": 3055,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5055
+   },
+   "since_prev": {
+    "floor gold": 5055
+   }
+  },
+  {
+   "kind": "near",
+   "name": "LemurUNC",
+   "start": "1797976046",
+   "t": 5914,
+   "d": 10,
+   "xl": 8,
+   "offer": 3200,
+   "suggested": 1600,
+   "suggested2": 3200,
+   "gold_before": 3288,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 176,
+    "floor gold": 12785
+   },
+   "since_prev": {
+    "floor gold": 6488
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MalcolmMasher",
+   "start": "1780142971",
+   "t": 11904,
+   "d": 7,
+   "xl": 9,
+   "offer": 2737,
+   "suggested": 1368,
+   "suggested2": 2736,
+   "gold_before": 4090,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5651,
+    "unlabelled rise": 326,
+    "monster drop (kill nearby)": 25,
+    "sale: other items": 97
+   },
+   "since_prev": {
+    "take-out of container": 4090
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 24663,
+   "d": 18,
+   "xl": 12,
+   "offer": 4700,
+   "suggested": 2316,
+   "suggested2": 4632,
+   "gold_before": 10065,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 24202,
+    "monster drop (kill nearby)": 613
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 284,
+    "floor gold": 10065
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 27093,
+   "d": 18,
+   "xl": 14,
+   "offer": 5500,
+   "suggested": 2688,
+   "suggested2": 5376,
+   "gold_before": 6720,
+   "container_known": 6674,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 46
+   },
+   "since_prev": {
+    "take-out of container": 6674,
+    "floor gold": 46
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 34074,
+   "d": 18,
+   "xl": 19,
+   "offer": 8500,
+   "suggested": 4218,
+   "suggested2": 8436,
+   "gold_before": 10000,
+   "container_known": 15469,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36457,
+    "monster drop (kill nearby)": 18,
+    "unlabelled rise": 2464
+   },
+   "since_prev": {
+    "take-out of container": 10000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 34075,
+   "d": 18,
+   "xl": 19,
+   "offer": 8000,
+   "suggested": 3914,
+   "suggested2": 7828,
+   "gold_before": 10000,
+   "container_known": 15469,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36457,
+    "monster drop (kill nearby)": 18,
+    "unlabelled rise": 2464
+   },
+   "since_prev": {
+    "take-out of container": 8500
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 34076,
+   "d": 18,
+   "xl": 19,
+   "offer": 7000,
+   "suggested": 3439,
+   "suggested2": 6878,
+   "gold_before": 10000,
+   "container_known": 15469,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36457,
+    "monster drop (kill nearby)": 18,
+    "unlabelled rise": 2464
+   },
+   "since_prev": {
+    "take-out of container": 8000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1783779138",
+   "t": 34078,
+   "d": 18,
+   "xl": 19,
+   "offer": 7000,
+   "suggested": 3059,
+   "suggested2": 6118,
+   "gold_before": 3000,
+   "container_known": 15469,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36457,
+    "monster drop (kill nearby)": 18,
+    "unlabelled rise": 2464
+   },
+   "since_prev": {
+    "take-out of container": 8000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "MrSnide",
+   "start": "1784049158",
+   "t": 28071,
+   "d": null,
+   "xl": 15,
+   "offer": 6300,
+   "suggested": 3135,
+   "suggested2": 6270,
+   "gold_before": 0,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Mushroomi",
+   "start": "1784759860",
+   "t": 47652,
+   "d": 7,
+   "xl": 17,
+   "offer": 10000,
+   "suggested": 3400,
+   "suggested2": 6800,
+   "gold_before": 10000,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 72388,
+    "monster drop (kill nearby)": 666,
+    "unlabelled rise": 1
+   },
+   "since_prev": {
+    "take-out of container": 10000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1779122191",
+   "t": 13245,
+   "d": 9,
+   "xl": 9,
+   "offer": 3852,
+   "suggested": 1926,
+   "suggested2": 3852,
+   "gold_before": 40,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1780155020",
+   "t": 19088,
+   "d": 11,
+   "xl": 11,
+   "offer": 5456,
+   "suggested": 2728,
+   "suggested2": 5456,
+   "gold_before": 37,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1783672302",
+   "t": 16517,
+   "d": 9,
+   "xl": 11,
+   "offer": 4092,
+   "suggested": 2046,
+   "suggested2": 4092,
+   "gold_before": 0,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1783672302",
+   "t": 22973,
+   "d": 22,
+   "xl": 13,
+   "offer": 4914,
+   "suggested": 2457,
+   "suggested2": 4914,
+   "gold_before": 461,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1784030302",
+   "t": 50361,
+   "d": null,
+   "xl": 20,
+   "offer": 9680,
+   "suggested": 4840,
+   "suggested2": 9680,
+   "gold_before": null,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1784994428",
+   "t": 39981,
+   "d": 38,
+   "xl": 17,
+   "offer": 21760,
+   "suggested": 10880,
+   "suggested2": 21760,
+   "gold_before": 2622,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1784994428",
+   "t": 39981,
+   "d": 38,
+   "xl": 17,
+   "offer": 7208,
+   "suggested": 3604,
+   "suggested2": 7208,
+   "gold_before": 2622,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1784994428",
+   "t": 39997,
+   "d": 10,
+   "xl": 17,
+   "offer": 7208,
+   "suggested": 3604,
+   "suggested2": 7208,
+   "gold_before": 2622,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1787919973",
+   "t": 63725,
+   "d": 6,
+   "xl": 20,
+   "offer": 8560,
+   "suggested": 4280,
+   "suggested2": 8560,
+   "gold_before": null,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1789727886",
+   "t": 64304,
+   "d": 6,
+   "xl": 27,
+   "offer": 13500,
+   "suggested": 6750,
+   "suggested2": 13500,
+   "gold_before": 383,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "Prowler",
+   "start": "1789727886",
+   "t": 64304,
+   "d": 6,
+   "xl": 27,
+   "offer": 12960,
+   "suggested": 6480,
+   "suggested2": 12960,
+   "gold_before": 383,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1788836085",
+   "t": 2398,
+   "d": 8,
+   "xl": 1,
+   "offer": 424,
+   "suggested": 212,
+   "suggested2": 424,
+   "gold_before": 49,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17871,
+   "d": 7,
+   "xl": 11,
+   "offer": 7524,
+   "suggested": 3762,
+   "suggested2": 7524,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17871,
+   "d": 7,
+   "xl": 11,
+   "offer": 3564,
+   "suggested": 1782,
+   "suggested2": 3564,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17871,
+   "d": 8,
+   "xl": 11,
+   "offer": 7524,
+   "suggested": 3762,
+   "suggested2": 7524,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17871,
+   "d": 8,
+   "xl": 11,
+   "offer": 3564,
+   "suggested": 1782,
+   "suggested2": 3564,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17903,
+   "d": 9,
+   "xl": 11,
+   "offer": 3564,
+   "suggested": 1782,
+   "suggested2": 3564,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "Rohain",
+   "start": "1790636777",
+   "t": 17937,
+   "d": 10,
+   "xl": 11,
+   "offer": 3564,
+   "suggested": 1782,
+   "suggested2": 3564,
+   "gold_before": 723,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "SlipperyJim",
+   "start": "1780167992",
+   "t": 7615,
+   "d": 6,
+   "xl": 6,
+   "offer": 2820,
+   "suggested": 1410,
+   "suggested2": 2820,
+   "gold_before": 5081,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 830,
+    "unlabelled rise": 13,
+    "sale: other items": 4898
+   },
+   "since_prev": {
+    "sale: other items": 3490,
+    "floor gold": 691
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "SlipperyJim",
+   "start": "1780167992",
+   "t": 14618,
+   "d": 6,
+   "xl": 9,
+   "offer": 3762,
+   "suggested": 1881,
+   "suggested2": 3762,
+   "gold_before": 5212,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 10165,
+    "unlabelled rise": 13,
+    "sale: other items": 4898
+   },
+   "since_prev": {
+    "floor gold": 25,
+    "take-out of container": 5187
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Supper",
+   "start": "1784217834",
+   "t": 7258,
+   "d": 14,
+   "xl": 9,
+   "offer": 3600,
+   "suggested": 1647,
+   "suggested2": 3294,
+   "gold_before": 3869,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 7018,
+    "sale: other items": 71,
+    "unlabelled rise": 15,
+    "monster drop (kill nearby)": 142
+   },
+   "since_prev": {
+    "floor gold": 14,
+    "take-out of container": 7455
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Supper",
+   "start": "1784217834",
+   "t": 7258,
+   "d": 14,
+   "xl": 9,
+   "offer": 3600,
+   "suggested": 1593,
+   "suggested2": 3186,
+   "gold_before": 3869,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 7018,
+    "sale: other items": 71,
+    "unlabelled rise": 15,
+    "monster drop (kill nearby)": 142
+   },
+   "since_prev": {
+    "floor gold": 14,
+    "take-out of container": 7455
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Tab",
+   "start": "1791508602",
+   "t": 20088,
+   "d": 13,
+   "xl": 12,
+   "offer": 7200,
+   "suggested": 3600,
+   "suggested2": 7200,
+   "gold_before": 13367,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 13367
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Terpander",
+   "start": "1795878419",
+   "t": 5878,
+   "d": 5,
+   "xl": 2,
+   "offer": 804,
+   "suggested": 402,
+   "suggested2": 804,
+   "gold_before": 900,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 4944,
+    "sale: other items": 1568,
+    "unlabelled rise": 4987,
+    "sale: container contents": 4
+   },
+   "since_prev": {
+    "take-out of container": 900
+   }
+  },
+  {
+   "kind": "near",
+   "name": "Trystero",
+   "start": "1786372717",
+   "t": 18942,
+   "d": 14,
+   "xl": 11,
+   "offer": 4401,
+   "suggested": 1650,
+   "suggested2": 3300,
+   "gold_before": 4401,
+   "container_known": 4401,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 5029,
+    "monster drop (kill nearby)": 3847,
+    "unlabelled rise": 5394,
+    "sale: other items": 158
+   },
+   "since_prev": {
+    "take-out of container": 4401
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783195263",
+   "t": 18167,
+   "d": 13,
+   "xl": 15,
+   "offer": 6120,
+   "suggested": 3060,
+   "suggested2": 6120,
+   "gold_before": 7500,
+   "container_known": 1745,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 9820,
+    "unlabelled rise": 133,
+    "sale: other items": 210,
+    "sale: gems": 3125
+   },
+   "since_prev": {
+    "floor gold": 178,
+    "take-out of container": 7500
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 17626,
+   "d": 7,
+   "xl": 10,
+   "offer": 4760,
+   "suggested": 2380,
+   "suggested2": 4760,
+   "gold_before": 5000,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 4459,
+    "sale: other items": 1098,
+    "unlabelled rise": 209,
+    "sale: gems": 2350
+   },
+   "since_prev": {
+    "take-out of container": 5000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 23914,
+   "d": 15,
+   "xl": 11,
+   "offer": 5368,
+   "suggested": 2684,
+   "suggested2": 5368,
+   "gold_before": 5500,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 16281,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 5850
+   },
+   "since_prev": {
+    "take-out of container": 5590,
+    "floor gold": 15
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 23916,
+   "d": 15,
+   "xl": 11,
+   "offer": 4444,
+   "suggested": 2222,
+   "suggested2": 4444,
+   "gold_before": 5500,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 16281,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 5850
+   },
+   "since_prev": {
+    "take-out of container": 5500
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 24708,
+   "d": 15,
+   "xl": 11,
+   "offer": 3960,
+   "suggested": 1980,
+   "suggested2": 3960,
+   "gold_before": 5500,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 25836,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 5850
+   },
+   "since_prev": {
+    "take-out of container": 5500
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 24710,
+   "d": 15,
+   "xl": 11,
+   "offer": 3322,
+   "suggested": 1661,
+   "suggested2": 3322,
+   "gold_before": 5500,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 25836,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 5850
+   },
+   "since_prev": {
+    "take-out of container": 5500
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 25853,
+   "d": 15,
+   "xl": 12,
+   "offer": 4392,
+   "suggested": 2196,
+   "suggested2": 4392,
+   "gold_before": 1608,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 31405,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 7600
+   },
+   "since_prev": {
+    "floor gold": 74,
+    "take-out of container": 6000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "Yurla",
+   "start": "1783871445",
+   "t": 25855,
+   "d": 15,
+   "xl": 12,
+   "offer": 5904,
+   "suggested": 2952,
+   "suggested2": 5904,
+   "gold_before": 96,
+   "container_known": 1520,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 31405,
+    "sale: other items": 1198,
+    "unlabelled rise": 209,
+    "sale: gems": 7600
+   },
+   "since_prev": {
+    "take-out of container": 6000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99533,
+   "d": 29,
+   "xl": 22,
+   "offer": 8008,
+   "suggested": 4004,
+   "suggested2": 8008,
+   "gold_before": 12308,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 12000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99535,
+   "d": 29,
+   "xl": 22,
+   "offer": 9998,
+   "suggested": 4994,
+   "suggested2": 9988,
+   "gold_before": 2302,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 8000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99536,
+   "d": 29,
+   "xl": 22,
+   "offer": 8272,
+   "suggested": 4136,
+   "suggested2": 8272,
+   "gold_before": 4030,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 10000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99537,
+   "d": 29,
+   "xl": 22,
+   "offer": 10648,
+   "suggested": 5324,
+   "suggested2": 10648,
+   "gold_before": 1682,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 8300
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99538,
+   "d": 29,
+   "xl": 22,
+   "offer": 9240,
+   "suggested": 4620,
+   "suggested2": 9240,
+   "gold_before": 3442,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 11000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "aeroX",
+   "start": "1782219652",
+   "t": 99539,
+   "d": 29,
+   "xl": 22,
+   "offer": 7788,
+   "suggested": 3894,
+   "suggested2": 7788,
+   "gold_before": 1334,
+   "container_known": 5500,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 5680
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "antsy",
+   "start": "1797268281",
+   "t": 48268,
+   "d": 17,
+   "xl": 14,
+   "offer": 5180,
+   "suggested": 2590,
+   "suggested2": 5180,
+   "gold_before": 19596,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "appleslushie",
+   "start": "1792755373",
+   "t": 34414,
+   "d": 28,
+   "xl": 19,
+   "offer": 18126,
+   "suggested": 9063,
+   "suggested2": 18126,
+   "gold_before": 30861,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "appleslushie",
+   "start": "1792755373",
+   "t": 39504,
+   "d": 28,
+   "xl": 21,
+   "offer": 20412,
+   "suggested": 10206,
+   "suggested2": 20412,
+   "gold_before": 10342,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 18478,
+    "monster drop (kill nearby)": 827,
+    "unlabelled rise": 202
+   },
+   "since_prev": {
+    "floor gold": 397,
+    "monster drop (kill nearby)": 28,
+    "unlabelled rise": 25,
+    "take-out of container": 30754
+   }
+  },
+  {
+   "kind": "near",
+   "name": "beginnerplayer",
+   "start": "1785292177",
+   "t": 4210,
+   "d": 5,
+   "xl": 6,
+   "offer": 2328,
+   "suggested": 1164,
+   "suggested2": 2328,
+   "gold_before": 6324,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 9712,
+    "unlabelled rise": 4634,
+    "sale: other items": 154,
+    "monster drop (kill nearby)": 605,
+    "sale: container contents": 50
+   },
+   "since_prev": {
+    "unlabelled rise": 1442,
+    "floor gold": 4882
+   }
+  },
+  {
+   "kind": "near",
+   "name": "beginnerplayer",
+   "start": "1785292177",
+   "t": 4211,
+   "d": 5,
+   "xl": 6,
+   "offer": 2784,
+   "suggested": 1392,
+   "suggested2": 2784,
+   "gold_before": 3996,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 9712,
+    "unlabelled rise": 4634,
+    "sale: other items": 154,
+    "monster drop (kill nearby)": 605,
+    "sale: container contents": 50
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "t": 7031,
+   "d": 6,
+   "xl": 6,
+   "offer": 5113,
+   "suggested": 2556,
+   "suggested2": 5112,
+   "gold_before": 9893,
+   "container_known": 8919,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 10950,
+    "sale: other items": 276,
+    "unlabelled rise": 488,
+    "monster drop (kill nearby)": 20,
+    "sale: container contents": 8423
+   },
+   "since_prev": {
+    "floor gold": 9893
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "t": 19743,
+   "d": 6,
+   "xl": 8,
+   "offer": 6145,
+   "suggested": 3072,
+   "suggested2": 6144,
+   "gold_before": 10871,
+   "container_known": 8919,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 37197,
+    "sale: other items": 277,
+    "unlabelled rise": 2829,
+    "monster drop (kill nearby)": 982,
+    "sale: container contents": 8423
+   },
+   "since_prev": {
+    "floor gold": 10871
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "t": 25106,
+   "d": 11,
+   "xl": 10,
+   "offer": 14581,
+   "suggested": 7290,
+   "suggested2": 14580,
+   "gold_before": 23500,
+   "container_known": 8919,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 116613,
+    "sale: other items": 277,
+    "unlabelled rise": 2829,
+    "monster drop (kill nearby)": 1192,
+    "sale: container contents": 8423
+   },
+   "since_prev": {
+    "floor gold": 23238
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1787381954",
+   "t": 4871,
+   "d": 5,
+   "xl": 5,
+   "offer": 8241,
+   "suggested": 4120,
+   "suggested2": 8240,
+   "gold_before": 14423,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 14520,
+    "unlabelled rise": 481,
+    "sale: other items": 912,
+    "sale: container contents": 11945,
+    "credit/refund": 2421,
+    "monster drop (kill nearby)": 33
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 33,
+    "floor gold": 14390
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1787381954",
+   "t": 4872,
+   "d": 5,
+   "xl": 5,
+   "offer": 2091,
+   "suggested": 1045,
+   "suggested2": 2090,
+   "gold_before": 6182,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 14520,
+    "unlabelled rise": 481,
+    "sale: other items": 912,
+    "sale: container contents": 11945,
+    "credit/refund": 2421,
+    "monster drop (kill nearby)": 33
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "beginnerplayer",
+   "start": "1787381954",
+   "t": 4873,
+   "d": 5,
+   "xl": 5,
+   "offer": 2181,
+   "suggested": 1090,
+   "suggested2": 2180,
+   "gold_before": 4091,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 14520,
+    "unlabelled rise": 481,
+    "sale: other items": 912,
+    "sale: container contents": 11945,
+    "credit/refund": 2421,
+    "monster drop (kill nearby)": 33
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "bobapplepie",
+   "start": "1786281139",
+   "t": 10303,
+   "d": 5,
+   "xl": 7,
+   "offer": 4676,
+   "suggested": 2338,
+   "suggested2": 4676,
+   "gold_before": 5485,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 8347,
+    "vault gold": 732,
+    "sale: container contents": 11394,
+    "sale: other items": 10,
+    "unlabelled rise": 681
+   },
+   "since_prev": {
+    "floor gold": 6374,
+    "unlabelled rise": 1,
+    "take-out of container": 7041
+   }
+  },
+  {
+   "kind": "near",
+   "name": "bobapplepie",
+   "start": "1786281139",
+   "t": 10303,
+   "d": 5,
+   "xl": 7,
+   "offer": 2184,
+   "suggested": 1092,
+   "suggested2": 2184,
+   "gold_before": 5485,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 8347,
+    "vault gold": 732,
+    "sale: container contents": 11394,
+    "sale: other items": 10,
+    "unlabelled rise": 681
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "bobapplepie",
+   "start": "1786281139",
+   "t": 10304,
+   "d": 5,
+   "xl": 7,
+   "offer": 2590,
+   "suggested": 1295,
+   "suggested2": 2590,
+   "gold_before": 3301,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 8347,
+    "vault gold": 732,
+    "sale: container contents": 11394,
+    "sale: other items": 10,
+    "unlabelled rise": 681
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "booboo90",
+   "start": "1778529268",
+   "t": 3822,
+   "d": 6,
+   "xl": 2,
+   "offer": 740,
+   "suggested": 370,
+   "suggested2": 740,
+   "gold_before": 0,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 21329,
+   "d": 7,
+   "xl": 12,
+   "offer": 5016,
+   "suggested": 2508,
+   "suggested2": 5016,
+   "gold_before": 4270,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 9286
+   },
+   "since_prev": {
+    "floor gold": 9286
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 22247,
+   "d": 7,
+   "xl": 12,
+   "offer": 5520,
+   "suggested": 2760,
+   "suggested2": 5520,
+   "gold_before": 8447,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 8447
+   },
+   "since_prev": {
+    "floor gold": 8447
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 23004,
+   "d": 7,
+   "xl": 12,
+   "offer": 5880,
+   "suggested": 2940,
+   "suggested2": 5880,
+   "gold_before": 10006,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36018
+   },
+   "since_prev": {
+    "floor gold": 15886
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 23004,
+   "d": 7,
+   "xl": 12,
+   "offer": 3936,
+   "suggested": 1968,
+   "suggested2": 3936,
+   "gold_before": 10006,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36018
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 23005,
+   "d": 7,
+   "xl": 12,
+   "offer": 5472,
+   "suggested": 2736,
+   "suggested2": 5472,
+   "gold_before": 6070,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36018
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 24094,
+   "d": 19,
+   "xl": 12,
+   "offer": 5736,
+   "suggested": 2868,
+   "suggested2": 5736,
+   "gold_before": 2213,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 14902
+   },
+   "since_prev": {
+    "floor gold": 7949
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 25383,
+   "d": 22,
+   "xl": 12,
+   "offer": 3672,
+   "suggested": 1836,
+   "suggested2": 3672,
+   "gold_before": 3859,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 22433
+   },
+   "since_prev": {
+    "floor gold": 7531
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 35895,
+   "d": 22,
+   "xl": 18,
+   "offer": 34740,
+   "suggested": 17370,
+   "suggested2": 34740,
+   "gold_before": 54023,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 54023
+   },
+   "since_prev": {
+    "take-out of container": 54023
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 35896,
+   "d": 22,
+   "xl": 18,
+   "offer": 11592,
+   "suggested": 5796,
+   "suggested2": 11592,
+   "gold_before": 19283,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 54023
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 35897,
+   "d": 22,
+   "xl": 18,
+   "offer": 8316,
+   "suggested": 4158,
+   "suggested2": 8316,
+   "gold_before": 7691,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "bwv",
+   "start": "1783649348",
+   "t": 55290,
+   "d": null,
+   "xl": 24,
+   "offer": 7632,
+   "suggested": 3816,
+   "suggested2": 7632,
+   "gold_before": 317,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1783835354",
+   "t": 2827,
+   "d": 5,
+   "xl": 1,
+   "offer": 446,
+   "suggested": 223,
+   "suggested2": 446,
+   "gold_before": 895,
+   "container_known": 79,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1783835354",
+   "t": 3566,
+   "d": 5,
+   "xl": 1,
+   "offer": 1158,
+   "suggested": 579,
+   "suggested2": 1158,
+   "gold_before": 1924,
+   "container_known": 79,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 895,
+    "sale: other items": 55,
+    "unlabelled rise": 1304,
+    "sale: container contents": 50
+   },
+   "since_prev": {
+    "floor gold": 3,
+    "take-out of container": 1617,
+    "sale: other items": 55,
+    "unlabelled rise": 1304,
+    "sale: container contents": 50
+   }
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1783835354",
+   "t": 3567,
+   "d": 5,
+   "xl": 1,
+   "offer": 462,
+   "suggested": 231,
+   "suggested2": 462,
+   "gold_before": 766,
+   "container_known": 79,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1783835354",
+   "t": 4590,
+   "d": 5,
+   "xl": 1,
+   "offer": 422,
+   "suggested": 211,
+   "suggested2": 422,
+   "gold_before": 1037,
+   "container_known": 79,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1783835354",
+   "t": 4591,
+   "d": 5,
+   "xl": 1,
+   "offer": 344,
+   "suggested": 172,
+   "suggested2": 344,
+   "gold_before": 615,
+   "container_known": 79,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1787121186",
+   "t": 2353,
+   "d": 5,
+   "xl": 1,
+   "offer": 332,
+   "suggested": 166,
+   "suggested2": 332,
+   "gold_before": 788,
+   "container_known": 261,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1787121186",
+   "t": 3354,
+   "d": 5,
+   "xl": 1,
+   "offer": 418,
+   "suggested": 209,
+   "suggested2": 418,
+   "gold_before": 1181,
+   "container_known": 261,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1787121186",
+   "t": 3355,
+   "d": 5,
+   "xl": 1,
+   "offer": 420,
+   "suggested": 210,
+   "suggested2": 420,
+   "gold_before": 763,
+   "container_known": 261,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1787121186",
+   "t": 4040,
+   "d": 5,
+   "xl": 1,
+   "offer": 912,
+   "suggested": 456,
+   "suggested2": 912,
+   "gold_before": 1788,
+   "container_known": 261,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "unlabelled rise": 2314,
+    "floor gold": 1197,
+    "monster drop (kill nearby)": 7,
+    "credit/refund": 23
+   },
+   "since_prev": {
+    "take-out of container": 788,
+    "floor gold": 291,
+    "credit/refund": 23,
+    "unlabelled rise": 2312
+   }
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1787121186",
+   "t": 4042,
+   "d": 5,
+   "xl": 1,
+   "offer": 322,
+   "suggested": 161,
+   "suggested2": 322,
+   "gold_before": 876,
+   "container_known": 261,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797394275",
+   "t": 1779,
+   "d": 7,
+   "xl": 1,
+   "offer": 984,
+   "suggested": 492,
+   "suggested2": 984,
+   "gold_before": 1614,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 73,
+    "monster drop (kill nearby)": 7
+   },
+   "since_prev": {
+    "floor gold": 73,
+    "monster drop (kill nearby)": 7
+   }
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797394275",
+   "t": 1780,
+   "d": 7,
+   "xl": 1,
+   "offer": 330,
+   "suggested": 165,
+   "suggested2": 330,
+   "gold_before": 630,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797394275",
+   "t": 2098,
+   "d": 7,
+   "xl": 1,
+   "offer": 476,
+   "suggested": 238,
+   "suggested2": 476,
+   "gold_before": 1065,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797394275",
+   "t": 2099,
+   "d": 7,
+   "xl": 1,
+   "offer": 372,
+   "suggested": 186,
+   "suggested2": 372,
+   "gold_before": 589,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797394275",
+   "t": 17309,
+   "d": 21,
+   "xl": 13,
+   "offer": 17472,
+   "suggested": 8736,
+   "suggested2": 17472,
+   "gold_before": 32326,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 9105,
+    "monster drop (kill nearby)": 4905,
+    "sale: other items": 751,
+    "vault gold": 3812,
+    "unlabelled rise": 197
+   },
+   "since_prev": {
+    "floor gold": 164,
+    "take-out of container": 32181
+   }
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797420135",
+   "t": 2356,
+   "d": 7,
+   "xl": 5,
+   "offer": 2430,
+   "suggested": 1215,
+   "suggested2": 2430,
+   "gold_before": 3727,
+   "container_known": 300,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 75,
+    "sale: container contents": 2260,
+    "monster drop (kill nearby)": 2,
+    "unlabelled rise": 1390
+   },
+   "since_prev": {
+    "floor gold": 15,
+    "unlabelled rise": 1390,
+    "take-out of container": 2337
+   }
+  },
+  {
+   "kind": "near",
+   "name": "choedev",
+   "start": "1797420135",
+   "t": 27846,
+   "d": 20,
+   "xl": 12,
+   "offer": 14472,
+   "suggested": 7236,
+   "suggested2": 14472,
+   "gold_before": 23301,
+   "container_known": 300,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 18353,
+    "sale: container contents": 2260,
+    "monster drop (kill nearby)": 4653,
+    "unlabelled rise": 1488
+   },
+   "since_prev": {
+    "floor gold": 206,
+    "take-out of container": 23095
+   }
+  },
+  {
+   "kind": "near",
+   "name": "eddiesitnik18",
+   "start": "1791663235",
+   "t": 15517,
+   "d": 7,
+   "xl": 10,
+   "offer": 4200,
+   "suggested": 2100,
+   "suggested2": 4200,
+   "gold_before": 6226,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5479,
+    "sale: other items": 628,
+    "unlabelled rise": 788
+   },
+   "since_prev": {
+    "floor gold": 441,
+    "take-out of container": 6226
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1779716713",
+   "t": 3897,
+   "d": 7,
+   "xl": 1,
+   "offer": 6930,
+   "suggested": 3465,
+   "suggested2": 6930,
+   "gold_before": 10782,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 1039,
+    "monster drop (kill nearby)": 13,
+    "sale: other items": 1230,
+    "sale: gems": 825,
+    "sale: container contents": 7087,
+    "unlabelled rise": 204
+   },
+   "since_prev": {
+    "take-out of container": 10355,
+    "sale: container contents": 427
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1779716713",
+   "t": 3899,
+   "d": 7,
+   "xl": 1,
+   "offer": 728,
+   "suggested": 364,
+   "suggested2": 728,
+   "gold_before": 1582,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 1039,
+    "monster drop (kill nearby)": 13,
+    "sale: other items": 1230,
+    "sale: gems": 825,
+    "sale: container contents": 7087,
+    "unlabelled rise": 204
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1780185659",
+   "t": 5020,
+   "d": 8,
+   "xl": 1,
+   "offer": 9100,
+   "suggested": 4550,
+   "suggested2": 9100,
+   "gold_before": 13702,
+   "container_known": 7289,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 2734,
+    "sale: gems": 646,
+    "sale: other items": 500,
+    "unlabelled rise": 19,
+    "sale: container contents": 7516
+   },
+   "since_prev": {
+    "floor gold": 98,
+    "sale: container contents": 1090,
+    "take-out of container": 12658
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1783288725",
+   "t": 32799,
+   "d": 14,
+   "xl": 13,
+   "offer": 21424,
+   "suggested": 10712,
+   "suggested2": 21424,
+   "gold_before": 37417,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 346
+   },
+   "since_prev": {
+    "floor gold": 346,
+    "take-out of container": 37417
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1783288725",
+   "t": 36770,
+   "d": null,
+   "xl": 14,
+   "offer": 8736,
+   "suggested": 4368,
+   "suggested2": 8736,
+   "gold_before": 5708,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 37328
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "efot",
+   "start": "1783288725",
+   "t": 38274,
+   "d": 26,
+   "xl": 17,
+   "offer": 24888,
+   "suggested": 12444,
+   "suggested2": 24888,
+   "gold_before": 39656,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 39656
+   }
+  },
+  {
+   "kind": "near",
+   "name": "efot",
+   "start": "1791037683",
+   "t": 4192,
+   "d": 9,
+   "xl": 1,
+   "offer": 3108,
+   "suggested": 1554,
+   "suggested2": 3108,
+   "gold_before": 4845,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 2517,
+    "unlabelled rise": 55,
+    "sale: other items": 1613,
+    "sale: gems": 75,
+    "sale: container contents": 1594,
+    "monster drop (kill nearby)": 6
+   },
+   "since_prev": {
+    "take-out of container": 4500,
+    "sale: other items": 225,
+    "floor gold": 114,
+    "monster drop (kill nearby)": 6
+   }
+  },
+  {
+   "kind": "near",
+   "name": "efot",
+   "start": "1791729823",
+   "t": 5093,
+   "d": 7,
+   "xl": 1,
+   "offer": 12500,
+   "suggested": 6250,
+   "suggested2": 12500,
+   "gold_before": 19213,
+   "container_known": 159,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 4773,
+    "unlabelled rise": 279,
+    "sale: other items": 64,
+    "sale: container contents": 13738
+   },
+   "since_prev": {
+    "take-out of container": 19213
+   }
+  },
+  {
+   "kind": "near",
+   "name": "efot",
+   "start": "1791729823",
+   "t": 5095,
+   "d": 7,
+   "xl": 1,
+   "offer": 1400,
+   "suggested": 700,
+   "suggested2": 1400,
+   "gold_before": 2449,
+   "container_known": 159,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 4773,
+    "unlabelled rise": 279,
+    "sale: other items": 64,
+    "sale: container contents": 13738
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "h2g2",
+   "start": "1791564235",
+   "t": 18706,
+   "d": 23,
+   "xl": 12,
+   "offer": 4608,
+   "suggested": 2304,
+   "suggested2": 4608,
+   "gold_before": 5168,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "hackerb9",
+   "start": "1787800865",
+   "t": 52344,
+   "d": 21,
+   "xl": 15,
+   "offer": 6780,
+   "suggested": 3390,
+   "suggested2": 6780,
+   "gold_before": 12852,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "iwantmorepies",
+   "start": "1795518965",
+   "t": 38345,
+   "d": 26,
+   "xl": 20,
+   "offer": 7600,
+   "suggested": 3800,
+   "suggested2": 7600,
+   "gold_before": 18757,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 429,
+    "floor gold": 30033,
+    "unlabelled rise": 1
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 57,
+    "floor gold": 405,
+    "unlabelled rise": 1,
+    "take-out of container": 18756
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "iwantmorepies",
+   "start": "1795518965",
+   "t": 38346,
+   "d": 26,
+   "xl": 20,
+   "offer": 9320,
+   "suggested": 4660,
+   "suggested2": 9320,
+   "gold_before": 1837,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 429,
+    "floor gold": 30033,
+    "unlabelled rise": 1
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1790012805",
+   "t": 47466,
+   "d": 19,
+   "xl": 17,
+   "offer": 8364,
+   "suggested": 4182,
+   "suggested2": 8364,
+   "gold_before": 14532,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 13069
+   },
+   "since_prev": {
+    "take-out of container": 14532
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 13391,
+   "d": 7,
+   "xl": 9,
+   "offer": 3798,
+   "suggested": 1899,
+   "suggested2": 3798,
+   "gold_before": 9435,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "sale: other items": 100,
+    "floor gold": 11540,
+    "unlabelled rise": 2,
+    "monster drop (kill nearby)": 32
+   },
+   "since_prev": {
+    "floor gold": 9656,
+    "unlabelled rise": 2,
+    "monster drop (kill nearby)": 32,
+    "take-out of container": 210
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 13394,
+   "d": 7,
+   "xl": 9,
+   "offer": 3114,
+   "suggested": 1557,
+   "suggested2": 3114,
+   "gold_before": 5637,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "sale: other items": 100,
+    "floor gold": 11540,
+    "unlabelled rise": 2,
+    "monster drop (kill nearby)": 32
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 21560,
+   "d": 13,
+   "xl": 11,
+   "offer": 5324,
+   "suggested": 2662,
+   "suggested2": 5324,
+   "gold_before": 6062,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 99
+   },
+   "since_prev": {
+    "floor gold": 99
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 28024,
+   "d": 17,
+   "xl": 12,
+   "offer": 5688,
+   "suggested": 2844,
+   "suggested2": 5688,
+   "gold_before": 10344,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 9444
+   },
+   "since_prev": {
+    "floor gold": 398,
+    "take-out of container": 9946
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 28058,
+   "d": 17,
+   "xl": 12,
+   "offer": 4224,
+   "suggested": 2112,
+   "suggested2": 4224,
+   "gold_before": 4656,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 9444
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 28426,
+   "d": 17,
+   "xl": 12,
+   "offer": 4080,
+   "suggested": 2040,
+   "suggested2": 4080,
+   "gold_before": 7547,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 16559
+   },
+   "since_prev": {
+    "floor gold": 7115
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 30205,
+   "d": 17,
+   "xl": 13,
+   "offer": 6240,
+   "suggested": 3120,
+   "suggested2": 6240,
+   "gold_before": 12011,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 25103
+   },
+   "since_prev": {
+    "floor gold": 8544
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 30207,
+   "d": 17,
+   "xl": 13,
+   "offer": 6318,
+   "suggested": 3159,
+   "suggested2": 6318,
+   "gold_before": 5771,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 25103
+   },
+   "since_prev": {
+    "floor gold": 8544
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jannesarvikivi",
+   "start": "1797768781",
+   "t": 35544,
+   "d": 17,
+   "xl": 13,
+   "offer": 5590,
+   "suggested": 2795,
+   "suggested2": 5590,
+   "gold_before": 11428,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 40203,
+    "monster drop (kill nearby)": 730
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 730,
+    "floor gold": 10698
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1795870228",
+   "t": 7561,
+   "d": 7,
+   "xl": 9,
+   "offer": 5800,
+   "suggested": 2898,
+   "suggested2": 5796,
+   "gold_before": 11313,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 11387,
+    "sale: other items": 55
+   },
+   "since_prev": {
+    "take-out of container": 12,
+    "floor gold": 11387,
+    "sale: other items": 55
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1795870228",
+   "t": 7562,
+   "d": 7,
+   "xl": 9,
+   "offer": 4450,
+   "suggested": 2214,
+   "suggested2": 4428,
+   "gold_before": 5513,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 11387,
+    "sale: other items": 55
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797675918",
+   "t": 25728,
+   "d": 26,
+   "xl": 17,
+   "offer": 32777,
+   "suggested": 16388,
+   "suggested2": 32776,
+   "gold_before": 49236,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 43308
+   },
+   "since_prev": {
+    "floor gold": 388,
+    "take-out of container": 48848
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797675918",
+   "t": 25729,
+   "d": 26,
+   "xl": 17,
+   "offer": 5815,
+   "suggested": 2907,
+   "suggested2": 5814,
+   "gold_before": 10644,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 43308
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 15120,
+   "d": 14,
+   "xl": 11,
+   "offer": 3543,
+   "suggested": 1771,
+   "suggested2": 3542,
+   "gold_before": 5376,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 3939
+   },
+   "since_prev": {
+    "floor gold": 3939,
+    "take-out of container": 1004
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 15123,
+   "d": 14,
+   "xl": 11,
+   "offer": 7613,
+   "suggested": 3806,
+   "suggested2": 7612,
+   "gold_before": 15155,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 3939
+   },
+   "since_prev": {
+    "take-out of container": 13322
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 15126,
+   "d": 14,
+   "xl": 11,
+   "offer": 4511,
+   "suggested": 2255,
+   "suggested2": 4510,
+   "gold_before": 7542,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 3939
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 25520,
+   "d": 14,
+   "xl": 13,
+   "offer": 4421,
+   "suggested": 2210,
+   "suggested2": 4420,
+   "gold_before": 4556,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 8801,
+    "unlabelled rise": 157,
+    "sale: other items": 15
+   },
+   "since_prev": {
+    "floor gold": 809,
+    "take-out of container": 3849
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 33021,
+   "d": 30,
+   "xl": 12,
+   "offer": 15037,
+   "suggested": 7518,
+   "suggested2": 15036,
+   "gold_before": 25134,
+   "container_known": 847,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 24383
+   },
+   "since_prev": {
+    "take-out of container": 25470
+   }
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 33022,
+   "d": 30,
+   "xl": 12,
+   "offer": 4593,
+   "suggested": 2296,
+   "suggested2": 4592,
+   "gold_before": 10097,
+   "container_known": 847,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 24383
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "jdjenk",
+   "start": "1797990336",
+   "t": 33023,
+   "d": 30,
+   "xl": 12,
+   "offer": 4929,
+   "suggested": 2464,
+   "suggested2": 4928,
+   "gold_before": 5504,
+   "container_known": 847,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 24383
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "kmoxley",
+   "start": "1792633261",
+   "t": 57320,
+   "d": 28,
+   "xl": 21,
+   "offer": 9072,
+   "suggested": 4536,
+   "suggested2": 9072,
+   "gold_before": 10689,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 10689
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "legolaswars",
+   "start": "1796431586",
+   "t": 49585,
+   "d": 30,
+   "xl": 27,
+   "offer": 50000,
+   "suggested": 22410,
+   "suggested2": 44820,
+   "gold_before": 0,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "levoittiel",
+   "start": "1783038704",
+   "t": 65044,
+   "d": 30,
+   "xl": 23,
+   "offer": 7728,
+   "suggested": 3864,
+   "suggested2": 7728,
+   "gold_before": 14595,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 21577,
+    "monster drop (kill nearby)": 2167
+   },
+   "since_prev": {
+    "take-out of container": 10000
+   }
+  },
+  {
+   "kind": "near",
+   "name": "levoittiel",
+   "start": "1783791977",
+   "t": 23679,
+   "d": 6,
+   "xl": 11,
+   "offer": 4224,
+   "suggested": 2112,
+   "suggested2": 4224,
+   "gold_before": 6310,
+   "container_known": 11306,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 6407,
+    "unlabelled rise": 7109,
+    "monster drop (kill nearby)": 1115,
+    "sale: other items": 688
+   },
+   "since_prev": {
+    "unlabelled rise": 6310
+   }
+  },
+  {
+   "kind": "near",
+   "name": "marzhikh",
+   "start": "1785609340",
+   "t": 2534,
+   "d": 5,
+   "xl": 6,
+   "offer": 2530,
+   "suggested": 1260,
+   "suggested2": 2520,
+   "gold_before": 5782,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 6252,
+    "monster drop (kill nearby)": 3912
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "marzhikh",
+   "start": "1785609340",
+   "t": 2535,
+   "d": 5,
+   "xl": 6,
+   "offer": 2410,
+   "suggested": 1074,
+   "suggested2": 2148,
+   "gold_before": 3252,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 6252,
+    "monster drop (kill nearby)": 3912
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "marzhikh",
+   "start": "1785609340",
+   "t": 5996,
+   "d": 5,
+   "xl": 9,
+   "offer": 3610,
+   "suggested": 1476,
+   "suggested2": 2952,
+   "gold_before": 4781,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 6259,
+    "monster drop (kill nearby)": 12281
+   },
+   "since_prev": {
+    "take-out of container": 8391
+   }
+  },
+  {
+   "kind": "near",
+   "name": "marzhikh",
+   "start": "1785609340",
+   "t": 5996,
+   "d": 5,
+   "xl": 9,
+   "offer": 3640,
+   "suggested": 1818,
+   "suggested2": 3636,
+   "gold_before": 4781,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 6259,
+    "monster drop (kill nearby)": 12281
+   },
+   "since_prev": {
+    "take-out of container": 8391
+   }
+  },
+  {
+   "kind": "near",
+   "name": "maxmaxmaxmaxmax",
+   "start": "1793409992",
+   "t": 16924,
+   "d": 20,
+   "xl": 11,
+   "offer": 4752,
+   "suggested": 2376,
+   "suggested2": 4752,
+   "gold_before": 12970,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5755,
+    "sale: other items": 150,
+    "credit/refund": 777,
+    "monster drop (kill nearby)": 241,
+    "vault gold": 9298
+   },
+   "since_prev": {
+    "sale: other items": 150,
+    "credit/refund": 777,
+    "floor gold": 2504,
+    "monster drop (kill nearby)": 241,
+    "vault gold": 9298
+   }
+  },
+  {
+   "kind": "near",
+   "name": "maxmaxmaxmaxmax",
+   "start": "1793409992",
+   "t": 16931,
+   "d": 20,
+   "xl": 11,
+   "offer": 4158,
+   "suggested": 2079,
+   "suggested2": 4158,
+   "gold_before": 8218,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5755,
+    "sale: other items": 150,
+    "credit/refund": 777,
+    "monster drop (kill nearby)": 241,
+    "vault gold": 9298
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "maxmaxmaxmaxmax",
+   "start": "1793409992",
+   "t": 16932,
+   "d": 20,
+   "xl": 11,
+   "offer": 3674,
+   "suggested": 1837,
+   "suggested2": 3674,
+   "gold_before": 4060,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5755,
+    "sale: other items": 150,
+    "credit/refund": 777,
+    "monster drop (kill nearby)": 241,
+    "vault gold": 9298
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "near",
+   "name": "mvanity",
+   "start": "1784233452",
+   "t": 8335,
+   "d": 6,
+   "xl": 10,
+   "offer": 4240,
+   "suggested": 2120,
+   "suggested2": 4240,
+   "gold_before": 6365,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 15686,
+    "sale: other items": 953,
+    "monster drop (kill nearby)": 4475,
+    "unlabelled rise": 165
+   },
+   "since_prev": {
+    "floor gold": 6365
+   }
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 1694,
+   "d": 7,
+   "xl": 1,
+   "offer": 384,
+   "suggested": 192,
+   "suggested2": 384,
+   "gold_before": 494,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 2818,
+   "d": 7,
+   "xl": 1,
+   "offer": 362,
+   "suggested": 181,
+   "suggested2": 362,
+   "gold_before": 445,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 6907,
+   "d": 7,
+   "xl": 1,
+   "offer": 428,
+   "suggested": 214,
+   "suggested2": 428,
+   "gold_before": 481,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 6909,
+   "d": 7,
+   "xl": 1,
+   "offer": 446,
+   "suggested": 223,
+   "suggested2": 446,
+   "gold_before": 803,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 7056,
+   "d": 7,
+   "xl": 1,
+   "offer": 432,
+   "suggested": 216,
+   "suggested2": 432,
+   "gold_before": 659,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 7371,
+   "d": 7,
+   "xl": 1,
+   "offer": 438,
+   "suggested": 219,
+   "suggested2": 438,
+   "gold_before": 659,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "nnnet",
+   "start": "1785161421",
+   "t": 7374,
+   "d": 7,
+   "xl": 1,
+   "offer": 396,
+   "suggested": 198,
+   "suggested2": 396,
+   "gold_before": 521,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "quinlan",
+   "start": "1787900298",
+   "t": 25168,
+   "d": 14,
+   "xl": 14,
+   "offer": 4564,
+   "suggested": 2282,
+   "suggested2": 4564,
+   "gold_before": 7629,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "racquetabuse",
+   "start": "1788197512",
+   "t": 1097,
+   "d": 5,
+   "xl": 6,
+   "offer": 2952,
+   "suggested": 1476,
+   "suggested2": 2952,
+   "gold_before": 3429,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "ranchero",
+   "start": "1788657381",
+   "t": 27591,
+   "d": 26,
+   "xl": 15,
+   "offer": 5340,
+   "suggested": 2670,
+   "suggested2": 5340,
+   "gold_before": 2497,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {},
+   "since_prev": {
+    "take-out of container": 7837
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "relapseVIII",
+   "start": "1779642880",
+   "t": 7214,
+   "d": 6,
+   "xl": 7,
+   "offer": 2800,
+   "suggested": 1358,
+   "suggested2": 2716,
+   "gold_before": 4330,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 13539,
+    "monster drop (kill nearby)": 91,
+    "unlabelled rise": 4276
+   },
+   "since_prev": {
+    "monster drop (kill nearby)": 91,
+    "unlabelled rise": 4276
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783466588",
+   "t": 30523,
+   "d": 15,
+   "xl": 14,
+   "offer": 30772,
+   "suggested": 15386,
+   "suggested2": 30772,
+   "gold_before": 50356,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 36565
+   },
+   "since_prev": {
+    "take-out of container": 50356
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783466588",
+   "t": 30524,
+   "d": 15,
+   "xl": 14,
+   "offer": 12488,
+   "suggested": 6244,
+   "suggested2": 12488,
+   "gold_before": 19584,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 12972,
+   "d": 5,
+   "xl": 10,
+   "offer": 4620,
+   "suggested": 2310,
+   "suggested2": 4620,
+   "gold_before": 6181,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 6181
+   },
+   "since_prev": {
+    "take-out of container": 6181
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 16030,
+   "d": 5,
+   "xl": 13,
+   "offer": 6058,
+   "suggested": 3029,
+   "suggested2": 6058,
+   "gold_before": 16652,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5358
+   },
+   "since_prev": {
+    "take-out of container": 16652
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 16075,
+   "d": 5,
+   "xl": 13,
+   "offer": 4446,
+   "suggested": 2223,
+   "suggested2": 4446,
+   "gold_before": 10594,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 5358
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 16076,
+   "d": 5,
+   "xl": 13,
+   "offer": 5148,
+   "suggested": 2574,
+   "suggested2": 5148,
+   "gold_before": 6148,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 31302,
+   "d": 5,
+   "xl": 17,
+   "offer": 44982,
+   "suggested": 22491,
+   "suggested2": 44982,
+   "gold_before": 75578,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 12878
+   },
+   "since_prev": {
+    "take-out of container": 75578
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 31303,
+   "d": 5,
+   "xl": 17,
+   "offer": 16524,
+   "suggested": 8262,
+   "suggested2": 16524,
+   "gold_before": 30596,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 12878
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 31304,
+   "d": 5,
+   "xl": 17,
+   "offer": 5168,
+   "suggested": 2584,
+   "suggested2": 5168,
+   "gold_before": 8904,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 12878
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1783832013",
+   "t": 31304,
+   "d": 5,
+   "xl": 17,
+   "offer": 6562,
+   "suggested": 3281,
+   "suggested2": 6562,
+   "gold_before": 8904,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 12878
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797057246",
+   "t": 9589,
+   "d": 5,
+   "xl": 9,
+   "offer": 3114,
+   "suggested": 1557,
+   "suggested2": 3114,
+   "gold_before": 4672,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 13085,
+    "sale: other items": 77,
+    "vault gold": 1784
+   },
+   "since_prev": {
+    "take-out of container": 4708,
+    "floor gold": 116
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797057246",
+   "t": 15185,
+   "d": 5,
+   "xl": 11,
+   "offer": 8316,
+   "suggested": 4158,
+   "suggested2": 8316,
+   "gold_before": 12514,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 19462,
+    "sale: other items": 77,
+    "vault gold": 8455
+   },
+   "since_prev": {
+    "take-out of container": 12514
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797673419",
+   "t": 33044,
+   "d": 5,
+   "xl": 15,
+   "offer": 30300,
+   "suggested": 15150,
+   "suggested2": 30300,
+   "gold_before": 51928,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 100641,
+    "unlabelled rise": 59
+   },
+   "since_prev": {
+    "take-out of container": 51928
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797673419",
+   "t": 33045,
+   "d": 5,
+   "xl": 15,
+   "offer": 12000,
+   "suggested": 6000,
+   "suggested2": 12000,
+   "gold_before": 21628,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 100641,
+    "unlabelled rise": 59
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 16443,
+   "d": 6,
+   "xl": 12,
+   "offer": 5952,
+   "suggested": 2976,
+   "suggested2": 5952,
+   "gold_before": 15368,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 11387,
+    "sale: other items": 26,
+    "unlabelled rise": 775,
+    "vault gold": 3818
+   },
+   "since_prev": {
+    "floor gold": 481,
+    "take-out of container": 15368
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 16444,
+   "d": 6,
+   "xl": 12,
+   "offer": 5376,
+   "suggested": 2688,
+   "suggested2": 5376,
+   "gold_before": 4040,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 11387,
+    "sale: other items": 26,
+    "unlabelled rise": 775,
+    "vault gold": 3818
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 21175,
+   "d": 19,
+   "xl": 13,
+   "offer": 12636,
+   "suggested": 6318,
+   "suggested2": 12636,
+   "gold_before": 19536,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 15707,
+    "sale: other items": 26,
+    "unlabelled rise": 835,
+    "vault gold": 14795
+   },
+   "since_prev": {
+    "take-out of container": 19536
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 23714,
+   "d": 6,
+   "xl": 13,
+   "offer": 4368,
+   "suggested": 2184,
+   "suggested2": 4368,
+   "gold_before": 8186,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 209
+   },
+   "since_prev": {
+    "floor gold": 147,
+    "take-out of container": 12554
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 23714,
+   "d": 6,
+   "xl": 13,
+   "offer": 5200,
+   "suggested": 2600,
+   "suggested2": 5200,
+   "gold_before": 8186,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "floor gold": 209
+   },
+   "since_prev": {}
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 57155,
+   "d": 19,
+   "xl": 18,
+   "offer": 31140,
+   "suggested": 15570,
+   "suggested2": 31140,
+   "gold_before": 49371,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "ascended",
+   "name": "rschaff",
+   "start": "1797944713",
+   "t": 57156,
+   "d": 19,
+   "xl": 18,
+   "offer": 8244,
+   "suggested": 4122,
+   "suggested2": 8244,
+   "gold_before": 18231,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": null,
+   "since_prev": null
+  },
+  {
+   "kind": "near",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "t": 4697,
+   "d": 7,
+   "xl": 2,
+   "offer": 892,
+   "suggested": 446,
+   "suggested2": 892,
+   "gold_before": 988,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 3,
+    "floor gold": 280,
+    "sale: other items": 1367,
+    "unlabelled rise": 25,
+    "sale: container contents": 1
+   },
+   "since_prev": {
+    "sale: container contents": 1,
+    "sale: other items": 723
+   }
+  },
+  {
+   "kind": "near",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "t": 5121,
+   "d": 7,
+   "xl": 2,
+   "offer": 632,
+   "suggested": 316,
+   "suggested2": 632,
+   "gold_before": 799,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 3,
+    "floor gold": 280,
+    "sale: other items": 2017,
+    "unlabelled rise": 76,
+    "sale: container contents": 3
+   },
+   "since_prev": {
+    "sale: other items": 650,
+    "unlabelled rise": 51,
+    "sale: container contents": 2
+   }
+  },
+  {
+   "kind": "near",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "t": 5740,
+   "d": 7,
+   "xl": 2,
+   "offer": 656,
+   "suggested": 328,
+   "suggested2": 656,
+   "gold_before": 1012,
+   "container_known": 0,
+   "status": "probable",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 3,
+    "floor gold": 280,
+    "sale: other items": 2527,
+    "unlabelled rise": 244,
+    "sale: container contents": 604
+   },
+   "since_prev": {
+    "sale: other items": 510,
+    "unlabelled rise": 168,
+    "sale: container contents": 601
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "yasdy",
+   "start": "1781725446",
+   "t": 7250,
+   "d": 5,
+   "xl": 8,
+   "offer": 3840,
+   "suggested": 1920,
+   "suggested2": 3840,
+   "gold_before": 4000,
+   "container_known": 3154,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 6798,
+    "monster drop (kill nearby)": 212,
+    "sale: other items": 6,
+    "unlabelled rise": 102
+   },
+   "since_prev": {
+    "take-out of container": 4000
+   }
+  },
+  {
+   "kind": "near",
+   "name": "yvm",
+   "start": "1798118450",
+   "t": 4703,
+   "d": 6,
+   "xl": 8,
+   "offer": 3904,
+   "suggested": 1952,
+   "suggested2": 3904,
+   "gold_before": 4145,
+   "container_known": 0,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "floor gold": 308,
+    "sale: other items": 424,
+    "unlabelled rise": 140,
+    "vault gold": 3024,
+    "monster drop (kill nearby)": 316
+   },
+   "since_prev": {
+    "floor gold": 308,
+    "sale: other items": 424,
+    "unlabelled rise": 140,
+    "vault gold": 3024,
+    "monster drop (kill nearby)": 316
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43751,
+   "d": 27,
+   "xl": 18,
+   "offer": 6840,
+   "suggested": 3420,
+   "suggested2": 6840,
+   "gold_before": 9282,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9200,
+    "floor gold": 372,
+    "monster drop (kill nearby)": 179
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43753,
+   "d": 27,
+   "xl": 18,
+   "offer": 5760,
+   "suggested": 2880,
+   "suggested2": 5760,
+   "gold_before": 9000,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43755,
+   "d": 27,
+   "xl": 18,
+   "offer": 5832,
+   "suggested": 2916,
+   "suggested2": 5832,
+   "gold_before": 9000,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43757,
+   "d": 27,
+   "xl": 18,
+   "offer": 5580,
+   "suggested": 2790,
+   "suggested2": 5580,
+   "gold_before": 9000,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43759,
+   "d": 27,
+   "xl": 18,
+   "offer": 8028,
+   "suggested": 4014,
+   "suggested2": 8028,
+   "gold_before": 9000,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9000
+   }
+  },
+  {
+   "kind": "ascended",
+   "name": "zwarf",
+   "start": "1797909298",
+   "t": 43761,
+   "d": 27,
+   "xl": 18,
+   "offer": 7200,
+   "suggested": 3600,
+   "suggested2": 7200,
+   "gold_before": 9000,
+   "container_known": 15999,
+   "status": "confirmed",
+   "cum_ext_in": {
+    "monster drop (kill nearby)": 14113,
+    "floor gold": 10511
+   },
+   "since_prev": {
+    "take-out of container": 9000
+   }
+  }
+ ]
+}

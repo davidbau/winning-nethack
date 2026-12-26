@@ -1,0 +1,437 @@
+{
+ "counts": {
+  "ascended": {
+   "games_total": 334,
+   "games_with_shop_visit_seen": 99,
+   "games_pet_seen_in_shop": 57,
+   "games_with_pet_theft_of_shop_goods": 16,
+   "games_with_theft_incl_own_items": 25,
+   "games_with_door_standing_theft": 13,
+   "visits_by_band": {
+    "1-4": 506,
+    "5-9": 603,
+    "unk": 17,
+    "10-14": 17,
+    "20+": 7,
+    "15-19": 3
+   },
+   "visits_pet_seen_by_band": {
+    "5-9": 157,
+    "1-4": 291,
+    "unk": 1,
+    "15-19": 3,
+    "10-14": 6
+   },
+   "theft_share_of_pet_in_shop_games": 0.281,
+   "theft_share_ci": [
+    0.204,
+    0.37
+   ],
+   "theft_share_of_all_games": 0.048
+  },
+  "near": {
+   "games_total": 460,
+   "games_with_shop_visit_seen": 173,
+   "games_pet_seen_in_shop": 89,
+   "games_with_pet_theft_of_shop_goods": 27,
+   "games_with_theft_incl_own_items": 39,
+   "games_with_door_standing_theft": 19,
+   "visits_by_band": {
+    "5-9": 1018,
+    "1-4": 653,
+    "10-14": 39,
+    "unk": 3,
+    "15-19": 18,
+    "20+": 8
+   },
+   "visits_pet_seen_by_band": {
+    "1-4": 311,
+    "5-9": 225,
+    "10-14": 8,
+    "20+": 1,
+    "15-19": 3
+   },
+   "theft_share_of_pet_in_shop_games": 0.303,
+   "theft_share_ci": [
+    0.218,
+    0.39
+   ],
+   "theft_share_of_all_games": 0.059
+  }
+ },
+ "thefts": {
+  "ascended": {
+   "n": 30,
+   "by_band": {
+    "1-4": 22,
+    "5-9": 7,
+    "10-14": 1
+   },
+   "by_class": {
+    "scroll": 11,
+    "armor": 6,
+    "spellbook": 3,
+    "tool": 2,
+    "container": 2,
+    "food": 2,
+    "weapon": 1,
+    "wand": 1,
+    "gem": 1,
+    "amulet": 1
+   },
+   "by_shop_type": {
+    "second-hand bookstore": 11,
+    "general store": 8,
+    "used armor dealership": 7,
+    "hardware store": 2,
+    "rare books": 1,
+    "delicatessen": 1
+   },
+   "with_price": 2,
+   "price_sum_known": 560,
+   "door_standing": 23,
+   "items": [
+    [
+     "scroll labeled HAPAX LEGOMENON",
+     2
+    ],
+    [
+     "scroll labeled VE FORBRYDERNE",
+     2
+    ],
+    [
+     "horn",
+     1
+    ],
+    [
+     "pair of fencing gloves",
+     1
+    ],
+    [
+     "pair of jungle boots",
+     1
+    ],
+    [
+     "key",
+     1
+    ],
+    [
+     "scroll labeled XIXAXA XOXAXA XUXAXA",
+     1
+    ],
+    [
+     "scroll labeled GARVEN DEH",
+     1
+    ],
+    [
+     "red spellbook",
+     1
+    ],
+    [
+     "scroll of identify",
+     1
+    ],
+    [
+     "scroll of teleportation",
+     1
+    ],
+    [
+     "scroll labeled ABRA KA DABRA",
+     1
+    ],
+    [
+     "spellbook of magic missile",
+     1
+    ],
+    [
+     "orcish helm",
+     1
+    ],
+    [
+     "light brown spellbook",
+     1
+    ],
+    [
+     "broken large box containing 10 items",
+     1
+    ],
+    [
+     "bag containing 1 item",
+     1
+    ],
+    [
+     "ornamental cope",
+     1
+    ],
+    [
+     "arrow",
+     1
+    ],
+    [
+     "marble wand",
+     1
+    ],
+    [
+     "cram ration",
+     1
+    ],
+    [
+     "food ration",
+     1
+    ],
+    [
+     "pair of padded gloves",
+     1
+    ],
+    [
+     "blue gem",
+     1
+    ],
+    [
+     "octagonal amulet",
+     1
+    ],
+    [
+     "scroll labeled READ ME",
+     1
+    ],
+    [
+     "slippery cloak",
+     1
+    ],
+    [
+     "scroll called ID",
+     1
+    ]
+   ],
+   "median_xl": 2.0
+  },
+  "near": {
+   "n": 41,
+   "by_band": {
+    "1-4": 32,
+    "5-9": 8,
+    "15-19": 1
+   },
+   "by_class": {
+    "scroll": 8,
+    "armor": 7,
+    "potion": 7,
+    "food": 6,
+    "other": 4,
+    "ring": 4,
+    "weapon": 2,
+    "tool": 1,
+    "spellbook": 1,
+    "gem": 1
+   },
+   "by_shop_type": {
+    "general store": 17,
+    "used armor dealership": 6,
+    "second-hand bookstore": 3,
+    "delicatessen": 3,
+    "liquor emporium": 3,
+    "jewelers": 3,
+    "antique weapons outlet": 2,
+    "hardware store": 2,
+    "rare books": 2
+   },
+   "with_price": 3,
+   "price_sum_known": 489,
+   "door_standing": 25,
+   "items": [
+    [
+     "food ration",
+     4
+    ],
+    [
+     "sky blue potion",
+     2
+    ],
+    [
+     "clear potion",
+     2
+    ],
+    [
+     "pair of snow boots",
+     2
+    ],
+    [
+     "black onyx ring",
+     2
+    ],
+    [
+     "moonstone ring",
+     2
+    ],
+    [
+     "scroll of identify",
+     2
+    ],
+    [
+     "orcish cloak",
+     1
+    ],
+    [
+     "pair of low boots",
+     1
+    ],
+    [
+     "scroll labeled STRC PRST SKRZ KRK",
+     1
+    ],
+    [
+     "scroll labeled ETAOIN SHRDLU",
+     1
+    ],
+    [
+     "pair of walking shoes",
+     1
+    ],
+    [
+     "lock pick",
+     1
+    ],
+    [
+     "ornamental cope",
+     1
+    ],
+    [
+     "scroll called scaremon",
+     1
+    ],
+    [
+     "hooded cloak",
+     1
+    ],
+    [
+     "lembas wafer",
+     1
+    ],
+    [
+     "dagger",
+     1
+    ],
+    [
+     "pole sickle",
+     1
+    ],
+    [
+     "scroll labeled LOREM IPSUM",
+     1
+    ],
+    [
+     "swirly potion",
+     1
+    ],
+    [
+     "spear",
+     1
+    ],
+    [
+     "faded pall",
+     1
+    ],
+    [
+     "murky potion",
+     1
+    ],
+    [
+     "plaid spellbook",
+     1
+    ],
+    [
+     "novel named Lords and Ladies",
+     1
+    ],
+    [
+     "potion of levitation",
+     1
+    ],
+    [
+     "cram ration",
+     1
+    ],
+    [
+     "scroll labeled VERR YED HORRE",
+     1
+    ],
+    [
+     "violet gem",
+     1
+    ],
+    [
+     "scroll of magic mapping",
+     1
+    ],
+    [
+     "tattered cape",
+     1
+    ]
+   ],
+   "median_xl": 3
+  }
+ },
+ "containers": {
+  "n": 26,
+  "own_or_known": 26,
+  "shop_floor_candidates": [],
+  "known_content_count_names": [
+   [
+    "1",
+    8
+   ],
+   [
+    "2",
+    4
+   ],
+   [
+    "3",
+    3
+   ],
+   [
+    "4",
+    2
+   ],
+   [
+    "5",
+    2
+   ],
+   [
+    "26",
+    1
+   ],
+   [
+    "20",
+    1
+   ],
+   [
+    "6",
+    1
+   ],
+   [
+    "11",
+    1
+   ],
+   [
+    "13",
+    1
+   ],
+   [
+    "10",
+    1
+   ]
+  ],
+  "by_kind": {
+   "near": 8,
+   "ascended": 18
+  }
+ },
+ "outcomes": {
+  "THEFT (no drop message seen): hero picked it up outside": 61,
+  "no drop or retrieval seen": 257,
+  "THEFT: hero picked it up outside": 116,
+  "dropped inside": 1011,
+  "dropped outside, not retrieved": 95
+ }
+}
