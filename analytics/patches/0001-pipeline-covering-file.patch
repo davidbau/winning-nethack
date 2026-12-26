@@ -1,0 +1,29 @@
+--- a/gameserver/scripts/nao-trajectory-pipeline.mjs	2026-12-26 07:41:02
++++ b/gameserver/scripts/nao-trajectory-pipeline.mjs	2026-12-26 07:41:02
+@@ -331,11 +331,21 @@
+     const start = optionalSafeInteger(starttime);
+     const end = optionalSafeInteger(endtime);
+     if (start == null || end == null || end < start) return [];
+-    return entries
+-        .filter((entry) => Number.isSafeInteger(entry.epoch)
+-            && entry.epoch >= start - windowSec
+-            && entry.epoch <= end)
+-        .sort((a, b) => a.epoch - b.epoch || a.name.localeCompare(b.name))
++    // A recording that began BEFORE start - windowSec can still hold the start of the game (the player
++    // connected, did other things, then started this game in the same file).  Its name is earlier than
++    // the window, so keep the last file that starts at or before start - windowSec: it runs until the
++    // next file starts (or the listing's modification time).
++    const dated = entries
++        .filter((entry) => Number.isSafeInteger(entry.epoch))
++        .sort((a, b) => a.epoch - b.epoch || a.name.localeCompare(b.name));
++    let covering = null;
++    for (const entry of dated) {
++        if (entry.epoch <= start - windowSec) covering = entry;
++        else break;
++    }
++    return dated
++        .filter((entry) => entry === covering
++            || (entry.epoch > start - windowSec && entry.epoch <= end + 60))
+         .map((entry) => ({
+             entry,
+             offsetSec: Math.abs(entry.epoch - start),

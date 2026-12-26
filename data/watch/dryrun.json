@@ -1,0 +1,1214 @@
+{
+ "bands": {
+  "0-8k": 5,
+  "8-15k": 3,
+  "30k+": 4,
+  "15-30k": 1
+ },
+ "tops": {
+  "turns": [
+   "Rainbucket",
+   "m0ll13",
+   "sleeep",
+   "jpohja78",
+   "timyu",
+   "Kvylt",
+   "Ixtu",
+   "Quaffertin",
+   "dawidg81",
+   "dacf",
+   "Sigurdsdotir",
+   "Severian667",
+   "Cephirus"
+  ],
+  "maxhp": [
+   "Rainbucket",
+   "jpohja78",
+   "m0ll13",
+   "Kvylt",
+   "Ixtu",
+   "sleeep",
+   "Quaffertin",
+   "dawidg81",
+   "Sigurdsdotir",
+   "Severian667",
+   "timyu",
+   "dacf",
+   "Cephirus"
+  ],
+  "dlvl": [
+   "Rainbucket",
+   "jpohja78",
+   "Quaffertin",
+   "dawidg81",
+   "m0ll13",
+   "timyu",
+   "Ixtu",
+   "Kvylt",
+   "Sigurdsdotir",
+   "dacf",
+   "Cephirus",
+   "sleeep",
+   "Severian667"
+  ],
+  "xl": [
+   "Rainbucket",
+   "jpohja78",
+   "m0ll13",
+   "sleeep",
+   "Kvylt",
+   "Quaffertin",
+   "Ixtu",
+   "Sigurdsdotir",
+   "dawidg81",
+   "timyu",
+   "Severian667",
+   "dacf",
+   "Cephirus"
+  ]
+ },
+ "live": [
+  {
+   "name": "Cephirus",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 27,
+   "bytes": 5639906
+  },
+  {
+   "name": "Ixtu",
+   "asc": 0,
+   "st": {
+    "T": 12408,
+    "dlvl": 4,
+    "hp": 93,
+    "maxhp": 93,
+    "ac": -4,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 142,
+   "bytes": 60258305
+  },
+  {
+   "name": "Kvylt",
+   "asc": 0,
+   "st": {
+    "T": 13074,
+    "dlvl": 4,
+    "hp": 101,
+    "maxhp": 108,
+    "ac": -6,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 12,
+   "bytes": 15606169
+  },
+  {
+   "name": "Quaffertin",
+   "asc": 0,
+   "st": {
+    "T": 10628,
+    "dlvl": 10,
+    "hp": 67,
+    "maxhp": 74,
+    "ac": -7,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 92,
+   "bytes": 9433089
+  },
+  {
+   "name": "Rainbucket",
+   "asc": 0,
+   "st": {
+    "T": 192063,
+    "dlvl": 18,
+    "hp": 333,
+    "maxhp": 333,
+    "ac": -40,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 37,
+   "bytes": 98683003
+  },
+  {
+   "name": "Severian667",
+   "asc": 0,
+   "st": {
+    "T": 1022,
+    "dlvl": null,
+    "hp": 22,
+    "maxhp": 36,
+    "ac": null,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 26,
+   "bytes": 21124906
+  },
+  {
+   "name": "Sigurdsdotir",
+   "asc": 0,
+   "st": {
+    "T": 1119,
+    "dlvl": 4,
+    "hp": 52,
+    "maxhp": 52,
+    "ac": 0,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 18,
+   "bytes": 7653494
+  },
+  {
+   "name": "dacf",
+   "asc": 0,
+   "st": {
+    "T": 1667,
+    "dlvl": 3,
+    "hp": 13,
+    "maxhp": 22,
+    "ac": 3,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 2554151
+  },
+  {
+   "name": "dawidg81",
+   "asc": 0,
+   "st": {
+    "T": 2150,
+    "dlvl": 8,
+    "hp": 58,
+    "maxhp": 58,
+    "ac": 3,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 136511
+  },
+  {
+   "name": "jpohja78",
+   "asc": 0,
+   "st": {
+    "T": 64079,
+    "dlvl": 14,
+    "hp": 309,
+    "maxhp": 309,
+    "ac": -32,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 27,
+   "bytes": 28463645
+  },
+  {
+   "name": "m0ll13",
+   "asc": 0,
+   "st": {
+    "T": 106219,
+    "dlvl": 7,
+    "hp": 142,
+    "maxhp": 142,
+    "ac": -27,
+    "xl": 15,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 3,
+   "bytes": 2181548
+  },
+  {
+   "name": "sleeep",
+   "asc": 0,
+   "st": {
+    "T": 67671,
+    "dlvl": 1,
+    "hp": 77,
+    "maxhp": 77,
+    "ac": -21,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 32,
+   "bytes": 50207888
+  },
+  {
+   "name": "timyu",
+   "asc": 0,
+   "st": {
+    "T": 18710,
+    "dlvl": 5,
+    "hp": 19,
+    "maxhp": 24,
+    "ac": 1,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 10,
+   "bytes": 6017653
+  }
+ ],
+ "plan": [
+  {
+   "rule": 2,
+   "file": "2026-12-21.05:59:17.321.ttyrec",
+   "name": "Rainbucket",
+   "size": 3373238
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.07:08:02.713.ttyrec",
+   "name": "m0ll13",
+   "size": 8581
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.08:21:00.161.ttyrec",
+   "name": "Rainbucket",
+   "size": 6157136
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.12:25:19.096.ttyrec",
+   "name": "Rainbucket",
+   "size": 144236
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:39:36.769.ttyrec",
+   "name": "jpohja78",
+   "size": 4104401
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.21:24:06.342.ttyrec",
+   "name": "Rainbucket",
+   "size": 2298763
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:21:53.875.ttyrec",
+   "name": "Rainbucket",
+   "size": 3027329
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.02:54:39.131.ttyrec",
+   "name": "Rainbucket",
+   "size": 2438353
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:03:08.136.ttyrec",
+   "name": "sleeep",
+   "size": 232200
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:13:40.715.ttyrec",
+   "name": "sleeep",
+   "size": 365142
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:15:47.135.ttyrec",
+   "name": "Rainbucket",
+   "size": 337192
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:33:15.816.ttyrec",
+   "name": "sleeep",
+   "size": 1079123
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:40:26.971.ttyrec",
+   "name": "Rainbucket",
+   "size": 3623211
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.05:20:04.415.ttyrec",
+   "name": "sleeep",
+   "size": 411354
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.06:05:53.782.ttyrec",
+   "name": "sleeep",
+   "size": 961403
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:00:21.398.ttyrec",
+   "name": "sleeep",
+   "size": 3641769
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:01:53.710.ttyrec",
+   "name": "Rainbucket",
+   "size": 4300197
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:48:39.076.ttyrec",
+   "name": "m0ll13",
+   "size": 1932441
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.08:22:21.576.ttyrec",
+   "name": "jpohja78",
+   "size": 1836626
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:02:47.655.ttyrec",
+   "name": "Rainbucket",
+   "size": 2444670
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:39:33.072.ttyrec",
+   "name": "jpohja78",
+   "size": 302876
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:46:30.378.ttyrec",
+   "name": "sleeep",
+   "size": 7223985
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.11:20:52.732.ttyrec",
+   "name": "Rainbucket",
+   "size": 1785922
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.20:24:54.326.ttyrec",
+   "name": "Rainbucket",
+   "size": 1211098
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:08:23.620.ttyrec",
+   "name": "sleeep",
+   "size": 156938
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:57:45.979.ttyrec",
+   "name": "sleeep",
+   "size": 3939853
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.03:52:37.992.ttyrec",
+   "name": "Rainbucket",
+   "size": 3632134
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:34:48.299.ttyrec",
+   "name": "sleeep",
+   "size": 2492865
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:44:31.792.ttyrec",
+   "name": "Rainbucket",
+   "size": 3352794
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.07:53:54.059.ttyrec",
+   "name": "Rainbucket",
+   "size": 2681204
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.08:05:23.471.ttyrec",
+   "name": "sleeep",
+   "size": 3314437
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.10:17:06.387.ttyrec",
+   "name": "Rainbucket",
+   "size": 3461914
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.11:26:11.058.ttyrec",
+   "name": "Rainbucket",
+   "size": 623544
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.11:56:21.040.ttyrec",
+   "name": "sleeep",
+   "size": 753005
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.12:42:52.484.ttyrec",
+   "name": "jpohja78",
+   "size": 226471
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:16:50.023.ttyrec",
+   "name": "jpohja78",
+   "size": 602332
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:47:16.883.ttyrec",
+   "name": "jpohja78",
+   "size": 9054
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:47:39.584.ttyrec",
+   "name": "jpohja78",
+   "size": 1196105
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.14:45:29.308.ttyrec",
+   "name": "jpohja78",
+   "size": 1536170
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.16:54:08.615.ttyrec",
+   "name": "jpohja78",
+   "size": 522878
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.17:52:25.849.ttyrec",
+   "name": "jpohja78",
+   "size": 1351369
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.19:20:37.874.ttyrec",
+   "name": "jpohja78",
+   "size": 3815171
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:10:50.818.ttyrec",
+   "name": "Rainbucket",
+   "size": 5179303
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:12:02.863.ttyrec",
+   "name": "Severian667",
+   "size": 4832
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:17:51.027.ttyrec",
+   "name": "Severian667",
+   "size": 1008333
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:26:58.958.ttyrec",
+   "name": "Severian667",
+   "size": 150898
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:28:18.388.ttyrec",
+   "name": "Severian667",
+   "size": 187203
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:30:53.798.ttyrec",
+   "name": "Severian667",
+   "size": 348251
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:34:06.857.ttyrec",
+   "name": "Severian667",
+   "size": 2048376
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:55:39.701.ttyrec",
+   "name": "Severian667",
+   "size": 536190
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:05:04.589.ttyrec",
+   "name": "Severian667",
+   "size": 2262598
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:05:07.817.ttyrec",
+   "name": "jpohja78",
+   "size": 1293073
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.23:23:42.709.ttyrec",
+   "name": "jpohja78",
+   "size": 868162
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:31:39.573.ttyrec",
+   "name": "Rainbucket",
+   "size": 7019000
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:03:05.685.ttyrec",
+   "name": "sleeep",
+   "size": 113659
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:33:18.928.ttyrec",
+   "name": "Rainbucket",
+   "size": 2321228
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:57:20.057.ttyrec",
+   "name": "sleeep",
+   "size": 1039631
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.06:38:58.416.ttyrec",
+   "name": "sleeep",
+   "size": 2818391
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.06:42:46.421.ttyrec",
+   "name": "Kvylt",
+   "size": 2825443
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.06:58:08.633.ttyrec",
+   "name": "Rainbucket",
+   "size": 755201
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:13:57.744.ttyrec",
+   "name": "Rainbucket",
+   "size": 186906
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:30:36.076.ttyrec",
+   "name": "sleeep",
+   "size": 5729
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:31:20.475.ttyrec",
+   "name": "sleeep",
+   "size": 5812
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:32:18.328.ttyrec",
+   "name": "Rainbucket",
+   "size": 1618202
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:33:32.641.ttyrec",
+   "name": "sleeep",
+   "size": 366530
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:57:47.515.ttyrec",
+   "name": "sleeep",
+   "size": 3712017
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.10:13:37.449.ttyrec",
+   "name": "Rainbucket",
+   "size": 1620309
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.11:21:58.637.ttyrec",
+   "name": "sleeep",
+   "size": 3701748
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.14:47:44.000.ttyrec",
+   "name": "sleeep",
+   "size": 1090096
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:00:43.373.ttyrec",
+   "name": "Rainbucket",
+   "size": 7436891
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:53:47.175.ttyrec",
+   "name": "sleeep",
+   "size": 987577
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.00:08:03.504.ttyrec",
+   "name": "Rainbucket",
+   "size": 2978909
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.04:01:50.916.ttyrec",
+   "name": "Rainbucket",
+   "size": 2466320
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:11:30.477.ttyrec",
+   "name": "Rainbucket",
+   "size": 267472
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:56:33.175.ttyrec",
+   "name": "Kvylt",
+   "size": 2094002
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:29:14.855.ttyrec",
+   "name": "Rainbucket",
+   "size": 17345
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:35:23.348.ttyrec",
+   "name": "Rainbucket",
+   "size": 14006
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:58:08.399.ttyrec",
+   "name": "sleeep",
+   "size": 1329188
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:58:33.658.ttyrec",
+   "name": "Kvylt",
+   "size": 1244775
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.07:00:59.720.ttyrec",
+   "name": "Rainbucket",
+   "size": 1142370
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:00:42.866.ttyrec",
+   "name": "sleeep",
+   "size": 309581
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:20:25.707.ttyrec",
+   "name": "sleeep",
+   "size": 3011048
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.09:16:26.637.ttyrec",
+   "name": "Rainbucket",
+   "size": 1379046
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.11:51:24.725.ttyrec",
+   "name": "sleeep",
+   "size": 1079218
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.12:10:14.997.ttyrec",
+   "name": "jpohja78",
+   "size": 36734
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.12:11:47.938.ttyrec",
+   "name": "jpohja78",
+   "size": 564605
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.13:03:36.797.ttyrec",
+   "name": "sleeep",
+   "size": 326914
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.14:01:22.573.ttyrec",
+   "name": "sleeep",
+   "size": 767351
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.14:32:21.063.ttyrec",
+   "name": "Severian667",
+   "size": 88639
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:26:51.987.ttyrec",
+   "name": "sleeep",
+   "size": 53849
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:30:11.988.ttyrec",
+   "name": "sleeep",
+   "size": 1804740
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:54:07.499.ttyrec",
+   "name": "dawidg81",
+   "size": 50342
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.16:38:34.796.ttyrec",
+   "name": "jpohja78",
+   "size": 268858
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.17:13:00.845.ttyrec",
+   "name": "jpohja78",
+   "size": 855290
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.18:01:52.463.ttyrec",
+   "name": "jpohja78",
+   "size": 1015103
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:06:19.573.ttyrec",
+   "name": "jpohja78",
+   "size": 7906
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:06:41.066.ttyrec",
+   "name": "jpohja78",
+   "size": 1331477
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:08:02.167.ttyrec",
+   "name": "jpohja78",
+   "size": 820120
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:57:50.639.ttyrec",
+   "name": "jpohja78",
+   "size": 3622
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:58:07.560.ttyrec",
+   "name": "jpohja78",
+   "size": 1142766
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:10:12.905.ttyrec",
+   "name": "Rainbucket",
+   "size": 4094786
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:18:19.060.ttyrec",
+   "name": "Severian667",
+   "size": 1299203
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:35:31.710.ttyrec",
+   "name": "Severian667",
+   "size": 469970
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:40:44.908.ttyrec",
+   "name": "jpohja78",
+   "size": 346328
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:40:47.371.ttyrec",
+   "name": "Severian667",
+   "size": 1492493
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:00:04.698.ttyrec",
+   "name": "Severian667",
+   "size": 244130
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:04:57.708.ttyrec",
+   "name": "Severian667",
+   "size": 310780
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:11:16.954.ttyrec",
+   "name": "Severian667",
+   "size": 278711
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:12:12.901.ttyrec",
+   "name": "jpohja78",
+   "size": 2442089
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:15:56.330.ttyrec",
+   "name": "Severian667",
+   "size": 1459648
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.23:52:31.648.ttyrec",
+   "name": "Rainbucket",
+   "size": 2609748
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.00:40:28.173.ttyrec",
+   "name": "Ixtu",
+   "size": 4386177
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.01:18:40.987.ttyrec",
+   "name": "Rainbucket",
+   "size": 2037286
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.04:31:48.134.ttyrec",
+   "name": "Rainbucket",
+   "size": 4768337
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.05:41:05.006.ttyrec",
+   "name": "Quaffertin",
+   "size": 1150195
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.05:54:20.389.ttyrec",
+   "name": "sleeep",
+   "size": 896863
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.05:59:50.870.ttyrec",
+   "name": "Kvylt",
+   "size": 1128646
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.06:27:31.126.ttyrec",
+   "name": "Quaffertin",
+   "size": 2107202
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:00:44.132.ttyrec",
+   "name": "Kvylt",
+   "size": 1717585
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:09:21.229.ttyrec",
+   "name": "m0ll13",
+   "size": 240526
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:21:30.531.ttyrec",
+   "name": "Ixtu",
+   "size": 649770
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:22:37.344.ttyrec",
+   "name": "Rainbucket",
+   "size": 5877403
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:35:00.879.ttyrec",
+   "name": "Quaffertin",
+   "size": 933927
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:58:08.389.ttyrec",
+   "name": "Ixtu",
+   "size": 16668
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.08:26:41.849.ttyrec",
+   "name": "Cephirus",
+   "size": 14946
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.08:32:20.124.ttyrec",
+   "name": "Severian667",
+   "size": 583238
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.09:15:34.494.ttyrec",
+   "name": "timyu",
+   "size": 501517
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.09:51:34.679.ttyrec",
+   "name": "Severian667",
+   "size": 3046738
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:20:47.650.ttyrec",
+   "name": "Severian667",
+   "size": 201235
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:22:44.514.ttyrec",
+   "name": "Severian667",
+   "size": 319491
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:26:14.624.ttyrec",
+   "name": "Severian667",
+   "size": 2349578
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:51:49.974.ttyrec",
+   "name": "Severian667",
+   "size": 499914
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:56:11.890.ttyrec",
+   "name": "Severian667",
+   "size": 198711
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.10:58:27.474.ttyrec",
+   "name": "Severian667",
+   "size": 499650
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:02:24.379.ttyrec",
+   "name": "Severian667",
+   "size": 514876
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:04:11.288.ttyrec",
+   "name": "dacf",
+   "size": 259068
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:07:51.263.ttyrec",
+   "name": "Severian667",
+   "size": 721220
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:09:05.867.ttyrec",
+   "name": "sleeep",
+   "size": 2215872
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:34:46.895.ttyrec",
+   "name": "jpohja78",
+   "size": 1090305
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:50:57.688.ttyrec",
+   "name": "dawidg81",
+   "size": 86169
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.12:36:07.093.ttyrec",
+   "name": "jpohja78",
+   "size": 873754
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.12:43:24.128.ttyrec",
+   "name": "Sigurdsdotir",
+   "size": 232115
+  }
+ ],
+ "info": {
+  "Rainbucket": {
+   "key": null,
+   "first_file": "2026-12-21.05:59:17.321.ttyrec",
+   "held": false,
+   "n_files": 37
+  },
+  "m0ll13": {
+   "key": null,
+   "first_file": "2026-12-21.07:08:02.713.ttyrec",
+   "held": false,
+   "n_files": 3
+  },
+  "sleeep": {
+   "key": null,
+   "first_file": "2026-12-22.04:03:08.136.ttyrec",
+   "held": false,
+   "n_files": 32
+  },
+  "jpohja78": {
+   "key": null,
+   "first_file": "2026-12-21.20:39:36.769.ttyrec",
+   "held": false,
+   "n_files": 27
+  },
+  "timyu": {
+   "key": "1798276534",
+   "first_file": "2026-12-26.09:15:34.494.ttyrec",
+   "held": true,
+   "n_files": 1
+  },
+  "Kvylt": {
+   "key": "1798094566",
+   "first_file": "2026-12-24.06:42:46.421.ttyrec",
+   "held": true,
+   "n_files": 5
+  },
+  "Ixtu": {
+   "key": "1798245628",
+   "first_file": "2026-12-26.00:40:28.173.ttyrec",
+   "held": true,
+   "n_files": 3
+  },
+  "Quaffertin": {
+   "key": "1798263665",
+   "first_file": "2026-12-26.05:41:05.006.ttyrec",
+   "held": true,
+   "n_files": 3
+  },
+  "dawidg81": {
+   "key": null,
+   "first_file": "2026-12-25.15:54:07.499.ttyrec",
+   "held": false,
+   "n_files": 2
+  },
+  "dacf": {
+   "key": "1798283051",
+   "first_file": "2026-12-26.11:04:11.288.ttyrec",
+   "held": true,
+   "n_files": 1
+  },
+  "Sigurdsdotir": {
+   "key": "1798289004",
+   "first_file": "2026-12-26.12:43:24.128.ttyrec",
+   "held": true,
+   "n_files": 1
+  },
+  "Severian667": {
+   "key": null,
+   "first_file": "2026-12-23.21:12:02.863.ttyrec",
+   "held": false,
+   "n_files": 26
+  },
+  "Cephirus": {
+   "key": "1798273601",
+   "first_file": "2026-12-26.08:26:41.849.ttyrec",
+   "held": true,
+   "n_files": 1
+  }
+ }
+}

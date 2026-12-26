@@ -1,0 +1,20 @@
+723 candidate accounts, 17 with a game in progress
+live by turn band: {'0-8k': 5, '8-15k': 3, '30k+': 4, '15-30k': 1}
+
+top lists over 13 live games (max HP, XL and Dlvl from the newest file's status line):
+  by turns: Rainbucket(192063), m0ll13(106219), sleeep(67671), jpohja78(64079), timyu(18710), Kvylt(13074), Ixtu(12408), Quaffertin(10628), dawidg81(2150), dacf(1667) ...
+  by maxhp: Rainbucket(333), jpohja78(309), m0ll13(142), Kvylt(108), Ixtu(93), sleeep(77), Quaffertin(74), dawidg81(58), Sigurdsdotir(52), Severian667(36) ...
+  by dlvl: Rainbucket(18), jpohja78(14), Quaffertin(10), dawidg81(8), m0ll13(7), timyu(5), Ixtu(4), Kvylt(4), Sigurdsdotir(4), dacf(3) ...
+  by xl: Rainbucket(30), jpohja78(30), m0ll13(15), sleeep(12), Kvylt(11), Quaffertin(9), Ixtu(8), Sigurdsdotir(5), dawidg81(5), timyu(4) ...
+union 13 games; on 2+ lists: 13; on all 4: 13
+
+plan: 142 files, 0.22 GB (unbudgeted 0.22 GB) over 13 accounts
+  rule 1 (HOLD): 0 files, 0 MB
+  rule 2 (EXPIRE): 23 files, 52 MB
+  rule 3 (TOP): 119 files, 168 MB
+  band 0-8k: 5 accounts, 31 files, 22 MB
+  band 8-15k: 3 accounts, 11 files, 18 MB
+  band 15-30k: 1 accounts, 1 files, 1 MB
+  band 30k+: 4 accounts, 99 files, 180 MB
+
+dry run: nothing written

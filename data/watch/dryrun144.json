@@ -1,0 +1,4766 @@
+{
+ "bands": {
+  "0-8k": 73,
+  "8-15k": 10,
+  "30k+": 32,
+  "15-30k": 8
+ },
+ "tops": {
+  "turns": [
+   "Lettuce",
+   "Spelric",
+   "sydbarret",
+   "iab",
+   "Quaffingtin",
+   "Chickenmagic",
+   "Rainbucket",
+   "m0ll13",
+   "yasdy",
+   "Cheshire98101",
+   "sleeep",
+   "jpohja78",
+   "DudeZappy",
+   "francisco04",
+   "DeathOnAStick",
+   "walls",
+   "efot",
+   "Havs",
+   "dragonfly44",
+   "vonNeumann"
+  ],
+  "maxhp": [
+   "nairolfo",
+   "Cheshire98101",
+   "Hareimo",
+   "Lettuce",
+   "Rainbucket",
+   "francisco04",
+   "jpohja78",
+   "jflinn91",
+   "Havs",
+   "walls",
+   "DudeZappy",
+   "nowis",
+   "DeathOnAStick",
+   "vonNeumann",
+   "yasdy",
+   "iab",
+   "sydbarret",
+   "dragonfly44",
+   "Superfly",
+   "m0ll13"
+  ],
+  "dlvl": [
+   "DeathOnAStick",
+   "DudeZappy",
+   "Superfly",
+   "Lettuce",
+   "dragonfly44",
+   "iab",
+   "Hareimo",
+   "yasdy",
+   "walls",
+   "ShayBeg0rr4h",
+   "jflinn91",
+   "nowis",
+   "Spelric",
+   "efot",
+   "Quaffingtin",
+   "Rainbucket",
+   "arkenflame",
+   "vonNeumann",
+   "jpohja78",
+   "antsy"
+  ],
+  "xl": [
+   "francisco04",
+   "DudeZappy",
+   "Cheshire98101",
+   "Rainbucket",
+   "jpohja78",
+   "Hareimo",
+   "iab",
+   "vonNeumann",
+   "sydbarret",
+   "Havs",
+   "Lettuce",
+   "nairolfo",
+   "DeathOnAStick",
+   "jflinn91",
+   "yasdy",
+   "Superfly",
+   "nowis",
+   "Ayzee",
+   "Chickenmagic",
+   "walls"
+  ]
+ },
+ "live": [
+  {
+   "name": "114514",
+   "asc": 0,
+   "st": {
+    "T": 897,
+    "dlvl": 6,
+    "hp": 23,
+    "maxhp": 29,
+    "ac": 8,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 36,
+   "bytes": 5383351
+  },
+  {
+   "name": "567890abcdefghi",
+   "asc": 0,
+   "st": {
+    "T": 1331,
+    "dlvl": 3,
+    "hp": 37,
+    "maxhp": 42,
+    "ac": 8,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 3,
+   "bytes": 770987
+  },
+  {
+   "name": "Anarchos",
+   "asc": 0,
+   "st": {
+    "T": 13962,
+    "dlvl": 10,
+    "hp": 105,
+    "maxhp": 105,
+    "ac": -4,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 11,
+   "bytes": 5168633
+  },
+  {
+   "name": "Applerogue",
+   "asc": 0,
+   "st": {
+    "T": 37699,
+    "dlvl": null,
+    "hp": 125,
+    "maxhp": 127,
+    "ac": -20,
+    "xl": 17,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 10,
+   "bytes": 3397733
+  },
+  {
+   "name": "Arakanox",
+   "asc": 4,
+   "st": {
+    "T": 10658,
+    "dlvl": 5,
+    "hp": 64,
+    "maxhp": 64,
+    "ac": 0,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 46,
+   "bytes": 81299349
+  },
+  {
+   "name": "ArrowSMorgan",
+   "asc": 0,
+   "st": {
+    "T": 99,
+    "dlvl": 1,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 7,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 3,
+   "bytes": 127006
+  },
+  {
+   "name": "Ayzee",
+   "asc": 0,
+   "st": {
+    "T": 46058,
+    "dlvl": 4,
+    "hp": 139,
+    "maxhp": 139,
+    "ac": -13,
+    "xl": 18,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 56,
+   "bytes": 28324033
+  },
+  {
+   "name": "Barrb",
+   "asc": 0,
+   "st": {
+    "T": 5322,
+    "dlvl": 7,
+    "hp": 80,
+    "maxhp": 82,
+    "ac": -4,
+    "xl": 7,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 14,
+   "bytes": 10591850
+  },
+  {
+   "name": "Bipeo",
+   "asc": 0,
+   "st": {
+    "T": 265,
+    "dlvl": null,
+    "hp": 15,
+    "maxhp": 15,
+    "ac": 8,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 58832
+  },
+  {
+   "name": "Cephirus",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 27,
+   "bytes": 5639906
+  },
+  {
+   "name": "Cheshire98101",
+   "asc": 0,
+   "st": {
+    "T": 78949,
+    "dlvl": 5,
+    "hp": 429,
+    "maxhp": 429,
+    "ac": -47,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 11,
+   "bytes": 7114392
+  },
+  {
+   "name": "Chickenmagic",
+   "asc": 5,
+   "st": {
+    "T": 259892,
+    "dlvl": null,
+    "hp": 88,
+    "maxhp": 88,
+    "ac": -26,
+    "xl": 17,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 7,
+   "bytes": 8024708
+  },
+  {
+   "name": "DeathOnAStick",
+   "asc": 3,
+   "st": {
+    "T": 56502,
+    "dlvl": 47,
+    "hp": 239,
+    "maxhp": 239,
+    "ac": -47,
+    "xl": 21,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 5,
+   "bytes": 5021131
+  },
+  {
+   "name": "DoomChicken",
+   "asc": 0,
+   "st": {
+    "T": 111,
+    "dlvl": 1,
+    "hp": 13,
+    "maxhp": 13,
+    "ac": 7,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 21,
+   "bytes": 14669270
+  },
+  {
+   "name": "DrabEmordnilap",
+   "asc": 8,
+   "st": {
+    "T": 2855,
+    "dlvl": null,
+    "hp": 26,
+    "maxhp": 42,
+    "ac": 1,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 16,
+   "bytes": 34205672
+  },
+  {
+   "name": "Drastanta",
+   "asc": 0,
+   "st": {
+    "T": 145,
+    "dlvl": 1,
+    "hp": 14,
+    "maxhp": 14,
+    "ac": 7,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 79,
+   "bytes": 44051938
+  },
+  {
+   "name": "Drucifer",
+   "asc": 0,
+   "st": {
+    "T": 1666,
+    "dlvl": 5,
+    "hp": 27,
+    "maxhp": 31,
+    "ac": 6,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 504960
+  },
+  {
+   "name": "DudeZappy",
+   "asc": 1,
+   "st": {
+    "T": 60939,
+    "dlvl": 47,
+    "hp": 235,
+    "maxhp": 261,
+    "ac": -26,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 15,
+   "bytes": 15094448
+  },
+  {
+   "name": "Elsewhere",
+   "asc": 0,
+   "st": {
+    "T": 1924,
+    "dlvl": 6,
+    "hp": 43,
+    "maxhp": 43,
+    "ac": 8,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 151245
+  },
+  {
+   "name": "FTheRandomCat",
+   "asc": 0,
+   "st": {
+    "T": 7214,
+    "dlvl": null,
+    "hp": null,
+    "maxhp": null,
+    "ac": null,
+    "xl": null,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 509677
+  },
+  {
+   "name": "FalseGod",
+   "asc": 7,
+   "st": {
+    "T": 32095,
+    "dlvl": 5,
+    "hp": 91,
+    "maxhp": 91,
+    "ac": -12,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 1,
+   "bytes": 585102
+  },
+  {
+   "name": "GlupSnotto",
+   "asc": 0,
+   "st": {
+    "T": 7748,
+    "dlvl": 6,
+    "hp": 50,
+    "maxhp": 50,
+    "ac": 2,
+    "xl": 7,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 5,
+   "bytes": 1364319
+  },
+  {
+   "name": "Goron",
+   "asc": 0,
+   "st": {
+    "T": 1381,
+    "dlvl": 3,
+    "hp": 28,
+    "maxhp": 30,
+    "ac": 6,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 4,
+   "bytes": 284169
+  },
+  {
+   "name": "GreyWiz",
+   "asc": 0,
+   "st": {
+    "T": 4924,
+    "dlvl": 5,
+    "hp": 59,
+    "maxhp": 59,
+    "ac": -1,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 17,
+   "bytes": 3272647
+  },
+  {
+   "name": "Hareimo",
+   "asc": 3,
+   "st": {
+    "T": 40642,
+    "dlvl": 38,
+    "hp": 396,
+    "maxhp": 396,
+    "ac": -30,
+    "xl": 24,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 28,
+   "bytes": 16190810
+  },
+  {
+   "name": "Havs",
+   "asc": 0,
+   "st": {
+    "T": 50073,
+    "dlvl": 1,
+    "hp": 296,
+    "maxhp": 296,
+    "ac": -33,
+    "xl": 23,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 4,
+   "bytes": 7489015
+  },
+  {
+   "name": "Hickman",
+   "asc": 2,
+   "st": {
+    "T": 28665,
+    "dlvl": 4,
+    "hp": 81,
+    "maxhp": 81,
+    "ac": -6,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 74,
+   "bytes": 28913227
+  },
+  {
+   "name": "Hollandex",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 14,
+    "maxhp": 14,
+    "ac": 0,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 8546
+  },
+  {
+   "name": "IanCurtis",
+   "asc": 1,
+   "st": {
+    "T": 1188,
+    "dlvl": 4,
+    "hp": 35,
+    "maxhp": 35,
+    "ac": 9,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 24,
+   "bytes": 9250130
+  },
+  {
+   "name": "IllicitIll",
+   "asc": 0,
+   "st": {
+    "T": 1785,
+    "dlvl": 5,
+    "hp": 46,
+    "maxhp": 47,
+    "ac": -2,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 1567395
+  },
+  {
+   "name": "IneedNETHACK",
+   "asc": 0,
+   "st": {
+    "T": 507,
+    "dlvl": 2,
+    "hp": 12,
+    "maxhp": 12,
+    "ac": 10,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 8740
+  },
+  {
+   "name": "Ixtu",
+   "asc": 0,
+   "st": {
+    "T": 12408,
+    "dlvl": 4,
+    "hp": 93,
+    "maxhp": 93,
+    "ac": -4,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 142,
+   "bytes": 60258305
+  },
+  {
+   "name": "Jeroenix",
+   "asc": 0,
+   "st": {
+    "T": 248,
+    "dlvl": 1,
+    "hp": 12,
+    "maxhp": 12,
+    "ac": 1,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 140235
+  },
+  {
+   "name": "Jonaskai",
+   "asc": 0,
+   "st": {
+    "T": 392,
+    "dlvl": null,
+    "hp": 10,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 4,
+   "bytes": 710875
+  },
+  {
+   "name": "Krine",
+   "asc": 0,
+   "st": {
+    "T": 612,
+    "dlvl": 2,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 148764
+  },
+  {
+   "name": "Kvylt",
+   "asc": 0,
+   "st": {
+    "T": 13074,
+    "dlvl": 4,
+    "hp": 101,
+    "maxhp": 108,
+    "ac": -6,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 12,
+   "bytes": 15606169
+  },
+  {
+   "name": "Lettuce",
+   "asc": 1,
+   "st": {
+    "T": 645541,
+    "dlvl": 46,
+    "hp": 299,
+    "maxhp": 339,
+    "ac": -32,
+    "xl": 22,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 4,
+   "bytes": 1390051
+  },
+  {
+   "name": "MonkeyMan5001",
+   "asc": 0,
+   "st": {
+    "T": 7714,
+    "dlvl": 5,
+    "hp": 106,
+    "maxhp": 106,
+    "ac": -5,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 14,
+   "bytes": 4425050
+  },
+  {
+   "name": "Nestorix",
+   "asc": 2,
+   "st": {
+    "T": 855,
+    "dlvl": 4,
+    "hp": 15,
+    "maxhp": 20,
+    "ac": 10,
+    "xl": 2,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 12,
+   "bytes": 7168066
+  },
+  {
+   "name": "PawnOfGerald",
+   "asc": 0,
+   "st": {
+    "T": 20108,
+    "dlvl": null,
+    "hp": 116,
+    "maxhp": 116,
+    "ac": -18,
+    "xl": 10,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 43,
+   "bytes": 85227706
+  },
+  {
+   "name": "Perugi",
+   "asc": 0,
+   "st": {
+    "T": 6649,
+    "dlvl": 6,
+    "hp": 16,
+    "maxhp": 18,
+    "ac": 1,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 5,
+   "bytes": 3925656
+  },
+  {
+   "name": "Pneumatic",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 4994820
+  },
+  {
+   "name": "PrayingWolf",
+   "asc": 5,
+   "st": {
+    "T": 3433,
+    "dlvl": 5,
+    "hp": 24,
+    "maxhp": 49,
+    "ac": 1,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 25,
+   "bytes": 9152096
+  },
+  {
+   "name": "Quaffertin",
+   "asc": 0,
+   "st": {
+    "T": 10628,
+    "dlvl": 10,
+    "hp": 67,
+    "maxhp": 74,
+    "ac": -7,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 92,
+   "bytes": 9433089
+  },
+  {
+   "name": "Quafferton",
+   "asc": 0,
+   "st": {
+    "T": 12327,
+    "dlvl": 11,
+    "hp": 94,
+    "maxhp": 94,
+    "ac": -6,
+    "xl": 10,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 30,
+   "bytes": 5883705
+  },
+  {
+   "name": "Quaffingtin",
+   "asc": 0,
+   "st": {
+    "T": 300306,
+    "dlvl": 19,
+    "hp": 124,
+    "maxhp": 141,
+    "ac": -9,
+    "xl": 13,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 564,
+   "bytes": 55319869
+  },
+  {
+   "name": "RabidRabbit931",
+   "asc": 0,
+   "st": {
+    "T": 424,
+    "dlvl": 1,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 8,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 173107
+  },
+  {
+   "name": "RadMedusa",
+   "asc": 0,
+   "st": {
+    "T": 1850,
+    "dlvl": 4,
+    "hp": 47,
+    "maxhp": 48,
+    "ac": 5,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 264019
+  },
+  {
+   "name": "Rainbucket",
+   "asc": 0,
+   "st": {
+    "T": 192063,
+    "dlvl": 18,
+    "hp": 333,
+    "maxhp": 333,
+    "ac": -40,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 37,
+   "bytes": 98683003
+  },
+  {
+   "name": "RedWiz",
+   "asc": 0,
+   "st": {
+    "T": 487,
+    "dlvl": 2,
+    "hp": 18,
+    "maxhp": 18,
+    "ac": 4,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 15947
+  },
+  {
+   "name": "Severian667",
+   "asc": 0,
+   "st": {
+    "T": 1022,
+    "dlvl": null,
+    "hp": 22,
+    "maxhp": 36,
+    "ac": null,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 26,
+   "bytes": 21124906
+  },
+  {
+   "name": "ShayBeg0rr4h",
+   "asc": 0,
+   "st": {
+    "T": 24030,
+    "dlvl": 29,
+    "hp": 111,
+    "maxhp": 128,
+    "ac": -8,
+    "xl": 13,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 7,
+   "bytes": 19810074
+  },
+  {
+   "name": "Sigurdsdotir",
+   "asc": 0,
+   "st": {
+    "T": 1119,
+    "dlvl": 4,
+    "hp": 52,
+    "maxhp": 52,
+    "ac": 0,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 18,
+   "bytes": 7653494
+  },
+  {
+   "name": "Spelric",
+   "asc": 15,
+   "st": {
+    "T": 506427,
+    "dlvl": 20,
+    "hp": 120,
+    "maxhp": 126,
+    "ac": -24,
+    "xl": 13,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 10,
+   "bytes": 15486119
+  },
+  {
+   "name": "SuccessWillCome",
+   "asc": 0,
+   "st": {
+    "T": 5681,
+    "dlvl": 6,
+    "hp": 70,
+    "maxhp": 70,
+    "ac": -1,
+    "xl": 7,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 4736791
+  },
+  {
+   "name": "Superfly",
+   "asc": 0,
+   "st": {
+    "T": 41402,
+    "dlvl": 47,
+    "hp": 183,
+    "maxhp": 185,
+    "ac": -43,
+    "xl": 19,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 4,
+   "bytes": 18557028
+  },
+  {
+   "name": "TeaTime",
+   "asc": 0,
+   "st": {
+    "T": 39396,
+    "dlvl": null,
+    "hp": 119,
+    "maxhp": 119,
+    "ac": -8,
+    "xl": 15,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 8,
+   "bytes": 20768100
+  },
+  {
+   "name": "TheMage",
+   "asc": 0,
+   "st": {
+    "T": 460,
+    "dlvl": null,
+    "hp": null,
+    "maxhp": null,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 1433108
+  },
+  {
+   "name": "Vincible67",
+   "asc": 0,
+   "st": {
+    "T": 2235,
+    "dlvl": 4,
+    "hp": 47,
+    "maxhp": 47,
+    "ac": -1,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 1020972
+  },
+  {
+   "name": "WizardOfTuma",
+   "asc": 0,
+   "st": {
+    "T": 174,
+    "dlvl": 1,
+    "hp": 12,
+    "maxhp": 12,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 49598
+  },
+  {
+   "name": "Yonge",
+   "asc": 0,
+   "st": {
+    "T": 5988,
+    "dlvl": 7,
+    "hp": 33,
+    "maxhp": 33,
+    "ac": 1,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 4,
+   "bytes": 2407421
+  },
+  {
+   "name": "albatruss7",
+   "asc": 0,
+   "st": {
+    "T": 3910,
+    "dlvl": 7,
+    "hp": 38,
+    "maxhp": 50,
+    "ac": 6,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 16,
+   "bytes": 2791454
+  },
+  {
+   "name": "antsy",
+   "asc": 13,
+   "st": {
+    "T": 39339,
+    "dlvl": 13,
+    "hp": 93,
+    "maxhp": 93,
+    "ac": -21,
+    "xl": 13,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 11,
+   "bytes": 154583824
+  },
+  {
+   "name": "arkenflame",
+   "asc": 0,
+   "st": {
+    "T": 22057,
+    "dlvl": 17,
+    "hp": 94,
+    "maxhp": 94,
+    "ac": -6,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 3,
+   "bytes": 21171786
+  },
+  {
+   "name": "beran",
+   "asc": 0,
+   "st": {
+    "T": 4735,
+    "dlvl": 3,
+    "hp": 38,
+    "maxhp": 59,
+    "ac": -2,
+    "xl": 7,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 73,
+   "bytes": 18081646
+  },
+  {
+   "name": "brothers",
+   "asc": 0,
+   "st": {
+    "T": 3409,
+    "dlvl": 6,
+    "hp": 28,
+    "maxhp": 28,
+    "ac": 8,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 2256004
+  },
+  {
+   "name": "chickman",
+   "asc": 0,
+   "st": {
+    "T": 257,
+    "dlvl": 1,
+    "hp": 10,
+    "maxhp": 10,
+    "ac": 10,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 22438
+  },
+  {
+   "name": "ctrhxdk",
+   "asc": 0,
+   "st": {
+    "T": 1824,
+    "dlvl": 5,
+    "hp": 19,
+    "maxhp": 22,
+    "ac": 10,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 1216400
+  },
+  {
+   "name": "dacf",
+   "asc": 0,
+   "st": {
+    "T": 1667,
+    "dlvl": 3,
+    "hp": 13,
+    "maxhp": 22,
+    "ac": 3,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 2554151
+  },
+  {
+   "name": "dawidg81",
+   "asc": 0,
+   "st": {
+    "T": 2150,
+    "dlvl": 8,
+    "hp": 58,
+    "maxhp": 58,
+    "ac": 3,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 136511
+  },
+  {
+   "name": "deramius",
+   "asc": 0,
+   "st": {
+    "T": 9277,
+    "dlvl": null,
+    "hp": null,
+    "maxhp": null,
+    "ac": null,
+    "xl": null,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 50,
+   "bytes": 27696808
+  },
+  {
+   "name": "diffl",
+   "asc": 0,
+   "st": {
+    "T": 7735,
+    "dlvl": 8,
+    "hp": 53,
+    "maxhp": 54,
+    "ac": 6,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 8,
+   "bytes": 2312863
+  },
+  {
+   "name": "dragonfly44",
+   "asc": 2,
+   "st": {
+    "T": 49618,
+    "dlvl": 44,
+    "hp": 190,
+    "maxhp": 197,
+    "ac": -13,
+    "xl": 15,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 19,
+   "bytes": 25629244
+  },
+  {
+   "name": "efot",
+   "asc": 20,
+   "st": {
+    "T": 54478,
+    "dlvl": 19,
+    "hp": 140,
+    "maxhp": 140,
+    "ac": -17,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 8,
+   "bytes": 6239774
+  },
+  {
+   "name": "evilPotato1234",
+   "asc": 0,
+   "st": {
+    "T": 844,
+    "dlvl": 2,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 1333011
+  },
+  {
+   "name": "fTheCat",
+   "asc": 0,
+   "st": {
+    "T": 752,
+    "dlvl": 3,
+    "hp": 25,
+    "maxhp": 25,
+    "ac": 9,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 3,
+   "bytes": 526412
+  },
+  {
+   "name": "francisco04",
+   "asc": 3,
+   "st": {
+    "T": 60068,
+    "dlvl": null,
+    "hp": 325,
+    "maxhp": 325,
+    "ac": -37,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 31,
+   "bytes": 57144496
+  },
+  {
+   "name": "groundhaag",
+   "asc": 0,
+   "st": {
+    "T": 760,
+    "dlvl": 3,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 4,
+   "bytes": 3719133
+  },
+  {
+   "name": "heather",
+   "asc": 0,
+   "st": {
+    "T": 379,
+    "dlvl": 2,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 36,
+   "bytes": 2427083
+  },
+  {
+   "name": "heresybob",
+   "asc": 0,
+   "st": {
+    "T": 3,
+    "dlvl": 1,
+    "hp": 14,
+    "maxhp": 14,
+    "ac": 4,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 49,
+   "bytes": 21593676
+  },
+  {
+   "name": "iab",
+   "asc": 2,
+   "st": {
+    "T": 340631,
+    "dlvl": 40,
+    "hp": 208,
+    "maxhp": 209,
+    "ac": -26,
+    "xl": 24,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 8,
+   "bytes": 14135042
+  },
+  {
+   "name": "ilmio77",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 7,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 13,
+   "bytes": 7877379
+  },
+  {
+   "name": "j4cbo",
+   "asc": 4,
+   "st": {
+    "T": 1410,
+    "dlvl": 3,
+    "hp": 21,
+    "maxhp": 21,
+    "ac": 10,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 5,
+   "bytes": 2507089
+  },
+  {
+   "name": "jaguar4096",
+   "asc": 0,
+   "st": {
+    "T": 3587,
+    "dlvl": 7,
+    "hp": 23,
+    "maxhp": 50,
+    "ac": 0,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 925708
+  },
+  {
+   "name": "jflinn91",
+   "asc": 0,
+   "st": {
+    "T": 30832,
+    "dlvl": 28,
+    "hp": 294,
+    "maxhp": 299,
+    "ac": -27,
+    "xl": 21,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 17,
+   "bytes": 9573754
+  },
+  {
+   "name": "jmini",
+   "asc": 0,
+   "st": {
+    "T": 4309,
+    "dlvl": 10,
+    "hp": 64,
+    "maxhp": 73,
+    "ac": -5,
+    "xl": 8,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 24,
+   "bytes": 34847495
+  },
+  {
+   "name": "jpohja78",
+   "asc": 0,
+   "st": {
+    "T": 64079,
+    "dlvl": 14,
+    "hp": 309,
+    "maxhp": 309,
+    "ac": -32,
+    "xl": 30,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 27,
+   "bytes": 28463645
+  },
+  {
+   "name": "kandelabr",
+   "asc": 0,
+   "st": {
+    "T": 341,
+    "dlvl": 1,
+    "hp": 12,
+    "maxhp": 17,
+    "ac": 10,
+    "xl": 2,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 78419
+  },
+  {
+   "name": "ladyoftheducks",
+   "asc": 0,
+   "st": {
+    "T": 3748,
+    "dlvl": 6,
+    "hp": 37,
+    "maxhp": 37,
+    "ac": 8,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 1362194
+  },
+  {
+   "name": "levoittiel",
+   "asc": 1,
+   "st": {
+    "T": 4835,
+    "dlvl": null,
+    "hp": 45,
+    "maxhp": 45,
+    "ac": 4,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 1443467
+  },
+  {
+   "name": "lordotc",
+   "asc": 0,
+   "st": {
+    "T": 6898,
+    "dlvl": 6,
+    "hp": 56,
+    "maxhp": 56,
+    "ac": -1,
+    "xl": 7,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 35,
+   "bytes": 12830762
+  },
+  {
+   "name": "m0ll13",
+   "asc": 0,
+   "st": {
+    "T": 106219,
+    "dlvl": 7,
+    "hp": 142,
+    "maxhp": 142,
+    "ac": -27,
+    "xl": 15,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 3,
+   "bytes": 2181548
+  },
+  {
+   "name": "magnolian",
+   "asc": 0,
+   "st": {
+    "T": 3293,
+    "dlvl": 2,
+    "hp": 48,
+    "maxhp": 48,
+    "ac": -7,
+    "xl": 6,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 41,
+   "bytes": 21450983
+  },
+  {
+   "name": "melindatowens",
+   "asc": 0,
+   "st": {
+    "T": 3086,
+    "dlvl": 4,
+    "hp": 45,
+    "maxhp": 45,
+    "ac": 0,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 4300062
+  },
+  {
+   "name": "mvanity",
+   "asc": 0,
+   "st": {
+    "T": 12310,
+    "dlvl": 12,
+    "hp": 83,
+    "maxhp": 89,
+    "ac": -2,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 6,
+   "bytes": 6284603
+  },
+  {
+   "name": "nairolfo",
+   "asc": 0,
+   "st": {
+    "T": 34952,
+    "dlvl": 8,
+    "hp": 436,
+    "maxhp": 436,
+    "ac": -26,
+    "xl": 22,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 13,
+   "bytes": 16430909
+  },
+  {
+   "name": "needler",
+   "asc": 0,
+   "st": {
+    "T": 674,
+    "dlvl": null,
+    "hp": null,
+    "maxhp": null,
+    "ac": null,
+    "xl": null,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 454,
+   "bytes": 43352933
+  },
+  {
+   "name": "nowis",
+   "asc": 18,
+   "st": {
+    "T": 22485,
+    "dlvl": 27,
+    "hp": 249,
+    "maxhp": 249,
+    "ac": -41,
+    "xl": 18,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 22,
+   "bytes": 66076956
+  },
+  {
+   "name": "npexception",
+   "asc": 6,
+   "st": {
+    "T": 39617,
+    "dlvl": null,
+    "hp": null,
+    "maxhp": null,
+    "ac": -43,
+    "xl": 15,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 17,
+   "bytes": 63396467
+  },
+  {
+   "name": "oatmeal",
+   "asc": 0,
+   "st": {
+    "T": 22936,
+    "dlvl": 9,
+    "hp": 88,
+    "maxhp": 88,
+    "ac": -11,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 5,
+   "bytes": 14032082
+  },
+  {
+   "name": "pippycatfish",
+   "asc": 0,
+   "st": {
+    "T": 1936,
+    "dlvl": 4,
+    "hp": 59,
+    "maxhp": 62,
+    "ac": 6,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 548656
+  },
+  {
+   "name": "ralphy",
+   "asc": 0,
+   "st": {
+    "T": 1916,
+    "dlvl": 2,
+    "hp": 36,
+    "maxhp": 36,
+    "ac": 4,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 7,
+   "bytes": 2035369
+  },
+  {
+   "name": "rhesusmonkey",
+   "asc": 0,
+   "st": {
+    "T": 150,
+    "dlvl": 1,
+    "hp": 13,
+    "maxhp": 16,
+    "ac": 3,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 3,
+   "bytes": 116311
+  },
+  {
+   "name": "sleeep",
+   "asc": 0,
+   "st": {
+    "T": 67671,
+    "dlvl": 1,
+    "hp": 77,
+    "maxhp": 77,
+    "ac": -21,
+    "xl": 12,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 32,
+   "bytes": 50207888
+  },
+  {
+   "name": "sm0xley",
+   "asc": 0,
+   "st": {
+    "T": 1194,
+    "dlvl": 4,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 2,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 14280
+  },
+  {
+   "name": "snakebyte",
+   "asc": 0,
+   "st": {
+    "T": 235,
+    "dlvl": 1,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 10,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 14,
+   "bytes": 634043
+  },
+  {
+   "name": "spody",
+   "asc": 0,
+   "st": {
+    "T": 1,
+    "dlvl": 1,
+    "hp": 11,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 26,
+   "bytes": 11276261
+  },
+  {
+   "name": "sully",
+   "asc": 0,
+   "st": {
+    "T": 1497,
+    "dlvl": 4,
+    "hp": 31,
+    "maxhp": 31,
+    "ac": 6,
+    "xl": 3,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 4,
+   "bytes": 3123716
+  },
+  {
+   "name": "sydbarret",
+   "asc": 2,
+   "st": {
+    "T": 436624,
+    "dlvl": null,
+    "hp": 165,
+    "maxhp": 208,
+    "ac": -31,
+    "xl": 23,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 12,
+   "bytes": 5285721
+  },
+  {
+   "name": "t8erboi",
+   "asc": 1,
+   "st": {
+    "T": 32025,
+    "dlvl": 12,
+    "hp": 102,
+    "maxhp": 102,
+    "ac": -22,
+    "xl": 17,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 19,
+   "bytes": 23137220
+  },
+  {
+   "name": "teisenbe2",
+   "asc": 0,
+   "st": {
+    "T": 972,
+    "dlvl": 2,
+    "hp": 16,
+    "maxhp": 16,
+    "ac": 9,
+    "xl": 2,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 3,
+   "bytes": 366787
+  },
+  {
+   "name": "timyu",
+   "asc": 0,
+   "st": {
+    "T": 18710,
+    "dlvl": 5,
+    "hp": 19,
+    "maxhp": 24,
+    "ac": 1,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 10,
+   "bytes": 6017653
+  },
+  {
+   "name": "trythisone",
+   "asc": 0,
+   "st": {
+    "T": 15589,
+    "dlvl": 10,
+    "hp": 96,
+    "maxhp": 96,
+    "ac": -10,
+    "xl": 11,
+    "ended": false
+   },
+   "band": "15-30k",
+   "n_files": 1,
+   "bytes": 2448821
+  },
+  {
+   "name": "unknownuser",
+   "asc": 0,
+   "st": {
+    "T": 88,
+    "dlvl": 1,
+    "hp": 18,
+    "maxhp": 18,
+    "ac": 6,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 2,
+   "bytes": 4502444
+  },
+  {
+   "name": "ursusarctos",
+   "asc": 0,
+   "st": {
+    "T": 3948,
+    "dlvl": null,
+    "hp": 7,
+    "maxhp": 36,
+    "ac": 2,
+    "xl": 5,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 6,
+   "bytes": 1376229
+  },
+  {
+   "name": "vonNeumann",
+   "asc": 3,
+   "st": {
+    "T": 47661,
+    "dlvl": 16,
+    "hp": 231,
+    "maxhp": 231,
+    "ac": -28,
+    "xl": 23,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 3,
+   "bytes": 11698992
+  },
+  {
+   "name": "walls",
+   "asc": 3,
+   "st": {
+    "T": 56487,
+    "dlvl": 29,
+    "hp": 279,
+    "maxhp": 279,
+    "ac": -24,
+    "xl": 17,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 2,
+   "bytes": 9156333
+  },
+  {
+   "name": "wildkatz",
+   "asc": 0,
+   "st": {
+    "T": 3300,
+    "dlvl": 4,
+    "hp": 32,
+    "maxhp": 32,
+    "ac": 7,
+    "xl": 4,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 15,
+   "bytes": 8631709
+  },
+  {
+   "name": "xle",
+   "asc": 0,
+   "st": {
+    "T": 9400,
+    "dlvl": 7,
+    "hp": 50,
+    "maxhp": 57,
+    "ac": 8,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 1,
+   "bytes": 61299
+  },
+  {
+   "name": "yasdy",
+   "asc": 7,
+   "st": {
+    "T": 91891,
+    "dlvl": 35,
+    "hp": 215,
+    "maxhp": 215,
+    "ac": -22,
+    "xl": 20,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 27,
+   "bytes": 77964254
+  },
+  {
+   "name": "yellowdragon",
+   "asc": 0,
+   "st": {
+    "T": 102,
+    "dlvl": 1,
+    "hp": 5,
+    "maxhp": 11,
+    "ac": 9,
+    "xl": 1,
+    "ended": false
+   },
+   "band": "0-8k",
+   "n_files": 1,
+   "bytes": 26672
+  },
+  {
+   "name": "yvm",
+   "asc": 0,
+   "st": {
+    "T": 11406,
+    "dlvl": 7,
+    "hp": 60,
+    "maxhp": 60,
+    "ac": 5,
+    "xl": 9,
+    "ended": false
+   },
+   "band": "8-15k",
+   "n_files": 10,
+   "bytes": 19691120
+  },
+  {
+   "name": "zelda1024",
+   "asc": 2,
+   "st": {
+    "T": 33473,
+    "dlvl": null,
+    "hp": 125,
+    "maxhp": 125,
+    "ac": -30,
+    "xl": 14,
+    "ended": false
+   },
+   "band": "30k+",
+   "n_files": 13,
+   "bytes": 13076358
+  }
+ ],
+ "plan": [
+  {
+   "rule": 2,
+   "file": "2026-12-20.03:43:18.716.ttyrec",
+   "name": "francisco04",
+   "size": 941965
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.04:17:15.117.ttyrec",
+   "name": "francisco04",
+   "size": 302005
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.10:13:37.751.ttyrec",
+   "name": "francisco04",
+   "size": 3233558
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.11:09:56.158.ttyrec",
+   "name": "francisco04",
+   "size": 934693
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.11:23:41.009.ttyrec",
+   "name": "yasdy",
+   "size": 719899
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.12:17:53.460.ttyrec",
+   "name": "yasdy",
+   "size": 2407295
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.12:27:06.278.ttyrec",
+   "name": "francisco04",
+   "size": 1913745
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.12:54:08.414.ttyrec",
+   "name": "francisco04",
+   "size": 482435
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.13:01:30.264.ttyrec",
+   "name": "francisco04",
+   "size": 3482662
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.14:30:38.987.ttyrec",
+   "name": "francisco04",
+   "size": 2206871
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:11:34.475.ttyrec",
+   "name": "Chickenmagic",
+   "size": 795344
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:12:27.881.ttyrec",
+   "name": "DudeZappy",
+   "size": 280636
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:55:59.851.ttyrec",
+   "name": "Ayzee",
+   "size": 12740
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:56:08.647.ttyrec",
+   "name": "Ayzee",
+   "size": 9693
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:56:14.253.ttyrec",
+   "name": "sydbarret",
+   "size": 148917
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:56:58.338.ttyrec",
+   "name": "Ayzee",
+   "size": 8563
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:02.646.ttyrec",
+   "name": "Ayzee",
+   "size": 8988
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:08.134.ttyrec",
+   "name": "Ayzee",
+   "size": 14241
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:15.515.ttyrec",
+   "name": "Ayzee",
+   "size": 8826
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:19.531.ttyrec",
+   "name": "Ayzee",
+   "size": 10695
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:26.395.ttyrec",
+   "name": "Ayzee",
+   "size": 9256
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:32.566.ttyrec",
+   "name": "Ayzee",
+   "size": 8553
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:38.302.ttyrec",
+   "name": "Ayzee",
+   "size": 10474
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:44.984.ttyrec",
+   "name": "Ayzee",
+   "size": 9243
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:49.604.ttyrec",
+   "name": "Ayzee",
+   "size": 10764
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:57:56.832.ttyrec",
+   "name": "Ayzee",
+   "size": 9139
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:01.370.ttyrec",
+   "name": "Ayzee",
+   "size": 8612
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:06.590.ttyrec",
+   "name": "Ayzee",
+   "size": 8883
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:12.811.ttyrec",
+   "name": "Ayzee",
+   "size": 9295
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:17.235.ttyrec",
+   "name": "Ayzee",
+   "size": 9174
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:21.671.ttyrec",
+   "name": "Ayzee",
+   "size": 10758
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:26.679.ttyrec",
+   "name": "Ayzee",
+   "size": 8732
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:32.163.ttyrec",
+   "name": "Ayzee",
+   "size": 9631
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:36.819.ttyrec",
+   "name": "Ayzee",
+   "size": 8737
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:40.798.ttyrec",
+   "name": "Ayzee",
+   "size": 8462
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:45.581.ttyrec",
+   "name": "Ayzee",
+   "size": 9093
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:50.969.ttyrec",
+   "name": "Ayzee",
+   "size": 9290
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:55.436.ttyrec",
+   "name": "Ayzee",
+   "size": 8511
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.15:58:59.323.ttyrec",
+   "name": "Ayzee",
+   "size": 444887
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:07.986.ttyrec",
+   "name": "Ayzee",
+   "size": 9974
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:17.534.ttyrec",
+   "name": "Ayzee",
+   "size": 9040
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:22.094.ttyrec",
+   "name": "Ayzee",
+   "size": 9323
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:25.960.ttyrec",
+   "name": "Ayzee",
+   "size": 9046
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:29.570.ttyrec",
+   "name": "Ayzee",
+   "size": 8586
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:16:34.078.ttyrec",
+   "name": "Ayzee",
+   "size": 312902
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.16:34:59.748.ttyrec",
+   "name": "Ayzee",
+   "size": 1324236
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.17:16:14.193.ttyrec",
+   "name": "yasdy",
+   "size": 3437893
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.17:26:51.092.ttyrec",
+   "name": "Ayzee",
+   "size": 292143
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.18:07:51.131.ttyrec",
+   "name": "DudeZappy",
+   "size": 448912
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.18:46:27.979.ttyrec",
+   "name": "Ayzee",
+   "size": 1011
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.18:46:31.099.ttyrec",
+   "name": "Ayzee",
+   "size": 9092
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.18:47:25.429.ttyrec",
+   "name": "Ayzee",
+   "size": 87404
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.19:13:04.150.ttyrec",
+   "name": "DudeZappy",
+   "size": 99785
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.20:39:00.941.ttyrec",
+   "name": "yasdy",
+   "size": 1535795
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.20:56:52.565.ttyrec",
+   "name": "Ayzee",
+   "size": 122022
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.20:58:45.814.ttyrec",
+   "name": "yasdy",
+   "size": 1051862
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.21:00:07.141.ttyrec",
+   "name": "Ayzee",
+   "size": 9773
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.21:00:12.020.ttyrec",
+   "name": "Ayzee",
+   "size": 2112617
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.21:14:16.295.ttyrec",
+   "name": "Hareimo",
+   "size": 502348
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.21:43:02.722.ttyrec",
+   "name": "Hareimo",
+   "size": 220777
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.21:53:14.595.ttyrec",
+   "name": "Hareimo",
+   "size": 1030249
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-20.23:59:19.054.ttyrec",
+   "name": "arkenflame",
+   "size": 10297536
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.00:13:05.871.ttyrec",
+   "name": "nairolfo",
+   "size": 3483054
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.00:20:56.213.ttyrec",
+   "name": "Ayzee",
+   "size": 263948
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.00:29:11.750.ttyrec",
+   "name": "Ayzee",
+   "size": 2986183
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.01:18:29.870.ttyrec",
+   "name": "francisco04",
+   "size": 3843463
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.01:59:13.333.ttyrec",
+   "name": "efot",
+   "size": 940717
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.02:30:02.956.ttyrec",
+   "name": "Ayzee",
+   "size": 988903
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.03:04:37.340.ttyrec",
+   "name": "francisco04",
+   "size": 644609
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.03:06:51.565.ttyrec",
+   "name": "DudeZappy",
+   "size": 4136
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.03:21:48.796.ttyrec",
+   "name": "francisco04",
+   "size": 618260
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.03:25:17.609.ttyrec",
+   "name": "efot",
+   "size": 763346
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.03:48:44.558.ttyrec",
+   "name": "DudeZappy",
+   "size": 755826
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.04:06:07.617.ttyrec",
+   "name": "Cheshire98101",
+   "size": 379934
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.04:12:31.242.ttyrec",
+   "name": "francisco04",
+   "size": 2379629
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.04:17:41.193.ttyrec",
+   "name": "Cheshire98101",
+   "size": 14187
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.04:22:14.709.ttyrec",
+   "name": "Cheshire98101",
+   "size": 712574
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.04:51:51.050.ttyrec",
+   "name": "arkenflame",
+   "size": 9328071
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.05:59:17.321.ttyrec",
+   "name": "Rainbucket",
+   "size": 3373238
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.06:32:47.672.ttyrec",
+   "name": "francisco04",
+   "size": 2806495
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.07:08:02.713.ttyrec",
+   "name": "m0ll13",
+   "size": 8581
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.07:39:37.999.ttyrec",
+   "name": "francisco04",
+   "size": 2928601
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.08:13:50.653.ttyrec",
+   "name": "francisco04",
+   "size": 2011145
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.08:21:00.161.ttyrec",
+   "name": "Rainbucket",
+   "size": 6157136
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.09:28:57.296.ttyrec",
+   "name": "francisco04",
+   "size": 3090205
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.12:25:19.096.ttyrec",
+   "name": "Rainbucket",
+   "size": 144236
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.14:52:27.185.ttyrec",
+   "name": "vonNeumann",
+   "size": 9195540
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.15:43:59.387.ttyrec",
+   "name": "Superfly",
+   "size": 2000111
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.15:52:26.448.ttyrec",
+   "name": "Spelric",
+   "size": 1810154
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.16:17:41.443.ttyrec",
+   "name": "sydbarret",
+   "size": 73402
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.16:38:35.249.ttyrec",
+   "name": "Spelric",
+   "size": 2029826
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.17:09:03.629.ttyrec",
+   "name": "Superfly",
+   "size": 2479929
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.17:40:49.330.ttyrec",
+   "name": "iab",
+   "size": 959602
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.17:47:00.318.ttyrec",
+   "name": "sydbarret",
+   "size": 1515975
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.18:49:59.904.ttyrec",
+   "name": "iab",
+   "size": 1649505
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.18:56:11.388.ttyrec",
+   "name": "yasdy",
+   "size": 3919245
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:01:03.821.ttyrec",
+   "name": "Hareimo",
+   "size": 192591
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:02:33.475.ttyrec",
+   "name": "Spelric",
+   "size": 160360
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:14:24.647.ttyrec",
+   "name": "Hareimo",
+   "size": 634035
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:19:39.716.ttyrec",
+   "name": "Spelric",
+   "size": 93928
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:21:44.294.ttyrec",
+   "name": "Superfly",
+   "size": 1059842
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:24:34.009.ttyrec",
+   "name": "Spelric",
+   "size": 4916243
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:25:36.217.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 2974249
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:27:35.889.ttyrec",
+   "name": "sydbarret",
+   "size": 696845
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:36:59.257.ttyrec",
+   "name": "Hareimo",
+   "size": 112098
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:42:29.650.ttyrec",
+   "name": "Hareimo",
+   "size": 239918
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.19:55:57.710.ttyrec",
+   "name": "Hareimo",
+   "size": 703823
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:04:05.560.ttyrec",
+   "name": "nairolfo",
+   "size": 222814
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:22:51.796.ttyrec",
+   "name": "DeathOnAStick",
+   "size": 1164379
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:25:51.665.ttyrec",
+   "name": "Superfly",
+   "size": 13017146
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:33:15.061.ttyrec",
+   "name": "Hareimo",
+   "size": 719592
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:36:36.993.ttyrec",
+   "name": "yasdy",
+   "size": 6437065
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:38:19.286.ttyrec",
+   "name": "dragonfly44",
+   "size": 1449204
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.20:39:36.769.ttyrec",
+   "name": "jpohja78",
+   "size": 4104401
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.21:03:52.423.ttyrec",
+   "name": "sydbarret",
+   "size": 210307
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.21:15:55.321.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 619310
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.21:24:06.342.ttyrec",
+   "name": "Rainbucket",
+   "size": 2298763
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.22:03:29.539.ttyrec",
+   "name": "sydbarret",
+   "size": 144960
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.22:11:01.981.ttyrec",
+   "name": "dragonfly44",
+   "size": 4864700
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.22:13:59.448.ttyrec",
+   "name": "sydbarret",
+   "size": 10036
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.22:45:09.713.ttyrec",
+   "name": "DeathOnAStick",
+   "size": 1163391
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:06:42.320.ttyrec",
+   "name": "francisco04",
+   "size": 1406962
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:15:47.988.ttyrec",
+   "name": "efot",
+   "size": 1191346
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:21:53.875.ttyrec",
+   "name": "Rainbucket",
+   "size": 3027329
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:30:20.196.ttyrec",
+   "name": "DeathOnAStick",
+   "size": 18555
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:36:41.673.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 2836940
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-21.23:40:13.914.ttyrec",
+   "name": "Cheshire98101",
+   "size": 977917
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.00:46:45.399.ttyrec",
+   "name": "francisco04",
+   "size": 1142720
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.01:20:04.551.ttyrec",
+   "name": "Ayzee",
+   "size": 5047456
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.02:53:02.491.ttyrec",
+   "name": "francisco04",
+   "size": 6860323
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.02:54:39.131.ttyrec",
+   "name": "Rainbucket",
+   "size": 2438353
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.03:30:50.011.ttyrec",
+   "name": "Ayzee",
+   "size": 750690
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.03:31:29.080.ttyrec",
+   "name": "dragonfly44",
+   "size": 1080584
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:03:08.136.ttyrec",
+   "name": "sleeep",
+   "size": 232200
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:13:40.715.ttyrec",
+   "name": "sleeep",
+   "size": 365142
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:15:47.135.ttyrec",
+   "name": "Rainbucket",
+   "size": 337192
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:26:45.788.ttyrec",
+   "name": "dragonfly44",
+   "size": 17141
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:33:15.816.ttyrec",
+   "name": "sleeep",
+   "size": 1079123
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.04:40:26.971.ttyrec",
+   "name": "Rainbucket",
+   "size": 3623211
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.05:20:04.415.ttyrec",
+   "name": "sleeep",
+   "size": 411354
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.06:05:53.782.ttyrec",
+   "name": "sleeep",
+   "size": 961403
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:00:21.398.ttyrec",
+   "name": "sleeep",
+   "size": 3641769
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:01:53.710.ttyrec",
+   "name": "Rainbucket",
+   "size": 4300197
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.07:48:39.076.ttyrec",
+   "name": "m0ll13",
+   "size": 1932441
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.08:21:42.654.ttyrec",
+   "name": "nowis",
+   "size": 5771296
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.08:22:21.576.ttyrec",
+   "name": "jpohja78",
+   "size": 1836626
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.08:55:49.678.ttyrec",
+   "name": "francisco04",
+   "size": 503469
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:02:47.655.ttyrec",
+   "name": "Rainbucket",
+   "size": 2444670
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:07:59.534.ttyrec",
+   "name": "francisco04",
+   "size": 2178878
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:39:33.072.ttyrec",
+   "name": "jpohja78",
+   "size": 302876
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.09:46:30.378.ttyrec",
+   "name": "sleeep",
+   "size": 7223985
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.11:20:52.732.ttyrec",
+   "name": "Rainbucket",
+   "size": 1785922
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.12:38:42.764.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 3634142
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.12:58:53.087.ttyrec",
+   "name": "yasdy",
+   "size": 3202188
+  },
+  {
+   "rule": 2,
+   "file": "2026-12-22.13:06:20.729.ttyrec",
+   "name": "walls",
+   "size": 4107700
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.14:15:58.056.ttyrec",
+   "name": "yasdy",
+   "size": 2314441
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.14:55:50.192.ttyrec",
+   "name": "dragonfly44",
+   "size": 928856
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.15:40:50.581.ttyrec",
+   "name": "yasdy",
+   "size": 2420325
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.16:11:40.576.ttyrec",
+   "name": "nairolfo",
+   "size": 83615
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.16:21:11.536.ttyrec",
+   "name": "Spelric",
+   "size": 2985476
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.16:33:40.551.ttyrec",
+   "name": "sydbarret",
+   "size": 630043
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.17:20:38.749.ttyrec",
+   "name": "yasdy",
+   "size": 2181633
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.17:23:19.061.ttyrec",
+   "name": "nairolfo",
+   "size": 914145
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.17:31:33.159.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 3571357
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.18:10:08.778.ttyrec",
+   "name": "yasdy",
+   "size": 5986899
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.18:49:22.851.ttyrec",
+   "name": "nowis",
+   "size": 3442797
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.18:54:52.299.ttyrec",
+   "name": "Hareimo",
+   "size": 1285026
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:35:11.400.ttyrec",
+   "name": "sydbarret",
+   "size": 436312
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:49:41.551.ttyrec",
+   "name": "Hareimo",
+   "size": 30233
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:50:50.240.ttyrec",
+   "name": "Hareimo",
+   "size": 27470
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:52:06.238.ttyrec",
+   "name": "Hareimo",
+   "size": 2292562
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:53:40.275.ttyrec",
+   "name": "dragonfly44",
+   "size": 1802444
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.19:56:45.575.ttyrec",
+   "name": "yasdy",
+   "size": 4415237
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.20:24:54.326.ttyrec",
+   "name": "Rainbucket",
+   "size": 1211098
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.21:20:23.112.ttyrec",
+   "name": "yasdy",
+   "size": 7922989
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.21:30:12.523.ttyrec",
+   "name": "DudeZappy",
+   "size": 89231
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.21:34:59.969.ttyrec",
+   "name": "Spelric",
+   "size": 271556
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.21:42:10.934.ttyrec",
+   "name": "Spelric",
+   "size": 1690274
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.22:00:06.742.ttyrec",
+   "name": "DudeZappy",
+   "size": 451950
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.22:03:39.645.ttyrec",
+   "name": "nowis",
+   "size": 981327
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.22:40:35.582.ttyrec",
+   "name": "nowis",
+   "size": 215712
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.22:41:19.103.ttyrec",
+   "name": "dragonfly44",
+   "size": 2492354
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.22:58:09.661.ttyrec",
+   "name": "nowis",
+   "size": 199517
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:04:52.429.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 4819754
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:08:23.620.ttyrec",
+   "name": "sleeep",
+   "size": 156938
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:19:57.023.ttyrec",
+   "name": "sydbarret",
+   "size": 158103
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:41:07.080.ttyrec",
+   "name": "nairolfo",
+   "size": 787719
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:57:45.979.ttyrec",
+   "name": "sleeep",
+   "size": 3939853
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-22.23:59:08.472.ttyrec",
+   "name": "nowis",
+   "size": 1599463
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.00:24:34.531.ttyrec",
+   "name": "Hareimo",
+   "size": 1159407
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.00:54:52.631.ttyrec",
+   "name": "Cheshire98101",
+   "size": 545348
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.01:10:15.619.ttyrec",
+   "name": "francisco04",
+   "size": 1143319
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.01:12:53.026.ttyrec",
+   "name": "efot",
+   "size": 579518
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.01:28:17.977.ttyrec",
+   "name": "Cheshire98101",
+   "size": 179870
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.02:03:43.060.ttyrec",
+   "name": "dragonfly44",
+   "size": 1019572
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.02:04:27.155.ttyrec",
+   "name": "DudeZappy",
+   "size": 2390452
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.03:46:52.590.ttyrec",
+   "name": "francisco04",
+   "size": 3652066
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.03:52:37.992.ttyrec",
+   "name": "Rainbucket",
+   "size": 3632134
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.05:12:54.946.ttyrec",
+   "name": "francisco04",
+   "size": 2027603
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:04:08.682.ttyrec",
+   "name": "francisco04",
+   "size": 15245
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:08:56.510.ttyrec",
+   "name": "francisco04",
+   "size": 408411
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:28:40.032.ttyrec",
+   "name": "francisco04",
+   "size": 86155
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:29:35.990.ttyrec",
+   "name": "nowis",
+   "size": 4580314
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:34:48.299.ttyrec",
+   "name": "sleeep",
+   "size": 2492865
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:36:19.394.ttyrec",
+   "name": "francisco04",
+   "size": 504141
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:44:31.792.ttyrec",
+   "name": "Rainbucket",
+   "size": 3352794
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.06:48:08.249.ttyrec",
+   "name": "francisco04",
+   "size": 283228
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.07:53:54.059.ttyrec",
+   "name": "Rainbucket",
+   "size": 2681204
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.08:05:23.471.ttyrec",
+   "name": "sleeep",
+   "size": 3314437
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.08:05:38.893.ttyrec",
+   "name": "francisco04",
+   "size": 4023032
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.09:24:29.497.ttyrec",
+   "name": "yasdy",
+   "size": 1685067
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.10:17:06.387.ttyrec",
+   "name": "Rainbucket",
+   "size": 3461914
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.11:21:31.511.ttyrec",
+   "name": "antsy",
+   "size": 35158460
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.11:26:11.058.ttyrec",
+   "name": "Rainbucket",
+   "size": 623544
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.11:56:21.040.ttyrec",
+   "name": "sleeep",
+   "size": 753005
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.12:31:16.481.ttyrec",
+   "name": "Chickenmagic",
+   "size": 1984142
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.12:42:52.484.ttyrec",
+   "name": "jpohja78",
+   "size": 226471
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.12:43:18.059.ttyrec",
+   "name": "walls",
+   "size": 5048633
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:13:00.609.ttyrec",
+   "name": "iab",
+   "size": 212858
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:16:50.023.ttyrec",
+   "name": "jpohja78",
+   "size": 602332
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:26:48.034.ttyrec",
+   "name": "yasdy",
+   "size": 945993
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:34:18.629.ttyrec",
+   "name": "dragonfly44",
+   "size": 1374284
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:47:16.883.ttyrec",
+   "name": "jpohja78",
+   "size": 9054
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:47:39.584.ttyrec",
+   "name": "jpohja78",
+   "size": 1196105
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:48:13.595.ttyrec",
+   "name": "nairolfo",
+   "size": 836708
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.13:58:33.605.ttyrec",
+   "name": "iab",
+   "size": 985895
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.14:45:29.308.ttyrec",
+   "name": "jpohja78",
+   "size": 1536170
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.15:16:25.096.ttyrec",
+   "name": "Havs",
+   "size": 1206698
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.15:20:58.785.ttyrec",
+   "name": "Chickenmagic",
+   "size": 407129
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.15:25:25.569.ttyrec",
+   "name": "iab",
+   "size": 1325941
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.15:28:18.729.ttyrec",
+   "name": "yasdy",
+   "size": 2165222
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.15:59:52.327.ttyrec",
+   "name": "dragonfly44",
+   "size": 848838
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.16:07:49.381.ttyrec",
+   "name": "Chickenmagic",
+   "size": 1782196
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.16:54:08.615.ttyrec",
+   "name": "jpohja78",
+   "size": 522878
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.17:18:20.997.ttyrec",
+   "name": "Spelric",
+   "size": 1092979
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.17:52:25.849.ttyrec",
+   "name": "jpohja78",
+   "size": 1351369
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.17:56:04.825.ttyrec",
+   "name": "dragonfly44",
+   "size": 3771733
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:04:05.971.ttyrec",
+   "name": "yasdy",
+   "size": 606825
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:18:59.711.ttyrec",
+   "name": "iab",
+   "size": 2605361
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:21:15.130.ttyrec",
+   "name": "ShayBeg0rr4h",
+   "size": 1354322
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:37:59.323.ttyrec",
+   "name": "nairolfo",
+   "size": 953009
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:49:42.677.ttyrec",
+   "name": "Chickenmagic",
+   "size": 789935
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.18:53:08.177.ttyrec",
+   "name": "yasdy",
+   "size": 5312203
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.19:00:17.306.ttyrec",
+   "name": "sydbarret",
+   "size": 799431
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.19:20:37.874.ttyrec",
+   "name": "jpohja78",
+   "size": 3815171
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.19:43:21.623.ttyrec",
+   "name": "nowis",
+   "size": 2632544
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.20:34:18.047.ttyrec",
+   "name": "Hareimo",
+   "size": 1288423
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:02:22.224.ttyrec",
+   "name": "dragonfly44",
+   "size": 1092114
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:10:50.818.ttyrec",
+   "name": "Rainbucket",
+   "size": 5179303
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:16:00.874.ttyrec",
+   "name": "antsy",
+   "size": 1106682
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:19:23.976.ttyrec",
+   "name": "sydbarret",
+   "size": 461390
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:32:25.047.ttyrec",
+   "name": "nairolfo",
+   "size": 13773
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:42:48.929.ttyrec",
+   "name": "dragonfly44",
+   "size": 8902
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.21:43:02.866.ttyrec",
+   "name": "Havs",
+   "size": 3274392
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:05:07.817.ttyrec",
+   "name": "jpohja78",
+   "size": 1293073
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:09:08.164.ttyrec",
+   "name": "Chickenmagic",
+   "size": 1182353
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:12:24.221.ttyrec",
+   "name": "Lettuce",
+   "size": 515402
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:14:46.228.ttyrec",
+   "name": "antsy",
+   "size": 17244088
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:22:40.723.ttyrec",
+   "name": "Ayzee",
+   "size": 921169
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:25:07.253.ttyrec",
+   "name": "dragonfly44",
+   "size": 3610
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:25:16.910.ttyrec",
+   "name": "dragonfly44",
+   "size": 9759
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:32:42.080.ttyrec",
+   "name": "Lettuce",
+   "size": 598103
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:38:06.011.ttyrec",
+   "name": "yasdy",
+   "size": 2513129
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:49:15.028.ttyrec",
+   "name": "Lettuce",
+   "size": 148784
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:52:35.948.ttyrec",
+   "name": "Lettuce",
+   "size": 127762
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.22:58:38.794.ttyrec",
+   "name": "Ayzee",
+   "size": 87339
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.23:05:53.584.ttyrec",
+   "name": "Havs",
+   "size": 1679210
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-23.23:23:42.709.ttyrec",
+   "name": "jpohja78",
+   "size": 868162
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:00:28.921.ttyrec",
+   "name": "Ayzee",
+   "size": 1295523
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:02:21.048.ttyrec",
+   "name": "Hareimo",
+   "size": 1914610
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:07:58.872.ttyrec",
+   "name": "Cheshire98101",
+   "size": 150573
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:31:39.573.ttyrec",
+   "name": "Rainbucket",
+   "size": 7019000
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:34:29.768.ttyrec",
+   "name": "Ayzee",
+   "size": 1506537
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:46:26.016.ttyrec",
+   "name": "francisco04",
+   "size": 1088603
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.00:49:00.995.ttyrec",
+   "name": "Chickenmagic",
+   "size": 1083609
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.01:29:00.315.ttyrec",
+   "name": "Ayzee",
+   "size": 398586
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.01:30:07.219.ttyrec",
+   "name": "Havs",
+   "size": 1328715
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.01:56:37.805.ttyrec",
+   "name": "nowis",
+   "size": 1676050
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.02:38:13.945.ttyrec",
+   "name": "dragonfly44",
+   "size": 11742
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.03:54:59.831.ttyrec",
+   "name": "DudeZappy",
+   "size": 1429402
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.04:21:15.737.ttyrec",
+   "name": "nowis",
+   "size": 391079
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:03:05.685.ttyrec",
+   "name": "sleeep",
+   "size": 113659
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:33:18.928.ttyrec",
+   "name": "Rainbucket",
+   "size": 2321228
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.05:57:20.057.ttyrec",
+   "name": "sleeep",
+   "size": 1039631
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.06:38:58.416.ttyrec",
+   "name": "sleeep",
+   "size": 2818391
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.06:58:08.633.ttyrec",
+   "name": "Rainbucket",
+   "size": 755201
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:13:57.744.ttyrec",
+   "name": "Rainbucket",
+   "size": 186906
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:14:44.373.ttyrec",
+   "name": "nowis",
+   "size": 3674761
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:30:36.076.ttyrec",
+   "name": "sleeep",
+   "size": 5729
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:31:20.475.ttyrec",
+   "name": "sleeep",
+   "size": 5812
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:32:18.328.ttyrec",
+   "name": "Rainbucket",
+   "size": 1618202
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:33:32.641.ttyrec",
+   "name": "sleeep",
+   "size": 366530
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.08:57:47.515.ttyrec",
+   "name": "sleeep",
+   "size": 3712017
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.10:13:37.449.ttyrec",
+   "name": "Rainbucket",
+   "size": 1620309
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.10:43:49.087.ttyrec",
+   "name": "yasdy",
+   "size": 4495502
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.11:21:58.637.ttyrec",
+   "name": "sleeep",
+   "size": 3701748
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.13:47:33.249.ttyrec",
+   "name": "yasdy",
+   "size": 3266027
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.14:22:19.090.ttyrec",
+   "name": "dragonfly44",
+   "size": 2037115
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.14:26:03.182.ttyrec",
+   "name": "yasdy",
+   "size": 233607
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.14:38:15.978.ttyrec",
+   "name": "iab",
+   "size": 3587595
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.14:47:44.000.ttyrec",
+   "name": "sleeep",
+   "size": 1090096
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.15:03:14.936.ttyrec",
+   "name": "Spelric",
+   "size": 435323
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.16:17:16.549.ttyrec",
+   "name": "DudeZappy",
+   "size": 2010214
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.16:24:25.540.ttyrec",
+   "name": "iab",
+   "size": 2808285
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.16:34:28.762.ttyrec",
+   "name": "Ayzee",
+   "size": 319065
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:01:01.256.ttyrec",
+   "name": "nairolfo",
+   "size": 7092012
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:22:58.527.ttyrec",
+   "name": "Hareimo",
+   "size": 55726
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:26:04.510.ttyrec",
+   "name": "Hareimo",
+   "size": 69837
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:30:02.986.ttyrec",
+   "name": "Hareimo",
+   "size": 39790
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:33:05.345.ttyrec",
+   "name": "Hareimo",
+   "size": 23413
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:35:20.775.ttyrec",
+   "name": "Hareimo",
+   "size": 155943
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:43:23.884.ttyrec",
+   "name": "Hareimo",
+   "size": 13219
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.18:44:19.465.ttyrec",
+   "name": "Hareimo",
+   "size": 281983
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:10:46.797.ttyrec",
+   "name": "Hareimo",
+   "size": 1138642
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:24:39.573.ttyrec",
+   "name": "DudeZappy",
+   "size": 413436
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:37:08.424.ttyrec",
+   "name": "efot",
+   "size": 1727768
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:44:57.784.ttyrec",
+   "name": "nowis",
+   "size": 5278603
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:47:17.686.ttyrec",
+   "name": "jflinn91",
+   "size": 1006289
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:51:44.312.ttyrec",
+   "name": "Hareimo",
+   "size": 22294
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:52:51.716.ttyrec",
+   "name": "Hareimo",
+   "size": 20313
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:54:10.570.ttyrec",
+   "name": "Hareimo",
+   "size": 58719
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.19:56:04.577.ttyrec",
+   "name": "DeathOnAStick",
+   "size": 1058380
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:00:43.373.ttyrec",
+   "name": "Rainbucket",
+   "size": 7436891
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:09:44.037.ttyrec",
+   "name": "Quaffingtin",
+   "size": 4394488
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:11:36.115.ttyrec",
+   "name": "DudeZappy",
+   "size": 2352225
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:16:24.881.ttyrec",
+   "name": "efot",
+   "size": 65384
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:18:03.325.ttyrec",
+   "name": "Cheshire98101",
+   "size": 1304582
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:24:04.467.ttyrec",
+   "name": "yasdy",
+   "size": 4457930
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:37:53.619.ttyrec",
+   "name": "jflinn91",
+   "size": 645087
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:54:32.577.ttyrec",
+   "name": "Ayzee",
+   "size": 5354935
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.20:56:14.503.ttyrec",
+   "name": "Cheshire98101",
+   "size": 1011796
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.21:09:17.606.ttyrec",
+   "name": "efot",
+   "size": 353540
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.21:22:51.639.ttyrec",
+   "name": "yasdy",
+   "size": 2377424
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.21:38:45.757.ttyrec",
+   "name": "jflinn91",
+   "size": 143074
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.21:58:19.532.ttyrec",
+   "name": "yasdy",
+   "size": 145220
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:05:34.707.ttyrec",
+   "name": "Cheshire98101",
+   "size": 1339922
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:10:34.844.ttyrec",
+   "name": "antsy",
+   "size": 55921
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:14:37.743.ttyrec",
+   "name": "efot",
+   "size": 618155
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:17:02.180.ttyrec",
+   "name": "DeathOnAStick",
+   "size": 1616426
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:23:06.227.ttyrec",
+   "name": "jflinn91",
+   "size": 442037
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:36:21.360.ttyrec",
+   "name": "Ayzee",
+   "size": 1111930
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:57:45.186.ttyrec",
+   "name": "jflinn91",
+   "size": 464547
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.22:58:12.950.ttyrec",
+   "name": "antsy",
+   "size": 22262263
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:09:43.325.ttyrec",
+   "name": "Quaffingtin",
+   "size": 978024
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:13:11.713.ttyrec",
+   "name": "Ayzee",
+   "size": 1330088
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:15:09.091.ttyrec",
+   "name": "Cheshire98101",
+   "size": 497689
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:19:56.722.ttyrec",
+   "name": "jflinn91",
+   "size": 377953
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:28:32.045.ttyrec",
+   "name": "Hareimo",
+   "size": 1957769
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:39:37.602.ttyrec",
+   "name": "Ayzee",
+   "size": 692596
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:45:37.561.ttyrec",
+   "name": "nairolfo",
+   "size": 1765321
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:53:47.175.ttyrec",
+   "name": "sleeep",
+   "size": 987577
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-24.23:59:43.390.ttyrec",
+   "name": "jflinn91",
+   "size": 710126
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.00:00:24.320.ttyrec",
+   "name": "nowis",
+   "size": 4828506
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.00:08:03.504.ttyrec",
+   "name": "Rainbucket",
+   "size": 2978909
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.00:39:43.417.ttyrec",
+   "name": "Ayzee",
+   "size": 266676
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.01:13:36.037.ttyrec",
+   "name": "Quaffingtin",
+   "size": 2784323
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.02:05:20.242.ttyrec",
+   "name": "dragonfly44",
+   "size": 1616942
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.02:40:45.475.ttyrec",
+   "name": "antsy",
+   "size": 1822615
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.02:42:17.533.ttyrec",
+   "name": "jflinn91",
+   "size": 765444
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.03:11:01.786.ttyrec",
+   "name": "DudeZappy",
+   "size": 2775494
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.03:27:33.858.ttyrec",
+   "name": "Quaffingtin",
+   "size": 2694326
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.04:01:50.916.ttyrec",
+   "name": "Rainbucket",
+   "size": 2466320
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:09:48.300.ttyrec",
+   "name": "nairolfo",
+   "size": 8804
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:11:28.682.ttyrec",
+   "name": "dragonfly44",
+   "size": 1199350
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:11:30.477.ttyrec",
+   "name": "Rainbucket",
+   "size": 267472
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.05:24:26.757.ttyrec",
+   "name": "Quaffingtin",
+   "size": 296008
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:29:14.855.ttyrec",
+   "name": "Rainbucket",
+   "size": 17345
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:35:23.348.ttyrec",
+   "name": "Rainbucket",
+   "size": 14006
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.06:58:08.399.ttyrec",
+   "name": "sleeep",
+   "size": 1329188
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.07:00:59.720.ttyrec",
+   "name": "Rainbucket",
+   "size": 1142370
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.07:11:18.096.ttyrec",
+   "name": "nowis",
+   "size": 6468784
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.07:29:45.017.ttyrec",
+   "name": "arkenflame",
+   "size": 1546179
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:00:42.866.ttyrec",
+   "name": "sleeep",
+   "size": 309581
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:20:25.707.ttyrec",
+   "name": "sleeep",
+   "size": 3011048
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:29:21.195.ttyrec",
+   "name": "vonNeumann",
+   "size": 897043
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.08:37:12.673.ttyrec",
+   "name": "vonNeumann",
+   "size": 1606409
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.09:16:26.637.ttyrec",
+   "name": "Rainbucket",
+   "size": 1379046
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.09:55:18.169.ttyrec",
+   "name": "yasdy",
+   "size": 1807339
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.10:41:03.703.ttyrec",
+   "name": "antsy",
+   "size": 6683512
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.11:51:24.725.ttyrec",
+   "name": "sleeep",
+   "size": 1079218
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.12:10:14.997.ttyrec",
+   "name": "jpohja78",
+   "size": 36734
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.12:11:47.938.ttyrec",
+   "name": "jpohja78",
+   "size": 564605
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.13:03:36.797.ttyrec",
+   "name": "sleeep",
+   "size": 326914
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.13:47:08.589.ttyrec",
+   "name": "DudeZappy",
+   "size": 647524
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.14:01:22.573.ttyrec",
+   "name": "sleeep",
+   "size": 767351
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.14:42:14.324.ttyrec",
+   "name": "antsy",
+   "size": 3454333
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:26:51.987.ttyrec",
+   "name": "sleeep",
+   "size": 53849
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:30:11.988.ttyrec",
+   "name": "sleeep",
+   "size": 1804740
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.15:50:48.113.ttyrec",
+   "name": "jflinn91",
+   "size": 123232
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.16:04:25.906.ttyrec",
+   "name": "DudeZappy",
+   "size": 945225
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.16:05:31.492.ttyrec",
+   "name": "jflinn91",
+   "size": 254319
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.16:38:14.695.ttyrec",
+   "name": "jflinn91",
+   "size": 786227
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.16:38:34.796.ttyrec",
+   "name": "jpohja78",
+   "size": 268858
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.17:13:00.845.ttyrec",
+   "name": "jpohja78",
+   "size": 855290
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.17:56:03.508.ttyrec",
+   "name": "nairolfo",
+   "size": 154574
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.18:01:52.463.ttyrec",
+   "name": "jpohja78",
+   "size": 1015103
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:06:19.573.ttyrec",
+   "name": "jpohja78",
+   "size": 7906
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:06:41.066.ttyrec",
+   "name": "jpohja78",
+   "size": 1331477
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:07:07.287.ttyrec",
+   "name": "jflinn91",
+   "size": 368292
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.19:31:23.355.ttyrec",
+   "name": "jflinn91",
+   "size": 796341
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:08:02.167.ttyrec",
+   "name": "jpohja78",
+   "size": 820120
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:57:50.639.ttyrec",
+   "name": "jpohja78",
+   "size": 3622
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.20:58:07.560.ttyrec",
+   "name": "jpohja78",
+   "size": 1142766
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:10:12.905.ttyrec",
+   "name": "Rainbucket",
+   "size": 4094786
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.21:40:44.908.ttyrec",
+   "name": "jpohja78",
+   "size": 346328
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:12:12.901.ttyrec",
+   "name": "jpohja78",
+   "size": 2442089
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.22:27:13.612.ttyrec",
+   "name": "nairolfo",
+   "size": 115361
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.23:07:38.000.ttyrec",
+   "name": "jflinn91",
+   "size": 617379
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-25.23:52:31.648.ttyrec",
+   "name": "Rainbucket",
+   "size": 2609748
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.00:10:27.980.ttyrec",
+   "name": "jflinn91",
+   "size": 917093
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.01:18:40.987.ttyrec",
+   "name": "Rainbucket",
+   "size": 2037286
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.01:38:36.436.ttyrec",
+   "name": "jflinn91",
+   "size": 200470
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.02:54:13.603.ttyrec",
+   "name": "jflinn91",
+   "size": 955844
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.04:31:48.134.ttyrec",
+   "name": "Rainbucket",
+   "size": 4768337
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.05:54:20.389.ttyrec",
+   "name": "sleeep",
+   "size": 896863
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:09:21.229.ttyrec",
+   "name": "m0ll13",
+   "size": 240526
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.07:22:37.344.ttyrec",
+   "name": "Rainbucket",
+   "size": 5877403
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:09:05.867.ttyrec",
+   "name": "sleeep",
+   "size": 2215872
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.11:34:46.895.ttyrec",
+   "name": "jpohja78",
+   "size": 1090305
+  },
+  {
+   "rule": 3,
+   "file": "2026-12-26.12:36:07.093.ttyrec",
+   "name": "jpohja78",
+   "size": 873754
+  }
+ ],
+ "info": {
+  "yasdy": {
+   "key": null,
+   "first_file": "2026-12-20.11:23:41.009.ttyrec",
+   "held": false,
+   "n_files": 27
+  },
+  "DeathOnAStick": {
+   "key": null,
+   "first_file": "2026-12-21.20:22:51.796.ttyrec",
+   "held": false,
+   "n_files": 5
+  },
+  "walls": {
+   "key": null,
+   "first_file": "2026-12-22.13:06:20.729.ttyrec",
+   "held": false,
+   "n_files": 2
+  },
+  "vonNeumann": {
+   "key": null,
+   "first_file": "2026-12-21.14:52:27.185.ttyrec",
+   "held": false,
+   "n_files": 3
+  },
+  "iab": {
+   "key": null,
+   "first_file": "2026-12-21.17:40:49.330.ttyrec",
+   "held": false,
+   "n_files": 8
+  },
+  "Lettuce": {
+   "key": null,
+   "first_file": "2026-12-23.22:12:24.221.ttyrec",
+   "held": false,
+   "n_files": 4
+  },
+  "DudeZappy": {
+   "key": null,
+   "first_file": "2026-12-20.15:12:27.881.ttyrec",
+   "held": false,
+   "n_files": 15
+  },
+  "Rainbucket": {
+   "key": null,
+   "first_file": "2026-12-21.05:59:17.321.ttyrec",
+   "held": false,
+   "n_files": 37
+  },
+  "jpohja78": {
+   "key": null,
+   "first_file": "2026-12-21.20:39:36.769.ttyrec",
+   "held": false,
+   "n_files": 27
+  },
+  "nowis": {
+   "key": "1797927702",
+   "first_file": "2026-12-22.08:21:42.654.ttyrec",
+   "held": true,
+   "n_files": 14
+  },
+  "francisco04": {
+   "key": null,
+   "first_file": "2026-12-20.03:43:18.716.ttyrec",
+   "held": false,
+   "n_files": 31
+  },
+  "Hareimo": {
+   "key": null,
+   "first_file": "2026-12-20.21:14:16.295.ttyrec",
+   "held": false,
+   "n_files": 28
+  },
+  "sydbarret": {
+   "key": null,
+   "first_file": "2026-12-20.15:56:14.253.ttyrec",
+   "held": false,
+   "n_files": 12
+  },
+  "dragonfly44": {
+   "key": null,
+   "first_file": "2026-12-21.20:38:19.286.ttyrec",
+   "held": false,
+   "n_files": 19
+  },
+  "Cheshire98101": {
+   "key": null,
+   "first_file": "2026-12-21.04:06:07.617.ttyrec",
+   "held": false,
+   "n_files": 11
+  },
+  "Havs": {
+   "key": null,
+   "first_file": "2026-12-23.15:16:25.096.ttyrec",
+   "held": false,
+   "n_files": 4
+  },
+  "jflinn91": {
+   "key": null,
+   "first_file": "2026-12-24.19:47:17.686.ttyrec",
+   "held": false,
+   "n_files": 17
+  },
+  "Superfly": {
+   "key": null,
+   "first_file": "2026-12-21.15:43:59.387.ttyrec",
+   "held": false,
+   "n_files": 4
+  },
+  "efot": {
+   "key": null,
+   "first_file": "2026-12-21.01:59:13.333.ttyrec",
+   "held": false,
+   "n_files": 8
+  },
+  "Spelric": {
+   "key": null,
+   "first_file": "2026-12-21.15:52:26.448.ttyrec",
+   "held": false,
+   "n_files": 10
+  },
+  "Chickenmagic": {
+   "key": null,
+   "first_file": "2026-12-20.15:11:34.475.ttyrec",
+   "held": false,
+   "n_files": 7
+  },
+  "Quaffingtin": {
+   "key": "1798142984",
+   "first_file": "2026-12-24.20:09:44.037.ttyrec",
+   "held": true,
+   "n_files": 5
+  },
+  "m0ll13": {
+   "key": null,
+   "first_file": "2026-12-21.07:08:02.713.ttyrec",
+   "held": false,
+   "n_files": 3
+  },
+  "nairolfo": {
+   "key": null,
+   "first_file": "2026-12-21.00:13:05.871.ttyrec",
+   "held": false,
+   "n_files": 13
+  },
+  "antsy": {
+   "key": "1798024891",
+   "first_file": "2026-12-23.11:21:31.511.ttyrec",
+   "held": true,
+   "n_files": 8
+  },
+  "sleeep": {
+   "key": null,
+   "first_file": "2026-12-22.04:03:08.136.ttyrec",
+   "held": false,
+   "n_files": 32
+  },
+  "ShayBeg0rr4h": {
+   "key": null,
+   "first_file": "2026-12-21.19:25:36.217.ttyrec",
+   "held": false,
+   "n_files": 7
+  },
+  "arkenflame": {
+   "key": "1797811159",
+   "first_file": "2026-12-20.23:59:19.054.ttyrec",
+   "held": true,
+   "n_files": 3
+  },
+  "Ayzee": {
+   "key": null,
+   "first_file": "2026-12-20.15:55:59.851.ttyrec",
+   "held": false,
+   "n_files": 56
+  }
+ }
+}
