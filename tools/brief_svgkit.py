@@ -167,7 +167,7 @@ def stackbars(groups, cats, colors, t, sub, note=None, pw=532, x0=150):
 # ---- rate_dots: median rates on a log-like axis with share columns ----
 RW = 860
 
-def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05):
+def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05, near=True):
     """rows: [(label, rate_a, rate_n, rate_o, share_a, share_n, share_o)]. Plain version: dots on a log-like axis,
     no title, no number columns; the picture carries the stats."""
     sx = lambda v: x0 + (x1 - x0) * math.log(1 + v / c) / math.log(1 + vmax / c)
@@ -180,15 +180,17 @@ def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05):
     for i, (lab, ra, rn, ro, sa, sn, so) in enumerate(rows):
         y = top + 13 + 26 * i
         b += text(200, y + 5, lab, 15, anchor='end')
-        xs = [sx(ra), sx(rn), sx(ro)]
+        xs = [sx(ra), sx(rn), sx(ro)] if near else [sx(ra), sx(ro)]
         b += f'<line x1="{min(xs):.1f}" y1="{y}" x2="{max(xs):.1f}" y2="{y}" stroke="{RULE}" stroke-width="2"/>'
         b += f'<rect x="{sx(ro) - 4:.1f}" y="{y - 4}" width="8" height="8" fill="#9a9283"/>'
-        b += f'<circle cx="{sx(rn):.1f}" cy="{y}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>'
+        if near:
+            b += f'<circle cx="{sx(rn):.1f}" cy="{y}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>'
         b += f'<circle cx="{sx(ra):.1f}" cy="{y}" r="5.4" fill="{ACCENT}" stroke="#fffff8" stroke-width="1.2"/>'
     ly = gbot + 48
     b += f'<circle cx="150" cy="{ly}" r="5.4" fill="{ACCENT}"/>' + text(160, ly + 5, 'ascenders', 13)
-    b += f'<circle cx="260" cy="{ly}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>' + text(270, ly + 5, 'near-ascenders', 13)
-    b += f'<rect x="396" y="{ly - 4}" width="8" height="8" fill="#9a9283"/>' + text(410, ly + 5, 'ordinary games', 13)
+    if near:
+        b += f'<circle cx="260" cy="{ly}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>' + text(270, ly + 5, 'near-ascenders', 13)
+    b += f'<rect x="{396 if near else 260}" y="{ly - 4}" width="8" height="8" fill="#9a9283"/>' + text((410 if near else 274), ly + 5, 'ordinary games' if near else 'average play', 13)
     return svg(W, ly + 16, b, t)
 
 

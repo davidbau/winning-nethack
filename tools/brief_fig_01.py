@@ -18,5 +18,5 @@ rows = [row('travel (_)', 'travel'), row('farlook (;)', 'farlook'), row('look at
         row('swap weapons (x)', 'swap'), row('name or call (#name)', 'callmon'), row('overview (#overview)', 'overview'), row('fire (f)', 'multishot')]
 rows.sort(key=lambda r: -r[1])
 open(os.path.join(ROOT, 'brief', 'figures', 'command-rates.svg'), 'w').write(
-    rate_dots(rows, 'Commands ascenders use more', 'median of each account\'s rate; 72 ascender, 106 near-ascender and 169 ordinary-game accounts',
-              note='Recordings are partial and ascender pieces come mostly from late game. No intervals: medians of per-account rates.'))
+    rate_dots(rows, 'Commands ascenders use more', 'median of each account\'s rate; 72 ascender and 169 ordinary-game accounts',
+              note='Recordings are partial and ascender pieces come mostly from late game. No intervals: medians of per-account rates.', near=False))
