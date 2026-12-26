@@ -776,9 +776,9 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 ### Two weapons, `x` and `X` {#two-weapons}
 
-Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. If the wielded weapon is cursed it will not let go. Get in the habit of setting the alternate to what you will need next: a silver weapon for the demon you just saw, or the launcher before you fire.
+Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
 
-`#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. Everyone else fights at the worst penalty. It costs to-hit (minus 9 unskilled down to minus 3 at Expert), so train it with `#enhance` first. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
+`#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. It costs to-hit (minus 9 unskilled down to minus 3 at Expert), so train it with `#enhance` first. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
 
 ### Fire: `f` {#fire}
 
