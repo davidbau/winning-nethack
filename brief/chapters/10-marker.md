@@ -52,6 +52,8 @@ An average marker holds about 64 charges: five or six enchant armor, or about th
 
 A recharge scroll helps once. A marker takes one recharge in its life: a second does nothing. Uncursed adds 10 to 20 (or sets it to 50 if that is more), blessed 15 to 30 (or sets it to 50 or 75), so recharge when the marker is nearly empty and nothing is wasted.
 
+{{scene:marker-write}}
+
 ### You can write what you have only seen
 
 You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Never write by a guess.
@@ -63,7 +65,3 @@ New scrolls inherit blessing. A blessed blank scroll in an uncursed marker comes
 Dip scrolls in a fountain. Each dip blanks the whole stack you dip, and it always works on scrolls (except mail and paper that is already blank). After a dip that damages something, half the time nothing else happens. The other half you roll for a fountain event (a curse on the dipped item, a water nymph, a swarm of snakes, a water demon, each one chance in thirty), and then the fountain dries up one time in three. In total about one dip in six dries it up. In Minetown the Watch warns you the first time a dip would dry it up. After that warning the next dip that gets past the first half-chance dries it for certain, and the Watch turns hostile.
 
 Dip stacks, not single scrolls. Dip the junk first: identified scrolls you have no use for, the second copy of anything you have already read. Dilute potions the same way; a second dip turns a potion into plain water, which is where [holy water](#holy-water) starts.
-
-### On screen
-
-{{scene:marker-write}}

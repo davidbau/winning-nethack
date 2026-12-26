@@ -45,6 +45,8 @@ Almost none of it is staged. In most thefts the hero was standing at the door or
 
 Any one visit pays off only 2 to 7% of the time, so treat it as a bonus. I could not confirm how a shopkeeper treats goods a pet carries out, so do not count on them being free.
 
+{{scene:pet-theft}}
+
 ### The credit trick
 
 A few players use something stronger. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
@@ -53,14 +55,10 @@ The pet version cheats the pick-up. Drop the full bag in the shop, let the pet c
 
 It is rare among winners, and it takes dozens of turns of the same keystrokes. Do not plan an early game around it.
 
+{{scene:credit-cloning}}
+
 ### Armor, and the pet as a curse detector
 
 Strong players bought a couple of hundred armor pieces in all, a third of them from three players who trade in bulk. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
 
 The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and steps onto one anyway only about once in 13 times the number of uncursed squares around it. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
-
-### On screen
-
-{{scene:pet-theft}}
-
-{{scene:credit-cloning}}

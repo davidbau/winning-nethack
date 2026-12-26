@@ -40,10 +40,8 @@ The nemesis is a hard fight, and the deepest levels are where hit points collaps
 
 The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if it lies on the floor and wields it, and teleports to the hero again and again. Each hit with the Tsurugi cuts a normal-size hero in half one time in twenty, whatever the armor, and an amulet of life saving is the only thing that stops it.
 
+{{scene:takauji}}
+
 ### Timing
 
 Ascenders enter the Quest at a median of turn 24,050. The leader accepts them at about turn 32,400, and once accepted the Quest takes about 1,300 turns to the Bell. Many go through the portal, see the leader and come back later when they are ready. Most ascenders kill Medusa first, and about a third go down to the Valley with the Bell still to fetch.
-
-### On screen
-
-{{scene:takauji}}

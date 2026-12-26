@@ -39,6 +39,8 @@ Every turn on a level with a vault there is a one in two hundred chance of a vau
 
 The guard is on a timer. The clock counts turns you spend inside the vault and starts again from zero whenever you step out. At 30 turns he arrives, then again every 15. A dug entrance and a fast exit stay under the timer; that is the heist. If you are caught inside, he asks who you are, and the traditional answer is the right one: say "Croesus" and he apologises and leaves, unless Croesus is dead, in which case the guard is hostile. A lawful character who gives a name other than their own loses a point of alignment for the lie.
 
+{{scene:vault-guard}}
+
 ### Fort Ludios {#fort-ludios}
 
 Half of all ascenders visit Fort Ludios, and almost all of them kill Croesus there. Its soldiers carry rations, so go there when you want food as well as gold. Do not go before you are strong.
@@ -50,7 +52,3 @@ About 48 in 100 ascenders visit, and 95 in 100 of those kill Croesus. The median
 The fort allows no teleporting and no digging. You arrive in a small chamber on the west side. The fort itself is a ring of moat with no drawbridge, and its walls have secret doors: search for the door, then cross the water by levitating, flying, pushing a boulder in, or freezing it. Giant eels live in the moat, so do not stand next to it.
 
 Inside are about 45,000 gold in the treasury, with a third of the squares trapped and some of those land mines. Croesus sits on a throne in the middle. Four dragons, sleeping monsters near the arrival chamber and a barracks of about 37 soldiers fill the rest. Each soldier carries a K-ration one time in three and a C-ration one time in two, so killing the barracks gives you a dozen K-rations and a score of C-rations. The Castle has as many, so you will not starve without Ludios.
-
-### On screen
-
-{{scene:vault-guard}}

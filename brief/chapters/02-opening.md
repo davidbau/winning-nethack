@@ -65,10 +65,8 @@ Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 y
 
 Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,100 to 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
 
+{{scene:elbereth}}
+
 ### A gray stone is a gamble
 
 A loadstone is always cursed and cannot be dropped. Kick any gray stone: a loadstone does not move and says "Thump!", and the others slide away.
-
-### On screen
-
-{{scene:elbereth}}

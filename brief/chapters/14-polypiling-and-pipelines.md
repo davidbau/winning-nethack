@@ -40,6 +40,8 @@ Do not polypile in Sokoban: polymorphing a boulder costs Luck.
 
 Metal and heavy piles carry a risk the message does not mention. Each object lost has a small chance (about one in 45) of setting a golem material for the pile, and a golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
 
+{{scene:polypile}}
+
 ### Marker, blank paper, Elbereth
 
 Ascenders write with the marker far more than others do, and they make more blank scrolls to write on. See [The marker](#the-marker).
@@ -53,7 +55,3 @@ Make holy water early: it blesses scrolls and uncurses armor. The recipe and the
 A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse revives about three times in four unless it is eaten, tinned or iced, so one troll can be killed several times for the experience, though past the twentieth kill the reward is cut in half repeatedly.
 
 Nurse dancing is the third. With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
-
-### On screen
-
-{{scene:polypile}}

@@ -43,6 +43,8 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
 
 **Multiply it.** One holy water dipped into a stack of plain water blesses the whole stack and is the only potion used up. A Priest starts with 4 holy waters, enough to bless stacks of water without an altar.
 
+{{scene:holy-water-altar}}
+
 ### Using it
 
 Dip into holy water and a cursed item becomes uncursed (an amber glow), and an uncursed one becomes blessed (a light blue aura). A cursed item takes two dips to bless. The whole stack changes, so one dip blesses all your daggers or a stack of identical scrolls. It uses one holy water, whatever the stack size.
@@ -50,7 +52,3 @@ Dip into holy water and a cursed item becomes uncursed (an amber glow), and an u
 Do not dip into water whose state you do not know. If it is uncursed water, your scroll fades, your potion dilutes and your sword rusts, with no luck save. Drop the potion on any altar first: an amber flash is holy, black is unholy, and "lands on the altar" means plain water you would be dipping into.
 
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
-
-### On screen
-
-{{scene:holy-water-altar}}

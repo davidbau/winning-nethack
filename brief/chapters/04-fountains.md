@@ -44,12 +44,10 @@ A lawful character at experience level 5 or more who dips a single long sword ha
 
 Working it through, a Knight who keeps dipping at one fountain gets Excalibur about one time in two, a non-Knight about one time in eight, and the sword is rusty by then. The first three dips rust the sword, and a dip that changes something skips the dry-up roll half the time, so the fountain lasts longer than one in three per dip suggests.
 
+{{scene:excalibur}}
+
 ### Sinks
 
 A sink looks like a fountain but is white, and it is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
 A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, about one in five of the rest is buried at the sink (you can dig it up), and about three times in four it is gone for good. Do it with a ring you can spare.
-
-### On screen
-
-{{scene:excalibur}}

@@ -51,7 +51,9 @@ The `@` command toggles autopickup, which speeds you up by picking items up as s
 
 `_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it three to six times as often as the rest.
 
-At the prompt you move the cursor, then press `.` or `,` to go. Typing a map symbol jumps to the next one on screen: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination, so `_` then `.` finishes it. Travel never picks anything up, even where it ends: press `,` there.
+At the prompt you move the cursor, then press `.` to go. Typing a map symbol jumps to the next one on screen: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination.
+
+{{scene:travel}}
 
 ### Look at things with `;` {#farlook}
 
@@ -82,7 +84,3 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 ### Fire: `f` {#fire}
 
 `f` fires whatever is in your quiver, and if you wield the right launcher (a bow with arrows, a sling with stones) it fires a volley of up to several at once, which is how strong players kill things at range without taking a hit. Fill the quiver with `Q` before the fight, not during it. Daggers thrown from the quiver also fly in volleys when your skill is high enough. After the fight, walk over the line of fire and pick the missiles back up: autopickup does not take weapons.
-
-### On screen
-
-{{scene:travel}}
