@@ -24,7 +24,34 @@ HIL_SET = None
 if os.environ.get('PET_HIL_FILE'): HIL_SET = {tuple(x) for x in json.load(open(os.environ['PET_HIL_FILE']))}
 LETTERS = os.environ.get('PET_BY_LETTER') == '1'   # pet = any adjacent d/f/u, for games without a highlighted pet
 PETSET = os.environ.get('PET_LETTERSET', 'dfu')
-def flagged(c): return (c[0] in PETSET) if LETTERS else ('u' in c[2] or 'r' in c[2])
+MSG = os.environ.get('PET_MSG') == '1'   # pet letters per game come from pet-only messages (Your X ..., swap places with your X)
+GAMELET = set()
+def flagged(c): return (c[0] in (GAMELET if MSG else PETSET)) if LETTERS else ('u' in c[2] or 'r' in c[2])
+
+HOSTILE = re.compile(r"^\W*The ([a-z][a-z -]*?) (?:bites|hits|misses|kicks|butts|claws|stings|touches|breathes|spits|grabs|slashes|swings|thrusts|bashes|pricks|gores|lashes|wraps|engulfs|tries)(?: you)?!\W*$")
+HOSTILE_ON = os.environ.get('PET_HOSTILE') == '1'
+HT = []   # (turn, letter) of monsters that attack the hero, for the current game
+MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
+YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
+NOTMON = {'corpse', 'egg', 'eggs', 'tin', 'tins', 'figurine', 'statue', 'statues'}
+def pet_letters(pieces, role):
+    out = set(); del HT[:]
+    for e in pieces:
+        for l in open(os.path.join(RAWN, e['path'])):
+            if '"k":"m"' not in l or not ('our ' in l or HOSTILE_ON and 'The ' in l): continue
+            try: r_ = json.loads(l); x = r_['x']
+            except ValueError: continue
+            if not x: continue
+            if HOSTILE_ON and r_.get('t') is not None:
+                h = HOSTILE.match(x)
+                if h and h.group(1) in MONL: HT.append((r_['t'], MONL[h.group(1)]))
+            for m in YOUR.finditer(x):
+                words = (m.group(1) or m.group(2)).split()
+                for n in range(min(4, len(words)), 0, -1):
+                    nm = ' '.join(words[:n])
+                    if nm in MONL and not (len(words) > n and words[n] in NOTMON):
+                        out.add(MONL[nm]); break
+    return out
 def run_game(pieces):
     pieces.sort(key=lambda e: e['first_T'])
     recs = []; seen = set()
@@ -71,7 +98,7 @@ def classify(recs, role, fromstart):
             else:
                 kind = 'new'; pl = sorted(letters)[0]
                 if state == 'with' and lin not in letters and False: pass
-            acc = pl in after
+            acc = pl in after and not (HOSTILE_ON and any(t <= th <= t + 8 and hl == pl for th, hl in HT))
         else:
             acc = False
             if state == 'with': state = 'left'; left = fd
@@ -87,6 +114,9 @@ def main():
     ng = nh = ns = 0; per = {}; hilgames = []
     for g, pieces in sorted(games.items()):
         ng += 1
+        if MSG:
+            global GAMELET
+            GAMELET = pet_letters(pieces, pieces[0]['role']) | ({ROLE_LETTER[pieces[0]['role']]} if pieces[0]['role'] in ROLE_LETTER else set('df'))
         recs, hil = run_game(pieces)
         if LETTERS: hil = HIL_SET is None or g in HIL_SET   # letter rule: all games, or only those in the highlighted set
         if not hil: continue
