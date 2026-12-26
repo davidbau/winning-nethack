@@ -23,7 +23,8 @@ def load():
 HIL_SET = None
 if os.environ.get('PET_HIL_FILE'): HIL_SET = {tuple(x) for x in json.load(open(os.environ['PET_HIL_FILE']))}
 LETTERS = os.environ.get('PET_BY_LETTER') == '1'   # pet = any adjacent d/f/u, for games without a highlighted pet
-def flagged(c): return (c[0] in 'dfu') if LETTERS else ('u' in c[2] or 'r' in c[2])
+PETSET = os.environ.get('PET_LETTERSET', 'dfu')
+def flagged(c): return (c[0] in PETSET) if LETTERS else ('u' in c[2] or 'r' in c[2])
 def run_game(pieces):
     pieces.sort(key=lambda e: e['first_T'])
     recs = []; seen = set()
@@ -79,6 +80,7 @@ def classify(recs, role, fromstart):
             alldesc.append((fd, d_))
             if fd not in firstdesc: firstdesc[fd] = d_
     return lin, (alldesc if EVERY else list(firstdesc.items()))
+NEWLET = collections.Counter(); ORIGLET = collections.Counter()
 def main():
     games = load()
     stats = collections.defaultdict(lambda: collections.Counter())
@@ -94,6 +96,8 @@ def main():
         role = pieces[0]['role']
         lin, fd = classify(recs, role, fromstart)
         for d, (kind, adj, let) in fd:
+            if kind == 'new': NEWLET[let] += 1
+            if kind == 'orig': ORIGLET[(role, let)] += 1
             for scope in ('all', 'start'):
                 if scope == 'start' and not fromstart: continue
                 stats[(scope, d)][kind] += 1
@@ -102,6 +106,7 @@ def main():
     if os.environ.get('PET_DUMP_HIL'): json.dump([list(g) for g in hilgames], open(os.environ['PET_DUMP_HIL'], 'w'))
     out = {'games_total': ng, 'games_highlight': nh, 'games_highlight_fromstart': ns,
            'by_dlvl': {s: {str(d): dict(stats[(s, d)]) for (sc, d) in sorted(stats) if sc == s} for s in ('all', 'start')}}
+    out['new_pet_letters'] = dict(NEWLET); out['orig_pet_letters'] = {r + ':' + l: n for (r, l), n in ORIGLET.items()}
     json.dump(out, open(sys.argv[1], 'w'), indent=1)
     print(ng, nh, ns)
     for d in sorted({d for sc, d in stats if sc == 'all'}):
