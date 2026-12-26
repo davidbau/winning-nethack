@@ -12,6 +12,7 @@
 - Food: no number in visible text. "Rarely let Hungry become Weak" follows the Weak ratio above (they are Weak less than half as often); the corpse and lembas/K-ration habits are from the old opening chapter (data/events-progression.md, data/early-summary.md), not re-derived here.
 - 2026-12-26 new chapter, split from the old "opening: Dlvl 1 to 4" chapter (brief/old/02-opening.md): added the three-panel role figure, role popularity, race and alignment shares and ascension rate for every role; kept the pace table and the early killers; dropped the early-death lead sentence about "three in ten" in favour of the role table.
 2026-12-26 cohort also leaves out accounts with more than 500 games of 100+ turns (one account, 1,935 short games, 1,475 of them 'slipped while mounting a saddled pony' by Knights: with it Knights looked 77% dead early; without, 46%; the same account moved the timeline's median from 1,777 to 1,600 and 10,000-turn survival from 8.3% to 7.7%). Numbers after exclusion (25,548 games): Wizard 29.4% of games, Valkyrie 15.9, Tourist 8.9, Archeologist 7.3, Barbarian 5.9, Rogue 5.9, Priest 5.3, Knight 4.8, Samurai 4.3, Monk 3.9, Healer 3.5, Ranger 3.2, Caveman 1.7; early death Healer 53.9, Priest 51.9, Rogue 51.5, Wizard 48.3, Caveman 49.5, Ranger 46.9, Knight 45.8, Tourist 44.1, Archeologist 44.7, Samurai 43.0, Monk 37.2, Valkyrie 35.8, Barbarian 35.7, all 44.7; ascended Caveman 3.65, Samurai 2.18, Barbarian 1.99, Ranger 1.86, Priest 1.77, Monk 1.71, Rogue 1.66, Tourist 1.62, Knight 1.55, Healer 1.46, Valkyrie 1.06, Archeologist 0.97, Wizard 0.72, all 1.3. Earlier cohort change from games of 1,000+ turns to games of 100+ turns (27,483 games; accounts still screened by their count of 1,000+ turn games): the 1,000-turn cutoff hid early deaths (Knight dead before 2,000: 36% -> 77%; games 900 -> 2,875). Role stats chart is interactive (tools/role_stats_template.html, built by tools/brief_fig_02.py): survives to turn 2,000/5,000/10,000/30,000 and reaches Dlvl 5/10/20 (xlog maxlvl; XL is not in the xlog). New shares: Wizard 28.2, Valkyrie 14.8, Knight 10.5, Tourist 8.3, Archeologist 6.8, Barbarian 5.5, Rogue 5.5, Priest 4.9, Samurai 4.0, Monk 3.6, Healer 3.4, Ranger 2.9, Caveman 1.6. Early death: Knight 76.9, Healer 56.6, Priest 51.9, Rogue 51.5, Wizard 49.9, Caveman 49.5, Ranger 46.9, Archeologist 44.7, Tourist 44.1, Samurai 43.0, Monk 37.2, Valkyrie 35.8, Barbarian 35.7; all 48.6. Ascended: Caveman 3.65, Samurai 2.18, Barbarian 1.99, Ranger 1.86, Priest 1.77, Monk 1.71, Rogue 1.66, Tourist 1.62, Healer 1.37, Valkyrie 1.06, Archeologist 0.97, Wizard 0.70, Knight 0.66; all 1.2.
+2026-12-26 growth table replaced by data/pace-curves.json (tools/v3_pace_scan.py, tools/pace_curves.py, tools/brief_fig_pace.py): medians across accounts, points drawn only where 10+ accounts contribute; ascenders from the chained sample (2,000: XL 4, HP 36, AC 3, maxDlvl 5; 5,000: 7, 50.5, -1, 7; 10,000: 9, 78.5, -6, 10; 15,000: 10, 90.5, -7, 12; 20,000: 11, 103, -12.5, 13; 30,000: 14, 139, -16.5, 25), average play from-start (2,000: 4, 36, 4.5, 5; 5,000: 6.5, 53, 1, 7; 10,000: 8.5, 71.5, -1.25, 9.75; 15,000: 9, 75.5, 2, 10). Removed the old advice line about AC 6 at turn 2,000 (the ordinary median at 2,000 is 4.5, not 6).
 -->
 
 Roles are very unevenly played. Wizards are more than a quarter of all games that last past turn 100 and Valkyries about one in six; together that is over 45%. Tourists and Archeologists come next at seven to nine percent, then Barbarians, Rogues, Priests, Knights and Samurai at four to six percent each. Cavemen are the rarest, under two percent. Race is lopsided too: humans are 62%, then elves, dwarves, gnomes and orcs. Alignment is split almost evenly in thirds.
@@ -26,21 +27,10 @@ Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests
 
 ### How fast the character grows
 
-By turn 2,000 a strong player has the same level and hit points as an ordinary one, but about three points better armor class, and is Weak from hunger less than half as often. The hit point lead opens after turn 5,000. These are typical values to measure yourself against:
+{{figure:pace-curves}}
 
-| Turn | | XL | Max HP | AC |
-|---|---|---|---|---|
-| 2,000 | ascenders | 4 | 35 | 3 |
-| | ordinary | 4 | 35 | 6 |
-| 5,000 | ascenders | 7 | 53.5 | -1 |
-| | ordinary | 7 | 53 | 2 |
-| 10,000 | ascenders | 9 | 75 | -6 |
-| | ordinary | 8.5 | 66.5 | -0.5 |
-| 15,000 | ascenders | 10 | 88.5 | -6.5 |
-| | ordinary | 9 | 66.5 | 0.5 |
+*Typical character at each turn, ascenders against everyone else.*
 
-*Typical character at each turn. Ordinary players who last to 10,000 turns are a third of their group, so the later rows compare ascenders with the strongest of the rest.*
-
-If your armor class is still 6 or worse at turn 2,000, that is the thing to fix first.
+At turn 2,000 the two groups look alike in level and hit points, though ascenders already wear armor about a point and a half better. By turn 10,000 they are half a level ahead, have seven more hit points and armor class five points better, and the lead keeps growing: at turn 30,000 a typical ascender is XL 14 with 139 hit points and AC -16.
 
 Strong players rarely let Hungry turn into Weak. Early on they eat the corpses of what they kill (newts, lichens, jackals); later they carry light food, lembas wafers and K-rations, instead of heavy food rations.
