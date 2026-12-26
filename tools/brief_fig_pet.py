@@ -17,7 +17,7 @@ def row(label, d, c):
 deep = collections.Counter()
 for d, c in by:
     if c['n'] >= MIN_N:
-        rows.append(row(d, int(d), c))
+        rows.append(row('20+' if int(d) == 20 else d, int(d), c))
 out = {'definition': 'every descent from each Dlvl by an ascender game (pet highlighted); accompanied = flagged pet adjacent at departure and within 4 squares on arrival (pet_trip_h test)',
        'games_total': raw['games_total'], 'games_highlight': raw['games_highlight'], 'games_highlight_fromstart': raw['games_highlight_fromstart'],
        'min_n': MIN_N, 'rows': rows, 'dropped_n_below_min': {d: c['n'] for d, c in raw['by_dlvl']['all'].items() if c['n'] < MIN_N and int(d) < 20},
@@ -25,9 +25,9 @@ out = {'definition': 'every descent from each Dlvl by an ascender game (pet high
 json.dump(out, open('data/pet-accompany.json', 'w'), indent=1)
 md = ['# Pet accompaniment by Dlvl (ascenders)', '',
       f"Ascender and near-ascender games in rawN (PET_GROUPS=ascended,near) (tty and curses layouts): {raw['games_total']}; pet drawn highlighted in {raw['games_highlight']} of them; in the others a pet is a following monster in a game with a pet-only message of its species, or just after a magic whistle (PET_COMBINED=1). "
-      'Unit: one count per game and level: 1 if any descent from that Dlvl to a deeper level had a pet along, first or later (PET_ANY=1, EVERY=1 in tools/pet_accompany.py); original pet counts over new pet. Accompanied: a highlighted adjacent monster at departure and a highlighted monster within 4 squares on arrival (the pet_trip_h test, tools/events_fix.py). '
+      'Unit: one count per game and level: 1 if any descent from that Dlvl to a deeper level had a pet along, first or later (PET_ANY=1, PET_POOL=20, EVERY=1 in tools/pet_accompany.py; Dlvl 20 and deeper count as one level); original pet counts over new pet. Accompanied: a highlighted adjacent monster at departure and a highlighted monster within 4 squares on arrival (the pet_trip_h test, tools/events_fix.py). '
       'Original pet: letter lineage of the starting pet (Cav/Ran/Sam d, Wiz f, Kni u in 5.0 role.c; others the first highlighted d/f seen by Dlvl 4) while no death message (sad feeling, Your X is killed, shrieks of anguish) has been seen and the pet was with the hero or left on the level the hero is leaving. Any other accompanying pet is new. '
-      f'Levels with fewer than 15 games are left out.', '',
+      f'Levels 20 and deeper are one row, 20+.', '',
       '| Dlvl | n | original | new | no pet | pet adjacent before | % original | % new |', '|---|---|---|---|---|---|---|---|']
 for r in rows:
     md.append(f"| {r['label']} | {r['n']} | {r['original']} | {r['new']} | {r['none']} | {r['adjacent_before']} | {r['pct_original']} | {r['pct_new']} |")
@@ -50,9 +50,9 @@ for i, r in enumerate(rows):
         if h > 0:
             y -= h
             b += f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{col}"/>'
-    if r['dlvl'] == 1 or r['dlvl'] % 10 == 0 or r['dlvl'] == 5:
+    if r['dlvl'] in (1, 5, 10, 15) or r['label'] == '20+':
         b += text(x + w / 2, top + H + 15, r['label'], 11, MUTED, 'middle')
 b += text((x0 + x1) / 2, top + H + 33, 'Dlvl the hero goes down from', 12, MUTED, 'middle')
-b += text(x0, top + H + 52, 'Ascender and near-ascender games that went down from the level at least once; one count per game and level.', 11.5, MUTED, style='font-style="italic"')
+b += text(x0, top + H + 52, 'Ascender and near-ascender games; one count per game and level; 20+ pools every deeper level.', 11.5, MUTED, style='font-style="italic"')
 open('brief/figures/pet-accompany.svg', 'w').write(svg(W, top + H + 62, b, 'Share of descents accompanied by their original pet or a new pet when going down, by Dlvl'))
 for r in rows: print(r['dlvl'], r['n'], r['pct_original'], r['pct_new'])

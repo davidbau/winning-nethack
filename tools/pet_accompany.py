@@ -42,6 +42,7 @@ RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a m
 ALLRECENT = os.environ.get('PET_ALLRECENT') == '1'   # d, f, u pets too need a recent pet-only message
 CAND = []; CURGAME = [None]
 ANY = os.environ.get('PET_ANY') == '1'
+POOL = int(os.environ.get('PET_POOL', '0'))
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
 MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
@@ -146,6 +147,7 @@ def main():
         if ANY:   # one count per game and level: 1 if any descent from that level had a pet along (original beats new)
             best = {}
             for d, v in fd:
+                if POOL and d >= POOL: d = POOL   # levels POOL and deeper form one level
                 rank = {'orig': 2, 'new': 1}.get(v[0], 0)
                 if d not in best or rank > best[d][0]: best[d] = (rank, v)
             fd = [(d, v) for d, (r, v) in best.items()]
