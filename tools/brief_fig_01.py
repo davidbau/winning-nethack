@@ -20,8 +20,8 @@ def avg(label, k):
 # and it shows the pooled average (all uses / all observed turns: 0.96 vs 0.01).
 rows = [med('travel (_)', 'travel'), med('farlook (;)', 'farlook'), med('look at an object (;o)', 'fl:floor_obj'),
         med('swap weapons (x)', 'swap'), med('name or call (#name)', 'callmon'), med('overview (^O)', 'overview'),
-        med('fire (f)', 'multishot'), avg('two-weapon fighting (X)*', 'cmd:twoweap_on')]
+        med('fire (f)', 'multishot'), avg('two-weapon fighting (X)', 'cmd:twoweap_on')]
 rows.sort(key=lambda r: -r[1])
 open(os.path.join(ROOT, 'brief', 'figures', 'command-rates.svg'), 'w').write(
     rate_dots(rows, 'Commands ascenders use more', 'median account, 72 ascender and 169 ordinary-game accounts',
-              near=False, vmax=14, axis='uses per 1,000 turns, median account (* average)'))
+              near=False, vmax=14, axis='uses per 1,000 turns'))
