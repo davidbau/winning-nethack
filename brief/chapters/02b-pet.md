@@ -12,7 +12,7 @@ A pet fights beside you in the early levels, and most players have lost theirs b
 
 {{figure:pet-accompany}}
 
-*Half of descents from Dlvl 1 have the original pet along, about a quarter of those from Dlvl 5 have a pet, and one in six from Dlvl 10. Past Dlvl 15 it is rare.* The pet is not lost at the stairs: when it is beside you as you go down, it comes along about 95 times in 100. It is lost because you did not wait for it.
+*Half of descents from Dlvl 1 have the original pet along, about a quarter of those from Dlvl 5 have a pet, and one in six from Dlvl 10. Past Dlvl 15 it is rare, and below Dlvl 20 it is about 1 descent in 70.* The pet is not lost at the stairs: when it is beside you as you go down, it comes along about 95 times in 100. It is lost because you did not wait for it.
 
 ### Wait for the pet at the stairs
 
