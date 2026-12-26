@@ -11,21 +11,22 @@
 - Early killers (xlogfile, dead before turn 2,000, 5,416 games): giant bat 295, dwarf 291, gnome 214, gnome lord 204, small mimic 193, rothe 161, hobbit 135, giant ant 118, little dog 118, kitten 118.
 - Food: no number in visible text. "Rarely let Hungry become Weak" follows the Weak ratio above (they are Weak less than half as often); the corpse and lembas/K-ration habits are from the old opening chapter (data/events-progression.md, data/early-summary.md), not re-derived here.
 - 2026-12-26 new chapter, split from the old "opening: Dlvl 1 to 4" chapter (brief/old/02-opening.md): added the three-panel role figure, role popularity, race and alignment shares and ascension rate for every role; kept the pace table and the early killers; dropped the early-death lead sentence about "three in ten" in favour of the role table.
+2026-12-26 cohort changed from games of 1,000+ turns to games of 100+ turns (27,483 games; accounts still screened by their count of 1,000+ turn games): the 1,000-turn cutoff hid early deaths (Knight dead before 2,000: 36% -> 77%; games 900 -> 2,875). Role stats chart is interactive (tools/role_stats_template.html, built by tools/brief_fig_02.py): survives to turn 2,000/5,000/10,000/30,000 and reaches Dlvl 5/10/20 (xlog maxlvl; XL is not in the xlog). New shares: Wizard 28.2, Valkyrie 14.8, Knight 10.5, Tourist 8.3, Archeologist 6.8, Barbarian 5.5, Rogue 5.5, Priest 4.9, Samurai 4.0, Monk 3.6, Healer 3.4, Ranger 2.9, Caveman 1.6. Early death: Knight 76.9, Healer 56.6, Priest 51.9, Rogue 51.5, Wizard 49.9, Caveman 49.5, Ranger 46.9, Archeologist 44.7, Tourist 44.1, Samurai 43.0, Monk 37.2, Valkyrie 35.8, Barbarian 35.7; all 48.6. Ascended: Caveman 3.65, Samurai 2.18, Barbarian 1.99, Ranger 1.86, Priest 1.77, Monk 1.71, Rogue 1.66, Tourist 1.62, Healer 1.37, Valkyrie 1.06, Archeologist 0.97, Wizard 0.70, Knight 0.66; all 1.2.
 -->
 
-Roles are very unevenly played. Wizards are more than a quarter of all games that last past turn 1,000 and Valkyries nearly a fifth; together that is almost half. Archeologists come next at one in twelve, then Barbarians, Rogues, Tourists, Priests and Knights at five to seven percent each. Cavemen are the rarest, under two percent. Race is lopsided too: humans are 62%, then elves, dwarves, gnomes and orcs. Alignment is split almost evenly in thirds.
+Roles are very unevenly played. Wizards are more than a quarter of all games that last past turn 100 and Valkyries about one in seven; together that is over 40%. Knights come next at one in ten, then Tourists and Archeologists, then Barbarians, Rogues and Priests at five or six percent each. Cavemen are the rarest, under two percent. Race is lopsided too: humans are 62%, then elves, dwarves, gnomes and orcs. Alignment is split almost evenly in thirds.
 
 {{html:role-stats}}
 
-*Click a column heading to sort. Games that reached turn 1,000; "survives to" is the share still alive at that turn.*
+*Click a column heading to sort. Games that lasted past turn 100. "Survives to" is the share still alive at that turn, and the dropdown also offers the depth reached.*
 
 ### Which role is hardest
 
-The roles that survive the first 2,000 turns best are Monks and Barbarians (24% die early) and Valkyries (26%). Wizards (31%), Tourists (32%) and Archeologists (33%) are in the middle. Healers are worst at 40%, with Priests and Knights close behind at 36%. Across all roles 31% of characters that reach turn 1,000 are dead before turn 2,000.
+Knights, by far. Three Knights in four are dead before turn 2,000, against one in two overall. Healers (57%), Priests (52%), Rogues (51%) and Wizards (50%) are next. Valkyries, Barbarians and Monks are the safest, with about 36% dead early.
 
-Early death does not predict winning. Tourists die early about as often as Wizards but ascend three times as often: 3.7% against 1.1%. Valkyries, the safest of the common roles, ascend 1.3% of the time, and so do Archeologists. Barbarians, Priests and Rangers ascend about 2.6%, Samurai 3.0%, and Cavemen top the list at 5%, on far fewer games.
+Early death does not decide who wins. Cavemen ascend most often (3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%). Wizards (0.7%) and Knights (0.7%) ascend least, and Valkyries, the safest of the common roles, only 1.1%. Overall 1.2% of games that last past turn 100 end in an ascension.
 
-Players choose their roles, so these rates mix skill with role: pick the role you enjoy and use the early-death figures only to know how careful to be in the first 2,000 turns. A Healer, Priest or Knight has the most to fear early; a Monk or Barbarian forgives more.
+Players choose their roles, so these rates mix skill with role: pick the role you enjoy and use the early-death figures only to know how careful to be. A Knight has to be careful from the first turn.
 
 ### How fast the character grows
 

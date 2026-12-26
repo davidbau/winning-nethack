@@ -943,25 +943,27 @@ Tourists get less. Fill the quiver before the fight, not during it.</p>
 - Early killers (xlogfile, dead before turn 2,000, 5,416 games): giant bat 295, dwarf 291, gnome 214, gnome lord 204, small mimic 193, rothe 161, hobbit 135, giant ant 118, little dog 118, kitten 118.
 - Food: no number in visible text. "Rarely let Hungry become Weak" follows the Weak ratio above (they are Weak less than half as often); the corpse and lembas/K-ration habits are from the old opening chapter (data/events-progression.md, data/early-summary.md), not re-derived here.
 - 2026-12-26 new chapter, split from the old "opening: Dlvl 1 to 4" chapter (brief/old/02-opening.md): added the three-panel role figure, role popularity, race and alignment shares and ascension rate for every role; kept the pace table and the early killers; dropped the early-death lead sentence about "three in ten" in favour of the role table.
+2026-12-26 cohort changed from games of 1,000+ turns to games of 100+ turns (27,483 games; accounts still screened by their count of 1,000+ turn games): the 1,000-turn cutoff hid early deaths (Knight dead before 2,000: 36% -> 77%; games 900 -> 2,875). Role stats chart is interactive (tools/role_stats_template.html, built by tools/brief_fig_02.py): survives to turn 2,000/5,000/10,000/30,000 and reaches Dlvl 5/10/20 (xlog maxlvl; XL is not in the xlog). New shares: Wizard 28.2, Valkyrie 14.8, Knight 10.5, Tourist 8.3, Archeologist 6.8, Barbarian 5.5, Rogue 5.5, Priest 4.9, Samurai 4.0, Monk 3.6, Healer 3.4, Ranger 2.9, Caveman 1.6. Early death: Knight 76.9, Healer 56.6, Priest 51.9, Rogue 51.5, Wizard 49.9, Caveman 49.5, Ranger 46.9, Archeologist 44.7, Tourist 44.1, Samurai 43.0, Monk 37.2, Valkyrie 35.8, Barbarian 35.7; all 48.6. Ascended: Caveman 3.65, Samurai 2.18, Barbarian 1.99, Ranger 1.86, Priest 1.77, Monk 1.71, Rogue 1.66, Tourist 1.62, Healer 1.37, Valkyrie 1.06, Archeologist 0.97, Wizard 0.70, Knight 0.66; all 1.2.
 -->
 <p>Roles are very unevenly played. Wizards are more than a quarter of
-all games that last past turn 1,000 and Valkyries nearly a fifth;
-together that is almost half. Archeologists come next at one in twelve,
-then Barbarians, Rogues, Tourists, Priests and Knights at five to seven
-percent each. Cavemen are the rarest, under two percent. Race is
+all games that last past turn 100 and Valkyries about one in seven;
+together that is over 40%. Knights come next at one in ten, then
+Tourists and Archeologists, then Barbarians, Rogues and Priests at five
+or six percent each. Cavemen are the rarest, under two percent. Race is
 lopsided too: humans are 62%, then elves, dwarves, gnomes and orcs.
 Alignment is split almost evenly in thirds.</p>
 <div class="rolestats" id="rolestats"><svg role="img" aria-label="Role statistics"></svg></div>
 <script>
 (function(){
-  var D={"N": 17558, "roles": [{"name": "Wizard", "n": 4853, "asc": 54, "dead": {"2000": 1508, "5000": 3389, "10000": 4125, "20000": 4369, "30000": 4433}}, {"name": "Valkyrie", "n": 3199, "asc": 43, "dead": {"2000": 838, "5000": 2082, "10000": 2561, "20000": 2787, "30000": 2866}}, {"name": "Archeologist", "n": 1434, "asc": 18, "dead": {"2000": 476, "5000": 1065, "10000": 1257, "20000": 1317, "30000": 1328}}, {"name": "Barbarian", "n": 1165, "asc": 30, "dead": {"2000": 279, "5000": 738, "10000": 927, "20000": 1006, "30000": 1037}}, {"name": "Rogue", "n": 1041, "asc": 25, "dead": {"2000": 364, "5000": 733, "10000": 856, "20000": 926, "30000": 936}}, {"name": "Tourist", "n": 995, "asc": 37, "dead": {"2000": 317, "5000": 639, "10000": 770, "20000": 863, "30000": 883}}, {"name": "Priest", "n": 920, "asc": 24, "dead": {"2000": 335, "5000": 664, "10000": 779, "20000": 834, "30000": 844}}, {"name": "Knight", "n": 900, "asc": 19, "dead": {"2000": 328, "5000": 661, "10000": 758, "20000": 805, "30000": 826}}, {"name": "Samurai", "n": 792, "asc": 24, "dead": {"2000": 237, "5000": 535, "10000": 645, "20000": 691, "30000": 708}}, {"name": "Monk", "n": 744, "asc": 17, "dead": {"2000": 177, "5000": 459, "10000": 579, "20000": 632, "30000": 653}}, {"name": "Healer", "n": 618, "asc": 13, "dead": {"2000": 249, "5000": 457, "10000": 529, "20000": 559, "30000": 566}}, {"name": "Ranger", "n": 580, "asc": 15, "dead": {"2000": 193, "5000": 412, "10000": 487, "20000": 523, "30000": 534}}, {"name": "Caveman", "n": 317, "asc": 16, "dead": {"2000": 115, "5000": 221, "10000": 257, "20000": 273, "30000": 281}}], "miles": [2000, 5000, 10000, 20000, 30000]}, root=document.getElementById('rolestats'), svg=root.querySelector('svg'), NS='http://www.w3.org/2000/svg';
+  var D={"N": 27483, "roles": [{"name": "Wizard", "n": 7751, "asc": 54, "dead": {"2000": 3864, "5000": 5745, "10000": 6481, "30000": 6789}, "deep": {"5": 3924, "10": 616, "20": 161}}, {"name": "Valkyrie", "n": 4066, "asc": 43, "dead": {"2000": 1456, "5000": 2700, "10000": 3179, "30000": 3484}, "deep": {"5": 2568, "10": 681, "20": 190}}, {"name": "Knight", "n": 2875, "asc": 19, "dead": {"2000": 2210, "5000": 2543, "10000": 2640, "30000": 2708}, "deep": {"5": 1260, "10": 147, "20": 57}}, {"name": "Tourist", "n": 2277, "asc": 37, "dead": {"2000": 1004, "5000": 1326, "10000": 1457, "30000": 1570}, "deep": {"5": 824, "10": 191, "20": 60}}, {"name": "Archeologist", "n": 1862, "asc": 18, "dead": {"2000": 833, "5000": 1422, "10000": 1614, "30000": 1685}, "deep": {"5": 900, "10": 109, "20": 45}}, {"name": "Barbarian", "n": 1508, "asc": 30, "dead": {"2000": 538, "5000": 997, "10000": 1186, "30000": 1296}, "deep": {"5": 944, "10": 282, "20": 96}}, {"name": "Rogue", "n": 1507, "asc": 25, "dead": {"2000": 776, "5000": 1145, "10000": 1268, "30000": 1348}, "deep": {"5": 755, "10": 218, "20": 64}}, {"name": "Priest", "n": 1354, "asc": 24, "dead": {"2000": 703, "5000": 1032, "10000": 1147, "30000": 1212}, "deep": {"5": 687, "10": 111, "20": 44}}, {"name": "Samurai", "n": 1100, "asc": 24, "dead": {"2000": 473, "5000": 771, "10000": 881, "30000": 944}, "deep": {"5": 698, "10": 191, "20": 60}}, {"name": "Monk", "n": 992, "asc": 17, "dead": {"2000": 369, "5000": 651, "10000": 771, "30000": 845}, "deep": {"5": 683, "10": 254, "20": 75}}, {"name": "Healer", "n": 947, "asc": 13, "dead": {"2000": 536, "5000": 744, "10000": 816, "30000": 853}, "deep": {"5": 445, "10": 87, "20": 31}}, {"name": "Ranger", "n": 806, "asc": 15, "dead": {"2000": 378, "5000": 597, "10000": 672, "30000": 719}, "deep": {"5": 412, "10": 89, "20": 29}}, {"name": "Caveman", "n": 438, "asc": 16, "dead": {"2000": 217, "5000": 323, "10000": 359, "30000": 383}, "deep": {"5": 248, "10": 61, "20": 30}}], "miles": [2000, 5000, 10000, 30000], "dlvls": [5, 10, 20]}, root=document.getElementById('rolestats'), svg=root.querySelector('svg'), NS='http://www.w3.org/2000/svg';
   var W=640, LW=100, PW=134, GAP=44, X0=LW+8, TOP=96, RH=31, INK='#1a1a1a', ACC='#6b2c2c', MUT='#6b6358', RULE='#d9ccb4';
-  var state={col:'share',dir:-1,mile:2000};
+  var state={col:'share',dir:-1,mile:'t2000'};
   function wilson(k,n){var z=1.96,p=k/n,d=1+z*z/n,c=p+z*z/(2*n),r=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n));return [100*p,100*(c-r)/d,100*(c+r)/d];}
   var rows=D.roles.map(function(r){return {name:r.name,n:r.n,share:[100*r.n/D.N],asc:wilson(r.asc,r.n),dead:{}, raw:r};});
-  rows.forEach(function(r){D.miles.forEach(function(m){r.dead[m]=wilson(r.n-r.raw.dead[m],r.n);});});
+  var CHOICES=D.miles.map(function(m){return {key:'t'+m,label:m.toLocaleString('en-US'),head:'Survives to'};}).concat(D.dlvls.map(function(d){return {key:'d'+d,label:'Dlvl '+d,head:'Reaches'};}));
+  rows.forEach(function(r){D.miles.forEach(function(m){r.dead['t'+m]=wilson(r.n-r.raw.dead[m],r.n);});D.dlvls.forEach(function(d){r.dead['d'+d]=wilson(r.raw.deep[d],r.n);});});
   var totDead={},totAsc=D.roles.reduce(function(a,r){return a+r.asc;},0);
-  D.miles.forEach(function(m){totDead[m]=100-100*D.roles.reduce(function(a,r){return a+r.dead[m];},0)/D.N;});
+  D.miles.forEach(function(m){totDead['t'+m]=100-100*D.roles.reduce(function(a,r){return a+r.dead[m];},0)/D.N;});D.dlvls.forEach(function(d){totDead['d'+d]=100*D.roles.reduce(function(a,r){return a+r.deep[d];},0)/D.N;});
   var avgAsc=100*totAsc/D.N;
   function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
   function val(r,c){return c=='share'?r.share[0]:c=='dead'?r.dead[state.mile][0]:r.asc[0];}
@@ -991,11 +993,11 @@ Alignment is split almost evenly in thirds.</p>
     g.appendChild(h);heads[c.id]=h;
   });
   // milestone dropdown, placed by the second column header
-  var fo=el('foreignObject',{x:cols[1].x+106,y:TOP-68,width:62,height:28});
+  var fo=el('foreignObject',{x:cols[1].x+98,y:TOP-68,width:78,height:28});
   var sel=document.createElement('select');
-  D.miles.forEach(function(m){var o=document.createElement('option');o.value=m;o.textContent=m.toLocaleString('en-US');sel.appendChild(o);});
+  CHOICES.forEach(function(c){var o=document.createElement('option');o.value=c.key;o.textContent=c.label;sel.appendChild(o);});
   sel.style.cssText='font:inherit;font-size:15px;padding:1px 2px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;';
-  sel.onchange=function(){state.mile=+sel.value;state.col='dead';state.dir=-1;render(true);};
+  sel.onchange=function(){state.mile=sel.value;state.col='dead';state.dir=-1;render(true);};
   fo.appendChild(sel);g.appendChild(fo);
   var refs=[];cols.forEach(function(c){var l=el('line',{y1:TOP-14,y2:TOP+rows.length*RH-12,stroke:INK,'stroke-width':1.3,'stroke-dasharray':'4 3'});var t=el('text',{y:TOP+rows.length*RH+10,'text-anchor':'middle','font-size':13,fill:INK,'font-family':'inherit'});g.appendChild(l);g.appendChild(t);refs.push([c,l,t]);});
   rows.forEach(function(r){
@@ -1010,7 +1012,7 @@ Alignment is split almost evenly in thirds.</p>
   function render(){
     cols.forEach(grid);
     cols.forEach(function(c){
-      var t=c.id=='dead'?'Survives to':c.head();
+      var t=c.id=='dead'?CHOICES.filter(function(x){return x.key==state.mile;})[0].head:c.head();
       heads[c.id].textContent=t+(state.col==c.id?(state.dir<0?' \u25BE':' \u25B4'):'');
     });
     sel.value=state.mile;
@@ -1033,24 +1035,23 @@ Alignment is split almost evenly in thirds.</p>
   render();
 })();
 </script>
-<p><em>Click a column heading to sort. Games that reached turn 1,000;
-“survives to” is the share still alive at that turn.</em></p>
+<p><em>Click a column heading to sort. Games that lasted past turn 100.
+“Survives to” is the share still alive at that turn, and the dropdown
+also offers the depth reached.</em></p>
 <section id="which-role-is-hardest" class="level3">
 <h3>Which role is hardest</h3>
-<p>The roles that survive the first 2,000 turns best are Monks and
-Barbarians (24% die early) and Valkyries (26%). Wizards (31%), Tourists
-(32%) and Archeologists (33%) are in the middle. Healers are worst at
-40%, with Priests and Knights close behind at 36%. Across all roles 31%
-of characters that reach turn 1,000 are dead before turn 2,000.</p>
-<p>Early death does not predict winning. Tourists die early about as
-often as Wizards but ascend three times as often: 3.7% against 1.1%.
-Valkyries, the safest of the common roles, ascend 1.3% of the time, and
-so do Archeologists. Barbarians, Priests and Rangers ascend about 2.6%,
-Samurai 3.0%, and Cavemen top the list at 5%, on far fewer games.</p>
+<p>Knights, by far. Three Knights in four are dead before turn 2,000,
+against one in two overall. Healers (57%), Priests (52%), Rogues (51%)
+and Wizards (50%) are next. Valkyries, Barbarians and Monks are the
+safest, with about 36% dead early.</p>
+<p>Early death does not decide who wins. Cavemen ascend most often
+(3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%).
+Wizards (0.7%) and Knights (0.7%) ascend least, and Valkyries, the
+safest of the common roles, only 1.1%. Overall 1.2% of games that last
+past turn 100 end in an ascension.</p>
 <p>Players choose their roles, so these rates mix skill with role: pick
 the role you enjoy and use the early-death figures only to know how
-careful to be in the first 2,000 turns. A Healer, Priest or Knight has
-the most to fear early; a Monk or Barbarian forgives more.</p>
+careful to be. A Knight has to be careful from the first turn.</p>
 </section>
 <section id="how-fast-the-character-grows" class="level3">
 <h3>How fast the character grows</h3>

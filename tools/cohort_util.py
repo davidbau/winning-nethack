@@ -1,13 +1,14 @@
-"""Load the book's cohort (games of 1,000+ turns from accounts with at most 100 such games)."""
+"""Load the book's cohort (games of min_turns+ turns, default 1,000, from accounts with at most 100 games of 1,000+ turns)."""
 import collections
 
-def load(path='data/xlogfile.nh500'):
+def load(path='data/xlogfile.nh500', min_turns=1000):
     rows = []
     for line in open(path, errors='replace'):
         r = dict(f.split('=', 1) for f in line.rstrip('\n').split('\t') if '=' in f)
-        if 'role' in r and 'turns' in r and int(r['turns']) >= 1000:
+        if 'role' in r and 'turns' in r and int(r['turns']) >= min_turns:
             rows.append(r)
-    per = collections.Counter(r['name'] for r in rows)
+    # accounts are screened by their count of 1,000+ turn games, whatever min_turns is
+    per = collections.Counter(r['name'] for r in rows if int(r['turns']) >= 1000)
     cohort = [r for r in rows if per[r['name']] <= 100]
     for r in cohort:
         r['ach'] = set(a for a in r.get('achieveX', '').split(',') if a)

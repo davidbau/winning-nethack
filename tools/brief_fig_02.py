@@ -10,7 +10,7 @@ from cohort_util import load
 os.chdir(ROOT)
 
 W = 720; LW = 120
-C = load()
+C = load(min_turns=100)
 NAMES = dict(Arc='Archeologist', Bar='Barbarian', Cav='Caveman', Hea='Healer', Kni='Knight', Mon='Monk', Pri='Priest',
              Rog='Rogue', Ran='Ranger', Sam='Samurai', Tou='Tourist', Val='Valkyrie', Wiz='Wizard')
 tot = collections.Counter(r['role'] for r in C)
@@ -55,10 +55,12 @@ print(N, E, A, {NAMES[k]: (tot[k], round(100 * tot[k] / N, 1), round(100 * early
 
 # ---- interactive version: brief/interactive/role-stats.html (sortable columns, milestone dropdown) ----
 import json
-MILES = [2000, 5000, 10000, 20000, 30000]
+MILES = [2000, 5000, 10000, 30000]
+DLVLS = [5, 10, 20]
 data = dict(N=N, roles=[dict(name=NAMES[k], n=tot[k], asc=asc[k],
-                               dead={str(m): sum(1 for r in C if r['role'] == k and r['dead'] and int(r['turns']) < m) for m in MILES})
-                          for k in roles], miles=MILES)
+                               dead={str(m): sum(1 for r in C if r['role'] == k and r['dead'] and int(r['turns']) < m) for m in MILES},
+                               deep={str(d): sum(1 for r in C if r['role'] == k and int(r['maxlvl']) >= d) for d in DLVLS})
+                          for k in roles], miles=MILES, dlvls=DLVLS)
 tpl = open(os.path.join(HERE, 'role_stats_template.html')).read()
 os.makedirs('brief/interactive', exist_ok=True)
 open('brief/interactive/role-stats.html', 'w').write(tpl.replace('/*DATA*/null', json.dumps(data)))
