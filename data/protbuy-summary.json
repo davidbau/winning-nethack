@@ -1,0 +1,548 @@
+{
+ "ascended": {
+  "games_recorded": 266,
+  "offers": 393,
+  "classes": {
+   "confirmed": 196,
+   "nogain": 80,
+   "pious": 92,
+   "thanks": 11,
+   "probable": 9,
+   "regret": 1,
+   "unknown": 1,
+   "selfless_other": 2,
+   "cheapskate": 1
+  },
+  "games_with_offer": 53,
+  "games_with_ask": 53,
+  "games_with_temple_event": 209,
+  "buy_any_lowerbound": {
+   "k": 47,
+   "n": 266,
+   "share": 0.1767,
+   "lo": 0.1034,
+   "hi": 0.258
+  },
+  "buy_confirmed_lowerbound": {
+   "k": 47,
+   "n": 266,
+   "share": 0.1767,
+   "lo": 0.1034,
+   "hi": 0.258
+  },
+  "buy_any_cov30": {
+   "k": 29,
+   "n": 38,
+   "share": 0.7632,
+   "lo": 0.5652,
+   "hi": 0.8871
+  },
+  "buy_any_cov50": {
+   "k": 18,
+   "n": 20,
+   "share": 0.9,
+   "lo": 0.7333,
+   "hi": 1.0
+  },
+  "buy_any_cov80": {
+   "k": 12,
+   "n": 14,
+   "share": 0.8571,
+   "lo": 0.6667,
+   "hi": 1.0
+  },
+  "buy_any_cov95": {
+   "k": 12,
+   "n": 14,
+   "share": 0.8571,
+   "lo": 0.6667,
+   "hi": 1.0
+  },
+  "buy_any_among_temple_seen": {
+   "k": 47,
+   "n": 209,
+   "share": 0.2249,
+   "lo": 0.1326,
+   "hi": 0.3156
+  },
+  "buy_any_complete": {
+   "k": 10,
+   "n": 11,
+   "share": 0.9091,
+   "lo": 0.7,
+   "hi": 1.0
+  },
+  "fromstart_games": 134,
+  "fromstart_complete": 11,
+  "km": {
+   "5000": {
+    "buy_by": 0.0669,
+    "ci": [
+     0.0276,
+     0.1074
+    ]
+   },
+   "10000": {
+    "buy_by": 0.2118,
+    "ci": [
+     0.1332,
+     0.2965
+    ]
+   },
+   "20000": {
+    "buy_by": 0.6734,
+    "ci": [
+     0.4042,
+     0.8026
+    ]
+   },
+   "40000": {
+    "buy_by": 0.8367,
+    "ci": [
+     0.5138,
+     0.9712
+    ]
+   },
+   "n": 134,
+   "plateau": 0.9184,
+   "median": 17626,
+   "q1": 11904,
+   "q3": 21329,
+   "median_ci": [
+    14913,
+    21329
+   ],
+   "q1_ci": [
+    7615,
+    14913
+   ],
+   "q3_ci": [
+    18772,
+    Infinity
+   ],
+   "at_risk_at": {
+    "5000": 78,
+    "10000": 46,
+    "20000": 20,
+    "40000": 10
+   }
+  },
+  "first_purchase_fromstart_raw": {
+   "turn": {
+    "n": 33,
+    "q1": 6075,
+    "med": 11904,
+    "q3": 17626
+   },
+   "dlvl": {
+    "n": 33,
+    "q1": 6,
+    "med": 6,
+    "q3": 7
+   },
+   "xl": {
+    "n": 33,
+    "q1": 6,
+    "med": 9,
+    "q3": 11
+   },
+   "offer": {
+    "n": 33,
+    "q1": 2800,
+    "med": 3806,
+    "q3": 5016
+   }
+  },
+  "all_purchases": {
+   "n": 205,
+   "turn": {
+    "n": 205,
+    "q1": 13218,
+    "med": 24663,
+    "q3": 43755
+   },
+   "dlvl": {
+    "n": 204,
+    "q1": 6,
+    "med": 7.0,
+    "q3": 18
+   },
+   "xl": {
+    "n": 205,
+    "q1": 10,
+    "med": 12,
+    "q3": 17
+   },
+   "offer": {
+    "n": 205,
+    "q1": 3672,
+    "med": 5678,
+    "q3": 8560
+   }
+  },
+  "per_buyer": {
+   "n": 47,
+   "median": 3,
+   "max": 17,
+   "mean": 4.36,
+   "conf_median": 3,
+   "conf_max": 16
+  },
+  "implied_points_median_buyer": 5.0,
+  "visits": {
+   "n": 725,
+   "kinds": {
+    "no_try_poor": 601,
+    "bought": 103,
+    "tried_no_gain": 18,
+    "no_try_had_gold": 3
+   }
+  },
+  "visits_by_mood": {
+   "peace": {
+    "no_try_poor": 77,
+    "bought": 18,
+    "tried_no_gain": 1,
+    "no_try_had_gold": 3
+   },
+   "forbidding": {
+    "no_try_poor": 215,
+    "bought": 44,
+    "tried_no_gain": 10
+   },
+   "strange": {},
+   "null": {
+    "no_try_poor": 309,
+    "bought": 41,
+    "tried_no_gain": 7
+   }
+  },
+  "visits_gold_median_no_try": 0.0,
+  "buy_temple_mood": {
+   "unknown": 70,
+   "peace": 23,
+   "forbidding": 112
+  }
+ },
+ "near": {
+  "games_recorded": 421,
+  "offers": 414,
+  "classes": {
+   "pious": 86,
+   "thanks": 11,
+   "confirmed": 195,
+   "regret": 2,
+   "nogain": 105,
+   "cheapskate": 9,
+   "probable": 4,
+   "high": 2
+  },
+  "games_with_offer": 63,
+  "games_with_ask": 66,
+  "games_with_temple_event": 205,
+  "buy_any_lowerbound": {
+   "k": 52,
+   "n": 421,
+   "share": 0.1235,
+   "lo": 0.0918,
+   "hi": 0.1593
+  },
+  "buy_confirmed_lowerbound": {
+   "k": 52,
+   "n": 421,
+   "share": 0.1235,
+   "lo": 0.0918,
+   "hi": 0.1593
+  },
+  "buy_any_cov30": {
+   "k": 29,
+   "n": 90,
+   "share": 0.3222,
+   "lo": 0.2297,
+   "hi": 0.4227
+  },
+  "buy_any_cov50": {
+   "k": 19,
+   "n": 45,
+   "share": 0.4222,
+   "lo": 0.2941,
+   "hi": 0.55
+  },
+  "buy_any_cov80": {
+   "k": 13,
+   "n": 25,
+   "share": 0.52,
+   "lo": 0.3158,
+   "hi": 0.68
+  },
+  "buy_any_cov95": {
+   "k": 11,
+   "n": 19,
+   "share": 0.5789,
+   "lo": 0.4,
+   "hi": 0.75
+  },
+  "buy_any_among_temple_seen": {
+   "k": 52,
+   "n": 205,
+   "share": 0.2537,
+   "lo": 0.1947,
+   "hi": 0.3148
+  },
+  "buy_any_complete": {
+   "k": 10,
+   "n": 18,
+   "share": 0.5556,
+   "lo": 0.3889,
+   "hi": 0.7333
+  },
+  "fromstart_games": 198,
+  "fromstart_complete": 18,
+  "km": {
+   "5000": {
+    "buy_by": 0.1519,
+    "ci": [
+     0.0929,
+     0.2138
+    ]
+   },
+   "10000": {
+    "buy_by": 0.269,
+    "ci": [
+     0.1684,
+     0.36
+    ]
+   },
+   "20000": {
+    "buy_by": 0.5619,
+    "ci": [
+     0.3792,
+     0.8225
+    ]
+   },
+   "40000": {
+    "buy_by": 0.6349,
+    "ci": [
+     0.4314,
+     0.9421
+    ]
+   },
+   "n": 198,
+   "plateau": 0.6349,
+   "median": 18942,
+   "q1": 7561,
+   "q3": null,
+   "median_ci": [
+    15120,
+    Infinity
+   ],
+   "q1_ci": [
+    5914,
+    15517
+   ],
+   "q3_ci": [
+    18942,
+    Infinity
+   ],
+   "at_risk_at": {
+    "5000": 113,
+    "10000": 47,
+    "20000": 13,
+    "40000": 4
+   }
+  },
+  "first_purchase_fromstart_raw": {
+   "turn": {
+    "n": 39,
+    "q1": 2612,
+    "med": 4697,
+    "q3": 7551
+   },
+   "dlvl": {
+    "n": 39,
+    "q1": 5,
+    "med": 7,
+    "q3": 7
+   },
+   "xl": {
+    "n": 39,
+    "q1": 2,
+    "med": 6,
+    "q3": 9
+   },
+   "offer": {
+    "n": 39,
+    "q1": 1254,
+    "med": 2952,
+    "q3": 4160
+   }
+  },
+  "all_purchases": {
+   "n": 199,
+   "turn": {
+    "n": 199,
+    "q1": 3963,
+    "med": 5740,
+    "q3": 17937
+   },
+   "dlvl": {
+    "n": 199,
+    "q1": 6,
+    "med": 7,
+    "q3": 11
+   },
+   "xl": {
+    "n": 199,
+    "q1": 1,
+    "med": 7,
+    "q3": 11
+   },
+   "offer": {
+    "n": 199,
+    "q1": 467,
+    "med": 3066,
+    "q3": 4593
+   }
+  },
+  "per_buyer": {
+   "n": 52,
+   "median": 2.0,
+   "max": 28,
+   "mean": 3.83,
+   "conf_median": 2.0,
+   "conf_max": 28
+  },
+  "implied_points_median_buyer": 4.0,
+  "visits": {
+   "n": 506,
+   "kinds": {
+    "tried_no_gain": 24,
+    "no_try_poor": 375,
+    "bought": 78,
+    "no_try_had_gold": 21,
+    "chatted_no_offer": 8
+   }
+  },
+  "visits_by_mood": {
+   "peace": {
+    "tried_no_gain": 7,
+    "no_try_poor": 110,
+    "bought": 19,
+    "chatted_no_offer": 4,
+    "no_try_had_gold": 6
+   },
+   "forbidding": {
+    "no_try_poor": 149,
+    "tried_no_gain": 10,
+    "bought": 26,
+    "chatted_no_offer": 2,
+    "no_try_had_gold": 3
+   },
+   "strange": {
+    "bought": 1,
+    "no_try_poor": 2,
+    "tried_no_gain": 1
+   },
+   "null": {
+    "no_try_poor": 114,
+    "bought": 32,
+    "no_try_had_gold": 12,
+    "tried_no_gain": 6,
+    "chatted_no_offer": 2
+   }
+  },
+  "visits_gold_median_no_try": 76.0,
+  "buy_temple_mood": {
+   "unknown": 76,
+   "peace": 25,
+   "forbidding": 97,
+   "strange": 1
+  }
+ },
+ "divine": {
+  "ascended": {
+   "dumplogs": 383,
+   "divine_any": 333,
+   "divine_ge3": 329,
+   "median_points_among_holders": 9,
+   "max_points": 19,
+   "negative": 0,
+   "ring_worn": 19,
+   "amulet_worn": 8,
+   "points_hist": {
+    "0": 50,
+    "2": 4,
+    "3": 7,
+    "4": 6,
+    "5": 4,
+    "6": 7,
+    "7": 11,
+    "8": 25,
+    "9": 138,
+    "10": 58,
+    "11": 29,
+    "12": 44
+   },
+   "divine_share_ci90": [
+    0.819,
+    0.909
+   ],
+   "confirmed_buyers_with_dumplog": 42,
+   "confirmed_buyers_with_points": 39,
+   "buyers_points_fewer_than_buys": 2,
+   "covered80_no_buy_with_dumplog": 1,
+   "covered80_no_buy_but_points": 1,
+   "covered80_games": 10,
+   "covered80_points": 10,
+   "covered80_recorded_buy": 9
+  },
+  "near": {
+   "dumplogs": 570,
+   "divine_any": 399,
+   "divine_ge3": 391,
+   "median_points_among_holders": 9,
+   "max_points": 19,
+   "negative": 0,
+   "ring_worn": 48,
+   "amulet_worn": 35,
+   "points_hist": {
+    "0": 171,
+    "2": 8,
+    "3": 41,
+    "4": 43,
+    "5": 32,
+    "6": 29,
+    "7": 22,
+    "8": 24,
+    "9": 132,
+    "10": 40,
+    "11": 10,
+    "12": 18
+   },
+   "divine_share_ci90": [
+    0.652,
+    0.748
+   ],
+   "confirmed_buyers_with_dumplog": 29,
+   "confirmed_buyers_with_points": 26,
+   "buyers_points_fewer_than_buys": 4,
+   "covered80_no_buy_with_dumplog": 2,
+   "covered80_no_buy_but_points": 0,
+   "covered80_games": 8,
+   "covered80_points": 6,
+   "covered80_recorded_buy": 6
+  }
+ },
+ "recommended": {
+  "pie_priest_protection": 0.87,
+  "pie_basis": "dumplog final defense bonus minus worn rings and amulet of guarding: 333 of 383 ascenders (90% interval 82 to 91%); recordings agree (cov>=50%: 18 of 20; complete games: 10 of 11; Kaplan-Meier plateau 92%)",
+  "first_purchase": {
+   "median": 17626,
+   "q1": 11904,
+   "q3": 21329,
+   "n_start_recorded_games": 134,
+   "method": "Kaplan-Meier over games recorded from the start; raw first purchases among buyers only (biased early): median 11,904, 33 games"
+  },
+  "note": "the earlier floor of 7 to 11% read \"You were protected\", which is magic cancellation 3, not priest protection"
+ }
+}

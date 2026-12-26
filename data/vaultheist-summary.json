@@ -1,0 +1,816 @@
+{
+ "cohort": {
+  "ascended": {
+   "games": 334,
+   "start_covered": 138,
+   "with_heist_all": 30,
+   "with_heist_start_covered": 26
+  },
+  "near": {
+   "games": 460,
+   "start_covered": 201,
+   "with_heist_all": 58,
+   "with_heist_start_covered": 39
+  }
+ },
+ "timing": {
+  "ascended": {
+   "first_heist_turn_start_covered": {
+    "n": 26,
+    "q1": 1461,
+    "median": 4768,
+    "q3": 13178
+   },
+   "first_heist_turn_all_recorded": {
+    "n": 30,
+    "q1": 1957,
+    "median": 7539,
+    "q3": 17529
+   },
+   "by_turn_start_covered": {
+    "5000": {
+     "heists_by_X": 13,
+     "games": 138,
+     "still_at_risk_after_X": 69,
+     "share": 0.11826039255702203,
+     "lo": 0.05429705705705701,
+     "hi": 0.20440689984918148
+    },
+    "10000": {
+     "heists_by_X": 16,
+     "games": 138,
+     "still_at_risk_after_X": 37,
+     "share": 0.16854139148203284,
+     "lo": 0.08733375265335741,
+     "hi": 0.2861002996634475
+    },
+    "20000": {
+     "heists_by_X": 23,
+     "games": 138,
+     "still_at_risk_after_X": 9,
+     "share": 0.3868564104302288,
+     "lo": 0.2485336797732104,
+     "hi": 0.5948764939018957
+    },
+    "40000": {
+     "heists_by_X": 25,
+     "games": 138,
+     "still_at_risk_after_X": 2,
+     "share": 0.6366556506253207,
+     "lo": 0.33540076553759957,
+     "hi": 1.0
+    }
+   },
+   "all_with_heist": [
+    {
+     "game": "Arakanox",
+     "start": "1797819077",
+     "t0": 41953,
+     "observed_share": 0.99
+    },
+    {
+     "game": "DiePARTEI",
+     "start": "1778757542",
+     "t0": 1032,
+     "observed_share": 0.21
+    },
+    {
+     "game": "Gadzook",
+     "start": "1778554198",
+     "t0": 9220,
+     "observed_share": 0.18
+    },
+    {
+     "game": "KnightLite",
+     "start": "1783995100",
+     "t0": 35020,
+     "observed_share": 1.0
+    },
+    {
+     "game": "Lemni",
+     "start": "1782794270",
+     "t0": 314,
+     "observed_share": 0.02
+    },
+    {
+     "game": "MrSnide",
+     "start": "1783491483",
+     "t0": 29898,
+     "observed_share": 0.38
+    },
+    {
+     "game": "MrSnide",
+     "start": "1783779138",
+     "t0": 15982,
+     "observed_share": 0.75
+    },
+    {
+     "game": "MrSnide",
+     "start": "1784049158",
+     "t0": 4768,
+     "observed_share": 1.0
+    },
+    {
+     "game": "Prowler",
+     "start": "1779578229",
+     "t0": 12063,
+     "observed_share": 0.49
+    },
+    {
+     "game": "Prowler",
+     "start": "1784030302",
+     "t0": 16482,
+     "observed_share": 1.0
+    },
+    {
+     "game": "Yurla",
+     "start": "1783195263",
+     "t0": 12265,
+     "observed_share": 0.58
+    },
+    {
+     "game": "Yurla",
+     "start": "1783871445",
+     "t0": 24438,
+     "observed_share": 1.0
+    },
+    {
+     "game": "ais523",
+     "start": "1777932977",
+     "t0": 1461,
+     "observed_share": 1.0
+    },
+    {
+     "game": "beginnerplayer",
+     "start": "1786740578",
+     "t0": 7539,
+     "observed_share": 0.39
+    },
+    {
+     "game": "bwv",
+     "start": "1783649348",
+     "t0": 17529,
+     "observed_share": 0.99
+    },
+    {
+     "game": "eddiesitnik18",
+     "start": "1797145650",
+     "t0": 38445,
+     "observed_share": 0.4
+    },
+    {
+     "game": "efot",
+     "start": "1779716713",
+     "t0": 324,
+     "observed_share": 0.08
+    },
+    {
+     "game": "efot",
+     "start": "1780185659",
+     "t0": 148,
+     "observed_share": 0.29
+    },
+    {
+     "game": "efot",
+     "start": "1780621924",
+     "t0": 3348,
+     "observed_share": 0.07
+    },
+    {
+     "game": "efot",
+     "start": "1781393377",
+     "t0": 522,
+     "observed_share": 0.04
+    },
+    {
+     "game": "marzhikh",
+     "start": "1785066599",
+     "t0": 109,
+     "observed_share": 0.38
+    },
+    {
+     "game": "nowis",
+     "start": "1794016516",
+     "t0": 57689,
+     "observed_share": 0.05
+    },
+    {
+     "game": "relapseVIII",
+     "start": "1779642880",
+     "t0": 2335,
+     "observed_share": 0.33
+    },
+    {
+     "game": "rschaff",
+     "start": "1783832013",
+     "t0": 18510,
+     "observed_share": 1.0
+    },
+    {
+     "game": "rschaff",
+     "start": "1797057246",
+     "t0": 3742,
+     "observed_share": 0.51
+    },
+    {
+     "game": "rschaff",
+     "start": "1797944713",
+     "t0": 13178,
+     "observed_share": 1.0
+    },
+    {
+     "game": "walls",
+     "start": "1780917987",
+     "t0": 1957,
+     "observed_share": 0.19
+    },
+    {
+     "game": "yasdy",
+     "start": "1780069173",
+     "t0": 12911,
+     "observed_share": 0.13
+    },
+    {
+     "game": "yasdy",
+     "start": "1781725446",
+     "t0": 4326,
+     "observed_share": 0.08
+    },
+    {
+     "game": "zwarf",
+     "start": "1797909298",
+     "t0": 5097,
+     "observed_share": 1.0
+    }
+   ]
+  },
+  "near": {
+   "first_heist_turn_start_covered": {
+    "n": 39,
+    "q1": 1668,
+    "median": 4544,
+    "q3": 7358
+   },
+   "first_heist_turn_all_recorded": {
+    "n": 58,
+    "q1": 2941,
+    "median": 7358,
+    "q3": 23704
+   },
+   "by_turn_start_covered": {
+    "5000": {
+     "heists_by_X": 21,
+     "games": 201,
+     "still_at_risk_after_X": 99,
+     "share": 0.13019628323070187,
+     "lo": 0.07706715857002733,
+     "hi": 0.18437025647237848
+    },
+    "10000": {
+     "heists_by_X": 32,
+     "games": 201,
+     "still_at_risk_after_X": 32,
+     "share": 0.2705646899595102,
+     "lo": 0.18760205089864368,
+     "hi": 0.35298918883870933
+    },
+    "20000": {
+     "heists_by_X": 37,
+     "games": 201,
+     "still_at_risk_after_X": 6,
+     "share": 0.5078362339585198,
+     "lo": 0.3472634564883964,
+     "hi": 0.6315848222395006
+    },
+    "40000": {
+     "heists_by_X": 39,
+     "games": 201,
+     "still_at_risk_after_X": 1,
+     "share": 0.692397646224075,
+     "lo": 0.41953116386313627,
+     "hi": 0.8612051021101221
+    }
+   },
+   "all_with_heist": [
+    {
+     "game": "Brudee",
+     "start": "1789344639",
+     "t0": 4889,
+     "observed_share": 0.2
+    },
+    {
+     "game": "Brudee",
+     "start": "1792372807",
+     "t0": 2367,
+     "observed_share": 0.61
+    },
+    {
+     "game": "Dalfrug",
+     "start": "1792597950",
+     "t0": 5618,
+     "observed_share": 0.23
+    },
+    {
+     "game": "DaveT",
+     "start": "1784035399",
+     "t0": 7317,
+     "observed_share": 1.0
+    },
+    {
+     "game": "DaveT",
+     "start": "1784596034",
+     "t0": 1403,
+     "observed_share": 0.15
+    },
+    {
+     "game": "DrabEmordnilap",
+     "start": "1797614503",
+     "t0": 12941,
+     "observed_share": 0.53
+    },
+    {
+     "game": "Katti",
+     "start": "1796582249",
+     "t0": 353,
+     "observed_share": 0.48
+    },
+    {
+     "game": "KnightLite",
+     "start": "1783904676",
+     "t0": 32207,
+     "observed_share": 0.16
+    },
+    {
+     "game": "Kwijibo4686",
+     "start": "1788304715",
+     "t0": 41428,
+     "observed_share": 0.15
+    },
+    {
+     "game": "LDaviesPeters",
+     "start": "1788778779",
+     "t0": 632,
+     "observed_share": 0.17
+    },
+    {
+     "game": "Lemni",
+     "start": "1785267715",
+     "t0": 23839,
+     "observed_share": 0.04
+    },
+    {
+     "game": "Lemni",
+     "start": "1789162476",
+     "t0": 18909,
+     "observed_share": 0.19
+    },
+    {
+     "game": "LemurUNC",
+     "start": "1797976046",
+     "t0": 5780,
+     "observed_share": 1.0
+    },
+    {
+     "game": "MoldyLox",
+     "start": "1791145059",
+     "t0": 39597,
+     "observed_share": 0.08
+    },
+    {
+     "game": "Mushroomi",
+     "start": "1784759860",
+     "t0": 43971,
+     "observed_share": 0.21
+    },
+    {
+     "game": "Nestorix",
+     "start": "1785227214",
+     "t0": 3932,
+     "observed_share": 0.92
+    },
+    {
+     "game": "Nestorix",
+     "start": "1785325474",
+     "t0": 34451,
+     "observed_share": 0.05
+    },
+    {
+     "game": "Nestorix",
+     "start": "1787642493",
+     "t0": 1194,
+     "observed_share": 0.09
+    },
+    {
+     "game": "Nestorix",
+     "start": "1788844697",
+     "t0": 3506,
+     "observed_share": 0.37
+    },
+    {
+     "game": "PenguinInBondag",
+     "start": "1789387135",
+     "t0": 4514,
+     "observed_share": 0.46
+    },
+    {
+     "game": "Supper",
+     "start": "1784217834",
+     "t0": 5920,
+     "observed_share": 0.43
+    },
+    {
+     "game": "TheLocehiliosan",
+     "start": "1791392389",
+     "t0": 27943,
+     "observed_share": 0.04
+    },
+    {
+     "game": "albobeque",
+     "start": "1780794470",
+     "t0": 33297,
+     "observed_share": 0.01
+    },
+    {
+     "game": "beginnerplayer",
+     "start": "1785292177",
+     "t0": 12308,
+     "observed_share": 0.53
+    },
+    {
+     "game": "bobapplepie",
+     "start": "1786281139",
+     "t0": 211,
+     "observed_share": 0.23
+    },
+    {
+     "game": "choedev",
+     "start": "1783835354",
+     "t0": 1047,
+     "observed_share": 0.87
+    },
+    {
+     "game": "choedev",
+     "start": "1787121186",
+     "t0": 496,
+     "observed_share": 0.97
+    },
+    {
+     "game": "choedev",
+     "start": "1792935448",
+     "t0": 8059,
+     "observed_share": 1.0
+    },
+    {
+     "game": "choedev",
+     "start": "1793202029",
+     "t0": 21884,
+     "observed_share": 0.53
+    },
+    {
+     "game": "choedev",
+     "start": "1797394275",
+     "t0": 5445,
+     "observed_share": 0.9
+    },
+    {
+     "game": "choedev",
+     "start": "1797420135",
+     "t0": 19108,
+     "observed_share": 1.0
+    },
+    {
+     "game": "eddiesitnik18",
+     "start": "1791663235",
+     "t0": 16158,
+     "observed_share": 0.53
+    },
+    {
+     "game": "eestinsv",
+     "start": "1791380386",
+     "t0": 26498,
+     "observed_share": 0.05
+    },
+    {
+     "game": "efot",
+     "start": "1784196324",
+     "t0": 702,
+     "observed_share": 0.27
+    },
+    {
+     "game": "efot",
+     "start": "1791633985",
+     "t0": 1002,
+     "observed_share": 0.12
+    },
+    {
+     "game": "efot",
+     "start": "1791729823",
+     "t0": 1390,
+     "observed_share": 0.12
+    },
+    {
+     "game": "emmmm",
+     "start": "1791484258",
+     "t0": 25286,
+     "observed_share": 0.11
+    },
+    {
+     "game": "hackerb9",
+     "start": "1787800865",
+     "t0": 52618,
+     "observed_share": 0.15
+    },
+    {
+     "game": "irollones",
+     "start": "1789074913",
+     "t0": 21871,
+     "observed_share": 0.31
+    },
+    {
+     "game": "irollones",
+     "start": "1796326381",
+     "t0": 23704,
+     "observed_share": 0.28
+    },
+    {
+     "game": "jannesarvikivi",
+     "start": "1785140680",
+     "t0": 6071,
+     "observed_share": 0.15
+    },
+    {
+     "game": "jannesarvikivi",
+     "start": "1790012805",
+     "t0": 42418,
+     "observed_share": 0.34
+    },
+    {
+     "game": "jannesarvikivi",
+     "start": "1797768781",
+     "t0": 9253,
+     "observed_share": 1.0
+    },
+    {
+     "game": "jdjenk",
+     "start": "1797990336",
+     "t0": 11001,
+     "observed_share": 1.0
+    },
+    {
+     "game": "levoittiel",
+     "start": "1783791977",
+     "t0": 7358,
+     "observed_share": 0.54
+    },
+    {
+     "game": "marzhikh",
+     "start": "1785609340",
+     "t0": 1668,
+     "observed_share": 0.68
+    },
+    {
+     "game": "marzhikh",
+     "start": "1795958327",
+     "t0": 1721,
+     "observed_share": 0.3
+    },
+    {
+     "game": "maxmaxmaxmaxmax",
+     "start": "1793409992",
+     "t0": 16717,
+     "observed_share": 0.39
+    },
+    {
+     "game": "michelmartinet",
+     "start": "1789723685",
+     "t0": 31254,
+     "observed_share": 0.07
+    },
+    {
+     "game": "mpieter",
+     "start": "1797905267",
+     "t0": 26897,
+     "observed_share": 1.0
+    },
+    {
+     "game": "npexception",
+     "start": "1796757567",
+     "t0": 8883,
+     "observed_share": 0.47
+    },
+    {
+     "game": "pakka",
+     "start": "1786476650",
+     "t0": 4544,
+     "observed_share": 0.87
+    },
+    {
+     "game": "thewestwind",
+     "start": "1786393572",
+     "t0": 2941,
+     "observed_share": 0.39
+    },
+    {
+     "game": "ubiquity",
+     "start": "1793561858",
+     "t0": 1860,
+     "observed_share": 0.32
+    },
+    {
+     "game": "vikingjs",
+     "start": "1784403180",
+     "t0": 14203,
+     "observed_share": 0.42
+    },
+    {
+     "game": "y0m0y",
+     "start": "1790626084",
+     "t0": 18413,
+     "observed_share": 0.08
+    },
+    {
+     "game": "yasdy",
+     "start": "1795264539",
+     "t0": 6079,
+     "observed_share": 0.08
+    },
+    {
+     "game": "yvm",
+     "start": "1798118450",
+     "t0": 3244,
+     "observed_share": 1.0
+    }
+   ]
+  }
+ },
+ "ever": {
+  "ascended": {
+   "games": 334,
+   "lower_bound": 0.08982035928143713,
+   "covered80_games": 14,
+   "covered80_share": 0.7142857142857143,
+   "covered80_lo": 0.5,
+   "covered80_hi": 0.9333333333333333,
+   "start_covered_by_40000": 0.6366556506253207,
+   "start_covered_by_40000_n": 2
+  },
+  "near": {
+   "games": 460,
+   "lower_bound": 0.12608695652173912,
+   "covered80_games": 26,
+   "covered80_share": 0.5,
+   "covered80_lo": 0.2727272727272727,
+   "covered80_hi": 0.6666666666666666,
+   "start_covered_by_40000": 0.692397646224075,
+   "start_covered_by_40000_n": 1
+  }
+ },
+ "method": {
+  "ascended": {
+   "no opening seen (teleported in, or opening made before this piece)": 16,
+   "dug in (opening made in the wall)": 12,
+   "unknown (recording starts at the heist)": 2
+  },
+  "near": {
+   "no opening seen (teleported in, or opening made before this piece)": 24,
+   "dug in (opening made in the wall)": 32,
+   "dug through the floor or wall": 1,
+   "unknown (recording starts at the heist)": 1
+  }
+ },
+ "depth": {
+  "ascended": {
+   "dlvl1_4": 15,
+   "dlvl5_9": 8,
+   "dlvl10_plus": 6,
+   "median_dlvl": 4,
+   "median_xl": 8.0,
+   "gold_median": 1713.0,
+   "gold_q1_q3": [
+    926,
+    3032
+   ],
+   "kept_share": 0.3076923076923077,
+   "before_sound": 3,
+   "sound_known": 27
+  },
+  "near": {
+   "dlvl1_4": 19,
+   "dlvl5_9": 19,
+   "dlvl10_plus": 20,
+   "median_dlvl": 7.5,
+   "median_xl": 8.0,
+   "gold_median": 3015.5,
+   "gold_q1_q3": [
+    1852,
+    5126
+   ],
+   "kept_share": 0.4166666666666667,
+   "before_sound": 6,
+   "sound_known": 52
+  }
+ },
+ "ordinary": {
+  "ascended": {
+   "vault_levels_heard_decidable": 509,
+   "raw_detector_heists": 42,
+   "rate": 0.0825147347740668,
+   "lo": 0.047619047619047616,
+   "hi": 0.12866817155756208,
+   "accounts": 74
+  },
+  "near": {
+   "vault_levels_heard_decidable": 673,
+   "raw_detector_heists": 89,
+   "rate": 0.13224368499257058,
+   "lo": 0.09618320610687023,
+   "hi": 0.1696869851729819,
+   "accounts": 130
+  },
+  "ordinary": {
+   "vault_levels_heard_decidable": 828,
+   "raw_detector_heists": 76,
+   "rate": 0.09178743961352658,
+   "lo": 0.06657608695652174,
+   "hi": 0.11926605504587157,
+   "accounts": 167
+  }
+ },
+ "validation": {
+  "raw_vs_ledger": {
+   "both": 157,
+   "raw_only": 11,
+   "ledger_only": 7
+  }
+ },
+ "figure_input": {
+  "row": "vault heist",
+  "median": 24438,
+  "q1": 12063,
+  "q3": 41953,
+  "n": 339,
+  "n_heists": 65,
+  "median_90ci": [
+   18510,
+   41953
+  ],
+  "basis": "Kaplan-Meier over games whose recording starts the game, ascenders and near-ascenders pooled (339 games, 65 with a heist); ascenders alone: median 35,020, quartiles 13,178 and 41,953 (138 games, 26 heists, wide)",
+  "share_estimate_ascenders": 0.6,
+  "share_range": [
+   0.4,
+   0.7
+  ],
+  "share_basis": "between the per-vault-level rate (8% of heard vault levels, about 6 heard per ascender game, 41% of games) and Kaplan-Meier at turn 40,000 (64%) and 10 of 14 well-covered games (71%); lower bound from all recordings 9% (30 of 334)",
+  "do_not_use": "median of heist turns among heisting games (4,768 ascenders): biased early, since early heists are the ones that fall in the recorded part"
+ },
+ "km_quantiles": {
+  "ascended": {
+   "n_games": 138,
+   "q25": 13178,
+   "median": 35020,
+   "q75": 41953,
+   "median_90ci": [
+    17529,
+    1000000
+   ],
+   "curve_5k_10k_20k_40k": [
+    0.118,
+    0.169,
+    0.387,
+    0.637
+   ]
+  },
+  "near": {
+   "n_games": 201,
+   "q25": 8883,
+   "median": 19108,
+   "q75": null,
+   "median_90ci": [
+    14203,
+    1000000
+   ],
+   "curve_5k_10k_20k_40k": [
+    0.13,
+    0.271,
+    0.508,
+    0.692
+   ]
+  },
+  "both": {
+   "n_games": 339,
+   "q25": 12063,
+   "median": 24438,
+   "q75": 41953,
+   "median_90ci": [
+    18510,
+    41953
+   ],
+   "curve_5k_10k_20k_40k": [
+    0.126,
+    0.225,
+    0.451,
+    0.676
+   ]
+  }
+ }
+}

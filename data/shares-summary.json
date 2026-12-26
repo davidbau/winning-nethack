@@ -1,0 +1,169 @@
+{
+ "sh": {
+  "first Elbereth (users)": 0.9,
+  "first shop purchase": 0.9,
+  "first shop sale": 0.8,
+  "first prayer": 0.99,
+  "altar conversion tried": 0.12,
+  "first holy water": 0.98,
+  "first altar offering": 0.93,
+  "first marker scroll written": 0.8,
+  "first artifact": 0.98,
+  "first sacrifice gift": 0.92,
+  "first priest protection": 0.11,
+  "first polypile (zap, hard evidence)": 0.65
+ },
+ "rows": [
+  {
+   "row": "Elbereth",
+   "floor": null,
+   "best": 90,
+   "evidence": "No end-of-game evidence: 5.0 has no Elbereth conduct (the \"illiterate\" conduct also counts reading). Recordings: 19 of 22 start-covered ascender games had engraved by turn 5,000 (86%, 58-97%), 10 of 11 by turn 10,000; ascender games run to turn 56,000.",
+   "robust": "weak (small, Wizard-heavy sample); a floor of 86% by turn 5,000"
+  },
+  {
+   "row": "Shop purchase",
+   "floor": 99.5,
+   "best": 90,
+   "evidence": "Achievement \"You entered a shop\": 381 of 383. Buying is not recorded at the end; entering is.",
+   "robust": "floor is entry only; purchase estimate is judgement"
+  },
+  {
+   "row": "Shop sale",
+   "floor": 99.5,
+   "best": 80,
+   "evidence": "Same entry floor. Recordings: ascenders and near-ascenders both sell at about 0.6 to 0.8 items per 1,000 turns on Dlvl 2 to 8.",
+   "robust": "weak"
+  },
+  {
+   "row": "Prayer",
+   "floor": 99.0,
+   "best": 99,
+   "evidence": "Atheist conduct kept by 4 of 383 dumplogs (6 of 336 in the xlog cohort).",
+   "robust": "strong"
+  },
+  {
+   "row": "Altar conversion",
+   "floor": 5.5,
+   "best": 12,
+   "evidence": "Floor: final alignment differs from starting alignment in the xlog (align vs align0): 21 of 383, successful and not reversed. Attempts: 17 of the 138 start-covered ascender games (12%).",
+   "robust": "the row is \"attempted\", so the recording share is used; moderate"
+  },
+  {
+   "row": "Make holy water",
+   "floor": 98.3,
+   "best": 98,
+   "evidence": "Potions of holy water in the pack or a container at the end: 377 of 383; 354 of 360 non-Priests (Priests start with holy water).",
+   "robust": "floor is ownership, not making; strong"
+  },
+  {
+   "row": "Altar offering",
+   "floor": 93.2,
+   "best": 93,
+   "evidence": "An artifact gift needs a sacrifice: \"was bestowed with\" in Major events for 353 of 383 (92%); 357 counting crowning.",
+   "robust": "strong floor"
+  },
+  {
+   "row": "Marker scroll written",
+   "floor": 82.8,
+   "best": 80,
+   "evidence": "Magic marker in the pack or a container at the end: 317 of 383. A marker not used up almost always was written with.",
+   "robust": "moderate; ownership not writing"
+  },
+  {
+   "row": "Artifact",
+   "floor": 98,
+   "best": 98,
+   "evidence": "Carried over from the progression table (dumplogs).",
+   "robust": "strong"
+  },
+  {
+   "row": "Sacrifice gift",
+   "floor": 92.2,
+   "best": 92,
+   "evidence": "As above.",
+   "robust": "strong"
+  },
+  {
+   "row": "Priest protection",
+   "floor": 7.0,
+   "best": 11,
+   "evidence": "\"You were protected\" in the final attributes with no cloak or ring of protection or amulet of guarding worn: 27 of 383 (7%); excluding only cloak wearers (74 of 383) it is 34 of 309 (11%). Divine protection is permanent, so it shows at the end. Wearers of a cloak of protection cannot be told apart, so 11% assumes they buy at the same rate. The old 35% was far too high.",
+   "robust": "floor 7%, estimate 11%; moderate"
+  },
+  {
+   "row": "Polypile",
+   "floor": null,
+   "best": 65,
+   "evidence": "Upper bound: 83% broke the \"never polymorphed an object\" conduct (64 of 383 kept it), including one-item polymorphs. 200 of 383 (52%) carry a wand of polymorph at the end. Provisional 65% until the polypile2 recordings analysis lands.",
+   "robust": "provisional"
+  },
+  {
+   "row": "Vault heist",
+   "floor": 9,
+   "best": 60,
+   "evidence": "No end-of-game evidence (the dumplog overview does not mention vaults). Recordings: lower bound 9% (30 of 334), coverage-adjusted 41-71% (data/vaultheist-summary.md).",
+   "robust": "weak"
+  },
+  {
+   "row": "Genocide",
+   "floor": 88.0,
+   "best": 88,
+   "evidence": "Genocideless conduct kept by 46 of 383.",
+   "robust": "strong"
+  },
+  {
+   "row": "Wish",
+   "floor": 91.6,
+   "best": 92,
+   "evidence": "Wishless conduct kept by 32 of 383.",
+   "robust": "strong"
+  }
+ ],
+ "ascender_pct": {
+  "shop_entered": 99.5,
+  "temple_entered": 100.0,
+  "prayed": 99.0,
+  "gift": 92.2,
+  "crowned": 16.7,
+  "offering_floor": 93.2,
+  "converted": 5.5,
+  "holy_water": 98.4,
+  "blessed_water": 0.0,
+  "marker": 82.8,
+  "protected_any": 28.2,
+  "protected_clean": 7.0,
+  "polyless": 16.7,
+  "genocideless": 12.0,
+  "wishless": 8.4,
+  "polyselfless": 58.7,
+  "wish_event": 91.6,
+  "genocide_event": 88.5,
+  "vault_gold_rich": 0.0
+ },
+ "near_pct": {
+  "shop_entered": 99.8,
+  "temple_entered": 98.9,
+  "prayed": 97.9,
+  "gift": 82.8,
+  "crowned": 7.0,
+  "offering_floor": 82.8,
+  "converted": 1.1,
+  "holy_water": 73.7,
+  "blessed_water": 0.0,
+  "marker": 61.5,
+  "protected_any": 24.7,
+  "protected_clean": 4.4,
+  "polyless": 43.8,
+  "genocideless": 35.4,
+  "wishless": 24.7,
+  "polyselfless": 51.0,
+  "wish_event": 75.1,
+  "genocide_event": 72.0,
+  "vault_gold_rich": 0.0
+ },
+ "n": {
+  "near": 571,
+  "asc": 383
+ }
+}

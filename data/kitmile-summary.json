@@ -1,0 +1,3159 @@
+{
+ "rows": [
+  {
+   "label": "get a unicorn horn",
+   "med": 8482,
+   "q1": 6174,
+   "q3": 11141,
+   "share": 0.99,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get a stethoscope",
+   "med": 11034,
+   "q1": 4311,
+   "q3": 15564,
+   "share": 0.6,
+   "n": 125,
+   "href": null
+  },
+  {
+   "label": "read charging",
+   "med": 30288,
+   "q1": 25525,
+   "q3": 39416,
+   "share": 0.9,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get a lizard corpse",
+   "med": 7356,
+   "q1": 5094,
+   "q3": 10719,
+   "share": 0.85,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "eat a giant",
+   "med": 21060,
+   "q1": 14759,
+   "q3": 27539,
+   "share": 0.7,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get a wand of death",
+   "med": 33927,
+   "q1": 28014,
+   "q3": 50913,
+   "share": 0.9,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get a wand of teleportation",
+   "med": 15117,
+   "q1": 11283,
+   "q3": 21219,
+   "share": 0.9,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get life saving",
+   "med": 40917,
+   "q1": 30523,
+   "q3": 49498,
+   "share": 0.85,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get a ring of conflict",
+   "med": 29626,
+   "q1": 22132,
+   "q3": 42076,
+   "share": 0.8,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "bribe a demon prince",
+   "med": 39507,
+   "q1": 32431,
+   "q3": 48925,
+   "share": 0.43,
+   "n": 165,
+   "href": null
+  },
+  {
+   "label": "polymorph yourself",
+   "med": 15255,
+   "q1": 7773,
+   "q3": 25516,
+   "share": 0.41,
+   "n": 134,
+   "href": null
+  },
+  {
+   "label": "get reflection",
+   "med": 21461,
+   "q1": 14965,
+   "q3": 34074,
+   "share": 0.85,
+   "n": 134,
+   "href": "armor-and-enchantment"
+  },
+  {
+   "label": "get magic resistance",
+   "med": 27626,
+   "q1": 19263,
+   "q3": 31831,
+   "share": 0.98,
+   "n": 115,
+   "href": "armor-and-enchantment"
+  },
+  {
+   "label": "get speed",
+   "med": 14490,
+   "q1": 4872,
+   "q3": 35309,
+   "share": 0.98,
+   "n": 134,
+   "href": "armor-and-enchantment"
+  },
+  {
+   "label": "get free action",
+   "med": 24237,
+   "q1": 17921,
+   "q3": 35176,
+   "share": 0.8,
+   "n": 134,
+   "href": null
+  }
+ ],
+ "detail": {
+  "uhorn": {
+   "label": "get a unicorn horn",
+   "event_keys": [
+    "uhorn"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 127,
+     "n": 266,
+     "share": 0.4774
+    },
+    "cov50": {
+     "k": 19,
+     "n": 20,
+     "share": 0.95,
+     "ci90": [
+      0.833,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.769,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 56,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 6174,
+      "med": 8482,
+      "q3": 11141
+     },
+     "cond": {
+      "q1": 6174,
+      "med": 8482,
+      "q3": 11141
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       7194,
+       9698
+      ],
+      "q1": [
+       5741,
+       6715
+      ],
+      "q3": [
+       9698,
+       11758
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 56,
+     "q1": 5741,
+     "med": 6718.5,
+     "q3": 9583
+    },
+    "raw_first_all": {
+     "n": 127,
+     "q1": 7481,
+     "med": 33592,
+     "q3": 57819
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 381,
+     "n": 383,
+     "share": 0.9948,
+     "ci90": [
+      0.988,
+      1.0
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 10,
+     "detected": 9,
+     "recall": 0.9
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 0
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 149,
+     "n": 421,
+     "share": 0.3539
+    },
+    "cov50": {
+     "k": 39,
+     "n": 45,
+     "share": 0.8667,
+     "ci90": [
+      0.766,
+      0.941
+     ]
+    },
+    "cov80": {
+     "k": 21,
+     "n": 25,
+     "share": 0.84,
+     "ci90": [
+      0.667,
+      0.955
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 72,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 5655,
+      "med": 8351,
+      "q3": 11511
+     },
+     "cond": {
+      "q1": 5655,
+      "med": 8351,
+      "q3": 11511
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       7387,
+       9136
+      ],
+      "q1": [
+       4778,
+       6195
+      ],
+      "q3": [
+       10205,
+       13613
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 72,
+     "q1": 4215,
+     "med": 5780.5,
+     "q3": 8597
+    },
+    "raw_first_all": {
+     "n": 149,
+     "q1": 5925,
+     "med": 13955,
+     "q3": 38005
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 538,
+     "n": 570,
+     "share": 0.9439,
+     "ci90": [
+      0.919,
+      0.967
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 6,
+     "detected": 6,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 6,
+     "not_at_end": 0
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 128,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 5798,
+     "med": 8382,
+     "q3": 11141
+    }
+   }
+  },
+  "steth": {
+   "label": "get a stethoscope",
+   "event_keys": [
+    "steth"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 88,
+     "n": 266,
+     "share": 0.3308
+    },
+    "cov50": {
+     "k": 13,
+     "n": 20,
+     "share": 0.65,
+     "ci90": [
+      0.4,
+      0.833
+     ]
+    },
+    "cov80": {
+     "k": 9,
+     "n": 14,
+     "share": 0.6429,
+     "ci90": [
+      0.417,
+      0.833
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 125,
+     "n_events": 40,
+     "dropped_start_items": 9,
+     "plateau": 0.7607,
+     "uncond": {
+      "q1": 6341,
+      "med": 14791,
+      "q3": 36055
+     },
+     "cond": {
+      "q1": 4311,
+      "med": 11034,
+      "q3": 15564
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       6943,
+       14791
+      ],
+      "q1": [
+       2564,
+       6429
+      ],
+      "q3": [
+       12970,
+       26679
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 46,
+     "q1": 1549,
+     "med": 4443.0,
+     "q3": 11453
+    },
+    "raw_first_all": {
+     "n": 88,
+     "q1": 3782,
+     "med": 17264.5,
+     "q3": 48363
+    },
+    "start_items": 2,
+    "end_state": {
+     "k": 206,
+     "n": 383,
+     "share": 0.5379,
+     "ci90": [
+      0.423,
+      0.646
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 5,
+     "detected": 4,
+     "recall": 0.8
+    },
+    "detected_but_not_at_end": {
+     "detected": 5,
+     "not_at_end": 1
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 71,
+     "n": 421,
+     "share": 0.1686
+    },
+    "cov50": {
+     "k": 15,
+     "n": 45,
+     "share": 0.3333,
+     "ci90": [
+      0.211,
+      0.439
+     ]
+    },
+    "cov80": {
+     "k": 11,
+     "n": 25,
+     "share": 0.44,
+     "ci90": [
+      0.238,
+      0.605
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 189,
+     "n_events": 36,
+     "dropped_start_items": 9,
+     "plateau": 0.4207,
+     "uncond": {
+      "q1": 7983,
+      "med": null,
+      "q3": null
+     },
+     "cond": {
+      "q1": 3076,
+      "med": 7570,
+      "q3": 25415
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       3096,
+       25415
+      ],
+      "q1": [
+       1617,
+       5690
+      ],
+      "q3": [
+       5690,
+       25415
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 41,
+     "q1": 1230,
+     "med": 2771,
+     "q3": 4340
+    },
+    "raw_first_all": {
+     "n": 71,
+     "q1": 1645,
+     "med": 5690,
+     "q3": 33702
+    },
+    "start_items": 2,
+    "end_state": {
+     "k": 209,
+     "n": 570,
+     "share": 0.3667,
+     "ci90": [
+      0.322,
+      0.413
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 2,
+     "detected": 2,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 3,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 314,
+    "n_events": 76,
+    "plateau": 0.6265,
+    "cond": {
+     "q1": 3824,
+     "med": 11034,
+     "q3": 18032
+    }
+   }
+  },
+  "charge": {
+   "label": "read charging",
+   "event_keys": [
+    "charge_read"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 108,
+     "n": 266,
+     "share": 0.406
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.789,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.769,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 21,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 25525,
+      "med": 30288,
+      "q3": 39416
+     },
+     "cond": {
+      "q1": 25525,
+      "med": 30288,
+      "q3": 39416
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       25525,
+       39416
+      ],
+      "q1": [
+       18756,
+       29147
+      ],
+      "q3": [
+       30288,
+       46206
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 21,
+     "q1": 8907,
+     "med": 25525,
+     "q3": 30686
+    },
+    "raw_first_all": {
+     "n": 108,
+     "q1": 36099,
+     "med": 50024.5,
+     "q3": 64446
+    },
+    "start_items": 0,
+    "km_item_only": {
+     "n_at_risk": 134,
+     "n_events": 32,
+     "plateau": 1.0,
+     "cond": {
+      "q1": 13473,
+      "med": 20093,
+      "q3": 29755
+     }
+    },
+    "end_state": {
+     "k": 19,
+     "n": 383,
+     "share": 0.0496,
+     "ci90": [
+      0.03,
+      0.072
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 0,
+     "detected": 0,
+     "recall": null
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 9
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 58,
+     "n": 421,
+     "share": 0.1378
+    },
+    "cov50": {
+     "k": 14,
+     "n": 45,
+     "share": 0.3111,
+     "ci90": [
+      0.184,
+      0.45
+     ]
+    },
+    "cov80": {
+     "k": 8,
+     "n": 25,
+     "share": 0.32,
+     "ci90": [
+      0.174,
+      0.5
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 22,
+     "dropped_start_items": 0,
+     "plateau": 0.6183,
+     "uncond": {
+      "q1": 20927,
+      "med": 34930,
+      "q3": null
+     },
+     "cond": {
+      "q1": 12393,
+      "med": 21562,
+      "q3": 28438
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       12599,
+       28438
+      ],
+      "q1": [
+       7373,
+       24934
+      ],
+      "q3": [
+       20927,
+       34930
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 22,
+     "q1": 3630,
+     "med": 6002.0,
+     "q3": 12599
+    },
+    "raw_first_all": {
+     "n": 58,
+     "q1": 9439,
+     "med": 34707.5,
+     "q3": 45240
+    },
+    "start_items": 0,
+    "km_item_only": {
+     "n_at_risk": 198,
+     "n_events": 30,
+     "plateau": 0.7636,
+     "cond": {
+      "q1": 13654,
+      "med": 16816,
+      "q3": 27615
+     }
+    },
+    "end_state": {
+     "k": 18,
+     "n": 570,
+     "share": 0.0316,
+     "ci90": [
+      0.018,
+      0.045
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 1,
+     "detected": 1,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 2,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 43,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 21562,
+     "med": 30288,
+     "q3": 42202
+    }
+   }
+  },
+  "lizard": {
+   "label": "get a lizard corpse",
+   "event_keys": [
+    "lizard"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 109,
+     "n": 266,
+     "share": 0.4098
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.733,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 12,
+     "n": 14,
+     "share": 0.8571,
+     "ci90": [
+      0.667,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 58,
+     "dropped_start_items": 0,
+     "plateau": 0.9366,
+     "uncond": {
+      "q1": 5284,
+      "med": 7757,
+      "q3": 10973
+     },
+     "cond": {
+      "q1": 5094,
+      "med": 7356,
+      "q3": 10719
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       6372,
+       8871
+      ],
+      "q1": [
+       4744,
+       5636
+      ],
+      "q3": [
+       9166,
+       12926
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 58,
+     "q1": 4744,
+     "med": 6408.0,
+     "q3": 9318
+    },
+    "raw_first_all": {
+     "n": 109,
+     "q1": 6358,
+     "med": 14275,
+     "q3": 51182
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 237,
+     "n": 383,
+     "share": 0.6188,
+     "ci90": [
+      0.526,
+      0.703
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 9,
+     "detected": 8,
+     "recall": 0.889
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 1
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 136,
+     "n": 421,
+     "share": 0.323
+    },
+    "cov50": {
+     "k": 38,
+     "n": 45,
+     "share": 0.8444,
+     "ci90": [
+      0.745,
+      0.929
+     ]
+    },
+    "cov80": {
+     "k": 20,
+     "n": 25,
+     "share": 0.8,
+     "ci90": [
+      0.632,
+      0.92
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 69,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 5524,
+      "med": 8321,
+      "q3": 11301
+     },
+     "cond": {
+      "q1": 5524,
+      "med": 8321,
+      "q3": 11301
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       6939,
+       9389
+      ],
+      "q1": [
+       4482,
+       6205
+      ],
+      "q3": [
+       9389,
+       27427
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 69,
+     "q1": 3593,
+     "med": 5524,
+     "q3": 7988
+    },
+    "raw_first_all": {
+     "n": 136,
+     "q1": 5524,
+     "med": 12665.0,
+     "q3": 39230
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 312,
+     "n": 570,
+     "share": 0.5474,
+     "ci90": [
+      0.493,
+      0.596
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 3,
+     "detected": 3,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 6,
+     "not_at_end": 3
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 127,
+    "plateau": 0.9649,
+    "cond": {
+     "q1": 5284,
+     "med": 7757,
+     "q3": 10897
+    }
+   }
+  },
+  "giant": {
+   "label": "eat a giant",
+   "event_keys": [
+    "giant"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 47,
+     "n": 266,
+     "share": 0.1767
+    },
+    "cov50": {
+     "k": 16,
+     "n": 20,
+     "share": 0.8,
+     "ci90": [
+      0.571,
+      0.941
+     ]
+    },
+    "cov80": {
+     "k": 10,
+     "n": 14,
+     "share": 0.7143,
+     "ci90": [
+      0.455,
+      0.909
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 19,
+     "dropped_start_items": 0,
+     "plateau": 0.8135,
+     "uncond": {
+      "q1": 16151,
+      "med": 22956,
+      "q3": 52738
+     },
+     "cond": {
+      "q1": 14759,
+      "med": 21060,
+      "q3": 27539
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       20355,
+       22956
+      ],
+      "q1": [
+       12868,
+       20355
+      ],
+      "q3": [
+       22956,
+       52738
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 19,
+     "q1": 11451,
+     "med": 15306,
+     "q3": 21556
+    },
+    "raw_first_all": {
+     "n": 47,
+     "q1": 16573,
+     "med": 36817,
+     "q3": 54217
+    },
+    "start_items": 0
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 41,
+     "n": 421,
+     "share": 0.0974
+    },
+    "cov50": {
+     "k": 11,
+     "n": 45,
+     "share": 0.2444,
+     "ci90": [
+      0.149,
+      0.351
+     ]
+    },
+    "cov80": {
+     "k": 7,
+     "n": 25,
+     "share": 0.28,
+     "ci90": [
+      0.167,
+      0.421
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 14,
+     "dropped_start_items": 0,
+     "plateau": 0.6698,
+     "uncond": {
+      "q1": 22837,
+      "med": 34027,
+      "q3": null
+     },
+     "cond": {
+      "q1": 14674,
+      "med": 23735,
+      "q3": 34027
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       22837,
+       34027
+      ],
+      "q1": [
+       12194,
+       23735
+      ],
+      "q3": [
+       23735,
+       35414
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 14,
+     "q1": 8741,
+     "med": 14029.0,
+     "q3": 23735
+    },
+    "raw_first_all": {
+     "n": 41,
+     "q1": 20296,
+     "med": 34027,
+     "q3": 43371
+    },
+    "start_items": 0
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 33,
+    "plateau": 0.8025,
+    "cond": {
+     "q1": 14935,
+     "med": 22956,
+     "q3": 35414
+    }
+   }
+  },
+  "wdeath": {
+   "label": "get a wand of death",
+   "event_keys": [
+    "wdeath"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 117,
+     "n": 266,
+     "share": 0.4398
+    },
+    "cov50": {
+     "k": 16,
+     "n": 20,
+     "share": 0.8,
+     "ci90": [
+      0.708,
+      0.938
+     ]
+    },
+    "cov80": {
+     "k": 14,
+     "n": 14,
+     "share": 1.0,
+     "ci90": [
+      1.0,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 14,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 28014,
+      "med": 33927,
+      "q3": 50913
+     },
+     "cond": {
+      "q1": 28014,
+      "med": 33927,
+      "q3": 50913
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       28014,
+       50913
+      ],
+      "q1": [
+       27561,
+       33046
+      ],
+      "q3": [
+       33046,
+       54967
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 14,
+     "q1": 10820,
+     "med": 27787.5,
+     "q3": 33927
+    },
+    "raw_first_all": {
+     "n": 117,
+     "q1": 40222,
+     "med": 52966,
+     "q3": 66578
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 337,
+     "n": 383,
+     "share": 0.8799,
+     "ci90": [
+      0.822,
+      0.929
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 8,
+     "detected": 8,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 10,
+     "not_at_end": 2
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 58,
+     "n": 421,
+     "share": 0.1378
+    },
+    "cov50": {
+     "k": 10,
+     "n": 45,
+     "share": 0.2222,
+     "ci90": [
+      0.079,
+      0.357
+     ]
+    },
+    "cov80": {
+     "k": 6,
+     "n": 25,
+     "share": 0.24,
+     "ci90": [
+      0.045,
+      0.414
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 11,
+     "dropped_start_items": 0,
+     "plateau": 0.6426,
+     "uncond": {
+      "q1": 23733,
+      "med": 42541,
+      "q3": null
+     },
+     "cond": {
+      "q1": 23453,
+      "med": 28491,
+      "q3": 42541
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       23733,
+       35333
+      ],
+      "q1": [
+       8506,
+       28491
+      ],
+      "q3": [
+       23733,
+       42541
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 11,
+     "q1": 5337,
+     "med": 15677,
+     "q3": 28491
+    },
+    "raw_first_all": {
+     "n": 58,
+     "q1": 35061,
+     "med": 43821.5,
+     "q3": 56471
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 237,
+     "n": 570,
+     "share": 0.4158,
+     "ci90": [
+      0.377,
+      0.456
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 2,
+     "detected": 2,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 3,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 25,
+    "plateau": 0.8949,
+    "cond": {
+     "q1": 27561,
+     "med": 33927,
+     "q3": 42901
+    }
+   }
+  },
+  "wtele": {
+   "label": "get a wand of teleportation",
+   "event_keys": [
+    "wtele"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 149,
+     "n": 266,
+     "share": 0.5602
+    },
+    "cov50": {
+     "k": 19,
+     "n": 20,
+     "share": 0.95,
+     "ci90": [
+      0.88,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 14,
+     "n": 14,
+     "share": 1.0,
+     "ci90": [
+      1.0,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 30,
+     "dropped_start_items": 0,
+     "plateau": 0.8924,
+     "uncond": {
+      "q1": 12058,
+      "med": 16027,
+      "q3": 21381
+     },
+     "cond": {
+      "q1": 11283,
+      "med": 15117,
+      "q3": 21219
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       12058,
+       16027
+      ],
+      "q1": [
+       9276,
+       13111
+      ],
+      "q3": [
+       14965,
+       21381
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 30,
+     "q1": 8900,
+     "med": 12363.0,
+     "q3": 15805
+    },
+    "raw_first_all": {
+     "n": 149,
+     "q1": 32750,
+     "med": 47931,
+     "q3": 66579
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 324,
+     "n": 383,
+     "share": 0.846,
+     "ci90": [
+      0.793,
+      0.899
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 7,
+     "detected": 7,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 10,
+     "not_at_end": 3
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 132,
+     "n": 421,
+     "share": 0.3135
+    },
+    "cov50": {
+     "k": 24,
+     "n": 45,
+     "share": 0.5333,
+     "ci90": [
+      0.404,
+      0.686
+     ]
+    },
+    "cov80": {
+     "k": 11,
+     "n": 25,
+     "share": 0.44,
+     "ci90": [
+      0.263,
+      0.619
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 35,
+     "dropped_start_items": 0,
+     "plateau": 0.8092,
+     "uncond": {
+      "q1": 9127,
+      "med": 16883,
+      "q3": 34907
+     },
+     "cond": {
+      "q1": 8756,
+      "med": 15458,
+      "q3": 24543
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       11628,
+       20526
+      ],
+      "q1": [
+       7658,
+       11181
+      ],
+      "q3": [
+       15458,
+       27367
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 35,
+     "q1": 5002,
+     "med": 8350,
+     "q3": 13053
+    },
+    "raw_first_all": {
+     "n": 132,
+     "q1": 18478,
+     "med": 35872.0,
+     "q3": 45120
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 364,
+     "n": 570,
+     "share": 0.6386,
+     "ci90": [
+      0.593,
+      0.679
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 5,
+     "detected": 4,
+     "recall": 0.8
+    },
+    "detected_but_not_at_end": {
+     "detected": 4,
+     "not_at_end": 0
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 65,
+    "plateau": 0.8719,
+    "cond": {
+     "q1": 9814,
+     "med": 15117,
+     "q3": 21381
+    }
+   }
+  },
+  "lifesave": {
+   "label": "get life saving",
+   "event_keys": [
+    "lifesave"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 110,
+     "n": 266,
+     "share": 0.4135
+    },
+    "cov50": {
+     "k": 13,
+     "n": 20,
+     "share": 0.65,
+     "ci90": [
+      0.5,
+      0.789
+     ]
+    },
+    "cov80": {
+     "k": 11,
+     "n": 14,
+     "share": 0.7857,
+     "ci90": [
+      0.545,
+      0.941
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 12,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 30523,
+      "med": 40917,
+      "q3": 49498
+     },
+     "cond": {
+      "q1": 30523,
+      "med": 40917,
+      "q3": 49498
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       32230,
+       49498
+      ],
+      "q1": [
+       23540,
+       35049
+      ],
+      "q3": [
+       40917,
+       62393
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 12,
+     "q1": 23540,
+     "med": 31376.5,
+     "q3": 48886
+    },
+    "raw_first_all": {
+     "n": 110,
+     "q1": 38813,
+     "med": 51975.5,
+     "q3": 66449
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 310,
+     "n": 383,
+     "share": 0.8094,
+     "ci90": [
+      0.733,
+      0.876
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 8,
+     "detected": 7,
+     "recall": 0.875
+    },
+    "detected_but_not_at_end": {
+     "detected": 8,
+     "not_at_end": 1
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 42,
+     "n": 421,
+     "share": 0.0998
+    },
+    "cov50": {
+     "k": 5,
+     "n": 45,
+     "share": 0.1111,
+     "ci90": [
+      0.045,
+      0.176
+     ]
+    },
+    "cov80": {
+     "k": 2,
+     "n": 25,
+     "share": 0.08,
+     "ci90": [
+      0.0,
+      0.158
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 5,
+     "dropped_start_items": 0,
+     "plateau": 0.3183,
+     "uncond": {
+      "q1": 40293,
+      "med": null,
+      "q3": null
+     },
+     "cond": {
+      "q1": 15045,
+      "med": 40293,
+      "q3": 40293
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       7480,
+       40293
+      ],
+      "q1": [
+       7480,
+       40293
+      ],
+      "q3": [
+       11719,
+       40293
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 5,
+     "q1": 7480,
+     "med": 11719,
+     "q3": 15045
+    },
+    "raw_first_all": {
+     "n": 42,
+     "q1": 24976,
+     "med": 44343.5,
+     "q3": 58010
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 215,
+     "n": 570,
+     "share": 0.3772,
+     "ci90": [
+      0.333,
+      0.42
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 1,
+     "detected": 0,
+     "recall": 0.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 0,
+     "not_at_end": 0
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 17,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 32230,
+     "med": 48886,
+     "q3": 62393
+    }
+   }
+  },
+  "conflict": {
+   "label": "get a ring of conflict",
+   "event_keys": [
+    "conflict"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 114,
+     "n": 266,
+     "share": 0.4286
+    },
+    "cov50": {
+     "k": 15,
+     "n": 20,
+     "share": 0.75,
+     "ci90": [
+      0.64,
+      0.909
+     ]
+    },
+    "cov80": {
+     "k": 11,
+     "n": 14,
+     "share": 0.7857,
+     "ci90": [
+      0.583,
+      0.941
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 15,
+     "dropped_start_items": 0,
+     "plateau": 0.8036,
+     "uncond": {
+      "q1": 27370,
+      "med": 29753,
+      "q3": 48676
+     },
+     "cond": {
+      "q1": 22132,
+      "med": 29626,
+      "q3": 42076
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       22132,
+       42076
+      ],
+      "q1": [
+       17735,
+       29626
+      ],
+      "q3": [
+       28639,
+       48676
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 15,
+     "q1": 15117,
+     "med": 22132,
+     "q3": 29753
+    },
+    "raw_first_all": {
+     "n": 114,
+     "q1": 37848,
+     "med": 52627.5,
+     "q3": 68460
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 290,
+     "n": 383,
+     "share": 0.7572,
+     "ci90": [
+      0.67,
+      0.838
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 8,
+     "detected": 7,
+     "recall": 0.875
+    },
+    "detected_but_not_at_end": {
+     "detected": 7,
+     "not_at_end": 0
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 63,
+     "n": 421,
+     "share": 0.1496
+    },
+    "cov50": {
+     "k": 8,
+     "n": 45,
+     "share": 0.1778,
+     "ci90": [
+      0.088,
+      0.255
+     ]
+    },
+    "cov80": {
+     "k": 6,
+     "n": 25,
+     "share": 0.24,
+     "ci90": [
+      0.105,
+      0.333
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 13,
+     "dropped_start_items": 0,
+     "plateau": 0.383,
+     "uncond": {
+      "q1": 34906,
+      "med": null,
+      "q3": null
+     },
+     "cond": {
+      "q1": 12843,
+      "med": 22109,
+      "q3": 34906
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       7096,
+       34906
+      ],
+      "q1": [
+       5746,
+       13094
+      ],
+      "q3": [
+       9233,
+       34906
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 13,
+     "q1": 2979,
+     "med": 7096,
+     "q3": 12843
+    },
+    "raw_first_all": {
+     "n": 63,
+     "q1": 19406,
+     "med": 38524,
+     "q3": 45916
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 205,
+     "n": 570,
+     "share": 0.3596,
+     "ci90": [
+      0.322,
+      0.398
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 1,
+     "detected": 1,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 2,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 28,
+    "plateau": 0.6922,
+    "cond": {
+     "q1": 18533,
+     "med": 29626,
+     "q3": 42076
+    }
+   }
+  },
+  "bribe": {
+   "label": "bribe a demon prince",
+   "event_keys": null,
+   "ascended": {
+    "games_recorded": 266,
+    "end_state": {
+     "k": 165,
+     "n": 383,
+     "share": 0.4308,
+     "ci90": [
+      0.331,
+      0.539
+     ]
+    },
+    "dumplog_first_bribe": {
+     "n": 165,
+     "q1": 32431,
+     "med": 39507,
+     "q3": 48925
+    },
+    "bribes_per_briber": {
+     "n": 165,
+     "q1": 1,
+     "med": 2,
+     "q3": 2
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "end_state": {
+     "k": 126,
+     "n": 570,
+     "share": 0.2211,
+     "ci90": [
+      0.186,
+      0.261
+     ]
+    },
+    "dumplog_first_bribe": {
+     "n": 126,
+     "q1": 30715,
+     "med": 38225.5,
+     "q3": 47315
+    },
+    "bribes_per_briber": {
+     "n": 126,
+     "q1": 1,
+     "med": 1.5,
+     "q3": 2
+    }
+   }
+  },
+  "poly": {
+   "label": "polymorph yourself",
+   "event_keys": [
+    "poly_turn",
+    "poly_new"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 24,
+     "n": 266,
+     "share": 0.0902
+    },
+    "cov50": {
+     "k": 7,
+     "n": 20,
+     "share": 0.35,
+     "ci90": [
+      0.174,
+      0.55
+     ]
+    },
+    "cov80": {
+     "k": 6,
+     "n": 14,
+     "share": 0.4286,
+     "ci90": [
+      0.214,
+      0.667
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 18,
+     "dropped_start_items": 0,
+     "plateau": 0.4383,
+     "uncond": {
+      "q1": 23522,
+      "med": null,
+      "q3": null
+     },
+     "cond": {
+      "q1": 7773,
+      "med": 15255,
+      "q3": 25516
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       7815,
+       25516
+      ],
+      "q1": [
+       4202,
+       13358
+      ],
+      "q3": [
+       14403,
+       31573
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 18,
+     "q1": 3421,
+     "med": 7598.0,
+     "q3": 14403
+    },
+    "raw_first_all": {
+     "n": 24,
+     "q1": 5863,
+     "med": 12723.0,
+     "q3": 38535
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 158,
+     "n": 383,
+     "share": 0.4125,
+     "ci90": [
+      0.333,
+      0.496
+     ]
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 47,
+     "n": 421,
+     "share": 0.1116
+    },
+    "cov50": {
+     "k": 13,
+     "n": 45,
+     "share": 0.2889,
+     "ci90": [
+      0.156,
+      0.45
+     ]
+    },
+    "cov80": {
+     "k": 5,
+     "n": 25,
+     "share": 0.2,
+     "ci90": [
+      0.056,
+      0.346
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 22,
+     "dropped_start_items": 0,
+     "plateau": 0.4101,
+     "uncond": {
+      "q1": 29658,
+      "med": null,
+      "q3": null
+     },
+     "cond": {
+      "q1": 5690,
+      "med": 13445,
+      "q3": 29658
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       6842,
+       33313
+      ],
+      "q1": [
+       4410,
+       13445
+      ],
+      "q3": [
+       9333,
+       33313
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 22,
+     "q1": 2685,
+     "med": 4945.5,
+     "q3": 8369
+    },
+    "raw_first_all": {
+     "n": 47,
+     "q1": 4949,
+     "med": 16523,
+     "q3": 46534
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 279,
+     "n": 570,
+     "share": 0.4895,
+     "ci90": [
+      0.447,
+      0.529
+     ]
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 40,
+    "plateau": 0.429,
+    "cond": {
+     "q1": 7423,
+     "med": 14403,
+     "q3": 29658
+    }
+   }
+  },
+  "reflect": {
+   "label": "get reflection",
+   "event_keys": [
+    "refl_pack",
+    "refl_msg"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 86,
+     "n": 266,
+     "share": 0.3233
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.789,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.769,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 30,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 14965,
+      "med": 21461,
+      "q3": 34074
+     },
+     "cond": {
+      "q1": 14965,
+      "med": 21461,
+      "q3": 34074
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       18361,
+       29132
+      ],
+      "q1": [
+       8975,
+       17865
+      ],
+      "q3": [
+       22405,
+       50738
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 30,
+     "q1": 5165,
+     "med": 9701.5,
+     "q3": 18417
+    },
+    "raw_first_all": {
+     "n": 86,
+     "q1": 18361,
+     "med": 42215.5,
+     "q3": 60138
+    },
+    "start_items": 0,
+    "km_item_only": {
+     "n_at_risk": 134,
+     "n_events": 30,
+     "plateau": 1.0,
+     "cond": {
+      "q1": 14965,
+      "med": 21461,
+      "q3": 36888
+     }
+    },
+    "end_state": {
+     "k": 318,
+     "n": 383,
+     "share": 0.8303,
+     "ci90": [
+      0.726,
+      0.909
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 5,
+     "detected": 4,
+     "recall": 0.8
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 5
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 86,
+     "n": 421,
+     "share": 0.2043
+    },
+    "cov50": {
+     "k": 21,
+     "n": 45,
+     "share": 0.4667,
+     "ci90": [
+      0.333,
+      0.574
+     ]
+    },
+    "cov80": {
+     "k": 14,
+     "n": 25,
+     "share": 0.56,
+     "ci90": [
+      0.4,
+      0.684
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 198,
+     "n_events": 29,
+     "dropped_start_items": 0,
+     "plateau": 0.8157,
+     "uncond": {
+      "q1": 12133,
+      "med": 23735,
+      "q3": 42321
+     },
+     "cond": {
+      "q1": 11719,
+      "med": 20927,
+      "q3": 33619
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       11719,
+       23735
+      ],
+      "q1": [
+       6666,
+       12262
+      ],
+      "q3": [
+       16024,
+       42321
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 29,
+     "q1": 3660,
+     "med": 6666,
+     "q3": 12133
+    },
+    "raw_first_all": {
+     "n": 86,
+     "q1": 11793,
+     "med": 31542.0,
+     "q3": 41432
+    },
+    "start_items": 0,
+    "km_item_only": {
+     "n_at_risk": 198,
+     "n_events": 29,
+     "plateau": 0.8157,
+     "cond": {
+      "q1": 11719,
+      "med": 20927,
+      "q3": 33619
+     }
+    },
+    "end_state": {
+     "k": 447,
+     "n": 570,
+     "share": 0.7842,
+     "ci90": [
+      0.745,
+      0.82
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 4,
+     "detected": 3,
+     "recall": 0.75
+    },
+    "detected_but_not_at_end": {
+     "detected": 4,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 332,
+    "n_events": 59,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 14415,
+     "med": 21461,
+     "q3": 42321
+    }
+   }
+  },
+  "mr": {
+   "label": "get magic resistance",
+   "event_keys": [
+    "mr_pack",
+    "wear_mr_msg"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 98,
+     "n": 266,
+     "share": 0.3684
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.789,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.786,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 115,
+     "n_events": 22,
+     "dropped_start_items": 19,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 19263,
+      "med": 27626,
+      "q3": 31831
+     },
+     "cond": {
+      "q1": 19263,
+      "med": 27626,
+      "q3": 31831
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       23202,
+       42077
+      ],
+      "q1": [
+       8464,
+       27626
+      ],
+      "q3": [
+       27838,
+       54967
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 33,
+     "q1": 2140,
+     "med": 5918,
+     "q3": 21662
+    },
+    "raw_first_all": {
+     "n": 98,
+     "q1": 10441,
+     "med": 43374.0,
+     "q3": 64652
+    },
+    "start_items": 3,
+    "km_item_only": {
+     "n_at_risk": 115,
+     "n_events": 22,
+     "plateau": 1.0,
+     "cond": {
+      "q1": 19263,
+      "med": 27838,
+      "q3": 34629
+     }
+    },
+    "end_state": {
+     "k": 377,
+     "n": 383,
+     "share": 0.9843,
+     "ci90": [
+      0.973,
+      0.994
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 10,
+     "detected": 10,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 10,
+     "not_at_end": 2
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 99,
+     "n": 421,
+     "share": 0.2352
+    },
+    "cov50": {
+     "k": 26,
+     "n": 45,
+     "share": 0.5778,
+     "ci90": [
+      0.467,
+      0.706
+     ]
+    },
+    "cov80": {
+     "k": 16,
+     "n": 25,
+     "share": 0.64,
+     "ci90": [
+      0.5,
+      0.8
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 157,
+     "n_events": 22,
+     "dropped_start_items": 41,
+     "plateau": 0.6514,
+     "uncond": {
+      "q1": 14833,
+      "med": 34958,
+      "q3": null
+     },
+     "cond": {
+      "q1": 8995,
+      "med": 17772,
+      "q3": 34958
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       10932,
+       20526
+      ],
+      "q1": [
+       4736,
+       17772
+      ],
+      "q3": [
+       17772,
+       34958
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 49,
+     "q1": 779,
+     "med": 2978,
+     "q3": 5040
+    },
+    "raw_first_all": {
+     "n": 99,
+     "q1": 1724,
+     "med": 12962,
+     "q3": 43216
+    },
+    "start_items": 5,
+    "km_item_only": {
+     "n_at_risk": 157,
+     "n_events": 21,
+     "plateau": 0.6312,
+     "cond": {
+      "q1": 8995,
+      "med": 17772,
+      "q3": 37790
+     }
+    },
+    "end_state": {
+     "k": 426,
+     "n": 570,
+     "share": 0.7474,
+     "ci90": [
+      0.712,
+      0.779
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 5,
+     "detected": 5,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 5,
+     "not_at_end": 0
+    }
+   },
+   "pooled": {
+    "n_at_risk": 272,
+    "n_events": 44,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 14833,
+     "med": 27626,
+     "q3": 42077
+    }
+   }
+  },
+  "speed": {
+   "label": "get speed",
+   "event_keys": [
+    "speed_pack",
+    "speed_msg"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 125,
+     "n": 266,
+     "share": 0.4699
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.789,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.769,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 50,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 4872,
+      "med": 14490,
+      "q3": 35309
+     },
+     "cond": {
+      "q1": 4872,
+      "med": 14490,
+      "q3": 35309
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       11777,
+       17176
+      ],
+      "q1": [
+       3917,
+       6511
+      ],
+      "q3": [
+       20325,
+       38875
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 50,
+     "q1": 1247,
+     "med": 4744.0,
+     "q3": 12797
+    },
+    "raw_first_all": {
+     "n": 125,
+     "q1": 6511,
+     "med": 38426,
+     "q3": 57922
+    },
+    "start_items": 0,
+    "km_item_only": {
+     "n_at_risk": 134,
+     "n_events": 21,
+     "plateau": 1.0,
+     "cond": {
+      "q1": 24145,
+      "med": 30845,
+      "q3": 43675
+     }
+    },
+    "end_state": {
+     "k": 375,
+     "n": 383,
+     "share": 0.9791,
+     "ci90": [
+      0.965,
+      0.991
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 9,
+     "detected": 8,
+     "recall": 0.889
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 1
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 161,
+     "n": 421,
+     "share": 0.3824
+    },
+    "cov50": {
+     "k": 29,
+     "n": 45,
+     "share": 0.6444,
+     "ci90": [
+      0.533,
+      0.763
+     ]
+    },
+    "cov80": {
+     "k": 15,
+     "n": 25,
+     "share": 0.6,
+     "ci90": [
+      0.458,
+      0.789
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 196,
+     "n_events": 77,
+     "dropped_start_items": 2,
+     "plateau": 0.7145,
+     "uncond": {
+      "q1": 2882,
+      "med": 7692,
+      "q3": null
+     },
+     "cond": {
+      "q1": 1644,
+      "med": 5277,
+      "q3": 14156
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       2882,
+       14156
+      ],
+      "q1": [
+       1280,
+       3069
+      ],
+      "q3": [
+       5670,
+       37592
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 77,
+     "q1": 949,
+     "med": 2061,
+     "q3": 4461
+    },
+    "raw_first_all": {
+     "n": 161,
+     "q1": 2061,
+     "med": 14630,
+     "q3": 43699
+    },
+    "start_items": 2,
+    "km_item_only": {
+     "n_at_risk": 197,
+     "n_events": 29,
+     "plateau": 0.682,
+     "cond": {
+      "q1": 8913,
+      "med": 25843,
+      "q3": 44799
+     }
+    },
+    "end_state": {
+     "k": 334,
+     "n": 570,
+     "share": 0.586,
+     "ci90": [
+      0.542,
+      0.625
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 2,
+     "detected": 2,
+     "recall": 1.0
+    },
+    "detected_but_not_at_end": {
+     "detected": 3,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 330,
+    "n_events": 127,
+    "plateau": 1.0,
+    "cond": {
+     "q1": 3738,
+     "med": 12797,
+     "q3": 37592
+    }
+   }
+  },
+  "freeact": {
+   "label": "get free action",
+   "event_keys": [
+    "freeact"
+   ],
+   "ascended": {
+    "games_recorded": 266,
+    "recorded_any": {
+     "k": 101,
+     "n": 266,
+     "share": 0.3797
+    },
+    "cov50": {
+     "k": 18,
+     "n": 20,
+     "share": 0.9,
+     "ci90": [
+      0.789,
+      1.0
+     ]
+    },
+    "cov80": {
+     "k": 13,
+     "n": 14,
+     "share": 0.9286,
+     "ci90": [
+      0.769,
+      1.0
+     ]
+    },
+    "km": {
+     "n_fromstart": 134,
+     "n_at_risk": 134,
+     "n_events": 26,
+     "dropped_start_items": 0,
+     "plateau": 1.0,
+     "uncond": {
+      "q1": 17921,
+      "med": 24237,
+      "q3": 35176
+     },
+     "cond": {
+      "q1": 17921,
+      "med": 24237,
+      "q3": 35176
+     },
+     "at_risk_at": {
+      "5000": 78,
+      "10000": 46,
+      "20000": 20,
+      "30000": 14,
+      "40000": 10,
+      "50000": 8
+     },
+     "cond_ci90": {
+      "med": [
+       21724,
+       33076
+      ],
+      "q1": [
+       13473,
+       20094
+      ],
+      "q3": [
+       28012,
+       55201
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 26,
+     "q1": 12954,
+     "med": 19335.5,
+     "q3": 25439
+    },
+    "raw_first_all": {
+     "n": 101,
+     "q1": 33076,
+     "med": 45602,
+     "q3": 67392
+    },
+    "start_items": 0,
+    "end_state": {
+     "k": 286,
+     "n": 383,
+     "share": 0.7467,
+     "ci90": [
+      0.665,
+      0.819
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 10,
+     "with_item_at_end": 7,
+     "detected": 6,
+     "recall": 0.857
+    },
+    "detected_but_not_at_end": {
+     "detected": 9,
+     "not_at_end": 0
+    }
+   },
+   "near": {
+    "games_recorded": 421,
+    "recorded_any": {
+     "k": 73,
+     "n": 421,
+     "share": 0.1734
+    },
+    "cov50": {
+     "k": 10,
+     "n": 45,
+     "share": 0.2222,
+     "ci90": [
+      0.135,
+      0.318
+     ]
+    },
+    "cov80": {
+     "k": 7,
+     "n": 25,
+     "share": 0.28,
+     "ci90": [
+      0.133,
+      0.452
+     ]
+    },
+    "km": {
+     "n_fromstart": 198,
+     "n_at_risk": 197,
+     "n_events": 15,
+     "dropped_start_items": 1,
+     "plateau": 0.5088,
+     "uncond": {
+      "q1": 34089,
+      "med": 40293,
+      "q3": null
+     },
+     "cond": {
+      "q1": 11239,
+      "med": 34089,
+      "q3": 40293
+     },
+     "at_risk_at": {
+      "5000": 113,
+      "10000": 47,
+      "20000": 13,
+      "30000": 8,
+      "40000": 4,
+      "50000": 1
+     },
+     "cond_ci90": {
+      "med": [
+       9320,
+       40293
+      ],
+      "q1": [
+       6255,
+       34089
+      ],
+      "q3": [
+       22843,
+       40293
+      ]
+     }
+    },
+    "raw_first_fromstart": {
+     "n": 15,
+     "q1": 5006,
+     "med": 6552,
+     "q3": 11239
+    },
+    "raw_first_all": {
+     "n": 73,
+     "q1": 20637,
+     "med": 41521,
+     "q3": 51663
+    },
+    "start_items": 1,
+    "end_state": {
+     "k": 202,
+     "n": 570,
+     "share": 0.3544,
+     "ci90": [
+      0.309,
+      0.393
+     ]
+    },
+    "recall_vs_end_state": {
+     "covered90_games": 6,
+     "with_item_at_end": 0,
+     "detected": 0,
+     "recall": null
+    },
+    "detected_but_not_at_end": {
+     "detected": 1,
+     "not_at_end": 1
+    }
+   },
+   "pooled": {
+    "n_at_risk": 331,
+    "n_events": 41,
+    "plateau": 0.9108,
+    "cond": {
+     "q1": 19234,
+     "med": 25439,
+     "q3": 40293
+    }
+   }
+  }
+ }
+}

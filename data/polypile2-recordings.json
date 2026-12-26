@@ -1,0 +1,145 @@
+{
+ "ascended": {
+  "games_recorded": 266,
+  "accounts": 109,
+  "any_hard": 39,
+  "pile3_hard": 36,
+  "pile3_known_changed": 37,
+  "dip": 0,
+  "cov>=0.5": {
+   "n": 20,
+   "acc": 11,
+   "pile": 11,
+   "share": 0.55,
+   "lo": 0.263,
+   "hi": 0.789,
+   "wilson": [
+    0.342,
+    0.742
+   ]
+  },
+  "cov>=0.75": {
+   "n": 14,
+   "acc": 11,
+   "pile": 7,
+   "share": 0.5,
+   "lo": 0.182,
+   "hi": 0.733,
+   "wilson": [
+    0.268,
+    0.732
+   ]
+  },
+  "cov>=0.9": {
+   "n": 14,
+   "acc": 11,
+   "pile": 7,
+   "share": 0.5,
+   "lo": 0.182,
+   "hi": 0.733,
+   "wilson": [
+    0.268,
+    0.732
+   ]
+  },
+  "all_recorded": {
+   "share": 0.135,
+   "lo": 0.069,
+   "hi": 0.195
+  },
+  "zaps_per_game_median": 3.0,
+  "hard_zaps_per_game_median": 5.0,
+  "objects_per_zap_median": 23.0,
+  "single_small_hard_zaps": 77,
+  "pile_hard_zaps": 254,
+  "fromstart": {
+   "n": 138,
+   "with_pile": 10,
+   "first_turns": [
+    2109,
+    12539,
+    14785,
+    16129,
+    17315,
+    23140,
+    27527,
+    32965,
+    42619,
+    47103
+   ],
+   "median": 20227.5,
+   "q1": 14785,
+   "q3": 32965
+  },
+  "all_first_turn_median": 44861.0
+ },
+ "near": {
+  "games_recorded": 421,
+  "accounts": 201,
+  "any_hard": 27,
+  "pile3_hard": 17,
+  "pile3_known_changed": 17,
+  "dip": 0,
+  "cov>=0.5": {
+   "n": 45,
+   "acc": 31,
+   "pile": 6,
+   "share": 0.133,
+   "lo": 0.049,
+   "hi": 0.242,
+   "wilson": [
+    0.063,
+    0.262
+   ]
+  },
+  "cov>=0.75": {
+   "n": 26,
+   "acc": 19,
+   "pile": 4,
+   "share": 0.154,
+   "lo": 0.042,
+   "hi": 0.3,
+   "wilson": [
+    0.061,
+    0.335
+   ]
+  },
+  "cov>=0.9": {
+   "n": 21,
+   "acc": 16,
+   "pile": 2,
+   "share": 0.095,
+   "lo": 0.0,
+   "hi": 0.25,
+   "wilson": [
+    0.027,
+    0.289
+   ]
+  },
+  "all_recorded": {
+   "share": 0.04,
+   "lo": 0.023,
+   "hi": 0.06
+  },
+  "zaps_per_game_median": 2,
+  "hard_zaps_per_game_median": 3,
+  "objects_per_zap_median": 20,
+  "single_small_hard_zaps": 33,
+  "pile_hard_zaps": 163,
+  "fromstart": {
+   "n": 202,
+   "with_pile": 5,
+   "first_turns": [
+    12726,
+    14383,
+    22339,
+    41198,
+    47902
+   ],
+   "median": 22339,
+   "q1": 14383,
+   "q3": 41198
+  },
+  "all_first_turn_median": 39396
+ }
+}
