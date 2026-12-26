@@ -30,12 +30,14 @@ def flagged(c): return (c[0] in (GAMELET if MSG else PETSET)) if LETTERS else ('
 
 HOSTILE = re.compile(r"^\W*The ([a-z][a-z -]*?) (?:bites|hits|misses|kicks|butts|claws|stings|touches|breathes|spits|grabs|slashes|swings|thrusts|bashes|pricks|gores|lashes|wraps|engulfs|tries)(?: you)?!\W*$")
 HOSTILE_ON = os.environ.get('PET_HOSTILE') == '1'
+PT = []   # (turn, letter) of pet-only messages (Your X ..., swap places with your X)
+RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a message within this many turns before the descent
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
 MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
 NOTMON = {'corpse', 'egg', 'eggs', 'tin', 'tins', 'figurine', 'statue', 'statues'}
 def pet_letters(pieces, role):
-    out = set(); del HT[:]
+    out = set(); del HT[:]; del PT[:]
     for e in pieces:
         for l in open(os.path.join(RAWN, e['path'])):
             if '"k":"m"' not in l or not ('our ' in l or HOSTILE_ON and 'The ' in l): continue
@@ -50,7 +52,7 @@ def pet_letters(pieces, role):
                 for n in range(min(4, len(words)), 0, -1):
                     nm = ' '.join(words[:n])
                     if nm in MONL and not (len(words) > n and words[n] in NOTMON):
-                        out.add(MONL[nm]); break
+                        out.add(MONL[nm]); PT.append((r_.get('t'), MONL[nm])); break
     return out
 def run_game(pieces):
     pieces.sort(key=lambda e: e['first_T'])
@@ -98,7 +100,9 @@ def classify(recs, role, fromstart):
             else:
                 kind = 'new'; pl = sorted(letters)[0]
                 if state == 'with' and lin not in letters and False: pass
-            acc = pl in after and not (HOSTILE_ON and any(t <= th <= t + 8 and hl == pl for th, hl in HT))
+            if RECENT and pl not in 'dfu' and not any(tp is not None and t - RECENT <= tp <= t and lp == pl for tp, lp in PT): acc = False
+            else: acc = pl in after
+            acc = acc and not (HOSTILE_ON and any(t <= th <= t + 8 and hl == pl for th, hl in HT))
         else:
             acc = False
             if state == 'with': state = 'left'; left = fd
