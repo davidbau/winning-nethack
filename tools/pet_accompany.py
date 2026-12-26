@@ -32,6 +32,7 @@ HOSTILE = re.compile(r"^\W*The ([a-z][a-z -]*?) (?:bites|hits|misses|kicks|butts
 HOSTILE_ON = os.environ.get('PET_HOSTILE') == '1'
 PT = []   # (turn, letter) of pet-only messages (Your X ..., swap places with your X)
 RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a message within this many turns before the descent
+ALLRECENT = os.environ.get('PET_ALLRECENT') == '1'   # d, f, u pets too need a recent pet-only message
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
 MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
@@ -100,7 +101,7 @@ def classify(recs, role, fromstart):
             else:
                 kind = 'new'; pl = sorted(letters)[0]
                 if state == 'with' and lin not in letters and False: pass
-            if RECENT and pl not in 'dfu' and not any(tp is not None and t - RECENT <= tp <= t and lp == pl for tp, lp in PT): acc = False
+            if RECENT and (pl not in 'dfu' or ALLRECENT) and not any(tp is not None and t - RECENT <= tp <= t and lp == pl for tp, lp in PT): acc = False
             else: acc = pl in after
             acc = acc and not (HOSTILE_ON and any(t <= th <= t + 8 and hl == pl for th, hl in HT))
         else:
