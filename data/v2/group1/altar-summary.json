@@ -1,0 +1,1125 @@
+{
+ "overall": {
+  "ascended": {
+   "games": 277,
+   "games_with_offer": 117,
+   "accounts_with": 54,
+   "offers": 1758,
+   "per_game_median": 5,
+   "per_game_max": 248,
+   "per_game_quartiles": [
+    2,
+    5,
+    15
+   ]
+  },
+  "near": {
+   "games": 431,
+   "games_with_offer": 154,
+   "accounts_with": 83,
+   "offers": 2303,
+   "per_game_median": 5.0,
+   "per_game_max": 288,
+   "per_game_quartiles": [
+    2,
+    5,
+    13
+   ]
+  }
+ },
+ "first": {
+  "ascended": {
+   "km_median_turn": 5980,
+   "start_covered_games": 149,
+   "accounts": 73,
+   "observed": 73,
+   "km_by": {
+    "2000": 0.16,
+    "5000": 0.444,
+    "10000": 0.675,
+    "20000": 0.916,
+    "30000": 0.916,
+    "50000": 0.916
+   },
+   "turn_median_obs": 2963,
+   "dlvl_mean_obs": 4.03,
+   "dlvl_median_obs": 4,
+   "dlvl_ci": [
+    3,
+    5
+   ],
+   "dlvl_dist": {
+    "1": 13,
+    "2": 8,
+    "3": 10,
+    "4": 11,
+    "5": 9,
+    "6": 13,
+    "7": 6,
+    "8": 2,
+    "10": 1
+   },
+   "xl_median": 6,
+   "branch": {
+    "Dungeons of Doom": 43,
+    "Gnomish Mines": 17,
+    "ambiguous": 11,
+    "unknown": 2
+   },
+   "corpse": {
+    "(from inventory)": 61,
+    "jackal corpse": 3,
+    "?": 2,
+    "plains centaur corpse": 1,
+    "kobold shaman corpse": 1,
+    "Green-elf corpse": 1
+   },
+   "median_cov_end": 2457.0,
+   "all_games_first_seen": {
+    "n": 117,
+    "turn_median": 7039,
+    "dlvl_mean": 7.01,
+    "dlvl_median": 5,
+    "dlvl_dist": {
+     "1": 14,
+     "2": 10,
+     "3": 13,
+     "4": 15,
+     "5": 11,
+     "6": 14,
+     "7": 6,
+     "8": 3,
+     "9": 4,
+     "10": 1,
+     "11": 2,
+     "12": 2,
+     "13": 1,
+     "14": 3,
+     "15": 1,
+     "16": 2,
+     "17": 2,
+     "18": 1,
+     "19": 2,
+     "21": 1,
+     "22": 2,
+     "23": 2,
+     "24": 2,
+     "25": 1
+    },
+    "xl_median": 8
+   }
+  },
+  "near": {
+   "km_median_turn": 5870,
+   "start_covered_games": 213,
+   "accounts": 111,
+   "observed": 100,
+   "km_by": {
+    "2000": 0.216,
+    "5000": 0.476,
+    "10000": 0.745,
+    "20000": 0.862,
+    "30000": 0.862,
+    "50000": 0.862
+   },
+   "turn_median_obs": 2518.5,
+   "dlvl_mean_obs": 5.14,
+   "dlvl_median_obs": 5.0,
+   "dlvl_ci": [
+    4.0,
+    6
+   ],
+   "dlvl_dist": {
+    "1": 8,
+    "2": 12,
+    "3": 13,
+    "4": 11,
+    "5": 11,
+    "6": 13,
+    "7": 14,
+    "8": 10,
+    "9": 3,
+    "10": 1,
+    "11": 1,
+    "13": 2,
+    "14": 1
+   },
+   "xl_median": 6.0,
+   "branch": {
+    "unknown": 52,
+    "Dungeons of Doom": 27,
+    "Gnomish Mines": 16,
+    "ambiguous": 5
+   },
+   "corpse": {
+    "(from inventory)": 83,
+    "?": 4,
+    "hill orc corpse named ": 3,
+    "gecko corpse": 2,
+    "rothe corpse": 1,
+    "monkey corpse": 1
+   },
+   "median_cov_end": 2782,
+   "all_games_first_seen": {
+    "n": 154,
+    "turn_median": 4762.5,
+    "dlvl_mean": 8.34,
+    "dlvl_median": 6,
+    "dlvl_dist": {
+     "1": 8,
+     "2": 13,
+     "3": 17,
+     "4": 14,
+     "5": 14,
+     "6": 16,
+     "7": 14,
+     "8": 11,
+     "9": 5,
+     "10": 4,
+     "11": 2,
+     "13": 2,
+     "14": 1,
+     "15": 2,
+     "16": 4,
+     "18": 1,
+     "19": 7,
+     "20": 4,
+     "21": 6,
+     "22": 2,
+     "23": 4,
+     "24": 1,
+     "25": 1
+    },
+    "xl_median": 7.0
+   }
+  }
+ },
+ "first_long": {
+  "ascended": {
+   "games_with_10k_start_coverage": 43,
+   "accounts": 25,
+   "offered_by_10k": 27,
+   "share": 0.628,
+   "dlvl_mean": 4.33,
+   "dlvl_median": 5,
+   "dlvl_dist": {
+    "1": 3,
+    "2": 2,
+    "3": 5,
+    "4": 3,
+    "5": 5,
+    "6": 6,
+    "7": 2,
+    "8": 1
+   },
+   "turn_median": 3652,
+   "xl_median": 7,
+   "dlvl_ci": [
+    3.5,
+    5.5
+   ]
+  },
+  "near": {
+   "games_with_10k_start_coverage": 47,
+   "accounts": 32,
+   "offered_by_10k": 35,
+   "share": 0.745,
+   "dlvl_mean": 5.43,
+   "dlvl_median": 5,
+   "dlvl_dist": {
+    "1": 3,
+    "2": 4,
+    "3": 3,
+    "4": 3,
+    "5": 7,
+    "6": 5,
+    "7": 4,
+    "9": 2,
+    "10": 1,
+    "11": 1,
+    "13": 2
+   },
+   "turn_median": 2666,
+   "xl_median": 6,
+   "dlvl_ci": [
+    4.0,
+    6
+   ]
+  }
+ },
+ "streaks": {
+  "ascended": {
+   "streaks": 527,
+   "games": 117,
+   "len_median": 2,
+   "len_mean": 3.34,
+   "len_max": 42,
+   "len_dist": {
+    "1": 257,
+    "2": 91,
+    "3": 56,
+    "4": 19,
+    "5": 25,
+    "6": 13,
+    "7": 14,
+    "8": 8,
+    "9": 5,
+    "10": 4,
+    "11+": 35
+   },
+   "share_ge4": 0.233,
+   "share_ge10": 0.074,
+   "streaks_per_game": 4.5,
+   "dur_median": 124.0,
+   "dur_max": 1098,
+   "corpses": {
+    "(from inventory)": 963,
+    "rothe corpse": 54,
+    "?": 39,
+    "hill orc corpse": 34,
+    "Uruk-hai corpse": 21,
+    "stalker corpse": 16,
+    "owlbear corpse": 14,
+    "tiger corpse": 13,
+    "leocrotta corpse": 13,
+    "gecko corpse": 12
+   },
+   "kill_within_5": 0.522,
+   "kill_6_to_60": 0.458,
+   "no_recent_kill": 0.019,
+   "results": {
+    "hopeful": 567,
+    "clover": 277,
+    "conflict": 91,
+    "gift": 77,
+    "reconcile": 75,
+    "conv_up": 53,
+    "conv_down": 39,
+    "nothing": 30,
+    "mollified": 14
+   },
+   "longest": [
+    [
+     "Spelric",
+     42,
+     12,
+     71044,
+     71856
+    ],
+    [
+     "MrSnide",
+     39,
+     11,
+     37762,
+     38169
+    ],
+    [
+     "Jinnora",
+     37,
+     9,
+     64597,
+     65281
+    ],
+    [
+     "nowis",
+     36,
+     14,
+     64325,
+     64834
+    ],
+    [
+     "nowis",
+     33,
+     16,
+     55523,
+     56195
+    ],
+    [
+     "nowis",
+     33,
+     24,
+     57417,
+     58515
+    ]
+   ]
+  },
+  "near": {
+   "streaks": 683,
+   "games": 154,
+   "len_median": 2,
+   "len_mean": 3.37,
+   "len_max": 32,
+   "len_dist": {
+    "1": 275,
+    "2": 143,
+    "3": 69,
+    "4": 41,
+    "5": 42,
+    "6": 20,
+    "7": 20,
+    "8": 13,
+    "9": 15,
+    "10": 6,
+    "11+": 39
+   },
+   "share_ge4": 0.287,
+   "share_ge10": 0.066,
+   "streaks_per_game": 4.44,
+   "dur_median": 131.5,
+   "dur_max": 1347,
+   "corpses": {
+    "(from inventory)": 1374,
+    "?": 96,
+    "rothe corpse": 71,
+    "ape corpse": 44,
+    "lizard corpse": 44,
+    "Woodland-elf corpse": 28,
+    "owlbear corpse": 22,
+    "giant ant corpse": 19,
+    "hill orc corpse": 16,
+    "jackal corpse": 16
+   },
+   "kill_within_5": 0.601,
+   "kill_6_to_60": 0.373,
+   "no_recent_kill": 0.026,
+   "results": {
+    "hopeful": 595,
+    "clover": 429,
+    "gift": 131,
+    "reconcile": 116,
+    "conflict": 102,
+    "conv_up": 67,
+    "inadequate": 36,
+    "conv_down": 34,
+    "nothing": 33,
+    "absolved": 24,
+    "mollified": 9
+   },
+   "longest": [
+    [
+     "cwong33",
+     32,
+     10,
+     43723,
+     44141
+    ],
+    [
+     "jdjenk",
+     25,
+     null,
+     26965,
+     27403
+    ],
+    [
+     "Rainbucket",
+     24,
+     19,
+     192733,
+     193262
+    ],
+    [
+     "choedev",
+     22,
+     7,
+     30226,
+     31573
+    ],
+    [
+     "bonnien",
+     21,
+     4,
+     69467,
+     69700
+    ],
+    [
+     "choedev",
+     19,
+     6,
+     14181,
+     15407
+    ]
+   ]
+  }
+ },
+ "thresholds": {
+  "ascended": {
+   "4": {
+    "games": 65,
+    "of_offering_games": 117,
+    "share": 0.556,
+    "dlvl_median": 6,
+    "dlvl_mean": 7.75,
+    "dlvl_ci": [
+     5,
+     7
+    ],
+    "turn_median": 14734,
+    "xl_median": 10,
+    "dlvl_dist": {
+     "1": 5,
+     "2": 6,
+     "3": 5,
+     "4": 6,
+     "5": 7,
+     "6": 7,
+     "7": 5,
+     "8": 2,
+     "9": 4,
+     "10": 1,
+     "11": 3,
+     "12": 2,
+     "13": 1,
+     "14": 2,
+     "15": 1,
+     "16": 1,
+     "17": 2,
+     "19": 1,
+     "21": 1,
+     "22": 1,
+     "24": 1,
+     "25": 1
+    },
+    "branch": {
+     "Dungeons of Doom": 48,
+     "Gnomish Mines": 7,
+     "ambiguous": 5,
+     "unknown": 5
+    }
+   },
+   "7": {
+    "games": 51,
+    "of_offering_games": 117,
+    "share": 0.436,
+    "dlvl_median": 7,
+    "dlvl_mean": 8.47,
+    "dlvl_ci": [
+     5,
+     9.0
+    ],
+    "turn_median": 20006,
+    "xl_median": 13,
+    "dlvl_dist": {
+     "1": 5,
+     "2": 3,
+     "3": 3,
+     "4": 3,
+     "5": 6,
+     "6": 4,
+     "7": 5,
+     "8": 3,
+     "9": 2,
+     "10": 2,
+     "11": 2,
+     "12": 2,
+     "13": 1,
+     "14": 1,
+     "15": 1,
+     "16": 1,
+     "17": 2,
+     "19": 1,
+     "21": 1,
+     "22": 1,
+     "24": 1,
+     "25": 1
+    },
+    "branch": {
+     "Dungeons of Doom": 38,
+     "Gnomish Mines": 5,
+     "ambiguous": 4,
+     "unknown": 4
+    }
+   },
+   "10": {
+    "games": 39,
+    "of_offering_games": 117,
+    "share": 0.333,
+    "dlvl_median": 7,
+    "dlvl_mean": 8.97,
+    "dlvl_ci": [
+     5,
+     11.0
+    ],
+    "turn_median": 23899,
+    "xl_median": 14,
+    "dlvl_dist": {
+     "1": 2,
+     "2": 2,
+     "3": 2,
+     "4": 2,
+     "5": 6,
+     "6": 3,
+     "7": 4,
+     "8": 3,
+     "9": 2,
+     "10": 2,
+     "11": 1,
+     "12": 1,
+     "13": 1,
+     "14": 1,
+     "15": 1,
+     "16": 1,
+     "19": 1,
+     "21": 1,
+     "22": 1,
+     "24": 1,
+     "25": 1
+    },
+    "branch": {
+     "Dungeons of Doom": 28,
+     "Gnomish Mines": 4,
+     "unknown": 4,
+     "ambiguous": 3
+    }
+   }
+  },
+  "near": {
+   "4": {
+    "games": 90,
+    "of_offering_games": 154,
+    "share": 0.584,
+    "dlvl_median": 6,
+    "dlvl_mean": 7.74,
+    "dlvl_ci": [
+     6,
+     7
+    ],
+    "turn_median": 6606.0,
+    "xl_median": 8.5,
+    "dlvl_dist": {
+     "1": 5,
+     "2": 6,
+     "3": 9,
+     "4": 7,
+     "5": 7,
+     "6": 14,
+     "7": 7,
+     "8": 8,
+     "9": 3,
+     "10": 4,
+     "11": 3,
+     "13": 2,
+     "14": 1,
+     "16": 5,
+     "19": 3,
+     "21": 3,
+     "22": 1,
+     "23": 1
+    },
+    "branch": {
+     "unknown": 46,
+     "Dungeons of Doom": 28,
+     "Gnomish Mines": 12,
+     "ambiguous": 3,
+     "Home": 1
+    }
+   },
+   "7": {
+    "games": 62,
+    "of_offering_games": 154,
+    "share": 0.403,
+    "dlvl_median": 6,
+    "dlvl_mean": 7.56,
+    "dlvl_ci": [
+     6,
+     7.0
+    ],
+    "turn_median": 8322.0,
+    "xl_median": 9.0,
+    "dlvl_dist": {
+     "1": 5,
+     "2": 4,
+     "3": 5,
+     "4": 6,
+     "5": 4,
+     "6": 9,
+     "7": 6,
+     "8": 6,
+     "9": 2,
+     "10": 3,
+     "11": 1,
+     "14": 1,
+     "16": 2,
+     "17": 1,
+     "19": 3,
+     "21": 1,
+     "22": 1,
+     "23": 1
+    },
+    "branch": {
+     "unknown": 33,
+     "Dungeons of Doom": 20,
+     "Gnomish Mines": 7,
+     "ambiguous": 1,
+     "Home": 1
+    }
+   },
+   "10": {
+    "games": 46,
+    "of_offering_games": 154,
+    "share": 0.299,
+    "dlvl_median": 6.0,
+    "dlvl_mean": 8.3,
+    "dlvl_ci": [
+     6,
+     9
+    ],
+    "turn_median": 10382.5,
+    "xl_median": 9.0,
+    "dlvl_dist": {
+     "1": 3,
+     "2": 2,
+     "3": 3,
+     "4": 5,
+     "5": 3,
+     "6": 7,
+     "7": 2,
+     "8": 4,
+     "9": 2,
+     "10": 3,
+     "11": 1,
+     "14": 1,
+     "16": 2,
+     "17": 1,
+     "19": 2,
+     "21": 1,
+     "22": 1,
+     "23": 1
+    },
+    "branch": {
+     "unknown": 22,
+     "Dungeons of Doom": 16,
+     "Gnomish Mines": 5,
+     "Home": 2,
+     "ambiguous": 1
+    }
+   }
+  }
+ },
+ "gifts": {
+  "ascended": {
+   "dumplog_games": 266,
+   "games_with_gift": 234,
+   "share": 0.88,
+   "gifts_total": 588,
+   "gifts_per_game_mean": 2.21,
+   "first_gift_turn_median": 13118.0,
+   "first_gift_quartiles": [
+    6407,
+    13135,
+    25441
+   ],
+   "gift_counts": {
+    "0": 32,
+    "1": 62,
+    "2": 79,
+    "3": 45,
+    "4": 30,
+    "5": 9,
+    "6": 3,
+    "7": 2,
+    "8": 2,
+    "10": 2
+   },
+   "artifacts": {
+    "Ogresmasher": 68,
+    "Werebane": 67,
+    "Trollsbane": 64,
+    "Magicbane": 51,
+    "Fire Brand": 51,
+    "Dragonbane": 42,
+    "Mjollnir": 38,
+    "Cleaver": 29
+   },
+   "observed_offer_results": {
+    "hopeful": 567,
+    "clover": 277,
+    "conflict": 91,
+    "gift": 77,
+    "reconcile": 75,
+    "conv_up": 53,
+    "conv_down": 39,
+    "nothing": 30,
+    "mollified": 14
+   },
+   "games_hopeful": 58,
+   "games_reconcile": 31,
+   "games_gift_seen": 45,
+   "games_conversion_up": 39,
+   "attempt_results": {
+    "nothing": 47,
+    "clover": 3,
+    "gift": 3,
+    "conv_up": 1
+   },
+   "amulet_offers": 136
+  },
+  "near": {
+   "dumplog_games": 238,
+   "games_with_gift": 194,
+   "share": 0.815,
+   "gifts_total": 438,
+   "gifts_per_game_mean": 1.84,
+   "first_gift_turn_median": 9188.0,
+   "first_gift_quartiles": [
+    4813,
+    9379,
+    17445
+   ],
+   "gift_counts": {
+    "0": 44,
+    "1": 73,
+    "2": 57,
+    "3": 34,
+    "4": 17,
+    "5": 5,
+    "6": 3,
+    "7": 4,
+    "10": 1
+   },
+   "artifacts": {
+    "Magicbane": 49,
+    "Werebane": 46,
+    "Ogresmasher": 45,
+    "Trollsbane": 44,
+    "Mjollnir": 43,
+    "Dragonbane": 35,
+    "Fire Brand": 32,
+    "Snickersnee": 27
+   },
+   "observed_offer_results": {
+    "hopeful": 595,
+    "clover": 429,
+    "gift": 131,
+    "reconcile": 116,
+    "conflict": 102,
+    "conv_up": 67,
+    "inadequate": 36,
+    "conv_down": 34,
+    "nothing": 33,
+    "absolved": 24,
+    "mollified": 9
+   },
+   "games_hopeful": 78,
+   "games_reconcile": 35,
+   "games_gift_seen": 75,
+   "games_conversion_up": 52,
+   "attempt_results": {
+    "nothing": 62,
+    "clover": 7,
+    "angered": 3,
+    "rejected": 2,
+    "conflict": 1,
+    "conv_down": 1,
+    "reconcile": 1,
+    "gift": 1
+   },
+   "amulet_offers": 0
+  }
+ },
+ "where": {
+  "ascended": {
+   "by_dlvl_band": {
+    "1-4": 353,
+    "10-14": 320,
+    "15-19": 133,
+    "20-24": 150,
+    "25+": 18,
+    "5-9": 781,
+    "special": 3
+   },
+   "by_dlvl": {
+    "1": 94,
+    "2": 61,
+    "3": 79,
+    "4": 119,
+    "5": 411,
+    "6": 103,
+    "7": 85,
+    "8": 81,
+    "9": 101,
+    "10": 88,
+    "11": 94,
+    "12": 87,
+    "13": 10,
+    "14": 41,
+    "15": 20,
+    "16": 41,
+    "17": 16,
+    "18": 5,
+    "19": 51,
+    "21": 14,
+    "22": 93,
+    "23": 4,
+    "24": 39,
+    "25": 17,
+    "26": 1
+   },
+   "by_branch": {
+    "Dungeons of Doom": 1119,
+    "unknown": 377,
+    "ambiguous": 131,
+    "Gnomish Mines": 128,
+    "Astral": 3
+   },
+   "by_turn": {
+    "<5k": 181,
+    "5-15k": 348,
+    "15-30k": 317,
+    "30-50k": 546,
+    "50k+": 366
+   },
+   "games_with_20_at_one_altar": 16,
+   "top_altars": [
+    [
+     "Jinnora",
+     [
+      "Dungeons of Doom",
+      "9"
+     ],
+     37
+    ],
+    [
+     "MrSnide",
+     [
+      "Dungeons of Doom",
+      "11"
+     ],
+     69
+    ],
+    [
+     "SlipperyJim",
+     [
+      "Dungeons of Doom",
+      "5"
+     ],
+     33
+    ],
+    [
+     "Spelric",
+     [
+      "Dungeons of Doom",
+      "12"
+     ],
+     67
+    ],
+    [
+     "bwv",
+     [
+      "?",
+      "5"
+     ],
+     65
+    ],
+    [
+     "bwv",
+     [
+      "Dungeons of Doom",
+      "19"
+     ],
+     34
+    ],
+    [
+     "nowis",
+     [
+      "Dungeons of Doom",
+      "16"
+     ],
+     33
+    ],
+    [
+     "nowis",
+     [
+      "Dungeons of Doom",
+      "24"
+     ],
+     33
+    ],
+    [
+     "nowis",
+     [
+      "Dungeons of Doom",
+      "14"
+     ],
+     36
+    ],
+    [
+     "pugman",
+     [
+      "Dungeons of Doom",
+      "1"
+     ],
+     45
+    ],
+    [
+     "pugman",
+     [
+      "Dungeons of Doom",
+      "9"
+     ],
+     38
+    ],
+    [
+     "pugman",
+     [
+      "Dungeons of Doom",
+      "8"
+     ],
+     56
+    ]
+   ]
+  },
+  "near": {
+   "by_dlvl_band": {
+    "1-4": 607,
+    "10-14": 152,
+    "15-19": 185,
+    "20-24": 93,
+    "25+": 5,
+    "5-9": 1199,
+    "special": 62
+   },
+   "by_dlvl": {
+    "1": 143,
+    "2": 88,
+    "3": 170,
+    "4": 206,
+    "5": 114,
+    "6": 436,
+    "7": 368,
+    "8": 220,
+    "9": 61,
+    "10": 59,
+    "11": 37,
+    "12": 4,
+    "13": 38,
+    "14": 14,
+    "15": 14,
+    "16": 52,
+    "17": 50,
+    "18": 6,
+    "19": 63,
+    "20": 10,
+    "21": 26,
+    "22": 29,
+    "23": 25,
+    "24": 3,
+    "25": 3,
+    "26": 2
+   },
+   "by_branch": {
+    "Dungeons of Doom": 1173,
+    "unknown": 829,
+    "Gnomish Mines": 137,
+    "ambiguous": 98,
+    "Home": 62,
+    "no-overview-altar": 4
+   },
+   "by_turn": {
+    "<5k": 344,
+    "5-15k": 738,
+    "15-30k": 700,
+    "30-50k": 385,
+    "50k+": 136
+   },
+   "games_with_20_at_one_altar": 21,
+   "top_altars": [
+    [
+     "DrabEmordnilap",
+     [
+      "?",
+      "11"
+     ],
+     27
+    ],
+    [
+     "Eol01",
+     [
+      "Dungeons of Doom",
+      "5"
+     ],
+     26
+    ],
+    [
+     "Trystero",
+     [
+      "Dungeons of Doom",
+      "9"
+     ],
+     27
+    ],
+    [
+     "choedev",
+     [
+      "?",
+      "3"
+     ],
+     60
+    ],
+    [
+     "choedev",
+     [
+      "Dungeons of Doom",
+      "7"
+     ],
+     109
+    ],
+    [
+     "choedev",
+     [
+      "Dungeons of Doom",
+      "7"
+     ],
+     167
+    ],
+    [
+     "choedev",
+     [
+      "?",
+      "1"
+     ],
+     91
+    ],
+    [
+     "choedev",
+     [
+      "Dungeons of Doom",
+      "4"
+     ],
+     99
+    ],
+    [
+     "choedev",
+     [
+      "Dungeons of Doom",
+      "6"
+     ],
+     283
+    ],
+    [
+     "choedev",
+     [
+      "Dungeons of Doom",
+      "4"
+     ],
+     31
+    ],
+    [
+     "choedev",
+     [
+      "?",
+      "8"
+     ],
+     134
+    ],
+    [
+     "cwong33",
+     [
+      "Dungeons of Doom",
+      "10"
+     ],
+     32
+    ]
+   ]
+  }
+ }
+}

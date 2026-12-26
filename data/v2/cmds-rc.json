@@ -1,0 +1,1096 @@
+{
+ "n": {
+  "near": 59,
+  "ascender": 27,
+  "other": 53,
+  "few": 1
+ },
+ "opts": {
+  "autopickup": {
+   "near": [
+    28,
+    59
+   ],
+   "ascender": [
+    12,
+    27
+   ],
+   "other": [
+    22,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "pickup_types": {
+   "near": [
+    32,
+    59
+   ],
+   "ascender": [
+    12,
+    27
+   ],
+   "other": [
+    21,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "pickup_burden": {
+   "near": [
+    17,
+    59
+   ],
+   "ascender": [
+    5,
+    27
+   ],
+   "other": [
+    6,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "autoopen": {
+   "near": [
+    21,
+    59
+   ],
+   "ascender": [
+    7,
+    27
+   ],
+   "other": [
+    18,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "autodig": {
+   "near": [
+    17,
+    59
+   ],
+   "ascender": [
+    9,
+    27
+   ],
+   "other": [
+    15,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "safe_pet": {
+   "near": [
+    2,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    3,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "safe_wait": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "travel": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "number_pad": {
+   "near": [
+    36,
+    59
+   ],
+   "ascender": [
+    18,
+    27
+   ],
+   "other": [
+    34,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "runmode": {
+   "near": [
+    4,
+    59
+   ],
+   "ascender": [
+    2,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "mention_walls": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "verbose": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "showexp": {
+   "near": [
+    19,
+    59
+   ],
+   "ascender": [
+    11,
+    27
+   ],
+   "other": [
+    18,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "showscore": {
+   "near": [
+    4,
+    59
+   ],
+   "ascender": [
+    3,
+    27
+   ],
+   "other": [
+    7,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "time": {
+   "near": [
+    13,
+    59
+   ],
+   "ascender": [
+    8,
+    27
+   ],
+   "other": [
+    8,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "hilite_pet": {
+   "near": [
+    23,
+    59
+   ],
+   "ascender": [
+    11,
+    27
+   ],
+   "other": [
+    18,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "whatis_coord": {
+   "near": [
+    2,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "whatis_filter": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "force_invmenu": {
+   "near": [
+    3,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "menucolors": {
+   "near": [
+    59,
+    59
+   ],
+   "ascender": [
+    25,
+    27
+   ],
+   "other": [
+    51,
+    53
+   ],
+   "few": [
+    1,
+    1
+   ]
+  },
+  "msg_window": {
+   "near": [
+    13,
+    59
+   ],
+   "ascender": [
+    8,
+    27
+   ],
+   "other": [
+    10,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "autoquiver": {
+   "near": [
+    5,
+    59
+   ],
+   "ascender": [
+    2,
+    27
+   ],
+   "other": [
+    6,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "sortloot": {
+   "near": [
+    9,
+    59
+   ],
+   "ascender": [
+    6,
+    27
+   ],
+   "other": [
+    5,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "paranoid_confirmation": {
+   "near": [
+    10,
+    59
+   ],
+   "ascender": [
+    6,
+    27
+   ],
+   "other": [
+    13,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "disclose": {
+   "near": [
+    7,
+    59
+   ],
+   "ascender": [
+    3,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "dumplog": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "autodescribe": {
+   "near": [
+    2,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "pile_limit": {
+   "near": [
+    2,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "hilite_pile": {
+   "near": [
+    14,
+    59
+   ],
+   "ascender": [
+    9,
+    27
+   ],
+   "other": [
+    13,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "color": {
+   "near": [
+    7,
+    59
+   ],
+   "ascender": [
+    5,
+    27
+   ],
+   "other": [
+    5,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "lit_corridor": {
+   "near": [
+    7,
+    59
+   ],
+   "ascender": [
+    6,
+    27
+   ],
+   "other": [
+    6,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "dark_room": {
+   "near": [
+    10,
+    59
+   ],
+   "ascender": [
+    6,
+    27
+   ],
+   "other": [
+    8,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "implicit_uncursed": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "mention_decor": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "rest_on_space": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "pushweapon": {
+   "near": [
+    4,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    4,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "fixinv": {
+   "near": [
+    3,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "bones": {
+   "near": [
+    17,
+    59
+   ],
+   "ascender": [
+    5,
+    27
+   ],
+   "other": [
+    15,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "checkpoint": {
+   "near": [
+    1,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "sparkle": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "confirm": {
+   "near": [
+    1,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "query_menu": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    1,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "use_inverse": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "hitpointbar": {
+   "near": [
+    56,
+    59
+   ],
+   "ascender": [
+    24,
+    27
+   ],
+   "other": [
+    50,
+    53
+   ],
+   "few": [
+    1,
+    1
+   ]
+  },
+  "status_updates": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "cmdassist": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "help": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    0,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "tombstone": {
+   "near": [
+    0,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "MSGTYPE": {
+   "near": [
+    13,
+    59
+   ],
+   "ascender": [
+    8,
+    27
+   ],
+   "other": [
+    12,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "MENUCOLOR": {
+   "near": [
+    59,
+    59
+   ],
+   "ascender": [
+    25,
+    27
+   ],
+   "other": [
+    51,
+    53
+   ],
+   "few": [
+    1,
+    1
+   ]
+  },
+  "autopickup_exception": {
+   "near": [
+    20,
+    59
+   ],
+   "ascender": [
+    7,
+    27
+   ],
+   "other": [
+    2,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  },
+  "BIND": {
+   "near": [
+    3,
+    59
+   ],
+   "ascender": [
+    0,
+    27
+   ],
+   "other": [
+    1,
+    53
+   ],
+   "few": [
+    0,
+    1
+   ]
+  }
+ },
+ "detail": {
+  "near": [
+   "ARFwashere",
+   "Ackbladder",
+   "Anarchos",
+   "Applerogue",
+   "Ayzee",
+   "BilldaCat",
+   "Booker",
+   "Ch3Begorrah",
+   "CheBeg0rrah",
+   "Cheshire98101",
+   "Coineanach",
+   "DoomChicken",
+   "Dragonsong",
+   "Fletchius",
+   "Foxykid",
+   "FutureTim",
+   "Gabzu",
+   "Hamfist",
+   "Jamcb",
+   "Japes",
+   "Kwijibo4686",
+   "LambdaTheYASD",
+   "LemurUNC",
+   "MonkMan11",
+   "MrPeanut",
+   "MrSpike",
+   "Mushroomi",
+   "Nordik",
+   "PawnOfGerald",
+   "Qasiin",
+   "Rohain",
+   "ShayB3gorr4h",
+   "Shruner",
+   "Sillyplayer",
+   "Superfly",
+   "TTT5",
+   "Zarakava",
+   "abclark8011",
+   "aoei",
+   "baika",
+   "bamboom",
+   "dedal",
+   "deramius",
+   "dutu",
+   "geegz",
+   "grusha",
+   "heresybob",
+   "ic1",
+   "inakilbss",
+   "jdjenk",
+   "khawaga",
+   "marmoset",
+   "mcowper",
+   "mvanity",
+   "nmlkj",
+   "reeman",
+   "rhys",
+   "samic",
+   "scottie2hottie"
+  ],
+  "ascender": [
+   "Arakanox",
+   "BaeHund",
+   "CyberFan",
+   "Dalfrug",
+   "DeathOnAStick",
+   "DrabEmordnilap",
+   "Eol01",
+   "FalseGod",
+   "Hickman",
+   "IceCreamJones",
+   "JEJ",
+   "Jinnora",
+   "Lemni",
+   "Lettuce",
+   "SWOGGINZZZ",
+   "Sathar",
+   "Smello",
+   "Stef75",
+   "TheLocehiliosan",
+   "aeroX",
+   "beginnerplayer",
+   "francisco04",
+   "iab",
+   "jtn",
+   "rschaff",
+   "walls",
+   "y0m0y"
+  ],
+  "other": [
+   "Badger004",
+   "Calendula",
+   "Eisengrim",
+   "Goron",
+   "Haxasaurus",
+   "HumaRuntu",
+   "HydraMinkai",
+   "Iampony",
+   "JohnDarcy",
+   "Lia",
+   "NoPanic",
+   "Pneumatic",
+   "PrincessDonut",
+   "ProAstroShan",
+   "Quietust",
+   "RR9000",
+   "RinneB",
+   "RoxSox",
+   "Sallap",
+   "Squidlow",
+   "Staengia",
+   "TUBSTER",
+   "TheMage",
+   "WizardOfTuma",
+   "Xephisol",
+   "bladerunner",
+   "chickman",
+   "cmbecker12",
+   "comaim123",
+   "comptril",
+   "crabby2k",
+   "cremebrulee",
+   "diffl",
+   "evilPotato1234",
+   "gambit23",
+   "killRoy",
+   "mahabre",
+   "nsemrau",
+   "nutt",
+   "pavelek",
+   "priestess",
+   "quinnr",
+   "randomplayer",
+   "ranlhach9",
+   "sealgyu67",
+   "snarkout",
+   "spunkinho",
+   "timco",
+   "unbowed24",
+   "xXJustMatayaXx",
+   "yrriban",
+   "yucombinator",
+   "zachKnight"
+  ],
+  "few": [
+   "Xenomorph"
+  ]
+ }
+}

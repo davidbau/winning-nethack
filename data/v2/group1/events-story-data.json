@@ -1,0 +1,913 @@
+{
+ "vault": {
+  "ascended": {
+   "visits": 40,
+   "games": 32,
+   "dug": 1,
+   "heist": 38,
+   "caught": 2,
+   "gold_median": 600,
+   "start_median": 19755,
+   "dlvl_median": 13
+  },
+  "near": {
+   "visits": 42,
+   "games": 33,
+   "dug": 7,
+   "heist": 38,
+   "caught": 4,
+   "gold_median": 732,
+   "start_median": 10165,
+   "dlvl_median": 9
+  }
+ },
+ "elbereth": {
+  "ascended": {
+   "n": 675,
+   "games": 1,
+   "hp_lt_half": 59,
+   "hp_n": 675,
+   "hostile_adjacent_gt0": 204,
+   "by_dlvl_band": {
+    "1-4": 223,
+    "5-10": 361,
+    "11-20": 58,
+    "21-30": 18,
+    "31+": 15
+   }
+  },
+  "near": {
+   "n": 1617,
+   "games": 1,
+   "hp_lt_half": 209,
+   "hp_n": 1617,
+   "hostile_adjacent_gt0": 445,
+   "by_dlvl_band": {
+    "1-4": 542,
+    "5-10": 973,
+    "11-20": 71,
+    "21-30": 29,
+    "31+": 2
+   }
+  }
+ },
+ "prayer": {
+  "ascended": {
+   "n": 317,
+   "outcomes": {
+    "fixed": 302,
+    "unknown": 4,
+    "too_soon": 4,
+    "pat_on_head": 7
+   },
+   "hp_lt_third": 39,
+   "hp_lt_seventh": 20,
+   "hp_n": 317,
+   "hunger": {
+    "not hungry": 255,
+    "Satiated": 14,
+    "Fainting": 8,
+    "Hungry": 10,
+    "Weak": 30
+   },
+   "hostile_adjacent_gt0": 73
+  },
+  "near": {
+   "n": 513,
+   "outcomes": {
+    "fixed": 472,
+    "too_soon": 9,
+    "unknown": 19,
+    "pat_on_head": 12,
+    "smited": 1
+   },
+   "hp_lt_third": 123,
+   "hp_lt_seventh": 91,
+   "hp_n": 513,
+   "hunger": {
+    "not hungry": 290,
+    "Satiated": 47,
+    "Fainting": 12,
+    "Hungry": 18,
+    "Weak": 146
+   },
+   "hostile_adjacent_gt0": 139
+  }
+ },
+ "write": {
+  "ascended": {
+   "n": 1363,
+   "by_type": {
+    "enchant armor": 412,
+    "other": 242,
+    "charging": 203,
+    "identify": 137,
+    "genocide": 119,
+    "gold detection": 94,
+    "magic mapping": 57,
+    "taming": 57,
+    "remove curse": 40,
+    "scare": 1,
+    "teleport": 1
+   }
+  },
+  "near": {
+   "n": 344,
+   "by_type": {
+    "other": 111,
+    "enchant armor": 109,
+    "identify": 51,
+    "charging": 30,
+    "genocide": 24,
+    "magic mapping": 7,
+    "gold detection": 4,
+    "remove curse": 3,
+    "taming": 3,
+    "scare": 1,
+    "create monster": 1
+   }
+  }
+ },
+ "name": {
+  "ascended": {
+   "n": 1105,
+   "by_target": {
+    "dungeon level (annotation)": 1049,
+    "object": 49,
+    "monster/pet": 7
+   },
+   "objects_gray_or_flint": 0,
+   "object_examples": [
+    "the master mind flayer => erinys killer",
+    "the succubus => Alexandra",
+    "the succubus => Beh",
+    "the succubus => Bethany",
+    "the succubus => Cassandra",
+    "the succubus => Des",
+    "the succubus => Deborah",
+    "the invisible saddled ki-rin => Pauli V",
+    "the djinni => Air Gangsta",
+    "the air elemental => Lucky Airball",
+    "the energy vortex => Bout ta Evaporate",
+    "the air elemental => Side C",
+    "the air elemental => Side",
+    "the air elemental => SideClone",
+    "the purple worm => Burple",
+    "the gray dragon => Timbo",
+    "the soldier ant => Ranto",
+    "the violet fungus => a fun guy",
+    "the gargoyle => Googoyle",
+    "the Archon => Starbuck",
+    "the salamander => Sally",
+    "the large cat => Barkat",
+    "the Angel => Arbungus",
+    "the Archon => Arclickityclackity",
+    "the guardian Angel of Anhur => PetA"
+   ]
+  },
+  "near": {
+   "n": 1084,
+   "by_target": {
+    "dungeon level (annotation)": 1003,
+    "object": 31,
+    "monster/pet": 50
+   },
+   "objects_gray_or_flint": 0,
+   "object_examples": [
+    "the zruty => shifter",
+    "the winged gargoyle => complete and utter c",
+    "the little dog => Gibbity Bibbity",
+    "the kitten => Dorf",
+    "the housecat => O Poppo",
+    "the little dog => Eggbert",
+    "the kitten => C0",
+    "the pony => H1",
+    "the invisible Wizard of Yendor => 0",
+    "the invisible Wizard of Yendor => W0",
+    "the dwarf => fm",
+    "the dwarf => f",
+    "the dwarf => mithril coated",
+    "the dwarf called mithril coated => mithril coated",
+    "the dwarf called mithril coated => mithril coate",
+    "the dwarf called mithril coated => mithril coat",
+    "the dwarf called mithril coated => mithril coa",
+    "the dwarf called mithril coated => mithril co",
+    "the dwarf called mithril coated => mithril c",
+    "the dwarf called mithril coated => mithril",
+    "the dwarf called mithril coated => mithri",
+    "the dwarf called mithril coated => mithr",
+    "the dwarf called mithril coated => mith",
+    "the dwarf called mithril coated => mit",
+    "the dwarf called mithril coated => mi"
+   ]
+  }
+ },
+ "wish": {
+  "ascended": {
+   "n": 704,
+   "top": [
+    [
+     "magic marker",
+     64
+    ],
+    [
+     "silver dragon ",
+     41
+    ],
+    [
+     "the blessed gr",
+     17
+    ],
+    [
+     "2 blessed scro",
+     15
+    ],
+    [
+     "i wish i'd nev",
+     15
+    ],
+    [
+     "gray dragon sc",
+     13
+    ],
+    [
+     "the greased ho",
+     11
+    ],
+    [
+     "fireproof +2 c",
+     10
+    ],
+    [
+     "2 blessed poti",
+     10
+    ],
+    [
+     "wand of telepo",
+     10
+    ]
+   ]
+  },
+  "near": {
+   "n": 411,
+   "top": [
+    [
+     "blue dragon sc",
+     25
+    ],
+    [
+     "silver dragon ",
+     22
+    ],
+    [
+     "gray dragon sc",
+     22
+    ],
+    [
+     "magic marker",
+     11
+    ],
+    [
+     "orange dragon ",
+     10
+    ],
+    [
+     "",
+     10
+    ],
+    [
+     "bag of holding",
+     8
+    ],
+    [
+     "wand of polymo",
+     8
+    ],
+    [
+     "the orb of det",
+     7
+    ],
+    [
+     "rustproof magi",
+     7
+    ]
+   ]
+  }
+ },
+ "genocide": {
+  "ascended": {
+   "n": 417,
+   "top": [
+    [
+     "purple worm",
+     154
+    ],
+    [
+     ";",
+     57
+    ],
+    [
+     "l",
+     26
+    ],
+    [
+     "a",
+     11
+    ],
+    [
+     "h",
+     11
+    ],
+    [
+     "s",
+     10
+    ],
+    [
+     "nurse",
+     8
+    ],
+    [
+     "disenchanter",
+     7
+    ],
+    [
+     "[enter the nam",
+     5
+    ],
+    [
+     "silver dragon",
+     4
+    ]
+   ]
+  },
+  "near": {
+   "n": 135,
+   "top": [
+    [
+     "l",
+     19
+    ],
+    [
+     "h",
+     8
+    ],
+    [
+     ";",
+     6
+    ],
+    [
+     "[enter the nam",
+     6
+    ],
+    [
+     "purple worm",
+     6
+    ],
+    [
+     "lich",
+     5
+    ],
+    [
+     "r",
+     4
+    ],
+    [
+     "m",
+     4
+    ],
+    [
+     "arch-lich",
+     3
+    ],
+    [
+     "master lich",
+     3
+    ]
+   ]
+  }
+ },
+ "intrinsic": {
+  "ascended": {
+   "intrinsic_fire_res": [
+    [
+     "(unknown source)",
+     7
+    ],
+    [
+     "gelatinous cube",
+     4
+    ],
+    [
+     "red naga",
+     4
+    ],
+    [
+     "fire ant",
+     2
+    ],
+    [
+     "flesh golem",
+     1
+    ]
+   ],
+   "intrinsic_cold_res": [
+    [
+     "winter wolf cub",
+     9
+    ],
+    [
+     "winter wolf",
+     6
+    ],
+    [
+     "blue jelly",
+     4
+    ],
+    [
+     "yeti",
+     4
+    ],
+    [
+     "gelatinous cube",
+     4
+    ]
+   ],
+   "intrinsic_sleep_res": [
+    [
+     "(unknown source)",
+     20
+    ],
+    [
+     "Grey-elf",
+     10
+    ],
+    [
+     "Green-elf",
+     9
+    ],
+    [
+     "gelatinous cube",
+     4
+    ],
+    [
+     "Woodland-elf",
+     4
+    ]
+   ],
+   "intrinsic_shock_res": [
+    [
+     "gelatinous cube",
+     9
+    ],
+    [
+     "(unknown source)",
+     8
+    ],
+    [
+     "flesh golem",
+     2
+    ],
+    [
+     "blue dragon",
+     1
+    ]
+   ],
+   "intrinsic_poison_res": [
+    [
+     "(unknown source)",
+     12
+    ],
+    [
+     "white unicorn",
+     7
+    ],
+    [
+     "quivering blob",
+     6
+    ],
+    [
+     "shrieker",
+     3
+    ],
+    [
+     "killer bee",
+     3
+    ]
+   ],
+   "intrinsic_telepathy": [
+    [
+     "floating eye",
+     71
+    ],
+    [
+     "(unknown source)",
+     13
+    ],
+    [
+     "master mind flayer",
+     1
+    ]
+   ],
+   "intrinsic_teleport_control": [
+    [
+     "(unknown source)",
+     4
+    ],
+    [
+     "tengu",
+     2
+    ]
+   ],
+   "intrinsic_teleportitis": [
+    [
+     "leprechaun",
+     2
+    ],
+    [
+     "water nymph",
+     2
+    ],
+    [
+     "tengu",
+     1
+    ]
+   ]
+  },
+  "near": {
+   "intrinsic_telepathy": [
+    [
+     "floating eye",
+     102
+    ],
+    [
+     "(unknown source)",
+     14
+    ]
+   ],
+   "intrinsic_shock_res": [
+    [
+     "gelatinous cube",
+     8
+    ],
+    [
+     "(unknown source)",
+     6
+    ],
+    [
+     "blue dragon",
+     1
+    ],
+    [
+     "storm giant",
+     1
+    ],
+    [
+     "flesh golem",
+     1
+    ]
+   ],
+   "intrinsic_fire_res": [
+    [
+     "fire ant",
+     5
+    ],
+    [
+     "gelatinous cube",
+     5
+    ],
+    [
+     "red naga",
+     4
+    ],
+    [
+     "fire giant",
+     2
+    ],
+    [
+     "(unknown source)",
+     2
+    ]
+   ],
+   "intrinsic_cold_res": [
+    [
+     "winter wolf cub",
+     7
+    ],
+    [
+     "(unknown source)",
+     7
+    ],
+    [
+     "yeti",
+     6
+    ],
+    [
+     "gelatinous cube",
+     3
+    ],
+    [
+     "winter wolf",
+     3
+    ]
+   ],
+   "intrinsic_sleep_res": [
+    [
+     "Woodland-elf",
+     13
+    ],
+    [
+     "Grey-elf",
+     13
+    ],
+    [
+     "(unknown source)",
+     7
+    ],
+    [
+     "Green-elf",
+     4
+    ],
+    [
+     "gelatinous cube",
+     3
+    ]
+   ],
+   "intrinsic_poison_res": [
+    [
+     "shrieker",
+     13
+    ],
+    [
+     "(unknown source)",
+     11
+    ],
+    [
+     "giant spider",
+     7
+    ],
+    [
+     "gray unicorn",
+     6
+    ],
+    [
+     "giant beetle",
+     6
+    ]
+   ],
+   "intrinsic_teleportitis": [
+    [
+     "tengu",
+     3
+    ],
+    [
+     "leprechaun",
+     3
+    ],
+    [
+     "Wizard of Yendor's",
+     1
+    ],
+    [
+     "(unknown source)",
+     1
+    ]
+   ],
+   "intrinsic_teleport_control": [
+    [
+     "tengu",
+     5
+    ],
+    [
+     "(unknown source)",
+     1
+    ]
+   ]
+  }
+ },
+ "drops": {
+  "ascended": {
+   "n": 21436,
+   "top": [
+    [
+     "gold pieces",
+     420
+    ],
+    [
+     "amulet of yendor",
+     271
+    ],
+    [
+     "wand of digging",
+     250
+    ],
+    [
+     "pick-axe",
+     240
+    ],
+    [
+     "food rations",
+     190
+    ],
+    [
+     "bag",
+     179
+    ],
+    [
+     "potion",
+     157
+    ],
+    [
+     "orcish helm",
+     142
+    ],
+    [
+     "wand of digging (0:0)",
+     135
+    ],
+    [
+     "scrolls of teleportation",
+     128
+    ],
+    [
+     "scroll of create monster",
+     126
+    ],
+    [
+     "dagger",
+     126
+    ],
+    [
+     "pair of iron shoes",
+     114
+    ],
+    [
+     "scroll",
+     111
+    ],
+    [
+     "wand",
+     111
+    ],
+    [
+     "scrolls of create monster",
+     110
+    ],
+    [
+     "wand of create monster",
+     109
+    ],
+    [
+     "darts",
+     103
+    ],
+    [
+     "pair of hard shoes",
+     97
+    ],
+    [
+     "arrows",
+     93
+    ],
+    [
+     "daggers",
+     93
+    ],
+    [
+     "rocks",
+     93
+    ],
+    [
+     "dwarvish cloak",
+     85
+    ],
+    [
+     "scroll )",
+     85
+    ],
+    [
+     "scroll of teleportation",
+     84
+    ]
+   ]
+  },
+  "near": {
+   "n": 16308,
+   "top": [
+    [
+     "pick-axe",
+     264
+    ],
+    [
+     "gold pieces",
+     254
+    ],
+    [
+     "bag",
+     184
+    ],
+    [
+     "darts",
+     149
+    ],
+    [
+     "lamp",
+     127
+    ],
+    [
+     "dagger",
+     126
+    ],
+    [
+     "whistle",
+     106
+    ],
+    [
+     "daggers",
+     105
+    ],
+    [
+     "pair of iron shoes",
+     98
+    ],
+    [
+     "dwarvish cloak",
+     95
+    ],
+    [
+     "candles",
+     95
+    ],
+    [
+     "arrows",
+     93
+    ],
+    [
+     "scroll",
+     87
+    ],
+    [
+     "key",
+     87
+    ],
+    [
+     "potion",
+     85
+    ],
+    [
+     "orcish helm",
+     82
+    ],
+    [
+     "food rations",
+     80
+    ],
+    [
+     "rocks",
+     80
+    ],
+    [
+     "brass lantern",
+     69
+    ],
+    [
+     "wand",
+     69
+    ],
+    [
+     "orcish dagger",
+     67
+    ],
+    [
+     "crossbow bolts",
+     65
+    ],
+    [
+     "bow",
+     64
+    ],
+    [
+     "blindfold",
+     63
+    ],
+    [
+     "clear potion",
+     62
+    ]
+   ]
+  }
+ },
+ "shop": {
+  "ascended": {
+   "sold_over_1000": 47,
+   "bought_over_1000": 9,
+   "sold_n": 1387,
+   "bought_n": 1409
+  },
+  "near": {
+   "sold_over_1000": 24,
+   "bought_over_1000": 20,
+   "sold_n": 2591,
+   "bought_n": 1830
+  }
+ }
+}

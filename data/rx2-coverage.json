@@ -1,0 +1,42 @@
+{
+ "ascended": {
+  "games": 319,
+  "games_with_tty": 193,
+  "pieces": {
+   "tty": 413,
+   "none": 74,
+   "curses": 126
+  },
+  "turns": {
+   "tty": 1391302,
+   "none": 23262,
+   "curses": 857299
+  },
+  "turns_total": 2271863,
+  "share": {
+   "tty": 0.612,
+   "none": 0.01,
+   "curses": 0.377
+  }
+ },
+ "near": {
+  "games": 445,
+  "games_with_tty": 356,
+  "pieces": {
+   "tty": 431,
+   "none": 27,
+   "curses": 80
+  },
+  "turns": {
+   "tty": 1851689,
+   "none": 13778,
+   "curses": 336480
+  },
+  "turns_total": 2201947,
+  "share": {
+   "tty": 0.841,
+   "none": 0.006,
+   "curses": 0.153
+  }
+ }
+}

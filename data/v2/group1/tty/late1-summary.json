@@ -1,0 +1,3687 @@
+{
+ "cohort": {
+  "ascended": {
+   "games": 383,
+   "accounts": 130
+  },
+  "near": {
+   "games": 570,
+   "accounts": 248
+  }
+ },
+ "stages": {
+  "quest_enter": {
+   "label": "enter Quest (Home 1)",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.997,
+     "lo": 0.992,
+     "hi": 1.0,
+     "k": 382
+    },
+    "turn": {
+     "n": 382,
+     "accounts": 129,
+     "est": 24053.5,
+     "lo": 22731.0,
+     "hi": 25831
+    },
+    "turn_q": {
+     "n": 382,
+     "q1": 17775.5,
+     "med": 24053.5,
+     "q3": 32232.25
+    },
+    "xl_rank_lb": {
+     "n": 382,
+     "accounts": 129,
+     "est": 10.0,
+     "lo": 10.0,
+     "hi": 10.0
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.9,
+     "lo": 0.873,
+     "hi": 0.925,
+     "k": 513
+    },
+    "turn": {
+     "n": 513,
+     "accounts": 240,
+     "est": 20240,
+     "lo": 18882.0,
+     "hi": 21480
+    },
+    "turn_q": {
+     "n": 513,
+     "q1": 14647.0,
+     "med": 20240.0,
+     "q3": 27416.0
+    },
+    "xl_rank_lb": {
+     "n": 513,
+     "accounts": 240,
+     "est": 10,
+     "lo": 10.0,
+     "hi": 10
+    }
+   }
+  },
+  "quest_access": {
+   "label": "leader grants access",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.995,
+     "lo": 0.988,
+     "hi": 1.0,
+     "k": 381
+    },
+    "turn": {
+     "n": 381,
+     "accounts": 129,
+     "est": 32440,
+     "lo": 30674,
+     "hi": 34182
+    },
+    "turn_q": {
+     "n": 381,
+     "q1": 26836.0,
+     "med": 32440.0,
+     "q3": 40015.0
+    },
+    "xl_rank_lb": {
+     "n": 381,
+     "accounts": 129,
+     "est": 14,
+     "lo": 14.0,
+     "hi": 14.0
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.719,
+     "lo": 0.682,
+     "hi": 0.757,
+     "k": 410
+    },
+    "turn": {
+     "n": 410,
+     "accounts": 205,
+     "est": 29241.0,
+     "lo": 27979.0,
+     "hi": 31436.0
+    },
+    "turn_q": {
+     "n": 410,
+     "q1": 23958.25,
+     "med": 29241.0,
+     "q3": 36677.25
+    },
+    "xl_rank_lb": {
+     "n": 410,
+     "accounts": 205,
+     "est": 14.0,
+     "lo": 14,
+     "hi": 14.0
+    }
+   }
+  },
+  "quest_artifact": {
+   "label": "find quest artifact",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.997,
+     "lo": 0.992,
+     "hi": 1.0,
+     "k": 382
+    },
+    "turn": {
+     "n": 382,
+     "accounts": 129,
+     "est": 34313.5,
+     "lo": 32556.0,
+     "hi": 36348
+    },
+    "turn_q": {
+     "n": 382,
+     "q1": 28386.5,
+     "med": 34313.5,
+     "q3": 42498.5
+    },
+    "xl_rank_lb": {
+     "n": 382,
+     "accounts": 129,
+     "est": 14.0,
+     "lo": 14,
+     "hi": 14
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.667,
+     "lo": 0.627,
+     "hi": 0.708,
+     "k": 380
+    },
+    "turn": {
+     "n": 380,
+     "accounts": 195,
+     "est": 31312.5,
+     "lo": 29402.5,
+     "hi": 33436.0
+    },
+    "turn_q": {
+     "n": 380,
+     "q1": 25154.0,
+     "med": 31312.5,
+     "q3": 39069.5
+    },
+    "xl_rank_lb": {
+     "n": 380,
+     "accounts": 195,
+     "est": 14.0,
+     "lo": 14.0,
+     "hi": 14
+    }
+   }
+  },
+  "bell": {
+   "label": "Quest done (Bell of Opening)",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.997,
+     "lo": 0.992,
+     "hi": 1.0,
+     "k": 382
+    },
+    "turn": {
+     "n": 382,
+     "accounts": 129,
+     "est": 34448.0,
+     "lo": 32601,
+     "hi": 36595.0
+    },
+    "turn_q": {
+     "n": 382,
+     "q1": 28517.75,
+     "med": 34448.0,
+     "q3": 42807.75
+    },
+    "xl_rank_lb": {
+     "n": 382,
+     "accounts": 129,
+     "est": 14.0,
+     "lo": 14,
+     "hi": 14
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.646,
+     "lo": 0.606,
+     "hi": 0.685,
+     "k": 368
+    },
+    "turn": {
+     "n": 368,
+     "accounts": 192,
+     "est": 31624.5,
+     "lo": 29423,
+     "hi": 33648.0
+    },
+    "turn_q": {
+     "n": 368,
+     "q1": 25194.25,
+     "med": 31624.5,
+     "q3": 39161.5
+    },
+    "xl_rank_lb": {
+     "n": 368,
+     "accounts": 192,
+     "est": 14.0,
+     "lo": 14,
+     "hi": 14
+    }
+   }
+  },
+  "medusa": {
+   "label": "kill Medusa",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.99,
+     "lo": 0.979,
+     "hi": 0.997,
+     "k": 379
+    },
+    "turn": {
+     "n": 379,
+     "accounts": 126,
+     "est": 31825,
+     "lo": 30080,
+     "hi": 33878
+    },
+    "turn_q": {
+     "n": 379,
+     "q1": 26001.5,
+     "med": 31825.0,
+     "q3": 40165.0
+    },
+    "xl_rank_lb": {
+     "n": 379,
+     "accounts": 126,
+     "est": 14,
+     "lo": 14.0,
+     "hi": 14
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.961,
+     "lo": 0.925,
+     "hi": 0.986,
+     "k": 548
+    },
+    "turn": {
+     "n": 548,
+     "accounts": 246,
+     "est": 29277.5,
+     "lo": 27555.0,
+     "hi": 30220
+    },
+    "turn_q": {
+     "n": 548,
+     "q1": 22654.25,
+     "med": 29277.5,
+     "q3": 35922.25
+    },
+    "xl_rank_lb": {
+     "n": 548,
+     "accounts": 246,
+     "est": 10.0,
+     "lo": 10.0,
+     "hi": 10.0
+    }
+   }
+  },
+  "gehennom": {
+   "label": "enter Gehennom (Valley)",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.997,
+     "lo": 0.992,
+     "hi": 1.0,
+     "k": 382
+    },
+    "turn": {
+     "n": 382,
+     "accounts": 129,
+     "est": 37284.0,
+     "lo": 34667.0,
+     "hi": 39181
+    },
+    "turn_q": {
+     "n": 382,
+     "q1": 30689.75,
+     "med": 37284.0,
+     "q3": 46967.5
+    },
+    "xl_rank_lb": {
+     "n": 382,
+     "accounts": 129,
+     "est": 14.0,
+     "lo": 14.0,
+     "hi": 14
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.661,
+     "lo": 0.621,
+     "hi": 0.698,
+     "k": 377
+    },
+    "turn": {
+     "n": 377,
+     "accounts": 196,
+     "est": 34454,
+     "lo": 32937,
+     "hi": 35990.0
+    },
+    "turn_q": {
+     "n": 377,
+     "q1": 26439.0,
+     "med": 34454.0,
+     "q3": 41859.0
+    },
+    "xl_rank_lb": {
+     "n": 377,
+     "accounts": 196,
+     "est": 14,
+     "lo": 14,
+     "hi": 14
+    }
+   }
+  },
+  "vlad": {
+   "label": "destroy Vlad",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.987,
+     "lo": 0.975,
+     "hi": 0.997,
+     "k": 378
+    },
+    "turn": {
+     "n": 378,
+     "accounts": 129,
+     "est": 46569.0,
+     "lo": 43602,
+     "hi": 50290.0
+    },
+    "turn_q": {
+     "n": 378,
+     "q1": 37881.0,
+     "med": 46569.0,
+     "q3": 58808.5
+    },
+    "xl_rank_lb": {
+     "n": 378,
+     "accounts": 129,
+     "est": 18.0,
+     "lo": 18.0,
+     "hi": 18
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.316,
+     "lo": 0.279,
+     "hi": 0.35,
+     "k": 180
+    },
+    "turn": {
+     "n": 180,
+     "accounts": 113,
+     "est": 45021.5,
+     "lo": 42345.0,
+     "hi": 48755.0
+    },
+    "turn_q": {
+     "n": 180,
+     "q1": 36320.5,
+     "med": 45021.5,
+     "q3": 54199.5
+    },
+    "xl_rank_lb": {
+     "n": 180,
+     "accounts": 113,
+     "est": 18.0,
+     "lo": 18,
+     "hi": 18.0
+    }
+   }
+  },
+  "wizard": {
+   "label": "kill the Wizard",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 0.995,
+     "lo": 0.988,
+     "hi": 1.0,
+     "k": 381
+    },
+    "turn": {
+     "n": 381,
+     "accounts": 129,
+     "est": 52702,
+     "lo": 48999.0,
+     "hi": 56526
+    },
+    "turn_q": {
+     "n": 381,
+     "q1": 42385.0,
+     "med": 52702.0,
+     "q3": 65832.0
+    },
+    "xl_rank_lb": {
+     "n": 381,
+     "accounts": 129,
+     "est": 22,
+     "lo": 18.0,
+     "hi": 22
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.246,
+     "lo": 0.213,
+     "hi": 0.278,
+     "k": 140
+    },
+    "turn": {
+     "n": 140,
+     "accounts": 95,
+     "est": 48519.0,
+     "lo": 44695.0,
+     "hi": 53295.0
+    },
+    "turn_q": {
+     "n": 140,
+     "q1": 39748.75,
+     "med": 48519.0,
+     "q3": 60542.5
+    },
+    "xl_rank_lb": {
+     "n": 140,
+     "accounts": 95,
+     "est": 18.0,
+     "lo": 18.0,
+     "hi": 18
+    }
+   }
+  },
+  "astral": {
+   "label": "enter Astral Plane",
+   "ascended": {
+    "reached": {
+     "n": 383,
+     "accounts": 130,
+     "est": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "k": 383
+    },
+    "turn": {
+     "n": 383,
+     "accounts": 130,
+     "est": 56152,
+     "lo": 52277,
+     "hi": 60092.0
+    },
+    "turn_q": {
+     "n": 383,
+     "q1": 45196.5,
+     "med": 56152.0,
+     "q3": 68656.5
+    },
+    "xl_rank_lb": {
+     "n": 383,
+     "accounts": 130,
+     "est": 22,
+     "lo": 22,
+     "hi": 22.0
+    }
+   },
+   "near": {
+    "reached": {
+     "n": 570,
+     "accounts": 248,
+     "est": 0.135,
+     "lo": 0.11,
+     "hi": 0.162,
+     "k": 77
+    },
+    "turn": {
+     "n": 77,
+     "accounts": 59,
+     "est": 50551,
+     "lo": 45877.0,
+     "hi": 55021
+    },
+    "turn_q": {
+     "n": 77,
+     "q1": 42750.0,
+     "med": 50551.0,
+     "q3": 61974.0
+    },
+    "xl_rank_lb": {
+     "n": 77,
+     "accounts": 59,
+     "est": 18,
+     "lo": 18,
+     "hi": 22.0
+    }
+   }
+  }
+ },
+ "quest_livelog": {
+  "ascended": {
+   "entered": 382,
+   "entry_to_access": {
+    "n": 381,
+    "q1": 349.0,
+    "med": 7312.0,
+    "q3": 13410.0
+   },
+   "access_to_bell": {
+    "n": 381,
+    "q1": 889.0,
+    "med": 1324.0,
+    "q3": 2476.0
+   },
+   "entry_to_bell": {
+    "n": 382,
+    "q1": 2658.75,
+    "med": 10042.5,
+    "q3": 16458.25
+   },
+   "access_share": {
+    "n": 382,
+    "accounts": 129,
+    "est": 0.997,
+    "lo": 0.992,
+    "hi": 1.0,
+    "k": 381
+   },
+   "completed_share": {
+    "n": 382,
+    "accounts": 129,
+    "est": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "k": 382
+   },
+   "expelled": 1,
+   "deepest_level": {
+    "5": 197,
+    "6": 185
+   },
+   "artifact_on_floor": 260,
+   "artifact_from_monster": 122,
+   "nemesis": [
+    [
+     "the Dark One",
+     51
+    ],
+    [
+     "Lord Surtur",
+     39
+    ],
+    [
+     "the Master of Thieves",
+     36
+    ],
+    [
+     "Thoth Amon",
+     24
+    ],
+    [
+     "the Master Assassin",
+     20
+    ],
+    [
+     "Ixoth",
+     19
+    ],
+    [
+     "Ashikaga Takauji",
+     18
+    ],
+    [
+     "the Minion of Huhetotl",
+     15
+    ],
+    [
+     "Scorpius",
+     11
+    ],
+    [
+     "the Cyclops",
+     10
+    ],
+    [
+     "Master Kaen",
+     9
+    ],
+    [
+     "the Chromatic Dragon",
+     8
+    ],
+    [
+     "Nalzok",
+     4
+    ]
+   ]
+  },
+  "near": {
+   "entered": 513,
+   "entry_to_access": {
+    "n": 410,
+    "q1": 255.25,
+    "med": 6217.5,
+    "q3": 13485.25
+   },
+   "access_to_bell": {
+    "n": 367,
+    "q1": 877.0,
+    "med": 1307.0,
+    "q3": 2182.0
+   },
+   "entry_to_bell": {
+    "n": 368,
+    "q1": 1832.0,
+    "med": 8157.5,
+    "q3": 15305.75
+   },
+   "access_share": {
+    "n": 513,
+    "accounts": 240,
+    "est": 0.799,
+    "lo": 0.765,
+    "hi": 0.832,
+    "k": 410
+   },
+   "completed_share": {
+    "n": 513,
+    "accounts": 240,
+    "est": 0.717,
+    "lo": 0.68,
+    "hi": 0.754,
+    "k": 368
+   },
+   "expelled": 0,
+   "deepest_level": {
+    "1": 103,
+    "2": 3,
+    "3": 6,
+    "4": 3,
+    "5": 204,
+    "6": 194
+   },
+   "artifact_on_floor": 255,
+   "artifact_from_monster": 125,
+   "nemesis": [
+    [
+     "the Dark One",
+     75
+    ],
+    [
+     "Lord Surtur",
+     53
+    ],
+    [
+     "Thoth Amon",
+     29
+    ],
+    [
+     "Ashikaga Takauji",
+     22
+    ],
+    [
+     "the Master Assassin",
+     19
+    ],
+    [
+     "Master Kaen",
+     15
+    ],
+    [
+     "the Master of Thieves",
+     13
+    ],
+    [
+     "Ixoth",
+     11
+    ],
+    [
+     "the Minion of Huhetotl",
+     10
+    ],
+    [
+     "the Cyclops",
+     6
+    ],
+    [
+     "Nalzok",
+     5
+    ],
+    [
+     "the Chromatic Dragon",
+     3
+    ],
+    [
+     "Scorpius",
+     1
+    ]
+   ]
+  }
+ },
+ "order": {
+  "ascended": {
+   "quest_entry_before_medusa": {
+    "n": 379,
+    "accounts": 126,
+    "est": 0.789,
+    "lo": 0.743,
+    "hi": 0.837,
+    "k": 299
+   },
+   "quest_done_before_gehennom": {
+    "n": 382,
+    "accounts": 129,
+    "est": 0.688,
+    "lo": 0.629,
+    "hi": 0.747,
+    "k": 263
+   },
+   "quest_entry_minus_medusa": {
+    "n": 379,
+    "q1": -13553.5,
+    "med": -7551.0,
+    "q3": -2581.0
+   },
+   "gehennom_minus_medusa": {
+    "n": 379,
+    "q1": 1654.5,
+    "med": 3843.0,
+    "q3": 8231.5
+   },
+   "n_both": 379
+  },
+  "near": {
+   "quest_entry_before_medusa": {
+    "n": 496,
+    "accounts": 239,
+    "est": 0.831,
+    "lo": 0.8,
+    "hi": 0.86,
+    "k": 412
+   },
+   "quest_done_before_gehennom": {
+    "n": 328,
+    "accounts": 179,
+    "est": 0.741,
+    "lo": 0.699,
+    "hi": 0.783,
+    "k": 243
+   },
+   "quest_entry_minus_medusa": {
+    "n": 496,
+    "q1": -14033.0,
+    "med": -8244.5,
+    "q3": -3451.0
+   },
+   "gehennom_minus_medusa": {
+    "n": 355,
+    "q1": 1648.5,
+    "med": 3734.0,
+    "q3": 7966.0
+   },
+   "n_both": 496
+  }
+ },
+ "wishes_livelog": {
+  "ascended": {
+   "games_with_wish": 351,
+   "games": 383,
+   "wish_count": {
+    "n": 351,
+    "q1": 4.0,
+    "med": 5.0,
+    "q3": 7.0
+   },
+   "first_wish_turn": {
+    "n": 351,
+    "q1": 9159.5,
+    "med": 23736.0,
+    "q3": 36775.5
+   },
+   "first_where": {
+    "before Medusa": 219,
+    "after Gehennom entry": 50,
+    "between Medusa and Gehennom": 79,
+    "unplaced": 3
+   },
+   "window_wishes": {
+    "n": 348,
+    "q1": 0.0,
+    "med": 1.0,
+    "q3": 2.0
+   },
+   "before_medusa_wishes": {
+    "n": 351,
+    "q1": 0.0,
+    "med": 1.0,
+    "q3": 2.0
+   },
+   "after_gehennom_wishes": {
+    "n": 351,
+    "q1": 2.0,
+    "med": 3.0,
+    "q3": 4.0
+   },
+   "xlog_wish_cnt": {
+    "n": 383,
+    "q1": 3.0,
+    "med": 5.0,
+    "q3": 7.0
+   }
+  },
+  "near": {
+   "games_with_wish": 429,
+   "games": 570,
+   "wish_count": {
+    "n": 429,
+    "q1": 2.0,
+    "med": 3.0,
+    "q3": 5.0
+   },
+   "first_wish_turn": {
+    "n": 429,
+    "q1": 5689.0,
+    "med": 13210.0,
+    "q3": 27644.0
+   },
+   "first_where": {
+    "before Medusa": 305,
+    "between Medusa and Gehennom": 55,
+    "after Gehennom entry": 41,
+    "unplaced": 28
+   },
+   "window_wishes": {
+    "n": 401,
+    "q1": 0.0,
+    "med": 0.0,
+    "q3": 2.0
+   },
+   "before_medusa_wishes": {
+    "n": 429,
+    "q1": 0.0,
+    "med": 1.0,
+    "q3": 2.0
+   },
+   "after_gehennom_wishes": {
+    "n": 429,
+    "q1": 0.0,
+    "med": 0.0,
+    "q3": 2.0
+   },
+   "xlog_wish_cnt": {
+    "n": 570,
+    "q1": 1.0,
+    "med": 2.0,
+    "q3": 4.0
+   }
+  }
+ },
+ "coverage": {
+  "ascended": {
+   "games": 196,
+   "with_dumplog": 188,
+   "quest_observed": 18,
+   "quest_entry_arrival_seen": 17,
+   "medusa_level_resolved": 18,
+   "medusa_level_observed>=30msgs": 15,
+   "castle_level_resolved": 188,
+   "castle_level_observed": 68,
+   "castle_level_observed>=300turns": 13
+  },
+  "near": {
+   "games": 357,
+   "with_dumplog": 197,
+   "quest_observed": 41,
+   "quest_entry_arrival_seen": 40,
+   "medusa_level_resolved": 44,
+   "medusa_level_observed>=30msgs": 39,
+   "castle_level_resolved": 154,
+   "castle_level_observed": 52,
+   "castle_level_observed>=300turns": 17
+  }
+ },
+ "quest_arrival": {
+  "ascended": {
+   "n": 17,
+   "accounts": 13,
+   "turn": {
+    "n": 17,
+    "accounts": 13,
+    "est": 27473,
+    "lo": 20952.0,
+    "hi": 38094
+   },
+   "xl": {
+    "n": 17,
+    "accounts": 13,
+    "est": 14,
+    "lo": 11,
+    "hi": 15.0
+   },
+   "hp": {
+    "n": 17,
+    "accounts": 13,
+    "est": 143,
+    "lo": 128,
+    "hi": 159.0
+   },
+   "maxhp": {
+    "n": 17,
+    "accounts": 13,
+    "est": 143,
+    "lo": 137,
+    "hi": 176
+   },
+   "hp_frac": {
+    "n": 17,
+    "accounts": 13,
+    "est": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 17,
+    "accounts": 13,
+    "est": -21,
+    "lo": -24.0,
+    "hi": -15
+   },
+   "hp_below_half": {
+    "n": 17,
+    "accounts": 13,
+    "est": 0.059,
+    "lo": 0.0,
+    "hi": 0.176,
+    "k": 1
+   },
+   "pet_adjacent": {
+    "n": 17,
+    "accounts": 13,
+    "est": 0.059,
+    "lo": 0.0,
+    "hi": 0.176,
+    "k": 1
+   },
+   "pet_highlighted": {
+    "n": 17,
+    "accounts": 13,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   }
+  },
+  "near": {
+   "n": 40,
+   "accounts": 26,
+   "turn": {
+    "n": 40,
+    "accounts": 26,
+    "est": 21756.0,
+    "lo": 14665.5,
+    "hi": 22901
+   },
+   "xl": {
+    "n": 40,
+    "accounts": 26,
+    "est": 12.0,
+    "lo": 11.0,
+    "hi": 13
+   },
+   "hp": {
+    "n": 40,
+    "accounts": 26,
+    "est": 110.0,
+    "lo": 102.0,
+    "hi": 126.0
+   },
+   "maxhp": {
+    "n": 40,
+    "accounts": 26,
+    "est": 116.5,
+    "lo": 108,
+    "hi": 131.0
+   },
+   "hp_frac": {
+    "n": 40,
+    "accounts": 26,
+    "est": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 40,
+    "accounts": 26,
+    "est": -9.0,
+    "lo": -12.0,
+    "hi": -6.0
+   },
+   "hp_below_half": {
+    "n": 40,
+    "accounts": 26,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_adjacent": {
+    "n": 40,
+    "accounts": 26,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_highlighted": {
+    "n": 40,
+    "accounts": 26,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   }
+  },
+  "portal_level": {
+   "ascended": {
+    "13": 3,
+    "12": 1,
+    "14": 6,
+    "15": 4,
+    "16": 1,
+    "8": 1,
+    "11": 1
+   },
+   "near": {
+    "14": 6,
+    "13": 9,
+    "15": 8,
+    "12": 10,
+    "11": 2,
+    "7": 1,
+    "16": 4
+   }
+  },
+  "xl_distribution": {
+   "ascended": {
+    "10": 1,
+    "11": 4,
+    "13": 1,
+    "14": 3,
+    "15": 3,
+    "16": 1,
+    "17": 1,
+    "21": 1,
+    "26": 1,
+    "30": 1
+   },
+   "near": {
+    "9": 2,
+    "10": 7,
+    "11": 9,
+    "12": 4,
+    "13": 4,
+    "14": 8,
+    "15": 2,
+    "16": 1,
+    "17": 2,
+    "24": 1
+   }
+  }
+ },
+ "quest_text": {
+  "assignquest": {
+   "ascended": {
+    "games": 7,
+    "events": 7,
+    "xl": {
+     "n": 7,
+     "q1": 15.0,
+     "med": 16.0,
+     "q3": 19.5
+    },
+    "turn": {
+     "n": 7,
+     "q1": 35650.5,
+     "med": 37396.0,
+     "q3": 46243.5
+    }
+   },
+   "near": {
+    "games": 5,
+    "events": 5,
+    "xl": {
+     "n": 5,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 5,
+     "q1": 22446.0,
+     "med": 28884.0,
+     "q3": 35589.0
+    }
+   }
+  },
+  "badlevel": {
+   "ascended": {
+    "games": 0,
+    "events": 0,
+    "xl": null,
+    "turn": null
+   },
+   "near": {
+    "games": 4,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 11.0,
+     "med": 11.5,
+     "q3": 12.0
+    },
+    "turn": {
+     "n": 4,
+     "q1": 19870.0,
+     "med": 22514.5,
+     "q3": 23422.5
+    }
+   }
+  },
+  "firsttime": {
+   "ascended": {
+    "games": 6,
+    "events": 6,
+    "xl": {
+     "n": 6,
+     "q1": 11.0,
+     "med": 12.5,
+     "q3": 14.75
+    },
+    "turn": {
+     "n": 6,
+     "q1": 19422.5,
+     "med": 27322.0,
+     "q3": 36377.25
+    }
+   },
+   "near": {
+    "games": 14,
+    "events": 14,
+    "xl": {
+     "n": 14,
+     "q1": 10.0,
+     "med": 11.0,
+     "q3": 12.0
+    },
+    "turn": {
+     "n": 14,
+     "q1": 12249.75,
+     "med": 18337.0,
+     "q3": 23435.25
+    }
+   }
+  },
+  "goal_alt": {
+   "ascended": {
+    "games": 5,
+    "events": 5,
+    "xl": {
+     "n": 5,
+     "q1": 13.0,
+     "med": 14.0,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 5,
+     "q1": 26982.0,
+     "med": 34546.0,
+     "q3": 38132.0
+    }
+   },
+   "near": {
+    "games": 4,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 13.75,
+     "med": 14.5,
+     "q3": 15.25
+    },
+    "turn": {
+     "n": 4,
+     "q1": 22063.75,
+     "med": 28386.5,
+     "q3": 35953.75
+    }
+   }
+  },
+  "goal_first": {
+   "ascended": {
+    "games": 12,
+    "events": 12,
+    "xl": {
+     "n": 12,
+     "q1": 14.75,
+     "med": 16.0,
+     "q3": 17.25
+    },
+    "turn": {
+     "n": 12,
+     "q1": 28838.0,
+     "med": 35026.0,
+     "q3": 38135.0
+    }
+   },
+   "near": {
+    "games": 14,
+    "events": 15,
+    "xl": {
+     "n": 15,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 15.5
+    },
+    "turn": {
+     "n": 15,
+     "q1": 22286.0,
+     "med": 29279.0,
+     "q3": 36464.5
+    }
+   }
+  },
+  "goal_next": {
+   "ascended": {
+    "games": 6,
+    "events": 10,
+    "xl": {
+     "n": 10,
+     "q1": 14.25,
+     "med": 15.5,
+     "q3": 16.0
+    },
+    "turn": {
+     "n": 10,
+     "q1": 35405.0,
+     "med": 35836.5,
+     "q3": 38348.75
+    }
+   },
+   "near": {
+    "games": 4,
+    "events": 5,
+    "xl": {
+     "n": 5,
+     "q1": 15.0,
+     "med": 16.0,
+     "q3": 17.0
+    },
+    "turn": {
+     "n": 5,
+     "q1": 36295.0,
+     "med": 36645.0,
+     "q3": 47598.0
+    }
+   }
+  },
+  "gotit": {
+   "ascended": {
+    "games": 13,
+    "events": 13,
+    "xl": {
+     "n": 13,
+     "q1": 15.0,
+     "med": 16.0,
+     "q3": 18.0
+    },
+    "turn": {
+     "n": 13,
+     "q1": 32920.0,
+     "med": 36091.0,
+     "q3": 39426.0
+    }
+   },
+   "near": {
+    "games": 9,
+    "events": 9,
+    "xl": {
+     "n": 9,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 17.0
+    },
+    "turn": {
+     "n": 9,
+     "q1": 23508.0,
+     "med": 30270.0,
+     "q3": 46297.0
+    }
+   }
+  },
+  "killed_nemesis": {
+   "ascended": {
+    "games": 9,
+    "events": 9,
+    "xl": {
+     "n": 9,
+     "q1": 16.0,
+     "med": 17.0,
+     "q3": 17.0
+    },
+    "turn": {
+     "n": 9,
+     "q1": 28287.0,
+     "med": 34853.0,
+     "q3": 36073.0
+    }
+   },
+   "near": {
+    "games": 10,
+    "events": 10,
+    "xl": {
+     "n": 10,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 16.5
+    },
+    "turn": {
+     "n": 10,
+     "q1": 23541.0,
+     "med": 33615.5,
+     "q3": 45836.25
+    }
+   }
+  },
+  "leader_first": {
+   "ascended": {
+    "games": 4,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 14.0,
+     "med": 15.0,
+     "q3": 17.25
+    },
+    "turn": {
+     "n": 4,
+     "q1": 24948.75,
+     "med": 31795.0,
+     "q3": 49048.5
+    }
+   },
+   "near": {
+    "games": 8,
+    "events": 8,
+    "xl": {
+     "n": 8,
+     "q1": 11.75,
+     "med": 13.0,
+     "q3": 14.0
+    },
+    "turn": {
+     "n": 8,
+     "q1": 12649.75,
+     "med": 22771.5,
+     "q3": 30603.0
+    }
+   }
+  },
+  "leader_next": {
+   "ascended": {
+    "games": 2,
+    "events": 2,
+    "xl": {
+     "n": 2,
+     "q1": 14.5,
+     "med": 15.0,
+     "q3": 15.5
+    },
+    "turn": {
+     "n": 2,
+     "q1": 29082.25,
+     "med": 30912.5,
+     "q3": 32742.75
+    }
+   },
+   "near": {
+    "games": 1,
+    "events": 1,
+    "xl": {
+     "n": 1,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 14.0
+    },
+    "turn": {
+     "n": 1,
+     "q1": 28884.0,
+     "med": 28884.0,
+     "q3": 28884.0
+    }
+   }
+  },
+  "locate_first": {
+   "ascended": {
+    "games": 3,
+    "events": 3,
+    "xl": {
+     "n": 3,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 17.5
+    },
+    "turn": {
+     "n": 3,
+     "q1": 37527.0,
+     "med": 38309.0,
+     "q3": 62623.5
+    }
+   },
+   "near": {
+    "games": 2,
+    "events": 2,
+    "xl": {
+     "n": 2,
+     "q1": 14.25,
+     "med": 14.5,
+     "q3": 14.75
+    },
+    "turn": {
+     "n": 2,
+     "q1": 20178.5,
+     "med": 25071.0,
+     "q3": 29963.5
+    }
+   }
+  },
+  "locate_next": {
+   "ascended": {
+    "games": 3,
+    "events": 7,
+    "xl": {
+     "n": 7,
+     "q1": 16.0,
+     "med": 16.0,
+     "q3": 23.0
+    },
+    "turn": {
+     "n": 7,
+     "q1": 20072.0,
+     "med": 20110.0,
+     "q3": 37099.5
+    }
+   },
+   "near": {
+    "games": 3,
+    "events": 3,
+    "xl": {
+     "n": 3,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 15.5
+    },
+    "turn": {
+     "n": 3,
+     "q1": 26133.0,
+     "med": 29395.0,
+     "q3": 38471.0
+    }
+   }
+  },
+  "nemesis_first": {
+   "ascended": {
+    "games": 3,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 13.75,
+     "med": 14.0,
+     "q3": 18.0
+    },
+    "turn": {
+     "n": 4,
+     "q1": 27771.0,
+     "med": 32289.0,
+     "q3": 37561.25
+    }
+   },
+   "near": {
+    "games": 8,
+    "events": 10,
+    "xl": {
+     "n": 10,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 10,
+     "q1": 23516.25,
+     "med": 25719.0,
+     "q3": 42514.75
+    }
+   }
+  },
+  "nemesis_next": {
+   "ascended": {
+    "games": 2,
+    "events": 2,
+    "xl": {
+     "n": 2,
+     "q1": 14.5,
+     "med": 15.0,
+     "q3": 15.5
+    },
+    "turn": {
+     "n": 2,
+     "q1": 27955.75,
+     "med": 28059.5,
+     "q3": 28163.25
+    }
+   },
+   "near": {
+    "games": 2,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 14.0,
+     "med": 14.5,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 4,
+     "q1": 23556.75,
+     "med": 26598.0,
+     "q3": 29639.0
+    }
+   }
+  },
+  "nemesis_other": {
+   "ascended": {
+    "games": 1,
+    "events": 1,
+    "xl": {
+     "n": 1,
+     "q1": 14.0,
+     "med": 14.0,
+     "q3": 14.0
+    },
+    "turn": {
+     "n": 1,
+     "q1": 28283.0,
+     "med": 28283.0,
+     "q3": 28283.0
+    }
+   },
+   "near": {
+    "games": 2,
+    "events": 4,
+    "xl": {
+     "n": 4,
+     "q1": 14.75,
+     "med": 15.0,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 4,
+     "q1": 23575.0,
+     "med": 23589.5,
+     "q3": 24682.5
+    }
+   }
+  },
+  "nexttime": {
+   "ascended": {
+    "games": 8,
+    "events": 18,
+    "xl": {
+     "n": 18,
+     "q1": 13.25,
+     "med": 14.0,
+     "q3": 15.75
+    },
+    "turn": {
+     "n": 18,
+     "q1": 28607.25,
+     "med": 34758.5,
+     "q3": 36179.5
+    }
+   },
+   "near": {
+    "games": 13,
+    "events": 16,
+    "xl": {
+     "n": 16,
+     "q1": 11.0,
+     "med": 13.0,
+     "q3": 14.0
+    },
+    "turn": {
+     "n": 16,
+     "q1": 22269.25,
+     "med": 23606.0,
+     "q3": 34258.0
+    }
+   }
+  },
+  "offeredit": {
+   "ascended": {
+    "games": 7,
+    "events": 7,
+    "xl": {
+     "n": 7,
+     "q1": 14.5,
+     "med": 15.0,
+     "q3": 17.0
+    },
+    "turn": {
+     "n": 7,
+     "q1": 30829.0,
+     "med": 35683.0,
+     "q3": 37690.0
+    }
+   },
+   "near": {
+    "games": 8,
+    "events": 8,
+    "xl": {
+     "n": 8,
+     "q1": 14.0,
+     "med": 14.5,
+     "q3": 16.25
+    },
+    "turn": {
+     "n": 8,
+     "q1": 29117.75,
+     "med": 37231.0,
+     "q3": 45304.0
+    }
+   }
+  },
+  "posthanks": {
+   "ascended": {
+    "games": 4,
+    "events": 8,
+    "xl": {
+     "n": 8,
+     "q1": 15.0,
+     "med": 15.0,
+     "q3": 17.0
+    },
+    "turn": {
+     "n": 8,
+     "q1": 33863.5,
+     "med": 37356.0,
+     "q3": 39029.25
+    }
+   },
+   "near": {
+    "games": 5,
+    "events": 20,
+    "xl": {
+     "n": 20,
+     "q1": 13.0,
+     "med": 13.0,
+     "q3": 14.0
+    },
+    "turn": {
+     "n": 20,
+     "q1": 33662.5,
+     "med": 48663.5,
+     "q3": 48669.25
+    }
+   }
+  },
+  "quest_portal": {
+   "ascended": {
+    "games": 14,
+    "events": 56,
+    "xl": {
+     "n": 56,
+     "q1": 10.0,
+     "med": 11.0,
+     "q3": 12.0
+    },
+    "turn": {
+     "n": 56,
+     "q1": 14469.0,
+     "med": 19062.0,
+     "q3": 21427.0
+    }
+   },
+   "near": {
+    "games": 33,
+    "events": 131,
+    "xl": {
+     "n": 131,
+     "q1": 9.0,
+     "med": 10.0,
+     "q3": 11.0
+    },
+    "turn": {
+     "n": 131,
+     "q1": 7177.0,
+     "med": 11470.0,
+     "q3": 14829.5
+    }
+   }
+  },
+  "quest_portal_again": {
+   "ascended": {
+    "games": 26,
+    "events": 107,
+    "xl": {
+     "n": 107,
+     "q1": 12.0,
+     "med": 14.0,
+     "q3": 15.0
+    },
+    "turn": {
+     "n": 107,
+     "q1": 24129.5,
+     "med": 28163.0,
+     "q3": 35990.0
+    }
+   },
+   "near": {
+    "games": 49,
+    "events": 133,
+    "xl": {
+     "n": 133,
+     "q1": 11.0,
+     "med": 11.0,
+     "q3": 13.0
+    },
+    "turn": {
+     "n": 133,
+     "q1": 12091.0,
+     "med": 19048.0,
+     "q3": 28821.0
+    }
+   }
+  },
+  "quest_portal_demand": {
+   "ascended": {
+    "games": 3,
+    "events": 3,
+    "xl": {
+     "n": 3,
+     "q1": 19.0,
+     "med": 21.0,
+     "q3": 25.5
+    },
+    "turn": {
+     "n": 3,
+     "q1": 65451.0,
+     "med": 79318.0,
+     "q3": 82998.5
+    }
+   },
+   "near": {
+    "games": 3,
+    "events": 19,
+    "xl": {
+     "n": 19,
+     "q1": 10.0,
+     "med": 12.0,
+     "q3": 13.0
+    },
+    "turn": {
+     "n": 19,
+     "q1": 12646.0,
+     "med": 14612.0,
+     "q3": 16648.0
+    }
+   }
+  }
+ },
+ "quest_levels": {
+  "ascended": {
+   "1": {
+    "games": 17,
+    "observed_turns": {
+     "n": 17,
+     "q1": 184.0,
+     "med": 281.0,
+     "q3": 415.0
+    },
+    "min_hp_frac": {
+     "n": 17,
+     "q1": 0.85,
+     "med": 0.93,
+     "q3": 0.97
+    },
+    "games_below_third": 0
+   },
+   "2": {
+    "games": 14,
+    "observed_turns": {
+     "n": 14,
+     "q1": 134.75,
+     "med": 191.5,
+     "q3": 271.25
+    },
+    "min_hp_frac": {
+     "n": 14,
+     "q1": 0.86,
+     "med": 0.91,
+     "q3": 0.96
+    },
+    "games_below_third": 0
+   },
+   "3": {
+    "games": 15,
+    "observed_turns": {
+     "n": 15,
+     "q1": 158.5,
+     "med": 298.0,
+     "q3": 428.5
+    },
+    "min_hp_frac": {
+     "n": 15,
+     "q1": 0.83,
+     "med": 0.9,
+     "q3": 0.93
+    },
+    "games_below_third": 0
+   },
+   "4": {
+    "games": 14,
+    "observed_turns": {
+     "n": 14,
+     "q1": 141.25,
+     "med": 268.5,
+     "q3": 321.25
+    },
+    "min_hp_frac": {
+     "n": 14,
+     "q1": 0.9,
+     "med": 0.94,
+     "q3": 0.98
+    },
+    "games_below_third": 0
+   },
+   "5": {
+    "games": 14,
+    "observed_turns": {
+     "n": 14,
+     "q1": 179.25,
+     "med": 291.5,
+     "q3": 402.25
+    },
+    "min_hp_frac": {
+     "n": 14,
+     "q1": 0.82,
+     "med": 0.92,
+     "q3": 0.96
+    },
+    "games_below_third": 1
+   },
+   "6": {
+    "games": 6,
+    "observed_turns": {
+     "n": 6,
+     "q1": 55.25,
+     "med": 218.5,
+     "q3": 399.75
+    },
+    "min_hp_frac": {
+     "n": 6,
+     "q1": 0.88,
+     "med": 0.91,
+     "q3": 0.98
+    },
+    "games_below_third": 0
+   }
+  },
+  "near": {
+   "1": {
+    "games": 41,
+    "observed_turns": {
+     "n": 41,
+     "q1": 24.0,
+     "med": 130.0,
+     "q3": 313.0
+    },
+    "min_hp_frac": {
+     "n": 41,
+     "q1": 0.66,
+     "med": 0.95,
+     "q3": 0.98
+    },
+    "games_below_third": 2
+   },
+   "2": {
+    "games": 18,
+    "observed_turns": {
+     "n": 18,
+     "q1": 54.5,
+     "med": 113.5,
+     "q3": 244.0
+    },
+    "min_hp_frac": {
+     "n": 18,
+     "q1": 0.93,
+     "med": 0.98,
+     "q3": 0.99
+    },
+    "games_below_third": 0
+   },
+   "3": {
+    "games": 17,
+    "observed_turns": {
+     "n": 17,
+     "q1": 252.0,
+     "med": 435.0,
+     "q3": 648.0
+    },
+    "min_hp_frac": {
+     "n": 17,
+     "q1": 0.33,
+     "med": 0.83,
+     "q3": 0.96
+    },
+    "games_below_third": 5
+   },
+   "4": {
+    "games": 16,
+    "observed_turns": {
+     "n": 16,
+     "q1": 117.0,
+     "med": 170.5,
+     "q3": 351.25
+    },
+    "min_hp_frac": {
+     "n": 16,
+     "q1": 0.83,
+     "med": 0.92,
+     "q3": 0.97
+    },
+    "games_below_third": 0
+   },
+   "5": {
+    "games": 17,
+    "observed_turns": {
+     "n": 17,
+     "q1": 134.0,
+     "med": 355.0,
+     "q3": 460.0
+    },
+    "min_hp_frac": {
+     "n": 17,
+     "q1": 0.43,
+     "med": 0.69,
+     "q3": 0.93
+    },
+    "games_below_third": 3
+   },
+   "6": {
+    "games": 4,
+    "observed_turns": {
+     "n": 4,
+     "q1": 47.5,
+     "med": 146.5,
+     "q3": 323.5
+    },
+    "min_hp_frac": {
+     "n": 4,
+     "q1": 0.0,
+     "med": 0.0,
+     "q3": 0.01
+    },
+    "games_below_third": 4
+   }
+  }
+ },
+ "quest_kills": {
+  "ascended": [
+   [
+    "fire ant",
+    175
+   ],
+   [
+    "vampire bat",
+    113
+   ],
+   [
+    "wolf",
+    102
+   ],
+   [
+    "human zombie",
+    95
+   ],
+   [
+    "fire giant",
+    88
+   ],
+   [
+    "wraith",
+    72
+   ],
+   [
+    "ogre",
+    68
+   ],
+   [
+    "invisible stalker",
+    63
+   ],
+   [
+    "forest centaur",
+    50
+   ],
+   [
+    "xorn",
+    42
+   ],
+   [
+    "ninja",
+    40
+   ],
+   [
+    "rock troll",
+    31
+   ],
+   [
+    "earth elemental",
+    30
+   ],
+   [
+    "giant bat",
+    26
+   ],
+   [
+    "ghoul",
+    26
+   ]
+  ],
+  "near": [
+   [
+    "wolf",
+    440
+   ],
+   [
+    "vampire bat",
+    175
+   ],
+   [
+    "fire ant",
+    155
+   ],
+   [
+    "invisible stalker",
+    99
+   ],
+   [
+    "ninja",
+    93
+   ],
+   [
+    "it",
+    80
+   ],
+   [
+    "xorn",
+    67
+   ],
+   [
+    "earth elemental",
+    60
+   ],
+   [
+    "giant spider",
+    57
+   ],
+   [
+    "fire giant",
+    52
+   ],
+   [
+    "snake",
+    51
+   ],
+   [
+    "giant bat",
+    39
+   ],
+   [
+    "garter snake",
+    38
+   ],
+   [
+    "raven",
+    34
+   ],
+   [
+    "human mummy",
+    33
+   ]
+  ]
+ },
+ "medusa_arrival": {
+  "ascended": {
+   "n": 17,
+   "accounts": 9,
+   "turn": {
+    "n": 17,
+    "accounts": 9,
+    "est": 34228,
+    "lo": 25962,
+    "hi": 57334
+   },
+   "xl": {
+    "n": 17,
+    "accounts": 9,
+    "est": 17,
+    "lo": 12,
+    "hi": 22
+   },
+   "hp": {
+    "n": 17,
+    "accounts": 9,
+    "est": 167,
+    "lo": 146,
+    "hi": 318
+   },
+   "maxhp": {
+    "n": 17,
+    "accounts": 9,
+    "est": 174,
+    "lo": 148,
+    "hi": 318
+   },
+   "hp_frac": {
+    "n": 17,
+    "accounts": 9,
+    "est": 1.0,
+    "lo": 0.993,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 17,
+    "accounts": 9,
+    "est": -23,
+    "lo": -37,
+    "hi": -17
+   },
+   "hp_below_half": {
+    "n": 17,
+    "accounts": 9,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_adjacent": {
+    "n": 17,
+    "accounts": 9,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_highlighted": {
+    "n": 17,
+    "accounts": 9,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   }
+  },
+  "near": {
+   "n": 38,
+   "accounts": 28,
+   "turn": {
+    "n": 38,
+    "accounts": 28,
+    "est": 30239.5,
+    "lo": 24123.0,
+    "hi": 36406.0
+   },
+   "xl": {
+    "n": 38,
+    "accounts": 28,
+    "est": 13.5,
+    "lo": 12.5,
+    "hi": 14
+   },
+   "hp": {
+    "n": 38,
+    "accounts": 28,
+    "est": 112.0,
+    "lo": 102,
+    "hi": 122
+   },
+   "maxhp": {
+    "n": 38,
+    "accounts": 28,
+    "est": 119.5,
+    "lo": 107,
+    "hi": 133.0
+   },
+   "hp_frac": {
+    "n": 38,
+    "accounts": 28,
+    "est": 1.0,
+    "lo": 0.988,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 38,
+    "accounts": 28,
+    "est": -14.0,
+    "lo": -15,
+    "hi": -11.0
+   },
+   "hp_below_half": {
+    "n": 38,
+    "accounts": 28,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_adjacent": {
+    "n": 38,
+    "accounts": 28,
+    "est": 0.079,
+    "lo": 0.022,
+    "hi": 0.162,
+    "k": 3
+   },
+   "pet_highlighted": {
+    "n": 38,
+    "accounts": 28,
+    "est": 0.053,
+    "lo": 0.0,
+    "hi": 0.121,
+    "k": 2
+   }
+  }
+ },
+ "medusa_method": {
+  "ascended": {
+   "levitation+flying": 2,
+   "levitation": 8,
+   "no crossing evidence seen": 1,
+   "flying": 2,
+   "dig down": 2
+  },
+  "near": {
+   "dig down": 8,
+   "levitation": 17,
+   "no crossing evidence seen": 8,
+   "flying": 6
+  }
+ },
+ "medusa_method_share": {
+  "ascended": {
+   "levitation+flying": {
+    "n": 15,
+    "accounts": 9,
+    "est": 0.133,
+    "lo": 0.0,
+    "hi": 0.267,
+    "k": 2
+   },
+   "levitation": {
+    "n": 15,
+    "accounts": 9,
+    "est": 0.533,
+    "lo": 0.235,
+    "hi": 0.923,
+    "k": 8
+   },
+   "no crossing evidence seen": {
+    "n": 15,
+    "accounts": 9,
+    "est": 0.067,
+    "lo": 0.0,
+    "hi": 0.231,
+    "k": 1
+   },
+   "flying": {
+    "n": 15,
+    "accounts": 9,
+    "est": 0.133,
+    "lo": 0.0,
+    "hi": 0.261,
+    "k": 2
+   },
+   "dig down": {
+    "n": 15,
+    "accounts": 9,
+    "est": 0.133,
+    "lo": 0.0,
+    "hi": 0.261,
+    "k": 2
+   }
+  },
+  "near": {
+   "dig down": {
+    "n": 39,
+    "accounts": 29,
+    "est": 0.205,
+    "lo": 0.095,
+    "hi": 0.324,
+    "k": 8
+   },
+   "levitation": {
+    "n": 39,
+    "accounts": 29,
+    "est": 0.436,
+    "lo": 0.293,
+    "hi": 0.59,
+    "k": 17
+   },
+   "no crossing evidence seen": {
+    "n": 39,
+    "accounts": 29,
+    "est": 0.205,
+    "lo": 0.093,
+    "hi": 0.324,
+    "k": 8
+   },
+   "flying": {
+    "n": 39,
+    "accounts": 29,
+    "est": 0.154,
+    "lo": 0.071,
+    "hi": 0.25,
+    "k": 6
+   }
+  }
+ },
+ "medusa_events": {
+  "ascended": {
+   "inv_amulet_flying": {
+    "events": 2,
+    "games": 2
+   },
+   "inv_ring_lev": {
+    "events": 105,
+    "games": 11
+   },
+   "med_cockatrice": {
+    "events": 1,
+    "games": 1
+   },
+   "med_dig_pit_hole": {
+    "events": 2,
+    "games": 2
+   },
+   "med_eel_grab": {
+    "events": 1,
+    "games": 1
+   },
+   "med_fall_through": {
+    "events": 2,
+    "games": 2
+   },
+   "med_float_up": {
+    "events": 71,
+    "games": 13
+   },
+   "med_gaze_reflected": {
+    "events": 6,
+    "games": 5
+   },
+   "med_helper_kill": {
+    "events": 17,
+    "games": 5
+   },
+   "med_kill_msg": {
+    "events": 8,
+    "games": 8
+   },
+   "med_perseus": {
+    "events": 3,
+    "games": 1
+   },
+   "med_pickup": {
+    "events": 5,
+    "games": 4
+   },
+   "med_stoned_by_gaze": {
+    "events": 4,
+    "games": 4
+   },
+   "med_wear_blindfold": {
+    "events": 57,
+    "games": 10
+   },
+   "med_wear_reflection": {
+    "events": 1,
+    "games": 1
+   }
+  },
+  "near": {
+   "inv_amulet_flying": {
+    "events": 2,
+    "games": 2
+   },
+   "inv_levboots": {
+    "events": 1,
+    "games": 1
+   },
+   "inv_ring_lev": {
+    "events": 47,
+    "games": 15
+   },
+   "med_cockatrice": {
+    "events": 3,
+    "games": 2
+   },
+   "med_dig_pit_hole": {
+    "events": 10,
+    "games": 8
+   },
+   "med_eel_drown": {
+    "events": 1,
+    "games": 1
+   },
+   "med_eel_grab": {
+    "events": 3,
+    "games": 3
+   },
+   "med_fall_through": {
+    "events": 5,
+    "games": 5
+   },
+   "med_float_up": {
+    "events": 36,
+    "games": 18
+   },
+   "med_gaze_reflected": {
+    "events": 13,
+    "games": 10
+   },
+   "med_helper_kill": {
+    "events": 47,
+    "games": 16
+   },
+   "med_hero_meets_gaze": {
+    "events": 1,
+    "games": 1
+   },
+   "med_kill_msg": {
+    "events": 21,
+    "games": 21
+   },
+   "med_perseus": {
+    "events": 20,
+    "games": 11
+   },
+   "med_pickup": {
+    "events": 15,
+    "games": 7
+   },
+   "med_stoned_by_gaze": {
+    "events": 7,
+    "games": 7
+   },
+   "med_water_fall": {
+    "events": 12,
+    "games": 3
+   },
+   "med_wear_blindfold": {
+    "events": 46,
+    "games": 20
+   },
+   "med_wear_reflection": {
+    "events": 4,
+    "games": 3
+   }
+  }
+ },
+ "medusa_level": {
+  "ascended": {
+   "games": 15,
+   "observed_turns": {
+    "n": 15,
+    "q1": 70.0,
+    "med": 194.0,
+    "q3": 423.0
+   },
+   "min_hp_frac": {
+    "n": 15,
+    "q1": 0.8,
+    "med": 0.87,
+    "q3": 0.95
+   },
+   "below_third": 1
+  },
+  "near": {
+   "games": 39,
+   "observed_turns": {
+    "n": 39,
+    "q1": 68.5,
+    "med": 241.0,
+    "q3": 605.5
+   },
+   "min_hp_frac": {
+    "n": 39,
+    "q1": 0.03,
+    "med": 0.59,
+    "q3": 0.9
+   },
+   "below_third": 16
+  }
+ },
+ "medusa_deaths": {
+  "ascended": [],
+  "near": [
+   [
+    "petrified by a cockatrice",
+    1
+   ],
+   [
+    "drowned in a pool of water by an electric eel",
+    1
+   ],
+   [
+    "killed by a water troll",
+    1
+   ],
+   [
+    "petrified by Medusa",
+    1
+   ],
+   [
+    "petrified by a soldier",
+    1
+   ],
+   [
+    "petrified by tasting cockatrice meat",
+    1
+   ],
+   [
+    "choked on a gargoyle corpse",
+    1
+   ],
+   [
+    "petrified by a chickatrice",
+    1
+   ],
+   [
+    "killed by a minotaur",
+    1
+   ]
+  ]
+ },
+ "castle_arrival": {
+  "ascended": {
+   "n": 64,
+   "accounts": 40,
+   "turn": {
+    "n": 64,
+    "accounts": 40,
+    "est": 54460.5,
+    "lo": 45275.0,
+    "hi": 59547
+   },
+   "xl": {
+    "n": 64,
+    "accounts": 40,
+    "est": 21.0,
+    "lo": 19,
+    "hi": 24
+   },
+   "hp": {
+    "n": 64,
+    "accounts": 40,
+    "est": 263.5,
+    "lo": 222.5,
+    "hi": 306.5
+   },
+   "maxhp": {
+    "n": 64,
+    "accounts": 40,
+    "est": 268.0,
+    "lo": 230,
+    "hi": 306
+   },
+   "hp_frac": {
+    "n": 64,
+    "accounts": 40,
+    "est": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 64,
+    "accounts": 40,
+    "est": -35.0,
+    "lo": -37.0,
+    "hi": -33
+   },
+   "hp_below_half": {
+    "n": 64,
+    "accounts": 40,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_adjacent": {
+    "n": 64,
+    "accounts": 40,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "pet_highlighted": {
+    "n": 64,
+    "accounts": 40,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   }
+  },
+  "near": {
+   "n": 48,
+   "accounts": 36,
+   "turn": {
+    "n": 48,
+    "accounts": 36,
+    "est": 40780.5,
+    "lo": 38246.5,
+    "hi": 45504.0
+   },
+   "xl": {
+    "n": 48,
+    "accounts": 36,
+    "est": 15.0,
+    "lo": 14,
+    "hi": 16.5
+   },
+   "hp": {
+    "n": 48,
+    "accounts": 36,
+    "est": 141.5,
+    "lo": 129,
+    "hi": 157.0
+   },
+   "maxhp": {
+    "n": 48,
+    "accounts": 36,
+    "est": 146.0,
+    "lo": 137.0,
+    "hi": 161.0
+   },
+   "hp_frac": {
+    "n": 48,
+    "accounts": 36,
+    "est": 1.0,
+    "lo": 0.986,
+    "hi": 1.0
+   },
+   "ac": {
+    "n": 48,
+    "accounts": 36,
+    "est": -18.5,
+    "lo": -29,
+    "hi": -15.5
+   },
+   "hp_below_half": {
+    "n": 48,
+    "accounts": 36,
+    "est": 0.021,
+    "lo": 0.0,
+    "hi": 0.064,
+    "k": 1
+   },
+   "pet_adjacent": {
+    "n": 48,
+    "accounts": 36,
+    "est": 0.125,
+    "lo": 0.058,
+    "hi": 0.213,
+    "k": 6
+   },
+   "pet_highlighted": {
+    "n": 48,
+    "accounts": 36,
+    "est": 0.062,
+    "lo": 0.019,
+    "hi": 0.122,
+    "k": 3
+   }
+  }
+ },
+ "castle_events": {
+  "ascended": {
+   "castle_bridge_destroyed": {
+    "events": 5,
+    "games": 5
+   },
+   "castle_bridge_down_seen": {
+    "events": 39,
+    "games": 2
+   },
+   "castle_bridge_up_seen": {
+    "events": 37,
+    "games": 1
+   },
+   "castle_dragon_kill": {
+    "events": 49,
+    "games": 12
+   },
+   "castle_elbereth": {
+    "events": 70,
+    "games": 16
+   },
+   "castle_gold": {
+    "events": 29,
+    "games": 11
+   },
+   "castle_instrument": {
+    "events": 55,
+    "games": 1
+   },
+   "castle_moat_fall": {
+    "events": 1,
+    "games": 1
+   },
+   "castle_pickup": {
+    "events": 3109,
+    "games": 57
+   },
+   "castle_sea_kill": {
+    "events": 42,
+    "games": 10
+   },
+   "castle_soldier_kill": {
+    "events": 303,
+    "games": 13
+   },
+   "castle_trapdoor_here": {
+    "events": 15,
+    "games": 10
+   },
+   "castle_wand_wishing": {
+    "events": 21,
+    "games": 5
+   },
+   "castle_wish_prompt": {
+    "events": 28,
+    "games": 6
+   },
+   "castle_wrest": {
+    "events": 2,
+    "games": 2
+   },
+   "med_float_up": {
+    "events": 91,
+    "games": 34
+   },
+   "med_helper_kill": {
+    "events": 42,
+    "games": 10
+   },
+   "med_water_fall": {
+    "events": 2,
+    "games": 1
+   }
+  },
+  "near": {
+   "castle_bridge_destroyed": {
+    "events": 2,
+    "games": 2
+   },
+   "castle_bridge_down_seen": {
+    "events": 43,
+    "games": 8
+   },
+   "castle_bridge_up_seen": {
+    "events": 35,
+    "games": 3
+   },
+   "castle_dragon_kill": {
+    "events": 38,
+    "games": 16
+   },
+   "castle_elbereth": {
+    "events": 19,
+    "games": 11
+   },
+   "castle_gears": {
+    "events": 18,
+    "games": 5
+   },
+   "castle_gold": {
+    "events": 27,
+    "games": 9
+   },
+   "castle_instrument": {
+    "events": 142,
+    "games": 7
+   },
+   "castle_moat_fall": {
+    "events": 8,
+    "games": 2
+   },
+   "castle_pickup": {
+    "events": 960,
+    "games": 46
+   },
+   "castle_sea_kill": {
+    "events": 54,
+    "games": 16
+   },
+   "castle_soldier_kill": {
+    "events": 353,
+    "games": 15
+   },
+   "castle_trapdoor_here": {
+    "events": 20,
+    "games": 7
+   },
+   "castle_tumblers": {
+    "events": 53,
+    "games": 5
+   },
+   "castle_wand_wishing": {
+    "events": 23,
+    "games": 6
+   },
+   "castle_wish_prompt": {
+    "events": 10,
+    "games": 5
+   },
+   "castle_wrest": {
+    "events": 1,
+    "games": 1
+   },
+   "med_dig_pit_hole": {
+    "events": 2,
+    "games": 2
+   },
+   "med_eel_drown": {
+    "events": 1,
+    "games": 1
+   },
+   "med_eel_grab": {
+    "events": 1,
+    "games": 1
+   },
+   "med_float_up": {
+    "events": 42,
+    "games": 20
+   },
+   "med_helper_kill": {
+    "events": 54,
+    "games": 16
+   },
+   "med_water_fall": {
+    "events": 16,
+    "games": 2
+   }
+  }
+ },
+ "castle_games": {
+  "ascended": {
+   "games": 68,
+   "observed_turns": {
+    "n": 68,
+    "q1": 55.0,
+    "med": 76.0,
+    "q3": 233.25
+   },
+   "bridge_down_seen": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.029,
+    "lo": 0.0,
+    "hi": 0.062,
+    "k": 2
+   },
+   "tune_hints": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "k": 0
+   },
+   "instrument_played": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.015,
+    "lo": 0.0,
+    "hi": 0.035,
+    "k": 1
+   },
+   "bridge_destroyed": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.074,
+    "lo": 0.028,
+    "hi": 0.137,
+    "k": 5
+   },
+   "wand_of_wishing_seen": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.074,
+    "lo": 0.026,
+    "hi": 0.133,
+    "k": 5
+   },
+   "wish_prompt_at_castle": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.088,
+    "lo": 0.038,
+    "hi": 0.147,
+    "k": 6
+   },
+   "wish_prompts": {
+    "n": 6,
+    "q1": 1.0,
+    "med": 2.0,
+    "q3": 6.0
+   },
+   "soldiers_killed": {
+    "n": 13,
+    "q1": 1.0,
+    "med": 18.0,
+    "q3": 50.0
+   },
+   "gold": {
+    "n": 11,
+    "q1": 120.5,
+    "med": 801.0,
+    "q3": 1645.0
+   },
+   "elbereth_read": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.235,
+    "lo": 0.101,
+    "hi": 0.375,
+    "k": 16
+   },
+   "moat_fall": {
+    "n": 68,
+    "accounts": 40,
+    "est": 0.015,
+    "lo": 0.0,
+    "hi": 0.046,
+    "k": 1
+   },
+   "min_hp_frac": {
+    "n": 68,
+    "q1": 0.92,
+    "med": 0.99,
+    "q3": 1.0
+   }
+  },
+  "near": {
+   "games": 52,
+   "observed_turns": {
+    "n": 52,
+    "q1": 68.0,
+    "med": 118.5,
+    "q3": 367.75
+   },
+   "bridge_down_seen": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.154,
+    "lo": 0.075,
+    "hi": 0.241,
+    "k": 8
+   },
+   "tune_hints": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.096,
+    "lo": 0.038,
+    "hi": 0.17,
+    "k": 5
+   },
+   "instrument_played": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.135,
+    "lo": 0.055,
+    "hi": 0.236,
+    "k": 7
+   },
+   "bridge_destroyed": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.038,
+    "lo": 0.0,
+    "hi": 0.082,
+    "k": 2
+   },
+   "wand_of_wishing_seen": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.115,
+    "lo": 0.022,
+    "hi": 0.22,
+    "k": 6
+   },
+   "wish_prompt_at_castle": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.096,
+    "lo": 0.0,
+    "hi": 0.193,
+    "k": 5
+   },
+   "wish_prompts": {
+    "n": 5,
+    "q1": 1.0,
+    "med": 1.0,
+    "q3": 3.0
+   },
+   "soldiers_killed": {
+    "n": 15,
+    "q1": 3.0,
+    "med": 11.0,
+    "q3": 47.5
+   },
+   "gold": {
+    "n": 9,
+    "q1": 160.0,
+    "med": 338.0,
+    "q3": 706.0
+   },
+   "elbereth_read": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.212,
+    "lo": 0.098,
+    "hi": 0.333,
+    "k": 11
+   },
+   "moat_fall": {
+    "n": 52,
+    "accounts": 39,
+    "est": 0.038,
+    "lo": 0.0,
+    "hi": 0.082,
+    "k": 2
+   },
+   "min_hp_frac": {
+    "n": 52,
+    "q1": 0.0,
+    "med": 0.62,
+    "q3": 0.95
+   }
+  }
+ },
+ "castle_descent": {
+  "ascended": {
+   "trap door or hole": 20
+  },
+  "near": {
+   "trap door or hole": 23
+  }
+ },
+ "castle_pickups": {
+  "ascended": [
+   [
+    "wand of digging",
+    107
+   ],
+   [
+    "wand of teleportation",
+    97
+   ],
+   [
+    "ring of levitation",
+    71
+   ],
+   [
+    "wand of striking",
+    56
+   ],
+   [
+    "wand of create monster",
+    55
+   ],
+   [
+    "wand of cold",
+    41
+   ],
+   [
+    "wand of death",
+    39
+   ],
+   [
+    "wand of magic missile",
+    39
+   ],
+   [
+    "ring of increase damage",
+    37
+   ],
+   [
+    "wand of sleep",
+    34
+   ],
+   [
+    "pick-axe",
+    34
+   ],
+   [
+    "scrolls of blank paper",
+    33
+   ],
+   [
+    "scroll of enchant armor",
+    31
+   ],
+   [
+    "wand of polymorph",
+    28
+   ],
+   [
+    "helmet",
+    28
+   ],
+   [
+    "magic marker",
+    26
+   ],
+   [
+    "scroll of charging",
+    25
+   ],
+   [
+    "spellbook of magic missile",
+    25
+   ],
+   [
+    "amulet of life saving",
+    25
+   ],
+   [
+    "robe",
+    25
+   ]
+  ],
+  "near": [
+   [
+    "ring of levitation",
+    37
+   ],
+   [
+    "pick-axe",
+    35
+   ],
+   [
+    "wand of digging",
+    25
+   ],
+   [
+    "wand of lightning",
+    18
+   ],
+   [
+    "wand of teleportation",
+    15
+   ],
+   [
+    "scroll of enchant weapon",
+    14
+   ],
+   [
+    "unicorn horn",
+    13
+   ],
+   [
+    "K-ration",
+    13
+   ],
+   [
+    "Staff of Aesculapius",
+    13
+   ],
+   [
+    "ring mail",
+    11
+   ],
+   [
+    "magic marker",
+    10
+   ],
+   [
+    "scrolls of blank paper",
+    10
+   ],
+   [
+    "cockatrice corpse",
+    10
+   ],
+   [
+    "Longbow of Diana",
+    10
+   ],
+   [
+    "potion of full healing",
+    10
+   ],
+   [
+    "wand of magic missile",
+    9
+   ],
+   [
+    "ring of regeneration",
+    9
+   ],
+   [
+    "C-rations",
+    9
+   ],
+   [
+    "C-ration",
+    9
+   ],
+   [
+    "scroll of identify",
+    9
+   ]
+  ]
+ },
+ "castle_kills": {
+  "ascended": [
+   [
+    "soldier",
+    231
+   ],
+   [
+    "gremlin",
+    45
+   ],
+   [
+    "sergeant",
+    39
+   ],
+   [
+    "it",
+    29
+   ],
+   [
+    "troll",
+    26
+   ],
+   [
+    "giant eel",
+    23
+   ],
+   [
+    "rust monster",
+    21
+   ],
+   [
+    "shark",
+    20
+   ],
+   [
+    "hill orc",
+    19
+   ],
+   [
+    "killer bee",
+    19
+   ],
+   [
+    "lieutenant",
+    17
+   ],
+   [
+    "xorn",
+    16
+   ],
+   [
+    "vampire bat",
+    16
+   ],
+   [
+    "captain",
+    14
+   ],
+   [
+    "giant ant",
+    14
+   ],
+   [
+    "hill giant",
+    13
+   ],
+   [
+    "cockatrice",
+    12
+   ],
+   [
+    "lizard",
+    12
+   ]
+  ],
+  "near": [
+   [
+    "soldier",
+    274
+   ],
+   [
+    "troll",
+    51
+   ],
+   [
+    "sergeant",
+    44
+   ],
+   [
+    "xorn",
+    34
+   ],
+   [
+    "shark",
+    30
+   ],
+   [
+    "rust monster",
+    29
+   ],
+   [
+    "gremlin",
+    26
+   ],
+   [
+    "giant eel",
+    24
+   ],
+   [
+    "lieutenant",
+    24
+   ],
+   [
+    "rock troll",
+    23
+   ],
+   [
+    "it",
+    20
+   ],
+   [
+    "ice troll",
+    19
+   ],
+   [
+    "killer bee",
+    17
+   ],
+   [
+    "warg",
+    12
+   ],
+   [
+    "Mordor orc",
+    11
+   ],
+   [
+    "rothe",
+    10
+   ],
+   [
+    "ogre lord",
+    10
+   ],
+   [
+    "invisible lich",
+    10
+   ]
+  ]
+ },
+ "near_death_stage": {
+  "other branch (Quest, Ludios, Mines, ...)": 33,
+  "Gehennom or another branch after entering Gehennom": 325,
+  "Dungeons of Doom (castle depth unknown)": 164,
+  "at the Castle": 29,
+  "between Medusa and the Castle": 1,
+  "Medusa-to-Castle band (Medusa level unresolved)": 4,
+  "before Medusa": 11,
+  "at Medusa": 3
+ },
+ "near_killers_by_stage": {
+  "other branch (Quest, Ludios, Mines, ...)": [
+   [
+    "killed by Master Kaen",
+    5
+   ],
+   [
+    "killed by rock troll",
+    3
+   ],
+   [
+    "dissolved in molten lava",
+    3
+   ],
+   [
+    "crushed to death by collapsing drawbridge",
+    2
+   ],
+   [
+    "petrified by soldier",
+    2
+   ],
+   [
+    "killed by Lord Surtur",
+    2
+   ],
+   [
+    "killed by Pelias",
+    2
+   ],
+   [
+    "burned by molten lava",
+    2
+   ]
+  ],
+  "Gehennom or another branch after entering Gehennom": [
+   [
+    "quit",
+    15
+   ],
+   [
+    "petrified by cockatrice corpse",
+    14
+   ],
+   [
+    "killed by Death (with Amulet)",
+    12
+   ],
+   [
+    "killed by Pestilence (with Amulet)",
+    11
+   ],
+   [
+    "dissolved in molten lava",
+    11
+   ],
+   [
+    "killed by Famine (with Amulet)",
+    11
+   ],
+   [
+    "poisoned by Demogorgon",
+    10
+   ],
+   [
+    "killed by Yeenoghu",
+    9
+   ]
+  ],
+  "Dungeons of Doom (castle depth unknown)": [
+   [
+    "killed by minotaur",
+    30
+   ],
+   [
+    "crushed to death by collapsing drawbridge",
+    10
+   ],
+   [
+    "quit",
+    9
+   ],
+   [
+    "petrified by cockatrice",
+    7
+   ],
+   [
+    "killed by captain",
+    5
+   ],
+   [
+    "drowned in pool of water by giant eel",
+    5
+   ],
+   [
+    "killed by Olog-hai",
+    5
+   ],
+   [
+    "killed by brainlessness",
+    4
+   ]
+  ],
+  "at the Castle": [
+   [
+    "killed by minotaur",
+    5
+   ],
+   [
+    "crushed to death by collapsing drawbridge",
+    2
+   ],
+   [
+    "drowned in moat by giant eel",
+    2
+   ],
+   [
+    "killed by baluchitherium",
+    1
+   ],
+   [
+    "killed by red dragon",
+    1
+   ],
+   [
+    "killed by soldier",
+    1
+   ],
+   [
+    "killed by sergeant",
+    1
+   ],
+   [
+    "killed by energy vortex",
+    1
+   ]
+  ],
+  "between Medusa and the Castle": [
+   [
+    "killed by Olog-hai",
+    1
+   ]
+  ],
+  "Medusa-to-Castle band (Medusa level unresolved)": [
+   [
+    "killed by minotaur",
+    1
+   ],
+   [
+    "killed by clay golem",
+    1
+   ],
+   [
+    "killed by priest of Lugh",
+    1
+   ],
+   [
+    "killed by stone golem",
+    1
+   ]
+  ],
+  "before Medusa": [
+   [
+    "petrified by cockatrice",
+    2
+   ],
+   [
+    "petrified by cockatrice corpse",
+    2
+   ],
+   [
+    "petrified by captain (with Amulet)",
+    1
+   ],
+   [
+    "killed by sergeant",
+    1
+   ],
+   [
+    "killed by lizard",
+    1
+   ],
+   [
+    "killed by wrath of Set",
+    1
+   ],
+   [
+    "choked on floating eye corpse",
+    1
+   ],
+   [
+    "petrified by cockatrice (with Amulet)",
+    1
+   ]
+  ],
+  "at Medusa": [
+   [
+    "petrified by cockatrice",
+    1
+   ],
+   [
+    "choked on gargoyle corpse",
+    1
+   ],
+   [
+    "drowned in pool of water by electric eel",
+    1
+   ]
+  ]
+ }
+}

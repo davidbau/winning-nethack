@@ -1,0 +1,107 @@
+# Fort Ludios stays (ascended and near only; ordinary stays not rerun) (rerun on rawN, tty and curses pieces)
+
+Source: tools/v2_*_scan.py read a message stream built from the rawN records (v2_stream.py), not the ttyrec bytes. Cohorts: ascended, near (defeated_medusa, entered_gehennom or maxlvl >= 20), ordinary (5,000+ turns, accounts with 3+ such games). Legacy 80x24 pieces (121) are excluded. Old values and changes: analysis-compare.md. Menu-title signatures (pickup menu, overview, spell menu, and so on) are counted on tty pieces only, because the curses reader skips menu overlays.
+
+```
+## asc: 18 games on tape, 50 stays, 21 of 100 or more turns, 23 of under 30 turns
+- long stays (21 stays in 13 games, 8 accounts)
+  - entry turn (34759, 21371, 61403, 21); XL (16, 11, 30, 21); HP (182, 135, 385, 21); AC (-19, -42, -13, 21); gold carried in (0, 0, 7972, 21); gold out (0.0, 0, 32297, 20)
+  - duration turns (502, 113, 1351, 21); portal level (from exit line) (15.0, 11, 23, 20)
+  - gold gained (sum of rises in $) (8219, 0, 103856, 21); max $ (6670, 0, 45673, 21)
+  - messages (deduped): {'hidden': 111, 'killsol': 762, 'killdrag': 66, 'eel': 127, 'croesus': 236, 'throne': 51, 'ice': 584, 'water': 1, 'boulder': 13, 'mine': 12, 'floats': 1}
+  - stays with kill-soldier messages: 13 of 21; with ration pickup messages: 13; with K-ration: 11; with Lev/Fly in status: 5
+  - stays that fell in the water: 1; boulder/ice crossing messages: 11
+- every stay:
+  - Ran Ara.. T41955->42692 (737) depth 15 XL30 HP385 AC-16 $in 4776 out 0 gain 0 ev {'hidden': 7, 'killsol': 46, 'killdrag': 6, 'eel': 42, 'croesus': 45, 'throne': 4, 'ice': 43, 'water': 1} rations [3C,2C,aC]
+  - Ran Ara.. T62978->62990 (12) depth 15 XL30 HP621 AC-34 $in 0 out 0 gain 0 ev {} rations []
+  - Ran Ara.. T62993->63045 (52) depth 15 XL30 HP621 AC-34 $in 0 out 0 gain 0 ev {'water': 20} rations []
+  - Wiz Jin.. T68236->68236 (0) depth None XL26 HP399 AC-27 $in 0 out 0 gain 0 ev {} rations []
+  - Sam Kni.. T49046->49888 (842) depth 22 XL17 HP262 AC-32 $in 7972 out 0 gain 11854 ev {'hidden': 6, 'ice': 10, 'killsol': 80, 'killdrag': 6, 'eel': 7, 'croesus': 7, 'throne': 4} rations [anC]
+  - Sam Kni.. T55572->55572 (0) depth None XL22 HP346 AC-33 $in 2 out 2 gain 0 ev {} rations []
+  - Rog MrS.. T28232->28820 (588) depth 23 XL11 HP135 AC-19 $in 1522 out 0 gain 7077 ev {'hidden': 8, 'killsol': 83, 'killdrag': 4, 'eel': 8} rations [12C,12C,7K]
+  - Rog MrS.. T32441->32572 (131) depth 23 XL15 HP213 AC-18 $in 0 out 0 gain 0 ev {'eel': 1} rations []
+  - Rog MrS.. T36635->37095 (460) depth 23 XL18 HP281 AC-23 $in 0 out 0 gain 46245 ev {'croesus': 40, 'killdrag': 3, 'ice': 115, 'throne': 4, 'hidden': 10, 'boulder': 1, 'mine': 2} rations []
+  - Rog MrS.. T36635->37095 (460) depth 23 XL18 HP281 AC-23 $in 0 out 0 gain 46245 ev {'croesus': 40, 'killdrag': 3, 'ice': 115, 'throne': 4, 'hidden': 10, 'boulder': 1, 'mine': 2} rations []
+  - Pri MrS.. T23403->23406 (3) depth 12 XL12 HP128 AC-9 $in 3103 out 3103 gain 0 ev {} rations []
+  - Pri MrS.. T26603->26676 (73) depth 12 XL13 HP132 AC-20 $in 0 out 6191 gain 6191 ev {'hidden': 1} rations []
+  - Pri MrS.. T30248->30249 (1) depth 12 XL19 HP156 AC-21 $in 0 out 0 gain 0 ev {} rations []
+  - Pri MrS.. T30356->30838 (482) depth 12 XL19 HP156 AC-21 $in 0 out 121 gain 121 ev {'killsol': 65, 'killdrag': 4, 'eel': 12} rations [5K,3K,6K]
+  - Pri MrS.. T33488->33849 (361) depth 12 XL19 HP160 AC-23 $in 0 out 0 gain 31893 ev {'hidden': 5, 'croesus': 9, 'throne': 4, 'killdrag': 1, 'mine': 3, 'floats': 1} rations [41K,41K]
+  - Pri MrS.. T37525->37638 (113) depth 12 XL19 HP182 AC-28 $in 0 out 0 gain 0 ev {'hidden': 3} rations []
+  - Pri MrS.. T46360->46364 (4) depth 12 XL28 HP321 AC-34 $in 0 out 0 gain 0 ev {} rations []
+  - Tou MrS.. T19193->19196 (3) depth 15 XL11 HP139 AC-16 $in 1793 out 1793 gain 0 ev {'eel': 1} rations []
+  - Tou MrS.. T21371->21754 (383) depth 15 XL11 HP139 AC-17 $in 38 out 0 gain 6632 ev {'hidden': 4, 'killsol': 65, 'killdrag': 4} rations [aK,aC,aC]
+  - Tou MrS.. T22245->23157 (912) depth 15 XL12 HP149 AC-18 $in 0 out 32297 gain 32745 ev {'eel': 15, 'boulder': 1, 'hidden': 6, 'ice': 39, 'throne': 4, 'croesus': 21, 'killdrag': 1} rations [45C,45C,aK]
+  - Val Yur.. T36780->37184 (404) depth 18 XL16 HP250 AC-17 $in 5415 out 0 gain 6185 ev {'hidden': 4, 'killdrag': 4, 'killsol': 84} rations []
+  - Val Yur.. T37533->38035 (502) depth 18 XL16 HP270 AC-17 $in 0 out 0 gain 603 ev {'eel': 5, 'hidden': 4, 'ice': 45, 'throne': 6, 'croesus': 8} rations [34K]
+  - Mon beg.. T61306->61306 (0) depth 16 XL16 HP227 AC-25 $in 0 out 0 gain 0 ev {} rations []
+  - Mon beg.. T61403->61519 (116) depth 12 XL16 HP227 AC-25 $in 0 out 0 gain 0 ev {'eel': 2} rations []
+  - Mon beg.. T62597->62597 (0) depth 23 XL17 HP231 AC-25 $in 0 out 0 gain 0 ev {} rations []
+  - Wiz bwv.. T22570->22665 (95) depth 15 XL12 HP103 AC-15 $in 5742 out 0 gain 5943 ev {'hidden': 1} rations []
+  - Wiz bwv.. T30906->30907 (1) depth 15 XL17 HP153 AC-25 $in 224 out 224 gain 0 ev {} rations []
+  - Wiz bwv.. T33709->33711 (2) depth 15 XL17 HP157 AC-17 $in 135 out 135 gain 0 ev {} rations []
+  - Wiz bwv.. T34759->34890 (131) depth None XL17 HP157 AC-17 $in 226 out 226 gain 0 ev {'killsol': 52, 'killdrag': 3} rations [11K,9C,4K]
+  - Wiz bwv.. T35612->35708 (96) depth 15 XL18 HP162 AC-17 $in 94 out 0 gain 107952 ev {'ice': 1} rations [29C,18C]
+  - Wiz bwv.. T48991->48991 (0) depth 15 XL21 HP216 AC-27 $in 339 out 339 gain 0 ev {} rations []
+  - Rog leg.. T49185->49185 (0) depth 40 XL27 HP193 AC-36 $in 0 out 0 gain 0 ev {} rations []
+  - Rog leg.. T49186->49186 (0) depth 40 XL27 HP193 AC-36 $in 0 out 0 gain 0 ev {} rations []
+  - Rog leg.. T49379->49379 (0) depth 22 XL27 HP193 AC-40 $in 24219 out 24219 gain 0 ev {} rations []
+  - Rog leg.. T49403->49406 (3) depth 22 XL27 HP198 AC-40 $in 0 out 0 gain 0 ev {} rations []
+  - Rog leg.. T49408->49408 (0) depth 22 XL27 HP198 AC-40 $in 0 out 0 gain 0 ev {} rations []
+  - Rog leg.. T49595->49600 (5) depth 30 XL27 HP198 AC-47 $in 0 out 0 gain 0 ev {} rations []
+  - Cav now.. T57689->58523 (834) depth 22 XL30 HP318 AC-42 $in 4283 out 0 gain 8219 ev {'hidden': 7, 'killdrag': 10, 'killsol': 63, 'ice': 57, 'eel': 2, 'throne': 2, 'croesus': 6} rations [aK,aK]
+  - Sam rsc.. T28998->30340 (1342) depth 19 XL14 HP138 AC-22 $in 0 out 0 gain 92131 ev {'hidden': 8, 'killsol': 55, 'killdrag': 2, 'eel': 7, 'croesus': 7, 'ice': 46, 'throne': 8, 'mine': 2} rations []
+  - Val rsc.. T20059->20062 (3) depth 11 XL15 HP137 AC-11 $in 0 out 0 gain 0 ev {} rations []
+  - Val rsc.. T24791->25597 (806) depth 11 XL15 HP147 AC-13 $in 0 out 0 gain 16606 ev {'hidden': 4, 'killsol': 11, 'killdrag': 4} rations [aK,aK,2C]
+  - Val rsc.. T25741->26622 (881) depth 11 XL15 HP155 AC-13 $in 0 out 0 gain 91174 ev {'boulder': 5, 'hidden': 5, 'throne': 4, 'killdrag': 1, 'croesus': 1, 'mine': 1, 'killsol': 2} rations [3C]
+  - Val rsc.. T32702->32738 (36) depth 11 XL17 HP175 AC-15 $in 0 out 5621 gain 5621 ev {'killsol': 1} rations [3C,3C,aC]
+  - Mon rsc.. T55173->55217 (44) depth 20 XL19 HP184 AC-35 $in 0 out 0 gain 0 ev {} rations []
+  - Wiz rsc.. T12784->12788 (4) depth 12 XL10 HP91 AC-2 $in 2572 out 2572 gain 0 ev {} rations []
+  - Bar rsc.. T31295->32603 (1308) depth 14 XL14 HP144 AC-18 $in 0 out 0 gain 103856 ev {'hidden': 10, 'ice': 44, 'killsol': 74, 'killdrag': 5, 'eel': 19, 'boulder': 5, 'croesus': 28, 'throne': 5} rations [30K,36K]
+  - Val rsc.. T15479->15481 (2) depth 14 XL11 HP123 AC-13 $in 0 out 0 gain 0 ev {} rations []
+  - Val rsc.. T29578->29580 (2) depth 14 XL14 HP143 AC-23 $in 0 out 0 gain 0 ev {} rations []
+  - Val rsc.. T55566->56917 (1351) depth 14 XL18 HP201 AC-29 $in 0 out 0 gain 94669 ev {'hidden': 10, 'killsol': 82, 'killdrag': 5, 'eel': 7, 'ice': 70, 'croesus': 24, 'throne': 2, 'mine': 2} rations []
+  - Bar y0m.. T27216->27219 (3) depth 20 XL15 HP307 AC-39 $in 3174 out 3174 gain 0 ev {} rations []
+## near: 14 games on tape, 31 stays, 13 of 100 or more turns, 11 of under 30 turns
+- long stays (13 stays in 10 games, 10 accounts)
+  - entry turn (24056, 13748, 46185, 13); XL (13, 11, 17, 13); HP (125, 63, 175, 13); AC (-14, -35, -1, 13); gold carried in (85, 0, 3673, 13); gold out (0, 0, 17621, 11)
+  - duration turns (489, 109, 881, 13); portal level (from exit line) (19, 12, 25, 11)
+  - gold gained (sum of rises in $) (2386, 0, 48076, 13); max $ (2506, 0, 32340, 13)
+  - messages (deduped): {'hidden': 21, 'killsol': 317, 'killdrag': 22, 'ice': 44, 'eel': 58, 'croesus': 80, 'throne': 52, 'mine': 26, 'water': 2, 'boulder': 1, 'floats': 6}
+  - stays with kill-soldier messages: 9 of 13; with ration pickup messages: 9; with K-ration: 7; with Lev/Fly in status: 7
+  - stays that fell in the water: 1; boulder/ice crossing messages: 5
+- every stay:
+  - Rog Dra.. T12942->12944 (2) depth 19 XL11 HP118 AC-9 $in 6662 out 6662 gain 0 ev {} rations []
+  - Rog Dra.. T13748->14279 (531) depth 19 XL11 HP118 AC-9 $in 0 out 0 gain 6454 ev {'hidden': 4, 'killsol': 82, 'killdrag': 4, 'ice': 1} rations [2C,2C,37C]
+  - Rog Dra.. T14769->15452 (683) depth 19 XL12 HP130 AC-12 $in 0 out 0 gain 43811 ev {'eel': 12, 'hidden': 6, 'croesus': 20, 'throne': 10, 'killdrag': 3, 'mine': 2} rations []
+  - Rog Dra.. T15460->15549 (89) depth 19 XL13 HP138 AC-12 $in 0 out 0 gain 0 ev {'ice': 21} rations []
+  - Ran Fas.. T44635->44637 (2) depth 9 XL13 HP108 AC-6 $in 0 out 0 gain 0 ev {} rations []
+  - Ran Fas.. T44726->44791 (65) depth 12 XL13 HP108 AC-6 $in 0 out 0 gain 0 ev {'killsol': 22, 'killdrag': 1} rations [aK,aC]
+  - Ran Fas.. T44870->45359 (489) depth 12 XL13 HP108 AC-6 $in 0 out 0 gain 0 ev {'killsol': 16, 'eel': 9, 'ice': 5, 'croesus': 1, 'throne': 13, 'killdrag': 2} rations [aK,aC]
+  - Val Jas.. T44571->44801 (230) depth 12 XL15 HP90 AC-1 $in 0 out 0 gain 0 ev {'killsol': 30} rations [5C,2K,aK]
+  - Val Jas.. T44802->44802 (0) depth None XL18 HP163 AC3 $in 0 out 0 gain 0 ev {} rations []
+  - Cav Lem.. T24179->24714 (535) depth None XL14 HP151 AC-14 $in 0 out 0 gain 6751 ev {'hidden': 1, 'killsol': 95, 'killdrag': 2} rations [2C,2C,2C]
+  - Wiz Loi.. T37099->37516 (417) depth 19 XL12 HP63 AC-20 $in 0 out 0 gain 0 ev {'killsol': 5, 'killdrag': 2, 'eel': 8, 'croesus': 15, 'throne': 17} rations [13C,4C,10K]
+  - Wiz Mus.. T46174->46178 (4) depth 25 XL17 HP150 AC-35 $in 3673 out 3673 gain 0 ev {} rations []
+  - Wiz Mus.. T46185->47066 (881) depth 25 XL17 HP150 AC-35 $in 3673 out 0 gain 48076 ev {'killsol': 48, 'killdrag': 2, 'water': 2, 'ice': 26, 'throne': 4, 'croesus': 6, 'hidden': 1, 'mine': 8} rations [aC,aC,2C]
+  - Wiz Mus.. T47070->47071 (1) depth 25 XL17 HP150 AC-35 $in 0 out 0 gain 0 ev {} rations []
+  - Mon Tab.. T20560->21423 (863) depth None XL12 HP102 AC-14 $in 331 out 927 gain 2386 ev {'hidden': 2, 'eel': 24, 'ice': 5, 'killdrag': 3, 'croesus': 18, 'boulder': 1, 'throne': 3} rations []
+  - Ran gbl.. T134270->134270 (0) depth None XL23 HP240 AC-28 $in 0 out 0 gain 0 ev {} rations []
+  - Wiz hac.. T49909->49951 (42) depth 15 XL15 HP114 AC-11 $in 0 out 0 gain 0 ev {} rations []
+  - Wiz jdj.. T20570->20729 (159) depth 17 XL13 HP125 AC-15 $in 85 out 85 gain 0 ev {'killsol': 34} rations []
+  - Wiz jdj.. T20897->20962 (65) depth 17 XL13 HP125 AC-15 $in 85 out 85 gain 0 ev {'killsol': 7} rations []
+  - Wiz jdj.. T21175->21715 (540) depth 17 XL13 HP125 AC-14 $in 85 out 187 gain 102 ev {'killsol': 3, 'killdrag': 2, 'eel': 4, 'croesus': 13, 'hidden': 1, 'throne': 1} rations [4C]
+  - Wiz jdj.. T24056->24426 (370) depth 17 XL15 HP135 AC-14 $in 586 out 11873 gain 43270 ev {'croesus': 7, 'killdrag': 2, 'eel': 1, 'throne': 3, 'hidden': 3, 'mine': 12, 'floats': 6} rations [4C]
+  - Wiz jdj.. T14978->14994 (16) depth 14 XL11 HP81 AC-5 $in 1623 out 1623 gain 0 ev {'killsol': 1} rations []
+  - Wiz jdj.. T25637->25644 (7) depth 14 XL13 HP101 AC-12 $in 135 out 135 gain 0 ev {} rations []
+  - Wiz jdj.. T25644->25649 (5) depth 14 XL13 HP101 AC-12 $in 135 out 135 gain 0 ev {} rations []
+  - Wiz jdj.. T25650->25654 (4) depth 14 XL13 HP101 AC-12 $in 135 out 135 gain 0 ev {} rations []
+  - Wiz jdj.. T25654->25741 (87) depth 14 XL13 HP101 AC-12 $in 135 out 135 gain 0 ev {} rations []
+  - Wiz jdj.. T25952->26014 (62) depth 14 XL13 HP101 AC-12 $in 884 out 884 gain 0 ev {'killsol': 5} rations []
+  - Wiz jdj.. T26178->26240 (62) depth 14 XL13 HP101 AC-12 $in 884 out 884 gain 0 ev {'killsol': 5} rations []
+  - Val sam.. T35495->35604 (109) depth 21 XL14 HP175 AC-4 $in 2506 out 2506 gain 0 ev {'killsol': 4, 'hidden': 1} rations []
+  - Val try.. T21181->21559 (378) depth 20 XL13 HP124 AC-13 $in 923 out 17621 gain 36698 ev {'mine': 4, 'hidden': 2, 'throne': 1, 'ice': 7} rations [55C,55C,34K]
+  - Mon yvm.. T38791->38791 (0) depth None XL15 HP99 AC0 $in 0 out 0 gain 0 ev {} rations []
+## ord: 0 games on tape, 0 stays, 0 of 100 or more turns, 0 of under 30 turns
+- every stay:
+```

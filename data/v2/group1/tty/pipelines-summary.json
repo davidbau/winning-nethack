@@ -1,0 +1,1071 @@
+{
+ "games": {
+  "ascended": 196,
+  "near": 357
+ },
+ "observed_turns": {
+  "ascended": 1385638,
+  "near": 1803873
+ },
+ "games_with_1000_observed": {
+  "ascended": 156,
+  "near": 258
+ },
+ "pipelines": {
+  "dilute_or_blank": {
+   "spec": {
+    "N": 5,
+    "gap": 150
+   },
+   "types": [
+    "dilute",
+    "fade"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 60,
+    "games_with_episode": 38,
+    "episodes": 116,
+    "events": 1566,
+    "episode_size_median": 9.0,
+    "episode_size_max": 28,
+    "first_event_turn_median": 23954.0,
+    "episode_turn_median": 35449.0,
+    "episode_xl_median": 17.0,
+    "episodes_by_band": {
+     "5-9": 28,
+     "15-19": 6,
+     "25-34": 30,
+     "35+": 12,
+     "other": 4,
+     "10-14": 8,
+     "20-24": 10,
+     "1-4": 18
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 84,
+    "games_with_episode": 47,
+    "episodes": 76,
+    "events": 1053,
+    "episode_size_median": 8.0,
+    "episode_size_max": 26,
+    "first_event_turn_median": 7871.0,
+    "episode_turn_median": 10339,
+    "episode_xl_median": 9,
+    "episodes_by_band": {
+     "25-34": 8,
+     "5-9": 34,
+     "1-4": 14,
+     "10-14": 10,
+     "15-19": 4,
+     "20-24": 3,
+     "35+": 2,
+     "other": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 1.9327949205391826,
+   "mh_ci": [
+    0.9652101775010491,
+    3.9222515447831565
+   ],
+   "accounts": 165
+  },
+  "dilute_potions": {
+   "spec": {
+    "N": 4,
+    "gap": 150
+   },
+   "types": [
+    "dilute"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 54,
+    "games_with_episode": 43,
+    "episodes": 139,
+    "events": 1323,
+    "episode_size_median": 6,
+    "episode_size_max": 22,
+    "first_event_turn_median": 21191.5,
+    "episode_turn_median": 31610,
+    "episode_xl_median": 15,
+    "episodes_by_band": {
+     "5-9": 36,
+     "1-4": 24,
+     "25-34": 30,
+     "15-19": 5,
+     "35+": 13,
+     "other": 7,
+     "10-14": 13,
+     "20-24": 11
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 74,
+    "games_with_episode": 57,
+    "episodes": 105,
+    "events": 940,
+    "episode_size_median": 6,
+    "episode_size_max": 26,
+    "first_event_turn_median": 6626.0,
+    "episode_turn_median": 8484,
+    "episode_xl_median": 9,
+    "episodes_by_band": {
+     "25-34": 7,
+     "5-9": 56,
+     "1-4": 18,
+     "10-14": 12,
+     "20-24": 4,
+     "35+": 3,
+     "15-19": 4,
+     "other": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 1.6925795745392178,
+   "mh_ci": [
+    0.8349590757900377,
+    3.223081468003621
+   ],
+   "accounts": 165
+  },
+  "blank_scrolls": {
+   "spec": {
+    "N": 4,
+    "gap": 150
+   },
+   "types": [
+    "fade"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 35,
+    "games_with_episode": 14,
+    "episodes": 23,
+    "events": 243,
+    "episode_size_median": 5,
+    "episode_size_max": 13,
+    "first_event_turn_median": 34797,
+    "episode_turn_median": 34036.0,
+    "episode_xl_median": 18.0,
+    "episodes_by_band": {
+     "1-4": 4,
+     "15-19": 3,
+     "other": 2,
+     "25-34": 4,
+     "5-9": 5,
+     "35+": 3,
+     "10-14": 1,
+     "20-24": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 32,
+    "games_with_episode": 6,
+    "episodes": 7,
+    "events": 113,
+    "episode_size_median": 6,
+    "episode_size_max": 12,
+    "first_event_turn_median": 17343.5,
+    "episode_turn_median": 23460.5,
+    "episode_xl_median": 12.5,
+    "episodes_by_band": {
+     "5-9": 3,
+     "15-19": 1,
+     "25-34": 2,
+     "1-4": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 3.77075166626737,
+   "mh_ci": [
+    1.168935545049528,
+    16.181185570286306
+   ],
+   "accounts": 165
+  },
+  "holy_water_batches": {
+   "spec": {
+    "N": 2,
+    "gap": 3000
+   },
+   "types": [
+    "holy_water"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 37,
+    "games_with_episode": 12,
+    "episodes": 17,
+    "events": 115,
+    "episode_size_median": 2,
+    "episode_size_max": 5,
+    "first_event_turn_median": 11095,
+    "episode_turn_median": 16760.0,
+    "episode_xl_median": 9.0,
+    "episodes_by_band": {
+     "1-4": 7,
+     "5-9": 7,
+     "10-14": 3
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 60,
+    "games_with_episode": 5,
+    "episodes": 5,
+    "events": 74,
+    "episode_size_median": 2,
+    "episode_size_max": 2,
+    "first_event_turn_median": 5982.0,
+    "episode_turn_median": 1801,
+    "episode_xl_median": 5,
+    "episodes_by_band": {
+     "1-4": 3,
+     "5-9": 2
+    }
+   },
+   "mh_ratio_asc_over_near": 5.155515560929014,
+   "mh_ci": [
+    0.9669903789730449,
+    23.334462691065493
+   ],
+   "accounts": 165
+  },
+  "protection_buys": {
+   "spec": {
+    "N": 2,
+    "gap": 400
+   },
+   "types": [
+    "protection"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 26,
+    "games_with_episode": 12,
+    "episodes": 18,
+    "events": 83,
+    "episode_size_median": 2.0,
+    "episode_size_max": 6,
+    "first_event_turn_median": 17034.5,
+    "episode_turn_median": 23459.0,
+    "episode_xl_median": 12.5,
+    "episodes_by_band": {
+     "5-9": 8,
+     "25-34": 5,
+     "15-19": 4,
+     "20-24": 1
+    },
+    "gold_drop_per_reward_median": 8184,
+    "selfless_messages": 26
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 40,
+    "games_with_episode": 17,
+    "episodes": 22,
+    "events": 89,
+    "episode_size_median": 2.0,
+    "episode_size_max": 5,
+    "first_event_turn_median": 5937.0,
+    "episode_turn_median": 7076,
+    "episode_xl_median": 8,
+    "episodes_by_band": {
+     "5-9": 14,
+     "10-14": 3,
+     "25-34": 3,
+     "15-19": 1,
+     "20-24": 1
+    },
+    "gold_drop_per_reward_median": 4224,
+    "selfless_messages": 16
+   },
+   "mh_ratio_asc_over_near": 1.1857541135787908,
+   "mh_ci": [
+    0.593202469490172,
+    2.7702140348726867
+   ],
+   "accounts": 165
+  },
+  "altar_sacrifice": {
+   "spec": {
+    "N": 5,
+    "gap": 200
+   },
+   "types": [
+    "sacrifice"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 86,
+    "games_with_episode": 38,
+    "episodes": 92,
+    "events": 1535,
+    "episode_size_median": 8.0,
+    "episode_size_max": 39,
+    "first_event_turn_median": 9293.0,
+    "episode_turn_median": 33130.0,
+    "episode_xl_median": 17.5,
+    "episodes_by_band": {
+     "5-9": 47,
+     "20-24": 9,
+     "1-4": 12,
+     "10-14": 16,
+     "15-19": 7,
+     "25-34": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 119,
+    "games_with_episode": 44,
+    "episodes": 141,
+    "events": 2004,
+    "episode_size_median": 7,
+    "episode_size_max": 25,
+    "first_event_turn_median": 3272,
+    "episode_turn_median": 10033.0,
+    "episode_xl_median": 9.0,
+    "episodes_by_band": {
+     "15-19": 6,
+     "10-14": 8,
+     "5-9": 82,
+     "1-4": 40,
+     "20-24": 2,
+     "other": 3
+    }
+   },
+   "mh_ratio_asc_over_near": 1.0658491171451285,
+   "mh_ci": [
+    0.4511367222595192,
+    4.3378970969566515
+   ],
+   "accounts": 165
+  },
+  "wraith_xp": {
+   "spec": {
+    "N": 2,
+    "gap": 600,
+    "extra": "wraith"
+   },
+   "types": [
+    "xp_up"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 45,
+    "games_with_episode": 7,
+    "episodes": 9,
+    "events": 99,
+    "episode_size_median": 2,
+    "episode_size_max": 3,
+    "first_event_turn_median": 44586,
+    "episode_turn_median": 34204,
+    "episode_xl_median": 18,
+    "episodes_by_band": {
+     "35+": 2,
+     "other": 2,
+     "25-34": 4,
+     "10-14": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 42,
+    "games_with_episode": 8,
+    "episodes": 10,
+    "events": 80,
+    "episode_size_median": 2.0,
+    "episode_size_max": 4,
+    "first_event_turn_median": 22155.5,
+    "episode_turn_median": 15669.0,
+    "episode_xl_median": 13.5,
+    "episodes_by_band": {
+     "35+": 1,
+     "10-14": 3,
+     "20-24": 1,
+     "15-19": 3,
+     "25-34": 2
+    }
+   },
+   "mh_ratio_asc_over_near": 0.6677372552491625,
+   "mh_ci": [
+    0.21845938369338247,
+    2.3834399756523523
+   ],
+   "accounts": 165
+  },
+  "pudding_farm": {
+   "spec": {
+    "N": 10,
+    "gap": 100
+   },
+   "types": [
+    "pudding"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 38,
+    "games_with_episode": 0,
+    "episodes": 0,
+    "events": 147,
+    "episode_size_median": null,
+    "episode_size_max": null,
+    "first_event_turn_median": 44039.5,
+    "episode_turn_median": null,
+    "episode_xl_median": null,
+    "episodes_by_band": {}
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 54,
+    "games_with_episode": 0,
+    "episodes": 0,
+    "events": 137,
+    "episode_size_median": null,
+    "episode_size_max": null,
+    "first_event_turn_median": 23670.5,
+    "episode_turn_median": null,
+    "episode_xl_median": null,
+    "episodes_by_band": {}
+   },
+   "mh_ratio_asc_over_near": null,
+   "mh_ci": null,
+   "accounts": 165
+  },
+  "troll_farm": {
+   "spec": {
+    "N": 3,
+    "gap": 300
+   },
+   "types": [
+    "troll_revive"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 46,
+    "games_with_episode": 14,
+    "episodes": 24,
+    "events": 250,
+    "episode_size_median": 4.5,
+    "episode_size_max": 16,
+    "first_event_turn_median": 46438.5,
+    "episode_turn_median": 40829.0,
+    "episode_xl_median": 16.5,
+    "episodes_by_band": {
+     "10-14": 1,
+     "other": 9,
+     "25-34": 6,
+     "15-19": 3,
+     "20-24": 1,
+     "1-4": 4
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 58,
+    "games_with_episode": 15,
+    "episodes": 19,
+    "events": 189,
+    "episode_size_median": 4,
+    "episode_size_max": 15,
+    "first_event_turn_median": 24306.0,
+    "episode_turn_median": 24106,
+    "episode_xl_median": 12,
+    "episodes_by_band": {
+     "10-14": 3,
+     "20-24": 3,
+     "other": 3,
+     "15-19": 1,
+     "25-34": 6,
+     "1-4": 1,
+     "5-9": 1,
+     "35+": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 1.1158595859970453,
+   "mh_ci": [
+    0.4299302353475205,
+    2.722401579861512
+   ],
+   "accounts": 165
+  },
+  "marker_writing": {
+   "spec": {
+    "N": 4,
+    "gap": 300
+   },
+   "types": [
+    "write"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 70,
+    "games_with_episode": 29,
+    "episodes": 48,
+    "events": 563,
+    "episode_size_median": 5.0,
+    "episode_size_max": 16,
+    "first_event_turn_median": 46766.0,
+    "episode_turn_median": 49378,
+    "episode_xl_median": 23,
+    "episodes_by_band": {
+     "15-19": 4,
+     "1-4": 13,
+     "25-34": 4,
+     "10-14": 10,
+     "20-24": 6,
+     "35+": 4,
+     "5-9": 6,
+     "other": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 45,
+    "games_with_episode": 9,
+    "episodes": 9,
+    "events": 175,
+    "episode_size_median": 4,
+    "episode_size_max": 7,
+    "first_event_turn_median": 24926,
+    "episode_turn_median": 27672,
+    "episode_xl_median": 13,
+    "episodes_by_band": {
+     "20-24": 1,
+     "1-4": 2,
+     "10-14": 1,
+     "35+": 1,
+     "15-19": 1,
+     "5-9": 2,
+     "25-34": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 6.838304340421479,
+   "mh_ci": [
+    2.586809448858112,
+    16.71347456551718
+   ],
+   "accounts": 165
+  },
+  "charging_loop": {
+   "spec": {
+    "N": 2,
+    "gap": 400
+   },
+   "types": [
+    "charged"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 4,
+    "games_with_episode": 2,
+    "episodes": 4,
+    "events": 15,
+    "episode_size_median": 3.0,
+    "episode_size_max": 4,
+    "first_event_turn_median": 79639.5,
+    "episode_turn_median": 80260.5,
+    "episode_xl_median": 16.0,
+    "episodes_by_band": {
+     "10-14": 3,
+     "5-9": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 1,
+    "games_with_episode": 0,
+    "episodes": 0,
+    "events": 1,
+    "episode_size_median": null,
+    "episode_size_max": null,
+    "first_event_turn_median": 6072,
+    "episode_turn_median": null,
+    "episode_xl_median": null,
+    "episodes_by_band": {}
+   },
+   "mh_ratio_asc_over_near": null,
+   "mh_ci": null,
+   "accounts": 165
+  },
+  "unicorn_gems": {
+   "spec": {
+    "N": 2,
+    "gap": 400
+   },
+   "types": [
+    "unicorn"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 16,
+    "games_with_episode": 6,
+    "episodes": 9,
+    "events": 51,
+    "episode_size_median": 3,
+    "episode_size_max": 9,
+    "first_event_turn_median": 34318.5,
+    "episode_turn_median": 13295.5,
+    "episode_xl_median": 10.0,
+    "episodes_by_band": {
+     "10-14": 1,
+     "1-4": 2,
+     "25-34": 1,
+     "5-9": 2,
+     "35+": 3
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 19,
+    "games_with_episode": 5,
+    "episodes": 5,
+    "events": 32,
+    "episode_size_median": 3,
+    "episode_size_max": 4,
+    "first_event_turn_median": 16408,
+    "episode_turn_median": 10525,
+    "episode_xl_median": 12,
+    "episodes_by_band": {
+     "1-4": 2,
+     "15-19": 1,
+     "5-9": 1,
+     "25-34": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 2.0452723600770573,
+   "mh_ci": [
+    0.34904957337711634,
+    9.874203319420328
+   ],
+   "accounts": 165
+  },
+  "elbereth_camp": {
+   "spec": {
+    "N": 3,
+    "gap": 150
+   },
+   "types": [
+    "elbereth"
+   ],
+   "ascended": {
+    "games": 156,
+    "observed_turns": 1367047,
+    "games_with_event": 70,
+    "games_with_episode": 30,
+    "episodes": 47,
+    "events": 641,
+    "episode_size_median": 3,
+    "episode_size_max": 20,
+    "first_event_turn_median": 1384.0,
+    "episode_turn_median": 3575.0,
+    "episode_xl_median": 6.0,
+    "episodes_by_band": {
+     "5-9": 31,
+     "1-4": 13,
+     "10-14": 2,
+     "35+": 1
+    }
+   },
+   "near": {
+    "games": 258,
+    "observed_turns": 1765216,
+    "games_with_event": 117,
+    "games_with_episode": 56,
+    "episodes": 130,
+    "events": 2033,
+    "episode_size_median": 4.0,
+    "episode_size_max": 297,
+    "first_event_turn_median": 1701,
+    "episode_turn_median": 2729.5,
+    "episode_xl_median": 5.0,
+    "episodes_by_band": {
+     "1-4": 41,
+     "5-9": 75,
+     "10-14": 8,
+     "20-24": 3,
+     "other": 1,
+     "25-34": 1,
+     "15-19": 1
+    }
+   },
+   "mh_ratio_asc_over_near": 0.5607019522441006,
+   "mh_ci": [
+    0.3160394926328075,
+    1.0109096433580584
+   ],
+   "accounts": 165
+  }
+ },
+ "event_totals": {
+  "ascended": {
+   "elbereth": 641,
+   "troll_revive": 250,
+   "dilute": 1323,
+   "unicorn": 51,
+   "fade": 243,
+   "write": 954,
+   "xp_up": 367,
+   "pray": 238,
+   "pray_ok": 233,
+   "pray_soon": 168,
+   "holy_water": 115,
+   "sacrifice": 1535,
+   "pudding": 147,
+   "sac_hopeful": 560,
+   "protection": 83,
+   "sac_lucky": 234,
+   "selfless": 26,
+   "charged": 15,
+   "cheapskate": 1,
+   "prayer_gaps_n": 117,
+   "prayer_gap_quartiles": [
+    678.0,
+    1367.0,
+    2411.0
+   ],
+   "prayer_gaps_under_1000": 45
+  },
+  "near": {
+   "pray": 421,
+   "pray_ok": 392,
+   "sacrifice": 2004,
+   "sac_hopeful": 638,
+   "elbereth": 2033,
+   "pray_soon": 256,
+   "sac_lucky": 383,
+   "holy_water": 74,
+   "dilute": 940,
+   "fade": 113,
+   "unicorn": 32,
+   "troll_revive": 189,
+   "xp_up": 155,
+   "protection": 89,
+   "charged": 1,
+   "pudding": 137,
+   "write": 269,
+   "selfless": 16,
+   "cheapskate": 1,
+   "prayer_gaps_n": 250,
+   "prayer_gap_quartiles": [
+    764.0,
+    842.5,
+    1710.5
+   ],
+   "prayer_gaps_under_1000": 141
+  }
+ },
+ "camps_total": {
+  "ascended": 41,
+  "near": 53
+ },
+ "camps_primary_label": {
+  "near": {
+   "Sokoban puzzle work": 14,
+   "altar or temple work": 27,
+   "digging": 1,
+   "shop trading": 1,
+   "dilute / blank pipeline": 3,
+   "heavy fighting": 5,
+   "buying protection": 1,
+   "unexplained": 1
+  },
+  "ascended": {
+   "Sokoban puzzle work": 21,
+   "altar or temple work": 16,
+   "shop trading": 1,
+   "buying protection": 1,
+   "heavy fighting": 1,
+   "Elbereth rest": 1
+  }
+ },
+ "camps_branch": {
+  "near": {
+   "Sokoban (boulders)": 14,
+   "Gnomish Mines (gnomes/dwarves)": 28,
+   "main dungeon or unlabelled (Dlvl 10-25)": 4,
+   "main dungeon or unlabelled (Dlvl 1-9)": 6,
+   "Castle / Valley zone (26-29)": 1
+  },
+  "ascended": {
+   "Sokoban (boulders)": 20,
+   "main dungeon or unlabelled (Dlvl 1-9)": 5,
+   "Gnomish Mines (gnomes/dwarves)": 13,
+   "Castle / Valley zone (26-29)": 1,
+   "Gehennom (Dlvl 30+)": 1,
+   "main dungeon or unlabelled (Dlvl 10-25)": 1
+  }
+ },
+ "camps_unexplained_share": {
+  "ascended": 0.0,
+  "near": 0.02
+ },
+ "camps_by_account_top": [
+  [
+   "choedev",
+   16
+  ],
+  [
+   "beginnerplayer",
+   7
+  ],
+  [
+   "Yurla",
+   6
+  ],
+  [
+   "levoittiel",
+   5
+  ],
+  [
+   "pugman",
+   5
+  ],
+  [
+   "SlipperyJim",
+   4
+  ],
+  [
+   "mpieter",
+   4
+  ],
+  [
+   "rschaff",
+   4
+  ]
+ ],
+ "camps_longest": [
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 6,
+   "loc": "6",
+   "secs": 34952,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "Elbereth rest",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "rschaff",
+   "d": 5,
+   "loc": "5",
+   "secs": 24878,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "marker writing",
+    "farming (wraith)",
+    "Elbereth rest",
+    "digging",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 7,
+   "loc": "7",
+   "secs": 20987,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "dilute / blank pipeline",
+    "Elbereth rest",
+    "heavy fighting",
+    "searching for hidden passages"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 7,
+   "loc": "7",
+   "secs": 17318,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "digging",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 8,
+   "loc": "8",
+   "secs": 16107,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "Elbereth rest",
+    "digging",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "pugman",
+   "d": 8,
+   "loc": "8",
+   "secs": 12995,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "pugman",
+   "d": 1,
+   "loc": "1",
+   "secs": 11482,
+   "branch": "main dungeon or unlabelled (Dlvl 1-9)",
+   "labels": [
+    "altar or temple work",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 3,
+   "loc": "3",
+   "secs": 11137,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "dilute / blank pipeline",
+    "Elbereth rest",
+    "heavy fighting",
+    "searching for hidden passages"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 1,
+   "loc": "1",
+   "secs": 10842,
+   "branch": "main dungeon or unlabelled (Dlvl 1-9)",
+   "labels": [
+    "altar or temple work",
+    "Elbereth rest",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "choedev",
+   "d": 4,
+   "loc": "4",
+   "secs": 10746,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "Elbereth rest",
+    "digging",
+    "heavy fighting",
+    "searching for hidden passages"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "nmlkj",
+   "d": 1,
+   "loc": "1",
+   "secs": 10693,
+   "branch": "main dungeon or unlabelled (Dlvl 1-9)",
+   "labels": [
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "near",
+   "account": "jdjenk",
+   "d": 18,
+   "loc": "18",
+   "secs": 9388,
+   "branch": "main dungeon or unlabelled (Dlvl 10-25)",
+   "labels": [
+    "unexplained"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "rschaff",
+   "d": 5,
+   "loc": "5",
+   "secs": 8130,
+   "branch": "Sokoban (boulders)",
+   "labels": [
+    "Sokoban puzzle work",
+    "altar or temple work",
+    "dilute / blank pipeline",
+    "heavy fighting"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "pugman",
+   "d": 9,
+   "loc": "9",
+   "secs": 7605,
+   "branch": "Gnomish Mines (gnomes/dwarves)",
+   "labels": [
+    "altar or temple work",
+    "heavy fighting",
+    "searching for hidden passages"
+   ]
+  },
+  {
+   "kind": "ascended",
+   "account": "SlipperyJim",
+   "d": 5,
+   "loc": "5",
+   "secs": 7056,
+   "branch": "Sokoban (boulders)",
+   "labels": [
+    "Sokoban puzzle work",
+    "altar or temple work",
+    "dilute / blank pipeline",
+    "shop trading",
+    "Elbereth rest",
+    "heavy fighting",
+    "searching for hidden passages"
+   ]
+  }
+ ]
+}

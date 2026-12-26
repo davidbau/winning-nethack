@@ -1,0 +1,4678 @@
+{
+ "games_observed": {
+  "near": 431,
+  "ascended": 276
+ },
+ "games_from_start": {
+  "near": 208,
+  "ascended": 114
+ },
+ "observed_turns_by_window": {
+  "ascended": {
+   "0": 834154,
+   "10000": 357243,
+   "20000": 204640,
+   "30000": 237374,
+   "40000": 237846,
+   "50000": 167787,
+   "60000": 217930
+  },
+  "near": {
+   "0": 1170818,
+   "10000": 309160,
+   "20000": 234330,
+   "30000": 168934,
+   "40000": 175339,
+   "50000": 81260,
+   "60000": 65098
+  }
+ },
+ "tricks": {
+  "charged_up": {
+   "ascended": {
+    "events": 27,
+    "games": 9,
+    "share_of_observed": 0.033,
+    "games_from_start_with_trick": 1,
+    "share_of_from_start": 0.009,
+    "first_turn_median_from_start": 56027,
+    "first_turn_iqr_from_start": [
+     56027,
+     56027
+    ],
+    "first_turn_median": 72526,
+    "first_turn_iqr": [
+     56697,
+     86753
+    ],
+    "xl_median": 16,
+    "dlvl_median": 10,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      3,
+      0.018
+     ],
+     "60000": [
+      15,
+      0.069
+     ]
+    }
+   },
+   "near": {
+    "events": 1,
+    "games": 1,
+    "share_of_observed": 0.002,
+    "games_from_start_with_trick": 1,
+    "share_of_from_start": 0.005,
+    "first_turn_median_from_start": 6072,
+    "first_turn_iqr_from_start": [
+     6072,
+     6072
+    ],
+    "first_turn_median": 6072,
+    "first_turn_iqr": [
+     6072,
+     6072
+    ],
+    "xl_median": 8,
+    "dlvl_median": 8,
+    "hp_frac_median": 0.41935483870967744,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "dip_bless": {
+   "ascended": {
+    "events": 16,
+    "games": 13,
+    "share_of_observed": 0.047,
+    "games_from_start_with_trick": 8,
+    "share_of_from_start": 0.07,
+    "first_turn_median_from_start": 11633,
+    "first_turn_iqr_from_start": [
+     3975,
+     16756
+    ],
+    "first_turn_median": 11633,
+    "first_turn_iqr": [
+     3975,
+     39067
+    ],
+    "xl_median": 9,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.007
+     ],
+     "10000": [
+      4,
+      0.011
+     ],
+     "20000": [
+      1,
+      0.005
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      3,
+      0.013
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.005
+     ]
+    }
+   },
+   "near": {
+    "events": 12,
+    "games": 11,
+    "share_of_observed": 0.026,
+    "games_from_start_with_trick": 7,
+    "share_of_from_start": 0.034,
+    "first_turn_median_from_start": 2481,
+    "first_turn_iqr_from_start": [
+     1757,
+     6568
+    ],
+    "first_turn_median": 6568,
+    "first_turn_iqr": [
+     2122,
+     30339
+    ],
+    "xl_median": 10,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.005
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      2,
+      0.009
+     ],
+     "30000": [
+      3,
+      0.018
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "dip_uncurse": {
+   "ascended": {
+    "events": 213,
+    "games": 82,
+    "share_of_observed": 0.297,
+    "games_from_start_with_trick": 23,
+    "share_of_from_start": 0.202,
+    "first_turn_median_from_start": 8788,
+    "first_turn_iqr_from_start": [
+     5162,
+     19005
+    ],
+    "first_turn_median": 37876,
+    "first_turn_iqr": [
+     11894,
+     56877
+    ],
+    "xl_median": 16,
+    "dlvl_median": 12,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      23,
+      0.028
+     ],
+     "10000": [
+      27,
+      0.076
+     ],
+     "20000": [
+      26,
+      0.127
+     ],
+     "30000": [
+      24,
+      0.101
+     ],
+     "40000": [
+      43,
+      0.181
+     ],
+     "50000": [
+      26,
+      0.155
+     ],
+     "60000": [
+      44,
+      0.202
+     ]
+    }
+   },
+   "near": {
+    "events": 169,
+    "games": 66,
+    "share_of_observed": 0.153,
+    "games_from_start_with_trick": 42,
+    "share_of_from_start": 0.202,
+    "first_turn_median_from_start": 6369,
+    "first_turn_iqr_from_start": [
+     3385,
+     11764
+    ],
+    "first_turn_median": 12497,
+    "first_turn_iqr": [
+     4761,
+     35753
+    ],
+    "xl_median": 10,
+    "dlvl_median": 8,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      47,
+      0.04
+     ],
+     "10000": [
+      52,
+      0.168
+     ],
+     "20000": [
+      20,
+      0.085
+     ],
+     "30000": [
+      9,
+      0.053
+     ],
+     "40000": [
+      27,
+      0.154
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      13,
+      0.2
+     ]
+    }
+   }
+  },
+  "drop_item": {
+   "ascended": {
+    "events": 21436,
+    "games": 253,
+    "share_of_observed": 0.917,
+    "games_from_start_with_trick": 101,
+    "share_of_from_start": 0.886,
+    "first_turn_median_from_start": 359,
+    "first_turn_iqr_from_start": [
+     201,
+     620
+    ],
+    "first_turn_median": 1356,
+    "first_turn_iqr": [
+     400,
+     55084
+    ],
+    "xl_median": 11,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      8245,
+      9.884
+     ],
+     "10000": [
+      2695,
+      7.544
+     ],
+     "20000": [
+      1419,
+      6.934
+     ],
+     "30000": [
+      1845,
+      7.773
+     ],
+     "40000": [
+      2475,
+      10.406
+     ],
+     "50000": [
+      1652,
+      9.846
+     ],
+     "60000": [
+      3045,
+      13.972
+     ]
+    }
+   },
+   "near": {
+    "events": 16308,
+    "games": 355,
+    "share_of_observed": 0.824,
+    "games_from_start_with_trick": 189,
+    "share_of_from_start": 0.909,
+    "first_turn_median_from_start": 425,
+    "first_turn_iqr_from_start": [
+     178,
+     719
+    ],
+    "first_turn_median": 1325,
+    "first_turn_iqr": [
+     385,
+     35994
+    ],
+    "xl_median": 8,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      10685,
+      9.126
+     ],
+     "10000": [
+      1609,
+      5.204
+     ],
+     "20000": [
+      939,
+      4.007
+     ],
+     "30000": [
+      852,
+      5.043
+     ],
+     "40000": [
+      976,
+      5.566
+     ],
+     "50000": [
+      763,
+      9.39
+     ],
+     "60000": [
+      484,
+      7.435
+     ]
+    }
+   }
+  },
+  "elbereth": {
+   "ascended": {
+    "events": 675,
+    "games": 83,
+    "share_of_observed": 0.301,
+    "games_from_start_with_trick": 53,
+    "share_of_from_start": 0.465,
+    "first_turn_median_from_start": 1190,
+    "first_turn_iqr_from_start": [
+     538,
+     2413
+    ],
+    "first_turn_median": 1458,
+    "first_turn_iqr": [
+     642,
+     3108
+    ],
+    "xl_median": 8,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      437,
+      0.524
+     ],
+     "10000": [
+      146,
+      0.409
+     ],
+     "20000": [
+      40,
+      0.195
+     ],
+     "30000": [
+      27,
+      0.114
+     ],
+     "40000": [
+      11,
+      0.046
+     ],
+     "50000": [
+      6,
+      0.036
+     ],
+     "60000": [
+      8,
+      0.037
+     ]
+    }
+   },
+   "near": {
+    "events": 1617,
+    "games": 106,
+    "share_of_observed": 0.246,
+    "games_from_start_with_trick": 83,
+    "share_of_from_start": 0.399,
+    "first_turn_median_from_start": 1345,
+    "first_turn_iqr_from_start": [
+     466,
+     3106
+    ],
+    "first_turn_median": 1926,
+    "first_turn_iqr": [
+     564,
+     7060
+    ],
+    "xl_median": 4,
+    "dlvl_median": 6,
+    "hp_frac_median": 0.970873786407767,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1269,
+      1.084
+     ],
+     "10000": [
+      306,
+      0.99
+     ],
+     "20000": [
+      30,
+      0.128
+     ],
+     "30000": [
+      6,
+      0.036
+     ],
+     "40000": [
+      5,
+      0.029
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "food_misses_pet": {
+   "ascended": {
+    "events": 26,
+    "games": 19,
+    "share_of_observed": 0.069,
+    "games_from_start_with_trick": 7,
+    "share_of_from_start": 0.061,
+    "first_turn_median_from_start": 2803,
+    "first_turn_iqr_from_start": [
+     824,
+     10758
+    ],
+    "first_turn_median": 10758,
+    "first_turn_iqr": [
+     1747,
+     43141
+    ],
+    "xl_median": 10,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      13,
+      0.016
+     ],
+     "10000": [
+      3,
+      0.008
+     ],
+     "20000": [
+      1,
+      0.005
+     ],
+     "30000": [
+      2,
+      0.008
+     ],
+     "40000": [
+      4,
+      0.017
+     ],
+     "50000": [
+      1,
+      0.006
+     ],
+     "60000": [
+      2,
+      0.009
+     ]
+    }
+   },
+   "near": {
+    "events": 32,
+    "games": 20,
+    "share_of_observed": 0.046,
+    "games_from_start_with_trick": 12,
+    "share_of_from_start": 0.058,
+    "first_turn_median_from_start": 4417,
+    "first_turn_iqr_from_start": [
+     3407,
+     6508
+    ],
+    "first_turn_median": 6358,
+    "first_turn_iqr": [
+     3407,
+     35052
+    ],
+    "xl_median": 9,
+    "dlvl_median": 7,
+    "hp_frac_median": 0.96875,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      17,
+      0.015
+     ],
+     "10000": [
+      7,
+      0.023
+     ],
+     "20000": [
+      2,
+      0.009
+     ],
+     "30000": [
+      1,
+      0.006
+     ],
+     "40000": [
+      3,
+      0.017
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "genocide_prompt": {
+   "ascended": {
+    "events": 417,
+    "games": 101,
+    "share_of_observed": 0.366,
+    "games_from_start_with_trick": 15,
+    "share_of_from_start": 0.132,
+    "first_turn_median_from_start": 18747,
+    "first_turn_iqr_from_start": [
+     9226,
+     29624
+    ],
+    "first_turn_median": 49825,
+    "first_turn_iqr": [
+     37594,
+     65513
+    ],
+    "xl_median": 22,
+    "dlvl_median": 9,
+    "hp_frac_median": 0.9695431472081218,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      11,
+      0.013
+     ],
+     "10000": [
+      17,
+      0.048
+     ],
+     "20000": [
+      11,
+      0.054
+     ],
+     "30000": [
+      42,
+      0.177
+     ],
+     "40000": [
+      75,
+      0.315
+     ],
+     "50000": [
+      75,
+      0.447
+     ],
+     "60000": [
+      186,
+      0.853
+     ]
+    }
+   },
+   "near": {
+    "events": 135,
+    "games": 54,
+    "share_of_observed": 0.125,
+    "games_from_start_with_trick": 25,
+    "share_of_from_start": 0.12,
+    "first_turn_median_from_start": 8304,
+    "first_turn_iqr_from_start": [
+     4496,
+     15043
+    ],
+    "first_turn_median": 27689,
+    "first_turn_iqr": [
+     10260,
+     42275
+    ],
+    "xl_median": 12,
+    "dlvl_median": 12,
+    "hp_frac_median": 0.9715909090909091,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      49,
+      0.042
+     ],
+     "10000": [
+      23,
+      0.074
+     ],
+     "20000": [
+      22,
+      0.094
+     ],
+     "30000": [
+      8,
+      0.047
+     ],
+     "40000": [
+      7,
+      0.04
+     ],
+     "50000": [
+      9,
+      0.111
+     ],
+     "60000": [
+      17,
+      0.261
+     ]
+    }
+   }
+  },
+  "gold_pickup": {
+   "ascended": {
+    "events": 7414,
+    "games": 213,
+    "share_of_observed": 0.772,
+    "games_from_start_with_trick": 108,
+    "share_of_from_start": 0.947,
+    "first_turn_median_from_start": 47,
+    "first_turn_iqr_from_start": [
+     14,
+     109
+    ],
+    "first_turn_median": 207,
+    "first_turn_iqr": [
+     44,
+     39092
+    ],
+    "xl_median": 11,
+    "dlvl_median": 10,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2527,
+      3.029
+     ],
+     "10000": [
+      1108,
+      3.102
+     ],
+     "20000": [
+      880,
+      4.3
+     ],
+     "30000": [
+      1143,
+      4.815
+     ],
+     "40000": [
+      887,
+      3.729
+     ],
+     "50000": [
+      295,
+      1.758
+     ],
+     "60000": [
+      568,
+      2.606
+     ]
+    }
+   },
+   "near": {
+    "events": 6530,
+    "games": 329,
+    "share_of_observed": 0.763,
+    "games_from_start_with_trick": 199,
+    "share_of_from_start": 0.957,
+    "first_turn_median_from_start": 50,
+    "first_turn_iqr_from_start": [
+     11,
+     123
+    ],
+    "first_turn_median": 162,
+    "first_turn_iqr": [
+     38,
+     27072
+    ],
+    "xl_median": 9,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      3697,
+      3.158
+     ],
+     "10000": [
+      1022,
+      3.306
+     ],
+     "20000": [
+      735,
+      3.137
+     ],
+     "30000": [
+      259,
+      1.533
+     ],
+     "40000": [
+      470,
+      2.681
+     ],
+     "50000": [
+      219,
+      2.695
+     ],
+     "60000": [
+      128,
+      1.966
+     ]
+    }
+   }
+  },
+  "grave_dig": {
+   "ascended": {
+    "events": 11,
+    "games": 4,
+    "share_of_observed": 0.014,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.018,
+    "first_turn_median_from_start": 20472,
+    "first_turn_iqr_from_start": [
+     5935,
+     20472
+    ],
+    "first_turn_median": 26777,
+    "first_turn_iqr": [
+     20472,
+     59697
+    ],
+    "xl_median": 12,
+    "dlvl_median": 17,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      8,
+      0.039
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      1,
+      0.006
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 10,
+    "games": 8,
+    "share_of_observed": 0.019,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.01,
+    "first_turn_median_from_start": 14054,
+    "first_turn_iqr_from_start": [
+     3548,
+     14054
+    ],
+    "first_turn_median": 37580,
+    "first_turn_iqr": [
+     19679,
+     52158
+    ],
+    "xl_median": 13,
+    "dlvl_median": 20,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      2,
+      0.006
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      2,
+      0.012
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      3,
+      0.037
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "gray_stone_kick_thump": {
+   "ascended": {
+    "events": 255,
+    "games": 54,
+    "share_of_observed": 0.196,
+    "games_from_start_with_trick": 33,
+    "share_of_from_start": 0.289,
+    "first_turn_median_from_start": 5581,
+    "first_turn_iqr_from_start": [
+     2639,
+     8445
+    ],
+    "first_turn_median": 6047,
+    "first_turn_iqr": [
+     2697,
+     9892
+    ],
+    "xl_median": 9,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      142,
+      0.17
+     ],
+     "10000": [
+      83,
+      0.232
+     ],
+     "20000": [
+      11,
+      0.054
+     ],
+     "30000": [
+      11,
+      0.046
+     ],
+     "40000": [
+      3,
+      0.013
+     ],
+     "50000": [
+      4,
+      0.024
+     ],
+     "60000": [
+      1,
+      0.005
+     ]
+    }
+   },
+   "near": {
+    "events": 336,
+    "games": 86,
+    "share_of_observed": 0.2,
+    "games_from_start_with_trick": 70,
+    "share_of_from_start": 0.337,
+    "first_turn_median_from_start": 4977,
+    "first_turn_iqr_from_start": [
+     3325,
+     7016
+    ],
+    "first_turn_median": 5662,
+    "first_turn_iqr": [
+     3630,
+     8739
+    ],
+    "xl_median": 8,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      266,
+      0.227
+     ],
+     "10000": [
+      24,
+      0.078
+     ],
+     "20000": [
+      8,
+      0.034
+     ],
+     "30000": [
+      25,
+      0.148
+     ],
+     "40000": [
+      5,
+      0.029
+     ],
+     "50000": [
+      7,
+      0.086
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "gray_stone_pickup": {
+   "ascended": {
+    "events": 200,
+    "games": 69,
+    "share_of_observed": 0.25,
+    "games_from_start_with_trick": 44,
+    "share_of_from_start": 0.386,
+    "first_turn_median_from_start": 3356,
+    "first_turn_iqr_from_start": [
+     1733,
+     7290
+    ],
+    "first_turn_median": 4335,
+    "first_turn_iqr": [
+     2066,
+     8874
+    ],
+    "xl_median": 8,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      128,
+      0.153
+     ],
+     "10000": [
+      44,
+      0.123
+     ],
+     "20000": [
+      8,
+      0.039
+     ],
+     "30000": [
+      14,
+      0.059
+     ],
+     "40000": [
+      4,
+      0.017
+     ],
+     "50000": [
+      1,
+      0.006
+     ],
+     "60000": [
+      1,
+      0.005
+     ]
+    }
+   },
+   "near": {
+    "events": 185,
+    "games": 85,
+    "share_of_observed": 0.197,
+    "games_from_start_with_trick": 75,
+    "share_of_from_start": 0.361,
+    "first_turn_median_from_start": 3786,
+    "first_turn_iqr_from_start": [
+     1810,
+     6025
+    ],
+    "first_turn_median": 3929,
+    "first_turn_iqr": [
+     2191,
+     6984
+    ],
+    "xl_median": 8,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      141,
+      0.12
+     ],
+     "10000": [
+      31,
+      0.1
+     ],
+     "20000": [
+      8,
+      0.034
+     ],
+     "30000": [
+      3,
+      0.018
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "holy_water_made": {
+   "ascended": {
+    "events": 149,
+    "games": 60,
+    "share_of_observed": 0.217,
+    "games_from_start_with_trick": 28,
+    "share_of_from_start": 0.246,
+    "first_turn_median_from_start": 6354,
+    "first_turn_iqr_from_start": [
+     3884,
+     10700
+    ],
+    "first_turn_median": 9752,
+    "first_turn_iqr": [
+     5160,
+     33421
+    ],
+    "xl_median": 11,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      47,
+      0.056
+     ],
+     "10000": [
+      33,
+      0.092
+     ],
+     "20000": [
+      14,
+      0.068
+     ],
+     "30000": [
+      15,
+      0.063
+     ],
+     "40000": [
+      16,
+      0.067
+     ],
+     "50000": [
+      11,
+      0.066
+     ],
+     "60000": [
+      13,
+      0.06
+     ]
+    }
+   },
+   "near": {
+    "events": 88,
+    "games": 71,
+    "share_of_observed": 0.165,
+    "games_from_start_with_trick": 56,
+    "share_of_from_start": 0.269,
+    "first_turn_median_from_start": 4800,
+    "first_turn_iqr_from_start": [
+     2631,
+     8346
+    ],
+    "first_turn_median": 6597,
+    "first_turn_iqr": [
+     2908,
+     13123
+    ],
+    "xl_median": 9,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      54,
+      0.046
+     ],
+     "10000": [
+      19,
+      0.061
+     ],
+     "20000": [
+      4,
+      0.017
+     ],
+     "30000": [
+      6,
+      0.036
+     ],
+     "40000": [
+      4,
+      0.023
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "intrinsic_cold_res": {
+   "ascended": {
+    "events": 30,
+    "games": 27,
+    "share_of_observed": 0.098,
+    "games_from_start_with_trick": 14,
+    "share_of_from_start": 0.123,
+    "first_turn_median_from_start": 11105,
+    "first_turn_iqr_from_start": [
+     5634,
+     18802
+    ],
+    "first_turn_median": 12493,
+    "first_turn_iqr": [
+     7454,
+     16952
+    ],
+    "xl_median": 10,
+    "dlvl_median": 7,
+    "hp_frac_median": 0.9883720930232558,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      12,
+      0.014
+     ],
+     "10000": [
+      11,
+      0.031
+     ],
+     "20000": [
+      3,
+      0.015
+     ],
+     "30000": [
+      2,
+      0.008
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      2,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 29,
+    "games": 28,
+    "share_of_observed": 0.065,
+    "games_from_start_with_trick": 23,
+    "share_of_from_start": 0.111,
+    "first_turn_median_from_start": 6703,
+    "first_turn_iqr_from_start": [
+     5173,
+     9171
+    ],
+    "first_turn_median": 7354,
+    "first_turn_iqr": [
+     5800,
+     12012
+    ],
+    "xl_median": 9,
+    "dlvl_median": 8,
+    "hp_frac_median": 0.8936170212765957,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      20,
+      0.017
+     ],
+     "10000": [
+      6,
+      0.019
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      2,
+      0.012
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_fire_res": {
+   "ascended": {
+    "events": 23,
+    "games": 23,
+    "share_of_observed": 0.083,
+    "games_from_start_with_trick": 13,
+    "share_of_from_start": 0.114,
+    "first_turn_median_from_start": 15225,
+    "first_turn_iqr_from_start": [
+     10735,
+     23819
+    ],
+    "first_turn_median": 16788,
+    "first_turn_iqr": [
+     8457,
+     25189
+    ],
+    "xl_median": 11,
+    "dlvl_median": 10,
+    "hp_frac_median": 0.9365079365079365,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.007
+     ],
+     "10000": [
+      7,
+      0.02
+     ],
+     "20000": [
+      6,
+      0.029
+     ],
+     "30000": [
+      3,
+      0.013
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 23,
+    "games": 21,
+    "share_of_observed": 0.049,
+    "games_from_start_with_trick": 16,
+    "share_of_from_start": 0.077,
+    "first_turn_median_from_start": 11921,
+    "first_turn_iqr_from_start": [
+     6037,
+     16568
+    ],
+    "first_turn_median": 12260,
+    "first_turn_iqr": [
+     8040,
+     21232
+    ],
+    "xl_median": 10,
+    "dlvl_median": 9,
+    "hp_frac_median": 0.9382716049382716,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.005
+     ],
+     "10000": [
+      11,
+      0.036
+     ],
+     "20000": [
+      2,
+      0.009
+     ],
+     "30000": [
+      1,
+      0.006
+     ],
+     "40000": [
+      2,
+      0.011
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_poison_res": {
+   "ascended": {
+    "events": 47,
+    "games": 43,
+    "share_of_observed": 0.156,
+    "games_from_start_with_trick": 28,
+    "share_of_from_start": 0.246,
+    "first_turn_median_from_start": 6003,
+    "first_turn_iqr_from_start": [
+     5116,
+     11828
+    ],
+    "first_turn_median": 6003,
+    "first_turn_iqr": [
+     4960,
+     12543
+    ],
+    "xl_median": 8,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      32,
+      0.038
+     ],
+     "10000": [
+      12,
+      0.034
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      2,
+      0.008
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 70,
+    "games": 66,
+    "share_of_observed": 0.153,
+    "games_from_start_with_trick": 63,
+    "share_of_from_start": 0.303,
+    "first_turn_median_from_start": 5131,
+    "first_turn_iqr_from_start": [
+     3671,
+     7621
+    ],
+    "first_turn_median": 5518,
+    "first_turn_iqr": [
+     3805,
+     7834
+    ],
+    "xl_median": 8,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      60,
+      0.051
+     ],
+     "10000": [
+      7,
+      0.023
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_shock_res": {
+   "ascended": {
+    "events": 20,
+    "games": 20,
+    "share_of_observed": 0.072,
+    "games_from_start_with_trick": 8,
+    "share_of_from_start": 0.07,
+    "first_turn_median_from_start": 34625,
+    "first_turn_iqr_from_start": [
+     28970,
+     43683
+    ],
+    "first_turn_median": 22067,
+    "first_turn_iqr": [
+     12986,
+     36973
+    ],
+    "xl_median": 12,
+    "dlvl_median": 13,
+    "hp_frac_median": 0.92,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      8,
+      0.022
+     ],
+     "20000": [
+      3,
+      0.015
+     ],
+     "30000": [
+      4,
+      0.017
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      2,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 17,
+    "games": 17,
+    "share_of_observed": 0.039,
+    "games_from_start_with_trick": 9,
+    "share_of_from_start": 0.043,
+    "first_turn_median_from_start": 6154,
+    "first_turn_iqr_from_start": [
+     5876,
+     13307
+    ],
+    "first_turn_median": 19744,
+    "first_turn_iqr": [
+     6154,
+     32981
+    ],
+    "xl_median": 11,
+    "dlvl_median": 12,
+    "hp_frac_median": 0.963855421686747,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.005
+     ],
+     "10000": [
+      3,
+      0.01
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      3,
+      0.018
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_sleep_res": {
+   "ascended": {
+    "events": 52,
+    "games": 45,
+    "share_of_observed": 0.163,
+    "games_from_start_with_trick": 20,
+    "share_of_from_start": 0.175,
+    "first_turn_median_from_start": 10735,
+    "first_turn_iqr_from_start": [
+     8558,
+     16189
+    ],
+    "first_turn_median": 12045,
+    "first_turn_iqr": [
+     8046,
+     35217
+    ],
+    "xl_median": 10,
+    "dlvl_median": 8,
+    "hp_frac_median": 0.8888888888888888,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      22,
+      0.026
+     ],
+     "10000": [
+      11,
+      0.031
+     ],
+     "20000": [
+      4,
+      0.02
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      4,
+      0.017
+     ],
+     "50000": [
+      3,
+      0.018
+     ],
+     "60000": [
+      7,
+      0.032
+     ]
+    }
+   },
+   "near": {
+    "events": 45,
+    "games": 37,
+    "share_of_observed": 0.086,
+    "games_from_start_with_trick": 26,
+    "share_of_from_start": 0.125,
+    "first_turn_median_from_start": 7217,
+    "first_turn_iqr_from_start": [
+     5243,
+     11488
+    ],
+    "first_turn_median": 10336,
+    "first_turn_iqr": [
+     5580,
+     23454
+    ],
+    "xl_median": 10,
+    "dlvl_median": 9,
+    "hp_frac_median": 0.883495145631068,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      22,
+      0.019
+     ],
+     "10000": [
+      10,
+      0.032
+     ],
+     "20000": [
+      8,
+      0.034
+     ],
+     "30000": [
+      3,
+      0.018
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "intrinsic_telepathy": {
+   "ascended": {
+    "events": 85,
+    "games": 79,
+    "share_of_observed": 0.286,
+    "games_from_start_with_trick": 52,
+    "share_of_from_start": 0.456,
+    "first_turn_median_from_start": 3475,
+    "first_turn_iqr_from_start": [
+     1934,
+     5211
+    ],
+    "first_turn_median": 3475,
+    "first_turn_iqr": [
+     1962,
+     5948
+    ],
+    "xl_median": 5,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      78,
+      0.094
+     ],
+     "10000": [
+      4,
+      0.011
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      1,
+      0.006
+     ],
+     "60000": [
+      1,
+      0.005
+     ]
+    }
+   },
+   "near": {
+    "events": 116,
+    "games": 107,
+    "share_of_observed": 0.248,
+    "games_from_start_with_trick": 105,
+    "share_of_from_start": 0.505,
+    "first_turn_median_from_start": 2735,
+    "first_turn_iqr_from_start": [
+     1571,
+     4940
+    ],
+    "first_turn_median": 2767,
+    "first_turn_iqr": [
+     1571,
+     5014
+    ],
+    "xl_median": 5,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      113,
+      0.097
+     ],
+     "10000": [
+      3,
+      0.01
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_teleport_control": {
+   "ascended": {
+    "events": 6,
+    "games": 5,
+    "share_of_observed": 0.018,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.018,
+    "first_turn_median_from_start": 27116,
+    "first_turn_iqr_from_start": [
+     3865,
+     27116
+    ],
+    "first_turn_median": 32327,
+    "first_turn_iqr": [
+     27116,
+     38089
+    ],
+    "xl_median": 18,
+    "dlvl_median": 28,
+    "hp_frac_median": 0.9929824561403509,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      1,
+      0.005
+     ],
+     "30000": [
+      3,
+      0.013
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 6,
+    "games": 6,
+    "share_of_observed": 0.014,
+    "games_from_start_with_trick": 5,
+    "share_of_from_start": 0.024,
+    "first_turn_median_from_start": 10561,
+    "first_turn_iqr_from_start": [
+     9379,
+     24189
+    ],
+    "first_turn_median": 20831,
+    "first_turn_iqr": [
+     9379,
+     24189
+    ],
+    "xl_median": 12,
+    "dlvl_median": 13,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      1,
+      0.003
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "intrinsic_teleportitis": {
+   "ascended": {
+    "events": 5,
+    "games": 5,
+    "share_of_observed": 0.018,
+    "games_from_start_with_trick": 3,
+    "share_of_from_start": 0.026,
+    "first_turn_median_from_start": 26829,
+    "first_turn_iqr_from_start": [
+     7343,
+     42751
+    ],
+    "first_turn_median": 31695,
+    "first_turn_iqr": [
+     26829,
+     34447
+    ],
+    "xl_median": 14,
+    "dlvl_median": 19,
+    "hp_frac_median": 0.9735099337748344,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      1,
+      0.005
+     ],
+     "30000": [
+      2,
+      0.008
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 8,
+    "games": 8,
+    "share_of_observed": 0.019,
+    "games_from_start_with_trick": 6,
+    "share_of_from_start": 0.029,
+    "first_turn_median_from_start": 8880,
+    "first_turn_iqr_from_start": [
+     7794,
+     12457
+    ],
+    "first_turn_median": 12457,
+    "first_turn_iqr": [
+     7823,
+     20992
+    ],
+    "xl_median": 11,
+    "dlvl_median": 9,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      4,
+      0.003
+     ],
+     "10000": [
+      1,
+      0.003
+     ],
+     "20000": [
+      2,
+      0.009
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "life_saving_used": {
+   "ascended": {
+    "events": 12,
+    "games": 9,
+    "share_of_observed": 0.033,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.018,
+    "first_turn_median_from_start": 56668,
+    "first_turn_iqr_from_start": [
+     44840,
+     56668
+    ],
+    "first_turn_median": 56668,
+    "first_turn_iqr": [
+     48035,
+     85231
+    ],
+    "xl_median": 27,
+    "dlvl_median": 44,
+    "hp_frac_median": 0.8345323741007195,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      3,
+      0.013
+     ],
+     "50000": [
+      2,
+      0.012
+     ],
+     "60000": [
+      6,
+      0.028
+     ]
+    }
+   },
+   "near": {
+    "events": 38,
+    "games": 24,
+    "share_of_observed": 0.056,
+    "games_from_start_with_trick": 1,
+    "share_of_from_start": 0.005,
+    "first_turn_median_from_start": 44398,
+    "first_turn_iqr_from_start": [
+     44398,
+     44398
+    ],
+    "first_turn_median": 45018,
+    "first_turn_iqr": [
+     38856,
+     53420
+    ],
+    "xl_median": 19,
+    "dlvl_median": 35,
+    "hp_frac_median": 0.9891696750902527,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      1,
+      0.003
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      7,
+      0.041
+     ],
+     "40000": [
+      8,
+      0.046
+     ],
+     "50000": [
+      16,
+      0.197
+     ],
+     "60000": [
+      3,
+      0.046
+     ]
+    }
+   }
+  },
+  "loadstone_stuck": {
+   "ascended": {
+    "events": 5,
+    "games": 2,
+    "share_of_observed": 0.007,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.018,
+    "first_turn_median_from_start": 15904,
+    "first_turn_iqr_from_start": [
+     11553,
+     15904
+    ],
+    "first_turn_median": 15904,
+    "first_turn_iqr": [
+     11553,
+     15904
+    ],
+    "xl_median": 10,
+    "dlvl_median": 8,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      5,
+      0.014
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 2,
+    "games": 2,
+    "share_of_observed": 0.005,
+    "games_from_start_with_trick": 2,
+    "share_of_from_start": 0.01,
+    "first_turn_median_from_start": 8973,
+    "first_turn_iqr_from_start": [
+     1705,
+     8973
+    ],
+    "first_turn_median": 8973,
+    "first_turn_iqr": [
+     1705,
+     8973
+    ],
+    "xl_median": 10,
+    "dlvl_median": 10,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "magic_mapping": {
+   "ascended": {
+    "events": 356,
+    "games": 71,
+    "share_of_observed": 0.257,
+    "games_from_start_with_trick": 18,
+    "share_of_from_start": 0.158,
+    "first_turn_median_from_start": 13954,
+    "first_turn_iqr_from_start": [
+     1501,
+     36147
+    ],
+    "first_turn_median": 39732,
+    "first_turn_iqr": [
+     26956,
+     70651
+    ],
+    "xl_median": 18,
+    "dlvl_median": 37,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      33,
+      0.04
+     ],
+     "10000": [
+      5,
+      0.014
+     ],
+     "20000": [
+      18,
+      0.088
+     ],
+     "30000": [
+      91,
+      0.383
+     ],
+     "40000": [
+      94,
+      0.395
+     ],
+     "50000": [
+      31,
+      0.185
+     ],
+     "60000": [
+      83,
+      0.381
+     ]
+    }
+   },
+   "near": {
+    "events": 174,
+    "games": 72,
+    "share_of_observed": 0.167,
+    "games_from_start_with_trick": 36,
+    "share_of_from_start": 0.173,
+    "first_turn_median_from_start": 5848,
+    "first_turn_iqr_from_start": [
+     1922,
+     8026
+    ],
+    "first_turn_median": 23523,
+    "first_turn_iqr": [
+     5848,
+     46589
+    ],
+    "xl_median": 12,
+    "dlvl_median": 26,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      46,
+      0.039
+     ],
+     "10000": [
+      44,
+      0.142
+     ],
+     "20000": [
+      20,
+      0.085
+     ],
+     "30000": [
+      6,
+      0.036
+     ],
+     "40000": [
+      30,
+      0.171
+     ],
+     "50000": [
+      14,
+      0.172
+     ],
+     "60000": [
+      14,
+      0.215
+     ]
+    }
+   }
+  },
+  "marker_dry": {
+   "ascended": {
+    "events": 59,
+    "games": 37,
+    "share_of_observed": 0.134,
+    "games_from_start_with_trick": 9,
+    "share_of_from_start": 0.079,
+    "first_turn_median_from_start": 22961,
+    "first_turn_iqr_from_start": [
+     18787,
+     42496
+    ],
+    "first_turn_median": 45625,
+    "first_turn_iqr": [
+     35670,
+     61162
+    ],
+    "xl_median": 19,
+    "dlvl_median": 9,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      2,
+      0.006
+     ],
+     "20000": [
+      5,
+      0.024
+     ],
+     "30000": [
+      9,
+      0.038
+     ],
+     "40000": [
+      14,
+      0.059
+     ],
+     "50000": [
+      14,
+      0.083
+     ],
+     "60000": [
+      14,
+      0.064
+     ]
+    }
+   },
+   "near": {
+    "events": 13,
+    "games": 12,
+    "share_of_observed": 0.028,
+    "games_from_start_with_trick": 6,
+    "share_of_from_start": 0.029,
+    "first_turn_median_from_start": 20946,
+    "first_turn_iqr_from_start": [
+     11274,
+     28434
+    ],
+    "first_turn_median": 30230,
+    "first_turn_iqr": [
+     20946,
+     37374
+    ],
+    "xl_median": 14,
+    "dlvl_median": 21,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      2,
+      0.006
+     ],
+     "20000": [
+      4,
+      0.017
+     ],
+     "30000": [
+      4,
+      0.024
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "name_prompt": {
+   "ascended": {
+    "events": 1105,
+    "games": 81,
+    "share_of_observed": 0.293,
+    "games_from_start_with_trick": 41,
+    "share_of_from_start": 0.36,
+    "first_turn_median_from_start": 873,
+    "first_turn_iqr_from_start": [
+     203,
+     2171
+    ],
+    "first_turn_median": 2794,
+    "first_turn_iqr": [
+     561,
+     26205
+    ],
+    "xl_median": 9,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      576,
+      0.691
+     ],
+     "10000": [
+      183,
+      0.512
+     ],
+     "20000": [
+      125,
+      0.611
+     ],
+     "30000": [
+      81,
+      0.341
+     ],
+     "40000": [
+      32,
+      0.135
+     ],
+     "50000": [
+      54,
+      0.322
+     ],
+     "60000": [
+      50,
+      0.229
+     ]
+    }
+   },
+   "near": {
+    "events": 1084,
+    "games": 95,
+    "share_of_observed": 0.22,
+    "games_from_start_with_trick": 68,
+    "share_of_from_start": 0.327,
+    "first_turn_median_from_start": 1208,
+    "first_turn_iqr_from_start": [
+     474,
+     4206
+    ],
+    "first_turn_median": 2982,
+    "first_turn_iqr": [
+     763,
+     12794
+    ],
+    "xl_median": 10,
+    "dlvl_median": 8,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      550,
+      0.47
+     ],
+     "10000": [
+      170,
+      0.55
+     ],
+     "20000": [
+      87,
+      0.371
+     ],
+     "30000": [
+      34,
+      0.201
+     ],
+     "40000": [
+      145,
+      0.827
+     ],
+     "50000": [
+      97,
+      1.194
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "pet_catches": {
+   "ascended": {
+    "events": 37,
+    "games": 12,
+    "share_of_observed": 0.043,
+    "games_from_start_with_trick": 6,
+    "share_of_from_start": 0.053,
+    "first_turn_median_from_start": 3761,
+    "first_turn_iqr_from_start": [
+     2701,
+     7425
+    ],
+    "first_turn_median": 3358,
+    "first_turn_iqr": [
+     2701,
+     9015
+    ],
+    "xl_median": 6,
+    "dlvl_median": 4,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      31,
+      0.037
+     ],
+     "10000": [
+      3,
+      0.008
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      2,
+      0.008
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.005
+     ]
+    }
+   },
+   "near": {
+    "events": 33,
+    "games": 15,
+    "share_of_observed": 0.035,
+    "games_from_start_with_trick": 13,
+    "share_of_from_start": 0.062,
+    "first_turn_median_from_start": 1351,
+    "first_turn_iqr_from_start": [
+     867,
+     2031
+    ],
+    "first_turn_median": 1651,
+    "first_turn_iqr": [
+     867,
+     2155
+    ],
+    "xl_median": 2,
+    "dlvl_median": 4,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      28,
+      0.024
+     ],
+     "10000": [
+      1,
+      0.003
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      4,
+      0.061
+     ]
+    }
+   }
+  },
+  "pet_picks_up": {
+   "ascended": {
+    "events": 3137,
+    "games": 122,
+    "share_of_observed": 0.442,
+    "games_from_start_with_trick": 54,
+    "share_of_from_start": 0.474,
+    "first_turn_median_from_start": 610,
+    "first_turn_iqr_from_start": [
+     230,
+     1125
+    ],
+    "first_turn_median": 1027,
+    "first_turn_iqr": [
+     374,
+     42637
+    ],
+    "xl_median": 7,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2030,
+      2.434
+     ],
+     "10000": [
+      358,
+      1.002
+     ],
+     "20000": [
+      12,
+      0.059
+     ],
+     "30000": [
+      41,
+      0.173
+     ],
+     "40000": [
+      585,
+      2.46
+     ],
+     "50000": [
+      24,
+      0.143
+     ],
+     "60000": [
+      85,
+      0.39
+     ]
+    }
+   },
+   "near": {
+    "events": 1880,
+    "games": 94,
+    "share_of_observed": 0.218,
+    "games_from_start_with_trick": 63,
+    "share_of_from_start": 0.303,
+    "first_turn_median_from_start": 393,
+    "first_turn_iqr_from_start": [
+     150,
+     660
+    ],
+    "first_turn_median": 632,
+    "first_turn_iqr": [
+     249,
+     25806
+    ],
+    "xl_median": 4,
+    "dlvl_median": 4,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1568,
+      1.339
+     ],
+     "10000": [
+      162,
+      0.524
+     ],
+     "20000": [
+      28,
+      0.119
+     ],
+     "30000": [
+      6,
+      0.036
+     ],
+     "40000": [
+      32,
+      0.183
+     ],
+     "50000": [
+      36,
+      0.443
+     ],
+     "60000": [
+      48,
+      0.737
+     ]
+    }
+   }
+  },
+  "pet_trip": {
+   "ascended": {
+    "events": 2539,
+    "games": 170,
+    "share_of_observed": 0.616,
+    "games_from_start_with_trick": 97,
+    "share_of_from_start": 0.851,
+    "first_turn_median_from_start": 339,
+    "first_turn_iqr_from_start": [
+     245,
+     445
+    ],
+    "first_turn_median": 419,
+    "first_turn_iqr": [
+     269,
+     27822
+    ],
+    "xl_median": null,
+    "dlvl_median": 4,
+    "hp_frac_median": null,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2053,
+      2.461
+     ],
+     "10000": [
+      227,
+      0.635
+     ],
+     "20000": [
+      42,
+      0.205
+     ],
+     "30000": [
+      42,
+      0.177
+     ],
+     "40000": [
+      58,
+      0.244
+     ],
+     "50000": [
+      16,
+      0.095
+     ],
+     "60000": [
+      100,
+      0.459
+     ]
+    }
+   },
+   "near": {
+    "events": 2295,
+    "games": 221,
+    "share_of_observed": 0.513,
+    "games_from_start_with_trick": 162,
+    "share_of_from_start": 0.779,
+    "first_turn_median_from_start": 333,
+    "first_turn_iqr_from_start": [
+     236,
+     454
+    ],
+    "first_turn_median": 408,
+    "first_turn_iqr": [
+     274,
+     10756
+    ],
+    "xl_median": null,
+    "dlvl_median": 5,
+    "hp_frac_median": null,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1691,
+      1.444
+     ],
+     "10000": [
+      181,
+      0.585
+     ],
+     "20000": [
+      110,
+      0.469
+     ],
+     "30000": [
+      62,
+      0.367
+     ],
+     "40000": [
+      170,
+      0.97
+     ],
+     "50000": [
+      50,
+      0.615
+     ],
+     "60000": [
+      31,
+      0.476
+     ]
+    }
+   }
+  },
+  "prayer": {
+   "ascended": {
+    "events": 317,
+    "games": 100,
+    "share_of_observed": 0.362,
+    "games_from_start_with_trick": 55,
+    "share_of_from_start": 0.482,
+    "first_turn_median_from_start": 2049,
+    "first_turn_iqr_from_start": [
+     1204,
+     4511
+    ],
+    "first_turn_median": 4295,
+    "first_turn_iqr": [
+     1644,
+     11246
+    ],
+    "xl_median": 9,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      153,
+      0.183
+     ],
+     "10000": [
+      54,
+      0.151
+     ],
+     "20000": [
+      17,
+      0.083
+     ],
+     "30000": [
+      26,
+      0.11
+     ],
+     "40000": [
+      32,
+      0.135
+     ],
+     "50000": [
+      11,
+      0.066
+     ],
+     "60000": [
+      24,
+      0.11
+     ]
+    }
+   },
+   "near": {
+    "events": 513,
+    "games": 178,
+    "share_of_observed": 0.413,
+    "games_from_start_with_trick": 123,
+    "share_of_from_start": 0.591,
+    "first_turn_median_from_start": 2115,
+    "first_turn_iqr_from_start": [
+     1056,
+     3398
+    ],
+    "first_turn_median": 3293,
+    "first_turn_iqr": [
+     1489,
+     20750
+    ],
+    "xl_median": 9,
+    "dlvl_median": 6,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      251,
+      0.214
+     ],
+     "10000": [
+      111,
+      0.359
+     ],
+     "20000": [
+      68,
+      0.29
+     ],
+     "30000": [
+      40,
+      0.237
+     ],
+     "40000": [
+      26,
+      0.148
+     ],
+     "50000": [
+      12,
+      0.148
+     ],
+     "60000": [
+      5,
+      0.077
+     ]
+    }
+   }
+  },
+  "priest_protection": {
+   "ascended": {
+    "events": 135,
+    "games": 47,
+    "share_of_observed": 0.17,
+    "games_from_start_with_trick": 21,
+    "share_of_from_start": 0.184,
+    "first_turn_median_from_start": 11904,
+    "first_turn_iqr_from_start": [
+     7214,
+     17626
+    ],
+    "first_turn_median": 16443,
+    "first_turn_iqr": [
+     7250,
+     32799
+    ],
+    "xl_median": 12,
+    "dlvl_median": 9,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      20,
+      0.024
+     ],
+     "10000": [
+      36,
+      0.101
+     ],
+     "20000": [
+      25,
+      0.122
+     ],
+     "30000": [
+      27,
+      0.114
+     ],
+     "40000": [
+      13,
+      0.055
+     ],
+     "50000": [
+      5,
+      0.03
+     ],
+     "60000": [
+      9,
+      0.041
+     ]
+    }
+   },
+   "near": {
+    "events": 114,
+    "games": 54,
+    "share_of_observed": 0.125,
+    "games_from_start_with_trick": 39,
+    "share_of_from_start": 0.188,
+    "first_turn_median_from_start": 4703,
+    "first_turn_iqr_from_start": [
+     2679,
+     7561
+    ],
+    "first_turn_median": 7076,
+    "first_turn_iqr": [
+     3141,
+     18791
+    ],
+    "xl_median": 9,
+    "dlvl_median": 7,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      64,
+      0.055
+     ],
+     "10000": [
+      20,
+      0.065
+     ],
+     "20000": [
+      13,
+      0.055
+     ],
+     "30000": [
+      7,
+      0.041
+     ],
+     "40000": [
+      5,
+      0.029
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      4,
+      0.061
+     ]
+    }
+   }
+  },
+  "scroll_earth": {
+   "ascended": {
+    "events": 43,
+    "games": 24,
+    "share_of_observed": 0.087,
+    "games_from_start_with_trick": 7,
+    "share_of_from_start": 0.061,
+    "first_turn_median_from_start": 33111,
+    "first_turn_iqr_from_start": [
+     11844,
+     51088
+    ],
+    "first_turn_median": 33111,
+    "first_turn_iqr": [
+     23623,
+     51088
+    ],
+    "xl_median": 17,
+    "dlvl_median": 25,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      3,
+      0.008
+     ],
+     "20000": [
+      8,
+      0.039
+     ],
+     "30000": [
+      9,
+      0.038
+     ],
+     "40000": [
+      6,
+      0.025
+     ],
+     "50000": [
+      10,
+      0.06
+     ],
+     "60000": [
+      4,
+      0.018
+     ]
+    }
+   },
+   "near": {
+    "events": 44,
+    "games": 32,
+    "share_of_observed": 0.074,
+    "games_from_start_with_trick": 21,
+    "share_of_from_start": 0.101,
+    "first_turn_median_from_start": 7793,
+    "first_turn_iqr_from_start": [
+     3707,
+     11108
+    ],
+    "first_turn_median": 11244,
+    "first_turn_iqr": [
+     6135,
+     21295
+    ],
+    "xl_median": 12,
+    "dlvl_median": 17,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      16,
+      0.014
+     ],
+     "10000": [
+      15,
+      0.049
+     ],
+     "20000": [
+      7,
+      0.03
+     ],
+     "30000": [
+      2,
+      0.012
+     ],
+     "40000": [
+      2,
+      0.011
+     ],
+     "50000": [
+      1,
+      0.012
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "self_poly_fail": {
+   "ascended": {
+    "events": 15,
+    "games": 11,
+    "share_of_observed": 0.04,
+    "games_from_start_with_trick": 8,
+    "share_of_from_start": 0.07,
+    "first_turn_median_from_start": 8306,
+    "first_turn_iqr_from_start": [
+     4106,
+     12044
+    ],
+    "first_turn_median": 8306,
+    "first_turn_iqr": [
+     4106,
+     13159
+    ],
+    "xl_median": 9,
+    "dlvl_median": 11,
+    "hp_frac_median": 0.9193548387096774,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      9,
+      0.011
+     ],
+     "10000": [
+      4,
+      0.011
+     ],
+     "20000": [
+      1,
+      0.005
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      1,
+      0.006
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 26,
+    "games": 20,
+    "share_of_observed": 0.046,
+    "games_from_start_with_trick": 15,
+    "share_of_from_start": 0.072,
+    "first_turn_median_from_start": 5632,
+    "first_turn_iqr_from_start": [
+     3771,
+     9381
+    ],
+    "first_turn_median": 8235,
+    "first_turn_iqr": [
+     4746,
+     28818
+    ],
+    "xl_median": 9,
+    "dlvl_median": 11,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      17,
+      0.015
+     ],
+     "10000": [
+      1,
+      0.003
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      2,
+      0.012
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      2,
+      0.025
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "shop_bought": {
+   "ascended": {
+    "events": 1409,
+    "games": 106,
+    "share_of_observed": 0.384,
+    "games_from_start_with_trick": 72,
+    "share_of_from_start": 0.632,
+    "first_turn_median_from_start": 1167,
+    "first_turn_iqr_from_start": [
+     655,
+     2536
+    ],
+    "first_turn_median": 1593,
+    "first_turn_iqr": [
+     748,
+     3197
+    ],
+    "xl_median": 7,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      927,
+      1.111
+     ],
+     "10000": [
+      264,
+      0.739
+     ],
+     "20000": [
+      126,
+      0.616
+     ],
+     "30000": [
+      58,
+      0.244
+     ],
+     "40000": [
+      5,
+      0.021
+     ],
+     "50000": [
+      26,
+      0.155
+     ],
+     "60000": [
+      3,
+      0.014
+     ]
+    }
+   },
+   "near": {
+    "events": 1830,
+    "games": 165,
+    "share_of_observed": 0.383,
+    "games_from_start_with_trick": 142,
+    "share_of_from_start": 0.683,
+    "first_turn_median_from_start": 1399,
+    "first_turn_iqr_from_start": [
+     819,
+     2566
+    ],
+    "first_turn_median": 1635,
+    "first_turn_iqr": [
+     904,
+     3650
+    ],
+    "xl_median": 6,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1574,
+      1.344
+     ],
+     "10000": [
+      122,
+      0.395
+     ],
+     "20000": [
+      79,
+      0.337
+     ],
+     "30000": [
+      11,
+      0.065
+     ],
+     "40000": [
+      27,
+      0.154
+     ],
+     "50000": [
+      6,
+      0.074
+     ],
+     "60000": [
+      11,
+      0.169
+     ]
+    }
+   }
+  },
+  "shop_sold": {
+   "ascended": {
+    "events": 1387,
+    "games": 98,
+    "share_of_observed": 0.355,
+    "games_from_start_with_trick": 69,
+    "share_of_from_start": 0.605,
+    "first_turn_median_from_start": 1677,
+    "first_turn_iqr_from_start": [
+     829,
+     2763
+    ],
+    "first_turn_median": 2047,
+    "first_turn_iqr": [
+     909,
+     3303
+    ],
+    "xl_median": 5,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1207,
+      1.447
+     ],
+     "10000": [
+      139,
+      0.389
+     ],
+     "20000": [
+      8,
+      0.039
+     ],
+     "30000": [
+      21,
+      0.088
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      11,
+      0.066
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 2591,
+    "games": 150,
+    "share_of_observed": 0.348,
+    "games_from_start_with_trick": 140,
+    "share_of_from_start": 0.673,
+    "first_turn_median_from_start": 1199,
+    "first_turn_iqr_from_start": [
+     710,
+     2455
+    ],
+    "first_turn_median": 1317,
+    "first_turn_iqr": [
+     732,
+     2632
+    ],
+    "xl_median": 4,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2493,
+      2.129
+     ],
+     "10000": [
+      69,
+      0.223
+     ],
+     "20000": [
+      28,
+      0.119
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      1,
+      0.015
+     ]
+    }
+   }
+  },
+  "stoning_cure": {
+   "ascended": {
+    "events": 11,
+    "games": 6,
+    "share_of_observed": 0.022,
+    "games_from_start_with_trick": 3,
+    "share_of_from_start": 0.026,
+    "first_turn_median_from_start": 14873,
+    "first_turn_iqr_from_start": [
+     12380,
+     26274
+    ],
+    "first_turn_median": 26274,
+    "first_turn_iqr": [
+     14102,
+     32397
+    ],
+    "xl_median": 11,
+    "dlvl_median": 8,
+    "hp_frac_median": 0.9841269841269841,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      6,
+      0.017
+     ],
+     "20000": [
+      2,
+      0.01
+     ],
+     "30000": [
+      1,
+      0.004
+     ],
+     "40000": [
+      2,
+      0.008
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 3,
+    "games": 3,
+    "share_of_observed": 0.007,
+    "games_from_start_with_trick": 1,
+    "share_of_from_start": 0.005,
+    "first_turn_median_from_start": 45935,
+    "first_turn_iqr_from_start": [
+     45935,
+     45935
+    ],
+    "first_turn_median": 39225,
+    "first_turn_iqr": [
+     37749,
+     45935
+    ],
+    "xl_median": 13,
+    "dlvl_median": 23,
+    "hp_frac_median": 0.98,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      2,
+      0.012
+     ],
+     "40000": [
+      1,
+      0.006
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "stoning_start": {
+   "ascended": {
+    "events": 18,
+    "games": 6,
+    "share_of_observed": 0.022,
+    "games_from_start_with_trick": 4,
+    "share_of_from_start": 0.035,
+    "first_turn_median_from_start": 14873,
+    "first_turn_iqr_from_start": [
+     12379,
+     26273
+    ],
+    "first_turn_median": 14873,
+    "first_turn_iqr": [
+     12379,
+     26273
+    ],
+    "xl_median": 11,
+    "dlvl_median": 10,
+    "hp_frac_median": 0.9902912621359223,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      1,
+      0.001
+     ],
+     "10000": [
+      8,
+      0.022
+     ],
+     "20000": [
+      4,
+      0.02
+     ],
+     "30000": [
+      0,
+      0.0
+     ],
+     "40000": [
+      5,
+      0.021
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 45,
+    "games": 22,
+    "share_of_observed": 0.051,
+    "games_from_start_with_trick": 5,
+    "share_of_from_start": 0.024,
+    "first_turn_median_from_start": 9504,
+    "first_turn_iqr_from_start": [
+     7610,
+     23463
+    ],
+    "first_turn_median": 39224,
+    "first_turn_iqr": [
+     23463,
+     47094
+    ],
+    "xl_median": 14,
+    "dlvl_median": 21,
+    "hp_frac_median": 0.9594594594594594,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      7,
+      0.006
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      11,
+      0.047
+     ],
+     "30000": [
+      5,
+      0.03
+     ],
+     "40000": [
+      10,
+      0.057
+     ],
+     "50000": [
+      4,
+      0.049
+     ],
+     "60000": [
+      8,
+      0.123
+     ]
+    }
+   }
+  },
+  "troll_revive": {
+   "ascended": {
+    "events": 420,
+    "games": 83,
+    "share_of_observed": 0.301,
+    "games_from_start_with_trick": 10,
+    "share_of_from_start": 0.088,
+    "first_turn_median_from_start": 20709,
+    "first_turn_iqr_from_start": [
+     18843,
+     33463
+    ],
+    "first_turn_median": 49247,
+    "first_turn_iqr": [
+     32267,
+     64688
+    ],
+    "xl_median": 19,
+    "dlvl_median": 24,
+    "hp_frac_median": 0.9876203576341128,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      0,
+      0.0
+     ],
+     "10000": [
+      25,
+      0.07
+     ],
+     "20000": [
+      41,
+      0.2
+     ],
+     "30000": [
+      109,
+      0.459
+     ],
+     "40000": [
+      86,
+      0.362
+     ],
+     "50000": [
+      84,
+      0.501
+     ],
+     "60000": [
+      75,
+      0.344
+     ]
+    }
+   },
+   "near": {
+    "events": 301,
+    "games": 82,
+    "share_of_observed": 0.19,
+    "games_from_start_with_trick": 26,
+    "share_of_from_start": 0.125,
+    "first_turn_median_from_start": 13559,
+    "first_turn_iqr_from_start": [
+     8131,
+     23931
+    ],
+    "first_turn_median": 28340,
+    "first_turn_iqr": [
+     17619,
+     43731
+    ],
+    "xl_median": 14,
+    "dlvl_median": 21,
+    "hp_frac_median": 0.92,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      30,
+      0.026
+     ],
+     "10000": [
+      59,
+      0.191
+     ],
+     "20000": [
+      65,
+      0.277
+     ],
+     "30000": [
+      45,
+      0.266
+     ],
+     "40000": [
+      51,
+      0.291
+     ],
+     "50000": [
+      32,
+      0.394
+     ],
+     "60000": [
+      19,
+      0.292
+     ]
+    }
+   }
+  },
+  "unicorn_gift": {
+   "ascended": {
+    "events": 73,
+    "games": 31,
+    "share_of_observed": 0.112,
+    "games_from_start_with_trick": 9,
+    "share_of_from_start": 0.079,
+    "first_turn_median_from_start": 15583,
+    "first_turn_iqr_from_start": [
+     11008,
+     24756
+    ],
+    "first_turn_median": 38276,
+    "first_turn_iqr": [
+     19597,
+     55063
+    ],
+    "xl_median": 18,
+    "dlvl_median": 11,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      5,
+      0.006
+     ],
+     "10000": [
+      19,
+      0.053
+     ],
+     "20000": [
+      7,
+      0.034
+     ],
+     "30000": [
+      7,
+      0.029
+     ],
+     "40000": [
+      11,
+      0.046
+     ],
+     "50000": [
+      5,
+      0.03
+     ],
+     "60000": [
+      19,
+      0.087
+     ]
+    }
+   },
+   "near": {
+    "events": 45,
+    "games": 27,
+    "share_of_observed": 0.063,
+    "games_from_start_with_trick": 13,
+    "share_of_from_start": 0.062,
+    "first_turn_median_from_start": 10525,
+    "first_turn_iqr_from_start": [
+     5332,
+     16408
+    ],
+    "first_turn_median": 19640,
+    "first_turn_iqr": [
+     7783,
+     46537
+    ],
+    "xl_median": 12,
+    "dlvl_median": 11,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      13,
+      0.011
+     ],
+     "10000": [
+      11,
+      0.036
+     ],
+     "20000": [
+      3,
+      0.013
+     ],
+     "30000": [
+      1,
+      0.006
+     ],
+     "40000": [
+      10,
+      0.057
+     ],
+     "50000": [
+      5,
+      0.062
+     ],
+     "60000": [
+      2,
+      0.031
+     ]
+    }
+   }
+  },
+  "vault_guard": {
+   "ascended": {
+    "events": 7,
+    "games": 5,
+    "share_of_observed": 0.018,
+    "games_from_start_with_trick": 5,
+    "share_of_from_start": 0.044,
+    "first_turn_median_from_start": 1986,
+    "first_turn_iqr_from_start": [
+     506,
+     3099
+    ],
+    "first_turn_median": 1986,
+    "first_turn_iqr": [
+     506,
+     3099
+    ],
+    "xl_median": 4,
+    "dlvl_median": 2,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      4,
+      0.005
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      0,
+      0.0
+     ],
+     "30000": [
+      2,
+      0.008
+     ],
+     "40000": [
+      1,
+      0.004
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "near": {
+    "events": 14,
+    "games": 11,
+    "share_of_observed": 0.026,
+    "games_from_start_with_trick": 8,
+    "share_of_from_start": 0.038,
+    "first_turn_median_from_start": 4573,
+    "first_turn_iqr_from_start": [
+     1457,
+     24980
+    ],
+    "first_turn_median": 4573,
+    "first_turn_iqr": [
+     1157,
+     24980
+    ],
+    "xl_median": 12,
+    "dlvl_median": 12,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      7,
+      0.006
+     ],
+     "10000": [
+      0,
+      0.0
+     ],
+     "20000": [
+      6,
+      0.026
+     ],
+     "30000": [
+      1,
+      0.006
+     ],
+     "40000": [
+      0,
+      0.0
+     ],
+     "50000": [
+      0,
+      0.0
+     ],
+     "60000": [
+      0,
+      0.0
+     ]
+    }
+   }
+  },
+  "vault_opening": {
+   "ascended": {
+    "events": 2121,
+    "games": 92,
+    "share_of_observed": 0.333,
+    "games_from_start_with_trick": 39,
+    "share_of_from_start": 0.342,
+    "first_turn_median_from_start": 3050,
+    "first_turn_iqr_from_start": [
+     1725,
+     5967
+    ],
+    "first_turn_median": 6192,
+    "first_turn_iqr": [
+     2567,
+     44018
+    ],
+    "xl_median": 19,
+    "dlvl_median": 40,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      424,
+      0.508
+     ],
+     "10000": [
+      153,
+      0.428
+     ],
+     "20000": [
+      134,
+      0.655
+     ],
+     "30000": [
+      355,
+      1.496
+     ],
+     "40000": [
+      397,
+      1.669
+     ],
+     "50000": [
+      117,
+      0.697
+     ],
+     "60000": [
+      541,
+      2.482
+     ]
+    }
+   },
+   "near": {
+    "events": 1640,
+    "games": 137,
+    "share_of_observed": 0.318,
+    "games_from_start_with_trick": 73,
+    "share_of_from_start": 0.351,
+    "first_turn_median_from_start": 3145,
+    "first_turn_iqr_from_start": [
+     1727,
+     5723
+    ],
+    "first_turn_median": 7359,
+    "first_turn_iqr": [
+     2669,
+     40674
+    ],
+    "xl_median": 12,
+    "dlvl_median": 12,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      613,
+      0.524
+     ],
+     "10000": [
+      134,
+      0.433
+     ],
+     "20000": [
+      168,
+      0.717
+     ],
+     "30000": [
+      48,
+      0.284
+     ],
+     "40000": [
+      325,
+      1.854
+     ],
+     "50000": [
+      238,
+      2.929
+     ],
+     "60000": [
+      114,
+      1.751
+     ]
+    }
+   }
+  },
+  "wand_wrest": {
+   "ascended": {
+    "events": 50,
+    "games": 30,
+    "share_of_observed": 0.109,
+    "games_from_start_with_trick": 10,
+    "share_of_from_start": 0.088,
+    "first_turn_median_from_start": 30626,
+    "first_turn_iqr_from_start": [
+     22246,
+     39782
+    ],
+    "first_turn_median": 37017,
+    "first_turn_iqr": [
+     29195,
+     55781
+    ],
+    "xl_median": 17,
+    "dlvl_median": 10,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      2,
+      0.002
+     ],
+     "10000": [
+      5,
+      0.014
+     ],
+     "20000": [
+      5,
+      0.024
+     ],
+     "30000": [
+      19,
+      0.08
+     ],
+     "40000": [
+      5,
+      0.021
+     ],
+     "50000": [
+      6,
+      0.036
+     ],
+     "60000": [
+      8,
+      0.037
+     ]
+    }
+   },
+   "near": {
+    "events": 24,
+    "games": 21,
+    "share_of_observed": 0.049,
+    "games_from_start_with_trick": 8,
+    "share_of_from_start": 0.038,
+    "first_turn_median_from_start": 9717,
+    "first_turn_iqr_from_start": [
+     6344,
+     27019
+    ],
+    "first_turn_median": 27240,
+    "first_turn_iqr": [
+     10629,
+     43986
+    ],
+    "xl_median": 14,
+    "dlvl_median": 23,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      6,
+      0.005
+     ],
+     "10000": [
+      4,
+      0.013
+     ],
+     "20000": [
+      2,
+      0.009
+     ],
+     "30000": [
+      3,
+      0.018
+     ],
+     "40000": [
+      3,
+      0.017
+     ],
+     "50000": [
+      4,
+      0.049
+     ],
+     "60000": [
+      2,
+      0.031
+     ]
+    }
+   }
+  },
+  "wish_prompt": {
+   "ascended": {
+    "events": 768,
+    "games": 121,
+    "share_of_observed": 0.438,
+    "games_from_start_with_trick": 29,
+    "share_of_from_start": 0.254,
+    "first_turn_median_from_start": 6326,
+    "first_turn_iqr_from_start": [
+     3323,
+     27626
+    ],
+    "first_turn_median": 44504,
+    "first_turn_iqr": [
+     25519,
+     61428
+    ],
+    "xl_median": 16,
+    "dlvl_median": 22,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      157,
+      0.188
+     ],
+     "10000": [
+      19,
+      0.053
+     ],
+     "20000": [
+      77,
+      0.376
+     ],
+     "30000": [
+      123,
+      0.518
+     ],
+     "40000": [
+      109,
+      0.458
+     ],
+     "50000": [
+      124,
+      0.739
+     ],
+     "60000": [
+      159,
+      0.73
+     ]
+    }
+   },
+   "near": {
+    "events": 448,
+    "games": 81,
+    "share_of_observed": 0.188,
+    "games_from_start_with_trick": 50,
+    "share_of_from_start": 0.24,
+    "first_turn_median_from_start": 3969,
+    "first_turn_iqr_from_start": [
+     2656,
+     6204
+    ],
+    "first_turn_median": 6687,
+    "first_turn_iqr": [
+     3565,
+     37192
+    ],
+    "xl_median": 7,
+    "dlvl_median": 5,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      320,
+      0.273
+     ],
+     "10000": [
+      29,
+      0.094
+     ],
+     "20000": [
+      9,
+      0.038
+     ],
+     "30000": [
+      40,
+      0.237
+     ],
+     "40000": [
+      39,
+      0.222
+     ],
+     "50000": [
+      3,
+      0.037
+     ],
+     "60000": [
+      8,
+      0.123
+     ]
+    }
+   }
+  },
+  "write_prompt": {
+   "ascended": {
+    "events": 1474,
+    "games": 102,
+    "share_of_observed": 0.37,
+    "games_from_start_with_trick": 17,
+    "share_of_from_start": 0.149,
+    "first_turn_median_from_start": 9651,
+    "first_turn_iqr_from_start": [
+     6106,
+     15320
+    ],
+    "first_turn_median": 48233,
+    "first_turn_iqr": [
+     32508,
+     64036
+    ],
+    "xl_median": 19,
+    "dlvl_median": 10,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      65,
+      0.078
+     ],
+     "10000": [
+      83,
+      0.232
+     ],
+     "20000": [
+      91,
+      0.445
+     ],
+     "30000": [
+      242,
+      1.019
+     ],
+     "40000": [
+      416,
+      1.749
+     ],
+     "50000": [
+      216,
+      1.287
+     ],
+     "60000": [
+      361,
+      1.656
+     ]
+    }
+   },
+   "near": {
+    "events": 371,
+    "games": 61,
+    "share_of_observed": 0.142,
+    "games_from_start_with_trick": 25,
+    "share_of_from_start": 0.12,
+    "first_turn_median_from_start": 7090,
+    "first_turn_iqr_from_start": [
+     3798,
+     15095
+    ],
+    "first_turn_median": 30707,
+    "first_turn_iqr": [
+     8926,
+     43694
+    ],
+    "xl_median": 15,
+    "dlvl_median": 16,
+    "hp_frac_median": 1.0,
+    "rate_per_1000_obs_turns": {
+     "0": [
+      61,
+      0.052
+     ],
+     "10000": [
+      77,
+      0.249
+     ],
+     "20000": [
+      49,
+      0.209
+     ],
+     "30000": [
+      51,
+      0.302
+     ],
+     "40000": [
+      48,
+      0.274
+     ],
+     "50000": [
+      27,
+      0.332
+     ],
+     "60000": [
+      58,
+      0.891
+     ]
+    }
+   }
+  }
+ },
+ "pet_trips_by_window": {
+  "near": {
+   "0": [
+    1638,
+    53
+   ],
+   "10000": [
+    158,
+    23
+   ],
+   "20000": [
+    96,
+    14
+   ],
+   "30000": [
+    40,
+    22
+   ],
+   "40000": [
+    143,
+    27
+   ],
+   "50000": [
+    47,
+    3
+   ],
+   "60000": [
+    21,
+    10
+   ]
+  },
+  "ascended": {
+   "0": [
+    2016,
+    37
+   ],
+   "10000": [
+    208,
+    19
+   ],
+   "20000": [
+    30,
+    12
+   ],
+   "30000": [
+    29,
+    13
+   ],
+   "40000": [
+    45,
+    13
+   ],
+   "50000": [
+    10,
+    6
+   ],
+   "60000": [
+    79,
+    21
+   ]
+  }
+ },
+ "pet_last_goodbye_full_games": {
+  "ascended": [
+   {
+    "game": "Arakanox-1797819077",
+    "trips": 1,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 53907,
+    "turns": 64519
+   },
+   {
+    "game": "KnightLite-1783995100",
+    "trips": 14,
+    "last_with_pet_t": 7517,
+    "last_with_pet_d": 5,
+    "first_pet_free_t": 1068,
+    "turns": 55572
+   },
+   {
+    "game": "Yurla-1783871445",
+    "trips": 94,
+    "last_with_pet_t": 23567,
+    "last_with_pet_d": 15,
+    "first_pet_free_t": 179,
+    "turns": 56806
+   },
+   {
+    "game": "rschaff-1783832013",
+    "trips": 74,
+    "last_with_pet_t": 11700,
+    "last_with_pet_d": 8,
+    "first_pet_free_t": 1287,
+    "turns": 51220
+   },
+   {
+    "game": "rschaff-1797944713",
+    "trips": 5,
+    "last_with_pet_t": 686,
+    "last_with_pet_d": 3,
+    "first_pet_free_t": 11013,
+    "turns": 71788
+   },
+   {
+    "game": "zwarf-1797909298",
+    "trips": 117,
+    "last_with_pet_t": 11055,
+    "last_with_pet_d": 11,
+    "first_pet_free_t": 296,
+    "turns": 56121
+   }
+  ],
+  "near": [
+   {
+    "game": "Brudee-1791843761",
+    "trips": 2,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 2638,
+    "turns": 8886
+   },
+   {
+    "game": "CheBeg0rrah-1786039731",
+    "trips": 7,
+    "last_with_pet_t": 2786,
+    "last_with_pet_d": 9,
+    "first_pet_free_t": 3171,
+    "turns": 5788
+   },
+   {
+    "game": "DaveT-1784035399",
+    "trips": 1,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 15879,
+    "turns": 16936
+   },
+   {
+    "game": "Hugbox-1788792950",
+    "trips": 20,
+    "last_with_pet_t": 12449,
+    "last_with_pet_d": 13,
+    "first_pet_free_t": 2542,
+    "turns": 13932
+   },
+   {
+    "game": "LemurUNC-1797976046",
+    "trips": 19,
+    "last_with_pet_t": 9591,
+    "last_with_pet_d": 24,
+    "first_pet_free_t": 454,
+    "turns": 10347
+   },
+   {
+    "game": "Rohain-1790636777",
+    "trips": 36,
+    "last_with_pet_t": 20932,
+    "last_with_pet_d": 24,
+    "first_pet_free_t": null,
+    "turns": 26330
+   },
+   {
+    "game": "Trystero-1786372717",
+    "trips": 10,
+    "last_with_pet_t": 11229,
+    "last_with_pet_d": 12,
+    "first_pet_free_t": 23417,
+    "turns": 28788
+   },
+   {
+    "game": "choedev-1787121186",
+    "trips": 27,
+    "last_with_pet_t": 10328,
+    "last_with_pet_d": 6,
+    "first_pet_free_t": null,
+    "turns": 47388
+   },
+   {
+    "game": "choedev-1792935448",
+    "trips": 6,
+    "last_with_pet_t": 36123,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 35843,
+    "turns": 37860
+   },
+   {
+    "game": "choedev-1796539601",
+    "trips": 1,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 347,
+    "turns": 17773
+   },
+   {
+    "game": "choedev-1797420135",
+    "trips": 13,
+    "last_with_pet_t": 5703,
+    "last_with_pet_d": 11,
+    "first_pet_free_t": null,
+    "turns": 29009
+   },
+   {
+    "game": "jannesarvikivi-1797768781",
+    "trips": 36,
+    "last_with_pet_t": 17440,
+    "last_with_pet_d": 11,
+    "first_pet_free_t": null,
+    "turns": 61320
+   },
+   {
+    "game": "jdjenk-1797990336",
+    "trips": 65,
+    "last_with_pet_t": 14886,
+    "last_with_pet_d": 14,
+    "first_pet_free_t": 5539,
+    "turns": 34025
+   },
+   {
+    "game": "ksw-1794405627",
+    "trips": 1,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": 17136,
+    "turns": 17587
+   },
+   {
+    "game": "magnolian-1797875592",
+    "trips": 7,
+    "last_with_pet_t": 4569,
+    "last_with_pet_d": 11,
+    "first_pet_free_t": 779,
+    "turns": 11637
+   },
+   {
+    "game": "marzhikh-1791050690",
+    "trips": 0,
+    "last_with_pet_t": null,
+    "last_with_pet_d": null,
+    "first_pet_free_t": null,
+    "turns": 8378
+   },
+   {
+    "game": "mpieter-1797905267",
+    "trips": 14,
+    "last_with_pet_t": 26475,
+    "last_with_pet_d": 13,
+    "first_pet_free_t": null,
+    "turns": 35412
+   },
+   {
+    "game": "yvm-1798118450",
+    "trips": 7,
+    "last_with_pet_t": 4800,
+    "last_with_pet_d": 8,
+    "first_pet_free_t": null,
+    "turns": 17821
+   }
+  ]
+ }
+}

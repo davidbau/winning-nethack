@@ -1,0 +1,229 @@
+{
+ "concentration": {
+  "ascended": {
+   "events": 1787,
+   "accounts_total": 112,
+   "accounts_with_any": 41,
+   "top1_share": 0.6,
+   "top3_share": 0.732,
+   "top5": [
+    [
+     "acct0",
+     1073,
+     480820
+    ],
+    [
+     "acct1",
+     137,
+     262253
+    ],
+    [
+     "acct2",
+     98,
+     13195
+    ],
+    [
+     "acct3",
+     75,
+     68531
+    ],
+    [
+     "acct4",
+     44,
+     59269
+    ]
+   ]
+  },
+  "near": {
+   "events": 3863,
+   "accounts_total": 202,
+   "accounts_with_any": 73,
+   "top1_share": 0.298,
+   "top3_share": 0.596,
+   "top5": [
+    [
+     "acct0",
+     1153,
+     22676
+    ],
+    [
+     "acct1",
+     881,
+     14420
+    ],
+    [
+     "acct2",
+     269,
+     6680
+    ],
+    [
+     "acct3",
+     190,
+     50772
+    ],
+    [
+     "acct4",
+     157,
+     28692
+    ]
+   ]
+  },
+  "other": {
+   "events": 3539,
+   "accounts_total": 242,
+   "accounts_with_any": 110,
+   "top1_share": 0.233,
+   "top3_share": 0.373,
+   "top5": [
+    [
+     "acct0",
+     826,
+     8648
+    ],
+    [
+     "acct1",
+     298,
+     9409
+    ],
+    [
+     "acct2",
+     195,
+     78948
+    ],
+    [
+     "acct3",
+     190,
+     190270
+    ],
+    [
+     "acct4",
+     176,
+     54967
+    ]
+   ]
+  }
+ },
+ "fromstart": {
+  "ascended": {
+   "pieces": 157,
+   "1000": [
+    35,
+    132,
+    0.265
+   ],
+   "2000": [
+    45,
+    110,
+    0.409
+   ],
+   "5000": [
+    52,
+    77,
+    0.675
+   ],
+   "10000": [
+    31,
+    39,
+    0.795
+   ]
+  },
+  "near": {
+   "pieces": 242,
+   "1000": [
+    34,
+    188,
+    0.181
+   ],
+   "2000": [
+    50,
+    168,
+    0.298
+   ],
+   "5000": [
+    53,
+    110,
+    0.482
+   ],
+   "10000": [
+    27,
+    43,
+    0.628
+   ]
+  },
+  "other": {
+   "pieces": 597,
+   "1000": [
+    70,
+    518,
+    0.135
+   ],
+   "2000": [
+    103,
+    466,
+    0.221
+   ],
+   "5000": [
+    119,
+    306,
+    0.389
+   ],
+   "10000": [
+    25,
+    51,
+    0.49
+   ]
+  }
+ },
+ "old_vs_new_0_15k": {
+  "ascended": {
+   "old_pieces": 189,
+   "old_turns": 1062265,
+   "old_elb": 98,
+   "old_elb_accounts": 12,
+   "old_dust_prompts": 1493,
+   "new_pieces": 547,
+   "new_turns_0_15k": 1062265,
+   "new_elb": 1477,
+   "new_elb_accounts": 34,
+   "new_prompts_0_15k": null
+  },
+  "near": {
+   "old_pieces": 277,
+   "old_turns": 1353357,
+   "old_elb": 43,
+   "old_elb_accounts": 16,
+   "old_dust_prompts": 3782,
+   "new_pieces": 524,
+   "new_turns_0_15k": 1353357,
+   "new_elb": 3432,
+   "new_elb_accounts": 53,
+   "new_prompts_0_15k": null
+  },
+  "other": {
+   "old_pieces": 674,
+   "old_turns": 3189940,
+   "old_elb": 230,
+   "old_elb_accounts": 36,
+   "old_dust_prompts": 5051,
+   "new_pieces": 688,
+   "new_turns_0_15k": 3189940,
+   "new_elb": 3500,
+   "new_elb_accounts": 108,
+   "new_prompts_0_15k": null
+  }
+ },
+ "trimmed_all_turns": {
+  "ascended": {
+   "rate_without_top_account": 0.397,
+   "rate_all": 0.785
+  },
+  "near": {
+   "rate_without_top_account": 1.252,
+   "rate_all": 1.766
+  },
+  "other": {
+   "rate_without_top_account": 0.817,
+   "rate_all": 1.063
+  }
+ }
+}

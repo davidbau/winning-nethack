@@ -1,0 +1,1456 @@
+{
+ "asc_all": {
+  "n": 334,
+  "n_with": 105,
+  "first_turn_med": 3992.0,
+  "q1": 2173.0,
+  "q3": 7985.0,
+  "ci": [
+   3257.0,
+   4419.5
+  ],
+  "xl_med": 6.0,
+  "dlvl_med": 5.0,
+  "by_key": [
+   [
+    "telepathy",
+    60
+   ],
+   [
+    "poison_res_eat",
+    11
+   ],
+   [
+    "speed_natural",
+    9
+   ],
+   [
+    "speed_dsm",
+    5
+   ],
+   [
+    "sleep_res",
+    4
+   ],
+   [
+    "disint_res",
+    4
+   ],
+   [
+    "cold_res",
+    4
+   ],
+   [
+    "fire_res",
+    4
+   ],
+   [
+    "shock_res",
+    2
+   ],
+   [
+    "tele_control_eat",
+    2
+   ]
+  ],
+  "by_source": [
+   [
+    "corpse",
+    78
+   ],
+   [
+    "tin",
+    11
+   ],
+   [
+    "potion",
+    9
+   ],
+   [
+    "worn armor",
+    7
+   ]
+  ],
+  "corpses": [
+   [
+    "the floating eye",
+    43
+   ],
+   [
+    "is a floating eye",
+    10
+   ],
+   [
+    "is a cave spider",
+    2
+   ],
+   [
+    "black dragon",
+    2
+   ],
+   [
+    "the woodland-elf",
+    2
+   ],
+   [
+    "the shrieker",
+    2
+   ],
+   [
+    "the green-elf",
+    1
+   ],
+   [
+    "the winter wolf cub",
+    1
+   ]
+  ],
+  "by_1000": 5,
+  "by_2000": 25,
+  "by_5000": 64,
+  "by_10000": 81,
+  "by_15000": 85
+ },
+ "asc_start": {
+  "n": 137,
+  "n_with": 75,
+  "first_turn_med": 3261.0,
+  "q1": 1870.5,
+  "q3": 4599.0,
+  "ci": [
+   2630.0,
+   3887.0
+  ],
+  "xl_med": 5.0,
+  "dlvl_med": 5.0,
+  "by_key": [
+   [
+    "telepathy",
+    54
+   ],
+   [
+    "poison_res_eat",
+    9
+   ],
+   [
+    "speed_natural",
+    4
+   ],
+   [
+    "sleep_res",
+    3
+   ],
+   [
+    "cold_res",
+    2
+   ],
+   [
+    "fire_res",
+    2
+   ],
+   [
+    "tele_control_eat",
+    1
+   ]
+  ],
+  "by_source": [
+   [
+    "corpse",
+    64
+   ],
+   [
+    "tin",
+    5
+   ],
+   [
+    "potion",
+    4
+   ],
+   [
+    "worn armor",
+    2
+   ]
+  ],
+  "corpses": [
+   [
+    "the floating eye",
+    39
+   ],
+   [
+    "is a floating eye",
+    10
+   ],
+   [
+    "is a cave spider",
+    2
+   ],
+   [
+    "the green-elf",
+    1
+   ],
+   [
+    "the winter wolf",
+    1
+   ],
+   [
+    "the gelatinous cube",
+    1
+   ],
+   [
+    null,
+    1
+   ],
+   [
+    "the woodland-elf",
+    1
+   ]
+  ],
+  "by_1000": 4,
+  "by_2000": 23,
+  "by_5000": 58,
+  "by_10000": 72,
+  "by_15000": 75
+ },
+ "near_all": {
+  "n": 460,
+  "n_with": 167,
+  "first_turn_med": 3354.0,
+  "q1": 1786.0,
+  "q3": 8009.5,
+  "ci": [
+   3075.0,
+   3942.0
+  ],
+  "xl_med": 6.0,
+  "dlvl_med": 6.0,
+  "by_key": [
+   [
+    "telepathy",
+    81
+   ],
+   [
+    "poison_res_eat",
+    25
+   ],
+   [
+    "speed_natural",
+    18
+   ],
+   [
+    "sleep_res",
+    11
+   ],
+   [
+    "shock_res",
+    10
+   ],
+   [
+    "disint_res",
+    7
+   ],
+   [
+    "speed_dsm",
+    5
+   ],
+   [
+    "cold_res",
+    5
+   ],
+   [
+    "fire_res",
+    3
+   ],
+   [
+    "teleportitis",
+    2
+   ]
+  ],
+  "by_source": [
+   [
+    "corpse",
+    127
+   ],
+   [
+    "tin",
+    16
+   ],
+   [
+    "potion",
+    16
+   ],
+   [
+    "worn armor",
+    6
+   ],
+   [
+    "wand",
+    2
+   ]
+  ],
+  "corpses": [
+   [
+    "the floating eye",
+    65
+   ],
+   [
+    "the gelatinous cube",
+    7
+   ],
+   [
+    "the shrieker",
+    5
+   ],
+   [
+    "black dragon",
+    5
+   ],
+   [
+    "the gray unicorn",
+    4
+   ],
+   [
+    "is a floating eye",
+    4
+   ],
+   [
+    "the green-elf",
+    3
+   ],
+   [
+    "the yeti",
+    2
+   ]
+  ],
+  "by_1000": 12,
+  "by_2000": 49,
+  "by_5000": 108,
+  "by_10000": 129,
+  "by_15000": 132
+ },
+ "near_start": {
+  "n": 205,
+  "n_with": 127,
+  "first_turn_med": 2727.0,
+  "q1": 1462.0,
+  "q3": 4183.0,
+  "ci": [
+   2191.0,
+   3076.0
+  ],
+  "xl_med": 5.0,
+  "dlvl_med": 5.0,
+  "by_key": [
+   [
+    "telepathy",
+    77
+   ],
+   [
+    "poison_res_eat",
+    24
+   ],
+   [
+    "speed_natural",
+    11
+   ],
+   [
+    "sleep_res",
+    6
+   ],
+   [
+    "shock_res",
+    3
+   ],
+   [
+    "cold_res",
+    3
+   ],
+   [
+    "speed_dsm",
+    1
+   ],
+   [
+    "teleportitis",
+    1
+   ],
+   [
+    "fire_res",
+    1
+   ]
+  ],
+  "by_source": [
+   [
+    "corpse",
+    101
+   ],
+   [
+    "tin",
+    13
+   ],
+   [
+    "potion",
+    9
+   ],
+   [
+    "wand",
+    2
+   ],
+   [
+    "worn armor",
+    2
+   ]
+  ],
+  "corpses": [
+   [
+    "the floating eye",
+    63
+   ],
+   [
+    "the shrieker",
+    5
+   ],
+   [
+    "the gelatinous cube",
+    4
+   ],
+   [
+    "the gray unicorn",
+    4
+   ],
+   [
+    "is a floating eye",
+    4
+   ],
+   [
+    "the green-elf",
+    2
+   ],
+   [
+    "the cave spider",
+    2
+   ],
+   [
+    "the giant spider",
+    2
+   ]
+  ],
+  "by_1000": 12,
+  "by_2000": 47,
+  "by_5000": 105,
+  "by_10000": 125,
+  "by_15000": 126
+ },
+ "bykey": {
+  "asc": {
+   "telepathy": {
+    "games": 79,
+    "share": 0.237,
+    "med_turn": 3475.0,
+    "med_xl": 5.0,
+    "med_dlvl": 5.0
+   },
+   "fire_res": {
+    "games": 23,
+    "share": 0.069,
+    "med_turn": 16788.0,
+    "med_xl": 11.0,
+    "med_dlvl": 10.0
+   },
+   "cold_res": {
+    "games": 27,
+    "share": 0.081,
+    "med_turn": 12493.0,
+    "med_xl": 10.0,
+    "med_dlvl": 7.0
+   },
+   "shock_res": {
+    "games": 20,
+    "share": 0.06,
+    "med_turn": 20363.5,
+    "med_xl": 11.5,
+    "med_dlvl": 12.0
+   },
+   "poison_res_eat": {
+    "games": 43,
+    "share": 0.129,
+    "med_turn": 6003.0,
+    "med_xl": 8.0,
+    "med_dlvl": 6.0
+   },
+   "teleportitis": {
+    "games": 5,
+    "share": 0.015,
+    "med_turn": 31695.0,
+    "med_xl": 14.0,
+    "med_dlvl": 6.0
+   },
+   "speed_natural": {
+    "games": 17,
+    "share": 0.051,
+    "med_turn": 16299.0,
+    "med_xl": 11.0,
+    "med_dlvl": 5.0
+   },
+   "sleep_res": {
+    "games": 32,
+    "share": 0.096,
+    "med_turn": 9508.5,
+    "med_xl": 9.5,
+    "med_dlvl": 7.0
+   },
+   "speed_dsm": {
+    "games": 8,
+    "share": 0.024,
+    "med_turn": 50274.0,
+    "med_xl": 16.5,
+    "med_dlvl": 8.5
+   },
+   "disint_res": {
+    "games": 15,
+    "share": 0.045,
+    "med_turn": 35498.0,
+    "med_xl": 17.0,
+    "med_dlvl": 28.0
+   },
+   "tele_control_eat": {
+    "games": 5,
+    "share": 0.015,
+    "med_turn": 32327.0,
+    "med_xl": 14.0,
+    "med_dlvl": 18.0
+   }
+  },
+  "near": {
+   "telepathy": {
+    "games": 107,
+    "share": 0.233,
+    "med_turn": 2767.0,
+    "med_xl": 5.0,
+    "med_dlvl": 5.0
+   },
+   "sleep_res": {
+    "games": 33,
+    "share": 0.072,
+    "med_turn": 9531.0,
+    "med_xl": 9.0,
+    "med_dlvl": 9.0
+   },
+   "cold_res": {
+    "games": 28,
+    "share": 0.061,
+    "med_turn": 7243.0,
+    "med_xl": 9.0,
+    "med_dlvl": 8.0
+   },
+   "shock_res": {
+    "games": 17,
+    "share": 0.037,
+    "med_turn": 19744.0,
+    "med_xl": 11.0,
+    "med_dlvl": 12.0
+   },
+   "poison_res_eat": {
+    "games": 66,
+    "share": 0.143,
+    "med_turn": 5492.5,
+    "med_xl": 8.0,
+    "med_dlvl": 6.0
+   },
+   "fire_res": {
+    "games": 21,
+    "share": 0.046,
+    "med_turn": 12260.0,
+    "med_xl": 10.0,
+    "med_dlvl": 9.0
+   },
+   "speed_natural": {
+    "games": 26,
+    "share": 0.057,
+    "med_turn": 4390.0,
+    "med_xl": 6.5,
+    "med_dlvl": 6.0
+   },
+   "disint_res": {
+    "games": 11,
+    "share": 0.024,
+    "med_turn": 39068.0,
+    "med_xl": 16.0,
+    "med_dlvl": 26.0
+   },
+   "teleportitis": {
+    "games": 8,
+    "share": 0.017,
+    "med_turn": 10668.5,
+    "med_xl": 10.5,
+    "med_dlvl": 8.5
+   },
+   "tele_control_eat": {
+    "games": 6,
+    "share": 0.013,
+    "med_turn": 15696.0,
+    "med_xl": 12.0,
+    "med_dlvl": 10.0
+   },
+   "speed_dsm": {
+    "games": 6,
+    "share": 0.013,
+    "med_turn": 42309.5,
+    "med_xl": 20.0,
+    "med_dlvl": 13.0
+   }
+  }
+ },
+ "pairs": [
+  [
+   "telepathy",
+   "poison_res_eat",
+   40
+  ],
+  [
+   "poison_res_eat",
+   "telepathy",
+   20
+  ],
+  [
+   "telepathy",
+   "cold_res",
+   12
+  ],
+  [
+   "speed_natural",
+   "telepathy",
+   9
+  ],
+  [
+   "telepathy",
+   "sleep_res",
+   8
+  ],
+  [
+   "telepathy",
+   "fire_res",
+   7
+  ],
+  [
+   "telepathy",
+   "speed_natural",
+   5
+  ],
+  [
+   "sleep_res",
+   "poison_res_eat",
+   5
+  ],
+  [
+   "cold_res",
+   "telepathy",
+   3
+  ],
+  [
+   "sleep_res",
+   "telepathy",
+   3
+  ],
+  [
+   "sleep_res",
+   "cold_res",
+   2
+  ],
+  [
+   "cold_res",
+   "poison_res_eat",
+   2
+  ]
+ ],
+ "role_first": {
+  "asc": [
+   [
+    "role_stealth",
+    31
+   ],
+   [
+    "role_fast",
+    11
+   ],
+   [
+    "role_search",
+    10
+   ],
+   [
+    "role_warning",
+    6
+   ],
+   [
+    "role_poison",
+    4
+   ],
+   [
+    "role_telectl",
+    1
+   ]
+  ],
+  "near": [
+   [
+    "role_stealth",
+    62
+   ],
+   [
+    "role_fast",
+    13
+   ],
+   [
+    "role_poison",
+    10
+   ],
+   [
+    "role_search",
+    7
+   ],
+   [
+    "role_warning",
+    6
+   ],
+   [
+    "role_telectl",
+    4
+   ],
+   [
+    "role_shock",
+    2
+   ]
+  ]
+ },
+ "first_worn": {
+  "asc": {
+   "n_games": 278,
+   "n_with": 189,
+   "med_turn": 44799.0,
+   "med_xl": 19.0,
+   "med_dlvl": 12.0,
+   "items": [
+    [
+     "MR cloak",
+     42
+    ],
+    [
+     "amulet of life saving",
+     41
+    ],
+    [
+     "amulet of reflection",
+     27
+    ],
+    [
+     "speed boots",
+     23
+    ],
+    [
+     "ring of free action",
+     18
+    ],
+    [
+     "silver DSM",
+     15
+    ],
+    [
+     "gray DSM",
+     13
+    ],
+    [
+     "ring of see invisible",
+     3
+    ],
+    [
+     "black DSM",
+     1
+    ],
+    [
+     "shield of reflection",
+     1
+    ]
+   ]
+  },
+  "near": {
+   "n_games": 387,
+   "n_with": 267,
+   "med_turn": 29097.0,
+   "med_xl": 13.0,
+   "med_dlvl": 19.0,
+   "items": [
+    [
+     "amulet of reflection",
+     48
+    ],
+    [
+     "MR cloak",
+     40
+    ],
+    [
+     "speed boots",
+     38
+    ],
+    [
+     "silver DSM",
+     37
+    ],
+    [
+     "gray DSM",
+     29
+    ],
+    [
+     "ring of free action",
+     18
+    ],
+    [
+     "amulet of life saving",
+     15
+    ],
+    [
+     "amulet of ESP",
+     10
+    ],
+    [
+     "shield of reflection",
+     7
+    ],
+    [
+     "blue DSM",
+     6
+    ]
+   ]
+  }
+ },
+ "first_worn_start": {
+  "asc": {
+   "n_with": 45,
+   "med_turn": 4842.0,
+   "q1": 2268.0,
+   "q3": 10236.0,
+   "items": [
+    [
+     "speed boots",
+     20
+    ],
+    [
+     "silver DSM",
+     5
+    ],
+    [
+     "gray DSM",
+     5
+    ],
+    [
+     "amulet of reflection",
+     3
+    ],
+    [
+     "ring of see invisible",
+     3
+    ],
+    [
+     "amulet of life saving",
+     2
+    ],
+    [
+     "MR cloak",
+     2
+    ],
+    [
+     "ring of free action",
+     1
+    ]
+   ]
+  },
+  "near": {
+   "n_with": 79,
+   "med_turn": 3581.0,
+   "q1": 1727.0,
+   "q3": 7778.5,
+   "items": [
+    [
+     "speed boots",
+     29
+    ],
+    [
+     "gray DSM",
+     12
+    ],
+    [
+     "silver DSM",
+     8
+    ],
+    [
+     "amulet of reflection",
+     7
+    ],
+    [
+     "amulet of ESP",
+     5
+    ],
+    [
+     "ring of shock resistance",
+     3
+    ],
+    [
+     "shield of reflection",
+     3
+    ],
+    [
+     "amulet of life saving",
+     2
+    ]
+   ]
+  }
+ },
+ "stage": {
+  "turn 5000": {
+   "asc": {
+    "n": 81,
+    "magic resistance": 10,
+    "reflection": 4,
+    "speed item (boots or blue DSM)": 9,
+    "free action ring": 1,
+    "see invisible ring": 0,
+    "telepathy item": 2,
+    "life saving amulet": 0,
+    "any dragon scale mail": 7,
+    "levitation source": 0,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 4
+   },
+   "near": {
+    "n": 133,
+    "magic resistance": 19,
+    "reflection": 8,
+    "speed item (boots or blue DSM)": 18,
+    "free action ring": 0,
+    "see invisible ring": 0,
+    "telepathy item": 3,
+    "life saving amulet": 1,
+    "any dragon scale mail": 16,
+    "levitation source": 0,
+    "teleport control ring": 1,
+    "regeneration ring": 2,
+    "cloak of protection": 6
+   }
+  },
+  "turn 15000": {
+   "asc": {
+    "n": 30,
+    "magic resistance": 6,
+    "reflection": 5,
+    "speed item (boots or blue DSM)": 6,
+    "free action ring": 3,
+    "see invisible ring": 1,
+    "telepathy item": 0,
+    "life saving amulet": 0,
+    "any dragon scale mail": 3,
+    "levitation source": 0,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 3
+   },
+   "near": {
+    "n": 30,
+    "magic resistance": 8,
+    "reflection": 11,
+    "speed item (boots or blue DSM)": 7,
+    "free action ring": 0,
+    "see invisible ring": 0,
+    "telepathy item": 2,
+    "life saving amulet": 0,
+    "any dragon scale mail": 8,
+    "levitation source": 1,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 2
+   }
+  },
+  "turn 25000": {
+   "asc": {
+    "n": 17,
+    "magic resistance": 5,
+    "reflection": 7,
+    "speed item (boots or blue DSM)": 6,
+    "free action ring": 2,
+    "see invisible ring": 0,
+    "telepathy item": 1,
+    "life saving amulet": 1,
+    "any dragon scale mail": 4,
+    "levitation source": 0,
+    "teleport control ring": 1,
+    "regeneration ring": 0,
+    "cloak of protection": 4
+   },
+   "near": {
+    "n": 23,
+    "magic resistance": 12,
+    "reflection": 15,
+    "speed item (boots or blue DSM)": 8,
+    "free action ring": 1,
+    "see invisible ring": 1,
+    "telepathy item": 0,
+    "life saving amulet": 0,
+    "any dragon scale mail": 13,
+    "levitation source": 0,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 3
+   }
+  },
+  "turn 35000": {
+   "asc": {
+    "n": 20,
+    "magic resistance": 12,
+    "reflection": 13,
+    "speed item (boots or blue DSM)": 13,
+    "free action ring": 5,
+    "see invisible ring": 0,
+    "telepathy item": 1,
+    "life saving amulet": 6,
+    "any dragon scale mail": 15,
+    "levitation source": 1,
+    "teleport control ring": 1,
+    "regeneration ring": 1,
+    "cloak of protection": 5
+   },
+   "near": {
+    "n": 15,
+    "magic resistance": 6,
+    "reflection": 7,
+    "speed item (boots or blue DSM)": 3,
+    "free action ring": 2,
+    "see invisible ring": 0,
+    "telepathy item": 0,
+    "life saving amulet": 1,
+    "any dragon scale mail": 4,
+    "levitation source": 1,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 0
+   }
+  },
+  "at Medusa kill": {
+   "asc": {
+    "n": 10,
+    "magic resistance": 5,
+    "reflection": 6,
+    "speed item (boots or blue DSM)": 4,
+    "free action ring": 3,
+    "see invisible ring": 0,
+    "telepathy item": 0,
+    "life saving amulet": 1,
+    "any dragon scale mail": 5,
+    "levitation source": 1,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 2
+   },
+   "near": {
+    "n": 20,
+    "magic resistance": 6,
+    "reflection": 10,
+    "speed item (boots or blue DSM)": 4,
+    "free action ring": 1,
+    "see invisible ring": 0,
+    "telepathy item": 0,
+    "life saving amulet": 1,
+    "any dragon scale mail": 8,
+    "levitation source": 2,
+    "teleport control ring": 0,
+    "regeneration ring": 0,
+    "cloak of protection": 3
+   }
+  },
+  "at Castle arrival": {
+   "asc": {
+    "n": 44,
+    "magic resistance": 27,
+    "reflection": 32,
+    "speed item (boots or blue DSM)": 32,
+    "free action ring": 17,
+    "see invisible ring": 0,
+    "telepathy item": 1,
+    "life saving amulet": 14,
+    "any dragon scale mail": 32,
+    "levitation source": 4,
+    "teleport control ring": 7,
+    "regeneration ring": 0,
+    "cloak of protection": 5
+   },
+   "near": {
+    "n": 34,
+    "magic resistance": 15,
+    "reflection": 23,
+    "speed item (boots or blue DSM)": 17,
+    "free action ring": 7,
+    "see invisible ring": 0,
+    "telepathy item": 3,
+    "life saving amulet": 1,
+    "any dragon scale mail": 20,
+    "levitation source": 0,
+    "teleport control ring": 1,
+    "regeneration ring": 1,
+    "cloak of protection": 7
+   }
+  },
+  "at entering Gehennom": {
+   "asc": {
+    "n": 12,
+    "magic resistance": 6,
+    "reflection": 9,
+    "speed item (boots or blue DSM)": 6,
+    "free action ring": 2,
+    "see invisible ring": 0,
+    "telepathy item": 0,
+    "life saving amulet": 2,
+    "any dragon scale mail": 8,
+    "levitation source": 0,
+    "teleport control ring": 1,
+    "regeneration ring": 1,
+    "cloak of protection": 1
+   },
+   "near": {
+    "n": 14,
+    "magic resistance": 7,
+    "reflection": 9,
+    "speed item (boots or blue DSM)": 6,
+    "free action ring": 1,
+    "see invisible ring": 1,
+    "telepathy item": 2,
+    "life saving amulet": 2,
+    "any dragon scale mail": 10,
+    "levitation source": 0,
+    "teleport control ring": 1,
+    "regeneration ring": 0,
+    "cloak of protection": 3
+   }
+  }
+ },
+ "groups": [
+  "magic resistance",
+  "reflection",
+  "speed item (boots or blue DSM)",
+  "free action ring",
+  "see invisible ring",
+  "telepathy item",
+  "life saving amulet",
+  "any dragon scale mail",
+  "levitation source",
+  "teleport control ring",
+  "regeneration ring",
+  "cloak of protection"
+ ],
+ "end": {
+  "ascended": {
+   "n": 383,
+   "very fast": 375,
+   "fast (not very)": 5,
+   "magic resistance": 377,
+   "reflection": 318,
+   "free action": 286,
+   "see invisible": 340,
+   "poison resistance": 380,
+   "cold resistance": 380,
+   "fire resistance": 380,
+   "shock resistance": 371,
+   "sleep resistance": 378,
+   "disintegration resistance": 303,
+   "telepathy": 366,
+   "warning": 233,
+   "stealth": 239,
+   "teleport control": 191,
+   "searching": 171,
+   "regeneration": 104,
+   "life saving amulet": 249,
+   "drain resistance": 114,
+   "conflict": 145,
+   "polymorph control": 13,
+   "slow digestion": 69,
+   "levitation/water walking": 52,
+   "half physical damage": 96,
+   "half spell damage": 197,
+   "protection (spell/prayer)": 108
+  },
+  "near": {
+   "n": 570,
+   "very fast": 334,
+   "fast (not very)": 137,
+   "magic resistance": 426,
+   "reflection": 447,
+   "free action": 202,
+   "see invisible": 380,
+   "poison resistance": 538,
+   "cold resistance": 533,
+   "fire resistance": 482,
+   "shock resistance": 412,
+   "sleep resistance": 493,
+   "disintegration resistance": 237,
+   "telepathy": 532,
+   "warning": 297,
+   "stealth": 378,
+   "teleport control": 220,
+   "searching": 215,
+   "regeneration": 128,
+   "life saving amulet": 4,
+   "drain resistance": 143,
+   "conflict": 93,
+   "polymorph control": 42,
+   "slow digestion": 107,
+   "levitation/water walking": 70,
+   "half physical damage": 98,
+   "half spell damage": 202,
+   "protection (spell/prayer)": 141
+  }
+ },
+ "end_by_group": {
+  "Fighters": {
+   "ascended": {
+    "n": 161,
+    "very fast": 158,
+    "fast (not very)": 2,
+    "magic resistance": 160,
+    "reflection": 135,
+    "free action": 130,
+    "see invisible": 146,
+    "poison resistance": 160,
+    "cold resistance": 160,
+    "fire resistance": 161,
+    "shock resistance": 154,
+    "sleep resistance": 159,
+    "disintegration resistance": 133,
+    "telepathy": 154,
+    "warning": 94,
+    "stealth": 129,
+    "teleport control": 51,
+    "searching": 54,
+    "regeneration": 30,
+    "life saving amulet": 110,
+    "drain resistance": 44,
+    "conflict": 60,
+    "polymorph control": 3,
+    "slow digestion": 38,
+    "levitation/water walking": 25,
+    "half physical damage": 54,
+    "half spell damage": 55,
+    "protection (spell/prayer)": 53
+   },
+   "near": {
+    "n": 299,
+    "very fast": 163,
+    "fast (not very)": 94,
+    "magic resistance": 203,
+    "reflection": 241,
+    "free action": 100,
+    "see invisible": 202,
+    "poison resistance": 277,
+    "cold resistance": 278,
+    "fire resistance": 249,
+    "shock resistance": 205,
+    "sleep resistance": 251,
+    "disintegration resistance": 103,
+    "telepathy": 268,
+    "warning": 140,
+    "stealth": 248,
+    "teleport control": 73,
+    "searching": 109,
+    "regeneration": 56,
+    "life saving amulet": 2,
+    "drain resistance": 73,
+    "conflict": 49,
+    "polymorph control": 19,
+    "slow digestion": 48,
+    "levitation/water walking": 38,
+    "half physical damage": 63,
+    "half spell damage": 67,
+    "protection (spell/prayer)": 75
+   }
+  },
+  "Casters": {
+   "ascended": {
+    "n": 89,
+    "very fast": 86,
+    "fast (not very)": 1,
+    "magic resistance": 87,
+    "reflection": 77,
+    "free action": 59,
+    "see invisible": 76,
+    "poison resistance": 88,
+    "cold resistance": 88,
+    "fire resistance": 87,
+    "shock resistance": 86,
+    "sleep resistance": 88,
+    "disintegration resistance": 65,
+    "telepathy": 80,
+    "warning": 88,
+    "stealth": 22,
+    "teleport control": 76,
+    "searching": 6,
+    "regeneration": 27,
+    "life saving amulet": 50,
+    "drain resistance": 33,
+    "conflict": 34,
+    "polymorph control": 6,
+    "slow digestion": 16,
+    "levitation/water walking": 10,
+    "half physical damage": 14,
+    "half spell damage": 67,
+    "protection (spell/prayer)": 23
+   },
+   "near": {
+    "n": 150,
+    "very fast": 92,
+    "fast (not very)": 24,
+    "magic resistance": 128,
+    "reflection": 120,
+    "free action": 44,
+    "see invisible": 88,
+    "poison resistance": 143,
+    "cold resistance": 144,
+    "fire resistance": 130,
+    "shock resistance": 110,
+    "sleep resistance": 135,
+    "disintegration resistance": 70,
+    "telepathy": 148,
+    "warning": 117,
+    "stealth": 40,
+    "teleport control": 103,
+    "searching": 2,
+    "regeneration": 42,
+    "life saving amulet": 1,
+    "drain resistance": 37,
+    "conflict": 29,
+    "polymorph control": 13,
+    "slow digestion": 30,
+    "levitation/water walking": 16,
+    "half physical damage": 14,
+    "half spell damage": 93,
+    "protection (spell/prayer)": 31
+   }
+  },
+  "Skirmishers": {
+   "ascended": {
+    "n": 37,
+    "very fast": 37,
+    "fast (not very)": 0,
+    "magic resistance": 36,
+    "reflection": 30,
+    "free action": 29,
+    "see invisible": 36,
+    "poison resistance": 37,
+    "cold resistance": 36,
+    "fire resistance": 37,
+    "shock resistance": 37,
+    "sleep resistance": 36,
+    "disintegration resistance": 27,
+    "telepathy": 37,
+    "warning": 25,
+    "stealth": 36,
+    "teleport control": 26,
+    "searching": 37,
+    "regeneration": 8,
+    "life saving amulet": 27,
+    "drain resistance": 13,
+    "conflict": 17,
+    "polymorph control": 1,
+    "slow digestion": 3,
+    "levitation/water walking": 5,
+    "half physical damage": 24,
+    "half spell damage": 1,
+    "protection (spell/prayer)": 11
+   },
+   "near": {
+    "n": 41,
+    "very fast": 26,
+    "fast (not very)": 5,
+    "magic resistance": 31,
+    "reflection": 29,
+    "free action": 18,
+    "see invisible": 30,
+    "poison resistance": 40,
+    "cold resistance": 35,
+    "fire resistance": 32,
+    "shock resistance": 34,
+    "sleep resistance": 34,
+    "disintegration resistance": 19,
+    "telepathy": 37,
+    "warning": 22,
+    "stealth": 40,
+    "teleport control": 24,
+    "searching": 41,
+    "regeneration": 9,
+    "life saving amulet": 0,
+    "drain resistance": 14,
+    "conflict": 5,
+    "polymorph control": 2,
+    "slow digestion": 10,
+    "levitation/water walking": 5,
+    "half physical damage": 19,
+    "half spell damage": 1,
+    "protection (spell/prayer)": 8
+   }
+  },
+  "Weak starts": {
+   "ascended": {
+    "n": 96,
+    "very fast": 94,
+    "fast (not very)": 2,
+    "magic resistance": 94,
+    "reflection": 76,
+    "free action": 68,
+    "see invisible": 82,
+    "poison resistance": 95,
+    "cold resistance": 96,
+    "fire resistance": 95,
+    "shock resistance": 94,
+    "sleep resistance": 95,
+    "disintegration resistance": 78,
+    "telepathy": 95,
+    "warning": 26,
+    "stealth": 52,
+    "teleport control": 38,
+    "searching": 74,
+    "regeneration": 39,
+    "life saving amulet": 62,
+    "drain resistance": 24,
+    "conflict": 34,
+    "polymorph control": 3,
+    "slow digestion": 12,
+    "levitation/water walking": 12,
+    "half physical damage": 4,
+    "half spell damage": 74,
+    "protection (spell/prayer)": 21
+   },
+   "near": {
+    "n": 80,
+    "very fast": 53,
+    "fast (not very)": 14,
+    "magic resistance": 64,
+    "reflection": 57,
+    "free action": 40,
+    "see invisible": 60,
+    "poison resistance": 78,
+    "cold resistance": 76,
+    "fire resistance": 71,
+    "shock resistance": 63,
+    "sleep resistance": 73,
+    "disintegration resistance": 45,
+    "telepathy": 79,
+    "warning": 18,
+    "stealth": 50,
+    "teleport control": 20,
+    "searching": 63,
+    "regeneration": 21,
+    "life saving amulet": 1,
+    "drain resistance": 19,
+    "conflict": 10,
+    "polymorph control": 8,
+    "slow digestion": 19,
+    "levitation/water walking": 11,
+    "half physical damage": 2,
+    "half spell damage": 41,
+    "protection (spell/prayer)": 27
+   }
+  }
+ }
+}

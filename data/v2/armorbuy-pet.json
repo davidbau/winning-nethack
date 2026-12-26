@@ -1,0 +1,1019 @@
+{
+ "A": {
+  "ascended": {
+   "all/hero_dropped_own_item": 134,
+   "all/hero_in": 957,
+   "all/hero_dropped_own_item/hero_in": 85,
+   "nonarmor/hero_dropped_own_item": 124,
+   "nonarmor/hero_in": 722,
+   "nonarmor/hero_dropped_own_item/hero_in": 79,
+   "all/no_hero_drop": 1040,
+   "all/no_hero_drop/hero_in": 757,
+   "nonarmor/no_hero_drop": 766,
+   "nonarmor/no_hero_drop/hero_in": 547,
+   "all/hero_out": 446,
+   "all/no_hero_drop/hero_out": 283,
+   "nonarmor/hero_out": 362,
+   "nonarmor/no_hero_drop/hero_out": 219,
+   "armor/no_hero_drop": 274,
+   "armor/hero_in": 235,
+   "armor/no_hero_drop/hero_in": 210,
+   "armor/hero_out": 84,
+   "armor/no_hero_drop/hero_out": 64,
+   "armor/hero_dropped_own_item": 10,
+   "armor/hero_dropped_own_item/hero_in": 6,
+   "all/hero_dropped_shop_item": 229,
+   "all/hero_dropped_shop_item/hero_out": 114,
+   "armor/hero_dropped_shop_item": 35,
+   "armor/hero_dropped_shop_item/hero_out": 16,
+   "all/hero_dropped_own_item/hero_out": 49,
+   "nonarmor/hero_dropped_own_item/hero_out": 45,
+   "all/hero_dropped_shop_item/hero_in": 115,
+   "armor/hero_dropped_shop_item/hero_in": 19,
+   "armor/hero_dropped_own_item/hero_out": 4,
+   "nonarmor/hero_dropped_shop_item": 194,
+   "nonarmor/hero_dropped_shop_item/hero_in": 96,
+   "nonarmor/hero_dropped_shop_item/hero_out": 98
+  },
+  "near": {
+   "all/hero_dropped_own_item": 370,
+   "all/hero_in": 1841,
+   "all/hero_dropped_own_item/hero_in": 225,
+   "nonarmor/hero_dropped_own_item": 290,
+   "nonarmor/hero_in": 1478,
+   "nonarmor/hero_dropped_own_item/hero_in": 165,
+   "all/no_hero_drop": 2352,
+   "all/hero_out": 1085,
+   "all/no_hero_drop/hero_out": 844,
+   "nonarmor/no_hero_drop": 2006,
+   "nonarmor/hero_out": 967,
+   "nonarmor/no_hero_drop/hero_out": 755,
+   "all/no_hero_drop/hero_in": 1508,
+   "nonarmor/no_hero_drop/hero_in": 1251,
+   "armor/no_hero_drop": 346,
+   "armor/hero_in": 363,
+   "armor/no_hero_drop/hero_in": 257,
+   "armor/hero_out": 118,
+   "armor/no_hero_drop/hero_out": 89,
+   "all/hero_dropped_own_item/hero_out": 145,
+   "nonarmor/hero_dropped_own_item/hero_out": 125,
+   "all/hero_dropped_shop_item": 204,
+   "all/hero_dropped_shop_item/hero_out": 96,
+   "nonarmor/hero_dropped_shop_item": 149,
+   "nonarmor/hero_dropped_shop_item/hero_out": 87,
+   "all/hero_dropped_shop_item/hero_in": 108,
+   "nonarmor/hero_dropped_shop_item/hero_in": 62,
+   "armor/hero_dropped_own_item": 80,
+   "armor/hero_dropped_own_item/hero_in": 60,
+   "armor/hero_dropped_own_item/hero_out": 20,
+   "armor/hero_dropped_shop_item": 55,
+   "armor/hero_dropped_shop_item/hero_in": 46,
+   "armor/hero_dropped_shop_item/hero_out": 9
+  }
+ },
+ "A_examples": {
+  "near|hero_dropped_own_item|False": [
+   {
+    "game": "Anarchos|1785665190",
+    "t": 664,
+    "d": 2,
+    "item": "a long sword",
+    "shop": "Possogroenoe's general store",
+    "hero_shop": "Possogroenoe's general store"
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 1879,
+    "d": 4,
+    "item": "an uncursed dagger",
+    "shop": "Ouiatchouane's general store",
+    "hero_shop": "Ouiatchouane's general store"
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 2540,
+    "d": 5,
+    "item": "a blessed bag containing 23 items",
+    "shop": "Walbrzych's liquor emporium",
+    "hero_shop": null
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 3174,
+    "d": 6,
+    "item": "a blessed bag of holding containing 49 items",
+    "shop": "Akranes' general store",
+    "hero_shop": "Akranes' general store"
+   }
+  ],
+  "near|no_hero_drop|False": [
+   {
+    "game": "Anarchos|1785665190",
+    "t": 1770,
+    "d": 4,
+    "item": "a magenta potion",
+    "shop": "Thun's liquor emporium",
+    "hero_shop": null
+   },
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44000,
+    "d": 3,
+    "item": "a potion of speed",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": null
+   },
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44140,
+    "d": 3,
+    "item": "a rock",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": "Asidonhopo's general store"
+   },
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44155,
+    "d": 3,
+    "item": "a wand of digging",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": "Asidonhopo's general store"
+   }
+  ],
+  "near|no_hero_drop|True": [
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44161,
+    "d": 3,
+    "item": "an orcish helm",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": "Asidonhopo's general store"
+   },
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44166,
+    "d": 3,
+    "item": "an orcish helm",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": "Asidonhopo's general store"
+   },
+   {
+    "game": "Anarchos|1795361982",
+    "t": 44202,
+    "d": 3,
+    "item": "an orcish helm",
+    "shop": "Asidonhopo's general store",
+    "hero_shop": null
+   },
+   {
+    "game": "Applerogue|1796683728",
+    "t": 2458,
+    "d": 5,
+    "item": "a pair of hiking boots",
+    "shop": "Oguhmk's hardware store",
+    "hero_shop": "Oguhmk's hardware store"
+   }
+  ],
+  "ascended|hero_dropped_own_item|False": [
+   {
+    "game": "BaeHund|1780276322",
+    "t": 2925,
+    "d": 6,
+    "item": "a corroded +0 pick-axe",
+    "shop": "Izchak's lighting store",
+    "hero_shop": "Izchak's lighting store"
+   },
+   {
+    "game": "Eesui|1778725712",
+    "t": 491,
+    "d": 2,
+    "item": "an uncursed sack containing 1 item",
+    "shop": "Petal's health food store",
+    "hero_shop": "Petal's health food store"
+   },
+   {
+    "game": "Eesui|1778725712",
+    "t": 495,
+    "d": 2,
+    "item": "an uncursed sack containing 1 item",
+    "shop": "Petal's health food store",
+    "hero_shop": "Petal's health food store"
+   },
+   {
+    "game": "Eesui|1778725712",
+    "t": 677,
+    "d": 2,
+    "item": "an uncursed sack containing 2 items",
+    "shop": "Petal's health food store",
+    "hero_shop": null
+   }
+  ],
+  "ascended|no_hero_drop|False": [
+   {
+    "game": "BaeHund|1780276322",
+    "t": 3596,
+    "d": 6,
+    "item": "a dart",
+    "shop": "Izchak's lighting store",
+    "hero_shop": "Izchak's lighting store"
+   },
+   {
+    "game": "BaeHund|1780276322",
+    "t": 7287,
+    "d": 5,
+    "item": "a worthless piece of black glass",
+    "shop": "Akalapi's general store",
+    "hero_shop": "Akalapi's general store"
+   },
+   {
+    "game": "BaeHund|1780276322",
+    "t": 7299,
+    "d": 5,
+    "item": "a wand of striking",
+    "shop": "Akalapi's general store",
+    "hero_shop": null
+   },
+   {
+    "game": "BaeHund|1781228197",
+    "t": 1044,
+    "d": 4,
+    "item": "a horn",
+    "shop": "Cire Htims' hardware store",
+    "hero_shop": "Cire Htims' hardware store"
+   }
+  ],
+  "ascended|no_hero_drop|True": [
+   {
+    "game": "BaeHund|1781228197",
+    "t": 5717,
+    "d": 7,
+    "item": "a pair of jungle boots",
+    "shop": "Makharadze's used armor dealership",
+    "hero_shop": "Makharadze's used armor dealership"
+   },
+   {
+    "game": "BaeHund|1781228197",
+    "t": 5725,
+    "d": 7,
+    "item": "a pair of fencing gloves",
+    "shop": "Makharadze's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "BaeHund|1781228197",
+    "t": 5748,
+    "d": 7,
+    "item": "a pair of jungle boots",
+    "shop": "Makharadze's used armor dealership",
+    "hero_shop": "Makharadze's used armor dealership"
+   },
+   {
+    "game": "DiePARTEI|1778757542",
+    "t": 5388,
+    "d": 3,
+    "item": "a tattered cape",
+    "shop": "Kopasker's general store",
+    "hero_shop": "Kopasker's general store"
+   }
+  ],
+  "ascended|hero_dropped_own_item|True": [
+   {
+    "game": "BaeHund|1781228197",
+    "t": 5783,
+    "d": 7,
+    "item": "a +0 pair of gloves called dexter",
+    "shop": "Makharadze's used armor dealership",
+    "hero_shop": "Makharadze's used armor dealership"
+   },
+   {
+    "game": "Jobair|1781359556",
+    "t": 1024,
+    "d": 3,
+    "item": "a wooden shield",
+    "shop": "Midyat's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Jobair|1781359556",
+    "t": 1053,
+    "d": 3,
+    "item": "a pair of hard shoes",
+    "shop": "Midyat's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "MrSnide|1782838619",
+    "t": 395,
+    "d": 2,
+    "item": "a pair of high boots",
+    "shop": "Hebiwerie's general store",
+    "hero_shop": "Hebiwerie's general store"
+   }
+  ],
+  "near|hero_dropped_shop_item|False": [
+   {
+    "game": "Brudee|1789802483",
+    "t": 756,
+    "d": 3,
+    "item": "an uncursed scroll of fire",
+    "shop": "Lisnaskea's second-hand bookstore",
+    "hero_shop": null
+   },
+   {
+    "game": "Brudee|1789802483",
+    "t": 815,
+    "d": 3,
+    "item": "an uncursed scroll of fire",
+    "shop": "Lisnaskea's second-hand bookstore",
+    "hero_shop": "Lisnaskea's second-hand bookstore"
+   },
+   {
+    "game": "Chickenmagic|1792866947",
+    "t": 871,
+    "d": 2,
+    "item": "a black onyx ring",
+    "shop": "Akalapi's general store",
+    "hero_shop": "Akalapi's general store"
+   },
+   {
+    "game": "Chickenmagic|1792866947",
+    "t": 944,
+    "d": 2,
+    "item": "a yellow spellbook",
+    "shop": "Akalapi's general store",
+    "hero_shop": null
+   }
+  ],
+  "near|hero_dropped_own_item|True": [
+   {
+    "game": "Brudee|1791746078",
+    "t": 636,
+    "d": 2,
+    "item": "a pair of snow boots",
+    "shop": "Akalapi's general store",
+    "hero_shop": "Akalapi's general store"
+   },
+   {
+    "game": "Drastanta|1796240151",
+    "t": 620,
+    "d": 2,
+    "item": "a dwarvish iron helm",
+    "shop": "Malasgirt's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Drastanta|1796240151",
+    "t": 656,
+    "d": 2,
+    "item": "a dwarvish iron helm",
+    "shop": "Malasgirt's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Drastanta|1796240151",
+    "t": 676,
+    "d": 2,
+    "item": "a crystal helmet",
+    "shop": "Malasgirt's used armor dealership",
+    "hero_shop": null
+   }
+  ],
+  "ascended|hero_dropped_shop_item|True": [
+   {
+    "game": "Eesui|1778539612",
+    "t": 3817,
+    "d": 7,
+    "item": "a piece of cloth",
+    "shop": "Kirikkale's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 3861,
+    "d": 7,
+    "item": "a piece of cloth",
+    "shop": "Kirikkale's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Eesui|1778725712",
+    "t": 1792,
+    "d": 4,
+    "item": "a pair of jungle boots",
+    "shop": "Ayancik's used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Eesui|1778725712",
+    "t": 1832,
+    "d": 4,
+    "item": "a pair of old gloves",
+    "shop": "Ayancik's used armor dealership",
+    "hero_shop": "Ayancik's used armor dealership"
+   }
+  ],
+  "near|hero_dropped_shop_item|True": [
+   {
+    "game": "Jandor|1786389117",
+    "t": 689,
+    "d": 2,
+    "item": "a +0 etched helmet",
+    "shop": "Boyabai's used armor dealership",
+    "hero_shop": "Boyabai's used armor dealership"
+   },
+   {
+    "game": "Jandor|1786389117",
+    "t": 728,
+    "d": 2,
+    "item": "a +0 etched helmet",
+    "shop": "Boyabai's used armor dealership",
+    "hero_shop": "Boyabai's used armor dealership"
+   },
+   {
+    "game": "Kwijibo4686|1795395846",
+    "t": 740,
+    "d": 3,
+    "item": "an opera cloak",
+    "shop": "Kars' used armor dealership",
+    "hero_shop": null
+   },
+   {
+    "game": "Kwijibo4686|1795395846",
+    "t": 764,
+    "d": 3,
+    "item": "an opera cloak",
+    "shop": "Kars' used armor dealership",
+    "hero_shop": "Kars' used armor dealership"
+   }
+  ],
+  "ascended|hero_dropped_shop_item|False": [
+   {
+    "game": "KnightLite|1783995100",
+    "t": 252,
+    "d": 2,
+    "item": "a blue gem",
+    "shop": "Manlobbi's general store",
+    "hero_shop": "Manlobbi's general store"
+   },
+   {
+    "game": "KnightLite|1783995100",
+    "t": 268,
+    "d": 2,
+    "item": "a blue gem",
+    "shop": "Manlobbi's general store",
+    "hero_shop": "Manlobbi's general store"
+   },
+   {
+    "game": "KnightLite|1783995100",
+    "t": 252,
+    "d": 2,
+    "item": "a blue gem",
+    "shop": "Manlobbi's general store",
+    "hero_shop": "Manlobbi's general store"
+   },
+   {
+    "game": "KnightLite|1783995100",
+    "t": 268,
+    "d": 2,
+    "item": "a blue gem",
+    "shop": "Manlobbi's general store",
+    "hero_shop": "Manlobbi's general store"
+   }
+  ]
+ },
+ "B": {
+  "theft": {
+   "n": 432,
+   "median_visits_per_shop": 4.0,
+   "share_ge3": 0.6550925925925926,
+   "share_ge5": 0.4074074074074074
+  },
+  "nothing": {
+   "n": 53,
+   "median_visits_per_shop": 3,
+   "share_ge3": 0.5283018867924528,
+   "share_ge5": 0.3018867924528302
+  }
+ },
+ "E": {
+  "ascended": {
+   "dungeon/armor_drop": 2178,
+   "dungeon/armor_drop_adj": 280,
+   "dungeon/armor_drop_near3": 280,
+   "dungeon/reluct_any": 322,
+   "dungeon/altar_uncursed": 840,
+   "dungeon/reluct_armor": 70,
+   "dungeon/reluct_armor_then_picked": 9,
+   "dungeon/reluct_armor_then_worn": 2,
+   "dungeon/altar_black": 220,
+   "shop/reluct_any": 117,
+   "shop/reluct_armor": 51,
+   "shop/reluct_armor_then_picked": 10,
+   "shop/reluct_armor_then_worn": 0,
+   "dungeon/altar_amber": 128,
+   "dungeon/armor_drop_near3_then_pet_interacts": 43,
+   "shop/armor_drop": 591,
+   "shop/armor_drop_adj": 96,
+   "shop/armor_drop_near3": 96,
+   "dungeon/petpick_armor": 588,
+   "dungeon/petpick_armor_after_hero_drop": 88,
+   "dungeon/petpick_armor_then_hero_picked": 93,
+   "shop/armor_drop_near3_then_pet_interacts": 34,
+   "shop/altar_uncursed": 138,
+   "shop/altar_amber": 39,
+   "shop/altar_black": 39,
+   "shop/petpick_armor": 229,
+   "shop/petpick_armor_after_hero_drop": 40,
+   "shop/petpick_armor_then_hero_picked": 94
+  },
+  "near": {
+   "dungeon/armor_drop": 1805,
+   "dungeon/armor_drop_adj": 399,
+   "dungeon/armor_drop_near3": 399,
+   "dungeon/armor_drop_near3_then_pet_interacts": 94,
+   "dungeon/reluct_any": 553,
+   "dungeon/reluct_armor": 182,
+   "dungeon/reluct_armor_then_picked": 13,
+   "dungeon/reluct_armor_then_worn": 0,
+   "dungeon/altar_black": 186,
+   "dungeon/altar_uncursed": 809,
+   "dungeon/altar_amber": 122,
+   "shop/armor_drop": 859,
+   "shop/armor_drop_adj": 235,
+   "shop/armor_drop_near3": 235,
+   "dungeon/petpick_armor": 347,
+   "dungeon/petpick_armor_after_hero_drop": 54,
+   "dungeon/petpick_armor_then_hero_picked": 79,
+   "shop/reluct_any": 116,
+   "shop/petpick_armor": 119,
+   "shop/petpick_armor_after_hero_drop": 21,
+   "shop/petpick_armor_then_hero_picked": 60,
+   "shop/altar_amber": 27,
+   "shop/reluct_armor": 32,
+   "shop/reluct_armor_then_picked": 8,
+   "shop/reluct_armor_then_worn": 0,
+   "shop/armor_drop_near3_then_pet_interacts": 52,
+   "shop/altar_uncursed": 143,
+   "shop/altar_black": 28
+  }
+ },
+ "E_base": {
+  "ascended": {
+   "messages": 1653031,
+   "pet_adj": 98768,
+   "pet_near3": 98768,
+   "drops_any": 16823,
+   "drops_adj": 1191,
+   "drops_near3": 1191,
+   "games": 56
+  },
+  "near": {
+   "messages": 1237554,
+   "pet_adj": 146472,
+   "pet_near3": 146472,
+   "drops_any": 14236,
+   "drops_adj": 2835,
+   "drops_near3": 2835,
+   "games": 112
+  }
+ },
+ "E_examples": {
+  "near|drop_then_pet": [
+   {
+    "game": "Anarchos|1785665190",
+    "t": 1926,
+    "d": 4,
+    "item": "a leather jacket",
+    "then": [
+     [
+      "reluct",
+      1928,
+      "a leather jacket"
+     ]
+    ]
+   },
+   {
+    "game": "Anarchos|1788007070",
+    "t": 45084,
+    "d": 30,
+    "item": "a mummy wrapping",
+    "then": [
+     [
+      "petpick",
+      45087,
+      "a mummy wrapping"
+     ],
+     [
+      "petpick",
+      45104,
+      "a mummy wrapping"
+     ],
+     [
+      "petpick",
+      45109,
+      "a mummy wrapping"
+     ]
+    ]
+   },
+   {
+    "game": "Brudee|1789802483",
+    "t": 6203,
+    "d": 8,
+    "item": "an uncursed +0 small shield",
+    "then": [
+     [
+      "petpick",
+      6206,
+      "an uncursed +0 small shield"
+     ]
+    ]
+   },
+   {
+    "game": "Brudee|1792372807",
+    "t": 704,
+    "d": 2,
+    "item": "an uncursed +3 small shield",
+    "then": [
+     [
+      "petpick",
+      764,
+      "an uncursed +3 small shield"
+     ]
+    ]
+   },
+   {
+    "game": "Chickenmagic|1792866947",
+    "t": 804,
+    "d": 2,
+    "item": "a pair of boots called cursed (unpaid, 45 zorkmids)",
+    "then": [
+     [
+      "reluct",
+      804,
+      "a scroll labeled PRIRUTSENIE"
+     ]
+    ]
+   },
+   {
+    "game": "Chickenmagic|1792866947",
+    "t": 2525,
+    "d": 4,
+    "item": "a dwarvish cloak",
+    "then": [
+     [
+      "petpick",
+      2528,
+      "a dwarvish cloak"
+     ]
+    ]
+   }
+  ],
+  "near|reluct": [
+   {
+    "game": "Anarchos|1785665190",
+    "t": 1928,
+    "d": 4,
+    "subj": "Your kitten",
+    "item": "a leather jacket",
+    "picked_after": false
+   },
+   {
+    "game": "Anarchos|1785665190",
+    "t": 4998,
+    "d": 6,
+    "subj": "Your dog",
+    "item": "a cursed elven bow",
+    "picked_after": false
+   },
+   {
+    "game": "Anarchos|1785665190",
+    "t": 5082,
+    "d": 6,
+    "subj": "Your housecat",
+    "item": "a cursed elven bow",
+    "picked_after": false
+   },
+   {
+    "game": "Anarchos|1785665190",
+    "t": 5571,
+    "d": 8,
+    "subj": "Your dog",
+    "item": "a chain mail",
+    "picked_after": false
+   },
+   {
+    "game": "Anarchos|1785665190",
+    "t": 6292,
+    "d": 8,
+    "subj": "Your kitten",
+    "item": "a two-handed sword",
+    "picked_after": false
+   },
+   {
+    "game": "Anarchos|1786881656",
+    "t": 26869,
+    "d": 21,
+    "subj": "Your warhorse",
+    "item": "a cursed broadsword",
+    "picked_after": false
+   }
+  ],
+  "ascended|reluct": [
+   {
+    "game": "Airwolf|1782708291",
+    "t": 824015,
+    "d": 51,
+    "subj": "Your vampire",
+    "item": "a priest corpse",
+    "picked_after": false
+   },
+   {
+    "game": "Airwolf|1782708291",
+    "t": 824015,
+    "d": 51,
+    "subj": "Your vampire bat",
+    "item": "a cursed mace",
+    "picked_after": false
+   },
+   {
+    "game": "Airwolf|1782708291",
+    "t": 824015,
+    "d": 51,
+    "subj": "Your owlbear",
+    "item": "a giant beetle corpse",
+    "picked_after": false
+   },
+   {
+    "game": "BaeHund|1780276322",
+    "t": 5749,
+    "d": 10,
+    "subj": "Your large cat",
+    "item": "an elven mithril-coat",
+    "picked_after": false
+   },
+   {
+    "game": "BaeHund|1780276322",
+    "t": 5753,
+    "d": 10,
+    "subj": "Your large cat",
+    "item": "an elven mithril-coat",
+    "picked_after": false
+   },
+   {
+    "game": "BaeHund|1780276322",
+    "t": 5786,
+    "d": 10,
+    "subj": "Your vampire lord",
+    "item": "an elven mithril-coat",
+    "picked_after": false
+   }
+  ],
+  "near|petpick": [
+   {
+    "game": "Arakanox|1794332898",
+    "t": 2537,
+    "d": 5,
+    "item": "an ornamental cope",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Arakanox|1794332898",
+    "t": 2557,
+    "d": 5,
+    "item": "an ornamental cope",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Arakanox|1794332898",
+    "t": 2716,
+    "d": 5,
+    "item": "a hooded cloak",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Arakanox|1794332898",
+    "t": 4626,
+    "d": 9,
+    "item": "an iron skull cap",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": true
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 678,
+    "d": 2,
+    "item": "a hard hat",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 1710,
+    "d": 4,
+    "item": "a pair of fencing gloves",
+    "shop": true,
+    "after_hero_drop": false,
+    "hero_picked_after": true
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 1719,
+    "d": 4,
+    "item": "a hooded cloak",
+    "shop": true,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Brudee|1789186867",
+    "t": 2945,
+    "d": 6,
+    "item": "a pair of combat boots",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": true
+   }
+  ],
+  "ascended|drop_then_pet": [
+   {
+    "game": "Brudee|1789870583",
+    "t": 8389,
+    "d": 11,
+    "item": "a +0 polished silver shield",
+    "then": [
+     [
+      "reluct",
+      8395,
+      "an uncursed pick-axe"
+     ]
+    ]
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 193,
+    "d": 1,
+    "item": "a pair of mud boots",
+    "then": [
+     [
+      "reluct",
+      199,
+      "a pair of mud boots"
+     ]
+    ]
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 1544,
+    "d": 3,
+    "item": "an elven mithril-coat",
+    "then": [
+     [
+      "reluct",
+      1586,
+      "a hooded cloak"
+     ]
+    ]
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 1553,
+    "d": 3,
+    "item": "an uncursed +1 leather armor",
+    "then": [
+     [
+      "reluct",
+      1586,
+      "a hooded cloak"
+     ]
+    ]
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 1557,
+    "d": 3,
+    "item": "a hooded cloak",
+    "then": [
+     [
+      "petpick",
+      1572,
+      "a hooded cloak"
+     ],
+     [
+      "reluct",
+      1586,
+      "a hooded cloak"
+     ]
+    ]
+   },
+   {
+    "game": "Eesui|1778539612",
+    "t": 4302,
+    "d": 7,
+    "item": "a leather armor",
+    "then": [
+     [
+      "reluct",
+      4333,
+      "a pair of jungle boots"
+     ]
+    ]
+   }
+  ],
+  "ascended|petpick": [
+   {
+    "game": "Arakanox|1797819077",
+    "t": 54940,
+    "d": 30,
+    "item": "a mummy wrapping",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1791666111",
+    "t": 37405,
+    "d": 1,
+    "item": "a leather jacket",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1791666111",
+    "t": 37406,
+    "d": 1,
+    "item": "a scroll of destroy armor",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1791666111",
+    "t": 37433,
+    "d": null,
+    "item": "a leather jacket",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1791666111",
+    "t": 37591,
+    "d": null,
+    "item": "a robe",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1791666111",
+    "t": 37592,
+    "d": null,
+    "item": "a small shield",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1795304367",
+    "t": 43151,
+    "d": 33,
+    "item": "a mummy wrapping",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   },
+   {
+    "game": "Chickenmagic|1795304367",
+    "t": 43169,
+    "d": 34,
+    "item": "a mummy wrapping",
+    "shop": false,
+    "after_hero_drop": false,
+    "hero_picked_after": false
+   }
+  ]
+ },
+ "E_games": {
+  "ascended": {
+   "games_with_reluct": 35,
+   "games_with_armor_drop": 46,
+   "games_with_armor_petpick": 22,
+   "games_with_altar_test": 40
+  },
+  "near": {
+   "games_with_reluct": 57,
+   "games_with_armor_drop": 87,
+   "games_with_armor_petpick": 32,
+   "games_with_altar_test": 63
+  }
+ }
+}

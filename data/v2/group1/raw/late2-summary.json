@@ -1,0 +1,12245 @@
+{
+ "timeline": {
+  "n_games": {
+   "ascended": 383,
+   "near": 571
+  },
+  "reached": {
+   "ascended": {
+    "games": 383,
+    "entered_gehennom": 382,
+    "candelabrum": 382,
+    "book": 382,
+    "bell": 382,
+    "invocation": 382,
+    "priest": 378,
+    "amulet": 382,
+    "planes": 382,
+    "plane_earth": 382,
+    "plane_air": 382,
+    "plane_fire": 382,
+    "plane_water": 382,
+    "astral": 382,
+    "ascended": 382,
+    "killed_asmodeus": 237,
+    "killed_juiblex": 370,
+    "killed_baalzebub": 253,
+    "killed_orcus": 371,
+    "killed_yeenoghu": 191,
+    "killed_demogorgon": 29,
+    "killed_dispater": 27,
+    "killed_geryon": 15,
+    "vlad": 378,
+    "wizard_kill": 382,
+    "rider_kill": 362
+   },
+   "near": {
+    "games": 571,
+    "entered_gehennom": 377,
+    "candelabrum": 181,
+    "book": 138,
+    "bell": 328,
+    "invocation": 129,
+    "priest": 116,
+    "amulet": 106,
+    "planes": 93,
+    "plane_earth": 93,
+    "plane_air": 90,
+    "plane_fire": 80,
+    "plane_water": 79,
+    "astral": 77,
+    "ascended": 0,
+    "killed_asmodeus": 145,
+    "killed_juiblex": 254,
+    "killed_baalzebub": 136,
+    "killed_orcus": 185,
+    "killed_yeenoghu": 101,
+    "killed_demogorgon": 6,
+    "killed_dispater": 6,
+    "killed_geryon": 16,
+    "vlad": 180,
+    "wizard_kill": 140,
+    "rider_kill": 68
+   }
+  },
+  "turn_q": {
+   "ascended": {
+    "entered_gehennom": {
+     "n": 382,
+     "q": [
+      30685,
+      37385,
+      46971
+     ]
+    },
+    "candelabrum": {
+     "n": 382,
+     "q": [
+      38131,
+      46665,
+      58939
+     ]
+    },
+    "book": {
+     "n": 382,
+     "q": [
+      42387,
+      52815,
+      66041
+     ]
+    },
+    "bell": {
+     "n": 382,
+     "q": [
+      28513,
+      34473,
+      42841
+     ]
+    },
+    "invocation": {
+     "n": 382,
+     "q": [
+      43052,
+      53182,
+      66050
+     ]
+    },
+    "priest": {
+     "n": 379,
+     "q": [
+      42911,
+      53024,
+      66255
+     ]
+    },
+    "amulet": {
+     "n": 383,
+     "q": [
+      43257,
+      53179,
+      66494
+     ]
+    },
+    "planes": {
+     "n": 383,
+     "q": [
+      44899,
+      55518,
+      68364
+     ]
+    },
+    "plane_earth": {
+     "n": 382,
+     "q": [
+      44988,
+      55769,
+      68364
+     ]
+    },
+    "plane_air": {
+     "n": 382,
+     "q": [
+      45058,
+      55879,
+      68405
+     ]
+    },
+    "plane_fire": {
+     "n": 382,
+     "q": [
+      45141,
+      56149,
+      68493
+     ]
+    },
+    "plane_water": {
+     "n": 382,
+     "q": [
+      45180,
+      56178,
+      68508
+     ]
+    },
+    "astral": {
+     "n": 383,
+     "q": [
+      45103,
+      56152,
+      68686
+     ]
+    },
+    "ascended": {
+     "n": 383,
+     "q": [
+      45276,
+      56381,
+      68946
+     ]
+    },
+    "vlad": {
+     "n": 378,
+     "q": [
+      37798,
+      46664,
+      58816
+     ]
+    },
+    "killed_asmodeus": {
+     "n": 237,
+     "q": [
+      35478,
+      44040,
+      56159
+     ]
+    },
+    "killed_juiblex": {
+     "n": 370,
+     "q": [
+      34642,
+      42489,
+      53182
+     ]
+    },
+    "killed_baalzebub": {
+     "n": 253,
+     "q": [
+      37303,
+      46069,
+      57546
+     ]
+    },
+    "killed_orcus": {
+     "n": 371,
+     "q": [
+      37470,
+      45695,
+      58096
+     ]
+    },
+    "killed_yeenoghu": {
+     "n": 191,
+     "q": [
+      40031,
+      48761,
+      63053
+     ]
+    },
+    "wizard_kill": {
+     "n": 382,
+     "q": [
+      42385,
+      52814,
+      66039
+     ]
+    }
+   },
+   "near": {
+    "entered_gehennom": {
+     "n": 377,
+     "q": [
+      26439,
+      34454,
+      41859
+     ]
+    },
+    "candelabrum": {
+     "n": 181,
+     "q": [
+      36353,
+      45002,
+      54123
+     ]
+    },
+    "book": {
+     "n": 138,
+     "q": [
+      39672,
+      48340,
+      60421
+     ]
+    },
+    "bell": {
+     "n": 368,
+     "q": [
+      25205,
+      31718,
+      39376
+     ]
+    },
+    "invocation": {
+     "n": 129,
+     "q": [
+      39304,
+      47131,
+      60028
+     ]
+    },
+    "priest": {
+     "n": 117,
+     "q": [
+      39451,
+      47843,
+      60062
+     ]
+    },
+    "amulet": {
+     "n": 106,
+     "q": [
+      39463,
+      47671,
+      59023
+     ]
+    },
+    "planes": {
+     "n": 93,
+     "q": [
+      41675,
+      49444,
+      61450
+     ]
+    },
+    "plane_earth": {
+     "n": 93,
+     "q": [
+      41675,
+      49444,
+      61450
+     ]
+    },
+    "plane_air": {
+     "n": 90,
+     "q": [
+      41741,
+      49866,
+      61675
+     ]
+    },
+    "plane_fire": {
+     "n": 80,
+     "q": [
+      42035,
+      49997,
+      61724
+     ]
+    },
+    "plane_water": {
+     "n": 79,
+     "q": [
+      42129,
+      49938,
+      61791
+     ]
+    },
+    "astral": {
+     "n": 77,
+     "q": [
+      42750,
+      50551,
+      61974
+     ]
+    },
+    "ascended": {
+     "n": 0,
+     "q": null
+    },
+    "vlad": {
+     "n": 180,
+     "q": [
+      36350,
+      45042,
+      54441
+     ]
+    },
+    "killed_asmodeus": {
+     "n": 145,
+     "q": [
+      34211,
+      41945,
+      51511
+     ]
+    },
+    "killed_juiblex": {
+     "n": 258,
+     "q": [
+      31492,
+      39520,
+      48782
+     ]
+    },
+    "killed_baalzebub": {
+     "n": 136,
+     "q": [
+      36101,
+      43385,
+      51512
+     ]
+    },
+    "killed_orcus": {
+     "n": 185,
+     "q": [
+      36032,
+      45022,
+      54519
+     ]
+    },
+    "killed_yeenoghu": {
+     "n": 103,
+     "q": [
+      35647,
+      45667,
+      56660
+     ]
+    },
+    "wizard_kill": {
+     "n": 140,
+     "q": [
+      39777,
+      48706,
+      60913
+     ]
+    }
+   }
+  },
+  "durations": {
+   "ascended": {
+    "entered_gehennom->candelabrum": {
+     "n": 382,
+     "q": [
+      5223,
+      8141,
+      13356
+     ]
+    },
+    "entered_gehennom->book": {
+     "n": 382,
+     "q": [
+      9573,
+      14331,
+      21308
+     ]
+    },
+    "entered_gehennom->invocation": {
+     "n": 382,
+     "q": [
+      9728,
+      14402,
+      21445
+     ]
+    },
+    "candelabrum->book": {
+     "n": 382,
+     "q": [
+      2766,
+      4894,
+      8513
+     ]
+    },
+    "book->invocation": {
+     "n": 382,
+     "q": [
+      33,
+      163,
+      251
+     ]
+    },
+    "invocation->amulet": {
+     "n": 382,
+     "q": [
+      202,
+      355,
+      534
+     ]
+    },
+    "amulet->planes": {
+     "n": 383,
+     "q": [
+      1395,
+      1752,
+      2137
+     ]
+    },
+    "planes->astral": {
+     "n": 383,
+     "q": [
+      233,
+      295,
+      417
+     ]
+    },
+    "astral->ascended": {
+     "n": 383,
+     "q": [
+      65,
+      116,
+      185
+     ]
+    },
+    "entered_gehennom->amulet": {
+     "n": 382,
+     "q": [
+      10129,
+      14891,
+      22080
+     ]
+    },
+    "entered_gehennom->astral": {
+     "n": 382,
+     "q": [
+      12349,
+      17261,
+      24561
+     ]
+    }
+   },
+   "near": {
+    "entered_gehennom->candelabrum": {
+     "n": 181,
+     "q": [
+      4910,
+      8563,
+      13744
+     ]
+    },
+    "entered_gehennom->book": {
+     "n": 138,
+     "q": [
+      8114,
+      12978,
+      19960
+     ]
+    },
+    "entered_gehennom->invocation": {
+     "n": 129,
+     "q": [
+      8272,
+      13165,
+      19744
+     ]
+    },
+    "candelabrum->book": {
+     "n": 138,
+     "q": [
+      2184,
+      4327,
+      7234
+     ]
+    },
+    "book->invocation": {
+     "n": 129,
+     "q": [
+      172,
+      242,
+      327
+     ]
+    },
+    "invocation->amulet": {
+     "n": 106,
+     "q": [
+      299,
+      496,
+      776
+     ]
+    },
+    "amulet->planes": {
+     "n": 93,
+     "q": [
+      1555,
+      1808,
+      2427
+     ]
+    },
+    "planes->astral": {
+     "n": 77,
+     "q": [
+      267,
+      362,
+      665
+     ]
+    },
+    "astral->ascended": {
+     "n": 0,
+     "q": null
+    },
+    "entered_gehennom->amulet": {
+     "n": 106,
+     "q": [
+      8726,
+      13480,
+      20292
+     ]
+    },
+    "entered_gehennom->astral": {
+     "n": 77,
+     "q": [
+      12054,
+      16292,
+      23253
+     ]
+    }
+   }
+  },
+  "first_of_four_lairs": {
+   "asmodeus": 213,
+   "juiblex": 369,
+   "baalzebub": 9,
+   "orcus": 7
+  },
+  "wizard_kills_per_game": {
+   "ascended": {
+    "3": 130,
+    "5": 31,
+    "4": 195,
+    "2": 22,
+    "1": 1,
+    "6": 2,
+    "7": 1
+   },
+   "near": {
+    "0": 237,
+    "3": 31,
+    "4": 64,
+    "2": 16,
+    "1": 14,
+    "5": 14,
+    "6": 1
+   }
+  },
+  "rider_kills_per_game": {
+   "ascended": {
+    "9": 10,
+    "8": 10,
+    "4": 39,
+    "1": 82,
+    "5": 40,
+    "6": 28,
+    "3": 72,
+    "7": 16,
+    "2": 48,
+    "0": 21,
+    "10": 17
+   },
+   "near": {
+    "1": 15,
+    "5": 8,
+    "4": 9,
+    "0": 9,
+    "3": 6,
+    "6": 7,
+    "2": 12,
+    "9": 2,
+    "7": 2,
+    "10": 3,
+    "8": 4
+   }
+  },
+  "lifesave_by_stage": {
+   "ascended": {
+    "Gehennom pre-invocation": {
+     "saves": 29,
+     "turns": 6553194,
+     "per_1000_turns": 0.004,
+     "games_in_stage": 382
+    },
+    "Sanctum/invocation to Amulet": {
+     "saves": 4,
+     "turns": 173217,
+     "per_1000_turns": 0.023,
+     "games_in_stage": 382
+    },
+    "Climb with Amulet": {
+     "saves": 9,
+     "turns": 784387,
+     "per_1000_turns": 0.011,
+     "games_in_stage": 383
+    },
+    "Planes": {
+     "saves": 7,
+     "turns": 158434,
+     "per_1000_turns": 0.044,
+     "games_in_stage": 383
+    },
+    "Astral": {
+     "saves": 39,
+     "turns": 59182,
+     "per_1000_turns": 0.659,
+     "games_in_stage": 383
+    }
+   },
+   "near": {
+    "Gehennom pre-invocation": {
+     "saves": 73,
+     "turns": 4597017,
+     "per_1000_turns": 0.016,
+     "games_in_stage": 377
+    },
+    "Sanctum/invocation to Amulet": {
+     "saves": 28,
+     "turns": 92130,
+     "per_1000_turns": 0.304,
+     "games_in_stage": 129
+    },
+    "Climb with Amulet": {
+     "saves": 7,
+     "turns": 215305,
+     "per_1000_turns": 0.033,
+     "games_in_stage": 106
+    },
+    "Planes": {
+     "saves": 39,
+     "turns": 63687,
+     "per_1000_turns": 0.612,
+     "games_in_stage": 93
+    },
+    "Astral": {
+     "saves": 84,
+     "turns": 11219,
+     "per_1000_turns": 7.487,
+     "games_in_stage": 77
+    }
+   }
+  }
+ },
+ "survival": {
+  "ascended": {
+   "Gehennom pre-invocation": {
+    "entered": 382,
+    "died_in_stage": 0
+   },
+   "Sanctum/invocation to Amulet": {
+    "entered": 382,
+    "died_in_stage": 0
+   },
+   "Climb with Amulet": {
+    "entered": 383,
+    "died_in_stage": 0
+   },
+   "Planes": {
+    "entered": 383,
+    "died_in_stage": 0
+   },
+   "Astral": {
+    "entered": 383,
+    "died_in_stage": 0
+   }
+  },
+  "near": {
+   "Gehennom pre-invocation": {
+    "entered": 377,
+    "died_in_stage": 248
+   },
+   "Sanctum/invocation to Amulet": {
+    "entered": 129,
+    "died_in_stage": 23
+   },
+   "Climb with Amulet": {
+    "entered": 106,
+    "died_in_stage": 13
+   },
+   "Planes": {
+    "entered": 93,
+    "died_in_stage": 16
+   },
+   "Astral": {
+    "entered": 77,
+    "died_in_stage": 77
+   }
+  }
+ },
+ "death_causes": {
+  "Gehennom pre-invocation": [
+   [
+    "quit",
+    22
+   ],
+   [
+    "petrified by cockatrice corpse",
+    14
+   ],
+   [
+    "dissolved in molten lava",
+    11
+   ],
+   [
+    "killed by Yeenoghu",
+    11
+   ],
+   [
+    "killed by minotaur",
+    10
+   ],
+   [
+    "petrified by cockatrice",
+    8
+   ],
+   [
+    "poisoned by Demogorgon",
+    8
+   ],
+   [
+    "killed by Asmodeus",
+    6
+   ],
+   [
+    "killed by jabberwock",
+    5
+   ],
+   [
+    "killed by brainlessness",
+    5
+   ],
+   [
+    "choked on wraith corpse",
+    5
+   ],
+   [
+    "killed by captain",
+    4
+   ]
+  ],
+  "Astral": [
+   [
+    "killed by Death (with Amulet)",
+    12
+   ],
+   [
+    "killed by Pestilence (with Amulet)",
+    11
+   ],
+   [
+    "killed by Famine (with Amulet)",
+    11
+   ],
+   [
+    "killed by priestess of Moloch (with Amulet)",
+    4
+   ],
+   [
+    "escaped (in celestial disgrace)",
+    3
+   ],
+   [
+    "poisoned by Pestilence (with Amulet)",
+    3
+   ],
+   [
+    "killed by invisible Famine (with Amulet)",
+    3
+   ],
+   [
+    "killed by Angel of Moloch (with Amulet)",
+    3
+   ],
+   [
+    "killed by invisible Death (with Amulet)",
+    2
+   ],
+   [
+    "quit (with Amulet)",
+    1
+   ],
+   [
+    "killed by priest of Issek (with Amulet)",
+    1
+   ],
+   [
+    "killed by orange dragon (with Amulet)",
+    1
+   ]
+  ],
+  "Planes": [
+   [
+    "killed by air elemental (with Amulet)",
+    2
+   ],
+   [
+    "killed by blast of disintegration (with Amulet)",
+    1
+   ],
+   [
+    "drowned in pool of water by kraken (with Amulet)",
+    1
+   ],
+   [
+    "killed by water elemental (with Amulet)",
+    1
+   ],
+   [
+    "killed by Elvenking (with Amulet)",
+    1
+   ],
+   [
+    "killed by winged gargoyle",
+    1
+   ],
+   [
+    "petrified by captain (with Amulet)",
+    1
+   ],
+   [
+    "killed by touching The Master Key of Thievery",
+    1
+   ],
+   [
+    "killed by jabberwock (with Amulet)",
+    1
+   ],
+   [
+    "killed by blast of acid exhaled by yellow dragon",
+    1
+   ],
+   [
+    "killed by minotaur (with Amulet)",
+    1
+   ],
+   [
+    "killed by earth elemental",
+    1
+   ]
+  ],
+  "Sanctum/invocation to Amulet": [
+   [
+    "killed by high priestess of Moloch",
+    3
+   ],
+   [
+    "killed by displacer beast",
+    2
+   ],
+   [
+    "killed by baluchitherium",
+    2
+   ],
+   [
+    "killed by invisible high priest of Moloch",
+    1
+   ],
+   [
+    "killed by ogre king",
+    1
+   ],
+   [
+    "killed by nurse",
+    1
+   ],
+   [
+    "poisoned by Demogorgon",
+    1
+   ],
+   [
+    "killed by red dragon",
+    1
+   ],
+   [
+    "petrified by cockatrice",
+    1
+   ],
+   [
+    "quit",
+    1
+   ],
+   [
+    "killed by ettin",
+    1
+   ],
+   [
+    "petrified by cockatrice corpse",
+    1
+   ]
+  ],
+  "Climb with Amulet": [
+   [
+    "poisoned by Demogorgon",
+    1
+   ],
+   [
+    "killed by invisible Archon",
+    1
+   ],
+   [
+    "petrified by cockatrice corpse",
+    1
+   ],
+   [
+    "killed by horned devil",
+    1
+   ],
+   [
+    "petrified by cockatrice (with Amulet)",
+    1
+   ],
+   [
+    "killed by captain (with Amulet)",
+    1
+   ],
+   [
+    "killed by Yeenoghu (with Amulet)",
+    1
+   ],
+   [
+    "escaped",
+    1
+   ],
+   [
+    "petrified by captain (with Amulet)",
+    1
+   ],
+   [
+    "killed by ogre king",
+    1
+   ],
+   [
+    "quit (with Amulet)",
+    1
+   ],
+   [
+    "petrified by cockatrice corpse (with Amulet)",
+    1
+   ]
+  ]
+ },
+ "near_death_level": {
+  "Astral": 77,
+  "above Valley": 32,
+  "Gehennom d-valley=12+": 60,
+  "Gehennom d-valley=1-5": 42,
+  "Plane of air": 10,
+  "Plane of water": 2,
+  "Sanctum": 10,
+  "Gehennom d-valley=6-11": 56,
+  "Plane of earth": 2,
+  "Valley": 5,
+  "Vibrating square level": 2,
+  "Plane of fire": 1
+ },
+ "stage_entry": {
+  "amulet": {
+   "ascended": {
+    "n": 77,
+    "games": 77,
+    "hp": [
+     171,
+     240,
+     306
+    ],
+    "mhp": [
+     230,
+     302,
+     363
+    ],
+    "hp_share": [
+     0.65814696485623,
+     0.8602150537634409,
+     0.9742268041237113
+    ],
+    "ac": [
+     -39,
+     -37,
+     -32
+    ],
+    "xl": [
+     18,
+     22,
+     26
+    ],
+    "turn": [
+     43405,
+     56884,
+     68685
+    ],
+    "depth": [
+     48,
+     50,
+     51
+    ]
+   },
+   "near": {
+    "n": 13,
+    "games": 13,
+    "hp": [
+     140,
+     176,
+     234
+    ],
+    "mhp": [
+     186,
+     213,
+     245
+    ],
+    "hp_share": [
+     0.6802973977695167,
+     0.9013452914798207,
+     0.9948453608247423
+    ],
+    "ac": [
+     -37,
+     -32,
+     -31
+    ],
+    "xl": [
+     17,
+     19,
+     21
+    ],
+    "turn": [
+     44366,
+     48394,
+     60078
+    ],
+    "depth": [
+     47,
+     48,
+     49
+    ]
+   }
+  },
+  "astral": {
+   "ascended": {
+    "n": 124,
+    "games": 124,
+    "hp": [
+     228,
+     296,
+     367
+    ],
+    "mhp": [
+     272,
+     333,
+     400
+    ],
+    "hp_share": [
+     0.8547854785478548,
+     0.9694835680751174,
+     1.0
+    ],
+    "ac": [
+     -41,
+     -38,
+     -34
+    ],
+    "xl": [
+     19,
+     23,
+     27
+    ],
+    "turn": [
+     45320,
+     58587,
+     73429
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 11,
+    "games": 11,
+    "hp": [
+     144,
+     174,
+     252
+    ],
+    "mhp": [
+     188,
+     227,
+     275
+    ],
+    "hp_share": [
+     0.7272727272727273,
+     0.9190140845070423,
+     0.9936305732484076
+    ],
+    "ac": [
+     -37,
+     -32,
+     -28
+    ],
+    "xl": [
+     16,
+     20,
+     24
+    ],
+    "turn": [
+     40562,
+     48751,
+     64332
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "book": {
+   "ascended": {
+    "n": 64,
+    "games": 64,
+    "hp": [
+     202,
+     257,
+     347
+    ],
+    "mhp": [
+     218,
+     303,
+     359
+    ],
+    "hp_share": [
+     0.9493670886075949,
+     0.9950248756218906,
+     1.0
+    ],
+    "ac": [
+     -39,
+     -36,
+     -31
+    ],
+    "xl": [
+     18,
+     20,
+     26
+    ],
+    "turn": [
+     44123,
+     57932,
+     72556
+    ],
+    "depth": [
+     39,
+     40,
+     42
+    ]
+   },
+   "near": {
+    "n": 14,
+    "games": 14,
+    "hp": [
+     157,
+     223,
+     267
+    ],
+    "mhp": [
+     166,
+     239,
+     267
+    ],
+    "hp_share": [
+     0.9253112033195021,
+     0.9920634920634921,
+     1.0
+    ],
+    "ac": [
+     -37,
+     -31,
+     -18
+    ],
+    "xl": [
+     16,
+     18,
+     21
+    ],
+    "turn": [
+     44365,
+     52174,
+     63636
+    ],
+    "depth": [
+     39,
+     40,
+     41
+    ]
+   }
+  },
+  "candelabrum": {
+   "ascended": {
+    "n": 28,
+    "games": 28,
+    "hp": [
+     166,
+     200,
+     257
+    ],
+    "mhp": [
+     174,
+     205,
+     285
+    ],
+    "hp_share": [
+     0.9267015706806283,
+     0.975609756097561,
+     1.0
+    ],
+    "ac": [
+     -32,
+     -28,
+     -25
+    ],
+    "xl": [
+     17,
+     18,
+     21
+    ],
+    "turn": [
+     37963,
+     42738,
+     60529
+    ],
+    "depth": [
+     34,
+     36,
+     37
+    ]
+   },
+   "near": {
+    "n": 3,
+    "games": 3,
+    "hp": [
+     99,
+     175,
+     283
+    ],
+    "mhp": [
+     99,
+     184,
+     283
+    ],
+    "hp_share": [
+     0.9510869565217391,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -36,
+     -2,
+     -1
+    ],
+    "xl": [
+     15,
+     17,
+     25
+    ],
+    "turn": [
+     16198,
+     49437,
+     53664
+    ],
+    "depth": [
+     35,
+     36,
+     38
+    ]
+   }
+  },
+  "entered_gehennom": {
+   "ascended": {
+    "n": 15,
+    "games": 15,
+    "hp": [
+     121,
+     144,
+     187
+    ],
+    "mhp": [
+     121,
+     156,
+     200
+    ],
+    "hp_share": [
+     0.9181818181818182,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -22,
+     -21,
+     -18
+    ],
+    "xl": [
+     15,
+     15,
+     17
+    ],
+    "turn": [
+     30171,
+     31346,
+     37617
+    ],
+    "depth": [
+     25,
+     27,
+     28
+    ]
+   },
+   "near": {
+    "n": 14,
+    "games": 14,
+    "hp": [
+     97,
+     133,
+     156
+    ],
+    "mhp": [
+     106,
+     139,
+     156
+    ],
+    "hp_share": [
+     0.9890710382513661,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -25,
+     -17,
+     -16
+    ],
+    "xl": [
+     13,
+     15,
+     15
+    ],
+    "turn": [
+     24974,
+     38772,
+     40969
+    ],
+    "depth": [
+     25,
+     27,
+     28
+    ]
+   }
+  },
+  "invocation": {
+   "ascended": {
+    "n": 68,
+    "games": 68,
+    "hp": [
+     215,
+     296,
+     359
+    ],
+    "mhp": [
+     225,
+     304,
+     362
+    ],
+    "hp_share": [
+     0.9915611814345991,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -39,
+     -37,
+     -31
+    ],
+    "xl": [
+     18,
+     20,
+     26
+    ],
+    "turn": [
+     43851,
+     57886,
+     70612
+    ],
+    "depth": [
+     47,
+     49,
+     50
+    ]
+   },
+   "near": {
+    "n": 14,
+    "games": 14,
+    "hp": [
+     165,
+     241,
+     308
+    ],
+    "mhp": [
+     166,
+     241,
+     312
+    ],
+    "hp_share": [
+     0.9722222222222222,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -37,
+     -31,
+     -22
+    ],
+    "xl": [
+     16,
+     19,
+     22
+    ],
+    "turn": [
+     44076,
+     49006,
+     63770
+    ],
+    "depth": [
+     46,
+     47,
+     48
+    ]
+   }
+  },
+  "killed_asmodeus": {
+   "ascended": {
+    "n": 10,
+    "games": 10,
+    "hp": [
+     123,
+     226,
+     264
+    ],
+    "mhp": [
+     160,
+     233,
+     306
+    ],
+    "hp_share": [
+     0.8627450980392157,
+     0.9642857142857143,
+     0.9699570815450643
+    ],
+    "ac": [
+     -33,
+     -22,
+     -21
+    ],
+    "xl": [
+     17,
+     18,
+     19
+    ],
+    "turn": [
+     36789,
+     40512,
+     63358
+    ],
+    "depth": [
+     30,
+     32,
+     33
+    ]
+   },
+   "near": {
+    "n": 7,
+    "games": 7,
+    "hp": [
+     82,
+     162,
+     170
+    ],
+    "mhp": [
+     147,
+     165,
+     180
+    ],
+    "hp_share": [
+     0.803921568627451,
+     0.8762886597938144,
+     0.9888888888888889
+    ],
+    "ac": [
+     -33,
+     -22,
+     -17
+    ],
+    "xl": [
+     15,
+     17,
+     19
+    ],
+    "turn": [
+     40766,
+     42505,
+     51757
+    ],
+    "depth": [
+     27,
+     32,
+     35
+    ]
+   }
+  },
+  "killed_baalzebub": {
+   "ascended": {
+    "n": 10,
+    "games": 10,
+    "hp": [
+     165,
+     205,
+     248
+    ],
+    "mhp": [
+     187,
+     206,
+     248
+    ],
+    "hp_share": [
+     0.953757225433526,
+     0.9754098360655737,
+     1.0
+    ],
+    "ac": [
+     -31,
+     -26,
+     -21
+    ],
+    "xl": [
+     17,
+     18,
+     20
+    ],
+    "turn": [
+     39912,
+     40578,
+     40870
+    ],
+    "depth": [
+     34,
+     36,
+     37
+    ]
+   },
+   "near": {
+    "n": 8,
+    "games": 8,
+    "hp": [
+     133,
+     161,
+     187
+    ],
+    "mhp": [
+     165,
+     178,
+     191
+    ],
+    "hp_share": [
+     0.774869109947644,
+     0.9044943820224719,
+     0.9939393939393939
+    ],
+    "ac": [
+     -27,
+     -21,
+     -20
+    ],
+    "xl": [
+     16,
+     17,
+     19
+    ],
+    "turn": [
+     38428,
+     49410,
+     58679
+    ],
+    "depth": [
+     33,
+     34,
+     37
+    ]
+   }
+  },
+  "killed_juiblex": {
+   "ascended": {
+    "n": 19,
+    "games": 19,
+    "hp": [
+     133,
+     178,
+     218
+    ],
+    "mhp": [
+     153,
+     187,
+     233
+    ],
+    "hp_share": [
+     0.8596491228070176,
+     0.954248366013072,
+     1.0
+    ],
+    "ac": [
+     -33,
+     -26,
+     -22
+    ],
+    "xl": [
+     17,
+     18,
+     20
+    ],
+    "turn": [
+     34642,
+     39534,
+     40718
+    ],
+    "depth": [
+     31,
+     34,
+     35
+    ]
+   },
+   "near": {
+    "n": 13,
+    "games": 13,
+    "hp": [
+     91,
+     111,
+     168
+    ],
+    "mhp": [
+     151,
+     176,
+     190
+    ],
+    "hp_share": [
+     0.5388349514563107,
+     0.6909090909090909,
+     0.8762886597938144
+    ],
+    "ac": [
+     -27,
+     -20,
+     -16
+    ],
+    "xl": [
+     17,
+     18,
+     18
+    ],
+    "turn": [
+     40848,
+     44831,
+     51048
+    ],
+    "depth": [
+     31,
+     33,
+     35
+    ]
+   }
+  },
+  "killed_orcus": {
+   "ascended": {
+    "n": 26,
+    "games": 26,
+    "hp": [
+     131,
+     169,
+     231
+    ],
+    "mhp": [
+     162,
+     192,
+     241
+    ],
+    "hp_share": [
+     0.8181818181818182,
+     0.9506172839506173,
+     0.9833333333333333
+    ],
+    "ac": [
+     -33,
+     -28,
+     -23
+    ],
+    "xl": [
+     17,
+     18,
+     19
+    ],
+    "turn": [
+     35821,
+     41069,
+     45287
+    ],
+    "depth": [
+     38,
+     39,
+     40
+    ]
+   },
+   "near": {
+    "n": 5,
+    "games": 5,
+    "hp": [
+     141,
+     147,
+     173
+    ],
+    "mhp": [
+     191,
+     194,
+     204
+    ],
+    "hp_share": [
+     0.7696335078534031,
+     0.7704918032786885,
+     0.8917525773195877
+    ],
+    "ac": [
+     -37,
+     -33,
+     -20
+    ],
+    "xl": [
+     18,
+     18,
+     18
+    ],
+    "turn": [
+     45886,
+     46145,
+     47059
+    ],
+    "depth": [
+     37,
+     38,
+     38
+    ]
+   }
+  },
+  "plane_air": {
+   "ascended": {
+    "n": 124,
+    "games": 124,
+    "hp": [
+     238,
+     311,
+     387
+    ],
+    "mhp": [
+     255,
+     333,
+     400
+    ],
+    "hp_share": [
+     0.922077922077922,
+     0.9925650557620818,
+     1.0
+    ],
+    "ac": [
+     -41,
+     -38,
+     -35
+    ],
+    "xl": [
+     19,
+     24,
+     27
+    ],
+    "turn": [
+     45058,
+     58455,
+     73198
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 15,
+    "games": 15,
+    "hp": [
+     157,
+     216,
+     274
+    ],
+    "mhp": [
+     188,
+     227,
+     284
+    ],
+    "hp_share": [
+     0.9037656903765691,
+     0.9911894273127754,
+     1.0
+    ],
+    "ac": [
+     -38,
+     -32,
+     -28
+    ],
+    "xl": [
+     17,
+     20,
+     24
+    ],
+    "turn": [
+     40268,
+     48488,
+     53995
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "plane_earth": {
+   "ascended": {
+    "n": 124,
+    "games": 124,
+    "hp": [
+     254,
+     327,
+     399
+    ],
+    "mhp": [
+     255,
+     328,
+     399
+    ],
+    "hp_share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -41,
+     -38,
+     -35
+    ],
+    "xl": [
+     19,
+     24,
+     27
+    ],
+    "turn": [
+     45027,
+     58357,
+     73129
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 16,
+    "games": 16,
+    "hp": [
+     188,
+     239,
+     284
+    ],
+    "mhp": [
+     190,
+     239,
+     284
+    ],
+    "hp_share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -38,
+     -32,
+     -28
+    ],
+    "xl": [
+     17,
+     21,
+     25
+    ],
+    "turn": [
+     41914,
+     49444,
+     64086
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "plane_fire": {
+   "ascended": {
+    "n": 125,
+    "games": 125,
+    "hp": [
+     197,
+     262,
+     331
+    ],
+    "mhp": [
+     267,
+     332,
+     400
+    ],
+    "hp_share": [
+     0.7009345794392523,
+     0.837465564738292,
+     0.9396751740139211
+    ],
+    "ac": [
+     -41,
+     -38,
+     -34
+    ],
+    "xl": [
+     19,
+     23,
+     27
+    ],
+    "turn": [
+     45141,
+     58503,
+     73318
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 12,
+    "games": 12,
+    "hp": [
+     139,
+     177,
+     275
+    ],
+    "mhp": [
+     190,
+     239,
+     284
+    ],
+    "hp_share": [
+     0.7400881057268722,
+     0.7878787878787878,
+     0.9414893617021277
+    ],
+    "ac": [
+     -37,
+     -32,
+     -28
+    ],
+    "xl": [
+     17,
+     22,
+     30
+    ],
+    "turn": [
+     42035,
+     49921,
+     64179
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "plane_water": {
+   "ascended": {
+    "n": 125,
+    "games": 125,
+    "hp": [
+     215,
+     286,
+     345
+    ],
+    "mhp": [
+     267,
+     332,
+     400
+    ],
+    "hp_share": [
+     0.7561576354679803,
+     0.9100719424460432,
+     0.9856459330143541
+    ],
+    "ac": [
+     -41,
+     -38,
+     -34
+    ],
+    "xl": [
+     19,
+     23,
+     27
+    ],
+    "turn": [
+     45180,
+     58526,
+     73343
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 11,
+    "games": 11,
+    "hp": [
+     139,
+     181,
+     228
+    ],
+    "mhp": [
+     188,
+     227,
+     275
+    ],
+    "hp_share": [
+     0.7828282828282829,
+     0.9030837004405287,
+     1.0
+    ],
+    "ac": [
+     -37,
+     -32,
+     -28
+    ],
+    "xl": [
+     16,
+     20,
+     24
+    ],
+    "turn": [
+     40396,
+     48638,
+     64196
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "planes": {
+   "ascended": {
+    "n": 124,
+    "games": 124,
+    "hp": [
+     254,
+     327,
+     399
+    ],
+    "mhp": [
+     255,
+     328,
+     399
+    ],
+    "hp_share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -41,
+     -38,
+     -35
+    ],
+    "xl": [
+     19,
+     24,
+     27
+    ],
+    "turn": [
+     45027,
+     58357,
+     73129
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   },
+   "near": {
+    "n": 16,
+    "games": 16,
+    "hp": [
+     188,
+     239,
+     284
+    ],
+    "mhp": [
+     190,
+     239,
+     284
+    ],
+    "hp_share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac": [
+     -38,
+     -32,
+     -28
+    ],
+    "xl": [
+     17,
+     21,
+     25
+    ],
+    "turn": [
+     41914,
+     49444,
+     64086
+    ],
+    "depth": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "priest": {
+   "ascended": {
+    "n": 82,
+    "games": 79,
+    "hp": [
+     156,
+     229,
+     296
+    ],
+    "mhp": [
+     227,
+     302,
+     363
+    ],
+    "hp_share": [
+     0.631578947368421,
+     0.8141025641025641,
+     0.961352657004831
+    ],
+    "ac": [
+     -39,
+     -37,
+     -32
+    ],
+    "xl": [
+     19,
+     23,
+     26
+    ],
+    "turn": [
+     43495,
+     56926,
+     68670
+    ],
+    "depth": [
+     48,
+     50,
+     51
+    ]
+   },
+   "near": {
+    "n": 20,
+    "games": 16,
+    "hp": [
+     54,
+     98,
+     187
+    ],
+    "mhp": [
+     186,
+     239,
+     275
+    ],
+    "hp_share": [
+     0.2647058823529412,
+     0.5732217573221757,
+     0.9836734693877551
+    ],
+    "ac": [
+     -37,
+     -32,
+     -25
+    ],
+    "xl": [
+     17,
+     20,
+     24
+    ],
+    "turn": [
+     44362,
+     51565,
+     64319
+    ],
+    "depth": [
+     46,
+     48,
+     49
+    ]
+   }
+  },
+  "vlad": {
+   "ascended": {
+    "n": 28,
+    "games": 28,
+    "hp": [
+     157,
+     199,
+     262
+    ],
+    "mhp": [
+     174,
+     205,
+     285
+    ],
+    "hp_share": [
+     0.9192982456140351,
+     0.9738562091503268,
+     1.0
+    ],
+    "ac": [
+     -32,
+     -28,
+     -23
+    ],
+    "xl": [
+     17,
+     18,
+     21
+    ],
+    "turn": [
+     37439,
+     42737,
+     60528
+    ],
+    "depth": [
+     34,
+     36,
+     37
+    ]
+   },
+   "near": {
+    "n": 3,
+    "games": 3,
+    "hp": [
+     99,
+     174,
+     248
+    ],
+    "mhp": [
+     99,
+     184,
+     283
+    ],
+    "hp_share": [
+     0.8763250883392226,
+     0.9456521739130435,
+     1.0
+    ],
+    "ac": [
+     -36,
+     -2,
+     -1
+    ],
+    "xl": [
+     15,
+     17,
+     25
+    ],
+    "turn": [
+     16196,
+     49204,
+     53663
+    ],
+    "depth": [
+     35,
+     36,
+     38
+    ]
+   }
+  }
+ },
+ "rank_level_at_entry": {
+  "entered_gehennom": {
+   "ascended": {
+    "n": 382,
+    "q": [
+     14,
+     14,
+     18
+    ],
+    "counts": {
+     "10": 50,
+     "14": 236,
+     "18": 66,
+     "22": 17,
+     "26": 5,
+     "30": 8
+    }
+   },
+   "near": {
+    "n": 377,
+    "q": [
+     14,
+     14,
+     14
+    ],
+    "counts": {
+     "3": 1,
+     "6": 1,
+     "10": 75,
+     "14": 231,
+     "18": 50,
+     "22": 12,
+     "26": 5,
+     "30": 2
+    }
+   }
+  },
+  "invocation": {
+   "ascended": {
+    "n": 382,
+    "q": [
+     18,
+     22,
+     26
+    ],
+    "counts": {
+     "10": 1,
+     "14": 87,
+     "18": 97,
+     "22": 92,
+     "26": 51,
+     "30": 54
+    }
+   },
+   "near": {
+    "n": 129,
+    "q": [
+     14,
+     18,
+     22
+    ],
+    "counts": {
+     "14": 33,
+     "18": 52,
+     "22": 24,
+     "26": 7,
+     "30": 13
+    }
+   }
+  },
+  "amulet": {
+   "ascended": {
+    "n": 383,
+    "q": [
+     18,
+     22,
+     26
+    ],
+    "counts": {
+     "1": 1,
+     "10": 1,
+     "14": 82,
+     "18": 93,
+     "22": 88,
+     "26": 57,
+     "30": 61
+    }
+   },
+   "near": {
+    "n": 106,
+    "q": [
+     14,
+     18,
+     22
+    ],
+    "counts": {
+     "14": 27,
+     "18": 38,
+     "22": 21,
+     "26": 8,
+     "30": 12
+    }
+   }
+  },
+  "astral": {
+   "ascended": {
+    "n": 383,
+    "q": [
+     18,
+     22,
+     26
+    ],
+    "counts": {
+     "1": 1,
+     "10": 1,
+     "14": 63,
+     "18": 80,
+     "22": 87,
+     "26": 65,
+     "30": 86
+    }
+   },
+   "near": {
+    "n": 77,
+    "q": [
+     18,
+     18,
+     22
+    ],
+    "counts": {
+     "14": 16,
+     "18": 27,
+     "22": 18,
+     "26": 5,
+     "30": 11
+    }
+   }
+  }
+ },
+ "lair_depth_below_valley": {
+  "killed_yeenoghu": {
+   "n": 26,
+   "q": [
+    11,
+    20,
+    21
+   ]
+  },
+  "killed_asmodeus": {
+   "n": 15,
+   "q": [
+    1,
+    3,
+    5
+   ]
+  },
+  "killed_baalzebub": {
+   "n": 18,
+   "q": [
+    5,
+    6,
+    7
+   ]
+  },
+  "killed_juiblex": {
+   "n": 31,
+   "q": [
+    4,
+    5,
+    6
+   ]
+  },
+  "killed_orcus": {
+   "n": 31,
+   "q": [
+    10,
+    10,
+    12
+   ]
+  },
+  "killed_demogorgon": {
+   "n": 6,
+   "q": [
+    10,
+    20,
+    21
+   ]
+  },
+  "killed_dispater": {
+   "n": 6,
+   "q": [
+    8,
+    14,
+    14
+   ]
+  },
+  "killed_geryon": {
+   "n": 1,
+   "q": [
+    20,
+    20,
+    20
+   ]
+  }
+ },
+ "vlad_conn_below_valley": {
+  "n": 557,
+  "q": [
+   9,
+   10,
+   11
+  ]
+ },
+ "gehennom_levels": {
+  "n": 549,
+  "q": [
+   20,
+   21,
+   22
+  ]
+ },
+ "bones_in_gehennom": {
+  "ascended": {
+   "games_entered": 382,
+   "with_grave_levels": 49
+  },
+  "near": {
+   "games_entered": 299,
+   "with_grave_levels": 176
+  }
+ },
+ "exposure_turns": {
+  "Asmodeus' lair": {
+   "ascended": 8967,
+   "near": 2403
+  },
+  "Baalzebub's lair": {
+   "ascended": 2638,
+   "near": 3481
+  },
+  "Castle": {
+   "ascended": 17209,
+   "near": 18461
+  },
+  "Demogorgon's lair": {
+   "ascended": 104,
+   "near": 0
+  },
+  "Dispater's lair": {
+   "ascended": 1634,
+   "near": 0
+  },
+  "Gehennom maze": {
+   "ascended": 183530,
+   "near": 96655
+  },
+  "Juiblex' swamp": {
+   "ascended": 4478,
+   "near": 3264
+  },
+  "Orcus Town": {
+   "ascended": 14654,
+   "near": 2947
+  },
+  "Plane of air": {
+   "ascended": 13811,
+   "near": 1914
+  },
+  "Plane of astral": {
+   "ascended": 4515,
+   "near": 445
+  },
+  "Plane of earth": {
+   "ascended": 4202,
+   "near": 588
+  },
+  "Plane of fire": {
+   "ascended": 13005,
+   "near": 3240
+  },
+  "Plane of water": {
+   "ascended": 28474,
+   "near": 1760
+  },
+  "Sanctum": {
+   "ascended": 27776,
+   "near": 10371
+  },
+  "Valley": {
+   "ascended": 28653,
+   "near": 15226
+  },
+  "Vibrating square level": {
+   "ascended": 17347,
+   "near": 4941
+  },
+  "Vlad's Tower": {
+   "ascended": 33370,
+   "near": 4676
+  },
+  "Wizard's tower (bottom)": {
+   "ascended": 18680,
+   "near": 3931
+  },
+  "Yeenoghu's lair": {
+   "ascended": 2046,
+   "near": 1362
+  },
+  "above Castle": {
+   "ascended": 962622,
+   "near": 523357
+  }
+ },
+ "exposure_games": {
+  "Asmodeus' lair": {
+   "ascended": 8,
+   "near": 5
+  },
+  "Baalzebub's lair": {
+   "ascended": 9,
+   "near": 8
+  },
+  "Castle": {
+   "ascended": 64,
+   "near": 55
+  },
+  "Demogorgon's lair": {
+   "ascended": 1,
+   "near": 0
+  },
+  "Dispater's lair": {
+   "ascended": 5,
+   "near": 0
+  },
+  "Gehennom maze": {
+   "ascended": 84,
+   "near": 76
+  },
+  "Juiblex' swamp": {
+   "ascended": 18,
+   "near": 11
+  },
+  "Orcus Town": {
+   "ascended": 24,
+   "near": 4
+  },
+  "Plane of air": {
+   "ascended": 28,
+   "near": 3
+  },
+  "Plane of astral": {
+   "ascended": 9,
+   "near": 1
+  },
+  "Plane of earth": {
+   "ascended": 5,
+   "near": 3
+  },
+  "Plane of fire": {
+   "ascended": 29,
+   "near": 5
+  },
+  "Plane of water": {
+   "ascended": 55,
+   "near": 4
+  },
+  "Sanctum": {
+   "ascended": 78,
+   "near": 23
+  },
+  "Valley": {
+   "ascended": 90,
+   "near": 47
+  },
+  "Vibrating square level": {
+   "ascended": 77,
+   "near": 23
+  },
+  "Vlad's Tower": {
+   "ascended": 29,
+   "near": 7
+  },
+  "Wizard's tower (bottom)": {
+   "ascended": 61,
+   "near": 14
+  },
+  "Yeenoghu's lair": {
+   "ascended": 6,
+   "near": 3
+  },
+  "above Castle": {
+   "ascended": 175,
+   "near": 116
+  }
+ },
+ "detectors": {
+  "trapdoor": {
+   "ascended": {
+    "events": 273,
+    "games": 82,
+    "accounts": 42,
+    "turn_q": [
+     5631,
+     15411,
+     37613
+    ],
+    "depth_q": [
+     6,
+     10,
+     26
+    ],
+    "xl_q": [
+     7,
+     11,
+     17
+    ],
+    "hp_q": [
+     60,
+     89,
+     187
+    ],
+    "hp_share_q": [
+     0.9333333333333333,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -24,
+     -10,
+     -3
+    ],
+    "stages": {
+     "above Castle": 131,
+     "null": 68,
+     "Gehennom maze": 28,
+     "Castle": 26,
+     "Valley": 15,
+     "Yeenoghu's lair": 3,
+     "Asmodeus' lair": 1,
+     "Orcus Town": 1
+    }
+   },
+   "near": {
+    "events": 236,
+    "games": 81,
+    "accounts": 60,
+    "turn_q": [
+     3863,
+     14225,
+     40250
+    ],
+    "depth_q": [
+     6,
+     17,
+     28
+    ],
+    "xl_q": [
+     7,
+     11,
+     17
+    ],
+    "hp_q": [
+     50,
+     91,
+     153
+    ],
+    "hp_share_q": [
+     0.9302325581395349,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -16,
+     -8,
+     -2
+    ],
+    "stages": {
+     "above Castle": 91,
+     "null": 57,
+     "Castle": 29,
+     "Valley": 28,
+     "Gehennom maze": 25,
+     "Orcus Town": 6
+    }
+   }
+  },
+  "valley_arrival": {
+   "ascended": {
+    "events": 177,
+    "games": 51,
+    "accounts": 28,
+    "turn_q": [
+     33933,
+     45207,
+     65241
+    ],
+    "depth_q": [
+     26,
+     28,
+     29
+    ],
+    "xl_q": [
+     15,
+     18,
+     21
+    ],
+    "hp_q": [
+     183,
+     232,
+     312
+    ],
+    "hp_share_q": [
+     0.9934640522875817,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -25
+    ],
+    "stages": {
+     "Valley": 137,
+     "Gehennom maze": 21,
+     "Castle": 8,
+     "null": 6,
+     "Yeenoghu's lair": 3,
+     "Vibrating square level": 2
+    }
+   },
+   "near": {
+    "events": 140,
+    "games": 38,
+    "accounts": 33,
+    "turn_q": [
+     36605,
+     40385,
+     45670
+    ],
+    "depth_q": [
+     28,
+     29,
+     29
+    ],
+    "xl_q": [
+     15,
+     17,
+     19
+    ],
+    "hp_q": [
+     129,
+     171,
+     190
+    ],
+    "hp_share_q": [
+     0.9627329192546584,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -26,
+     -20,
+     -16
+    ],
+    "stages": {
+     "Valley": 106,
+     "null": 14,
+     "Gehennom maze": 10,
+     "Castle": 8,
+     "Vibrating square level": 2
+    }
+   }
+  },
+  "valley_groans": {
+   "ascended": {
+    "events": 192,
+    "games": 51,
+    "accounts": 28,
+    "turn_q": [
+     34909,
+     47803,
+     65253
+    ],
+    "depth_q": [
+     26,
+     28,
+     30
+    ],
+    "xl_q": [
+     15,
+     18,
+     21
+    ],
+    "hp_q": [
+     184,
+     248,
+     316
+    ],
+    "hp_share_q": [
+     0.9926829268292683,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -33,
+     -25
+    ],
+    "stages": {
+     "Valley": 152,
+     "Gehennom maze": 25,
+     "Castle": 6,
+     "Vibrating square level": 4,
+     "Yeenoghu's lair": 4,
+     "null": 1
+    }
+   },
+   "near": {
+    "events": 151,
+    "games": 37,
+    "accounts": 32,
+    "turn_q": [
+     38870,
+     40525,
+     45973
+    ],
+    "depth_q": [
+     28,
+     29,
+     29
+    ],
+    "xl_q": [
+     15,
+     17,
+     19
+    ],
+    "hp_q": [
+     129,
+     171,
+     191
+    ],
+    "hp_share_q": [
+     0.9627329192546584,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -26,
+     -20,
+     -16
+    ],
+    "stages": {
+     "Valley": 122,
+     "null": 14,
+     "Gehennom maze": 9,
+     "Vibrating square level": 3,
+     "Castle": 2,
+     "Sanctum": 1
+    }
+   }
+  },
+  "moloch_temple_sound": {
+   "ascended": {
+    "events": 146,
+    "games": 35,
+    "accounts": 24,
+    "turn_q": [
+     34521,
+     44141,
+     66641
+    ],
+    "depth_q": [
+     26,
+     28,
+     29
+    ],
+    "xl_q": [
+     17,
+     19,
+     26
+    ],
+    "hp_q": [
+     178,
+     226,
+     280
+    ],
+    "hp_share_q": [
+     0.9951456310679612,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -29,
+     -25
+    ],
+    "stages": {
+     "Valley": 134,
+     "null": 5,
+     "Castle": 4,
+     "above Castle": 3
+    }
+   },
+   "near": {
+    "events": 110,
+    "games": 25,
+    "accounts": 24,
+    "turn_q": [
+     35866,
+     40725,
+     44837
+    ],
+    "depth_q": [
+     27,
+     29,
+     29
+    ],
+    "xl_q": [
+     16,
+     18,
+     19
+    ],
+    "hp_q": [
+     148,
+     179,
+     194
+    ],
+    "hp_share_q": [
+     0.9965397923875432,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -19,
+     -14
+    ],
+    "stages": {
+     "Valley": 79,
+     "null": 22,
+     "Castle": 5,
+     "Gehennom maze": 4
+    }
+   }
+  },
+  "pray_begin": {
+   "ascended": {
+    "events": 295,
+    "games": 96,
+    "accounts": 44,
+    "turn_q": [
+     3801,
+     7952,
+     26726
+    ],
+    "depth_q": [
+     4,
+     5,
+     8
+    ],
+    "xl_q": [
+     5,
+     8,
+     14
+    ],
+    "hp_q": [
+     24,
+     63,
+     123
+    ],
+    "hp_share_q": [
+     0.9230769230769231,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -13,
+     -4,
+     2
+    ],
+    "stages": {
+     "above Castle": 191,
+     "null": 104
+    }
+   },
+   "near": {
+    "events": 323,
+    "games": 89,
+    "accounts": 63,
+    "turn_q": [
+     2960,
+     10808,
+     26225
+    ],
+    "depth_q": [
+     4,
+     6,
+     9
+    ],
+    "xl_q": [
+     5,
+     9,
+     11
+    ],
+    "hp_q": [
+     16,
+     57,
+     96
+    ],
+    "hp_share_q": [
+     0.4927536231884058,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -10,
+     -5,
+     2
+    ],
+    "stages": {
+     "above Castle": 155,
+     "null": 149,
+     "Castle": 10,
+     "Gehennom maze": 3,
+     "Plane of fire": 2,
+     "Vibrating square level": 1,
+     "Valley": 1,
+     "Plane of astral": 1
+    }
+   }
+  },
+  "elemental_killed": {
+   "ascended": {
+    "events": 3435,
+    "games": 144,
+    "accounts": 70,
+    "turn_q": [
+     43582,
+     56829,
+     74393
+    ],
+    "depth_q": [
+     1,
+     1,
+     26
+    ],
+    "xl_q": [
+     17,
+     22,
+     27
+    ],
+    "hp_q": [
+     180,
+     256,
+     342
+    ],
+    "hp_share_q": [
+     0.7971014492753623,
+     0.9392185238784371,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -32
+    ],
+    "stages": {
+     "Plane of air": 988,
+     "Plane of water": 814,
+     "Gehennom maze": 477,
+     "Plane of earth": 359,
+     "Plane of fire": 202,
+     "Sanctum": 158,
+     "above Castle": 135,
+     "null": 58
+    }
+   },
+   "near": {
+    "events": 726,
+    "games": 104,
+    "accounts": 76,
+    "turn_q": [
+     35869,
+     44922,
+     51277
+    ],
+    "depth_q": [
+     1,
+     21,
+     34
+    ],
+    "xl_q": [
+     15,
+     18,
+     21
+    ],
+    "hp_q": [
+     116,
+     155,
+     222
+    ],
+    "hp_share_q": [
+     0.8040540540540541,
+     0.9707112970711297,
+     1.0
+    ],
+    "ac_q": [
+     -35,
+     -22,
+     -15
+    ],
+    "stages": {
+     "Gehennom maze": 194,
+     "above Castle": 134,
+     "null": 78,
+     "Plane of air": 69,
+     "Plane of water": 60,
+     "Plane of earth": 48,
+     "Castle": 40,
+     "Sanctum": 25
+    }
+   }
+  },
+  "portal_activated": {
+   "ascended": {
+    "events": 1256,
+    "games": 134,
+    "accounts": 66,
+    "turn_q": [
+     41467,
+     56873,
+     70645
+    ],
+    "depth_q": [
+     1,
+     1,
+     15
+    ],
+    "xl_q": [
+     16,
+     20,
+     27
+    ],
+    "hp_q": [
+     187,
+     266,
+     343
+    ],
+    "hp_share_q": [
+     0.8812949640287769,
+     0.984375,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -36,
+     -31
+    ],
+    "stages": {
+     "Gehennom maze": 255,
+     "Plane of water": 215,
+     "Plane of air": 214,
+     "Plane of fire": 210,
+     "Plane of astral": 167,
+     "above Castle": 112,
+     "null": 71,
+     "Wizard's tower (bottom)": 4
+    }
+   },
+   "near": {
+    "events": 310,
+    "games": 57,
+    "accounts": 44,
+    "turn_q": [
+     19580,
+     40721,
+     49997
+    ],
+    "depth_q": [
+     12,
+     15,
+     18
+    ],
+    "xl_q": [
+     14,
+     16,
+     19
+    ],
+    "hp_q": [
+     114,
+     149,
+     194
+    ],
+    "hp_share_q": [
+     0.9163636363636364,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -33,
+     -22,
+     -11
+    ],
+    "stages": {
+     "null": 94,
+     "above Castle": 82,
+     "Gehennom maze": 53,
+     "Plane of air": 20,
+     "Plane of fire": 19,
+     "Plane of water": 18,
+     "Plane of astral": 14,
+     "Vibrating square level": 7
+    }
+   }
+  },
+  "dig_pit": {
+   "ascended": {
+    "events": 72,
+    "games": 28,
+    "accounts": 18,
+    "turn_q": [
+     6995,
+     27812,
+     58562
+    ],
+    "depth_q": [
+     6,
+     33,
+     40
+    ],
+    "xl_q": [
+     8,
+     15,
+     16
+    ],
+    "hp_q": [
+     57,
+     183,
+     232
+    ],
+    "hp_share_q": [
+     0.9581151832460733,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -33,
+     -23,
+     -5
+    ],
+    "stages": {
+     "above Castle": 20,
+     "Gehennom maze": 15,
+     "Wizard's tower (bottom)": 13,
+     "null": 12,
+     "Vibrating square level": 6,
+     "Valley": 2,
+     "Baalzebub's lair": 2,
+     "Dispater's lair": 1
+    }
+   },
+   "near": {
+    "events": 122,
+    "games": 27,
+    "accounts": 19,
+    "turn_q": [
+     4792,
+     6425,
+     13429
+    ],
+    "depth_q": [
+     6,
+     9,
+     16
+    ],
+    "xl_q": [
+     8,
+     10,
+     12
+    ],
+    "hp_q": [
+     45,
+     61,
+     90
+    ],
+    "hp_share_q": [
+     0.89,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -14,
+     -8,
+     5
+    ],
+    "stages": {
+     "above Castle": 68,
+     "null": 45,
+     "Gehennom maze": 5,
+     "Castle": 2,
+     "Sanctum": 2
+    }
+   }
+  },
+  "floor_too_hard": {
+   "ascended": {
+    "events": 24,
+    "games": 7,
+    "accounts": 7,
+    "turn_q": [
+     53857,
+     53863,
+     99675
+    ],
+    "depth_q": [
+     40,
+     40,
+     50
+    ],
+    "xl_q": [
+     19,
+     21,
+     24
+    ],
+    "hp_q": [
+     125,
+     172,
+     177
+    ],
+    "hp_share_q": [
+     0.9567099567099567,
+     0.968503937007874,
+     0.984251968503937
+    ],
+    "ac_q": [
+     -43,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Gehennom maze": 15,
+     "Vibrating square level": 8,
+     "Yeenoghu's lair": 1
+    }
+   },
+   "near": {
+    "events": 7,
+    "games": 5,
+    "accounts": 5,
+    "turn_q": [
+     27036,
+     47801,
+     57420
+    ],
+    "depth_q": [
+     29,
+     39,
+     39
+    ],
+    "xl_q": [
+     14,
+     16,
+     18
+    ],
+    "hp_q": [
+     88,
+     210,
+     216
+    ],
+    "hp_share_q": [
+     0.8376623376623377,
+     0.9956896551724138,
+     1.0
+    ],
+    "ac_q": [
+     -33,
+     -27,
+     -15
+    ],
+    "stages": {
+     "Gehennom maze": 4,
+     "Castle": 1,
+     "Valley": 1,
+     "above Castle": 1
+    }
+   }
+  },
+  "engrave_prompt": {
+   "ascended": {
+    "events": 1538,
+    "games": 121,
+    "accounts": 55,
+    "turn_q": [
+     3400,
+     6393,
+     11758
+    ],
+    "depth_q": [
+     4,
+     6,
+     8
+    ],
+    "xl_q": [
+     5,
+     7,
+     9
+    ],
+    "hp_q": [
+     28,
+     48,
+     76
+    ],
+    "hp_share_q": [
+     0.828125,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -8,
+     -2,
+     2
+    ],
+    "stages": {
+     "above Castle": 921,
+     "null": 556,
+     "Gehennom maze": 16,
+     "Orcus Town": 11,
+     "Vlad's Tower": 10,
+     "Wizard's tower (bottom)": 8,
+     "Valley": 6,
+     "Asmodeus' lair": 3
+    }
+   },
+   "near": {
+    "events": 1335,
+    "games": 86,
+    "accounts": 58,
+    "turn_q": [
+     1829,
+     3145,
+     6480
+    ],
+    "depth_q": [
+     4,
+     7,
+     8
+    ],
+    "xl_q": [
+     3,
+     4,
+     9
+    ],
+    "hp_q": [
+     21,
+     30,
+     66
+    ],
+    "hp_share_q": [
+     0.8,
+     0.9745762711864406,
+     1.0
+    ],
+    "ac_q": [
+     -8,
+     0,
+     3
+    ],
+    "stages": {
+     "above Castle": 874,
+     "null": 415,
+     "Valley": 17,
+     "Gehennom maze": 14,
+     "Castle": 8,
+     "Sanctum": 2,
+     "Plane of astral": 2,
+     "Baalzebub's lair": 1
+    }
+   }
+  },
+  "dig_hole": {
+   "ascended": {
+    "events": 185,
+    "games": 38,
+    "accounts": 21,
+    "turn_q": [
+     26991,
+     38054,
+     59307
+    ],
+    "depth_q": [
+     7,
+     36,
+     44
+    ],
+    "xl_q": [
+     15,
+     16,
+     20
+    ],
+    "hp_q": [
+     70,
+     162,
+     190
+    ],
+    "hp_share_q": [
+     0.8428571428571429,
+     0.9790575916230366,
+     1.0
+    ],
+    "ac_q": [
+     -25,
+     -23,
+     -16
+    ],
+    "stages": {
+     "Gehennom maze": 104,
+     "above Castle": 36,
+     "null": 27,
+     "Vibrating square level": 6,
+     "Orcus Town": 4,
+     "Vlad's Tower": 3,
+     "Yeenoghu's lair": 2,
+     "Juiblex' swamp": 1
+    }
+   },
+   "near": {
+    "events": 149,
+    "games": 31,
+    "accounts": 22,
+    "turn_q": [
+     5613,
+     11765,
+     22276
+    ],
+    "depth_q": [
+     7,
+     15,
+     25
+    ],
+    "xl_q": [
+     8,
+     12,
+     13
+    ],
+    "hp_q": [
+     45,
+     61,
+     95
+    ],
+    "hp_share_q": [
+     0.76,
+     0.9887640449438202,
+     1.0
+    ],
+    "ac_q": [
+     -14,
+     -10,
+     0
+    ],
+    "stages": {
+     "above Castle": 68,
+     "null": 64,
+     "Gehennom maze": 14,
+     "Baalzebub's lair": 1,
+     "Asmodeus' lair": 1,
+     "Orcus Town": 1
+    }
+   }
+  },
+  "elbereth_read": {
+   "ascended": {
+    "events": 1756,
+    "games": 106,
+    "accounts": 47,
+    "turn_q": [
+     11113,
+     32781,
+     54307
+    ],
+    "depth_q": [
+     4,
+     5,
+     10
+    ],
+    "xl_q": [
+     8,
+     16,
+     21
+    ],
+    "hp_q": [
+     63,
+     114,
+     243
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -17,
+     -7
+    ],
+    "stages": {
+     "null": 991,
+     "above Castle": 690,
+     "Castle": 67,
+     "Valley": 4,
+     "Plane of earth": 4
+    }
+   },
+   "near": {
+    "events": 803,
+    "games": 59,
+    "accounts": 44,
+    "turn_q": [
+     2657,
+     6353,
+     58280
+    ],
+    "depth_q": [
+     5,
+     6,
+     8
+    ],
+    "xl_q": [
+     3,
+     8,
+     15
+    ],
+    "hp_q": [
+     25,
+     60,
+     140
+    ],
+    "hp_share_q": [
+     0.8125,
+     0.9857142857142858,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -6,
+     0
+    ],
+    "stages": {
+     "above Castle": 612,
+     "null": 159,
+     "Castle": 14,
+     "Valley": 9,
+     "Gehennom maze": 7,
+     "Plane of astral": 1,
+     "Juiblex' swamp": 1
+    }
+   }
+  },
+  "geh_hot": {
+   "ascended": {
+    "events": 1568,
+    "games": 121,
+    "accounts": 63,
+    "turn_q": [
+     41787,
+     57552,
+     75317
+    ],
+    "depth_q": [
+     30,
+     36,
+     42
+    ],
+    "xl_q": [
+     17,
+     20,
+     26
+    ],
+    "hp_q": [
+     189,
+     266,
+     355
+    ],
+    "hp_share_q": [
+     0.9590163934426229,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -35,
+     -28
+    ],
+    "stages": {
+     "Gehennom maze": 1119,
+     "Plane of fire": 203,
+     "Sanctum": 40,
+     "Vibrating square level": 34,
+     "Wizard's tower (bottom)": 33,
+     "Valley": 26,
+     "Orcus Town": 24,
+     "Juiblex' swamp": 19
+    }
+   },
+   "near": {
+    "events": 380,
+    "games": 80,
+    "accounts": 61,
+    "turn_q": [
+     43670,
+     49269,
+     62756
+    ],
+    "depth_q": [
+     29,
+     33,
+     37
+    ],
+    "xl_q": [
+     16,
+     18,
+     21
+    ],
+    "hp_q": [
+     153,
+     194,
+     260
+    ],
+    "hp_share_q": [
+     0.9696969696969697,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -27,
+     -20
+    ],
+    "stages": {
+     "Gehennom maze": 303,
+     "Plane of fire": 16,
+     "Valley": 14,
+     "Vibrating square level": 10,
+     "Sanctum": 9,
+     "Juiblex' swamp": 8,
+     "Asmodeus' lair": 7,
+     "Baalzebub's lair": 3
+    }
+   }
+  },
+  "geh_smoke": {
+   "ascended": {
+    "events": 1364,
+    "games": 85,
+    "accounts": 48,
+    "turn_q": [
+     41438,
+     57475,
+     74449
+    ],
+    "depth_q": [
+     32,
+     37,
+     44
+    ],
+    "xl_q": [
+     17,
+     20,
+     26
+    ],
+    "hp_q": [
+     188,
+     267,
+     356
+    ],
+    "hp_share_q": [
+     0.9903846153846154,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -35,
+     -28
+    ],
+    "stages": {
+     "Gehennom maze": 1118,
+     "Sanctum": 40,
+     "Vibrating square level": 35,
+     "Wizard's tower (bottom)": 33,
+     "Valley": 25,
+     "Orcus Town": 25,
+     "Juiblex' swamp": 19,
+     "Vlad's Tower": 14
+    }
+   },
+   "near": {
+    "events": 361,
+    "games": 77,
+    "accounts": 58,
+    "turn_q": [
+     43540,
+     48658,
+     62681
+    ],
+    "depth_q": [
+     30,
+     33,
+     37
+    ],
+    "xl_q": [
+     16,
+     17,
+     21
+    ],
+    "hp_q": [
+     153,
+     194,
+     260
+    ],
+    "hp_share_q": [
+     0.9785407725321889,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -27,
+     -19
+    ],
+    "stages": {
+     "Gehennom maze": 301,
+     "Valley": 14,
+     "Vibrating square level": 10,
+     "Sanctum": 9,
+     "Juiblex' swamp": 8,
+     "Asmodeus' lair": 7,
+     "Baalzebub's lair": 3,
+     "Orcus Town": 3
+    }
+   }
+  },
+  "fire_trap": {
+   "ascended": {
+    "events": 768,
+    "games": 66,
+    "accounts": 39,
+    "turn_q": [
+     40044,
+     47433,
+     65504
+    ],
+    "depth_q": [
+     37,
+     47,
+     50
+    ],
+    "xl_q": [
+     17,
+     20,
+     26
+    ],
+    "hp_q": [
+     165,
+     210,
+     285
+    ],
+    "hp_share_q": [
+     0.7908163265306123,
+     0.9795918367346939,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -35,
+     -26
+    ],
+    "stages": {
+     "Sanctum": 340,
+     "Gehennom maze": 266,
+     "Vibrating square level": 71,
+     "Orcus Town": 26,
+     "Vlad's Tower": 12,
+     "Baalzebub's lair": 11,
+     "Valley": 10,
+     "Plane of fire": 7
+    }
+   },
+   "near": {
+    "events": 254,
+    "games": 43,
+    "accounts": 37,
+    "turn_q": [
+     29547,
+     45240,
+     52938
+    ],
+    "depth_q": [
+     32,
+     35,
+     44
+    ],
+    "xl_q": [
+     16,
+     18,
+     21
+    ],
+    "hp_q": [
+     150,
+     166,
+     233
+    ],
+    "hp_share_q": [
+     0.9391634980988594,
+     0.9878787878787879,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -27,
+     -17
+    ],
+    "stages": {
+     "Gehennom maze": 144,
+     "Asmodeus' lair": 35,
+     "Sanctum": 31,
+     "null": 12,
+     "above Castle": 9,
+     "Vibrating square level": 6,
+     "Castle": 5,
+     "Valley": 5
+    }
+   }
+  },
+  "demon_demands": {
+   "ascended": {
+    "events": 44,
+    "games": 16,
+    "accounts": 13,
+    "turn_q": [
+     27170,
+     38799,
+     40534
+    ],
+    "depth_q": [
+     32,
+     33,
+     36
+    ],
+    "xl_q": [
+     15,
+     17,
+     20
+    ],
+    "hp_q": [
+     156,
+     170,
+     234
+    ],
+    "hp_share_q": [
+     0.8691099476439791,
+     0.9736842105263158,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -26,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 38,
+     "Dispater's lair": 3,
+     "Sanctum": 2,
+     "Baalzebub's lair": 1
+    }
+   },
+   "near": {
+    "events": 23,
+    "games": 11,
+    "accounts": 10,
+    "turn_q": [
+     42428,
+     44471,
+     46516
+    ],
+    "depth_q": [
+     31,
+     34,
+     36
+    ],
+    "xl_q": [
+     17,
+     18,
+     21
+    ],
+    "hp_q": [
+     158,
+     188,
+     195
+    ],
+    "hp_share_q": [
+     0.9639175257731959,
+     0.9898477157360406,
+     0.9948453608247423
+    ],
+    "ac_q": [
+     -34,
+     -18,
+     -15
+    ],
+    "stages": {
+     "Gehennom maze": 16,
+     "Asmodeus' lair": 4,
+     "Baalzebub's lair": 2,
+     "Vlad's Tower": 1
+    }
+   }
+  },
+  "demon_gold_given": {
+   "ascended": {
+    "events": 38,
+    "games": 13,
+    "accounts": 10,
+    "turn_q": [
+     27161,
+     35004,
+     40418
+    ],
+    "depth_q": [
+     32,
+     33,
+     35
+    ],
+    "xl_q": [
+     15,
+     16,
+     20
+    ],
+    "hp_q": [
+     156,
+     169,
+     193
+    ],
+    "hp_share_q": [
+     0.8429319371727748,
+     0.9681528662420382,
+     1.0
+    ],
+    "ac_q": [
+     -32,
+     -24,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 37,
+     "Baalzebub's lair": 1
+    }
+   },
+   "near": {
+    "events": 19,
+    "games": 9,
+    "accounts": 8,
+    "turn_q": [
+     40511,
+     44471,
+     46516
+    ],
+    "depth_q": [
+     32,
+     34,
+     36
+    ],
+    "xl_q": [
+     17,
+     18,
+     21
+    ],
+    "hp_q": [
+     158,
+     189,
+     195
+    ],
+    "hp_share_q": [
+     0.9722222222222222,
+     0.9898477157360406,
+     0.9947368421052631
+    ],
+    "ac_q": [
+     -34,
+     -16,
+     -14
+    ],
+    "stages": {
+     "Gehennom maze": 16,
+     "Asmodeus' lair": 2,
+     "Vlad's Tower": 1
+    }
+   }
+  },
+  "demon_angry": {
+   "ascended": {
+    "events": 8,
+    "games": 6,
+    "accounts": 6,
+    "turn_q": [
+     40743,
+     44358,
+     49810
+    ],
+    "depth_q": [
+     37,
+     43,
+     49
+    ],
+    "xl_q": [
+     16,
+     20,
+     23
+    ],
+    "hp_q": [
+     160,
+     222,
+     241
+    ],
+    "hp_share_q": [
+     0.9696969696969697,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -36,
+     -31,
+     -28
+    ],
+    "stages": {
+     "Dispater's lair": 3,
+     "Baalzebub's lair": 2,
+     "Sanctum": 2,
+     "Gehennom maze": 1
+    }
+   },
+   "near": {
+    "events": 9,
+    "games": 5,
+    "accounts": 5,
+    "turn_q": [
+     42429,
+     49394,
+     58555
+    ],
+    "depth_q": [
+     31,
+     31,
+     34
+    ],
+    "xl_q": [
+     17,
+     20,
+     20
+    ],
+    "hp_q": [
+     158,
+     179,
+     193
+    ],
+    "hp_share_q": [
+     0.8876404494382022,
+     0.9944444444444445,
+     0.9948453608247423
+    ],
+    "ac_q": [
+     -33,
+     -21,
+     -18
+    ],
+    "stages": {
+     "Asmodeus' lair": 5,
+     "Gehennom maze": 2,
+     "Baalzebub's lair": 2
+    }
+   }
+  },
+  "prince_fight_asmodeus": {
+   "ascended": {
+    "events": 69,
+    "games": 8,
+    "accounts": 7,
+    "turn_q": [
+     25470,
+     40092,
+     40508
+    ],
+    "depth_q": [
+     30,
+     32,
+     32
+    ],
+    "xl_q": [
+     18,
+     18,
+     19
+    ],
+    "hp_q": [
+     129,
+     193,
+     267
+    ],
+    "hp_share_q": [
+     0.8627450980392157,
+     0.9656652360515021,
+     0.9897959183673469
+    ],
+    "ac_q": [
+     -22,
+     -22,
+     -21
+    ],
+    "stages": {
+     "Asmodeus' lair": 37,
+     "Gehennom maze": 18,
+     "above Castle": 6,
+     "null": 5,
+     "Valley": 3
+    }
+   },
+   "near": {
+    "events": 283,
+    "games": 11,
+    "accounts": 11,
+    "turn_q": [
+     42119,
+     51504,
+     58187
+    ],
+    "depth_q": [
+     31,
+     34,
+     34
+    ],
+    "xl_q": [
+     17,
+     17,
+     18
+    ],
+    "hp_q": [
+     115,
+     151,
+     168
+    ],
+    "hp_share_q": [
+     0.8181818181818182,
+     0.8725490196078431,
+     0.9818181818181818
+    ],
+    "ac_q": [
+     -34,
+     -27,
+     -17
+    ],
+    "stages": {
+     "Asmodeus' lair": 152,
+     "Gehennom maze": 75,
+     "Juiblex' swamp": 56
+    }
+   }
+  },
+  "fall_through": {
+   "ascended": {
+    "events": 161,
+    "games": 34,
+    "accounts": 20,
+    "turn_q": [
+     14120,
+     33653,
+     57237
+    ],
+    "depth_q": [
+     8,
+     38,
+     45
+    ],
+    "xl_q": [
+     10,
+     16,
+     19
+    ],
+    "hp_q": [
+     59,
+     154,
+     174
+    ],
+    "hp_share_q": [
+     0.7923076923076923,
+     0.9570552147239264,
+     1.0
+    ],
+    "ac_q": [
+     -25,
+     -23,
+     -10
+    ],
+    "stages": {
+     "Gehennom maze": 96,
+     "null": 28,
+     "above Castle": 21,
+     "Vibrating square level": 6,
+     "Vlad's Tower": 3,
+     "Orcus Town": 2,
+     "Yeenoghu's lair": 2,
+     "Juiblex' swamp": 1
+    }
+   },
+   "near": {
+    "events": 108,
+    "games": 26,
+    "accounts": 18,
+    "turn_q": [
+     4930,
+     7849,
+     25794
+    ],
+    "depth_q": [
+     7,
+     12,
+     25
+    ],
+    "xl_q": [
+     8,
+     10,
+     14
+    ],
+    "hp_q": [
+     55,
+     75,
+     106
+    ],
+    "hp_share_q": [
+     0.8805970149253731,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -14,
+     -8,
+     2
+    ],
+    "stages": {
+     "above Castle": 50,
+     "null": 44,
+     "Gehennom maze": 11,
+     "Baalzebub's lair": 1,
+     "Asmodeus' lair": 1,
+     "Orcus Town": 1
+    }
+   }
+  },
+  "lava_burn": {
+   "ascended": {
+    "events": 12,
+    "games": 4,
+    "accounts": 4,
+    "turn_q": [
+     27224,
+     27234,
+     34168
+    ],
+    "depth_q": [
+     36,
+     36,
+     36
+    ],
+    "xl_q": [
+     15,
+     15,
+     17
+    ],
+    "hp_q": [
+     190,
+     191,
+     205
+    ],
+    "hp_share_q": [
+     0.9947643979057592,
+     0.9951456310679612,
+     1.0
+    ],
+    "ac_q": [
+     -23,
+     -23,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 11,
+     "Vibrating square level": 1
+    }
+   },
+   "near": {
+    "events": 14,
+    "games": 7,
+    "accounts": 7,
+    "turn_q": [
+     36686,
+     42384,
+     42389
+    ],
+    "depth_q": [
+     33,
+     44,
+     44
+    ],
+    "xl_q": [
+     17,
+     18,
+     21
+    ],
+    "hp_q": [
+     100,
+     155,
+     168
+    ],
+    "hp_share_q": [
+     0.6666666666666666,
+     0.9011627906976745,
+     0.9890710382513661
+    ],
+    "ac_q": [
+     -34,
+     -30,
+     -12
+    ],
+    "stages": {
+     "Gehennom maze": 14
+    }
+   }
+  },
+  "wrenching": {
+   "ascended": {
+    "events": 329,
+    "games": 68,
+    "accounts": 37,
+    "turn_q": [
+     11977,
+     28678,
+     44905
+    ],
+    "depth_q": [
+     9,
+     28,
+     38
+    ],
+    "xl_q": [
+     9,
+     15,
+     18
+    ],
+    "hp_q": [
+     83,
+     151,
+     197
+    ],
+    "hp_share_q": [
+     0.9938650306748467,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -31,
+     -22,
+     -6
+    ],
+    "stages": {
+     "Gehennom maze": 147,
+     "above Castle": 108,
+     "null": 49,
+     "Orcus Town": 12,
+     "Wizard's tower (bottom)": 4,
+     "Valley": 4,
+     "Vibrating square level": 3,
+     "Vlad's Tower": 1
+    }
+   },
+   "near": {
+    "events": 257,
+    "games": 52,
+    "accounts": 38,
+    "turn_q": [
+     9286,
+     20858,
+     45548
+    ],
+    "depth_q": [
+     7,
+     12,
+     34
+    ],
+    "xl_q": [
+     9,
+     13,
+     18
+    ],
+    "hp_q": [
+     63,
+     97,
+     169
+    ],
+    "hp_share_q": [
+     0.9929577464788732,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -25,
+     -12,
+     -8
+    ],
+    "stages": {
+     "above Castle": 113,
+     "Gehennom maze": 77,
+     "null": 49,
+     "Asmodeus' lair": 9,
+     "Vibrating square level": 2,
+     "Vlad's Tower": 2,
+     "Sanctum": 2,
+     "Orcus Town": 2
+    }
+   }
+  },
+  "drowning": {
+   "ascended": {
+    "events": 75,
+    "games": 34,
+    "accounts": 27,
+    "turn_q": [
+     40820,
+     57435,
+     72125
+    ],
+    "depth_q": [
+     9,
+     37,
+     48
+    ],
+    "xl_q": [
+     19,
+     24,
+     28
+    ],
+    "hp_q": [
+     223,
+     300,
+     361
+    ],
+    "hp_share_q": [
+     0.7433628318584071,
+     0.9889807162534435,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -36,
+     -32
+    ],
+    "stages": {
+     "Vibrating square level": 28,
+     "Plane of water": 20,
+     "Gehennom maze": 15,
+     "null": 7,
+     "Sanctum": 3,
+     "Juiblex' swamp": 1,
+     "above Castle": 1
+    }
+   },
+   "near": {
+    "events": 78,
+    "games": 15,
+    "accounts": 15,
+    "turn_q": [
+     38422,
+     38442,
+     38482
+    ],
+    "depth_q": [
+     15,
+     15,
+     25
+    ],
+    "xl_q": [
+     14,
+     14,
+     15
+    ],
+    "hp_q": [
+     126,
+     126,
+     156
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -12,
+     -1,
+     -1
+    ],
+    "stages": {
+     "null": 56,
+     "Castle": 8,
+     "above Castle": 4,
+     "Vibrating square level": 3,
+     "Baalzebub's lair": 2,
+     "Vlad's Tower": 1,
+     "Sanctum": 1,
+     "Juiblex' swamp": 1
+    }
+   }
+  },
+  "levelport_arrive": {
+   "ascended": {
+    "events": 524,
+    "games": 78,
+    "accounts": 36,
+    "turn_q": [
+     29702,
+     48299,
+     77652
+    ],
+    "depth_q": [
+     16,
+     36,
+     46
+    ],
+    "xl_q": [
+     15,
+     17,
+     21
+    ],
+    "hp_q": [
+     171,
+     245,
+     306
+    ],
+    "hp_share_q": [
+     0.9856459330143541,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -36,
+     -33,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 114,
+     "Vibrating square level": 104,
+     "above Castle": 101,
+     "Valley": 68,
+     "null": 50,
+     "Wizard's tower (bottom)": 35,
+     "Castle": 18,
+     "Vlad's Tower": 15
+    }
+   },
+   "near": {
+    "events": 195,
+    "games": 44,
+    "accounts": 32,
+    "turn_q": [
+     3912,
+     8619,
+     48034
+    ],
+    "depth_q": [
+     5,
+     10,
+     27
+    ],
+    "xl_q": [
+     7,
+     10,
+     16
+    ],
+    "hp_q": [
+     50,
+     65,
+     161
+    ],
+    "hp_share_q": [
+     0.9006211180124224,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -23,
+     -9,
+     -1
+    ],
+    "stages": {
+     "above Castle": 86,
+     "null": 62,
+     "Gehennom maze": 18,
+     "Valley": 12,
+     "Vibrating square level": 10,
+     "Sanctum": 3,
+     "Wizard's tower (bottom)": 2,
+     "Castle": 1
+    }
+   }
+  },
+  "bell_pickup": {
+   "ascended": {
+    "events": 202,
+    "games": 62,
+    "accounts": 31,
+    "turn_q": [
+     40841,
+     57065,
+     69240
+    ],
+    "depth_q": [
+     4,
+     14,
+     41
+    ],
+    "xl_q": [
+     16,
+     20,
+     24
+    ],
+    "hp_q": [
+     187,
+     252,
+     339
+    ],
+    "hp_share_q": [
+     0.9529190207156308,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -28
+    ],
+    "stages": {
+     "above Castle": 65,
+     "Vibrating square level": 31,
+     "Gehennom maze": 25,
+     "null": 21,
+     "Plane of astral": 14,
+     "Orcus Town": 13,
+     "Plane of water": 8,
+     "Sanctum": 6
+    }
+   },
+   "near": {
+    "events": 49,
+    "games": 24,
+    "accounts": 22,
+    "turn_q": [
+     41074,
+     49884,
+     60615
+    ],
+    "depth_q": [
+     9,
+     28,
+     33
+    ],
+    "xl_q": [
+     17,
+     18,
+     21
+    ],
+    "hp_q": [
+     142,
+     191,
+     260
+    ],
+    "hp_share_q": [
+     0.9790575916230366,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -26,
+     -14
+    ],
+    "stages": {
+     "above Castle": 17,
+     "Gehennom maze": 13,
+     "Castle": 5,
+     "Valley": 5,
+     "null": 4,
+     "Wizard's tower (bottom)": 3,
+     "Asmodeus' lair": 1,
+     "Vlad's Tower": 1
+    }
+   }
+  },
+  "magic_mapping": {
+   "ascended": {
+    "events": 483,
+    "games": 63,
+    "accounts": 39,
+    "turn_q": [
+     28758,
+     40777,
+     74943
+    ],
+    "depth_q": [
+     25,
+     38,
+     43
+    ],
+    "xl_q": [
+     15,
+     18,
+     20
+    ],
+    "hp_q": [
+     137,
+     178,
+     241
+    ],
+    "hp_share_q": [
+     0.9157303370786517,
+     0.9970674486803519,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -29,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 267,
+     "above Castle": 47,
+     "Plane of water": 27,
+     "Orcus Town": 23,
+     "Wizard's tower (bottom)": 21,
+     "Vibrating square level": 20,
+     "Plane of fire": 17,
+     "Vlad's Tower": 16
+    }
+   },
+   "near": {
+    "events": 147,
+    "games": 44,
+    "accounts": 33,
+    "turn_q": [
+     17989,
+     41648,
+     47704
+    ],
+    "depth_q": [
+     22,
+     32,
+     39
+    ],
+    "xl_q": [
+     12,
+     14,
+     20
+    ],
+    "hp_q": [
+     66,
+     103,
+     178
+    ],
+    "hp_share_q": [
+     0.9764705882352941,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -19,
+     -10
+    ],
+    "stages": {
+     "Gehennom maze": 68,
+     "null": 31,
+     "above Castle": 26,
+     "Plane of earth": 5,
+     "Vibrating square level": 4,
+     "Vlad's Tower": 3,
+     "Castle": 3,
+     "Sanctum": 2
+    }
+   }
+  },
+  "wiz_killed_msg": {
+   "ascended": {
+    "events": 879,
+    "games": 124,
+    "accounts": 63,
+    "turn_q": [
+     44950,
+     61791,
+     84709
+    ],
+    "depth_q": [
+     1,
+     15,
+     41
+    ],
+    "xl_q": [
+     17,
+     24,
+     28
+    ],
+    "hp_q": [
+     219,
+     297,
+     362
+    ],
+    "hp_share_q": [
+     0.9367088607594937,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Plane of earth": 225,
+     "above Castle": 169,
+     "Gehennom maze": 159,
+     "Wizard's tower (bottom)": 113,
+     "Sanctum": 72,
+     "null": 40,
+     "Plane of air": 22,
+     "Vibrating square level": 20
+    }
+   },
+   "near": {
+    "events": 94,
+    "games": 26,
+    "accounts": 24,
+    "turn_q": [
+     43743,
+     49797,
+     64087
+    ],
+    "depth_q": [
+     1,
+     29,
+     41
+    ],
+    "xl_q": [
+     16,
+     18,
+     22
+    ],
+    "hp_q": [
+     169,
+     197,
+     267
+    ],
+    "hp_share_q": [
+     0.8577235772357723,
+     0.9862637362637363,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -29
+    ],
+    "stages": {
+     "Plane of earth": 24,
+     "Wizard's tower (bottom)": 18,
+     "above Castle": 14,
+     "Gehennom maze": 12,
+     "Sanctum": 7,
+     "Valley": 5,
+     "Vibrating square level": 4,
+     "Plane of air": 4
+    }
+   }
+  },
+  "wiz_nervous": {
+   "ascended": {
+    "events": 1258,
+    "games": 123,
+    "accounts": 61,
+    "turn_q": [
+     44700,
+     59738,
+     84346
+    ],
+    "depth_q": [
+     7,
+     25,
+     39
+    ],
+    "xl_q": [
+     16,
+     23,
+     27
+    ],
+    "hp_q": [
+     224,
+     294,
+     371
+    ],
+    "hp_share_q": [
+     0.9806763285024155,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Gehennom maze": 353,
+     "above Castle": 286,
+     "null": 160,
+     "Sanctum": 121,
+     "Valley": 62,
+     "Plane of water": 56,
+     "Plane of air": 52,
+     "Plane of astral": 49
+    }
+   },
+   "near": {
+    "events": 136,
+    "games": 23,
+    "accounts": 21,
+    "turn_q": [
+     45156,
+     57709,
+     64301
+    ],
+    "depth_q": [
+     10,
+     31,
+     46
+    ],
+    "xl_q": [
+     17,
+     19,
+     23
+    ],
+    "hp_q": [
+     186,
+     239,
+     287
+    ],
+    "hp_share_q": [
+     0.9498680738786279,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Gehennom maze": 44,
+     "above Castle": 28,
+     "Sanctum": 27,
+     "Plane of earth": 7,
+     "Yeenoghu's lair": 6,
+     "Plane of fire": 5,
+     "Vibrating square level": 4,
+     "Valley": 4
+    }
+   }
+  },
+  "lava_freezes": {
+   "ascended": {
+    "events": 126,
+    "games": 34,
+    "accounts": 25,
+    "turn_q": [
+     38647,
+     53598,
+     66806
+    ],
+    "depth_q": [
+     31,
+     35,
+     44
+    ],
+    "xl_q": [
+     17,
+     21,
+     26
+    ],
+    "hp_q": [
+     194,
+     247,
+     307
+    ],
+    "hp_share_q": [
+     0.8774373259052924,
+     0.9590643274853801,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -31,
+     -27
+    ],
+    "stages": {
+     "Gehennom maze": 88,
+     "Plane of fire": 18,
+     "Vibrating square level": 14,
+     "above Castle": 2,
+     "Orcus Town": 2,
+     "Baalzebub's lair": 1,
+     "Dispater's lair": 1
+    }
+   },
+   "near": {
+    "events": 39,
+    "games": 15,
+    "accounts": 15,
+    "turn_q": [
+     48980,
+     52235,
+     54854
+    ],
+    "depth_q": [
+     38,
+     42,
+     45
+    ],
+    "xl_q": [
+     19,
+     21,
+     25
+    ],
+    "hp_q": [
+     164,
+     262,
+     263
+    ],
+    "hp_share_q": [
+     0.9429657794676806,
+     0.9961977186311787,
+     1.0
+    ],
+    "ac_q": [
+     -35,
+     -33,
+     -31
+    ],
+    "stages": {
+     "Gehennom maze": 34,
+     "Vibrating square level": 1,
+     "Plane of fire": 1,
+     "Vlad's Tower": 1,
+     "null": 1,
+     "Sanctum": 1
+    }
+   }
+  },
+  "vibrating_square": {
+   "ascended": {
+    "events": 238,
+    "games": 65,
+    "accounts": 38,
+    "turn_q": [
+     42052,
+     61119,
+     83406
+    ],
+    "depth_q": [
+     47,
+     49,
+     50
+    ],
+    "xl_q": [
+     17,
+     20,
+     25
+    ],
+    "hp_q": [
+     191,
+     259,
+     358
+    ],
+    "hp_share_q": [
+     0.9683544303797469,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -36,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 202,
+     "above Castle": 15,
+     "Sanctum": 13,
+     "Gehennom maze": 8
+    }
+   },
+   "near": {
+    "events": 35,
+    "games": 16,
+    "accounts": 15,
+    "turn_q": [
+     45017,
+     59842,
+     62192
+    ],
+    "depth_q": [
+     47,
+     47,
+     48
+    ],
+    "xl_q": [
+     17,
+     19,
+     22
+    ],
+    "hp_q": [
+     169,
+     267,
+     311
+    ],
+    "hp_share_q": [
+     0.9938271604938271,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 24,
+     "Sanctum": 11
+    }
+   }
+  },
+  "candelabrum_glows": {
+   "ascended": {
+    "events": 143,
+    "games": 65,
+    "accounts": 39,
+    "turn_q": [
+     40812,
+     57069,
+     72589
+    ],
+    "depth_q": [
+     47,
+     48,
+     50
+    ],
+    "xl_q": [
+     16,
+     19,
+     24
+    ],
+    "hp_q": [
+     211,
+     299,
+     362
+    ],
+    "hp_share_q": [
+     0.9506172839506173,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -36,
+     -34
+    ],
+    "stages": {
+     "Vibrating square level": 112,
+     "Sanctum": 25,
+     "Gehennom maze": 6
+    }
+   },
+   "near": {
+    "events": 23,
+    "games": 13,
+    "accounts": 12,
+    "turn_q": [
+     48129,
+     61628,
+     84739
+    ],
+    "depth_q": [
+     45,
+     47,
+     48
+    ],
+    "xl_q": [
+     17,
+     18,
+     23
+    ],
+    "hp_q": [
+     228,
+     267,
+     312
+    ],
+    "hp_share_q": [
+     0.9807692307692307,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 16,
+     "Sanctum": 7
+    }
+   }
+  },
+  "bell_ring": {
+   "ascended": {
+    "events": 175,
+    "games": 61,
+    "accounts": 37,
+    "turn_q": [
+     40915,
+     57069,
+     65484
+    ],
+    "depth_q": [
+     47,
+     49,
+     50
+    ],
+    "xl_q": [
+     17,
+     22,
+     26
+    ],
+    "hp_q": [
+     201,
+     251,
+     350
+    ],
+    "hp_share_q": [
+     0.8888888888888888,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -41,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Vibrating square level": 94,
+     "Sanctum": 68,
+     "Gehennom maze": 7,
+     "Plane of earth": 4,
+     "Castle": 1,
+     "Plane of astral": 1
+    }
+   },
+   "near": {
+    "events": 21,
+    "games": 12,
+    "accounts": 11,
+    "turn_q": [
+     49005,
+     61616,
+     63768
+    ],
+    "depth_q": [
+     47,
+     48,
+     49
+    ],
+    "xl_q": [
+     17,
+     18,
+     21
+    ],
+    "hp_q": [
+     212,
+     267,
+     309
+    ],
+    "hp_share_q": [
+     0.9539748953974896,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 12,
+     "Sanctum": 9
+    }
+   }
+  },
+  "bell_shrill": {
+   "ascended": {
+    "events": 147,
+    "games": 65,
+    "accounts": 39,
+    "turn_q": [
+     40813,
+     57069,
+     73318
+    ],
+    "depth_q": [
+     47,
+     48,
+     50
+    ],
+    "xl_q": [
+     16,
+     19,
+     25
+    ],
+    "hp_q": [
+     212,
+     298,
+     362
+    ],
+    "hp_share_q": [
+     0.9506172839506173,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -36,
+     -33
+    ],
+    "stages": {
+     "Vibrating square level": 106,
+     "Sanctum": 36,
+     "Gehennom maze": 5
+    }
+   },
+   "near": {
+    "events": 21,
+    "games": 13,
+    "accounts": 12,
+    "turn_q": [
+     48129,
+     61619,
+     63769
+    ],
+    "depth_q": [
+     47,
+     48,
+     48
+    ],
+    "xl_q": [
+     17,
+     17,
+     21
+    ],
+    "hp_q": [
+     228,
+     267,
+     307
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 13,
+     "Sanctum": 8
+    }
+   }
+  },
+  "book_read": {
+   "ascended": {
+    "events": 149,
+    "games": 65,
+    "accounts": 39,
+    "turn_q": [
+     43055,
+     60190,
+     77951
+    ],
+    "depth_q": [
+     47,
+     49,
+     50
+    ],
+    "xl_q": [
+     15,
+     20,
+     26
+    ],
+    "hp_q": [
+     215,
+     299,
+     361
+    ],
+    "hp_share_q": [
+     0.9506172839506173,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -36,
+     -34
+    ],
+    "stages": {
+     "Vibrating square level": 97,
+     "Sanctum": 49,
+     "null": 2,
+     "Gehennom maze": 1
+    }
+   },
+   "near": {
+    "events": 20,
+    "games": 13,
+    "accounts": 12,
+    "turn_q": [
+     48130,
+     61619,
+     82020
+    ],
+    "depth_q": [
+     47,
+     48,
+     48
+    ],
+    "xl_q": [
+     17,
+     17,
+     22
+    ],
+    "hp_q": [
+     229,
+     267,
+     312
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -27
+    ],
+    "stages": {
+     "Vibrating square level": 13,
+     "Sanctum": 7
+    }
+   }
+  },
+  "wiz_curse_glow": {
+   "ascended": {
+    "events": 613,
+    "games": 99,
+    "accounts": 54,
+    "turn_q": [
+     43801,
+     57740,
+     70508
+    ],
+    "depth_q": [
+     7,
+     28,
+     40
+    ],
+    "xl_q": [
+     19,
+     24,
+     27
+    ],
+    "hp_q": [
+     217,
+     305,
+     371
+    ],
+    "hp_share_q": [
+     0.9897959183673469,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -37,
+     -35
+    ],
+    "stages": {
+     "Gehennom maze": 187,
+     "above Castle": 128,
+     "null": 77,
+     "Sanctum": 60,
+     "Plane of water": 29,
+     "Valley": 27,
+     "Plane of earth": 26,
+     "Plane of air": 23
+    }
+   },
+   "near": {
+    "events": 108,
+    "games": 19,
+    "accounts": 18,
+    "turn_q": [
+     49628,
+     62627,
+     63726
+    ],
+    "depth_q": [
+     6,
+     27,
+     32
+    ],
+    "xl_q": [
+     17,
+     17,
+     21
+    ],
+    "hp_q": [
+     188,
+     269,
+     273
+    ],
+    "hp_share_q": [
+     0.9854545454545455,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -32
+    ],
+    "stages": {
+     "Gehennom maze": 41,
+     "above Castle": 35,
+     "Sanctum": 8,
+     "Plane of earth": 7,
+     "Plane of fire": 6,
+     "Valley": 2,
+     "Wizard's tower (bottom)": 2,
+     "Plane of air": 2
+    }
+   }
+  },
+  "book_scorched": {
+   "ascended": {
+    "events": 712,
+    "games": 54,
+    "accounts": 35,
+    "turn_q": [
+     41495,
+     50092,
+     61539
+    ],
+    "depth_q": [
+     33,
+     41,
+     48
+    ],
+    "xl_q": [
+     24,
+     24,
+     26
+    ],
+    "hp_q": [
+     241,
+     310,
+     371
+    ],
+    "hp_share_q": [
+     0.8781725888324873,
+     0.9971988795518207,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -36,
+     -36
+    ],
+    "stages": {
+     "Gehennom maze": 270,
+     "Sanctum": 201,
+     "Plane of fire": 81,
+     "Vibrating square level": 49,
+     "Wizard's tower (bottom)": 19,
+     "Plane of air": 19,
+     "Orcus Town": 18,
+     "Plane of astral": 17
+    }
+   },
+   "near": {
+    "events": 110,
+    "games": 12,
+    "accounts": 11,
+    "turn_q": [
+     45688,
+     50380,
+     60070
+    ],
+    "depth_q": [
+     1,
+     43,
+     48
+    ],
+    "xl_q": [
+     16,
+     20,
+     30
+    ],
+    "hp_q": [
+     143,
+     181,
+     309
+    ],
+    "hp_share_q": [
+     0.5609756097560976,
+     0.7211895910780669,
+     0.8837876614060258
+    ],
+    "ac_q": [
+     -32,
+     -27,
+     -22
+    ],
+    "stages": {
+     "Gehennom maze": 35,
+     "Plane of fire": 31,
+     "Sanctum": 29,
+     "Vibrating square level": 6,
+     "above Castle": 3,
+     "Yeenoghu's lair": 3,
+     "Plane of water": 1,
+     "Plane of astral": 1
+    }
+   }
+  },
+  "wiz_appears": {
+   "ascended": {
+    "events": 689,
+    "games": 126,
+    "accounts": 63,
+    "turn_q": [
+     44986,
+     61790,
+     83716
+    ],
+    "depth_q": [
+     1,
+     10,
+     38
+    ],
+    "xl_q": [
+     18,
+     24,
+     28
+    ],
+    "hp_q": [
+     226,
+     305,
+     366
+    ],
+    "hp_share_q": [
+     0.9844961240310077,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Plane of earth": 202,
+     "above Castle": 133,
+     "Gehennom maze": 128,
+     "Sanctum": 56,
+     "Wizard's tower (bottom)": 46,
+     "null": 43,
+     "Plane of air": 20,
+     "Plane of fire": 14
+    }
+   },
+   "near": {
+    "events": 81,
+    "games": 24,
+    "accounts": 22,
+    "turn_q": [
+     44087,
+     49795,
+     63924
+    ],
+    "depth_q": [
+     1,
+     28,
+     43
+    ],
+    "xl_q": [
+     17,
+     18,
+     22
+    ],
+    "hp_q": [
+     179,
+     212,
+     275
+    ],
+    "hp_share_q": [
+     0.9050632911392406,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -36,
+     -26
+    ],
+    "stages": {
+     "Plane of earth": 20,
+     "Gehennom maze": 14,
+     "above Castle": 14,
+     "Vibrating square level": 7,
+     "Wizard's tower (bottom)": 7,
+     "Sanctum": 6,
+     "Valley": 5,
+     "Castle": 4
+    }
+   }
+  },
+  "priest_summons_insects": {
+   "ascended": {
+    "events": 2242,
+    "games": 98,
+    "accounts": 59,
+    "turn_q": [
+     43503,
+     58520,
+     78024
+    ],
+    "depth_q": [
+     1,
+     47,
+     49
+    ],
+    "xl_q": [
+     16,
+     19,
+     26
+    ],
+    "hp_q": [
+     187,
+     258,
+     342
+    ],
+    "hp_share_q": [
+     0.7263681592039801,
+     0.8681948424068768,
+     0.9593908629441624
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Sanctum": 1216,
+     "Plane of astral": 1021,
+     "Plane of fire": 4,
+     "above Castle": 1
+    }
+   },
+   "near": {
+    "events": 270,
+    "games": 13,
+    "accounts": 12,
+    "turn_q": [
+     45296,
+     61840,
+     82335
+    ],
+    "depth_q": [
+     46,
+     48,
+     49
+    ],
+    "xl_q": [
+     16,
+     17,
+     20
+    ],
+    "hp_q": [
+     126,
+     234,
+     290
+    ],
+    "hp_share_q": [
+     0.6218181818181818,
+     0.8443271767810027,
+     0.9368029739776952
+    ],
+    "ac_q": [
+     -37,
+     -33,
+     -31
+    ],
+    "stages": {
+     "Sanctum": 174,
+     "Yeenoghu's lair": 51,
+     "Plane of astral": 45
+    }
+   }
+  },
+  "prince_fight_yeenoghu": {
+   "ascended": {
+    "events": 354,
+    "games": 17,
+    "accounts": 16,
+    "turn_q": [
+     40986,
+     44262,
+     63055
+    ],
+    "depth_q": [
+     37,
+     46,
+     48
+    ],
+    "xl_q": [
+     18,
+     18,
+     27
+    ],
+    "hp_q": [
+     142,
+     186,
+     277
+    ],
+    "hp_share_q": [
+     0.7082452431289641,
+     0.8343558282208589,
+     0.934640522875817
+    ],
+    "ac_q": [
+     -38,
+     -29,
+     -25
+    ],
+    "stages": {
+     "Sanctum": 126,
+     "Yeenoghu's lair": 92,
+     "Orcus Town": 49,
+     "Gehennom maze": 34,
+     "Baalzebub's lair": 29,
+     "Vlad's Tower": 17,
+     "Vibrating square level": 4,
+     "above Castle": 3
+    }
+   },
+   "near": {
+    "events": 541,
+    "games": 17,
+    "accounts": 17,
+    "turn_q": [
+     44204,
+     50563,
+     52559
+    ],
+    "depth_q": [
+     29,
+     35,
+     41
+    ],
+    "xl_q": [
+     16,
+     19,
+     21
+    ],
+    "hp_q": [
+     59,
+     108,
+     168
+    ],
+    "hp_share_q": [
+     0.40458015267175573,
+     0.6556291390728477,
+     0.8364116094986808
+    ],
+    "ac_q": [
+     -24,
+     -21,
+     -15
+    ],
+    "stages": {
+     "Gehennom maze": 243,
+     "Sanctum": 79,
+     "Yeenoghu's lair": 70,
+     "Valley": 58,
+     "above Castle": 50,
+     "Castle": 38,
+     "Vlad's Tower": 3
+    }
+   }
+  },
+  "plane_earth": {
+   "ascended": {
+    "events": 379,
+    "games": 124,
+    "accounts": 62,
+    "turn_q": [
+     45237,
+     60138,
+     76974
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     23,
+     28
+    ],
+    "hp_q": [
+     254,
+     328,
+     388
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -41,
+     -38,
+     -35
+    ],
+    "stages": {
+     "Plane of earth": 377,
+     "above Castle": 2
+    }
+   },
+   "near": {
+    "events": 43,
+    "games": 16,
+    "accounts": 15,
+    "turn_q": [
+     45772,
+     52302,
+     64093
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     19,
+     24
+    ],
+    "hp_q": [
+     190,
+     244,
+     275
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Plane of earth": 43
+    }
+   }
+  },
+  "plane_air": {
+   "ascended": {
+    "events": 455,
+    "games": 122,
+    "accounts": 62,
+    "turn_q": [
+     45263,
+     60319,
+     84739
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     16,
+     22,
+     28
+    ],
+    "hp_q": [
+     231,
+     311,
+     391
+    ],
+    "hp_share_q": [
+     0.9208211143695014,
+     0.9782016348773842,
+     1.0
+    ],
+    "ac_q": [
+     -41,
+     -38,
+     -35
+    ],
+    "stages": {
+     "Plane of air": 453,
+     "above Castle": 2
+    }
+   },
+   "near": {
+    "events": 40,
+    "games": 14,
+    "accounts": 13,
+    "turn_q": [
+     45802,
+     52373,
+     64142
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     19,
+     24
+    ],
+    "hp_q": [
+     190,
+     225,
+     272
+    ],
+    "hp_share_q": [
+     0.9577464788732394,
+     0.9890909090909091,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -29
+    ],
+    "stages": {
+     "Plane of air": 40
+    }
+   }
+  },
+  "candles_seven": {
+   "ascended": {
+    "events": 27,
+    "games": 15,
+    "accounts": 14,
+    "turn_q": [
+     44145,
+     60999,
+     83401
+    ],
+    "depth_q": [
+     48,
+     49,
+     51
+    ],
+    "xl_q": [
+     19,
+     19,
+     25
+    ],
+    "hp_q": [
+     222,
+     300,
+     410
+    ],
+    "hp_share_q": [
+     0.9493670886075949,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -44,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Vibrating square level": 21,
+     "Wizard's tower (bottom)": 2,
+     "Sanctum": 1,
+     "Vlad's Tower": 1,
+     "null": 1,
+     "Plane of astral": 1
+    }
+   },
+   "near": {
+    "events": 3,
+    "games": 3,
+    "accounts": 3,
+    "turn_q": [
+     40275,
+     44075,
+     61837
+    ],
+    "depth_q": [
+     47,
+     47,
+     48
+    ],
+    "xl_q": [
+     22,
+     22,
+     23
+    ],
+    "hp_q": [
+     137,
+     163,
+     218
+    ],
+    "hp_share_q": [
+     0.8670886075949367,
+     0.8956043956043956,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -18
+    ],
+    "stages": {
+     "Vibrating square level": 1,
+     "Sanctum": 1,
+     "Gehennom maze": 1
+    }
+   }
+  },
+  "conflict_on": {
+   "ascended": {
+    "events": 705,
+    "games": 85,
+    "accounts": 48,
+    "turn_q": [
+     42985,
+     58245,
+     70869
+    ],
+    "depth_q": [
+     1,
+     36,
+     45
+    ],
+    "xl_q": [
+     18,
+     24,
+     28
+    ],
+    "hp_q": [
+     190,
+     268,
+     334
+    ],
+    "hp_share_q": [
+     0.8953488372093024,
+     0.9912790697674418,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -36,
+     -29
+    ],
+    "stages": {
+     "Gehennom maze": 168,
+     "Sanctum": 119,
+     "Plane of astral": 71,
+     "null": 70,
+     "above Castle": 50,
+     "Plane of earth": 43,
+     "Vibrating square level": 39,
+     "Plane of air": 36
+    }
+   },
+   "near": {
+    "events": 201,
+    "games": 27,
+    "accounts": 24,
+    "turn_q": [
+     31744,
+     38613,
+     46492
+    ],
+    "depth_q": [
+     15,
+     26,
+     30
+    ],
+    "xl_q": [
+     14,
+     16,
+     17
+    ],
+    "hp_q": [
+     95,
+     123,
+     160
+    ],
+    "hp_share_q": [
+     0.86875,
+     0.9761904761904762,
+     1.0
+    ],
+    "ac_q": [
+     -27,
+     -19,
+     -2
+    ],
+    "stages": {
+     "null": 70,
+     "Castle": 32,
+     "Gehennom maze": 28,
+     "Valley": 19,
+     "above Castle": 11,
+     "Plane of fire": 8,
+     "Plane of astral": 8,
+     "Sanctum": 7
+    }
+   }
+  },
+  "conflict_off": {
+   "ascended": {
+    "events": 406,
+    "games": 78,
+    "accounts": 42,
+    "turn_q": [
+     42791,
+     57431,
+     76005
+    ],
+    "depth_q": [
+     3,
+     39,
+     45
+    ],
+    "xl_q": [
+     17,
+     24,
+     30
+    ],
+    "hp_q": [
+     177,
+     243,
+     320
+    ],
+    "hp_share_q": [
+     0.8853046594982079,
+     0.9904306220095693,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -35,
+     -29
+    ],
+    "stages": {
+     "Gehennom maze": 120,
+     "Sanctum": 44,
+     "Plane of astral": 44,
+     "Vibrating square level": 41,
+     "null": 36,
+     "above Castle": 24,
+     "Wizard's tower (bottom)": 23,
+     "Plane of water": 19
+    }
+   },
+   "near": {
+    "events": 111,
+    "games": 23,
+    "accounts": 21,
+    "turn_q": [
+     31770,
+     39663,
+     46597
+    ],
+    "depth_q": [
+     15,
+     26,
+     35
+    ],
+    "xl_q": [
+     14,
+     16,
+     17
+    ],
+    "hp_q": [
+     105,
+     123,
+     168
+    ],
+    "hp_share_q": [
+     0.865979381443299,
+     0.9682539682539683,
+     1.0
+    ],
+    "ac_q": [
+     -30,
+     -19,
+     -2
+    ],
+    "stages": {
+     "null": 40,
+     "Castle": 18,
+     "Gehennom maze": 13,
+     "Valley": 11,
+     "Vibrating square level": 7,
+     "Plane of fire": 5,
+     "Wizard's tower (bottom)": 5,
+     "above Castle": 5
+    }
+   }
+  },
+  "candelabrum_pickup": {
+   "ascended": {
+    "events": 225,
+    "games": 55,
+    "accounts": 30,
+    "turn_q": [
+     50070,
+     57066,
+     71270
+    ],
+    "depth_q": [
+     5,
+     13,
+     38
+    ],
+    "xl_q": [
+     17,
+     23,
+     27
+    ],
+    "hp_q": [
+     250,
+     269,
+     344
+    ],
+    "hp_share_q": [
+     0.9841269841269841,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -39,
+     -34
+    ],
+    "stages": {
+     "above Castle": 84,
+     "Gehennom maze": 28,
+     "null": 25,
+     "Plane of astral": 17,
+     "Sanctum": 15,
+     "Vibrating square level": 12,
+     "Vlad's Tower": 10,
+     "Asmodeus' lair": 6
+    }
+   },
+   "near": {
+    "events": 24,
+    "games": 9,
+    "accounts": 9,
+    "turn_q": [
+     43889,
+     47731,
+     60599
+    ],
+    "depth_q": [
+     7,
+     25,
+     40
+    ],
+    "xl_q": [
+     17,
+     17,
+     21
+    ],
+    "hp_q": [
+     150,
+     166,
+     260
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -36,
+     -34
+    ],
+    "stages": {
+     "null": 7,
+     "above Castle": 6,
+     "Gehennom maze": 6,
+     "Sanctum": 2,
+     "Vibrating square level": 1,
+     "Wizard's tower (bottom)": 1,
+     "Vlad's Tower": 1
+    }
+   }
+  },
+  "book_pickup": {
+   "ascended": {
+    "events": 134,
+    "games": 53,
+    "accounts": 28,
+    "turn_q": [
+     46686,
+     57961,
+     72834
+    ],
+    "depth_q": [
+     12,
+     29,
+     44
+    ],
+    "xl_q": [
+     21,
+     26,
+     30
+    ],
+    "hp_q": [
+     241,
+     325,
+     363
+    ],
+    "hp_share_q": [
+     0.912,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -37,
+     -34
+    ],
+    "stages": {
+     "above Castle": 43,
+     "Wizard's tower (bottom)": 27,
+     "Sanctum": 18,
+     "Vibrating square level": 15,
+     "null": 7,
+     "Gehennom maze": 6,
+     "Plane of astral": 6,
+     "Castle": 5
+    }
+   },
+   "near": {
+    "events": 24,
+    "games": 10,
+    "accounts": 10,
+    "turn_q": [
+     48409,
+     61600,
+     81865
+    ],
+    "depth_q": [
+     39,
+     45,
+     49
+    ],
+    "xl_q": [
+     16,
+     17,
+     21
+    ],
+    "hp_q": [
+     168,
+     267,
+     307
+    ],
+    "hp_share_q": [
+     0.9505208333333334,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -32
+    ],
+    "stages": {
+     "Wizard's tower (bottom)": 8,
+     "Vibrating square level": 6,
+     "Sanctum": 6,
+     "above Castle": 3,
+     "Gehennom maze": 1
+    }
+   }
+  },
+  "wiz_blinks": {
+   "ascended": {
+    "events": 853,
+    "games": 79,
+    "accounts": 45,
+    "turn_q": [
+     53502,
+     66279,
+     102509
+    ],
+    "depth_q": [
+     1,
+     18,
+     43
+    ],
+    "xl_q": [
+     19,
+     24,
+     29
+    ],
+    "hp_q": [
+     204,
+     275,
+     319
+    ],
+    "hp_share_q": [
+     0.7958762886597938,
+     0.9177215189873418,
+     0.9967948717948718
+    ],
+    "ac_q": [
+     -41,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Plane of earth": 231,
+     "Gehennom maze": 174,
+     "above Castle": 109,
+     "Sanctum": 106,
+     "Wizard's tower (bottom)": 80,
+     "null": 46,
+     "Plane of air": 46,
+     "Vibrating square level": 20
+    }
+   },
+   "near": {
+    "events": 265,
+    "games": 21,
+    "accounts": 18,
+    "turn_q": [
+     45929,
+     48394,
+     64487
+    ],
+    "depth_q": [
+     29,
+     31,
+     39
+    ],
+    "xl_q": [
+     16,
+     19,
+     22
+    ],
+    "hp_q": [
+     65,
+     157,
+     222
+    ],
+    "hp_share_q": [
+     0.4796747967479675,
+     0.8475336322869955,
+     0.9923664122137404
+    ],
+    "ac_q": [
+     -37,
+     -28,
+     -22
+    ],
+    "stages": {
+     "Gehennom maze": 104,
+     "Valley": 46,
+     "above Castle": 29,
+     "Wizard's tower (bottom)": 25,
+     "null": 21,
+     "Castle": 13,
+     "Plane of earth": 12,
+     "Vibrating square level": 7
+    }
+   }
+  },
+  "plane_water": {
+   "ascended": {
+    "events": 209,
+    "games": 115,
+    "accounts": 60,
+    "turn_q": [
+     45388,
+     59591,
+     76845
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     16,
+     22,
+     27
+    ],
+    "hp_q": [
+     206,
+     272,
+     337
+    ],
+    "hp_share_q": [
+     0.7608695652173914,
+     0.8927536231884058,
+     0.9627329192546584
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -35
+    ],
+    "stages": {
+     "Plane of water": 207,
+     "Plane of fire": 1,
+     "above Castle": 1
+    }
+   },
+   "near": {
+    "events": 18,
+    "games": 10,
+    "accounts": 9,
+    "turn_q": [
+     48638,
+     64199,
+     64203
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     17,
+     24
+    ],
+    "hp_q": [
+     155,
+     222,
+     275
+    ],
+    "hp_share_q": [
+     0.7929292929292929,
+     0.9627659574468085,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Plane of water": 18
+    }
+   }
+  },
+  "plane_astral": {
+   "ascended": {
+    "events": 502,
+    "games": 118,
+    "accounts": 62,
+    "turn_q": [
+     44698,
+     59011,
+     75519
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     22,
+     27
+    ],
+    "hp_q": [
+     210,
+     286,
+     358
+    ],
+    "hp_share_q": [
+     0.8238341968911918,
+     0.9593908629441624,
+     1.0
+    ],
+    "ac_q": [
+     -41,
+     -38,
+     -34
+    ],
+    "stages": {
+     "Plane of astral": 496,
+     "Plane of fire": 3,
+     "above Castle": 3
+    }
+   },
+   "near": {
+    "events": 42,
+    "games": 11,
+    "accounts": 10,
+    "turn_q": [
+     42201,
+     54190,
+     64335
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     17,
+     19,
+     24
+    ],
+    "hp_q": [
+     144,
+     219,
+     252
+    ],
+    "hp_share_q": [
+     0.7272727272727273,
+     0.9190140845070423,
+     0.9841269841269841
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -29
+    ],
+    "stages": {
+     "Plane of astral": 42
+    }
+   }
+  },
+  "rider_killed_msg": {
+   "ascended": {
+    "events": 834,
+    "games": 116,
+    "accounts": 59,
+    "turn_q": [
+     46606,
+     64048,
+     96501
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     16,
+     24,
+     28
+    ],
+    "hp_q": [
+     184,
+     262,
+     351
+    ],
+    "hp_share_q": [
+     0.7006369426751592,
+     0.8468468468468469,
+     0.9492273730684326
+    ],
+    "ac_q": [
+     -40,
+     -38,
+     -34
+    ],
+    "stages": {
+     "Plane of astral": 831,
+     "Plane of fire": 3
+    }
+   },
+   "near": {
+    "events": 53,
+    "games": 11,
+    "accounts": 10,
+    "turn_q": [
+     46046,
+     50075,
+     64365
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     20,
+     22,
+     30
+    ],
+    "hp_q": [
+     83,
+     136,
+     184
+    ],
+    "hp_share_q": [
+     0.44533333333333336,
+     0.68,
+     0.8883248730964467
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Plane of astral": 53
+    }
+   }
+  },
+  "levelport_trap": {
+   "ascended": {
+    "events": 224,
+    "games": 71,
+    "accounts": 36,
+    "turn_q": [
+     7376,
+     28590,
+     44552
+    ],
+    "depth_q": [
+     10,
+     19,
+     38
+    ],
+    "xl_q": [
+     9,
+     14,
+     18
+    ],
+    "hp_q": [
+     80,
+     126,
+     186
+    ],
+    "hp_share_q": [
+     0.9685863874345549,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -27,
+     -18,
+     -4
+    ],
+    "stages": {
+     "above Castle": 85,
+     "Gehennom maze": 81,
+     "null": 36,
+     "Orcus Town": 11,
+     "Vibrating square level": 6,
+     "Asmodeus' lair": 3,
+     "Wizard's tower (bottom)": 2
+    }
+   },
+   "near": {
+    "events": 230,
+    "games": 50,
+    "accounts": 34,
+    "turn_q": [
+     3909,
+     9248,
+     20381
+    ],
+    "depth_q": [
+     7,
+     11,
+     22
+    ],
+    "xl_q": [
+     7,
+     9,
+     14
+    ],
+    "hp_q": [
+     53,
+     63,
+     125
+    ],
+    "hp_share_q": [
+     0.9464285714285714,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -14,
+     -8,
+     -2
+    ],
+    "stages": {
+     "above Castle": 104,
+     "null": 72,
+     "Gehennom maze": 49,
+     "Vibrating square level": 3,
+     "Asmodeus' lair": 1,
+     "Orcus Town": 1
+    }
+   }
+  },
+  "wiz_revive_taunt": {
+   "ascended": {
+    "events": 649,
+    "games": 124,
+    "accounts": 61,
+    "turn_q": [
+     45172,
+     62249,
+     83901
+    ],
+    "depth_q": [
+     1,
+     10,
+     36
+    ],
+    "xl_q": [
+     17,
+     24,
+     28
+    ],
+    "hp_q": [
+     230,
+     313,
+     367
+    ],
+    "hp_share_q": [
+     0.9955555555555555,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Plane of earth": 208,
+     "above Castle": 133,
+     "Gehennom maze": 118,
+     "Sanctum": 48,
+     "null": 47,
+     "Wizard's tower (bottom)": 24,
+     "Valley": 14,
+     "Plane of air": 12
+    }
+   },
+   "near": {
+    "events": 68,
+    "games": 20,
+    "accounts": 18,
+    "turn_q": [
+     43639,
+     53902,
+     63953
+    ],
+    "depth_q": [
+     1,
+     27,
+     45
+    ],
+    "xl_q": [
+     17,
+     18,
+     22
+    ],
+    "hp_q": [
+     183,
+     216,
+     275
+    ],
+    "hp_share_q": [
+     0.9186991869918699,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -29
+    ],
+    "stages": {
+     "Plane of earth": 21,
+     "above Castle": 13,
+     "Gehennom maze": 12,
+     "Vibrating square level": 6,
+     "Sanctum": 6,
+     "Valley": 4,
+     "Castle": 3,
+     "Wizard's tower (bottom)": 2
+    }
+   }
+  },
+  "angel_curses": {
+   "ascended": {
+    "events": 1449,
+    "games": 93,
+    "accounts": 48,
+    "turn_q": [
+     45248,
+     61858,
+     84897
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     16,
+     22,
+     27
+    ],
+    "hp_q": [
+     196,
+     283,
+     352
+    ],
+    "hp_share_q": [
+     0.7046632124352331,
+     0.8416988416988417,
+     0.9409090909090909
+    ],
+    "ac_q": [
+     -41,
+     -38,
+     -37
+    ],
+    "stages": {
+     "Plane of astral": 1447,
+     "Plane of fire": 2
+    }
+   },
+   "near": {
+    "events": 122,
+    "games": 7,
+    "accounts": 6,
+    "turn_q": [
+     46015,
+     50043,
+     64361
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     19,
+     22,
+     22
+    ],
+    "hp_q": [
+     119,
+     161,
+     186
+    ],
+    "hp_share_q": [
+     0.5955882352941176,
+     0.7074468085106383,
+     0.8497409326424871
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -31
+    ],
+    "stages": {
+     "Plane of astral": 122
+    }
+   }
+  },
+  "protection_reward": {
+   "ascended": {
+    "events": 160,
+    "games": 42,
+    "accounts": 20,
+    "turn_q": [
+     11904,
+     22248,
+     38792
+    ],
+    "depth_q": [
+     6,
+     7,
+     15
+    ],
+    "xl_q": [
+     9,
+     12,
+     17
+    ],
+    "hp_q": [
+     66,
+     108,
+     156
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -24,
+     -13,
+     -7
+    ],
+    "stages": {
+     "above Castle": 73,
+     "null": 64,
+     "Valley": 23
+    }
+   },
+   "near": {
+    "events": 98,
+    "games": 31,
+    "accounts": 27,
+    "turn_q": [
+     3754,
+     7057,
+     17937
+    ],
+    "depth_q": [
+     7,
+     7,
+     14
+    ],
+    "xl_q": [
+     3,
+     7,
+     11
+    ],
+    "hp_q": [
+     30,
+     60,
+     99
+    ],
+    "hp_share_q": [
+     0.9523809523809523,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -12,
+     -7,
+     -4
+    ],
+    "stages": {
+     "null": 49,
+     "above Castle": 47,
+     "Valley": 2
+    }
+   }
+  },
+  "boulder_lava": {
+   "ascended": {
+    "events": 208,
+    "games": 44,
+    "accounts": 30,
+    "turn_q": [
+     39106,
+     45710,
+     62942
+    ],
+    "depth_q": [
+     28,
+     38,
+     43
+    ],
+    "xl_q": [
+     17,
+     19,
+     23
+    ],
+    "hp_q": [
+     157,
+     218,
+     345
+    ],
+    "hp_share_q": [
+     0.9271844660194175,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -33,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 122,
+     "Plane of fire": 41,
+     "Wizard's tower (bottom)": 13,
+     "Orcus Town": 13,
+     "above Castle": 11,
+     "Valley": 4,
+     "Juiblex' swamp": 1,
+     "Dispater's lair": 1
+    }
+   },
+   "near": {
+    "events": 104,
+    "games": 19,
+    "accounts": 13,
+    "turn_q": [
+     41194,
+     43286,
+     50755
+    ],
+    "depth_q": [
+     32,
+     40,
+     42
+    ],
+    "xl_q": [
+     18,
+     21,
+     21
+    ],
+    "hp_q": [
+     165,
+     177,
+     197
+    ],
+    "hp_share_q": [
+     0.9759036144578314,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -25,
+     -18
+    ],
+    "stages": {
+     "Gehennom maze": 82,
+     "Asmodeus' lair": 9,
+     "Plane of fire": 7,
+     "null": 4,
+     "Vibrating square level": 1,
+     "Yeenoghu's lair": 1
+    }
+   }
+  },
+  "vlad_seen": {
+   "ascended": {
+    "events": 1053,
+    "games": 29,
+    "accounts": 22,
+    "turn_q": [
+     30615,
+     41298,
+     62668
+    ],
+    "depth_q": [
+     34,
+     35,
+     36
+    ],
+    "xl_q": [
+     15,
+     18,
+     19
+    ],
+    "hp_q": [
+     152,
+     179,
+     230
+    ],
+    "hp_share_q": [
+     0.9312977099236641,
+     0.9685863874345549,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -28,
+     -23
+    ],
+    "stages": {
+     "Vlad's Tower": 924,
+     "Gehennom maze": 76,
+     "above Castle": 36,
+     "Orcus Town": 14,
+     "Sanctum": 1,
+     "Wizard's tower (bottom)": 1,
+     "Vibrating square level": 1
+    }
+   },
+   "near": {
+    "events": 76,
+    "games": 3,
+    "accounts": 3,
+    "turn_q": [
+     53647,
+     53654,
+     53661
+    ],
+    "depth_q": [
+     35,
+     35,
+     36
+    ],
+    "xl_q": [
+     17,
+     17,
+     17
+    ],
+    "hp_q": [
+     172,
+     174,
+     181
+    ],
+    "hp_share_q": [
+     0.9402173913043478,
+     0.9456521739130435,
+     0.9891304347826086
+    ],
+    "ac_q": [
+     -36,
+     -36,
+     -35
+    ],
+    "stages": {
+     "Vlad's Tower": 76
+    }
+   }
+  },
+  "vlad_killed_msg": {
+   "ascended": {
+    "events": 40,
+    "games": 21,
+    "accounts": 17,
+    "turn_q": [
+     29164,
+     41298,
+     77047
+    ],
+    "depth_q": [
+     35,
+     35,
+     37
+    ],
+    "xl_q": [
+     15,
+     18,
+     19
+    ],
+    "hp_q": [
+     123,
+     185,
+     195
+    ],
+    "hp_share_q": [
+     0.816793893129771,
+     0.9633507853403142,
+     0.9848484848484849
+    ],
+    "ac_q": [
+     -36,
+     -27,
+     -23
+    ],
+    "stages": {
+     "Vlad's Tower": 33,
+     "Gehennom maze": 6,
+     "above Castle": 1
+    }
+   },
+   "near": {
+    "events": 2,
+    "games": 2,
+    "accounts": 2,
+    "turn_q": [
+     53663,
+     67425,
+     67425
+    ],
+    "depth_q": [
+     36,
+     36,
+     36
+    ],
+    "xl_q": [
+     15,
+     17,
+     17
+    ],
+    "hp_q": [
+     174,
+     339,
+     339
+    ],
+    "hp_share_q": [
+     0.9456521739130435,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -36,
+     -35,
+     -35
+    ],
+    "stages": {
+     "Vlad's Tower": 2
+    }
+   }
+  },
+  "invocation_amiss": {
+   "ascended": {
+    "events": 3,
+    "games": 3,
+    "accounts": 3,
+    "turn_q": [
+     37421,
+     42009,
+     77939
+    ],
+    "depth_q": [
+     49,
+     50,
+     52
+    ],
+    "xl_q": [
+     17,
+     19,
+     20
+    ],
+    "hp_q": [
+     196,
+     325,
+     345
+    ],
+    "hp_share_q": [
+     0.8990825688073395,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -51,
+     -39,
+     -32
+    ],
+    "stages": {
+     "Vibrating square level": 3
+    }
+   },
+   "near": {
+    "events": 1,
+    "games": 1,
+    "accounts": 1,
+    "turn_q": [
+     95716,
+     95716,
+     95716
+    ],
+    "depth_q": [
+     45,
+     45,
+     45
+    ],
+    "xl_q": [
+     23,
+     23,
+     23
+    ],
+    "hp_q": [
+     312,
+     312,
+     312
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -29,
+     -29
+    ],
+    "stages": {
+     "Vibrating square level": 1
+    }
+   }
+  },
+  "sanctum_enter": {
+   "ascended": {
+    "events": 109,
+    "games": 69,
+    "accounts": 39,
+    "turn_q": [
+     43490,
+     60359,
+     73945
+    ],
+    "depth_q": [
+     48,
+     49,
+     51
+    ],
+    "xl_q": [
+     16,
+     20,
+     26
+    ],
+    "hp_q": [
+     189,
+     254,
+     324
+    ],
+    "hp_share_q": [
+     0.7596153846153846,
+     0.8827160493827161,
+     0.989041095890411
+    ],
+    "ac_q": [
+     -39,
+     -37,
+     -34
+    ],
+    "stages": {
+     "Sanctum": 109
+    }
+   },
+   "near": {
+    "events": 14,
+    "games": 12,
+    "accounts": 11,
+    "turn_q": [
+     44357,
+     60064,
+     61909
+    ],
+    "depth_q": [
+     47,
+     48,
+     49
+    ],
+    "xl_q": [
+     17,
+     19,
+     21
+    ],
+    "hp_q": [
+     128,
+     186,
+     227
+    ],
+    "hp_share_q": [
+     0.609375,
+     0.8438661710037175,
+     0.9795918367346939
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -31
+    ],
+    "stages": {
+     "Sanctum": 14
+    }
+   }
+  },
+  "demon_vanishes_bribed": {
+   "ascended": {
+    "events": 34,
+    "games": 11,
+    "accounts": 10,
+    "turn_q": [
+     27161,
+     33305,
+     40419
+    ],
+    "depth_q": [
+     32,
+     33,
+     36
+    ],
+    "xl_q": [
+     15,
+     15,
+     18
+    ],
+    "hp_q": [
+     154,
+     166,
+     178
+    ],
+    "hp_share_q": [
+     0.8421052631578947,
+     0.9368932038834952,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -23,
+     -23
+    ],
+    "stages": {
+     "Gehennom maze": 34
+    }
+   },
+   "near": {
+    "events": 16,
+    "games": 7,
+    "accounts": 6,
+    "turn_q": [
+     43458,
+     44471,
+     45224
+    ],
+    "depth_q": [
+     34,
+     35,
+     36
+    ],
+    "xl_q": [
+     18,
+     20,
+     21
+    ],
+    "hp_q": [
+     182,
+     193,
+     195
+    ],
+    "hp_share_q": [
+     0.9796954314720813,
+     0.9898477157360406,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -15,
+     -14
+    ],
+    "stages": {
+     "Gehennom maze": 15,
+     "Vlad's Tower": 1
+    }
+   }
+  },
+  "prince_fight_orcus": {
+   "ascended": {
+    "events": 261,
+    "games": 21,
+    "accounts": 16,
+    "turn_q": [
+     36614,
+     40458,
+     44480
+    ],
+    "depth_q": [
+     36,
+     38,
+     40
+    ],
+    "xl_q": [
+     17,
+     19,
+     21
+    ],
+    "hp_q": [
+     135,
+     163,
+     195
+    ],
+    "hp_share_q": [
+     0.7923076923076923,
+     0.8787878787878788,
+     0.966804979253112
+    ],
+    "ac_q": [
+     -34,
+     -28,
+     -24
+    ],
+    "stages": {
+     "Orcus Town": 184,
+     "Gehennom maze": 57,
+     "Vlad's Tower": 20
+    }
+   },
+   "near": {
+    "events": 242,
+    "games": 10,
+    "accounts": 9,
+    "turn_q": [
+     46139,
+     50563,
+     55451
+    ],
+    "depth_q": [
+     38,
+     39,
+     40
+    ],
+    "xl_q": [
+     18,
+     21,
+     21
+    ],
+    "hp_q": [
+     120,
+     159,
+     200
+    ],
+    "hp_share_q": [
+     0.5629370629370629,
+     0.76,
+     0.9319148936170213
+    ],
+    "ac_q": [
+     -35,
+     -23,
+     -15
+    ],
+    "stages": {
+     "Gehennom maze": 189,
+     "Orcus Town": 31,
+     "Sanctum": 15,
+     "Vlad's Tower": 7
+    }
+   }
+  },
+  "mapping_blocked": {
+   "ascended": {
+    "events": 1,
+    "games": 1,
+    "accounts": 1,
+    "turn_q": [
+     42242,
+     42242,
+     42242
+    ],
+    "depth_q": [
+     42,
+     42,
+     42
+    ],
+    "xl_q": [
+     15,
+     15,
+     15
+    ],
+    "hp_q": [
+     248,
+     248,
+     248
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -39,
+     -39,
+     -39
+    ],
+    "stages": {
+     "Gehennom maze": 1
+    }
+   },
+   "near": {
+    "events": 2,
+    "games": 2,
+    "accounts": 2,
+    "turn_q": [
+     36856,
+     67425,
+     67425
+    ],
+    "depth_q": [
+     32,
+     36,
+     36
+    ],
+    "xl_q": [
+     14,
+     15,
+     15
+    ],
+    "hp_q": [
+     163,
+     339,
+     339
+    ],
+    "hp_share_q": [
+     0.9106145251396648,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -35,
+     -4,
+     -4
+    ],
+    "stages": {
+     "Vlad's Tower": 1,
+     "Gehennom maze": 1
+    }
+   }
+  },
+  "moloch_priest_intones": {
+   "ascended": {
+    "events": 263,
+    "games": 66,
+    "accounts": 39,
+    "turn_q": [
+     42325,
+     57606,
+     86939
+    ],
+    "depth_q": [
+     26,
+     28,
+     29
+    ],
+    "xl_q": [
+     17,
+     21,
+     26
+    ],
+    "hp_q": [
+     192,
+     264,
+     339
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -35,
+     -29
+    ],
+    "stages": {
+     "Valley": 238,
+     "Castle": 13,
+     "Gehennom maze": 7,
+     "above Castle": 3,
+     "null": 2
+    }
+   },
+   "near": {
+    "events": 114,
+    "games": 34,
+    "accounts": 26,
+    "turn_q": [
+     39280,
+     44783,
+     46562
+    ],
+    "depth_q": [
+     27,
+     29,
+     30
+    ],
+    "xl_q": [
+     16,
+     19,
+     20
+    ],
+    "hp_q": [
+     153,
+     179,
+     194
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -29,
+     -22,
+     -16
+    ],
+    "stages": {
+     "Valley": 101,
+     "null": 9,
+     "Gehennom maze": 4
+    }
+   }
+  },
+  "death_touch": {
+   "ascended": {
+    "events": 247,
+    "games": 44,
+    "accounts": 35,
+    "turn_q": [
+     46666,
+     75082,
+     124348
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     16,
+     26,
+     28
+    ],
+    "hp_q": [
+     149,
+     235,
+     329
+    ],
+    "hp_share_q": [
+     0.643979057591623,
+     0.7952069716775599,
+     0.9169054441260746
+    ],
+    "ac_q": [
+     -40,
+     -38,
+     -35
+    ],
+    "stages": {
+     "Plane of astral": 246,
+     "Plane of fire": 1
+    }
+   },
+   "near": {
+    "events": 35,
+    "games": 6,
+    "accounts": 5,
+    "turn_q": [
+     46142,
+     50052,
+     96515
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     22,
+     22,
+     30
+    ],
+    "hp_q": [
+     68,
+     107,
+     147
+    ],
+    "hp_share_q": [
+     0.37566137566137564,
+     0.5294117647058824,
+     0.75
+    ],
+    "ac_q": [
+     -37,
+     -32,
+     -28
+    ],
+    "stages": {
+     "Plane of astral": 35
+    }
+   }
+  },
+  "wiz_laugh": {
+   "ascended": {
+    "events": 37,
+    "games": 14,
+    "accounts": 11,
+    "turn_q": [
+     52321,
+     58101,
+     65579
+    ],
+    "depth_q": [
+     11,
+     20,
+     41
+    ],
+    "xl_q": [
+     20,
+     25,
+     27
+    ],
+    "hp_q": [
+     180,
+     219,
+     246
+    ],
+    "hp_share_q": [
+     0.7903225806451613,
+     0.9516129032258065,
+     0.9861495844875346
+    ],
+    "ac_q": [
+     -41,
+     -39,
+     -35
+    ],
+    "stages": {
+     "above Castle": 10,
+     "null": 6,
+     "Gehennom maze": 5,
+     "Vibrating square level": 5,
+     "Plane of earth": 3,
+     "Sanctum": 3,
+     "Plane of air": 2,
+     "Wizard's tower (bottom)": 2
+    }
+   },
+   "near": {
+    "events": 3,
+    "games": 2,
+    "accounts": 2,
+    "turn_q": [
+     41597,
+     193937,
+     193938
+    ],
+    "depth_q": [
+     9,
+     33,
+     33
+    ],
+    "xl_q": [
+     12,
+     12,
+     18
+    ],
+    "hp_q": [
+     40,
+     40,
+     363
+    ],
+    "hp_share_q": [
+     0.7017543859649122,
+     0.7017543859649122,
+     1.0
+    ],
+    "ac_q": [
+     -60,
+     -60,
+     -46
+    ],
+    "stages": {
+     "null": 2,
+     "above Castle": 1
+    }
+   }
+  },
+  "wiz_relinquish": {
+   "ascended": {
+    "events": 4,
+    "games": 4,
+    "accounts": 4,
+    "turn_q": [
+     38430,
+     43418,
+     47799
+    ],
+    "depth_q": [
+     1,
+     33,
+     33
+    ],
+    "xl_q": [
+     20,
+     23,
+     25
+    ],
+    "hp_q": [
+     90,
+     261,
+     396
+    ],
+    "hp_share_q": [
+     0.4411764705882353,
+     0.7981651376146789,
+     1.0
+    ],
+    "ac_q": [
+     -43,
+     -39,
+     -32
+    ],
+    "stages": {
+     "Gehennom maze": 2,
+     "Plane of air": 1,
+     "null": 1
+    }
+   },
+   "near": {
+    "events": 0,
+    "games": 0,
+    "accounts": 0,
+    "turn_q": null,
+    "depth_q": null,
+    "xl_q": null,
+    "hp_q": null,
+    "hp_share_q": null,
+    "ac_q": null,
+    "stages": {}
+   }
+  },
+  "pestilence_touch": {
+   "ascended": {
+    "events": 110,
+    "games": 24,
+    "accounts": 23,
+    "turn_q": [
+     60530,
+     67620,
+     91521
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     23,
+     27,
+     29
+    ],
+    "hp_q": [
+     148,
+     252,
+     356
+    ],
+    "hp_share_q": [
+     0.5182291666666666,
+     0.7616580310880829,
+     0.9103585657370518
+    ],
+    "ac_q": [
+     -43,
+     -38,
+     -36
+    ],
+    "stages": {
+     "Plane of astral": 109,
+     "Plane of fire": 1
+    }
+   },
+   "near": {
+    "events": 19,
+    "games": 2,
+    "accounts": 2,
+    "turn_q": [
+     40734,
+     96479,
+     96520
+    ],
+    "depth_q": [
+     1,
+     1,
+     1
+    ],
+    "xl_q": [
+     20,
+     30,
+     30
+    ],
+    "hp_q": [
+     41,
+     72,
+     116
+    ],
+    "hp_share_q": [
+     0.2871287128712871,
+     0.46511627906976744,
+     0.6946107784431138
+    ],
+    "ac_q": [
+     -37,
+     -37,
+     -31
+    ],
+    "stages": {
+     "Plane of astral": 19
+    }
+   }
+  },
+  "prince_fight_baalzebub": {
+   "ascended": {
+    "events": 58,
+    "games": 10,
+    "accounts": 9,
+    "turn_q": [
+     40153,
+     40573,
+     40853
+    ],
+    "depth_q": [
+     34,
+     36,
+     37
+    ],
+    "xl_q": [
+     17,
+     18,
+     20
+    ],
+    "hp_q": [
+     165,
+     187,
+     233
+    ],
+    "hp_share_q": [
+     0.9656652360515021,
+     0.9939393939393939,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -27,
+     -22
+    ],
+    "stages": {
+     "Baalzebub's lair": 30,
+     "Gehennom maze": 18,
+     "Vlad's Tower": 4,
+     "Asmodeus' lair": 4,
+     "Demogorgon's lair": 2
+    }
+   },
+   "near": {
+    "events": 99,
+    "games": 8,
+    "accounts": 8,
+    "turn_q": [
+     49408,
+     50599,
+     58665
+    ],
+    "depth_q": [
+     31,
+     34,
+     35
+    ],
+    "xl_q": [
+     17,
+     18,
+     18
+    ],
+    "hp_q": [
+     158,
+     164,
+     191
+    ],
+    "hp_share_q": [
+     0.8932584269662921,
+     0.9411764705882353,
+     0.9772727272727273
+    ],
+    "ac_q": [
+     -27,
+     -21,
+     -21
+    ],
+    "stages": {
+     "Baalzebub's lair": 47,
+     "Gehennom maze": 34,
+     "Juiblex' swamp": 10,
+     "Asmodeus' lair": 8
+    }
+   }
+  },
+  "juiblex_engulfs": {
+   "ascended": {
+    "events": 14,
+    "games": 12,
+    "accounts": 9,
+    "turn_q": [
+     38874,
+     39532,
+     39937
+    ],
+    "depth_q": [
+     31,
+     34,
+     34
+    ],
+    "xl_q": [
+     17,
+     18,
+     19
+    ],
+    "hp_q": [
+     152,
+     187,
+     206
+    ],
+    "hp_share_q": [
+     0.9719101123595506,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -33,
+     -26,
+     -21
+    ],
+    "stages": {
+     "Juiblex' swamp": 13,
+     "Gehennom maze": 1
+    }
+   },
+   "near": {
+    "events": 30,
+    "games": 13,
+    "accounts": 13,
+    "turn_q": [
+     20665,
+     43982,
+     52054
+    ],
+    "depth_q": [
+     32,
+     34,
+     35
+    ],
+    "xl_q": [
+     16,
+     17,
+     18
+    ],
+    "hp_q": [
+     111,
+     160,
+     171
+    ],
+    "hp_share_q": [
+     0.6310679611650486,
+     0.8909090909090909,
+     0.9757575757575757
+    ],
+    "ac_q": [
+     -34,
+     -25,
+     -16
+    ],
+    "stages": {
+     "Juiblex' swamp": 23,
+     "Gehennom maze": 6,
+     "Castle": 1
+    }
+   }
+  },
+  "moloch_donation": {
+   "ascended": {
+    "events": 64,
+    "games": 16,
+    "accounts": 13,
+    "turn_q": [
+     35804,
+     39169,
+     99396
+    ],
+    "depth_q": [
+     28,
+     29,
+     30
+    ],
+    "xl_q": [
+     15,
+     17,
+     20
+    ],
+    "hp_q": [
+     178,
+     215,
+     275
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -40,
+     -33,
+     -26
+    ],
+    "stages": {
+     "Valley": 61,
+     "Gehennom maze": 3
+    }
+   },
+   "near": {
+    "events": 42,
+    "games": 5,
+    "accounts": 4,
+    "turn_q": [
+     64913,
+     64934,
+     64947
+    ],
+    "depth_q": [
+     26,
+     26,
+     26
+    ],
+    "xl_q": [
+     15,
+     15,
+     16
+    ],
+    "hp_q": [
+     223,
+     339,
+     339
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -36,
+     -36,
+     -36
+    ],
+    "stages": {
+     "Valley": 39,
+     "null": 3
+    }
+   }
+  },
+  "demon_scowls": {
+   "ascended": {
+    "events": 3,
+    "games": 2,
+    "accounts": 1,
+    "turn_q": [
+     34076,
+     35544,
+     39507
+    ],
+    "depth_q": [
+     29,
+     32,
+     37
+    ],
+    "xl_q": [
+     20,
+     20,
+     20
+    ],
+    "hp_q": [
+     187,
+     370,
+     370
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -34,
+     -32,
+     -31
+    ],
+    "stages": {
+     "Gehennom maze": 3
+    }
+   },
+   "near": {
+    "events": 0,
+    "games": 0,
+    "accounts": 0,
+    "turn_q": null,
+    "depth_q": null,
+    "xl_q": null,
+    "hp_q": null,
+    "hp_share_q": null,
+    "ac_q": null,
+    "stages": {}
+   }
+  },
+  "demon_summon_pay": {
+   "ascended": {
+    "events": 1,
+    "games": 1,
+    "accounts": 1,
+    "turn_q": [
+     18792,
+     18792,
+     18792
+    ],
+    "depth_q": [
+     15,
+     15,
+     15
+    ],
+    "xl_q": [
+     12,
+     12,
+     12
+    ],
+    "hp_q": [
+     87,
+     87,
+     87
+    ],
+    "hp_share_q": [
+     0.8446601941747572,
+     0.8446601941747572,
+     0.8446601941747572
+    ],
+    "ac_q": [
+     -9,
+     -9,
+     -9
+    ],
+    "stages": {
+     "null": 1
+    }
+   },
+   "near": {
+    "events": 0,
+    "games": 0,
+    "accounts": 0,
+    "turn_q": null,
+    "depth_q": null,
+    "xl_q": null,
+    "hp_q": null,
+    "hp_share_q": null,
+    "ac_q": null,
+    "stages": {}
+   }
+  },
+  "geh_prayer_blocked": {
+   "ascended": {
+    "events": 2,
+    "games": 1,
+    "accounts": 1,
+    "turn_q": [
+     27330,
+     29488,
+     29488
+    ],
+    "depth_q": [
+     30,
+     34,
+     34
+    ],
+    "xl_q": [
+     17,
+     17,
+     17
+    ],
+    "hp_q": [
+     116,
+     121,
+     121
+    ],
+    "hp_share_q": [
+     0.9508196721311475,
+     0.9918032786885246,
+     0.9918032786885246
+    ],
+    "ac_q": [
+     -21,
+     -19,
+     -19
+    ],
+    "stages": {
+     "Asmodeus' lair": 1,
+     "Baalzebub's lair": 1
+    }
+   },
+   "near": {
+    "events": 1,
+    "games": 1,
+    "accounts": 1,
+    "turn_q": [
+     36826,
+     36826,
+     36826
+    ],
+    "depth_q": [
+     30,
+     30,
+     30
+    ],
+    "xl_q": [
+     19,
+     19,
+     19
+    ],
+    "hp_q": [
+     98,
+     98,
+     98
+    ],
+    "hp_share_q": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ac_q": [
+     -38,
+     -38,
+     -38
+    ],
+    "stages": {
+     "Valley": 1
+    }
+   }
+  }
+ },
+ "rates": {
+  "valley_arrival": {
+   "domain": "Valley",
+   "asc": {
+    "events": 137,
+    "obs_turns": 28653,
+    "per_1000": 4.781
+   },
+   "near": {
+    "events": 106,
+    "obs_turns": 15226,
+    "per_1000": 6.962
+   },
+   "ratio": [
+    0.69,
+    0.42,
+    1.4
+   ]
+  },
+  "valley_groans": {
+   "domain": "Valley",
+   "asc": {
+    "events": 152,
+    "obs_turns": 28653,
+    "per_1000": 5.305
+   },
+   "near": {
+    "events": 122,
+    "obs_turns": 15226,
+    "per_1000": 8.013
+   },
+   "ratio": [
+    0.66,
+    0.39,
+    1.33
+   ]
+  },
+  "geh_hot": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 1350,
+    "obs_turns": 343877,
+    "per_1000": 3.926
+   },
+   "near": {
+    "events": 363,
+    "obs_turns": 149257,
+    "per_1000": 2.432
+   },
+   "ratio": [
+    1.61,
+    0.95,
+    2.57
+   ]
+  },
+  "geh_smoke": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 1350,
+    "obs_turns": 343877,
+    "per_1000": 3.926
+   },
+   "near": {
+    "events": 360,
+    "obs_turns": 149257,
+    "per_1000": 2.412
+   },
+   "ratio": [
+    1.63,
+    1.01,
+    2.46
+   ]
+  },
+  "geh_prayer_blocked": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 2,
+    "obs_turns": 343877,
+    "per_1000": 0.006
+   },
+   "near": {
+    "events": 1,
+    "obs_turns": 149257,
+    "per_1000": 0.007
+   },
+   "ratio": [
+    0.87,
+    0.29,
+    2.31
+   ]
+  },
+  "pray_begin": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 6,
+    "obs_turns": 149257,
+    "per_1000": 0.04
+   },
+   "ratio": null
+  },
+  "dig_pit": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 40,
+    "obs_turns": 343877,
+    "per_1000": 0.116
+   },
+   "near": {
+    "events": 7,
+    "obs_turns": 149257,
+    "per_1000": 0.047
+   },
+   "ratio": [
+    2.48,
+    0.7,
+    14.73
+   ]
+  },
+  "dig_hole": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 122,
+    "obs_turns": 343877,
+    "per_1000": 0.355
+   },
+   "near": {
+    "events": 17,
+    "obs_turns": 149257,
+    "per_1000": 0.114
+   },
+   "ratio": [
+    3.11,
+    0.75,
+    10.78
+   ]
+  },
+  "dig_adjacent": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "fall_through": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 112,
+    "obs_turns": 343877,
+    "per_1000": 0.326
+   },
+   "near": {
+    "events": 14,
+    "obs_turns": 149257,
+    "per_1000": 0.094
+   },
+   "ratio": [
+    3.47,
+    0.62,
+    11.59
+   ]
+  },
+  "floor_too_hard": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 24,
+    "obs_turns": 343877,
+    "per_1000": 0.07
+   },
+   "near": {
+    "events": 5,
+    "obs_turns": 149257,
+    "per_1000": 0.033
+   },
+   "ratio": [
+    2.08,
+    0.65,
+    9.11
+   ]
+  },
+  "trapdoor": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 48,
+    "obs_turns": 343877,
+    "per_1000": 0.14
+   },
+   "near": {
+    "events": 59,
+    "obs_turns": 149257,
+    "per_1000": 0.395
+   },
+   "ratio": [
+    0.35,
+    0.13,
+    1.31
+   ]
+  },
+  "levelport_trap": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 103,
+    "obs_turns": 343877,
+    "per_1000": 0.3
+   },
+   "near": {
+    "events": 54,
+    "obs_turns": 149257,
+    "per_1000": 0.362
+   },
+   "ratio": [
+    0.83,
+    0.43,
+    1.93
+   ]
+  },
+  "levelport_arrive": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 355,
+    "obs_turns": 343877,
+    "per_1000": 1.032
+   },
+   "near": {
+    "events": 46,
+    "obs_turns": 149257,
+    "per_1000": 0.308
+   },
+   "ratio": [
+    3.35,
+    1.17,
+    8.76
+   ]
+  },
+  "wrenching": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 172,
+    "obs_turns": 343877,
+    "per_1000": 0.5
+   },
+   "near": {
+    "events": 95,
+    "obs_turns": 149257,
+    "per_1000": 0.636
+   },
+   "ratio": [
+    0.79,
+    0.42,
+    1.46
+   ]
+  },
+  "magic_mapping": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 360,
+    "obs_turns": 343877,
+    "per_1000": 1.047
+   },
+   "near": {
+    "events": 81,
+    "obs_turns": 149257,
+    "per_1000": 0.543
+   },
+   "ratio": [
+    1.93,
+    0.84,
+    4.63
+   ]
+  },
+  "mapping_blocked": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 1,
+    "obs_turns": 343877,
+    "per_1000": 0.003
+   },
+   "near": {
+    "events": 2,
+    "obs_turns": 149257,
+    "per_1000": 0.013
+   },
+   "ratio": [
+    0.22,
+    0.1,
+    0.99
+   ]
+  },
+  "lava_burn": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 12,
+    "obs_turns": 343877,
+    "per_1000": 0.035
+   },
+   "near": {
+    "events": 14,
+    "obs_turns": 149257,
+    "per_1000": 0.094
+   },
+   "ratio": [
+    0.37,
+    0.06,
+    1.3
+   ]
+  },
+  "engrave_prompt": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 56,
+    "obs_turns": 343877,
+    "per_1000": 0.163
+   },
+   "near": {
+    "events": 36,
+    "obs_turns": 149257,
+    "per_1000": 0.241
+   },
+   "ratio": [
+    0.68,
+    0.28,
+    1.63
+   ]
+  },
+  "demon_demands": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 44,
+    "obs_turns": 343877,
+    "per_1000": 0.128
+   },
+   "near": {
+    "events": 23,
+    "obs_turns": 149257,
+    "per_1000": 0.154
+   },
+   "ratio": [
+    0.83,
+    0.33,
+    2.15
+   ]
+  },
+  "demon_vanishes_bribed": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 34,
+    "obs_turns": 343877,
+    "per_1000": 0.099
+   },
+   "near": {
+    "events": 16,
+    "obs_turns": 149257,
+    "per_1000": 0.107
+   },
+   "ratio": [
+    0.92,
+    0.28,
+    3.15
+   ]
+  },
+  "demon_scowls": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 3,
+    "obs_turns": 343877,
+    "per_1000": 0.009
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "demon_angry": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 8,
+    "obs_turns": 343877,
+    "per_1000": 0.023
+   },
+   "near": {
+    "events": 9,
+    "obs_turns": 149257,
+    "per_1000": 0.06
+   },
+   "ratio": [
+    0.39,
+    0.14,
+    1.38
+   ]
+  },
+  "demon_goodhunting": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "demon_gold_given": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 38,
+    "obs_turns": 343877,
+    "per_1000": 0.111
+   },
+   "near": {
+    "events": 19,
+    "obs_turns": 149257,
+    "per_1000": 0.127
+   },
+   "ratio": [
+    0.87,
+    0.3,
+    2.75
+   ]
+  },
+  "demon_summon_pay": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "wiz_revive_taunt": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 212,
+    "obs_turns": 343877,
+    "per_1000": 0.616
+   },
+   "near": {
+    "events": 30,
+    "obs_turns": 149257,
+    "per_1000": 0.201
+   },
+   "ratio": [
+    3.07,
+    1.6,
+    7.48
+   ]
+  },
+  "wiz_panic": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "wiz_return": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "wiz_relinquish": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 2,
+    "obs_turns": 343877,
+    "per_1000": 0.006
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "wiz_laugh": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 15,
+    "obs_turns": 343877,
+    "per_1000": 0.044
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "wiz_curse_glow": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 303,
+    "obs_turns": 343877,
+    "per_1000": 0.881
+   },
+   "near": {
+    "events": 55,
+    "obs_turns": 149257,
+    "per_1000": 0.368
+   },
+   "ratio": [
+    2.39,
+    0.99,
+    7.12
+   ]
+  },
+  "wiz_nervous": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 575,
+    "obs_turns": 343877,
+    "per_1000": 1.672
+   },
+   "near": {
+    "events": 86,
+    "obs_turns": 149257,
+    "per_1000": 0.576
+   },
+   "ratio": [
+    2.9,
+    1.48,
+    6.3
+   ]
+  },
+  "book_pickup": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 69,
+    "obs_turns": 343877,
+    "per_1000": 0.201
+   },
+   "near": {
+    "events": 21,
+    "obs_turns": 149257,
+    "per_1000": 0.141
+   },
+   "ratio": [
+    1.43,
+    0.72,
+    3.86
+   ]
+  },
+  "candelabrum_pickup": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 82,
+    "obs_turns": 343877,
+    "per_1000": 0.238
+   },
+   "near": {
+    "events": 11,
+    "obs_turns": 149257,
+    "per_1000": 0.074
+   },
+   "ratio": [
+    3.24,
+    1.49,
+    6.91
+   ]
+  },
+  "bell_pickup": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 83,
+    "obs_turns": 343877,
+    "per_1000": 0.241
+   },
+   "near": {
+    "events": 23,
+    "obs_turns": 149257,
+    "per_1000": 0.154
+   },
+   "ratio": [
+    1.57,
+    0.68,
+    3.43
+   ]
+  },
+  "candles_seven": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 25,
+    "obs_turns": 343877,
+    "per_1000": 0.073
+   },
+   "near": {
+    "events": 3,
+    "obs_turns": 149257,
+    "per_1000": 0.02
+   },
+   "ratio": [
+    3.62,
+    1.34,
+    10.73
+   ]
+  },
+  "candles_ignite": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 0,
+    "obs_turns": 343877,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 149257,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "vibrating_square": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 202,
+    "obs_turns": 17347,
+    "per_1000": 11.645
+   },
+   "near": {
+    "events": 24,
+    "obs_turns": 4941,
+    "per_1000": 4.857
+   },
+   "ratio": [
+    2.4,
+    1.19,
+    5.46
+   ]
+  },
+  "candelabrum_glows": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 112,
+    "obs_turns": 17347,
+    "per_1000": 6.456
+   },
+   "near": {
+    "events": 16,
+    "obs_turns": 4941,
+    "per_1000": 3.238
+   },
+   "ratio": [
+    1.99,
+    1.02,
+    4.32
+   ]
+  },
+  "bell_ring": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 94,
+    "obs_turns": 17347,
+    "per_1000": 5.419
+   },
+   "near": {
+    "events": 12,
+    "obs_turns": 4941,
+    "per_1000": 2.429
+   },
+   "ratio": [
+    2.23,
+    1.07,
+    4.95
+   ]
+  },
+  "bell_shrill": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 106,
+    "obs_turns": 17347,
+    "per_1000": 6.111
+   },
+   "near": {
+    "events": 13,
+    "obs_turns": 4941,
+    "per_1000": 2.631
+   },
+   "ratio": [
+    2.32,
+    1.23,
+    5.04
+   ]
+  },
+  "book_read": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 97,
+    "obs_turns": 17347,
+    "per_1000": 5.592
+   },
+   "near": {
+    "events": 13,
+    "obs_turns": 4941,
+    "per_1000": 2.631
+   },
+   "ratio": [
+    2.13,
+    1.14,
+    4.71
+   ]
+  },
+  "invocation_fails": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 0,
+    "obs_turns": 17347,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 4941,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "invocation_amiss": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 3,
+    "obs_turns": 17347,
+    "per_1000": 0.173
+   },
+   "near": {
+    "events": 1,
+    "obs_turns": 4941,
+    "per_1000": 0.202
+   },
+   "ratio": [
+    0.85,
+    0.15,
+    1.61
+   ]
+  },
+  "invocation_chill": {
+   "domain": "Vibrating square level",
+   "asc": {
+    "events": 0,
+    "obs_turns": 17347,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 4941,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "sanctum_enter": {
+   "domain": "Sanctum",
+   "asc": {
+    "events": 109,
+    "obs_turns": 27776,
+    "per_1000": 3.924
+   },
+   "near": {
+    "events": 14,
+    "obs_turns": 10371,
+    "per_1000": 1.35
+   },
+   "ratio": [
+    2.91,
+    1.7,
+    5.67
+   ]
+  },
+  "moloch_priest_intones": {
+   "domain": "Sanctum",
+   "asc": {
+    "events": 0,
+    "obs_turns": 27776,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 10371,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "moloch_temple_sound": {
+   "domain": "Valley",
+   "asc": {
+    "events": 134,
+    "obs_turns": 28653,
+    "per_1000": 4.677
+   },
+   "near": {
+    "events": 79,
+    "obs_turns": 15226,
+    "per_1000": 5.188
+   },
+   "ratio": [
+    0.9,
+    0.56,
+    1.7
+   ]
+  },
+  "moloch_donation": {
+   "domain": "Sanctum",
+   "asc": {
+    "events": 0,
+    "obs_turns": 27776,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 10371,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "protection_reward": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 23,
+    "obs_turns": 343877,
+    "per_1000": 0.067
+   },
+   "near": {
+    "events": 2,
+    "obs_turns": 149257,
+    "per_1000": 0.013
+   },
+   "ratio": [
+    4.99,
+    1.47,
+    14.37
+   ]
+  },
+  "angel_curses": {
+   "domain": "Sanctum",
+   "asc": {
+    "events": 0,
+    "obs_turns": 27776,
+    "per_1000": 0.0
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 10371,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  },
+  "priest_summons_insects": {
+   "domain": "Sanctum",
+   "asc": {
+    "events": 1216,
+    "obs_turns": 27776,
+    "per_1000": 43.779
+   },
+   "near": {
+    "events": 174,
+    "obs_turns": 10371,
+    "per_1000": 16.778
+   },
+   "ratio": [
+    2.61,
+    1.15,
+    6.91
+   ]
+  },
+  "portal_activated": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 267,
+    "obs_turns": 343877,
+    "per_1000": 0.776
+   },
+   "near": {
+    "events": 63,
+    "obs_turns": 149257,
+    "per_1000": 0.422
+   },
+   "ratio": [
+    1.84,
+    1.01,
+    3.68
+   ]
+  },
+  "fire_trap": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 753,
+    "obs_turns": 343877,
+    "per_1000": 2.19
+   },
+   "near": {
+    "events": 227,
+    "obs_turns": 149257,
+    "per_1000": 1.521
+   },
+   "ratio": [
+    1.44,
+    0.74,
+    2.62
+   ]
+  },
+  "book_scorched": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 580,
+    "obs_turns": 343877,
+    "per_1000": 1.687
+   },
+   "near": {
+    "events": 73,
+    "obs_turns": 149257,
+    "per_1000": 0.489
+   },
+   "ratio": [
+    3.45,
+    0.89,
+    12.35
+   ]
+  },
+  "lava_freezes": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 106,
+    "obs_turns": 343877,
+    "per_1000": 0.308
+   },
+   "near": {
+    "events": 37,
+    "obs_turns": 149257,
+    "per_1000": 0.248
+   },
+   "ratio": [
+    1.24,
+    0.61,
+    3.37
+   ]
+  },
+  "boulder_lava": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 156,
+    "obs_turns": 343877,
+    "per_1000": 0.454
+   },
+   "near": {
+    "events": 93,
+    "obs_turns": 149257,
+    "per_1000": 0.623
+   },
+   "ratio": [
+    0.73,
+    0.35,
+    1.83
+   ]
+  },
+  "elbereth_read": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 4,
+    "obs_turns": 343877,
+    "per_1000": 0.012
+   },
+   "near": {
+    "events": 17,
+    "obs_turns": 149257,
+    "per_1000": 0.114
+   },
+   "ratio": [
+    0.1,
+    0.05,
+    1.42
+   ]
+  },
+  "conflict_on": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 387,
+    "obs_turns": 343877,
+    "per_1000": 1.125
+   },
+   "near": {
+    "events": 66,
+    "obs_turns": 149257,
+    "per_1000": 0.442
+   },
+   "ratio": [
+    2.55,
+    1.28,
+    6.16
+   ]
+  },
+  "conflict_off": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 241,
+    "obs_turns": 343877,
+    "per_1000": 0.701
+   },
+   "near": {
+    "events": 39,
+    "obs_turns": 149257,
+    "per_1000": 0.261
+   },
+   "ratio": [
+    2.68,
+    1.12,
+    6.33
+   ]
+  },
+  "wiz_appears": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 249,
+    "obs_turns": 343877,
+    "per_1000": 0.724
+   },
+   "near": {
+    "events": 39,
+    "obs_turns": 149257,
+    "per_1000": 0.261
+   },
+   "ratio": [
+    2.77,
+    1.49,
+    6.5
+   ]
+  },
+  "wiz_blinks": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 393,
+    "obs_turns": 343877,
+    "per_1000": 1.143
+   },
+   "near": {
+    "events": 188,
+    "obs_turns": 149257,
+    "per_1000": 1.26
+   },
+   "ratio": [
+    0.91,
+    0.37,
+    2.89
+   ]
+  },
+  "wiz_killed_msg": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 379,
+    "obs_turns": 343877,
+    "per_1000": 1.102
+   },
+   "near": {
+    "events": 46,
+    "obs_turns": 149257,
+    "per_1000": 0.308
+   },
+   "ratio": [
+    3.58,
+    1.81,
+    7.56
+   ]
+  },
+  "vlad_killed_msg": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 39,
+    "obs_turns": 343877,
+    "per_1000": 0.113
+   },
+   "near": {
+    "events": 2,
+    "obs_turns": 149257,
+    "per_1000": 0.013
+   },
+   "ratio": [
+    8.46,
+    2.43,
+    22.39
+   ]
+  },
+  "vlad_seen": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 1017,
+    "obs_turns": 343877,
+    "per_1000": 2.957
+   },
+   "near": {
+    "events": 76,
+    "obs_turns": 149257,
+    "per_1000": 0.509
+   },
+   "ratio": [
+    5.81,
+    2.21,
+    37.17
+   ]
+  },
+  "juiblex_engulfs": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 14,
+    "obs_turns": 343877,
+    "per_1000": 0.041
+   },
+   "near": {
+    "events": 29,
+    "obs_turns": 149257,
+    "per_1000": 0.194
+   },
+   "ratio": [
+    0.21,
+    0.1,
+    0.48
+   ]
+  },
+  "prince_fight_asmodeus": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 58,
+    "obs_turns": 343877,
+    "per_1000": 0.169
+   },
+   "near": {
+    "events": 283,
+    "obs_turns": 149257,
+    "per_1000": 1.896
+   },
+   "ratio": [
+    0.09,
+    0.03,
+    0.28
+   ]
+  },
+  "prince_fight_baalzebub": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 58,
+    "obs_turns": 343877,
+    "per_1000": 0.169
+   },
+   "near": {
+    "events": 99,
+    "obs_turns": 149257,
+    "per_1000": 0.663
+   },
+   "ratio": [
+    0.25,
+    0.1,
+    0.72
+   ]
+  },
+  "prince_fight_orcus": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 261,
+    "obs_turns": 343877,
+    "per_1000": 0.759
+   },
+   "near": {
+    "events": 242,
+    "obs_turns": 149257,
+    "per_1000": 1.621
+   },
+   "ratio": [
+    0.47,
+    0.22,
+    1.18
+   ]
+  },
+  "prince_fight_yeenoghu": {
+   "domain": "Gehennom (Valley to Sanctum)",
+   "asc": {
+    "events": 351,
+    "obs_turns": 343877,
+    "per_1000": 1.021
+   },
+   "near": {
+    "events": 453,
+    "obs_turns": 149257,
+    "per_1000": 3.035
+   },
+   "ratio": [
+    0.34,
+    0.17,
+    0.65
+   ]
+  },
+  "death_touch": {
+   "domain": "Planes",
+   "asc": {
+    "events": 247,
+    "obs_turns": 64007,
+    "per_1000": 3.859
+   },
+   "near": {
+    "events": 35,
+    "obs_turns": 7947,
+    "per_1000": 4.404
+   },
+   "ratio": [
+    0.88,
+    0.39,
+    3.46
+   ]
+  },
+  "pestilence_touch": {
+   "domain": "Planes",
+   "asc": {
+    "events": 110,
+    "obs_turns": 64007,
+    "per_1000": 1.719
+   },
+   "near": {
+    "events": 19,
+    "obs_turns": 7947,
+    "per_1000": 2.391
+   },
+   "ratio": [
+    0.72,
+    0.22,
+    3.4
+   ]
+  },
+  "rider_killed_msg": {
+   "domain": "Planes",
+   "asc": {
+    "events": 831,
+    "obs_turns": 64007,
+    "per_1000": 12.983
+   },
+   "near": {
+    "events": 53,
+    "obs_turns": 7947,
+    "per_1000": 6.669
+   },
+   "ratio": [
+    1.95,
+    1.04,
+    3.98
+   ]
+  },
+  "elemental_killed": {
+   "domain": "Planes",
+   "asc": {
+    "events": 2381,
+    "obs_turns": 64007,
+    "per_1000": 37.199
+   },
+   "near": {
+    "events": 195,
+    "obs_turns": 7947,
+    "per_1000": 24.538
+   },
+   "ratio": [
+    1.52,
+    0.97,
+    2.73
+   ]
+  },
+  "plane_earth": {
+   "domain": "Planes",
+   "asc": {
+    "events": 375,
+    "obs_turns": 64007,
+    "per_1000": 5.859
+   },
+   "near": {
+    "events": 43,
+    "obs_turns": 7947,
+    "per_1000": 5.411
+   },
+   "ratio": [
+    1.08,
+    0.66,
+    1.83
+   ]
+  },
+  "plane_air": {
+   "domain": "Planes",
+   "asc": {
+    "events": 451,
+    "obs_turns": 64007,
+    "per_1000": 7.046
+   },
+   "near": {
+    "events": 40,
+    "obs_turns": 7947,
+    "per_1000": 5.033
+   },
+   "ratio": [
+    1.4,
+    0.78,
+    2.43
+   ]
+  },
+  "plane_water": {
+   "domain": "Planes",
+   "asc": {
+    "events": 207,
+    "obs_turns": 64007,
+    "per_1000": 3.234
+   },
+   "near": {
+    "events": 18,
+    "obs_turns": 7947,
+    "per_1000": 2.265
+   },
+   "ratio": [
+    1.43,
+    0.66,
+    3.51
+   ]
+  },
+  "plane_astral": {
+   "domain": "Planes",
+   "asc": {
+    "events": 496,
+    "obs_turns": 64007,
+    "per_1000": 7.749
+   },
+   "near": {
+    "events": 42,
+    "obs_turns": 7947,
+    "per_1000": 5.285
+   },
+   "ratio": [
+    1.47,
+    0.82,
+    2.74
+   ]
+  },
+  "drowning": {
+   "domain": "Planes",
+   "asc": {
+    "events": 19,
+    "obs_turns": 64007,
+    "per_1000": 0.297
+   },
+   "near": {
+    "events": 0,
+    "obs_turns": 7947,
+    "per_1000": 0.0
+   },
+   "ratio": null
+  }
+ },
+ "matched_ratio": {
+  "engrave_prompt": [
+   0.65,
+   0.27,
+   1.62
+  ],
+  "elbereth_read": [
+   0.17,
+   0.05,
+   0.9
+  ],
+  "magic_mapping": [
+   1.79,
+   0.77,
+   4.33
+  ],
+  "trapdoor": [
+   0.39,
+   0.17,
+   1.71
+  ],
+  "dig_hole": [
+   3.14,
+   0.78,
+   13.77
+  ],
+  "levelport_trap": [
+   0.82,
+   0.43,
+   1.81
+  ],
+  "conflict_on": [
+   1.83,
+   1.09,
+   3.16
+  ],
+  "wiz_revive_taunt": [
+   1.89,
+   1.12,
+   3.38
+  ],
+  "wiz_curse_glow": [
+   1.61,
+   0.81,
+   3.76
+  ],
+  "wiz_nervous": [
+   2.37,
+   1.55,
+   4.28
+  ],
+  "fire_trap": [
+   1.37,
+   0.72,
+   2.55
+  ],
+  "pray_begin": [
+   0.0
+  ],
+  "protection_reward": [
+   6.11,
+   2.08,
+   18.68
+  ],
+  "boulder_lava": [
+   0.73,
+   0.4,
+   2.04
+  ],
+  "lava_freezes": [
+   1.29,
+   0.63,
+   2.9
+  ],
+  "death_touch": [
+   0.88,
+   0.4,
+   3.57
+  ],
+  "pestilence_touch": [
+   0.72,
+   0.2,
+   2.97
+  ],
+  "elemental_killed": [
+   1.42,
+   0.98,
+   2.12
+  ],
+  "portal_activated": [
+   1.5,
+   0.9,
+   2.45
+  ],
+  "moloch_donation": [
+   0.87,
+   0.23,
+   10.86
+  ]
+ },
+ "stage_counts": {
+  "trapdoor": {
+   "ascended": {
+    "above Castle": 131,
+    "null": 68,
+    "Gehennom maze": 28,
+    "Yeenoghu's lair": 3,
+    "Castle": 26,
+    "Valley": 15,
+    "Asmodeus' lair": 1,
+    "Orcus Town": 1
+   },
+   "near": {
+    "null": 57,
+    "above Castle": 91,
+    "Castle": 29,
+    "Gehennom maze": 25,
+    "Valley": 28,
+    "Orcus Town": 6
+   }
+  },
+  "valley_arrival": {
+   "ascended": {
+    "Valley": 137,
+    "Castle": 8,
+    "null": 6,
+    "Vibrating square level": 2,
+    "Gehennom maze": 21,
+    "Yeenoghu's lair": 3
+   },
+   "near": {
+    "null": 14,
+    "Valley": 106,
+    "Gehennom maze": 10,
+    "Vibrating square level": 2,
+    "Castle": 8
+   }
+  },
+  "valley_groans": {
+   "ascended": {
+    "Valley": 152,
+    "null": 1,
+    "Gehennom maze": 25,
+    "Vibrating square level": 4,
+    "Yeenoghu's lair": 4,
+    "Castle": 6
+   },
+   "near": {
+    "null": 14,
+    "Valley": 122,
+    "Gehennom maze": 9,
+    "Sanctum": 1,
+    "Vibrating square level": 3,
+    "Castle": 2
+   }
+  },
+  "moloch_temple_sound": {
+   "ascended": {
+    "Valley": 134,
+    "Castle": 4,
+    "above Castle": 3,
+    "null": 5
+   },
+   "near": {
+    "null": 22,
+    "Valley": 79,
+    "Gehennom maze": 4,
+    "Castle": 5
+   }
+  },
+  "pray_begin": {
+   "ascended": {
+    "null": 104,
+    "above Castle": 191
+   },
+   "near": {
+    "above Castle": 155,
+    "null": 149,
+    "Gehennom maze": 3,
+    "Castle": 10,
+    "Plane of fire": 2,
+    "Vibrating square level": 1,
+    "Valley": 1,
+    "Plane of astral": 1,
+    "Sanctum": 1
+   }
+  },
+  "elemental_killed": {
+   "ascended": {
+    "Gehennom maze": 477,
+    "Plane of earth": 359,
+    "Plane of air": 988,
+    "Plane of fire": 202,
+    "Plane of water": 814,
+    "null": 58,
+    "above Castle": 135,
+    "Vibrating square level": 45,
+    "Sanctum": 158,
+    "Orcus Town": 45,
+    "Plane of astral": 35,
+    "Wizard's tower (bottom)": 42,
+    "Baalzebub's lair": 6,
+    "Valley": 20,
+    "Vlad's Tower": 10,
+    "Castle": 31,
+    "Dispater's lair": 3,
+    "Asmodeus' lair": 4,
+    "Demogorgon's lair": 2,
+    "Yeenoghu's lair": 1
+   },
+   "near": {
+    "above Castle": 134,
+    "Castle": 40,
+    "Gehennom maze": 194,
+    "Vibrating square level": 5,
+    "Sanctum": 25,
+    "Plane of air": 69,
+    "Asmodeus' lair": 13,
+    "null": 78,
+    "Plane of earth": 48,
+    "Baalzebub's lair": 8,
+    "Yeenoghu's lair": 5,
+    "Plane of fire": 17,
+    "Plane of water": 60,
+    "Vlad's Tower": 3,
+    "Wizard's tower (bottom)": 2,
+    "Valley": 16,
+    "Juiblex' swamp": 1,
+    "Orcus Town": 7,
+    "Plane of astral": 1
+   }
+  },
+  "portal_activated": {
+   "ascended": {
+    "Plane of air": 214,
+    "Plane of fire": 210,
+    "Plane of water": 215,
+    "Plane of astral": 167,
+    "above Castle": 112,
+    "Gehennom maze": 255,
+    "Dispater's lair": 2,
+    "null": 71,
+    "Yeenoghu's lair": 2,
+    "Wizard's tower (bottom)": 4,
+    "Orcus Town": 1,
+    "Valley": 1,
+    "Vibrating square level": 2
+   },
+   "near": {
+    "above Castle": 82,
+    "Gehennom maze": 53,
+    "Plane of air": 20,
+    "Plane of fire": 19,
+    "Plane of water": 18,
+    "Plane of astral": 14,
+    "Vlad's Tower": 1,
+    "null": 94,
+    "Vibrating square level": 7,
+    "Valley": 2
+   }
+  },
+  "dig_pit": {
+   "ascended": {
+    "above Castle": 20,
+    "Gehennom maze": 15,
+    "Vibrating square level": 6,
+    "Valley": 2,
+    "Wizard's tower (bottom)": 13,
+    "null": 12,
+    "Dispater's lair": 1,
+    "Orcus Town": 1,
+    "Baalzebub's lair": 2
+   },
+   "near": {
+    "Castle": 2,
+    "above Castle": 68,
+    "Sanctum": 2,
+    "null": 45,
+    "Gehennom maze": 5
+   }
+  },
+  "floor_too_hard": {
+   "ascended": {
+    "Vibrating square level": 8,
+    "Gehennom maze": 15,
+    "Yeenoghu's lair": 1
+   },
+   "near": {
+    "Castle": 1,
+    "Gehennom maze": 4,
+    "Valley": 1,
+    "above Castle": 1
+   }
+  },
+  "engrave_prompt": {
+   "ascended": {
+    "above Castle": 921,
+    "Sanctum": 1,
+    "null": 556,
+    "Gehennom maze": 16,
+    "Castle": 2,
+    "Vlad's Tower": 10,
+    "Valley": 6,
+    "Orcus Town": 11,
+    "Asmodeus' lair": 3,
+    "Vibrating square level": 1,
+    "Plane of astral": 3,
+    "Wizard's tower (bottom)": 8
+   },
+   "near": {
+    "Castle": 8,
+    "above Castle": 874,
+    "Sanctum": 2,
+    "null": 415,
+    "Gehennom maze": 14,
+    "Baalzebub's lair": 1,
+    "Valley": 17,
+    "Plane of astral": 2,
+    "Orcus Town": 1,
+    "Juiblex' swamp": 1
+   }
+  },
+  "dig_hole": {
+   "ascended": {
+    "above Castle": 36,
+    "Gehennom maze": 104,
+    "Orcus Town": 4,
+    "null": 27,
+    "Juiblex' swamp": 1,
+    "Vibrating square level": 6,
+    "Yeenoghu's lair": 2,
+    "Baalzebub's lair": 1,
+    "Vlad's Tower": 3,
+    "Demogorgon's lair": 1
+   },
+   "near": {
+    "null": 64,
+    "Gehennom maze": 14,
+    "above Castle": 68,
+    "Baalzebub's lair": 1,
+    "Asmodeus' lair": 1,
+    "Orcus Town": 1
+   }
+  },
+  "elbereth_read": {
+   "ascended": {
+    "above Castle": 690,
+    "null": 991,
+    "Castle": 67,
+    "Valley": 4,
+    "Plane of earth": 4
+   },
+   "near": {
+    "above Castle": 612,
+    "null": 159,
+    "Gehennom maze": 7,
+    "Valley": 9,
+    "Castle": 14,
+    "Plane of astral": 1,
+    "Juiblex' swamp": 1
+   }
+  },
+  "geh_hot": {
+   "ascended": {
+    "Vibrating square level": 34,
+    "Gehennom maze": 1119,
+    "Plane of fire": 203,
+    "Wizard's tower (bottom)": 33,
+    "Vlad's Tower": 14,
+    "Sanctum": 40,
+    "Asmodeus' lair": 13,
+    "Dispater's lair": 3,
+    "Valley": 26,
+    "Juiblex' swamp": 19,
+    "above Castle": 5,
+    "Orcus Town": 24,
+    "Baalzebub's lair": 14,
+    "Yeenoghu's lair": 11,
+    "Castle": 8,
+    "null": 2
+   },
+   "near": {
+    "Gehennom maze": 303,
+    "Asmodeus' lair": 7,
+    "Yeenoghu's lair": 2,
+    "Sanctum": 9,
+    "Vibrating square level": 10,
+    "Baalzebub's lair": 3,
+    "Plane of fire": 16,
+    "Valley": 14,
+    "Vlad's Tower": 2,
+    "Juiblex' swamp": 8,
+    "Wizard's tower (bottom)": 3,
+    "Orcus Town": 3
+   }
+  },
+  "geh_smoke": {
+   "ascended": {
+    "Vibrating square level": 35,
+    "Gehennom maze": 1118,
+    "Wizard's tower (bottom)": 33,
+    "Vlad's Tower": 14,
+    "Sanctum": 40,
+    "Asmodeus' lair": 13,
+    "Dispater's lair": 3,
+    "Valley": 25,
+    "Juiblex' swamp": 19,
+    "Orcus Town": 25,
+    "Baalzebub's lair": 14,
+    "Yeenoghu's lair": 11,
+    "Castle": 8,
+    "above Castle": 4,
+    "null": 2
+   },
+   "near": {
+    "Gehennom maze": 301,
+    "Asmodeus' lair": 7,
+    "Yeenoghu's lair": 2,
+    "Sanctum": 9,
+    "Vibrating square level": 10,
+    "Baalzebub's lair": 3,
+    "Valley": 14,
+    "Vlad's Tower": 2,
+    "Juiblex' swamp": 8,
+    "Orcus Town": 3,
+    "Wizard's tower (bottom)": 2
+   }
+  },
+  "fire_trap": {
+   "ascended": {
+    "Sanctum": 340,
+    "Gehennom maze": 266,
+    "Plane of fire": 7,
+    "Vibrating square level": 71,
+    "Orcus Town": 26,
+    "above Castle": 7,
+    "Wizard's tower (bottom)": 6,
+    "Baalzebub's lair": 11,
+    "Asmodeus' lair": 4,
+    "Dispater's lair": 1,
+    "Valley": 10,
+    "Vlad's Tower": 12,
+    "Demogorgon's lair": 6,
+    "Castle": 1
+   },
+   "near": {
+    "Gehennom maze": 144,
+    "Vibrating square level": 6,
+    "Sanctum": 31,
+    "null": 12,
+    "Vlad's Tower": 1,
+    "Castle": 5,
+    "Asmodeus' lair": 35,
+    "above Castle": 9,
+    "Yeenoghu's lair": 3,
+    "Valley": 5,
+    "Baalzebub's lair": 1,
+    "Plane of fire": 1,
+    "Orcus Town": 1
+   }
+  },
+  "demon_demands": {
+   "ascended": {
+    "Gehennom maze": 38,
+    "Dispater's lair": 3,
+    "Baalzebub's lair": 1,
+    "Sanctum": 2
+   },
+   "near": {
+    "Gehennom maze": 16,
+    "Baalzebub's lair": 2,
+    "Asmodeus' lair": 4,
+    "Vlad's Tower": 1
+   }
+  },
+  "demon_gold_given": {
+   "ascended": {
+    "Gehennom maze": 37,
+    "Baalzebub's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 16,
+    "Asmodeus' lair": 2,
+    "Vlad's Tower": 1
+   }
+  },
+  "demon_angry": {
+   "ascended": {
+    "Gehennom maze": 1,
+    "Baalzebub's lair": 2,
+    "Dispater's lair": 3,
+    "Sanctum": 2
+   },
+   "near": {
+    "Gehennom maze": 2,
+    "Baalzebub's lair": 2,
+    "Asmodeus' lair": 5
+   }
+  },
+  "prince_fight_asmodeus": {
+   "ascended": {
+    "above Castle": 6,
+    "Asmodeus' lair": 37,
+    "Gehennom maze": 18,
+    "Valley": 3,
+    "null": 5
+   },
+   "near": {
+    "Gehennom maze": 75,
+    "Asmodeus' lair": 152,
+    "Juiblex' swamp": 56
+   }
+  },
+  "fall_through": {
+   "ascended": {
+    "above Castle": 21,
+    "Gehennom maze": 96,
+    "null": 28,
+    "Juiblex' swamp": 1,
+    "Orcus Town": 2,
+    "Vibrating square level": 6,
+    "Yeenoghu's lair": 2,
+    "Baalzebub's lair": 1,
+    "Vlad's Tower": 3,
+    "Demogorgon's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 11,
+    "above Castle": 50,
+    "null": 44,
+    "Baalzebub's lair": 1,
+    "Asmodeus' lair": 1,
+    "Orcus Town": 1
+   }
+  },
+  "lava_burn": {
+   "ascended": {
+    "Vibrating square level": 1,
+    "Gehennom maze": 11
+   },
+   "near": {
+    "Gehennom maze": 14
+   }
+  },
+  "wrenching": {
+   "ascended": {
+    "null": 49,
+    "above Castle": 108,
+    "Gehennom maze": 147,
+    "Vibrating square level": 3,
+    "Orcus Town": 12,
+    "Wizard's tower (bottom)": 4,
+    "Vlad's Tower": 1,
+    "Valley": 4,
+    "Baalzebub's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 77,
+    "Asmodeus' lair": 9,
+    "null": 49,
+    "above Castle": 113,
+    "Vibrating square level": 2,
+    "Vlad's Tower": 2,
+    "Sanctum": 2,
+    "Orcus Town": 2,
+    "Valley": 1
+   }
+  },
+  "drowning": {
+   "ascended": {
+    "null": 7,
+    "Vibrating square level": 28,
+    "Gehennom maze": 15,
+    "Juiblex' swamp": 1,
+    "Plane of water": 20,
+    "Sanctum": 3,
+    "above Castle": 1
+   },
+   "near": {
+    "Castle": 8,
+    "Baalzebub's lair": 2,
+    "Vlad's Tower": 1,
+    "Vibrating square level": 3,
+    "null": 56,
+    "Sanctum": 1,
+    "above Castle": 4,
+    "Juiblex' swamp": 1,
+    "Wizard's tower (bottom)": 1,
+    "Gehennom maze": 1
+   }
+  },
+  "levelport_arrive": {
+   "ascended": {
+    "null": 50,
+    "above Castle": 101,
+    "Valley": 68,
+    "Gehennom maze": 114,
+    "Vibrating square level": 104,
+    "Wizard's tower (bottom)": 35,
+    "Castle": 18,
+    "Orcus Town": 8,
+    "Dispater's lair": 2,
+    "Juiblex' swamp": 1,
+    "Yeenoghu's lair": 3,
+    "Vlad's Tower": 15,
+    "Asmodeus' lair": 4,
+    "Baalzebub's lair": 1
+   },
+   "near": {
+    "Castle": 1,
+    "Gehennom maze": 18,
+    "null": 62,
+    "above Castle": 86,
+    "Baalzebub's lair": 1,
+    "Wizard's tower (bottom)": 2,
+    "Vibrating square level": 10,
+    "Valley": 12,
+    "Sanctum": 3
+   }
+  },
+  "bell_pickup": {
+   "ascended": {
+    "Vibrating square level": 31,
+    "Orcus Town": 13,
+    "Gehennom maze": 25,
+    "Plane of fire": 4,
+    "null": 21,
+    "above Castle": 65,
+    "Wizard's tower (bottom)": 3,
+    "Plane of astral": 14,
+    "Plane of water": 8,
+    "Valley": 2,
+    "Sanctum": 6,
+    "Baalzebub's lair": 1,
+    "Vlad's Tower": 2,
+    "Castle": 4,
+    "Plane of air": 1,
+    "Plane of earth": 2
+   },
+   "near": {
+    "Castle": 5,
+    "Gehennom maze": 13,
+    "Asmodeus' lair": 1,
+    "above Castle": 17,
+    "null": 4,
+    "Wizard's tower (bottom)": 3,
+    "Valley": 5,
+    "Vlad's Tower": 1
+   }
+  },
+  "magic_mapping": {
+   "ascended": {
+    "null": 14,
+    "Gehennom maze": 267,
+    "Wizard's tower (bottom)": 21,
+    "Vibrating square level": 20,
+    "Plane of earth": 12,
+    "Plane of fire": 17,
+    "above Castle": 47,
+    "Juiblex' swamp": 8,
+    "Baalzebub's lair": 3,
+    "Orcus Town": 23,
+    "Plane of water": 27,
+    "Plane of astral": 5,
+    "Vlad's Tower": 16,
+    "Asmodeus' lair": 2,
+    "Castle": 1
+   },
+   "near": {
+    "Gehennom maze": 68,
+    "null": 31,
+    "above Castle": 26,
+    "Vibrating square level": 4,
+    "Sanctum": 2,
+    "Plane of earth": 5,
+    "Vlad's Tower": 3,
+    "Wizard's tower (bottom)": 1,
+    "Castle": 3,
+    "Orcus Town": 2,
+    "Juiblex' swamp": 1,
+    "Plane of water": 1
+   }
+  },
+  "wiz_killed_msg": {
+   "ascended": {
+    "Sanctum": 72,
+    "Gehennom maze": 159,
+    "null": 40,
+    "Plane of earth": 225,
+    "Plane of fire": 14,
+    "Wizard's tower (bottom)": 113,
+    "Valley": 13,
+    "above Castle": 169,
+    "Plane of water": 11,
+    "Plane of air": 22,
+    "Baalzebub's lair": 1,
+    "Castle": 16,
+    "Vibrating square level": 20,
+    "Plane of astral": 3,
+    "Orcus Town": 1
+   },
+   "near": {
+    "Wizard's tower (bottom)": 18,
+    "Vibrating square level": 4,
+    "Plane of earth": 24,
+    "Plane of air": 4,
+    "Gehennom maze": 12,
+    "Castle": 3,
+    "above Castle": 14,
+    "Sanctum": 7,
+    "null": 3,
+    "Valley": 5
+   }
+  },
+  "wiz_nervous": {
+   "ascended": {
+    "Vibrating square level": 9,
+    "Sanctum": 121,
+    "Gehennom maze": 353,
+    "null": 160,
+    "Plane of air": 52,
+    "Plane of water": 56,
+    "Plane of astral": 49,
+    "Orcus Town": 2,
+    "Valley": 62,
+    "Plane of earth": 47,
+    "Plane of fire": 14,
+    "above Castle": 286,
+    "Asmodeus' lair": 3,
+    "Wizard's tower (bottom)": 19,
+    "Castle": 19,
+    "Juiblex' swamp": 2,
+    "Yeenoghu's lair": 3,
+    "Baalzebub's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 44,
+    "Sanctum": 27,
+    "above Castle": 28,
+    "Plane of air": 2,
+    "Vibrating square level": 4,
+    "Baalzebub's lair": 1,
+    "Castle": 3,
+    "Plane of earth": 7,
+    "Plane of fire": 5,
+    "Valley": 4,
+    "Plane of astral": 1,
+    "Yeenoghu's lair": 6,
+    "null": 2,
+    "Plane of water": 2
+   }
+  },
+  "lava_freezes": {
+   "ascended": {
+    "Gehennom maze": 88,
+    "Plane of fire": 18,
+    "Vibrating square level": 14,
+    "Baalzebub's lair": 1,
+    "Dispater's lair": 1,
+    "above Castle": 2,
+    "Orcus Town": 2
+   },
+   "near": {
+    "Vibrating square level": 1,
+    "Plane of fire": 1,
+    "Vlad's Tower": 1,
+    "Gehennom maze": 34,
+    "null": 1,
+    "Sanctum": 1
+   }
+  },
+  "vibrating_square": {
+   "ascended": {
+    "Vibrating square level": 202,
+    "above Castle": 15,
+    "Gehennom maze": 8,
+    "Sanctum": 13
+   },
+   "near": {
+    "Vibrating square level": 24,
+    "Sanctum": 11
+   }
+  },
+  "candelabrum_glows": {
+   "ascended": {
+    "Vibrating square level": 112,
+    "Sanctum": 25,
+    "Gehennom maze": 6
+   },
+   "near": {
+    "Vibrating square level": 16,
+    "Sanctum": 7
+   }
+  },
+  "bell_ring": {
+   "ascended": {
+    "Vibrating square level": 94,
+    "Sanctum": 68,
+    "Castle": 1,
+    "Plane of earth": 4,
+    "Gehennom maze": 7,
+    "Plane of astral": 1
+   },
+   "near": {
+    "Vibrating square level": 12,
+    "Sanctum": 9
+   }
+  },
+  "bell_shrill": {
+   "ascended": {
+    "Vibrating square level": 106,
+    "Sanctum": 36,
+    "Gehennom maze": 5
+   },
+   "near": {
+    "Vibrating square level": 13,
+    "Sanctum": 8
+   }
+  },
+  "book_read": {
+   "ascended": {
+    "Vibrating square level": 97,
+    "Sanctum": 49,
+    "Gehennom maze": 1,
+    "null": 2
+   },
+   "near": {
+    "Vibrating square level": 13,
+    "Sanctum": 7
+   }
+  },
+  "wiz_curse_glow": {
+   "ascended": {
+    "Sanctum": 60,
+    "Plane of air": 23,
+    "Gehennom maze": 187,
+    "above Castle": 128,
+    "null": 77,
+    "Plane of water": 29,
+    "Plane of fire": 4,
+    "Valley": 27,
+    "Plane of earth": 26,
+    "Plane of astral": 17,
+    "Baalzebub's lair": 8,
+    "Dispater's lair": 1,
+    "Vibrating square level": 10,
+    "Juiblex' swamp": 2,
+    "Castle": 6,
+    "Orcus Town": 2,
+    "Wizard's tower (bottom)": 6
+   },
+   "near": {
+    "Sanctum": 8,
+    "above Castle": 35,
+    "Gehennom maze": 41,
+    "Valley": 2,
+    "Baalzebub's lair": 1,
+    "Plane of earth": 7,
+    "Plane of fire": 6,
+    "Wizard's tower (bottom)": 2,
+    "Plane of air": 2,
+    "Plane of water": 2,
+    "null": 1,
+    "Vibrating square level": 1
+   }
+  },
+  "book_scorched": {
+   "ascended": {
+    "Sanctum": 201,
+    "Gehennom maze": 270,
+    "null": 2,
+    "Plane of fire": 81,
+    "Plane of astral": 17,
+    "Vibrating square level": 49,
+    "Wizard's tower (bottom)": 19,
+    "Plane of air": 19,
+    "Dispater's lair": 2,
+    "Juiblex' swamp": 13,
+    "Orcus Town": 18,
+    "Valley": 7,
+    "Castle": 2,
+    "Plane of water": 7,
+    "above Castle": 4,
+    "Yeenoghu's lair": 1
+   },
+   "near": {
+    "Vibrating square level": 6,
+    "Sanctum": 29,
+    "Gehennom maze": 35,
+    "above Castle": 3,
+    "Plane of fire": 31,
+    "Plane of water": 1,
+    "Plane of astral": 1,
+    "Yeenoghu's lair": 3,
+    "null": 1
+   }
+  },
+  "wiz_appears": {
+   "ascended": {
+    "Sanctum": 56,
+    "Gehennom maze": 128,
+    "null": 43,
+    "Plane of earth": 202,
+    "Plane of fire": 14,
+    "Wizard's tower (bottom)": 46,
+    "Valley": 11,
+    "above Castle": 133,
+    "Plane of water": 11,
+    "Plane of air": 20,
+    "Castle": 14,
+    "Plane of astral": 3,
+    "Vibrating square level": 6,
+    "Juiblex' swamp": 1,
+    "Orcus Town": 1
+   },
+   "near": {
+    "Vibrating square level": 7,
+    "Wizard's tower (bottom)": 7,
+    "Plane of earth": 20,
+    "Plane of air": 3,
+    "Valley": 5,
+    "Gehennom maze": 14,
+    "above Castle": 14,
+    "Castle": 4,
+    "Sanctum": 6,
+    "null": 1
+   }
+  },
+  "priest_summons_insects": {
+   "ascended": {
+    "Sanctum": 1216,
+    "Plane of astral": 1021,
+    "Plane of fire": 4,
+    "above Castle": 1
+   },
+   "near": {
+    "Sanctum": 174,
+    "Plane of astral": 45,
+    "Yeenoghu's lair": 51
+   }
+  },
+  "prince_fight_yeenoghu": {
+   "ascended": {
+    "Sanctum": 126,
+    "Yeenoghu's lair": 92,
+    "above Castle": 3,
+    "Gehennom maze": 34,
+    "Vlad's Tower": 17,
+    "Orcus Town": 49,
+    "Vibrating square level": 4,
+    "Baalzebub's lair": 29
+   },
+   "near": {
+    "Valley": 58,
+    "Gehennom maze": 243,
+    "Yeenoghu's lair": 70,
+    "Vlad's Tower": 3,
+    "Sanctum": 79,
+    "above Castle": 50,
+    "Castle": 38
+   }
+  },
+  "plane_earth": {
+   "ascended": {
+    "Plane of earth": 377,
+    "above Castle": 2
+   },
+   "near": {
+    "Plane of earth": 43
+   }
+  },
+  "plane_air": {
+   "ascended": {
+    "Plane of air": 453,
+    "above Castle": 2
+   },
+   "near": {
+    "Plane of air": 40
+   }
+  },
+  "candles_seven": {
+   "ascended": {
+    "Vibrating square level": 21,
+    "Sanctum": 1,
+    "Wizard's tower (bottom)": 2,
+    "Vlad's Tower": 1,
+    "null": 1,
+    "Plane of astral": 1
+   },
+   "near": {
+    "Vibrating square level": 1,
+    "Sanctum": 1,
+    "Gehennom maze": 1
+   }
+  },
+  "conflict_on": {
+   "ascended": {
+    "Sanctum": 119,
+    "Gehennom maze": 168,
+    "null": 70,
+    "Plane of earth": 43,
+    "Plane of air": 36,
+    "Plane of astral": 71,
+    "Vlad's Tower": 6,
+    "Wizard's tower (bottom)": 35,
+    "Vibrating square level": 39,
+    "above Castle": 50,
+    "Orcus Town": 6,
+    "Valley": 9,
+    "Plane of fire": 14,
+    "Plane of water": 29,
+    "Dispater's lair": 2,
+    "Castle": 5,
+    "Baalzebub's lair": 2,
+    "Demogorgon's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 28,
+    "Plane of air": 2,
+    "Plane of fire": 8,
+    "Wizard's tower (bottom)": 6,
+    "Sanctum": 7,
+    "Vibrating square level": 5,
+    "Plane of astral": 8,
+    "above Castle": 11,
+    "null": 70,
+    "Valley": 19,
+    "Castle": 32,
+    "Plane of earth": 4,
+    "Yeenoghu's lair": 1
+   }
+  },
+  "conflict_off": {
+   "ascended": {
+    "Sanctum": 44,
+    "Gehennom maze": 120,
+    "Plane of earth": 9,
+    "Plane of air": 12,
+    "Plane of astral": 44,
+    "Wizard's tower (bottom)": 23,
+    "Vibrating square level": 41,
+    "Orcus Town": 3,
+    "Vlad's Tower": 3,
+    "Valley": 4,
+    "above Castle": 24,
+    "Plane of water": 19,
+    "null": 36,
+    "Dispater's lair": 1,
+    "Castle": 15,
+    "Plane of fire": 6,
+    "Baalzebub's lair": 1,
+    "Demogorgon's lair": 1
+   },
+   "near": {
+    "Gehennom maze": 13,
+    "Plane of fire": 5,
+    "Wizard's tower (bottom)": 5,
+    "Vibrating square level": 7,
+    "above Castle": 5,
+    "Sanctum": 3,
+    "null": 40,
+    "Valley": 11,
+    "Plane of astral": 2,
+    "Castle": 18,
+    "Plane of earth": 2
+   }
+  },
+  "candelabrum_pickup": {
+   "ascended": {
+    "Gehennom maze": 28,
+    "null": 25,
+    "above Castle": 84,
+    "Vlad's Tower": 10,
+    "Orcus Town": 2,
+    "Plane of astral": 17,
+    "Plane of water": 4,
+    "Wizard's tower (bottom)": 3,
+    "Sanctum": 15,
+    "Plane of earth": 4,
+    "Vibrating square level": 12,
+    "Valley": 3,
+    "Plane of fire": 4,
+    "Yeenoghu's lair": 1,
+    "Castle": 4,
+    "Plane of air": 1,
+    "Juiblex' swamp": 2,
+    "Asmodeus' lair": 6
+   },
+   "near": {
+    "above Castle": 6,
+    "Gehennom maze": 6,
+    "null": 7,
+    "Vibrating square level": 1,
+    "Wizard's tower (bottom)": 1,
+    "Sanctum": 2,
+    "Vlad's Tower": 1
+   }
+  },
+  "book_pickup": {
+   "ascended": {
+    "Gehennom maze": 6,
+    "null": 7,
+    "Vibrating square level": 15,
+    "Wizard's tower (bottom)": 27,
+    "above Castle": 43,
+    "Sanctum": 18,
+    "Valley": 3,
+    "Plane of astral": 6,
+    "Plane of earth": 1,
+    "Castle": 5,
+    "Plane of water": 3
+   },
+   "near": {
+    "Wizard's tower (bottom)": 8,
+    "Vibrating square level": 6,
+    "Gehennom maze": 1,
+    "above Castle": 3,
+    "Sanctum": 6
+   }
+  },
+  "wiz_blinks": {
+   "ascended": {
+    "Plane of earth": 231,
+    "Plane of fire": 5,
+    "Wizard's tower (bottom)": 80,
+    "Sanctum": 106,
+    "Gehennom maze": 174,
+    "null": 46,
+    "Plane of water": 17,
+    "Plane of air": 46,
+    "Castle": 3,
+    "above Castle": 109,
+    "Valley": 10,
+    "Vibrating square level": 20,
+    "Plane of astral": 3,
+    "Juiblex' swamp": 1,
+    "Yeenoghu's lair": 2
+   },
+   "near": {
+    "Gehennom maze": 104,
+    "Vibrating square level": 7,
+    "Plane of earth": 12,
+    "Plane of air": 2,
+    "Valley": 46,
+    "Wizard's tower (bottom)": 25,
+    "Castle": 13,
+    "above Castle": 29,
+    "null": 21,
+    "Sanctum": 6
+   }
+  },
+  "plane_water": {
+   "ascended": {
+    "Plane of water": 207,
+    "Plane of fire": 1,
+    "above Castle": 1
+   },
+   "near": {
+    "Plane of water": 18
+   }
+  },
+  "plane_astral": {
+   "ascended": {
+    "Plane of astral": 496,
+    "Plane of fire": 3,
+    "above Castle": 3
+   },
+   "near": {
+    "Plane of astral": 42
+   }
+  },
+  "rider_killed_msg": {
+   "ascended": {
+    "Plane of astral": 831,
+    "Plane of fire": 3
+   },
+   "near": {
+    "Plane of astral": 53
+   }
+  },
+  "levelport_trap": {
+   "ascended": {
+    "null": 36,
+    "above Castle": 85,
+    "Vibrating square level": 6,
+    "Gehennom maze": 81,
+    "Orcus Town": 11,
+    "Wizard's tower (bottom)": 2,
+    "Asmodeus' lair": 3
+   },
+   "near": {
+    "null": 72,
+    "above Castle": 104,
+    "Vibrating square level": 3,
+    "Gehennom maze": 49,
+    "Asmodeus' lair": 1,
+    "Orcus Town": 1
+   }
+  },
+  "wiz_revive_taunt": {
+   "ascended": {
+    "Plane of earth": 208,
+    "Plane of fire": 11,
+    "Sanctum": 48,
+    "Gehennom maze": 118,
+    "Valley": 14,
+    "above Castle": 133,
+    "null": 47,
+    "Plane of water": 11,
+    "Plane of air": 12,
+    "Castle": 12,
+    "Wizard's tower (bottom)": 24,
+    "Plane of astral": 3,
+    "Vibrating square level": 5,
+    "Juiblex' swamp": 1,
+    "Orcus Town": 1,
+    "Yeenoghu's lair": 1
+   },
+   "near": {
+    "Plane of earth": 21,
+    "Vibrating square level": 6,
+    "Gehennom maze": 12,
+    "above Castle": 13,
+    "Castle": 3,
+    "Sanctum": 6,
+    "Valley": 4,
+    "Wizard's tower (bottom)": 2,
+    "Plane of air": 1
+   }
+  },
+  "angel_curses": {
+   "ascended": {
+    "Plane of astral": 1447,
+    "Plane of fire": 2
+   },
+   "near": {
+    "Plane of astral": 122
+   }
+  },
+  "protection_reward": {
+   "ascended": {
+    "above Castle": 73,
+    "Valley": 23,
+    "null": 64
+   },
+   "near": {
+    "above Castle": 47,
+    "null": 49,
+    "Valley": 2
+   }
+  },
+  "boulder_lava": {
+   "ascended": {
+    "Gehennom maze": 122,
+    "Plane of fire": 41,
+    "Wizard's tower (bottom)": 13,
+    "Orcus Town": 13,
+    "Juiblex' swamp": 1,
+    "Dispater's lair": 1,
+    "Valley": 4,
+    "above Castle": 11,
+    "Vibrating square level": 1,
+    "Asmodeus' lair": 1
+   },
+   "near": {
+    "Gehennom maze": 82,
+    "Plane of fire": 7,
+    "Vibrating square level": 1,
+    "null": 4,
+    "Asmodeus' lair": 9,
+    "Yeenoghu's lair": 1
+   }
+  },
+  "vlad_seen": {
+   "ascended": {
+    "Vlad's Tower": 924,
+    "Gehennom maze": 76,
+    "Sanctum": 1,
+    "Wizard's tower (bottom)": 1,
+    "Vibrating square level": 1,
+    "Orcus Town": 14,
+    "above Castle": 36
+   },
+   "near": {
+    "Vlad's Tower": 76
+   }
+  },
+  "vlad_killed_msg": {
+   "ascended": {
+    "Vlad's Tower": 33,
+    "Gehennom maze": 6,
+    "above Castle": 1
+   },
+   "near": {
+    "Vlad's Tower": 2
+   }
+  },
+  "invocation_amiss": {
+   "ascended": {
+    "Vibrating square level": 3
+   },
+   "near": {
+    "Vibrating square level": 1
+   }
+  },
+  "sanctum_enter": {
+   "ascended": {
+    "Sanctum": 109
+   },
+   "near": {
+    "Sanctum": 14
+   }
+  },
+  "demon_vanishes_bribed": {
+   "ascended": {
+    "Gehennom maze": 34
+   },
+   "near": {
+    "Gehennom maze": 15,
+    "Vlad's Tower": 1
+   }
+  },
+  "prince_fight_orcus": {
+   "ascended": {
+    "Orcus Town": 184,
+    "Gehennom maze": 57,
+    "Vlad's Tower": 20
+   },
+   "near": {
+    "Gehennom maze": 189,
+    "Vlad's Tower": 7,
+    "Orcus Town": 31,
+    "Sanctum": 15
+   }
+  },
+  "mapping_blocked": {
+   "ascended": {
+    "Gehennom maze": 1
+   },
+   "near": {
+    "Vlad's Tower": 1,
+    "Gehennom maze": 1
+   }
+  },
+  "moloch_priest_intones": {
+   "ascended": {
+    "Valley": 238,
+    "above Castle": 3,
+    "Gehennom maze": 7,
+    "Castle": 13,
+    "null": 2
+   },
+   "near": {
+    "Valley": 101,
+    "null": 9,
+    "Gehennom maze": 4
+   }
+  },
+  "death_touch": {
+   "ascended": {
+    "Plane of astral": 246,
+    "Plane of fire": 1
+   },
+   "near": {
+    "Plane of astral": 35
+   }
+  },
+  "wiz_laugh": {
+   "ascended": {
+    "Gehennom maze": 5,
+    "Plane of earth": 3,
+    "Plane of air": 2,
+    "Sanctum": 3,
+    "Vibrating square level": 5,
+    "Wizard's tower (bottom)": 2,
+    "above Castle": 10,
+    "Plane of water": 1,
+    "null": 6
+   },
+   "near": {
+    "null": 2,
+    "above Castle": 1
+   }
+  },
+  "wiz_relinquish": {
+   "ascended": {
+    "Gehennom maze": 2,
+    "Plane of air": 1,
+    "null": 1
+   },
+   "near": {}
+  },
+  "pestilence_touch": {
+   "ascended": {
+    "Plane of astral": 109,
+    "Plane of fire": 1
+   },
+   "near": {
+    "Plane of astral": 19
+   }
+  },
+  "prince_fight_baalzebub": {
+   "ascended": {
+    "Gehennom maze": 18,
+    "Baalzebub's lair": 30,
+    "Vlad's Tower": 4,
+    "Asmodeus' lair": 4,
+    "Demogorgon's lair": 2
+   },
+   "near": {
+    "Gehennom maze": 34,
+    "Baalzebub's lair": 47,
+    "Asmodeus' lair": 8,
+    "Juiblex' swamp": 10
+   }
+  },
+  "juiblex_engulfs": {
+   "ascended": {
+    "Juiblex' swamp": 13,
+    "Gehennom maze": 1
+   },
+   "near": {
+    "Gehennom maze": 6,
+    "Juiblex' swamp": 23,
+    "Castle": 1
+   }
+  },
+  "moloch_donation": {
+   "ascended": {
+    "Valley": 61,
+    "Gehennom maze": 3
+   },
+   "near": {
+    "Valley": 39,
+    "null": 3
+   }
+  },
+  "demon_scowls": {
+   "ascended": {
+    "Gehennom maze": 3
+   },
+   "near": {}
+  },
+  "demon_summon_pay": {
+   "ascended": {
+    "null": 1
+   },
+   "near": {}
+  },
+  "geh_prayer_blocked": {
+   "ascended": {
+    "Asmodeus' lair": 1,
+    "Baalzebub's lair": 1
+   },
+   "near": {
+    "Valley": 1
+   }
+  }
+ },
+ "traverse": {
+  "ascended": {
+   "moves": {
+    "down1": 2091,
+    "up1": 3203,
+    "up2+": 89,
+    "down2+": 301
+   },
+   "pet_at_change": {
+    "nopet": 4787,
+    "pet": 897
+   },
+   "down_methods": {
+    "stairs/other": 1912,
+    "dug a hole": 54,
+    "level teleport": 352,
+    "trap door": 74
+   },
+   "ups": 3292,
+   "downs": 2392,
+   "entry_method": {
+    "other/unseen": 49,
+    "level teleport": 21,
+    "trap door": 17
+   },
+   "camp_stays_ge2500": 1,
+   "stay_all_q": [
+    6,
+    24,
+    59
+   ],
+   "n_stays": 5684,
+   "stay_by_rel_depth": {
+    "0": {
+     "n": 236,
+     "q": [
+      5,
+      94,
+      118
+     ]
+    },
+    "1": {
+     "n": 195,
+     "q": [
+      4,
+      18,
+      68
+     ]
+    },
+    "2": {
+     "n": 192,
+     "q": [
+      7,
+      18,
+      82
+     ]
+    },
+    "3": {
+     "n": 203,
+     "q": [
+      6,
+      20,
+      63
+     ]
+    },
+    "4": {
+     "n": 198,
+     "q": [
+      6,
+      22,
+      58
+     ]
+    },
+    "5": {
+     "n": 211,
+     "q": [
+      8,
+      40,
+      58
+     ]
+    },
+    "6": {
+     "n": 233,
+     "q": [
+      9,
+      38,
+      69
+     ]
+    },
+    "7": {
+     "n": 283,
+     "q": [
+      5,
+      22,
+      58
+     ]
+    },
+    "8": {
+     "n": 309,
+     "q": [
+      5,
+      24,
+      53
+     ]
+    },
+    "9": {
+     "n": 320,
+     "q": [
+      5,
+      21,
+      58
+     ]
+    },
+    "10": {
+     "n": 335,
+     "q": [
+      5,
+      18,
+      49
+     ]
+    },
+    "11": {
+     "n": 312,
+     "q": [
+      8,
+      29,
+      55
+     ]
+    },
+    "12": {
+     "n": 302,
+     "q": [
+      11,
+      34,
+      57
+     ]
+    },
+    "13": {
+     "n": 288,
+     "q": [
+      7,
+      30,
+      58
+     ]
+    },
+    "14": {
+     "n": 306,
+     "q": [
+      9,
+      34,
+      53
+     ]
+    },
+    "15": {
+     "n": 302,
+     "q": [
+      7,
+      24,
+      52
+     ]
+    },
+    "16": {
+     "n": 291,
+     "q": [
+      7,
+      19,
+      41
+     ]
+    },
+    "17": {
+     "n": 276,
+     "q": [
+      6,
+      21,
+      47
+     ]
+    },
+    "18": {
+     "n": 273,
+     "q": [
+      6,
+      18,
+      43
+     ]
+    },
+    "19": {
+     "n": 233,
+     "q": [
+      3,
+      19,
+      41
+     ]
+    },
+    "20": {
+     "n": 192,
+     "q": [
+      6,
+      22,
+      65
+     ]
+    },
+    "21": {
+     "n": 119,
+     "q": [
+      13,
+      31,
+      91
+     ]
+    },
+    "22": {
+     "n": 61,
+     "q": [
+      21,
+      38,
+      292
+     ]
+    },
+    "23": {
+     "n": 14,
+     "q": [
+      191,
+      334,
+      506
+     ]
+    }
+   },
+   "camp_examples": [
+    [
+     "rschaff",
+     33,
+     "Asmodeus' lair",
+     5028
+    ]
+   ]
+  },
+  "near": {
+   "moves": {
+    "down1": 671,
+    "up1": 614,
+    "down2+": 72,
+    "up2+": 21
+   },
+   "pet_at_change": {
+    "pet": 412,
+    "nopet": 966
+   },
+   "down_methods": {
+    "dug a hole": 19,
+    "stairs/other": 609,
+    "level teleport": 75,
+    "trap door": 40
+   },
+   "ups": 635,
+   "downs": 743,
+   "entry_method": {
+    "hole dug": 1,
+    "other/unseen": 54,
+    "trap door": 16,
+    "level teleport": 4
+   },
+   "camp_stays_ge2500": 1,
+   "stay_all_q": [
+    11,
+    38,
+    115
+   ],
+   "n_stays": 1325,
+   "stay_by_rel_depth": {
+    "0": {
+     "n": 78,
+     "q": [
+      29,
+      131,
+      181
+     ]
+    },
+    "1": {
+     "n": 72,
+     "q": [
+      8,
+      37,
+      143
+     ]
+    },
+    "2": {
+     "n": 80,
+     "q": [
+      9,
+      23,
+      98
+     ]
+    },
+    "3": {
+     "n": 73,
+     "q": [
+      8,
+      29,
+      99
+     ]
+    },
+    "4": {
+     "n": 61,
+     "q": [
+      18,
+      53,
+      112
+     ]
+    },
+    "5": {
+     "n": 58,
+     "q": [
+      30,
+      75,
+      155
+     ]
+    },
+    "6": {
+     "n": 58,
+     "q": [
+      19,
+      50,
+      128
+     ]
+    },
+    "7": {
+     "n": 69,
+     "q": [
+      12,
+      26,
+      96
+     ]
+    },
+    "8": {
+     "n": 74,
+     "q": [
+      6,
+      38,
+      75
+     ]
+    },
+    "9": {
+     "n": 69,
+     "q": [
+      13,
+      50,
+      112
+     ]
+    },
+    "10": {
+     "n": 90,
+     "q": [
+      8,
+      36,
+      125
+     ]
+    },
+    "11": {
+     "n": 73,
+     "q": [
+      16,
+      43,
+      115
+     ]
+    },
+    "12": {
+     "n": 55,
+     "q": [
+      12,
+      33,
+      67
+     ]
+    },
+    "13": {
+     "n": 55,
+     "q": [
+      11,
+      45,
+      79
+     ]
+    },
+    "14": {
+     "n": 53,
+     "q": [
+      14,
+      34,
+      69
+     ]
+    },
+    "15": {
+     "n": 50,
+     "q": [
+      12,
+      25,
+      54
+     ]
+    },
+    "16": {
+     "n": 55,
+     "q": [
+      9,
+      25,
+      53
+     ]
+    },
+    "17": {
+     "n": 56,
+     "q": [
+      8,
+      32,
+      60
+     ]
+    },
+    "18": {
+     "n": 51,
+     "q": [
+      10,
+      26,
+      127
+     ]
+    },
+    "19": {
+     "n": 32,
+     "q": [
+      13,
+      30,
+      66
+     ]
+    },
+    "20": {
+     "n": 29,
+     "q": [
+      6,
+      19,
+      58
+     ]
+    },
+    "21": {
+     "n": 22,
+     "q": [
+      12,
+      19,
+      53
+     ]
+    },
+    "22": {
+     "n": 9,
+     "q": [
+      26,
+      61,
+      319
+     ]
+    }
+   },
+   "camp_examples": [
+    [
+     "Jamcb",
+     36,
+     "Vlad's Tower",
+     2934
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,9046 @@
+{
+ "groups": {
+  "ascended": {
+   "accounts": 112,
+   "accounts_1k": 100,
+   "pieces": 547,
+   "prayers": 310,
+   "top_acct_share": 0.3,
+   "top3_share": 0.484,
+   "obs_turns": 2277662,
+   "rate_pooled": [
+    0.136,
+    310,
+    2272888
+   ],
+   "rate_pooled_ci": [
+    0.096,
+    0.182
+   ],
+   "rate_median_acct": 0.0,
+   "share_accounts_any": 0.46,
+   "stage": {
+    "0-5k": {
+     "accounts": 62,
+     "rate": 0.171,
+     "prayers": 92,
+     "obs": 536757,
+     "ci": [
+      0.126,
+      0.234
+     ],
+     "share_any": 0.532
+    },
+    "5-10k": {
+     "accounts": 38,
+     "rate": 0.177,
+     "prayers": 56,
+     "obs": 316750,
+     "ci": [
+      0.143,
+      0.235
+     ],
+     "share_any": 0.684
+    },
+    "10-15k": {
+     "accounts": 26,
+     "rate": 0.182,
+     "prayers": 37,
+     "obs": 203072,
+     "ci": [
+      0.11,
+      0.294
+     ],
+     "share_any": 0.5
+    },
+    "15-30k": {
+     "accounts": 21,
+     "rate": 0.103,
+     "prayers": 35,
+     "obs": 339986,
+     "ci": [
+      0.053,
+      0.189
+     ],
+     "share_any": 0.571
+    },
+    "30k+": {
+     "accounts": 61,
+     "rate": 0.102,
+     "prayers": 89,
+     "obs": 871068,
+     "ci": [
+      0.034,
+      0.167
+     ],
+     "share_any": 0.213
+    }
+   },
+   "band": {
+    "1-4": {
+     "accounts": 78,
+     "rate": 0.182,
+     "prayers": 112,
+     "obs": 614830,
+     "ci": [
+      0.13,
+      0.252
+     ]
+    },
+    "5-9": {
+     "accounts": 51,
+     "rate": 0.205,
+     "prayers": 142,
+     "obs": 693330,
+     "ci": [
+      0.129,
+      0.321
+     ]
+    },
+    "10-14": {
+     "accounts": 28,
+     "rate": 0.152,
+     "prayers": 33,
+     "obs": 217624,
+     "ci": [
+      0.044,
+      0.289
+     ]
+    },
+    "15-19": {
+     "accounts": 15,
+     "rate": 0.052,
+     "prayers": 5,
+     "obs": 96056,
+     "ci": [
+      0.009,
+      0.087
+     ]
+    },
+    "20-25": {
+     "accounts": 14,
+     "rate": 0.138,
+     "prayers": 12,
+     "obs": 87009,
+     "ci": [
+      0.052,
+      0.23
+     ]
+    },
+    "26+": {
+     "accounts": 44,
+     "rate": 0.002,
+     "prayers": 1,
+     "obs": 497842,
+     "ci": [
+      0.0,
+      0.006
+     ]
+    }
+   },
+   "kind": {
+    "safe": 298,
+    "unknown": 2,
+    "pleased_no_light": 6,
+    "bad": 4
+   },
+   "kind_share_accounts": {},
+   "trouble_fixed_good": {
+    "minor_trouble": 61,
+    "low_hp": 36,
+    "no_trouble_seen": 159,
+    "other_major": 4,
+    "weak_hunger": 44
+   },
+   "out_counts": {
+    "shimmer": 298,
+    "well_pleased": 221,
+    "finish": 305,
+    "fix_hp": 35,
+    "weapon_glow": 11,
+    "altar_pot": 145,
+    "tune_hint": 9,
+    "golden": 46,
+    "fix_stone": 1,
+    "fix_poison": 32,
+    "crown": 9,
+    "fix_cursed": 14,
+    "fix_hunger": 42,
+    "displeased": 4,
+    "fix_minor": 2,
+    "spell_gift": 15,
+    "blue_aura": 22,
+    "gift": 4,
+    "pleased": 13,
+    "fix_blind": 4,
+    "fix_sick": 4,
+    "tune_music": 2,
+    "satisfied": 2,
+    "fix_str": 1
+   },
+   "hp_known": 310,
+   "critical_share": 0.119,
+   "hp_frac_quartiles": [
+    0.93,
+    1.0,
+    1.0
+   ],
+   "hunger_at_prayer": {
+    "H": 31,
+    "none": 246,
+    "W": 25,
+    "F": 8
+   },
+   "per_account_median_share": {
+    "critical_hp": 0.0,
+    "hunger_weak_or_faint": 0.0,
+    "safe": 1.0,
+    "bad": 0.0
+   },
+   "reason": {
+    "minor_trouble": 62,
+    "low_hp": 37,
+    "no_trouble_seen": 163,
+    "other_major": 4,
+    "weak_hunger": 44
+   },
+   "reason_share_accounts": {
+    "low_hp": 0.435,
+    "weak_hunger": 0.37,
+    "minor_trouble": 0.5,
+    "other_major": 0.087,
+    "no_trouble_seen": 0.696
+   },
+   "reason_mean_acct_frac": {
+    "low_hp": 0.176,
+    "weak_hunger": 0.171,
+    "minor_trouble": 0.194,
+    "other_major": 0.035,
+    "no_trouble_seen": 0.424
+   },
+   "accounts_with_prayers": 46,
+   "gaps": {
+    "n": 202,
+    "median": 2126,
+    "lt300": 19,
+    "b300_700": 22,
+    "b700_1100": 20,
+    "gt1100": 141
+   },
+   "gehennom_msgs": 0,
+   "prayers_dlvl26plus": 1,
+   "crown": 9,
+   "tune_hint": 9,
+   "altar_water_prayers": 145,
+   "healed_after": [
+    35,
+    37
+   ],
+   "gifts": {
+    "my protection": 4
+   },
+   "luck_msgs": {
+    "full_moon": 59,
+    "pray_confirm": 360,
+    "new_moon": 66,
+    "sac_flash": 1998,
+    "hopeful": 655,
+    "clover": 304,
+    "reconcile": 92,
+    "murderer": 14
+   },
+   "luck_accounts": {
+    "full_moon": 23,
+    "pray_confirm": 45,
+    "new_moon": 20,
+    "sac_flash": 53,
+    "hopeful": 29,
+    "clover": 34,
+    "reconcile": 18,
+    "murderer": 9
+   }
+  },
+  "near": {
+   "accounts": 202,
+   "accounts_1k": 165,
+   "pieces": 524,
+   "prayers": 483,
+   "top_acct_share": 0.273,
+   "top3_share": 0.346,
+   "obs_turns": 2187651,
+   "rate_pooled": [
+    0.22,
+    478,
+    2174387
+   ],
+   "rate_pooled_ci": [
+    0.161,
+    0.275
+   ],
+   "rate_median_acct": 0.097,
+   "share_accounts_any": 0.564,
+   "stage": {
+    "0-5k": {
+     "accounts": 104,
+     "rate": 0.212,
+     "prayers": 167,
+     "obs": 787493,
+     "ci": [
+      0.173,
+      0.249
+     ],
+     "share_any": 0.596
+    },
+    "5-10k": {
+     "accounts": 58,
+     "rate": 0.199,
+     "prayers": 75,
+     "obs": 377782,
+     "ci": [
+      0.158,
+      0.239
+     ],
+     "share_any": 0.586
+    },
+    "10-15k": {
+     "accounts": 34,
+     "rate": 0.333,
+     "prayers": 60,
+     "obs": 180430,
+     "ci": [
+      0.18,
+      0.454
+     ],
+     "share_any": 0.618
+    },
+    "15-30k": {
+     "accounts": 49,
+     "rate": 0.283,
+     "prayers": 98,
+     "obs": 346602,
+     "ci": [
+      0.131,
+      0.402
+     ],
+     "share_any": 0.429
+    },
+    "30k+": {
+     "accounts": 77,
+     "rate": 0.15,
+     "prayers": 70,
+     "obs": 468206,
+     "ci": [
+      0.076,
+      0.234
+     ],
+     "share_any": 0.312
+    }
+   },
+   "band": {
+    "1-4": {
+     "accounts": 101,
+     "rate": 0.259,
+     "prayers": 156,
+     "obs": 602763,
+     "ci": [
+      0.167,
+      0.351
+     ]
+    },
+    "5-9": {
+     "accounts": 83,
+     "rate": 0.283,
+     "prayers": 213,
+     "obs": 753035,
+     "ci": [
+      0.192,
+      0.357
+     ]
+    },
+    "10-14": {
+     "accounts": 47,
+     "rate": 0.154,
+     "prayers": 37,
+     "obs": 240002,
+     "ci": [
+      0.103,
+      0.208
+     ]
+    },
+    "15-19": {
+     "accounts": 39,
+     "rate": 0.151,
+     "prayers": 21,
+     "obs": 138935,
+     "ci": [
+      0.079,
+      0.257
+     ]
+    },
+    "20-25": {
+     "accounts": 50,
+     "rate": 0.138,
+     "prayers": 20,
+     "obs": 144595,
+     "ci": [
+      0.092,
+      0.188
+     ]
+    },
+    "26+": {
+     "accounts": 54,
+     "rate": 0.05,
+     "prayers": 10,
+     "obs": 199292,
+     "ci": [
+      0.017,
+      0.091
+     ]
+    }
+   },
+   "kind": {
+    "safe": 451,
+    "bad": 8,
+    "unknown": 16,
+    "pleased_no_light": 8
+   },
+   "kind_share_accounts": {},
+   "trouble_fixed_good": {
+    "low_hp": 108,
+    "no_trouble_seen": 133,
+    "minor_trouble": 45,
+    "weak_hunger": 158,
+    "other_major": 15
+   },
+   "out_counts": {
+    "shimmer": 451,
+    "fix_sick": 19,
+    "well_pleased": 282,
+    "golden": 43,
+    "finish": 452,
+    "fix_hp": 89,
+    "altar_pot": 89,
+    "displeased": 7,
+    "fix_poison": 41,
+    "weapon_glow": 7,
+    "fix_hunger": 157,
+    "pleased": 30,
+    "fix_cursed": 20,
+    "fix_strangle": 1,
+    "fix_minor": 4,
+    "gift": 13,
+    "crown": 8,
+    "blue_aura": 20,
+    "spell_gift": 11,
+    "tune_hint": 11,
+    "tune_music": 1,
+    "fix_stone": 4,
+    "fix_blind": 3,
+    "fix_slime": 1,
+    "satisfied": 3,
+    "angered": 1,
+    "fry": 1,
+    "gehennom": 1
+   },
+   "hp_known": 483,
+   "critical_share": 0.242,
+   "hp_frac_quartiles": [
+    0.364,
+    1.0,
+    1.0
+   ],
+   "hunger_at_prayer": {
+    "none": 307,
+    "F": 13,
+    "H": 42,
+    "W": 121
+   },
+   "per_account_median_share": {
+    "critical_hp": 0.25,
+    "hunger_weak_or_faint": 0.0,
+    "safe": 1.0,
+    "bad": 0.0
+   },
+   "reason": {
+    "low_hp": 117,
+    "no_trouble_seen": 143,
+    "minor_trouble": 46,
+    "weak_hunger": 162,
+    "other_major": 15
+   },
+   "reason_share_accounts": {
+    "low_hp": 0.571,
+    "weak_hunger": 0.286,
+    "minor_trouble": 0.296,
+    "other_major": 0.133,
+    "no_trouble_seen": 0.561
+   },
+   "reason_mean_acct_frac": {
+    "low_hp": 0.326,
+    "weak_hunger": 0.151,
+    "minor_trouble": 0.111,
+    "other_major": 0.061,
+    "no_trouble_seen": 0.351
+   },
+   "accounts_with_prayers": 98,
+   "gaps": {
+    "n": 313,
+    "median": 1026,
+    "lt300": 28,
+    "b300_700": 31,
+    "b700_1100": 105,
+    "gt1100": 149
+   },
+   "gehennom_msgs": 1,
+   "prayers_dlvl26plus": 20,
+   "crown": 8,
+   "tune_hint": 11,
+   "altar_water_prayers": 89,
+   "healed_after": [
+    80,
+    117
+   ],
+   "gifts": {
+    "my protection": 4,
+    "Telepathy": 3,
+    "Stealth": 4,
+    "Speed": 2
+   },
+   "luck_msgs": {
+    "pray_confirm": 575,
+    "sac_flash": 2761,
+    "hopeful": 687,
+    "clover": 598,
+    "reconcile": 144,
+    "new_moon": 59,
+    "full_moon": 47,
+    "murderer": 16
+   },
+   "luck_accounts": {
+    "pray_confirm": 92,
+    "sac_flash": 80,
+    "hopeful": 49,
+    "clover": 51,
+    "reconcile": 25,
+    "new_moon": 37,
+    "full_moon": 38,
+    "murderer": 8
+   }
+  },
+  "other": {
+   "accounts": 242,
+   "accounts_1k": 210,
+   "pieces": 688,
+   "prayers": 925,
+   "top_acct_share": 0.117,
+   "top3_share": 0.259,
+   "obs_turns": 3328746,
+   "rate_pooled": [
+    0.277,
+    920,
+    3316965
+   ],
+   "rate_pooled_ci": [
+    0.235,
+    0.316
+   ],
+   "rate_median_acct": 0.161,
+   "share_accounts_any": 0.695,
+   "stage": {
+    "0-5k": {
+     "accounts": 191,
+     "rate": 0.229,
+     "prayers": 507,
+     "obs": 2209897,
+     "ci": [
+      0.201,
+      0.26
+     ],
+     "share_any": 0.66
+    },
+    "5-10k": {
+     "accounts": 117,
+     "rate": 0.37,
+     "prayers": 287,
+     "obs": 776439,
+     "ci": [
+      0.288,
+      0.447
+     ],
+     "share_any": 0.684
+    },
+    "10-15k": {
+     "accounts": 31,
+     "rate": 0.316,
+     "prayers": 52,
+     "obs": 164721,
+     "ci": [
+      0.184,
+      0.437
+     ],
+     "share_any": 0.613
+    },
+    "15-30k": {
+     "accounts": 20,
+     "rate": 0.397,
+     "prayers": 47,
+     "obs": 118424,
+     "ci": [
+      0.04,
+      0.577
+     ],
+     "share_any": 0.25
+    },
+    "30k+": {
+     "accounts": 3,
+     "rate": 0.614,
+     "prayers": 12,
+     "obs": 19546,
+     "ci": [
+      0.0,
+      0.95
+     ],
+     "share_any": 0.333
+    }
+   },
+   "band": {
+    "1-4": {
+     "accounts": 193,
+     "rate": 0.265,
+     "prayers": 527,
+     "obs": 1985230,
+     "ci": [
+      0.211,
+      0.316
+     ]
+    },
+    "5-9": {
+     "accounts": 160,
+     "rate": 0.293,
+     "prayers": 340,
+     "obs": 1160276,
+     "ci": [
+      0.249,
+      0.338
+     ]
+    },
+    "10-14": {
+     "accounts": 34,
+     "rate": 0.307,
+     "prayers": 42,
+     "obs": 136923,
+     "ci": [
+      0.149,
+      0.439
+     ]
+    },
+    "15-19": {
+     "accounts": 1,
+     "rate": 0.0,
+     "prayers": 0,
+     "obs": 1046,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "kind": {
+    "safe": 855,
+    "bad": 37,
+    "pleased_no_light": 14,
+    "unknown": 19
+   },
+   "kind_share_accounts": {},
+   "trouble_fixed_good": {
+    "low_hp": 274,
+    "no_trouble_seen": 150,
+    "weak_hunger": 388,
+    "minor_trouble": 35,
+    "other_major": 22
+   },
+   "out_counts": {
+    "shimmer": 855,
+    "well_pleased": 577,
+    "fix_hp": 254,
+    "finish": 876,
+    "altar_pot": 60,
+    "golden": 22,
+    "fix_hunger": 387,
+    "fix_blind": 38,
+    "fix_cursed": 11,
+    "spell_gift": 4,
+    "satisfied": 7,
+    "fix_poison": 9,
+    "pleased": 62,
+    "fix_minor": 11,
+    "fix_sick": 43,
+    "relearn": 11,
+    "weapon_glow": 11,
+    "displeased": 28,
+    "fix_stone": 2,
+    "blue_aura": 7,
+    "gift": 2,
+    "crown": 2,
+    "tune_hint": 5,
+    "angered": 1,
+    "fry": 1,
+    "minion": 1
+   },
+   "hp_known": 925,
+   "critical_share": 0.315,
+   "hp_frac_quartiles": [
+    0.154,
+    0.979,
+    1.0
+   ],
+   "hunger_at_prayer": {
+    "none": 498,
+    "F": 96,
+    "H": 139,
+    "W": 192
+   },
+   "per_account_median_share": {
+    "critical_hp": 0.25,
+    "hunger_weak_or_faint": 0.0,
+    "safe": 1.0,
+    "bad": 0.0
+   },
+   "reason": {
+    "low_hp": 291,
+    "no_trouble_seen": 166,
+    "weak_hunger": 400,
+    "minor_trouble": 43,
+    "other_major": 25
+   },
+   "reason_share_accounts": {
+    "low_hp": 0.623,
+    "weak_hunger": 0.483,
+    "minor_trouble": 0.205,
+    "other_major": 0.132,
+    "no_trouble_seen": 0.556
+   },
+   "reason_mean_acct_frac": {
+    "low_hp": 0.356,
+    "weak_hunger": 0.273,
+    "minor_trouble": 0.059,
+    "other_major": 0.045,
+    "no_trouble_seen": 0.266
+   },
+   "accounts_with_prayers": 151,
+   "gaps": {
+    "n": 566,
+    "median": 952,
+    "lt300": 68,
+    "b300_700": 58,
+    "b700_1100": 198,
+    "gt1100": 242
+   },
+   "gehennom_msgs": 0,
+   "prayers_dlvl26plus": 0,
+   "crown": 2,
+   "tune_hint": 5,
+   "altar_water_prayers": 60,
+   "healed_after": [
+    193,
+    291
+   ],
+   "gifts": {
+    "Telepathy": 2
+   },
+   "luck_msgs": {
+    "new_moon": 111,
+    "pray_confirm": 1327,
+    "sac_flash": 2927,
+    "hopeful": 605,
+    "clover": 529,
+    "full_moon": 92,
+    "reconcile": 80,
+    "murderer": 7
+   },
+   "luck_accounts": {
+    "new_moon": 67,
+    "pray_confirm": 138,
+    "sac_flash": 104,
+    "hopeful": 53,
+    "clover": 60,
+    "full_moon": 65,
+    "reconcile": 26,
+    "murderer": 3
+   }
+  }
+ },
+ "first": {
+  "ascended": {
+   "from_start_games": 148,
+   "from_start_with_prayer": 78,
+   "first_exact": {
+    "n": 78,
+    "median": 2445,
+    "q1": 1484,
+    "q3": 5655
+   },
+   "first_all_upper_bound": {
+    "n": 99,
+    "median": 4242,
+    "q1": 1632,
+    "q3": 10788
+   },
+   "first_reason": {
+    "minor_trouble": 12,
+    "low_hp": 19,
+    "no_trouble_seen": 24,
+    "weak_hunger": 22,
+    "other_major": 1
+   },
+   "first_kind": {
+    "safe": 75,
+    "pleased_no_light": 3
+   },
+   "first_altar_water": 23,
+   "first_trouble_fixed": {
+    "minor_trouble": 12,
+    "low_hp": 19,
+    "no_trouble_seen": 24,
+    "weak_hunger": 22,
+    "other_major": 1
+   },
+   "first_hp_frac": [
+    0.21,
+    0.17,
+    1.0,
+    0.18,
+    0.45,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.55,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.09,
+    0.14,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.18,
+    0.78,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.11,
+    0.15,
+    0.14,
+    0.22,
+    1.0,
+    0.81,
+    0.42,
+    0.18,
+    1.0,
+    1.0,
+    0.89,
+    1.0,
+    1.0,
+    0.92,
+    0.08,
+    0.38,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.17,
+    1.0,
+    1.0,
+    0.05,
+    1.0,
+    1.0,
+    0.33,
+    0.9,
+    1.0,
+    1.0,
+    0.2,
+    0.79,
+    0.89,
+    1.0,
+    1.0,
+    0.78,
+    1.0,
+    0.13,
+    0.17,
+    0.16,
+    0.95,
+    0.16,
+    1.0,
+    0.91,
+    1.0,
+    0.42,
+    0.27,
+    1.0
+   ],
+   "first_dlvl_xl_median": [
+    4.0,
+    5.0
+   ],
+   "first_rows": [
+    {
+     "T": 1204,
+     "D": 5,
+     "XL": 2,
+     "HP": 6,
+     "MHP": 28,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "BaeHund-1781228197"
+    },
+    {
+     "T": 1484,
+     "D": 8,
+     "XL": 5,
+     "HP": 10,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "KnightLite-1783995100"
+    },
+    {
+     "T": 2742,
+     "D": 4,
+     "XL": 2,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "MrSnide-1784049158"
+    },
+    {
+     "T": 1644,
+     "D": 4,
+     "XL": 4,
+     "HP": 5,
+     "MHP": 28,
+     "hs": "H",
+     "out": [
+      "shimmer"
+     ],
+     "game": "Nestorix-1778272772"
+    },
+    {
+     "T": 2420,
+     "D": 2,
+     "XL": 4,
+     "HP": 13,
+     "MHP": 29,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1778361797"
+    },
+    {
+     "T": 6795,
+     "D": 2,
+     "XL": 10,
+     "HP": 68,
+     "MHP": 68,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "golden",
+      "shimmer"
+     ],
+     "game": "Prowler-1779894263"
+    },
+    {
+     "T": 5404,
+     "D": 4,
+     "XL": 7,
+     "HP": 49,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1783672302"
+    },
+    {
+     "T": 3184,
+     "D": 5,
+     "XL": 6,
+     "HP": 46,
+     "MHP": 46,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1784030302"
+    },
+    {
+     "T": 19698,
+     "D": 5,
+     "XL": 10,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer"
+     ],
+     "game": "Prowler-1784189499"
+    },
+    {
+     "T": 6254,
+     "D": 2,
+     "XL": 5,
+     "HP": 22,
+     "MHP": 40,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1784742733"
+    },
+    {
+     "T": 7952,
+     "D": 5,
+     "XL": 8,
+     "HP": 83,
+     "MHP": 83,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "bwv-1783649348"
+    },
+    {
+     "T": 2361,
+     "D": 4,
+     "XL": 5,
+     "HP": 64,
+     "MHP": 64,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "levoittiel-1779949755"
+    },
+    {
+     "T": 6414,
+     "D": 8,
+     "XL": 8,
+     "HP": 89,
+     "MHP": 89,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pugman-1779736159"
+    },
+    {
+     "T": 2049,
+     "D": 5,
+     "XL": 6,
+     "HP": 66,
+     "MHP": 66,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rschaff-1783832013"
+    },
+    {
+     "T": 1107,
+     "D": 5,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 32,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_minor",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rschaff-1791643055"
+    },
+    {
+     "T": 1493,
+     "D": 3,
+     "XL": 5,
+     "HP": 7,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rschaff-1797944713"
+    },
+    {
+     "T": 11913,
+     "D": 5,
+     "XL": 10,
+     "HP": 75,
+     "MHP": 75,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "golden",
+      "shimmer"
+     ],
+     "game": "zwarf-1797909298"
+    },
+    {
+     "T": 1289,
+     "D": 4,
+     "XL": 2,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "DrabEmordnilap-1778767984"
+    },
+    {
+     "T": 3049,
+     "D": 5,
+     "XL": 6,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "F",
+     "out": [
+      "shimmer"
+     ],
+     "game": "Nestorix-1780483462"
+    },
+    {
+     "T": 5184,
+     "D": 7,
+     "XL": 7,
+     "HP": 87,
+     "MHP": 87,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1780006637"
+    },
+    {
+     "T": 1632,
+     "D": 5,
+     "XL": 4,
+     "HP": 5,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Yurla-1783195263"
+    },
+    {
+     "T": 2132,
+     "D": 4,
+     "XL": 5,
+     "HP": 36,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "weapon_glow"
+     ],
+     "game": "BaeHund-1782153043"
+    },
+    {
+     "T": 10724,
+     "D": 5,
+     "XL": 9,
+     "HP": 65,
+     "MHP": 66,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Corncycle-1779828313"
+    },
+    {
+     "T": 1371,
+     "D": 3,
+     "XL": 3,
+     "HP": 32,
+     "MHP": 32,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "KraJa-1781366296"
+    },
+    {
+     "T": 10788,
+     "D": 7,
+     "XL": 8,
+     "HP": 55,
+     "MHP": 55,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1780155020"
+    },
+    {
+     "T": 4295,
+     "D": 5,
+     "XL": 4,
+     "HP": 39,
+     "MHP": 39,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "well_pleased"
+     ],
+     "game": "Prowler-1785153179"
+    },
+    {
+     "T": 2489,
+     "D": 4,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 24,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Smello-1790478059"
+    },
+    {
+     "T": 9455,
+     "D": 3,
+     "XL": 9,
+     "HP": 100,
+     "MHP": 100,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Yurla-1783871445"
+    },
+    {
+     "T": 3962,
+     "D": 4,
+     "XL": 7,
+     "HP": 84,
+     "MHP": 84,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer"
+     ],
+     "game": "androo-1779847769"
+    },
+    {
+     "T": 815,
+     "D": 3,
+     "XL": 2,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "bonnien-1778318317"
+    },
+    {
+     "T": 2184,
+     "D": 5,
+     "XL": 5,
+     "HP": 4,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "well_pleased"
+     ],
+     "game": "earphie-1791089218"
+    },
+    {
+     "T": 5180,
+     "D": 6,
+     "XL": 8,
+     "HP": 12,
+     "MHP": 80,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "jspeed-1781372346"
+    },
+    {
+     "T": 1242,
+     "D": 3,
+     "XL": 4,
+     "HP": 5,
+     "MHP": 37,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "recuerdo-1780507155"
+    },
+    {
+     "T": 671,
+     "D": 3,
+     "XL": 2,
+     "HP": 5,
+     "MHP": 23,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "rschaff-1795855475"
+    },
+    {
+     "T": 5919,
+     "D": 8,
+     "XL": 9,
+     "HP": 38,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "CyberFan-1781664560"
+    },
+    {
+     "T": 1553,
+     "D": 4,
+     "XL": 5,
+     "HP": 51,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eol01-1795280378"
+    },
+    {
+     "T": 2307,
+     "D": 3,
+     "XL": 4,
+     "HP": 15,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Jobair-1781359556"
+    },
+    {
+     "T": 5655,
+     "D": 9,
+     "XL": 8,
+     "HP": 13,
+     "MHP": 72,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "MalcolmMasher-1778080346"
+    },
+    {
+     "T": 9404,
+     "D": 1,
+     "XL": 7,
+     "HP": 63,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "tune_hint",
+      "well_pleased"
+     ],
+     "game": "Prowler-1779219028"
+    },
+    {
+     "T": 1195,
+     "D": 2,
+     "XL": 2,
+     "HP": 14,
+     "MHP": 14,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1780267208"
+    },
+    {
+     "T": 11246,
+     "D": 11,
+     "XL": 7,
+     "HP": 41,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "beginnerplayer-1786740578"
+    },
+    {
+     "T": 847,
+     "D": 3,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1779716713"
+    },
+    {
+     "T": 829,
+     "D": 4,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 12,
+     "hs": "H",
+     "out": [
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "smithman3-1780896217"
+    },
+    {
+     "T": 835,
+     "D": 3,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 13,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "y0m0y-1779593571"
+    },
+    {
+     "T": 3690,
+     "D": 4,
+     "XL": 6,
+     "HP": 3,
+     "MHP": 39,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "yasdy-1780069173"
+    },
+    {
+     "T": 9215,
+     "D": 9,
+     "XL": 9,
+     "HP": 31,
+     "MHP": 82,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "CyberFan-1781884649"
+    },
+    {
+     "T": 7310,
+     "D": 3,
+     "XL": 5,
+     "HP": 47,
+     "MHP": 47,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "DiePARTEI-1778757542"
+    },
+    {
+     "T": 5666,
+     "D": 1,
+     "XL": 7,
+     "HP": 64,
+     "MHP": 64,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Stef75-1778437583"
+    },
+    {
+     "T": 2271,
+     "D": 3,
+     "XL": 4,
+     "HP": 36,
+     "MHP": 36,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "beginnerplayer-1787381954"
+    },
+    {
+     "T": 947,
+     "D": 2,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1780185659"
+    },
+    {
+     "T": 2445,
+     "D": 4,
+     "XL": 3,
+     "HP": 4,
+     "MHP": 23,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "relapseVIII-1779642880"
+    },
+    {
+     "T": 883,
+     "D": 3,
+     "XL": 2,
+     "HP": 20,
+     "MHP": 20,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "y0m0y-1780725713"
+    },
+    {
+     "T": 1998,
+     "D": 2,
+     "XL": 5,
+     "HP": 35,
+     "MHP": 35,
+     "hs": "F",
+     "out": [
+      "fix_blind",
+      "shimmer"
+     ],
+     "game": "Brudee-1789870583"
+    },
+    {
+     "T": 1985,
+     "D": 6,
+     "XL": 4,
+     "HP": 2,
+     "MHP": 41,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "MalcolmMasher-1780354856"
+    },
+    {
+     "T": 7475,
+     "D": 7,
+     "XL": 9,
+     "HP": 83,
+     "MHP": 83,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1779578229"
+    },
+    {
+     "T": 9749,
+     "D": 2,
+     "XL": 8,
+     "HP": 60,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1780584494"
+    },
+    {
+     "T": 829,
+     "D": 3,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 12,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1780621924"
+    },
+    {
+     "T": 4242,
+     "D": 6,
+     "XL": 7,
+     "HP": 45,
+     "MHP": 50,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1785066599"
+    },
+    {
+     "T": 4899,
+     "D": 4,
+     "XL": 4,
+     "HP": 50,
+     "MHP": 50,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pugman-1778540033"
+    },
+    {
+     "T": 1231,
+     "D": 3,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rschaff-1797057246"
+    },
+    {
+     "T": 1867,
+     "D": 3,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "walls-1778670836"
+    },
+    {
+     "T": 1581,
+     "D": 4,
+     "XL": 6,
+     "HP": 52,
+     "MHP": 66,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "y0m0y-1781734731"
+    },
+    {
+     "T": 1172,
+     "D": 4,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "BaeHund-1780276322"
+    },
+    {
+     "T": 5481,
+     "D": 4,
+     "XL": 7,
+     "HP": 44,
+     "MHP": 44,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eesui-1778539612"
+    },
+    {
+     "T": 1687,
+     "D": 3,
+     "XL": 2,
+     "HP": 19,
+     "MHP": 19,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "IceCreamJones-1778439587"
+    },
+    {
+     "T": 3762,
+     "D": 4,
+     "XL": 4,
+     "HP": 31,
+     "MHP": 40,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Prowler-1779657795"
+    },
+    {
+     "T": 6796,
+     "D": 6,
+     "XL": 5,
+     "HP": 48,
+     "MHP": 48,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "booboo90-1778529268"
+    },
+    {
+     "T": 4511,
+     "D": 5,
+     "XL": 6,
+     "HP": 10,
+     "MHP": 76,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pugman-1779031988"
+    },
+    {
+     "T": 1615,
+     "D": 4,
+     "XL": 3,
+     "HP": 4,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rschaff-1791093477"
+    },
+    {
+     "T": 5824,
+     "D": 8,
+     "XL": 8,
+     "HP": 10,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "walls-1780917987"
+    },
+    {
+     "T": 4397,
+     "D": 3,
+     "XL": 7,
+     "HP": 54,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Gadzook-1778554198"
+    },
+    {
+     "T": 2441,
+     "D": 3,
+     "XL": 5,
+     "HP": 7,
+     "MHP": 45,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "well_pleased"
+     ],
+     "game": "MrSnide-1782838619"
+    },
+    {
+     "T": 3015,
+     "D": 6,
+     "XL": 7,
+     "HP": 73,
+     "MHP": 73,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer"
+     ],
+     "game": "Prowler-1779748768"
+    },
+    {
+     "T": 2185,
+     "D": 5,
+     "XL": 5,
+     "HP": 39,
+     "MHP": 43,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "SlipperyJim-1780167992"
+    },
+    {
+     "T": 2661,
+     "D": 6,
+     "XL": 6,
+     "HP": 59,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "ais523-1777932977"
+    },
+    {
+     "T": 1116,
+     "D": 3,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1782528535"
+    },
+    {
+     "T": 977,
+     "D": 4,
+     "XL": 3,
+     "HP": 8,
+     "MHP": 30,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "nowis-1790999872"
+    },
+    {
+     "T": 747,
+     "D": 2,
+     "XL": 2,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "walls-1781079924"
+    }
+   ],
+   "by_1000": [
+    10,
+    126,
+    0.079
+   ],
+   "by_2000": [
+    28,
+    107,
+    0.262
+   ],
+   "by_5000": [
+    38,
+    79,
+    0.481
+   ],
+   "by_10000": [
+    35,
+    46,
+    0.761
+   ]
+  },
+  "near": {
+   "from_start_games": 212,
+   "from_start_with_prayer": 123,
+   "first_exact": {
+    "n": 123,
+    "median": 2115,
+    "q1": 1056,
+    "q3": 3419
+   },
+   "first_all_upper_bound": {
+    "n": 170,
+    "median": 3178,
+    "q1": 1402,
+    "q3": 19198
+   },
+   "first_reason": {
+    "low_hp": 41,
+    "weak_hunger": 24,
+    "no_trouble_seen": 40,
+    "other_major": 7,
+    "minor_trouble": 11
+   },
+   "first_kind": {
+    "safe": 117,
+    "pleased_no_light": 3,
+    "bad": 2,
+    "unknown": 1
+   },
+   "first_altar_water": 30,
+   "first_trouble_fixed": {
+    "low_hp": 41,
+    "weak_hunger": 24,
+    "no_trouble_seen": 40,
+    "other_major": 7,
+    "minor_trouble": 11
+   },
+   "first_hp_frac": [
+    0.03,
+    0.91,
+    0.1,
+    1.0,
+    0.08,
+    0.1,
+    0.19,
+    0.04,
+    0.93,
+    1.0,
+    0.11,
+    0.93,
+    0.21,
+    0.71,
+    1.0,
+    1.0,
+    1.0,
+    0.9,
+    0.1,
+    0.85,
+    1.0,
+    0.95,
+    0.09,
+    0.64,
+    1.0,
+    0.87,
+    1.0,
+    0.11,
+    1.0,
+    0.14,
+    0.77,
+    0.12,
+    0.9,
+    1.0,
+    1.0,
+    1.0,
+    0.38,
+    0.58,
+    1.0,
+    0.16,
+    1.0,
+    0.14,
+    1.0,
+    0.28,
+    0.5,
+    0.13,
+    0.08,
+    0.87,
+    0.12,
+    0.11,
+    1.0,
+    0.16,
+    1.0,
+    1.0,
+    0.47,
+    1.0,
+    0.05,
+    0.07,
+    0.06,
+    1.0,
+    0.4,
+    0.27,
+    0.42,
+    0.92,
+    0.11,
+    1.0,
+    1.0,
+    1.0,
+    0.84,
+    0.16,
+    1.0,
+    0.93,
+    0.12,
+    1.0,
+    1.0,
+    0.64,
+    0.33,
+    1.0,
+    0.76,
+    1.0,
+    0.07,
+    0.8,
+    0.36,
+    0.03,
+    1.0,
+    0.17,
+    0.89,
+    1.0,
+    0.23,
+    0.09,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.84,
+    0.09,
+    0.34,
+    1.0,
+    0.78,
+    1.0,
+    1.0,
+    0.4,
+    0.12,
+    1.0,
+    0.75,
+    0.38,
+    1.0,
+    0.13,
+    1.0,
+    1.0,
+    0.84,
+    0.84,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.85,
+    1.0,
+    0.95,
+    0.83,
+    0.6,
+    1.0
+   ],
+   "first_dlvl_xl_median": [
+    4,
+    5
+   ],
+   "first_rows": [
+    {
+     "T": 1110,
+     "D": 8,
+     "XL": 5,
+     "HP": 1,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "114514-1793785562"
+    },
+    {
+     "T": 1981,
+     "D": 4,
+     "XL": 5,
+     "HP": 39,
+     "MHP": 43,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1786932429"
+    },
+    {
+     "T": 1791,
+     "D": 3,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "Brudee-1791746078"
+    },
+    {
+     "T": 9637,
+     "D": 13,
+     "XL": 10,
+     "HP": 72,
+     "MHP": 72,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "DaveT-1784035399"
+    },
+    {
+     "T": 1329,
+     "D": 4,
+     "XL": 2,
+     "HP": 2,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "Drastanta-1793827231"
+    },
+    {
+     "T": 3398,
+     "D": 9,
+     "XL": 6,
+     "HP": 6,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eol01-1786861268"
+    },
+    {
+     "T": 1194,
+     "D": 4,
+     "XL": 4,
+     "HP": 7,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "well_pleased"
+     ],
+     "game": "Hickman-1797446669"
+    },
+    {
+     "T": 4022,
+     "D": 6,
+     "XL": 6,
+     "HP": 2,
+     "MHP": 52,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LDaviesPeters-1788682024"
+    },
+    {
+     "T": 1281,
+     "D": 2,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 29,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_minor",
+      "fix_strangle",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Nestorix-1788868061"
+    },
+    {
+     "T": 16356,
+     "D": 1,
+     "XL": 10,
+     "HP": 82,
+     "MHP": 82,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "PawnOfGerald-1797854293"
+    },
+    {
+     "T": 6538,
+     "D": 9,
+     "XL": 7,
+     "HP": 7,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1788955724"
+    },
+    {
+     "T": 666,
+     "D": 3,
+     "XL": 1,
+     "HP": 14,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "asylum-1791602975"
+    },
+    {
+     "T": 992,
+     "D": 4,
+     "XL": 4,
+     "HP": 8,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "choedev-1792935448"
+    },
+    {
+     "T": 23464,
+     "D": 14,
+     "XL": 12,
+     "HP": 78,
+     "MHP": 110,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_stone",
+      "shimmer"
+     ],
+     "game": "jannesarvikivi-1797768781"
+    },
+    {
+     "T": 1190,
+     "D": 4,
+     "XL": 2,
+     "HP": 12,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "magnolian-1793559066"
+    },
+    {
+     "T": 868,
+     "D": 5,
+     "XL": 3,
+     "HP": 33,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "magnolian-1797875592"
+    },
+    {
+     "T": 1801,
+     "D": 3,
+     "XL": 5,
+     "HP": 34,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1786469671"
+    },
+    {
+     "T": 1489,
+     "D": 2,
+     "XL": 3,
+     "HP": 18,
+     "MHP": 20,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1797905267"
+    },
+    {
+     "T": 6183,
+     "D": 4,
+     "XL": 9,
+     "HP": 9,
+     "MHP": 87,
+     "hs": "H",
+     "out": [
+      "displeased",
+      "finish"
+     ],
+     "game": "mvanity-1784233452"
+    },
+    {
+     "T": 6410,
+     "D": 13,
+     "XL": 10,
+     "HP": 102,
+     "MHP": 120,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_slime",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pakka-1786476650"
+    },
+    {
+     "T": 10052,
+     "D": 11,
+     "XL": 10,
+     "HP": 92,
+     "MHP": 92,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_cursed",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "samic-1790730631"
+    },
+    {
+     "T": 11683,
+     "D": 14,
+     "XL": 11,
+     "HP": 75,
+     "MHP": 79,
+     "hs": "",
+     "out": [
+      "blue_aura",
+      "displeased",
+      "finish"
+     ],
+     "game": "yvm-1798118450"
+    },
+    {
+     "T": 2115,
+     "D": 4,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "Brudee-1787528622"
+    },
+    {
+     "T": 7611,
+     "D": 10,
+     "XL": 8,
+     "HP": 42,
+     "MHP": 66,
+     "hs": "",
+     "out": [],
+     "game": "Brudee-1791843761"
+    },
+    {
+     "T": 1607,
+     "D": 3,
+     "XL": 5,
+     "HP": 38,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "DaveT-1784596034"
+    },
+    {
+     "T": 1582,
+     "D": 4,
+     "XL": 4,
+     "HP": 40,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Jamcb-1794634366"
+    },
+    {
+     "T": 3387,
+     "D": 7,
+     "XL": 7,
+     "HP": 47,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "KnightLite-1784178389"
+    },
+    {
+     "T": 2732,
+     "D": 5,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LDaviesPeters-1788778779"
+    },
+    {
+     "T": 884,
+     "D": 3,
+     "XL": 1,
+     "HP": 18,
+     "MHP": 18,
+     "hs": "W",
+     "out": [
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "Lemni-1784240799"
+    },
+    {
+     "T": 3823,
+     "D": 7,
+     "XL": 6,
+     "HP": 7,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1789387135"
+    },
+    {
+     "T": 2342,
+     "D": 6,
+     "XL": 1,
+     "HP": 10,
+     "MHP": 13,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Terpander-1795878419"
+    },
+    {
+     "T": 883,
+     "D": 2,
+     "XL": 2,
+     "HP": 2,
+     "MHP": 17,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "bobapplepie-1786281139"
+    },
+    {
+     "T": 6066,
+     "D": 4,
+     "XL": 9,
+     "HP": 87,
+     "MHP": 97,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "choedev-1793202029"
+    },
+    {
+     "T": 3084,
+     "D": 6,
+     "XL": 6,
+     "HP": 61,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "magnolian-1794955639"
+    },
+    {
+     "T": 3293,
+     "D": 4,
+     "XL": 7,
+     "HP": 61,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1788644612"
+    },
+    {
+     "T": 2703,
+     "D": 5,
+     "XL": 2,
+     "HP": 9,
+     "MHP": 9,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "travolaola-1793712468"
+    },
+    {
+     "T": 256,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ubiquity-1793561858"
+    },
+    {
+     "T": 1056,
+     "D": 3,
+     "XL": 1,
+     "HP": 7,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "vikingjs-1784403180"
+    },
+    {
+     "T": 1832,
+     "D": 4,
+     "XL": 3,
+     "HP": 30,
+     "MHP": 30,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1789186867"
+    },
+    {
+     "T": 1292,
+     "D": 4,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1792372807"
+    },
+    {
+     "T": 1402,
+     "D": 5,
+     "XL": 6,
+     "HP": 68,
+     "MHP": 68,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "Drastanta-1795484323"
+    },
+    {
+     "T": 5232,
+     "D": 10,
+     "XL": 5,
+     "HP": 8,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Lemni-1784357888"
+    },
+    {
+     "T": 3382,
+     "D": 7,
+     "XL": 7,
+     "HP": 71,
+     "MHP": 71,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_cursed",
+      "shimmer"
+     ],
+     "game": "LemurUNC-1797976046"
+    },
+    {
+     "T": 2702,
+     "D": 7,
+     "XL": 6,
+     "HP": 15,
+     "MHP": 54,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Nestorix-1785227214"
+    },
+    {
+     "T": 315,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1793651529"
+    },
+    {
+     "T": 161,
+     "D": 1,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1795878313"
+    },
+    {
+     "T": 2436,
+     "D": 2,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1783627180"
+    },
+    {
+     "T": 4210,
+     "D": 3,
+     "XL": 7,
+     "HP": 40,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "jdjenk-1797990336"
+    },
+    {
+     "T": 6887,
+     "D": 7,
+     "XL": 8,
+     "HP": 9,
+     "MHP": 74,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "ksw-1794405627"
+    },
+    {
+     "T": 5513,
+     "D": 6,
+     "XL": 7,
+     "HP": 6,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "well_pleased"
+     ],
+     "game": "levoittiel-1783791977"
+    },
+    {
+     "T": 2225,
+     "D": 6,
+     "XL": 7,
+     "HP": 60,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "blue_aura",
+      "finish",
+      "fix_cursed",
+      "fix_poison",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1789831061"
+    },
+    {
+     "T": 1000,
+     "D": 4,
+     "XL": 4,
+     "HP": 7,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mvanity-1785610698"
+    },
+    {
+     "T": 2298,
+     "D": 1,
+     "XL": 3,
+     "HP": 25,
+     "MHP": 25,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1794740398"
+    },
+    {
+     "T": 2658,
+     "D": 5,
+     "XL": 4,
+     "HP": 45,
+     "MHP": 45,
+     "hs": "",
+     "out": [
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Anarchos-1785665190"
+    },
+    {
+     "T": 2628,
+     "D": 7,
+     "XL": 6,
+     "HP": 28,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1789344639"
+    },
+    {
+     "T": 8020,
+     "D": 3,
+     "XL": 9,
+     "HP": 103,
+     "MHP": 103,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Drastanta-1796240151"
+    },
+    {
+     "T": 1168,
+     "D": 4,
+     "XL": 4,
+     "HP": 2,
+     "MHP": 41,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Hugbox-1788792950"
+    },
+    {
+     "T": 2129,
+     "D": 5,
+     "XL": 5,
+     "HP": 3,
+     "MHP": 45,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "Nordik-1793636080"
+    },
+    {
+     "T": 2485,
+     "D": 6,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 62,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1796053995"
+    },
+    {
+     "T": 2513,
+     "D": 4,
+     "XL": 5,
+     "HP": 38,
+     "MHP": 38,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1786372717"
+    },
+    {
+     "T": 434,
+     "D": 2,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1796628260"
+    },
+    {
+     "T": 171,
+     "D": 1,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1796539601"
+    },
+    {
+     "T": 450,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1796859314"
+    },
+    {
+     "T": 2842,
+     "D": 7,
+     "XL": 7,
+     "HP": 56,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "magnolian-1797116079"
+    },
+    {
+     "T": 8042,
+     "D": 7,
+     "XL": 8,
+     "HP": 6,
+     "MHP": 56,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mareika-1783496676"
+    },
+    {
+     "T": 2095,
+     "D": 3,
+     "XL": 2,
+     "HP": 7,
+     "MHP": 7,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mvanity-1785707132"
+    },
+    {
+     "T": 2052,
+     "D": 5,
+     "XL": 5,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Applerogue-1796683728"
+    },
+    {
+     "T": 2858,
+     "D": 5,
+     "XL": 6,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1789802483"
+    },
+    {
+     "T": 1767,
+     "D": 7,
+     "XL": 1,
+     "HP": 16,
+     "MHP": 19,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "DrabEmordnilap-1790085435"
+    },
+    {
+     "T": 907,
+     "D": 2,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Drastanta-1796493619"
+    },
+    {
+     "T": 5385,
+     "D": 4,
+     "XL": 8,
+     "HP": 67,
+     "MHP": 67,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Katti-1796582249"
+    },
+    {
+     "T": 2905,
+     "D": 6,
+     "XL": 6,
+     "HP": 41,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Nestorix-1787057374"
+    },
+    {
+     "T": 743,
+     "D": 3,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Otacon-1790472680"
+    },
+    {
+     "T": 3178,
+     "D": 3,
+     "XL": 2,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Perugi-1796640244"
+    },
+    {
+     "T": 850,
+     "D": 2,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "Schnibble12-1792967084"
+    },
+    {
+     "T": 5746,
+     "D": 5,
+     "XL": 7,
+     "HP": 28,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1788288150"
+    },
+    {
+     "T": 783,
+     "D": 3,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "choedev-1797394275"
+    },
+    {
+     "T": 6215,
+     "D": 6,
+     "XL": 8,
+     "HP": 68,
+     "MHP": 68,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1786508469"
+    },
+    {
+     "T": 3419,
+     "D": 7,
+     "XL": 6,
+     "HP": 42,
+     "MHP": 55,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "emmmm-1788132386"
+    },
+    {
+     "T": 1082,
+     "D": 3,
+     "XL": 4,
+     "HP": 34,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "jdjenk-1795870228"
+    },
+    {
+     "T": 546,
+     "D": 2,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "magnolian-1797370728"
+    },
+    {
+     "T": 2344,
+     "D": 1,
+     "XL": 7,
+     "HP": 52,
+     "MHP": 65,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "blue_aura",
+      "finish",
+      "fix_cursed",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1791050690"
+    },
+    {
+     "T": 371,
+     "D": 2,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "nnnet-1785161421"
+    },
+    {
+     "T": 2372,
+     "D": 5,
+     "XL": 5,
+     "HP": 1,
+     "MHP": 32,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1797079582"
+    },
+    {
+     "T": 3901,
+     "D": 6,
+     "XL": 6,
+     "HP": 49,
+     "MHP": 49,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dalfrug-1792597950"
+    },
+    {
+     "T": 3193,
+     "D": 5,
+     "XL": 4,
+     "HP": 4,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Hickman-1797265603"
+    },
+    {
+     "T": 7208,
+     "D": 5,
+     "XL": 8,
+     "HP": 39,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "OutpostOmega5-1787623774"
+    },
+    {
+     "T": 2004,
+     "D": 2,
+     "XL": 4,
+     "HP": 49,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "augmentedfourth-1797132478"
+    },
+    {
+     "T": 836,
+     "D": 1,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "choedev-1783835354"
+    },
+    {
+     "T": 2006,
+     "D": 5,
+     "XL": 5,
+     "HP": 5,
+     "MHP": 55,
+     "hs": "H",
+     "out": [
+      "fix_minor",
+      "shimmer"
+     ],
+     "game": "choedev-1797420135"
+    },
+    {
+     "T": 3103,
+     "D": 6,
+     "XL": 6,
+     "HP": 76,
+     "MHP": 76,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "eddiesitnik18-1791663235"
+    },
+    {
+     "T": 1044,
+     "D": 3,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 12,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1791037683"
+    },
+    {
+     "T": 5268,
+     "D": 11,
+     "XL": 7,
+     "HP": 68,
+     "MHP": 68,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "magnolian-1797451443"
+    },
+    {
+     "T": 5232,
+     "D": 7,
+     "XL": 7,
+     "HP": 56,
+     "MHP": 56,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1790562089"
+    },
+    {
+     "T": 1755,
+     "D": 1,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 32,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "mwm11235-1784079038"
+    },
+    {
+     "T": 3294,
+     "D": 7,
+     "XL": 6,
+     "HP": 6,
+     "MHP": 66,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "npexception-1796757567"
+    },
+    {
+     "T": 849,
+     "D": 4,
+     "XL": 4,
+     "HP": 12,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dalfrug-1793111519"
+    },
+    {
+     "T": 4797,
+     "D": 7,
+     "XL": 7,
+     "HP": 66,
+     "MHP": 66,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dragonsploder-1792816315"
+    },
+    {
+     "T": 2519,
+     "D": 6,
+     "XL": 7,
+     "HP": 43,
+     "MHP": 55,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "tune_hint"
+     ],
+     "game": "FuzzyGuru-1790571513"
+    },
+    {
+     "T": 220,
+     "D": 1,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "Hamfist-1793714186"
+    },
+    {
+     "T": 635,
+     "D": 2,
+     "XL": 1,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1792208573"
+    },
+    {
+     "T": 1505,
+     "D": 5,
+     "XL": 3,
+     "HP": 12,
+     "MHP": 30,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Rohain-1790636777"
+    },
+    {
+     "T": 6876,
+     "D": 12,
+     "XL": 9,
+     "HP": 11,
+     "MHP": 94,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "well_pleased"
+     ],
+     "game": "Supper-1784217834"
+    },
+    {
+     "T": 739,
+     "D": 2,
+     "XL": 2,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "baika-1783905658"
+    },
+    {
+     "T": 885,
+     "D": 3,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 16,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "beginnerplayer-1788732515"
+    },
+    {
+     "T": 186,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1787121186"
+    },
+    {
+     "T": 850,
+     "D": 3,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1784196324"
+    },
+    {
+     "T": 375,
+     "D": 1,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1791633985"
+    },
+    {
+     "T": 1370,
+     "D": 2,
+     "XL": 3,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "foobarista-1790483257"
+    },
+    {
+     "T": 3128,
+     "D": 5,
+     "XL": 7,
+     "HP": 49,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1785609340"
+    },
+    {
+     "T": 1831,
+     "D": 3,
+     "XL": 7,
+     "HP": 58,
+     "MHP": 69,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1795958327"
+    },
+    {
+     "T": 1836,
+     "D": 6,
+     "XL": 7,
+     "HP": 63,
+     "MHP": 75,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rhys-1784236689"
+    },
+    {
+     "T": 2478,
+     "D": 8,
+     "XL": 6,
+     "HP": 48,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "samic-1795267357"
+    },
+    {
+     "T": 3549,
+     "D": 7,
+     "XL": 4,
+     "HP": 43,
+     "MHP": 43,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Chickenmagic-1792866947"
+    },
+    {
+     "T": 1111,
+     "D": 2,
+     "XL": 1,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "DoomChicken-1797116351"
+    },
+    {
+     "T": 1775,
+     "D": 4,
+     "XL": 4,
+     "HP": 41,
+     "MHP": 41,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Kwijibo4686-1795395846"
+    },
+    {
+     "T": 6653,
+     "D": 1,
+     "XL": 8,
+     "HP": 54,
+     "MHP": 54,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Nestorix-1788844697"
+    },
+    {
+     "T": 775,
+     "D": 2,
+     "XL": 3,
+     "HP": 28,
+     "MHP": 33,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "TTT5-1786443204"
+    },
+    {
+     "T": 887,
+     "D": 2,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "efot-1791729823"
+    },
+    {
+     "T": 2742,
+     "D": 3,
+     "XL": 5,
+     "HP": 57,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "grusha-1795881783"
+    },
+    {
+     "T": 1886,
+     "D": 4,
+     "XL": 4,
+     "HP": 40,
+     "MHP": 48,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "jtang-1790566205"
+    },
+    {
+     "T": 1120,
+     "D": 4,
+     "XL": 3,
+     "HP": 15,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1785784699"
+    },
+    {
+     "T": 4015,
+     "D": 8,
+     "XL": 7,
+     "HP": 77,
+     "MHP": 77,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mvanity-1783875956"
+    }
+   ],
+   "by_1000": [
+    28,
+    188,
+    0.149
+   ],
+   "by_2000": [
+    54,
+    170,
+    0.318
+   ],
+   "by_5000": [
+    70,
+    115,
+    0.609
+   ],
+   "by_10000": [
+    39,
+    48,
+    0.812
+   ]
+  },
+  "other": {
+   "from_start_games": 597,
+   "from_start_with_prayer": 317,
+   "first_exact": {
+    "n": 317,
+    "median": 2248,
+    "q1": 1144,
+    "q3": 3787
+   },
+   "first_all_upper_bound": {
+    "n": 359,
+    "median": 2617,
+    "q1": 1267,
+    "q3": 4722
+   },
+   "first_reason": {
+    "no_trouble_seen": 68,
+    "low_hp": 131,
+    "weak_hunger": 88,
+    "minor_trouble": 19,
+    "other_major": 11
+   },
+   "first_kind": {
+    "safe": 298,
+    "pleased_no_light": 7,
+    "bad": 8,
+    "unknown": 4
+   },
+   "first_altar_water": 29,
+   "first_trouble_fixed": {
+    "no_trouble_seen": 68,
+    "low_hp": 131,
+    "weak_hunger": 88,
+    "minor_trouble": 19,
+    "other_major": 11
+   },
+   "first_hp_frac": [
+    1.0,
+    1.0,
+    0.14,
+    0.93,
+    0.96,
+    1.0,
+    0.14,
+    0.04,
+    0.04,
+    0.11,
+    0.03,
+    1.0,
+    0.09,
+    1.0,
+    1.0,
+    0.05,
+    0.89,
+    1.0,
+    0.73,
+    0.77,
+    0.11,
+    0.04,
+    0.29,
+    1.0,
+    1.0,
+    0.11,
+    0.8,
+    1.0,
+    0.33,
+    0.06,
+    0.49,
+    0.86,
+    1.0,
+    0.19,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.68,
+    0.23,
+    1.0,
+    0.88,
+    1.0,
+    1.0,
+    1.0,
+    0.15,
+    0.09,
+    0.92,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    0.15,
+    0.92,
+    1.0,
+    0.03,
+    0.45,
+    0.92,
+    0.29,
+    0.19,
+    1.0,
+    0.68,
+    0.02,
+    0.38,
+    1.0,
+    0.27,
+    1.0,
+    0.38,
+    0.07,
+    1.0,
+    0.21,
+    1.0,
+    0.15,
+    1.0,
+    0.19,
+    0.39,
+    0.82,
+    0.21,
+    1.0,
+    0.17,
+    0.91,
+    1.0,
+    0.12,
+    0.12,
+    1.0,
+    0.12,
+    0.19,
+    0.09,
+    0.61,
+    0.32,
+    0.31,
+    0.13,
+    0.16,
+    0.36,
+    0.09,
+    0.1,
+    0.06,
+    0.21,
+    1.0,
+    0.77,
+    1.0,
+    0.19,
+    1.0,
+    1.0,
+    1.0,
+    0.03,
+    0.04,
+    0.08,
+    0.86,
+    0.83,
+    1.0,
+    0.81,
+    0.12,
+    0.07,
+    1.0,
+    0.03,
+    0.07,
+    0.18,
+    0.22,
+    1.0,
+    0.09,
+    0.19,
+    0.82,
+    1.0,
+    0.2,
+    1.0,
+    1.0,
+    0.13,
+    0.36,
+    0.15,
+    1.0,
+    1.0,
+    1.0,
+    0.06,
+    0.12,
+    1.0,
+    0.33,
+    0.04,
+    0.16,
+    1.0,
+    0.38,
+    1.0,
+    0.86,
+    0.04,
+    0.85,
+    1.0,
+    1.0,
+    0.38,
+    1.0,
+    0.64,
+    1.0,
+    0.08,
+    0.08,
+    1.0,
+    0.16,
+    1.0,
+    1.0,
+    1.0,
+    0.04,
+    0.03,
+    0.38,
+    0.16,
+    0.09,
+    0.15,
+    1.0,
+    0.71,
+    1.0,
+    0.65,
+    0.89,
+    0.16,
+    1.0,
+    0.95,
+    0.07,
+    0.59,
+    0.76,
+    1.0,
+    0.64,
+    1.0,
+    1.0,
+    0.12,
+    1.0,
+    1.0,
+    0.04,
+    1.0,
+    0.18,
+    0.13,
+    0.08,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.33,
+    1.0,
+    1.0,
+    0.19,
+    0.05,
+    1.0,
+    0.59,
+    0.07,
+    1.0,
+    0.11,
+    1.0,
+    1.0,
+    0.09,
+    0.02,
+    0.85,
+    1.0,
+    0.17,
+    0.19,
+    1.0,
+    0.22,
+    0.04,
+    0.95,
+    0.3,
+    0.03,
+    0.33,
+    0.93,
+    0.19,
+    0.05,
+    0.07,
+    1.0,
+    0.08,
+    1.0,
+    1.0,
+    0.17,
+    0.45,
+    1.0,
+    0.05,
+    1.0,
+    0.27,
+    1.0,
+    1.0,
+    0.27,
+    1.0,
+    0.15,
+    1.0,
+    0.13,
+    0.98,
+    0.38,
+    0.9,
+    1.0,
+    0.18,
+    1.0,
+    0.08,
+    0.04,
+    0.04,
+    0.1,
+    0.66,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.07,
+    1.0,
+    0.7,
+    1.0,
+    0.44,
+    0.15,
+    1.0,
+    0.08,
+    1.0,
+    1.0,
+    0.77,
+    1.0,
+    0.15,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.12,
+    1.0,
+    1.0,
+    1.0,
+    0.18,
+    0.08,
+    1.0,
+    0.12,
+    1.0,
+    1.0,
+    0.17,
+    0.95,
+    0.17,
+    1.0,
+    0.12,
+    0.2,
+    1.0,
+    0.08,
+    1.0,
+    0.11,
+    0.9,
+    1.0,
+    0.15,
+    0.33,
+    1.0,
+    1.0,
+    1.0,
+    0.6,
+    1.0,
+    1.0,
+    0.69,
+    0.1,
+    1.0,
+    0.25,
+    1.0,
+    0.89,
+    1.0,
+    1.0,
+    0.69,
+    1.0,
+    0.12,
+    0.18,
+    1.0,
+    1.0,
+    1.0,
+    0.09,
+    0.12
+   ],
+   "first_dlvl_xl_median": [
+    3,
+    4
+   ],
+   "first_rows": [
+    {
+     "T": 3299,
+     "D": 6,
+     "XL": 5,
+     "HP": 35,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1786509479"
+    },
+    {
+     "T": 3389,
+     "D": 4,
+     "XL": 2,
+     "HP": 10,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1791071490"
+    },
+    {
+     "T": 930,
+     "D": 3,
+     "XL": 4,
+     "HP": 4,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mwm11235-1792975976"
+    },
+    {
+     "T": 1669,
+     "D": 1,
+     "XL": 3,
+     "HP": 26,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "yeovil-1786994232"
+    },
+    {
+     "T": 1531,
+     "D": 4,
+     "XL": 3,
+     "HP": 22,
+     "MHP": 23,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "abclark8011-1791944459"
+    },
+    {
+     "T": 5760,
+     "D": 1,
+     "XL": 4,
+     "HP": 31,
+     "MHP": 31,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1791662780"
+    },
+    {
+     "T": 316,
+     "D": 2,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 14,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "ChoHag-1785444342"
+    },
+    {
+     "T": 2196,
+     "D": 4,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "newcomer-1783331203"
+    },
+    {
+     "T": 1403,
+     "D": 4,
+     "XL": 3,
+     "HP": 1,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "eestinsv-1795396942"
+    },
+    {
+     "T": 3631,
+     "D": 7,
+     "XL": 5,
+     "HP": 3,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "well_pleased"
+     ],
+     "game": "404-1795841343"
+    },
+    {
+     "T": 4833,
+     "D": 7,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Gabzu-1787601042"
+    },
+    {
+     "T": 3033,
+     "D": 1,
+     "XL": 4,
+     "HP": 41,
+     "MHP": 41,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1785168653"
+    },
+    {
+     "T": 3709,
+     "D": 5,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 43,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1794781990"
+    },
+    {
+     "T": 4699,
+     "D": 7,
+     "XL": 7,
+     "HP": 66,
+     "MHP": 66,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "woody2-1786243396"
+    },
+    {
+     "T": 4124,
+     "D": 2,
+     "XL": 4,
+     "HP": 35,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "greengrass-1786774746"
+    },
+    {
+     "T": 5289,
+     "D": 4,
+     "XL": 6,
+     "HP": 2,
+     "MHP": 42,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LDaviesPeters-1786347657"
+    },
+    {
+     "T": 1643,
+     "D": 4,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "emmmm-1788126459"
+    },
+    {
+     "T": 5121,
+     "D": 5,
+     "XL": 6,
+     "HP": 67,
+     "MHP": 67,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "augmentedfourth-1787150609"
+    },
+    {
+     "T": 3314,
+     "D": 6,
+     "XL": 5,
+     "HP": 27,
+     "MHP": 37,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yeovil-1787505316"
+    },
+    {
+     "T": 1545,
+     "D": 5,
+     "XL": 4,
+     "HP": 37,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1796222475"
+    },
+    {
+     "T": 2140,
+     "D": 5,
+     "XL": 4,
+     "HP": 4,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1789446382"
+    },
+    {
+     "T": 4037,
+     "D": 3,
+     "XL": 3,
+     "HP": 1,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1789858391"
+    },
+    {
+     "T": 826,
+     "D": 2,
+     "XL": 2,
+     "HP": 4,
+     "MHP": 14,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "francisco04-1796771100"
+    },
+    {
+     "T": 2554,
+     "D": 1,
+     "XL": 4,
+     "HP": 31,
+     "MHP": 31,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1784741077"
+    },
+    {
+     "T": 2988,
+     "D": 2,
+     "XL": 2,
+     "HP": 10,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1785361131"
+    },
+    {
+     "T": 3160,
+     "D": 8,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "quax592-1795898119"
+    },
+    {
+     "T": 8156,
+     "D": 10,
+     "XL": 9,
+     "HP": 49,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "finish",
+      "relearn"
+     ],
+     "game": "Eol01-1789400984"
+    },
+    {
+     "T": 2728,
+     "D": 4,
+     "XL": 6,
+     "HP": 41,
+     "MHP": 41,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1788108232"
+    },
+    {
+     "T": 1716,
+     "D": 2,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1789513396"
+    },
+    {
+     "T": 12087,
+     "D": 14,
+     "XL": 10,
+     "HP": 4,
+     "MHP": 65,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "h2g2-1789412736"
+    },
+    {
+     "T": 3494,
+     "D": 5,
+     "XL": 5,
+     "HP": 29,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "eddiesitnik18-1794633867"
+    },
+    {
+     "T": 2526,
+     "D": 6,
+     "XL": 4,
+     "HP": 30,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_blind",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "epocnys-1786831141"
+    },
+    {
+     "T": 898,
+     "D": 3,
+     "XL": 1,
+     "HP": 11,
+     "MHP": 11,
+     "hs": "F",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "nnnet-1790541473"
+    },
+    {
+     "T": 2024,
+     "D": 7,
+     "XL": 5,
+     "HP": 6,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "abclark8011-1790546782"
+    },
+    {
+     "T": 3787,
+     "D": 6,
+     "XL": 5,
+     "HP": 46,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "quinlan-1787367308"
+    },
+    {
+     "T": 2959,
+     "D": 5,
+     "XL": 4,
+     "HP": 31,
+     "MHP": 31,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Legostein-1796636397"
+    },
+    {
+     "T": 892,
+     "D": 2,
+     "XL": 1,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Eymerich-1790185712"
+    },
+    {
+     "T": 3495,
+     "D": 4,
+     "XL": 6,
+     "HP": 57,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1786283263"
+    },
+    {
+     "T": 1225,
+     "D": 4,
+     "XL": 5,
+     "HP": 26,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LambdaTheYASD-1785790602"
+    },
+    {
+     "T": 456,
+     "D": 1,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "Marceline-1797423833"
+    },
+    {
+     "T": 4570,
+     "D": 1,
+     "XL": 6,
+     "HP": 47,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1796672967"
+    },
+    {
+     "T": 6823,
+     "D": 3,
+     "XL": 7,
+     "HP": 53,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "badday-1784057369"
+    },
+    {
+     "T": 4722,
+     "D": 2,
+     "XL": 7,
+     "HP": 52,
+     "MHP": 52,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1796003057"
+    },
+    {
+     "T": 927,
+     "D": 1,
+     "XL": 1,
+     "HP": 12,
+     "MHP": 12,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1793538624"
+    },
+    {
+     "T": 1617,
+     "D": 4,
+     "XL": 2,
+     "HP": 22,
+     "MHP": 22,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "blanty-1796538512"
+    },
+    {
+     "T": 3713,
+     "D": 5,
+     "XL": 6,
+     "HP": 8,
+     "MHP": 54,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Quietust-1796258430"
+    },
+    {
+     "T": 1767,
+     "D": 6,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "abclark8011-1790621953"
+    },
+    {
+     "T": 3205,
+     "D": 8,
+     "XL": 6,
+     "HP": 55,
+     "MHP": 60,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Anarchos-1796041314"
+    },
+    {
+     "T": 481,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1783577017"
+    },
+    {
+     "T": 811,
+     "D": 2,
+     "XL": 2,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Tzelly-1788887853"
+    },
+    {
+     "T": 849,
+     "D": 3,
+     "XL": 2,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "H",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "abclark8011-1789432049"
+    },
+    {
+     "T": 5563,
+     "D": 3,
+     "XL": 6,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "greengrass-1788591182"
+    },
+    {
+     "T": 2387,
+     "D": 4,
+     "XL": 4,
+     "HP": 5,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "nh7-1795606254"
+    },
+    {
+     "T": 925,
+     "D": 2,
+     "XL": 1,
+     "HP": 11,
+     "MHP": 12,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "JEJ-1793815736"
+    },
+    {
+     "T": 4747,
+     "D": 6,
+     "XL": 7,
+     "HP": 59,
+     "MHP": 59,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "fix_minor",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "quinnr-1788655021"
+    },
+    {
+     "T": 2383,
+     "D": 7,
+     "XL": 5,
+     "HP": 1,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "DaveT-1787149588"
+    },
+    {
+     "T": 545,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1788169320"
+    },
+    {
+     "T": 2555,
+     "D": 5,
+     "XL": 4,
+     "HP": 33,
+     "MHP": 36,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "ARFwashere-1791306266"
+    },
+    {
+     "T": 1156,
+     "D": 2,
+     "XL": 2,
+     "HP": 5,
+     "MHP": 17,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "levoittiel-1784419116"
+    },
+    {
+     "T": 1321,
+     "D": 4,
+     "XL": 3,
+     "HP": 6,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "j4cbo-1787424190"
+    },
+    {
+     "T": 10010,
+     "D": 4,
+     "XL": 9,
+     "HP": 77,
+     "MHP": 77,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "weapon_glow"
+     ],
+     "game": "ksw-1788591248"
+    },
+    {
+     "T": 5482,
+     "D": 2,
+     "XL": 7,
+     "HP": 39,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "baika-1785374227"
+    },
+    {
+     "T": 6643,
+     "D": 8,
+     "XL": 8,
+     "HP": 1,
+     "MHP": 64,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "quinlan-1787450436"
+    },
+    {
+     "T": 220,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ubiquity-1788004932"
+    },
+    {
+     "T": 18,
+     "D": 1,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "relearn"
+     ],
+     "game": "jsebc-1791146153"
+    },
+    {
+     "T": 326,
+     "D": 1,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "roTlqkf-1786985197"
+    },
+    {
+     "T": 11274,
+     "D": 2,
+     "XL": 9,
+     "HP": 79,
+     "MHP": 79,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish"
+     ],
+     "game": "yasdy-1791661625"
+    },
+    {
+     "T": 113,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ubiquity-1796586808"
+    },
+    {
+     "T": 8679,
+     "D": 8,
+     "XL": 8,
+     "HP": 5,
+     "MHP": 76,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "baika-1791960168"
+    },
+    {
+     "T": 6468,
+     "D": 1,
+     "XL": 6,
+     "HP": 59,
+     "MHP": 59,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1790796872"
+    },
+    {
+     "T": 2296,
+     "D": 5,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1788032615"
+    },
+    {
+     "T": 13263,
+     "D": 3,
+     "XL": 7,
+     "HP": 61,
+     "MHP": 61,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1793660189"
+    },
+    {
+     "T": 2225,
+     "D": 6,
+     "XL": 4,
+     "HP": 8,
+     "MHP": 52,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "dutu-1786190119"
+    },
+    {
+     "T": 3107,
+     "D": 4,
+     "XL": 5,
+     "HP": 54,
+     "MHP": 54,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yeovil-1785598356"
+    },
+    {
+     "T": 5640,
+     "D": 5,
+     "XL": 8,
+     "HP": 9,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "finish",
+      "relearn"
+     ],
+     "game": "yasdy-1786209848"
+    },
+    {
+     "T": 6606,
+     "D": 6,
+     "XL": 8,
+     "HP": 24,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_minor",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "danieldplevy-1793545283"
+    },
+    {
+     "T": 1495,
+     "D": 3,
+     "XL": 4,
+     "HP": 27,
+     "MHP": 33,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1795875917"
+    },
+    {
+     "T": 2468,
+     "D": 3,
+     "XL": 4,
+     "HP": 7,
+     "MHP": 34,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "levoittiel-1783727739"
+    },
+    {
+     "T": 832,
+     "D": 1,
+     "XL": 2,
+     "HP": 14,
+     "MHP": 14,
+     "hs": "H",
+     "out": [
+      "displeased",
+      "finish"
+     ],
+     "game": "quinlan-1787727699"
+    },
+    {
+     "T": 1442,
+     "D": 3,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "JEJ-1793074849"
+    },
+    {
+     "T": 908,
+     "D": 1,
+     "XL": 2,
+     "HP": 20,
+     "MHP": 22,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1788199959"
+    },
+    {
+     "T": 5305,
+     "D": 7,
+     "XL": 12,
+     "HP": 34,
+     "MHP": 34,
+     "hs": "H",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "npexception-1795848543"
+    },
+    {
+     "T": 410,
+     "D": 3,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "trythisone-1792274568"
+    },
+    {
+     "T": 4572,
+     "D": 8,
+     "XL": 7,
+     "HP": 8,
+     "MHP": 69,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp"
+     ],
+     "game": "jannesarvikivi-1783681903"
+    },
+    {
+     "T": 2528,
+     "D": 1,
+     "XL": 6,
+     "HP": 43,
+     "MHP": 43,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dalfrug-1793634932"
+    },
+    {
+     "T": 3315,
+     "D": 5,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "baika-1793602408"
+    },
+    {
+     "T": 856,
+     "D": 2,
+     "XL": 2,
+     "HP": 3,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1793079922"
+    },
+    {
+     "T": 3848,
+     "D": 7,
+     "XL": 5,
+     "HP": 5,
+     "MHP": 53,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1797368384"
+    },
+    {
+     "T": 996,
+     "D": 4,
+     "XL": 4,
+     "HP": 20,
+     "MHP": 33,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "comptril-1795904065"
+    },
+    {
+     "T": 2456,
+     "D": 7,
+     "XL": 5,
+     "HP": 16,
+     "MHP": 50,
+     "hs": "",
+     "out": [
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dragonsploder-1793129205"
+    },
+    {
+     "T": 102,
+     "D": 1,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ubiquity-1786050820"
+    },
+    {
+     "T": 3046,
+     "D": 5,
+     "XL": 4,
+     "HP": 5,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1793622556"
+    },
+    {
+     "T": 4080,
+     "D": 6,
+     "XL": 6,
+     "HP": 6,
+     "MHP": 38,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "susan-1789436214"
+    },
+    {
+     "T": 796,
+     "D": 3,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 11,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ciatera-1793776437"
+    },
+    {
+     "T": 2279,
+     "D": 4,
+     "XL": 5,
+     "HP": 4,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "baika-1790582867"
+    },
+    {
+     "T": 2248,
+     "D": 8,
+     "XL": 6,
+     "HP": 5,
+     "MHP": 49,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1793746122"
+    },
+    {
+     "T": 1858,
+     "D": 2,
+     "XL": 5,
+     "HP": 2,
+     "MHP": 33,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Jonaskai-1786813665"
+    },
+    {
+     "T": 1508,
+     "D": 4,
+     "XL": 5,
+     "HP": 12,
+     "MHP": 58,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "rhys-1787671022"
+    },
+    {
+     "T": 1709,
+     "D": 6,
+     "XL": 6,
+     "HP": 45,
+     "MHP": 45,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_cursed",
+      "well_pleased"
+     ],
+     "game": "Kwijibo4686-1786415616"
+    },
+    {
+     "T": 1029,
+     "D": 4,
+     "XL": 4,
+     "HP": 34,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Digvictor-1791253279"
+    },
+    {
+     "T": 6817,
+     "D": 2,
+     "XL": 8,
+     "HP": 57,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1795627328"
+    },
+    {
+     "T": 4411,
+     "D": 5,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1796613203"
+    },
+    {
+     "T": 2707,
+     "D": 4,
+     "XL": 4,
+     "HP": 53,
+     "MHP": 53,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Xephisol-1791318941"
+    },
+    {
+     "T": 1445,
+     "D": 2,
+     "XL": 4,
+     "HP": 37,
+     "MHP": 37,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "TTT5-1793007509"
+    },
+    {
+     "T": 936,
+     "D": 3,
+     "XL": 3,
+     "HP": 23,
+     "MHP": 23,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1794315465"
+    },
+    {
+     "T": 1872,
+     "D": 4,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "baika-1793236653"
+    },
+    {
+     "T": 5299,
+     "D": 10,
+     "XL": 7,
+     "HP": 2,
+     "MHP": 54,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "Tzelly-1790175695"
+    },
+    {
+     "T": 3380,
+     "D": 4,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 39,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Squidlow-1794019410"
+    },
+    {
+     "T": 1400,
+     "D": 5,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1786819291"
+    },
+    {
+     "T": 1757,
+     "D": 3,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 29,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_minor",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Drastanta-1795467796"
+    },
+    {
+     "T": 5257,
+     "D": 1,
+     "XL": 6,
+     "HP": 58,
+     "MHP": 58,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "quinlan-1788412371"
+    },
+    {
+     "T": 1833,
+     "D": 6,
+     "XL": 2,
+     "HP": 13,
+     "MHP": 16,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Xixaxa-1791320644"
+    },
+    {
+     "T": 7869,
+     "D": 6,
+     "XL": 8,
+     "HP": 10,
+     "MHP": 83,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "danieldplevy-1795010080"
+    },
+    {
+     "T": 1975,
+     "D": 5,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1786618664"
+    },
+    {
+     "T": 843,
+     "D": 3,
+     "XL": 3,
+     "HP": 26,
+     "MHP": 26,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "choedev-1792866279"
+    },
+    {
+     "T": 1057,
+     "D": 4,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1796577507"
+    },
+    {
+     "T": 4897,
+     "D": 5,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 61,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1787567441"
+    },
+    {
+     "T": 8921,
+     "D": 6,
+     "XL": 8,
+     "HP": 16,
+     "MHP": 87,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "statico-1787198309"
+    },
+    {
+     "T": 2737,
+     "D": 7,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 18,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Lemni-1786046605"
+    },
+    {
+     "T": 840,
+     "D": 3,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 24,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "marmoset-1791677055"
+    },
+    {
+     "T": 1672,
+     "D": 6,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "choedev-1797045604"
+    },
+    {
+     "T": 1196,
+     "D": 4,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1794086011"
+    },
+    {
+     "T": 1331,
+     "D": 7,
+     "XL": 1,
+     "HP": 9,
+     "MHP": 11,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Ayzee-1797219251"
+    },
+    {
+     "T": 1365,
+     "D": 5,
+     "XL": 4,
+     "HP": 33,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "IanCurtis-1791051210"
+    },
+    {
+     "T": 1651,
+     "D": 2,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Gabzu-1787623780"
+    },
+    {
+     "T": 854,
+     "D": 2,
+     "XL": 1,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1789248494"
+    },
+    {
+     "T": 1129,
+     "D": 3,
+     "XL": 2,
+     "HP": 24,
+     "MHP": 24,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1790828797"
+    },
+    {
+     "T": 1298,
+     "D": 4,
+     "XL": 3,
+     "HP": 4,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "jannesarvikivi-1787990014"
+    },
+    {
+     "T": 439,
+     "D": 1,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1787644515"
+    },
+    {
+     "T": 1884,
+     "D": 8,
+     "XL": 6,
+     "HP": 9,
+     "MHP": 60,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "choedev-1793576240"
+    },
+    {
+     "T": 3152,
+     "D": 2,
+     "XL": 6,
+     "HP": 46,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1788225837"
+    },
+    {
+     "T": 1071,
+     "D": 3,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marmoset-1792425808"
+    },
+    {
+     "T": 3108,
+     "D": 7,
+     "XL": 2,
+     "HP": 11,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mekeb-1788977048"
+    },
+    {
+     "T": 4928,
+     "D": 8,
+     "XL": 7,
+     "HP": 2,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "h2g2-1786372013"
+    },
+    {
+     "T": 1874,
+     "D": 5,
+     "XL": 4,
+     "HP": 4,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1787503092"
+    },
+    {
+     "T": 4634,
+     "D": 1,
+     "XL": 2,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1793708694"
+    },
+    {
+     "T": 325,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1796793267"
+    },
+    {
+     "T": 4026,
+     "D": 3,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Coineanach-1795964398"
+    },
+    {
+     "T": 5880,
+     "D": 2,
+     "XL": 9,
+     "HP": 9,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "quinlan-1786944258"
+    },
+    {
+     "T": 1141,
+     "D": 2,
+     "XL": 2,
+     "HP": 23,
+     "MHP": 23,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "Eymerich-1786475370"
+    },
+    {
+     "T": 137,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "fix_hp",
+      "fix_minor",
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "Marceline-1796768897"
+    },
+    {
+     "T": 4045,
+     "D": 3,
+     "XL": 3,
+     "HP": 32,
+     "MHP": 32,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Smello-1789837244"
+    },
+    {
+     "T": 1497,
+     "D": 1,
+     "XL": 3,
+     "HP": 24,
+     "MHP": 28,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1787415081"
+    },
+    {
+     "T": 1018,
+     "D": 4,
+     "XL": 3,
+     "HP": 1,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "atorox-1795458082"
+    },
+    {
+     "T": 1427,
+     "D": 3,
+     "XL": 3,
+     "HP": 22,
+     "MHP": 26,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "quinnr-1788825410"
+    },
+    {
+     "T": 1007,
+     "D": 3,
+     "XL": 3,
+     "HP": 26,
+     "MHP": 26,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "androo-1785607730"
+    },
+    {
+     "T": 5526,
+     "D": 1,
+     "XL": 3,
+     "HP": 30,
+     "MHP": 30,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1795638859"
+    },
+    {
+     "T": 262,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1792380062"
+    },
+    {
+     "T": 1142,
+     "D": 3,
+     "XL": 1,
+     "HP": 11,
+     "MHP": 11,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marmoset-1791824946"
+    },
+    {
+     "T": 2696,
+     "D": 4,
+     "XL": 7,
+     "HP": 37,
+     "MHP": 58,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Drastanta-1797194466"
+    },
+    {
+     "T": 5597,
+     "D": 8,
+     "XL": 9,
+     "HP": 104,
+     "MHP": 104,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_stone",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "magnolian-1792010360"
+    },
+    {
+     "T": 6260,
+     "D": 2,
+     "XL": 6,
+     "HP": 5,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "comptril-1796104569"
+    },
+    {
+     "T": 1699,
+     "D": 5,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 39,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LambdaTheYASD-1786021736"
+    },
+    {
+     "T": 1560,
+     "D": 1,
+     "XL": 3,
+     "HP": 44,
+     "MHP": 44,
+     "hs": "",
+     "out": [
+      "displeased",
+      "finish",
+      "spell_gift"
+     ],
+     "game": "dutu-1787204946"
+    },
+    {
+     "T": 1834,
+     "D": 6,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 38,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "npexception-1790400466"
+    },
+    {
+     "T": 396,
+     "D": 3,
+     "XL": 3,
+     "HP": 36,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Zarakava-1795267860"
+    },
+    {
+     "T": 5386,
+     "D": 6,
+     "XL": 2,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "trppr-1794725307"
+    },
+    {
+     "T": 3352,
+     "D": 5,
+     "XL": 2,
+     "HP": 10,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Nestorix-1785242784"
+    },
+    {
+     "T": 1316,
+     "D": 1,
+     "XL": 3,
+     "HP": 1,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1791676680"
+    },
+    {
+     "T": 3613,
+     "D": 5,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Legostein-1797340738"
+    },
+    {
+     "T": 159,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1788370166"
+    },
+    {
+     "T": 3226,
+     "D": 6,
+     "XL": 3,
+     "HP": 4,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "Gabzu-1790702538"
+    },
+    {
+     "T": 5144,
+     "D": 7,
+     "XL": 5,
+     "HP": 4,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1797377423"
+    },
+    {
+     "T": 594,
+     "D": 3,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "eestinsv-1790169758"
+    },
+    {
+     "T": 1244,
+     "D": 2,
+     "XL": 2,
+     "HP": 23,
+     "MHP": 23,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "IceCreamJones-1785175142"
+    },
+    {
+     "T": 1880,
+     "D": 5,
+     "XL": 4,
+     "HP": 37,
+     "MHP": 52,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "IceCreamJones-1791329744"
+    },
+    {
+     "T": 1375,
+     "D": 3,
+     "XL": 3,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pilskin-1786206459"
+    },
+    {
+     "T": 1954,
+     "D": 5,
+     "XL": 5,
+     "HP": 24,
+     "MHP": 37,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "trppr-1785448723"
+    },
+    {
+     "T": 1924,
+     "D": 1,
+     "XL": 3,
+     "HP": 31,
+     "MHP": 35,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1786379654"
+    },
+    {
+     "T": 3007,
+     "D": 7,
+     "XL": 6,
+     "HP": 10,
+     "MHP": 62,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp"
+     ],
+     "game": "PenguinInBondag-1792433645"
+    },
+    {
+     "T": 799,
+     "D": 2,
+     "XL": 2,
+     "HP": 24,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "dedal-1790623806"
+    },
+    {
+     "T": 2786,
+     "D": 5,
+     "XL": 5,
+     "HP": 39,
+     "MHP": 41,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1792873564"
+    },
+    {
+     "T": 1610,
+     "D": 4,
+     "XL": 5,
+     "HP": 3,
+     "MHP": 43,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Kwijibo4686-1791687887"
+    },
+    {
+     "T": 9873,
+     "D": 6,
+     "XL": 10,
+     "HP": 48,
+     "MHP": 81,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1795281894"
+    },
+    {
+     "T": 1137,
+     "D": 5,
+     "XL": 4,
+     "HP": 26,
+     "MHP": 34,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "jdjenk-1796696946"
+    },
+    {
+     "T": 4118,
+     "D": 1,
+     "XL": 6,
+     "HP": 59,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "augmentedfourth-1783714635"
+    },
+    {
+     "T": 918,
+     "D": 1,
+     "XL": 5,
+     "HP": 14,
+     "MHP": 22,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1788624673"
+    },
+    {
+     "T": 817,
+     "D": 2,
+     "XL": 2,
+     "HP": 24,
+     "MHP": 24,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "fhaxaris-1786514310"
+    },
+    {
+     "T": 879,
+     "D": 3,
+     "XL": 1,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "yasdy-1783768804"
+    },
+    {
+     "T": 3137,
+     "D": 8,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 26,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "pleased"
+     ],
+     "game": "TheGame20-1793069755"
+    },
+    {
+     "T": 1753,
+     "D": 2,
+     "XL": 4,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1788025071"
+    },
+    {
+     "T": 3759,
+     "D": 3,
+     "XL": 7,
+     "HP": 62,
+     "MHP": 62,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "DaveT-1789391823"
+    },
+    {
+     "T": 3787,
+     "D": 7,
+     "XL": 7,
+     "HP": 2,
+     "MHP": 57,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Lanfaedhe-1785760845"
+    },
+    {
+     "T": 3540,
+     "D": 3,
+     "XL": 1,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1787134686"
+    },
+    {
+     "T": 8914,
+     "D": 9,
+     "XL": 10,
+     "HP": 13,
+     "MHP": 73,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Booker-1785334453"
+    },
+    {
+     "T": 182,
+     "D": 2,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "merpish-1789787628"
+    },
+    {
+     "T": 141,
+     "D": 1,
+     "XL": 1,
+     "HP": 1,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "appleslushie-1793494817"
+    },
+    {
+     "T": 4051,
+     "D": 6,
+     "XL": 6,
+     "HP": 41,
+     "MHP": 41,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "quinnr-1789352111"
+    },
+    {
+     "T": 2236,
+     "D": 3,
+     "XL": 5,
+     "HP": 36,
+     "MHP": 36,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "IanCurtis-1785453293"
+    },
+    {
+     "T": 3650,
+     "D": 2,
+     "XL": 2,
+     "HP": 19,
+     "MHP": 19,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "fatkid-1790585327"
+    },
+    {
+     "T": 6111,
+     "D": 6,
+     "XL": 8,
+     "HP": 51,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "rudi-1785338396"
+    },
+    {
+     "T": 418,
+     "D": 2,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "choedev-1797054600"
+    },
+    {
+     "T": 2775,
+     "D": 7,
+     "XL": 5,
+     "HP": 35,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Kinoko-1795608382"
+    },
+    {
+     "T": 6276,
+     "D": 3,
+     "XL": 5,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "TheGame20-1793052221"
+    },
+    {
+     "T": 1314,
+     "D": 3,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_minor",
+      "shimmer"
+     ],
+     "game": "eestinsv-1794340786"
+    },
+    {
+     "T": 2762,
+     "D": 3,
+     "XL": 4,
+     "HP": 2,
+     "MHP": 37,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "eestinsv-1794274397"
+    },
+    {
+     "T": 1004,
+     "D": 2,
+     "XL": 1,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "SkinnedTomato-1794051812"
+    },
+    {
+     "T": 2736,
+     "D": 2,
+     "XL": 4,
+     "HP": 17,
+     "MHP": 29,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1791918181"
+    },
+    {
+     "T": 578,
+     "D": 3,
+     "XL": 1,
+     "HP": 1,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "choedev-1794738170"
+    },
+    {
+     "T": 3777,
+     "D": 8,
+     "XL": 8,
+     "HP": 60,
+     "MHP": 60,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "magnolian-1786401271"
+    },
+    {
+     "T": 449,
+     "D": 2,
+     "XL": 2,
+     "HP": 2,
+     "MHP": 18,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Dalfrug-1790626623"
+    },
+    {
+     "T": 909,
+     "D": 2,
+     "XL": 1,
+     "HP": 18,
+     "MHP": 18,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "omarfatmi-1795347366"
+    },
+    {
+     "T": 1172,
+     "D": 1,
+     "XL": 2,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "fix_sick",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marmoset-1794078597"
+    },
+    {
+     "T": 1673,
+     "D": 3,
+     "XL": 3,
+     "HP": 2,
+     "MHP": 22,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "LDaviesPeters-1785092056"
+    },
+    {
+     "T": 818,
+     "D": 4,
+     "XL": 5,
+     "HP": 1,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "jvanheel-1788199714"
+    },
+    {
+     "T": 3172,
+     "D": 7,
+     "XL": 6,
+     "HP": 40,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1789320048"
+    },
+    {
+     "T": 4018,
+     "D": 4,
+     "XL": 4,
+     "HP": 33,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1792990267"
+    },
+    {
+     "T": 3879,
+     "D": 5,
+     "XL": 2,
+     "HP": 3,
+     "MHP": 18,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1791076703"
+    },
+    {
+     "T": 854,
+     "D": 2,
+     "XL": 3,
+     "HP": 5,
+     "MHP": 26,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "DoomChicken-1794177594"
+    },
+    {
+     "T": 7598,
+     "D": 1,
+     "XL": 7,
+     "HP": 70,
+     "MHP": 70,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer"
+     ],
+     "game": "androo-1787084828"
+    },
+    {
+     "T": 2387,
+     "D": 5,
+     "XL": 4,
+     "HP": 10,
+     "MHP": 45,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "augmentedfourth-1791669522"
+    },
+    {
+     "T": 3371,
+     "D": 6,
+     "XL": 5,
+     "HP": 2,
+     "MHP": 53,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "well_pleased"
+     ],
+     "game": "baika-1785745654"
+    },
+    {
+     "T": 945,
+     "D": 5,
+     "XL": 3,
+     "HP": 21,
+     "MHP": 22,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "bolo1-1791305179"
+    },
+    {
+     "T": 697,
+     "D": 3,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "atorox-1792591487"
+    },
+    {
+     "T": 2901,
+     "D": 3,
+     "XL": 3,
+     "HP": 1,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1796844699"
+    },
+    {
+     "T": 313,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "choedev-1794699740"
+    },
+    {
+     "T": 8434,
+     "D": 14,
+     "XL": 10,
+     "HP": 99,
+     "MHP": 106,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_stone",
+      "shimmer"
+     ],
+     "game": "jannesarvikivi-1797173523"
+    },
+    {
+     "T": 3053,
+     "D": 5,
+     "XL": 5,
+     "HP": 6,
+     "MHP": 32,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Drastanta-1793806287"
+    },
+    {
+     "T": 921,
+     "D": 4,
+     "XL": 2,
+     "HP": 1,
+     "MHP": 21,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Kwijibo4686-1790456136"
+    },
+    {
+     "T": 4522,
+     "D": 5,
+     "XL": 3,
+     "HP": 2,
+     "MHP": 30,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1787426298"
+    },
+    {
+     "T": 1221,
+     "D": 3,
+     "XL": 2,
+     "HP": 13,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1794115270"
+    },
+    {
+     "T": 5121,
+     "D": 7,
+     "XL": 7,
+     "HP": 4,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "h2g2-1786031777"
+    },
+    {
+     "T": 873,
+     "D": 3,
+     "XL": 1,
+     "HP": 11,
+     "MHP": 11,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "bonnien-1791908248"
+    },
+    {
+     "T": 831,
+     "D": 2,
+     "XL": 2,
+     "HP": 20,
+     "MHP": 20,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "bonnien-1795528645"
+    },
+    {
+     "T": 2483,
+     "D": 6,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "choedev-1788189419"
+    },
+    {
+     "T": 2133,
+     "D": 2,
+     "XL": 3,
+     "HP": 18,
+     "MHP": 40,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "ilmio77-1794887835"
+    },
+    {
+     "T": 2617,
+     "D": 3,
+     "XL": 7,
+     "HP": 68,
+     "MHP": 68,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_cursed",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "samic-1792934511"
+    },
+    {
+     "T": 3216,
+     "D": 9,
+     "XL": 6,
+     "HP": 2,
+     "MHP": 42,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "abclark8011-1789870588"
+    },
+    {
+     "T": 1378,
+     "D": 3,
+     "XL": 3,
+     "HP": 26,
+     "MHP": 26,
+     "hs": "",
+     "out": [
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "michelmartinet-1788614848"
+    },
+    {
+     "T": 150,
+     "D": 1,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1796444554"
+    },
+    {
+     "T": 3797,
+     "D": 1,
+     "XL": 5,
+     "HP": 39,
+     "MHP": 39,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1796136760"
+    },
+    {
+     "T": 3488,
+     "D": 6,
+     "XL": 8,
+     "HP": 88,
+     "MHP": 88,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_poison",
+      "shimmer",
+      "weapon_glow"
+     ],
+     "game": "atorox-1791916009"
+    },
+    {
+     "T": 164,
+     "D": 2,
+     "XL": 1,
+     "HP": 4,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "choedev-1796189717"
+    },
+    {
+     "T": 3944,
+     "D": 1,
+     "XL": 5,
+     "HP": 46,
+     "MHP": 46,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1783698773"
+    },
+    {
+     "T": 486,
+     "D": 3,
+     "XL": 4,
+     "HP": 8,
+     "MHP": 54,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Drastanta-1796087264"
+    },
+    {
+     "T": 2070,
+     "D": 6,
+     "XL": 5,
+     "HP": 55,
+     "MHP": 55,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "francisco04-1792512004"
+    },
+    {
+     "T": 5977,
+     "D": 5,
+     "XL": 7,
+     "HP": 8,
+     "MHP": 63,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1786413501"
+    },
+    {
+     "T": 4843,
+     "D": 7,
+     "XL": 6,
+     "HP": 45,
+     "MHP": 46,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Psychotc-1794855062"
+    },
+    {
+     "T": 408,
+     "D": 1,
+     "XL": 1,
+     "HP": 5,
+     "MHP": 13,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ubiquity-1788220448"
+    },
+    {
+     "T": 5415,
+     "D": 6,
+     "XL": 6,
+     "HP": 65,
+     "MHP": 72,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Foxykid-1795635393"
+    },
+    {
+     "T": 1384,
+     "D": 1,
+     "XL": 2,
+     "HP": 22,
+     "MHP": 22,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1793469694"
+    },
+    {
+     "T": 694,
+     "D": 2,
+     "XL": 1,
+     "HP": 2,
+     "MHP": 11,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "abclark8011-1792286979"
+    },
+    {
+     "T": 787,
+     "D": 2,
+     "XL": 2,
+     "HP": 22,
+     "MHP": 22,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ksw-1790520996"
+    },
+    {
+     "T": 2357,
+     "D": 5,
+     "XL": 5,
+     "HP": 3,
+     "MHP": 37,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Trystero-1786632120"
+    },
+    {
+     "T": 3535,
+     "D": 7,
+     "XL": 5,
+     "HP": 2,
+     "MHP": 51,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Gabzu-1787605660"
+    },
+    {
+     "T": 2148,
+     "D": 4,
+     "XL": 4,
+     "HP": 1,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "abclark8011-1791213351"
+    },
+    {
+     "T": 2990,
+     "D": 6,
+     "XL": 5,
+     "HP": 4,
+     "MHP": 41,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mwm11235-1796694858"
+    },
+    {
+     "T": 3554,
+     "D": 6,
+     "XL": 5,
+     "HP": 29,
+     "MHP": 44,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "well_pleased"
+     ],
+     "game": "marmoset-1792877054"
+    },
+    {
+     "T": 2860,
+     "D": 3,
+     "XL": 1,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "merpish-1794328818"
+    },
+    {
+     "T": 1678,
+     "D": 3,
+     "XL": 3,
+     "HP": 32,
+     "MHP": 32,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "pjs-1785071707"
+    },
+    {
+     "T": 6346,
+     "D": 7,
+     "XL": 8,
+     "HP": 91,
+     "MHP": 91,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1795836165"
+    },
+    {
+     "T": 999,
+     "D": 3,
+     "XL": 2,
+     "HP": 23,
+     "MHP": 23,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1791928690"
+    },
+    {
+     "T": 3782,
+     "D": 1,
+     "XL": 4,
+     "HP": 41,
+     "MHP": 41,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1797092821"
+    },
+    {
+     "T": 2219,
+     "D": 5,
+     "XL": 1,
+     "HP": 1,
+     "MHP": 15,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1793566798"
+    },
+    {
+     "T": 5483,
+     "D": 1,
+     "XL": 4,
+     "HP": 37,
+     "MHP": 37,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1783945609"
+    },
+    {
+     "T": 1998,
+     "D": 6,
+     "XL": 6,
+     "HP": 33,
+     "MHP": 47,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1793482405"
+    },
+    {
+     "T": 1236,
+     "D": 2,
+     "XL": 1,
+     "HP": 17,
+     "MHP": 17,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1795882818"
+    },
+    {
+     "T": 1646,
+     "D": 3,
+     "XL": 4,
+     "HP": 11,
+     "MHP": 25,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "iab-1785256895"
+    },
+    {
+     "T": 876,
+     "D": 2,
+     "XL": 3,
+     "HP": 3,
+     "MHP": 20,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer"
+     ],
+     "game": "PenguinInBondag-1787744776"
+    },
+    {
+     "T": 926,
+     "D": 2,
+     "XL": 2,
+     "HP": 15,
+     "MHP": 15,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "DeathOnAStick-1792460808"
+    },
+    {
+     "T": 1877,
+     "D": 7,
+     "XL": 5,
+     "HP": 3,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Mushroomi-1785793568"
+    },
+    {
+     "T": 2338,
+     "D": 4,
+     "XL": 4,
+     "HP": 34,
+     "MHP": 34,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Pneumatic-1785947188"
+    },
+    {
+     "T": 3505,
+     "D": 5,
+     "XL": 5,
+     "HP": 31,
+     "MHP": 31,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "eestinsv-1790563935"
+    },
+    {
+     "T": 4540,
+     "D": 5,
+     "XL": 4,
+     "HP": 24,
+     "MHP": 31,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "irollones-1794260835"
+    },
+    {
+     "T": 1388,
+     "D": 3,
+     "XL": 5,
+     "HP": 59,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "weapon_glow",
+      "well_pleased"
+     ],
+     "game": "woody2-1786247536"
+    },
+    {
+     "T": 1267,
+     "D": 3,
+     "XL": 5,
+     "HP": 7,
+     "MHP": 48,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "FutureTim-1786091737"
+    },
+    {
+     "T": 10370,
+     "D": 6,
+     "XL": 9,
+     "HP": 82,
+     "MHP": 82,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "jannesarvikivi-1783596252"
+    },
+    {
+     "T": 1764,
+     "D": 1,
+     "XL": 3,
+     "HP": 33,
+     "MHP": 33,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1783773105"
+    },
+    {
+     "T": 3006,
+     "D": 1,
+     "XL": 6,
+     "HP": 49,
+     "MHP": 49,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mwm11235-1795054127"
+    },
+    {
+     "T": 3645,
+     "D": 3,
+     "XL": 4,
+     "HP": 33,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "relearn"
+     ],
+     "game": "comptril-1796474359"
+    },
+    {
+     "T": 3984,
+     "D": 4,
+     "XL": 5,
+     "HP": 4,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1787161718"
+    },
+    {
+     "T": 1622,
+     "D": 3,
+     "XL": 4,
+     "HP": 29,
+     "MHP": 29,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "grusha-1790117638"
+    },
+    {
+     "T": 1140,
+     "D": 3,
+     "XL": 2,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "bof-1794254205"
+    },
+    {
+     "T": 1627,
+     "D": 3,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1786222610"
+    },
+    {
+     "T": 2411,
+     "D": 5,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 34,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Superfly-1791632753"
+    },
+    {
+     "T": 2580,
+     "D": 5,
+     "XL": 5,
+     "HP": 6,
+     "MHP": 75,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Barrb-1785172012"
+    },
+    {
+     "T": 4119,
+     "D": 2,
+     "XL": 6,
+     "HP": 47,
+     "MHP": 47,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "yasdy-1783708263"
+    },
+    {
+     "T": 2023,
+     "D": 3,
+     "XL": 3,
+     "HP": 4,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "heather-1791656284"
+    },
+    {
+     "T": 4158,
+     "D": 5,
+     "XL": 8,
+     "HP": 62,
+     "MHP": 62,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marzhikh-1792943642"
+    },
+    {
+     "T": 1566,
+     "D": 4,
+     "XL": 2,
+     "HP": 10,
+     "MHP": 10,
+     "hs": "",
+     "out": [
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "quinlan-1790147572"
+    },
+    {
+     "T": 1017,
+     "D": 2,
+     "XL": 3,
+     "HP": 5,
+     "MHP": 30,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick"
+     ],
+     "game": "atorox-1788335653"
+    },
+    {
+     "T": 3234,
+     "D": 3,
+     "XL": 5,
+     "HP": 59,
+     "MHP": 62,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Dimond-1795251150"
+    },
+    {
+     "T": 2898,
+     "D": 3,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 36,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Squidlow-1791857572"
+    },
+    {
+     "T": 1823,
+     "D": 3,
+     "XL": 3,
+     "HP": 35,
+     "MHP": 35,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "marmoset-1797102808"
+    },
+    {
+     "T": 2954,
+     "D": 4,
+     "XL": 6,
+     "HP": 5,
+     "MHP": 43,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "h2g2-1794852193"
+    },
+    {
+     "T": 1174,
+     "D": 3,
+     "XL": 2,
+     "HP": 4,
+     "MHP": 20,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Kinoko-1793713028"
+    },
+    {
+     "T": 5184,
+     "D": 9,
+     "XL": 8,
+     "HP": 62,
+     "MHP": 62,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_blind",
+      "shimmer"
+     ],
+     "game": "quinlan-1785900082"
+    },
+    {
+     "T": 1830,
+     "D": 2,
+     "XL": 6,
+     "HP": 4,
+     "MHP": 48,
+     "hs": "H",
+     "out": [
+      "displeased",
+      "finish",
+      "fix_hp"
+     ],
+     "game": "Madleen-1795360254"
+    },
+    {
+     "T": 9274,
+     "D": 5,
+     "XL": 7,
+     "HP": 53,
+     "MHP": 53,
+     "hs": "W",
+     "out": [
+      "displeased",
+      "finish",
+      "fix_blind"
+     ],
+     "game": "flinderspetrie-1797101629"
+    },
+    {
+     "T": 2373,
+     "D": 4,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 28,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "epocnys-1786238591"
+    },
+    {
+     "T": 3745,
+     "D": 7,
+     "XL": 6,
+     "HP": 46,
+     "MHP": 51,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_sick",
+      "shimmer"
+     ],
+     "game": "sully-1783667031"
+    },
+    {
+     "T": 5035,
+     "D": 3,
+     "XL": 4,
+     "HP": 46,
+     "MHP": 46,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "merpish-1794067925"
+    },
+    {
+     "T": 5068,
+     "D": 6,
+     "XL": 7,
+     "HP": 8,
+     "MHP": 54,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "jdjenk-1797205981"
+    },
+    {
+     "T": 600,
+     "D": 2,
+     "XL": 2,
+     "HP": 6,
+     "MHP": 18,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer"
+     ],
+     "game": "atorox-1786911073"
+    },
+    {
+     "T": 1711,
+     "D": 3,
+     "XL": 3,
+     "HP": 27,
+     "MHP": 27,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1791669592"
+    },
+    {
+     "T": 750,
+     "D": 1,
+     "XL": 2,
+     "HP": 21,
+     "MHP": 21,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "epocnys-1786199690"
+    },
+    {
+     "T": 804,
+     "D": 2,
+     "XL": 3,
+     "HP": 22,
+     "MHP": 22,
+     "hs": "H",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "bonnien-1791703881"
+    },
+    {
+     "T": 4507,
+     "D": 3,
+     "XL": 6,
+     "HP": 32,
+     "MHP": 53,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "nmlkj-1786269706"
+    },
+    {
+     "T": 679,
+     "D": 3,
+     "XL": 2,
+     "HP": 25,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "finish",
+      "pleased"
+     ],
+     "game": "magnolian-1793115176"
+    },
+    {
+     "T": 2601,
+     "D": 1,
+     "XL": 4,
+     "HP": 25,
+     "MHP": 25,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Xixaxa-1791412105"
+    },
+    {
+     "T": 2492,
+     "D": 8,
+     "XL": 4,
+     "HP": 36,
+     "MHP": 52,
+     "hs": "",
+     "out": [
+      "altar_pot",
+      "finish",
+      "golden",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "statico-1785730158"
+    },
+    {
+     "T": 2451,
+     "D": 6,
+     "XL": 4,
+     "HP": 4,
+     "MHP": 39,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mpieter-1788042617"
+    },
+    {
+     "T": 4879,
+     "D": 6,
+     "XL": 8,
+     "HP": 67,
+     "MHP": 67,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "acullum-1785038510"
+    },
+    {
+     "T": 130,
+     "D": 1,
+     "XL": 1,
+     "HP": 3,
+     "MHP": 12,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "ProAstroShan-1797303870"
+    },
+    {
+     "T": 6829,
+     "D": 10,
+     "XL": 1,
+     "HP": 8,
+     "MHP": 8,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "emmmm-1792956225"
+    },
+    {
+     "T": 1140,
+     "D": 3,
+     "XL": 4,
+     "HP": 34,
+     "MHP": 38,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Eymerich-1786275343"
+    },
+    {
+     "T": 1923,
+     "D": 4,
+     "XL": 1,
+     "HP": 18,
+     "MHP": 18,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "Lemni-1784139573"
+    },
+    {
+     "T": 2805,
+     "D": 2,
+     "XL": 1,
+     "HP": 16,
+     "MHP": 16,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_sick",
+      "pleased",
+      "shimmer"
+     ],
+     "game": "MrPeanut-1792968876"
+    },
+    {
+     "T": 1144,
+     "D": 3,
+     "XL": 5,
+     "HP": 24,
+     "MHP": 35,
+     "hs": "",
+     "out": [
+      "finish",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "mada99-1787149897"
+    },
+    {
+     "T": 5264,
+     "D": 9,
+     "XL": 8,
+     "HP": 92,
+     "MHP": 92,
+     "hs": "",
+     "out": [
+      "finish",
+      "well_pleased"
+     ],
+     "game": "pakka-1786390573"
+    },
+    {
+     "T": 4496,
+     "D": 6,
+     "XL": 7,
+     "HP": 7,
+     "MHP": 59,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "pjs-1785163939"
+    },
+    {
+     "T": 1862,
+     "D": 5,
+     "XL": 4,
+     "HP": 6,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Brudee-1788409556"
+    },
+    {
+     "T": 3898,
+     "D": 5,
+     "XL": 6,
+     "HP": 50,
+     "MHP": 50,
+     "hs": "H",
+     "out": [
+      "altar_pot",
+      "finish",
+      "satisfied",
+      "shimmer"
+     ],
+     "game": "Brudee-1784163694"
+    },
+    {
+     "T": 1254,
+     "D": 1,
+     "XL": 3,
+     "HP": 25,
+     "MHP": 25,
+     "hs": "W",
+     "out": [
+      "finish",
+      "fix_hunger",
+      "shimmer"
+     ],
+     "game": "needler-1795282371"
+    },
+    {
+     "T": 2233,
+     "D": 2,
+     "XL": 5,
+     "HP": 40,
+     "MHP": 40,
+     "hs": "F",
+     "out": [
+      "finish",
+      "fix_blind",
+      "fix_hunger",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "TTT5-1793028585"
+    },
+    {
+     "T": 3360,
+     "D": 6,
+     "XL": 4,
+     "HP": 3,
+     "MHP": 33,
+     "hs": "",
+     "out": [
+      "finish",
+      "fix_hp",
+      "shimmer",
+      "well_pleased"
+     ],
+     "game": "Stef75-1791786711"
+    },
+    {
+     "T": 3585,
+     "D": 5,
+     "XL": 6,
+     "HP": 5,
+     "MHP": 43,
+     "hs": "",
+     "out": [
+      "shimmer"
+     ],
+     "game": "jvanheel-1783426604"
+    }
+   ],
+   "by_1000": [
+    65,
+    518,
+    0.125
+   ],
+   "by_2000": [
+    136,
+    466,
+    0.292
+   ],
+   "by_5000": [
+    184,
+    306,
+    0.601
+   ],
+   "by_10000": [
+    42,
+    51,
+    0.824
+   ]
+  }
+ },
+ "notes": []
+}

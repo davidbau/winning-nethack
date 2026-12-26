@@ -1,0 +1,71 @@
+{
+ "travel": {
+  "ascended": {
+   "accounts": 72,
+   "median_messages": 9.084803045115253,
+   "median_header_for_curses": 10.023525305677213,
+   "median_tty_pieces_only": 4.916982159596197,
+   "accounts_tty": 50
+  },
+  "near": {
+   "accounts": 106,
+   "median_messages": 3.12249289461844,
+   "median_header_for_curses": 2.8830565979654494,
+   "median_tty_pieces_only": 0.26997840172786175,
+   "accounts_tty": 79
+  },
+  "other": {
+   "accounts": 169,
+   "median_messages": 1.5353121801432958,
+   "median_header_for_curses": 1.0141987829614605,
+   "median_tty_pieces_only": 0.29808480512705865,
+   "accounts_tty": 135
+  }
+ },
+ "farlook": {
+  "ascended": {
+   "accounts": 72,
+   "median_messages": 1.9523577362632234,
+   "median_header_for_curses": 2.5657143511145266,
+   "median_tty_pieces_only": 1.5773860535104465,
+   "accounts_tty": 50
+  },
+  "near": {
+   "accounts": 106,
+   "median_messages": 1.1814233887661354,
+   "median_header_for_curses": 1.0781006408521498,
+   "median_tty_pieces_only": 0.5916459590580996,
+   "accounts_tty": 79
+  },
+  "other": {
+   "accounts": 169,
+   "median_messages": 0.62402496099844,
+   "median_header_for_curses": 0.62402496099844,
+   "median_tty_pieces_only": 0.5081423766544874,
+   "accounts_tty": 135
+  }
+ },
+ "pickup_menu": {
+  "ascended": {
+   "accounts": 72,
+   "median_messages": 7.411850070095319,
+   "median_header_for_curses": 8.572299546672962,
+   "median_tty_pieces_only": 9.69107342600381,
+   "accounts_tty": 50
+  },
+  "near": {
+   "accounts": 106,
+   "median_messages": 6.389239529728966,
+   "median_header_for_curses": 7.62200443998377,
+   "median_tty_pieces_only": 8.365019011406844,
+   "accounts_tty": 79
+  },
+  "other": {
+   "accounts": 169,
+   "median_messages": 3.8082437275985663,
+   "median_header_for_curses": 4.634506003791868,
+   "median_tty_pieces_only": 4.679802955665025,
+   "accounts_tty": 135
+  }
+ }
+}

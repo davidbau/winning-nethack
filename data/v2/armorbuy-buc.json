@@ -1,0 +1,563 @@
+{
+ "theft_arrangement": {
+  "ascended": {
+   "pet_took_it_unprompted": 57,
+   "pet_took_it_unprompted / hero_in": 20,
+   "other_pet_took_it_unprompted": 44,
+   "pet_took_it_unprompted / hero_out": 37,
+   "armor_pet_took_it_unprompted": 13,
+   "no_pick_event": 12
+  },
+  "near": {
+   "pet_took_it_unprompted": 70,
+   "pet_took_it_unprompted / hero_out": 44,
+   "other_pet_took_it_unprompted": 56,
+   "pet_took_it_unprompted / hero_in": 26,
+   "armor_pet_took_it_unprompted": 14
+  }
+ },
+ "theft_arrangement_examples": [
+  {
+   "game": "Anarchos|1785665190",
+   "t": 1770,
+   "d": 4,
+   "item": "a magenta potion",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Thun's liquor emporium"
+  },
+  {
+   "game": "BaeHund|1781228197",
+   "t": 1044,
+   "d": 4,
+   "item": "a horn",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Cire Htims' hardware store",
+   "shop": "Cire Htims' hardware store"
+  },
+  {
+   "game": "BaeHund|1781228197",
+   "t": 5725,
+   "d": 7,
+   "item": "a pair of fencing gloves",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Makharadze's used armor dealership"
+  },
+  {
+   "game": "BaeHund|1781228197",
+   "t": 5748,
+   "d": 7,
+   "item": "a pair of jungle boots",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Makharadze's used armor dealership",
+   "shop": "Makharadze's used armor dealership"
+  },
+  {
+   "game": "Brudee|1789186867",
+   "t": 3195,
+   "d": 6,
+   "item": "a key",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Akranes' general store",
+   "shop": "Akranes' general store"
+  },
+  {
+   "game": "Chickenmagic|1792866947",
+   "t": 566,
+   "d": 2,
+   "item": "a yellow spellbook",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Akalapi's general store",
+   "shop": "Akalapi's general store"
+  },
+  {
+   "game": "Chickenmagic|1792866947",
+   "t": 592,
+   "d": 2,
+   "item": "a thin spellbook",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Akalapi's general store",
+   "shop": "Akalapi's general store"
+  },
+  {
+   "game": "Eesui|1778539612",
+   "t": 3758,
+   "d": 7,
+   "item": "a +0 dwarvish cloak",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Kirikkale's used armor dealership",
+   "shop": "Kirikkale's used armor dealership"
+  },
+  {
+   "game": "Eesui|1778725712",
+   "t": 388,
+   "d": 2,
+   "item": "a potion called heal",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Petal's health food store"
+  },
+  {
+   "game": "Eesui|1778725712",
+   "t": 435,
+   "d": 2,
+   "item": "a food ration",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Petal's health food store",
+   "shop": "Petal's health food store"
+  },
+  {
+   "game": "Eesui|1778725712",
+   "t": 1729,
+   "d": 4,
+   "item": "a polished silver shield",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Ayancik's used armor dealership"
+  },
+  {
+   "game": "Eesui|1778725712",
+   "t": 2150,
+   "d": 4,
+   "item": "a red-eyed shield",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Ayancik's used armor dealership"
+  },
+  {
+   "game": "Eesui|1778725712",
+   "t": 2193,
+   "d": 4,
+   "item": "a +1 pair of leather gloves",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Ayancik's used armor dealership",
+   "shop": "Ayancik's used armor dealership"
+  },
+  {
+   "game": "Eol01|1786861268",
+   "t": 1064,
+   "d": 3,
+   "item": "an orcish cloak",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Midyat's used armor dealership"
+  },
+  {
+   "game": "Eol01|1786861268",
+   "t": 1876,
+   "d": 4,
+   "item": "a sky blue potion {buy 75-100}",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Wonotobo's general store",
+   "shop": "Wonotobo's general store"
+  },
+  {
+   "game": "FalseGod|1795319246",
+   "t": 838,
+   "d": 4,
+   "item": "a +0 pair of low boots",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Yildizeli's used armor dealership"
+  },
+  {
+   "game": "Gadzook|1778554198",
+   "t": 2487,
+   "d": 6,
+   "item": "a killer bee corpse",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Sneem's rare books"
+  },
+  {
+   "game": "Hickman|1797265603",
+   "t": 358,
+   "d": 2,
+   "item": "a scroll labeled STRC PRST SKRZ KRK",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Inniscrone's second-hand bookstore"
+  },
+  {
+   "game": "Hickman|1797265603",
+   "t": 377,
+   "d": 2,
+   "item": "a scroll labeled ETAOIN SHRDLU",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": null,
+   "shop": "Inniscrone's second-hand bookstore"
+  },
+  {
+   "game": "IanCurtis|1791731145",
+   "t": 1032,
+   "d": 3,
+   "item": "a pair of walking shoes",
+   "how": "pet_took_it_unprompted",
+   "hero_shop": "Wonotobo's general store",
+   "shop": "Wonotobo's general store"
+  }
+ ],
+ "visits_per_shop_level": {
+  "theft": {
+   "n": 190,
+   "games": 74,
+   "median": 4.0,
+   "share_ge3": 0.737,
+   "share_ge5": 0.474
+  },
+  "no_theft": {
+   "n": 295,
+   "games": 150,
+   "median": 3,
+   "share_ge3": 0.58,
+   "share_ge5": 0.346
+  }
+ },
+ "buc_by_test": {
+  "near | no recorded test": {
+   "unknown": 310,
+   "n": 509,
+   "kept": 353,
+   "blessed": 56,
+   "unclear": 53,
+   "tryon": 103,
+   "uncursed": 127,
+   "cursed": 16
+  },
+  "near | acquisition not recorded": {
+   "n": 952
+  },
+  "near | pet_picked": {
+   "uncursed": 6,
+   "n": 84,
+   "tryon": 13,
+   "unknown": 76,
+   "unclear": 4,
+   "kept": 67,
+   "cursed": 1,
+   "blessed": 1
+  },
+  "near | altar": {
+   "blessed": 48,
+   "n": 265,
+   "kept": 200,
+   "uncursed": 207,
+   "cursed": 7,
+   "tryon": 47,
+   "unclear": 18,
+   "unknown": 3
+  },
+  "ascended | acquisition not recorded": {
+   "n": 1075
+  },
+  "near | shop_try_on": {
+   "uncursed": 7,
+   "n": 85,
+   "tryon": 33,
+   "unknown": 63,
+   "cursed": 6,
+   "kept": 48,
+   "unclear": 4,
+   "blessed": 9
+  },
+  "ascended | no recorded test": {
+   "uncursed": 174,
+   "n": 506,
+   "tryon": 184,
+   "cursed": 11,
+   "unclear": 51,
+   "kept": 271,
+   "unknown": 192,
+   "blessed": 129
+  },
+  "ascended | altar": {
+   "uncursed": 184,
+   "n": 254,
+   "kept": 155,
+   "tryon": 59,
+   "blessed": 67,
+   "unclear": 40,
+   "cursed": 2,
+   "unknown": 1
+  },
+  "ascended | shop_try_on": {
+   "unknown": 16,
+   "n": 22,
+   "kept": 10,
+   "uncursed": 5,
+   "tryon": 9,
+   "unclear": 3,
+   "blessed": 1
+  },
+  "ascended | pet_picked": {
+   "unknown": 44,
+   "n": 53,
+   "kept": 33,
+   "tryon": 15,
+   "unclear": 5,
+   "blessed": 3,
+   "uncursed": 6
+  },
+  "ascended | pet_picked+pet_reluctant_near": {
+   "unknown": 4,
+   "n": 4,
+   "kept": 4
+  },
+  "near | pet_reluctant_near": {
+   "unknown": 6,
+   "n": 7,
+   "kept": 6,
+   "uncursed": 1,
+   "tryon": 1
+  },
+  "near | pet_picked+shop_try_on": {
+   "unknown": 11,
+   "n": 11,
+   "tryon": 4,
+   "kept": 5,
+   "unclear": 2
+  },
+  "near | pet_picked+pet_reluctant_near": {
+   "unknown": 13,
+   "n": 14,
+   "kept": 11,
+   "tryon": 3,
+   "uncursed": 1
+  },
+  "near | pet_reluctant_near+shop_try_on": {
+   "unknown": 2,
+   "n": 2,
+   "kept": 1,
+   "unclear": 1
+  },
+  "ascended | pet_reluctant_near": {
+   "cursed": 2,
+   "n": 10,
+   "unclear": 2,
+   "unknown": 7,
+   "kept": 7,
+   "uncursed": 1,
+   "tryon": 1
+  },
+  "near | altar+pet_picked": {
+   "uncursed": 12,
+   "n": 15,
+   "tryon": 5,
+   "blessed": 3,
+   "kept": 9,
+   "unclear": 1
+  },
+  "ascended | altar+pet_picked": {
+   "blessed": 6,
+   "n": 24,
+   "tryon": 6,
+   "uncursed": 18,
+   "kept": 12,
+   "unclear": 6
+  },
+  "ascended | altar+pet_reluctant_near": {
+   "uncursed": 6,
+   "n": 7,
+   "tryon": 2,
+   "kept": 3,
+   "unclear": 2,
+   "cursed": 1
+  },
+  "near | pet_picked+pet_reluctant_near+shop_try_on": {
+   "uncursed": 1,
+   "n": 1,
+   "kept": 1
+  },
+  "near | altar+pet_reluctant_near": {
+   "uncursed": 1,
+   "n": 1,
+   "tryon": 1
+  },
+  "near | altar+shop_try_on": {
+   "uncursed": 1,
+   "n": 1,
+   "kept": 1
+  },
+  "ascended | pet_picked+shop_try_on": {
+   "unknown": 5,
+   "n": 5,
+   "tryon": 3,
+   "kept": 2
+  },
+  "ascended | pet_picked+pet_reluctant_near+shop_try_on": {
+   "unknown": 1,
+   "n": 1,
+   "tryon": 1
+  },
+  "ascended | pet_reluctant_near+shop_try_on": {
+   "unknown": 5,
+   "n": 5,
+   "kept": 3,
+   "tryon": 1,
+   "unclear": 1
+  }
+ },
+ "buc_cursed_examples": {
+  "near | shop_try_on": [
+   {
+    "game": "Arakanox|1794874283",
+    "raw": "a cursed +0 wooden shield (being worn)",
+    "tf": 9840,
+    "pick": "a wooden shield (unpaid, 75 zorkmids)"
+   },
+   {
+    "game": "Nestorix|1787057374",
+    "raw": "a cursed +1 helm of brilliance (being worn)",
+    "tf": 3021,
+    "pick": "a cursed +1 helm of brilliance (unpaid, 80 zorkmids)"
+   },
+   {
+    "game": "beginnerplayer|1785292177",
+    "raw": "a cursed -1 cloak of displacement (being worn) (unpaid, 67 zorkmids)",
+    "tf": 1170,
+    "pick": "a cloak called 50 cape (unpaid, 67 zorkmids)"
+   },
+   {
+    "game": "beginnerplayer|1785292177",
+    "raw": "a cursed -1 cloak of displacement (being worn) (unpaid, 67 zorkmids)",
+    "tf": 1170,
+    "pick": "a cloak called 50 cape (unpaid, 67 zorkmids)"
+   }
+  ],
+  "ascended | no recorded test": [
+   {
+    "game": "Arakanox|1795874333",
+    "raw": "a cursed +0 helm of opposite alignment (being worn)",
+    "tf": 43877,
+    "pick": "an uncursed +4 helmet"
+   },
+   {
+    "game": "Arakanox|1797819077",
+    "raw": "a cursed -1 pair of padded gloves (being worn).",
+    "tf": 30768,
+    "pick": "a thoroughly burnt +0 pair of padded gloves"
+   },
+   {
+    "game": "Arakanox|1797819077",
+    "raw": "a cursed +2 pair of padded gloves (being worn)",
+    "tf": 31907,
+    "pick": "a pair of padded gloves"
+   },
+   {
+    "game": "Arakanox|1797819077",
+    "raw": "a cursed +2 pair of padded gloves (being worn).",
+    "tf": 31907,
+    "pick": "a cursed -1 pair of padded gloves"
+   }
+  ],
+  "near | no recorded test": [
+   {
+    "game": "Brudee|1783745775",
+    "raw": "a cursed +0 helm of opposite alignment (being worn)",
+    "tf": 19162,
+    "pick": "an uncursed +0 helm of opposite alignment"
+   },
+   {
+    "game": "Brudee|1787528622",
+    "raw": "a cursed +0 dwarvish mithril-coat (being worn)",
+    "tf": 4928,
+    "pick": "a cursed dwarvish mithril-coat"
+   },
+   {
+    "game": "Brudee|1787528622",
+    "raw": "a cursed rusty +2 pair of gauntlets of power (being worn)",
+    "tf": 4928,
+    "pick": "a cursed rusty pair of riding gloves"
+   },
+   {
+    "game": "Brudee|1789344639",
+    "raw": "a cursed +0 opera cloak (being worn)",
+    "tf": 2664,
+    "pick": "a cursed opera cloak"
+   }
+  ],
+  "near | altar": [
+   {
+    "game": "Brudee|1792372807",
+    "raw": "a cursed burnt +0 cloak of displacement (being worn)",
+    "tf": 9395,
+    "pick": "a cursed burnt piece of cloth"
+   },
+   {
+    "game": "grusha|1795881783",
+    "raw": "a cursed -2 elven mithril-coat (being worn)",
+    "tf": 6908,
+    "pick": "a cursed elven mithril-coat"
+   },
+   {
+    "game": "ksw|1794405627",
+    "raw": "a cursed +0 dwarvish mithril-coat (being worn)",
+    "tf": 9338,
+    "pick": "a cursed +0 dwarvish mithril-coat"
+   },
+   {
+    "game": "ksw|1794405627",
+    "raw": "a cursed +0 dwarvish mithril-coat (being worn)",
+    "tf": 9343,
+    "pick": "a cursed +0 dwarvish mithril-coat"
+   }
+  ],
+  "ascended | pet_reluctant_near": [
+   {
+    "game": "Chickenmagic|1795304367",
+    "raw": "a cursed +1 helm of opposite alignment (being worn)",
+    "tf": 45276,
+    "pick": "an uncursed +1 helm of opposite alignment"
+   },
+   {
+    "game": "pugman|1778540033",
+    "raw": "a cursed +0 opera cloak (being worn)",
+    "tf": 21704,
+    "pick": "an opera cloak"
+   }
+  ],
+  "ascended | altar": [
+   {
+    "game": "KnightLite|1783995100",
+    "raw": "a cursed -1 cloak of displacement (being worn)",
+    "tf": 15831,
+    "pick": "a cursed ornamental cope"
+   },
+   {
+    "game": "Yurla|1783871445",
+    "raw": "a cursed +0 Hawaiian shirt (being worn)",
+    "tf": 50173,
+    "pick": "a cursed +0 Hawaiian shirt"
+   }
+  ],
+  "near | pet_picked": [
+   {
+    "game": "choedev|1792935448",
+    "raw": "a cursed -1 pair of elven boots (being worn)",
+    "tf": 8073,
+    "pick": "a pair of riding boots"
+   }
+  ],
+  "ascended | altar+pet_reluctant_near": [
+   {
+    "game": "efot|1779716713",
+    "raw": "a cursed +0 cloak called MR (being worn)",
+    "tf": 3170,
+    "pick": "a cursed cloak called MR"
+   }
+  ]
+ },
+ "stuck": {
+  "ascended": {
+   "games_with_cursed_stuck_message": 34,
+   "games_with_wear_message": 210,
+   "stuck_events": 55
+  },
+  "near": {
+   "games_with_cursed_stuck_message": 45,
+   "games_with_wear_message": 318,
+   "stuck_events": 83
+  }
+ }
+}

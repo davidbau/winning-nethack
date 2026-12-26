@@ -1,0 +1,5895 @@
+{
+ "ascended": {
+  "purchases": 1274,
+  "games_with_purchase": 106,
+  "accounts": 51,
+  "median_price": 67.0,
+  "by_band": {
+   "1-4": 519,
+   "5-9": 671,
+   "10-14": 42,
+   "15+": 42
+  },
+  "class_count": {
+   "tool": {
+    "n": 239,
+    "share": 0.18759811616954475,
+    "ci": [
+     0.16333523700742433,
+     0.24078624078624078
+    ]
+   },
+   "potion": {
+    "n": 232,
+    "share": 0.18210361067503925,
+    "ci": [
+     0.15571507454445058,
+     0.222011385199241
+    ]
+   },
+   "scroll": {
+    "n": 277,
+    "share": 0.217425431711146,
+    "ci": [
+     0.14869281045751634,
+     0.24675324675324675
+    ]
+   },
+   "food": {
+    "n": 170,
+    "share": 0.13343799058084774,
+    "ci": [
+     0.1098664368806549,
+     0.1746166950596252
+    ]
+   },
+   "armor": {
+    "n": 159,
+    "share": 0.12480376766091052,
+    "ci": [
+     0.07496463932107496,
+     0.15288667141838916
+    ]
+   },
+   "spellbook": {
+    "n": 46,
+    "share": 0.03610675039246468,
+    "ci": [
+     0.02394106813996317,
+     0.055825242718446605
+    ]
+   },
+   "wand": {
+    "n": 49,
+    "share": 0.038461538461538464,
+    "ci": [
+     0.025,
+     0.044847837693539776
+    ]
+   },
+   "ring": {
+    "n": 36,
+    "share": 0.0282574568288854,
+    "ci": [
+     0.01904761904761905,
+     0.042884990253411304
+    ]
+   },
+   "amulet": {
+    "n": 10,
+    "share": 0.007849293563579277,
+    "ci": [
+     0.0022197558268590455,
+     0.011862396204033215
+    ]
+   },
+   "weapon": {
+    "n": 23,
+    "share": 0.01805337519623234,
+    "ci": [
+     0.007900677200902935,
+     0.039243167484232656
+    ]
+   },
+   "gem": {
+    "n": 5,
+    "share": 0.003924646781789639,
+    "ci": [
+     0.0011248593925759281,
+     0.009456264775413711
+    ]
+   },
+   "other": {
+    "n": 28,
+    "share": 0.02197802197802198,
+    "ci": [
+     0.012379642365887207,
+     0.027093596059113302
+    ]
+   }
+  },
+  "class_gold": {
+   "tool": {
+    "gold": 10118,
+    "share": 0.07959909371263138,
+    "ci": [
+     0.05921205098493627,
+     0.12650849683933996
+    ]
+   },
+   "potion": {
+    "gold": 30999,
+    "share": 0.2438715463528227,
+    "ci": [
+     0.19812281844447785,
+     0.2972105860431231
+    ]
+   },
+   "scroll": {
+    "gold": 31920,
+    "share": 0.25111712505506956,
+    "ci": [
+     0.14590572401986543,
+     0.30187778592030334
+    ]
+   },
+   "food": {
+    "gold": 8469,
+    "share": 0.06662628233368997,
+    "ci": [
+     0.04488337886110527,
+     0.08270066495628044
+    ]
+   },
+   "armor": {
+    "gold": 7791,
+    "share": 0.06129240354962553,
+    "ci": [
+     0.042142516210898845,
+     0.09112700597822425
+    ]
+   },
+   "spellbook": {
+    "gold": 12494,
+    "share": 0.09829127069041475,
+    "ci": [
+     0.06305749822019348,
+     0.1540274903245566
+    ]
+   },
+   "wand": {
+    "gold": 9892,
+    "share": 0.07782113411794322,
+    "ci": [
+     0.0457205559619605,
+     0.09504249829247932
+    ]
+   },
+   "ring": {
+    "gold": 7164,
+    "share": 0.056359745736043805,
+    "ci": [
+     0.03747799744657063,
+     0.09321519755302207
+    ]
+   },
+   "amulet": {
+    "gold": 1630,
+    "share": 0.01282333689974196,
+    "ci": [
+     0.004753596353795755,
+     0.019767929136020115
+    ]
+   },
+   "weapon": {
+    "gold": 2894,
+    "share": 0.02276732330543143,
+    "ci": [
+     0.0029731743166061518,
+     0.06659672893652518
+    ]
+   },
+   "gem": {
+    "gold": 2193,
+    "share": 0.01725250173075713,
+    "ci": [
+     0.0007277159724559505,
+     0.06300843971847293
+    ]
+   },
+   "other": {
+    "gold": 1548,
+    "share": 0.01217823651582856,
+    "ci": [
+     0.0066549170302312366,
+     0.015921626475115445
+    ]
+   }
+  },
+  "class_by_band": {
+   "1-4": {
+    "wand": 12,
+    "potion": 101,
+    "food": 39,
+    "tool": 52,
+    "scroll": 154,
+    "armor": 94,
+    "other": 18,
+    "ring": 20,
+    "weapon": 8,
+    "spellbook": 15,
+    "amulet": 3,
+    "gem": 3
+   },
+   "5-9": {
+    "food": 127,
+    "potion": 103,
+    "tool": 185,
+    "armor": 52,
+    "ring": 9,
+    "scroll": 106,
+    "wand": 36,
+    "other": 9,
+    "amulet": 5,
+    "weapon": 15,
+    "spellbook": 22,
+    "gem": 2
+   },
+   "10-14": {
+    "amulet": 1,
+    "ring": 4,
+    "scroll": 12,
+    "armor": 3,
+    "potion": 13,
+    "spellbook": 9
+   },
+   "15+": {
+    "scroll": 5,
+    "tool": 2,
+    "armor": 10,
+    "wand": 1,
+    "amulet": 1,
+    "potion": 15,
+    "food": 4,
+    "ring": 3,
+    "other": 1
+   }
+  },
+  "bag_types": {
+   "D contents unknown": 1,
+   "B2 basket partly identified": 3,
+   "C container only (price = container price)": 1,
+   "A buy-back of own container after selling it": 151,
+   "B basket identified (put-ins sum to price)": 1
+  },
+  "bag_by_account": {
+   "beginnerplayer": 152,
+   "Prowler": 2,
+   "efot": 2,
+   "ais523": 1
+  },
+  "bag_total": 157,
+  "top_bag_account": [
+   "beginnerplayer",
+   152
+  ],
+  "shops": {
+   "general store": 463,
+   "hardware store": 141,
+   "used armor dealership": 138,
+   "second-hand bookstore": 126,
+   "delicatessen": 105,
+   "lighting store": 96,
+   "liquor emporium": 85,
+   "unknown": 51,
+   "rare books": 22,
+   "health food store": 20
+  },
+  "izchak_lighting": 96,
+  "dlvl5_8": 656,
+  "visits": 506,
+  "median_items_per_visit": 2.0,
+  "median_spend_per_visit": 100.0
+ },
+ "near": {
+  "purchases": 2752,
+  "games_with_purchase": 163,
+  "accounts": 87,
+  "median_price": 60.0,
+  "by_band": {
+   "1-4": 587,
+   "5-9": 1828,
+   "10-14": 235,
+   "15+": 102
+  },
+  "class_count": {
+   "tool": {
+    "n": 939,
+    "share": 0.34120639534883723,
+    "ci": [
+     0.21798561151079138,
+     0.44040247678018574
+    ]
+   },
+   "potion": {
+    "n": 355,
+    "share": 0.12899709302325582,
+    "ci": [
+     0.08721359940872137,
+     0.18975501113585747
+    ]
+   },
+   "scroll": {
+    "n": 445,
+    "share": 0.16170058139534885,
+    "ci": [
+     0.12046979865771812,
+     0.20813623462630085
+    ]
+   },
+   "food": {
+    "n": 327,
+    "share": 0.11882267441860465,
+    "ci": [
+     0.07977044476327116,
+     0.16803102111158982
+    ]
+   },
+   "armor": {
+    "n": 388,
+    "share": 0.14098837209302326,
+    "ci": [
+     0.09475645461804631,
+     0.200652528548124
+    ]
+   },
+   "spellbook": {
+    "n": 76,
+    "share": 0.027616279069767442,
+    "ci": [
+     0.015332197614991482,
+     0.04500616522811344
+    ]
+   },
+   "wand": {
+    "n": 63,
+    "share": 0.022892441860465115,
+    "ci": [
+     0.014803849000740192,
+     0.03148301574150787
+    ]
+   },
+   "ring": {
+    "n": 16,
+    "share": 0.005813953488372093,
+    "ci": [
+     0.0025034770514603616,
+     0.009848173984407058
+    ]
+   },
+   "amulet": {
+    "n": 17,
+    "share": 0.0061773255813953485,
+    "ci": [
+     0.0031821797931583136,
+     0.010466637592673354
+    ]
+   },
+   "weapon": {
+    "n": 42,
+    "share": 0.015261627906976744,
+    "ci": [
+     0.009345794392523364,
+     0.024516737388024516
+    ]
+   },
+   "gem": {
+    "n": 33,
+    "share": 0.011991279069767442,
+    "ci": [
+     0.002043318348998774,
+     0.02201350161432345
+    ]
+   },
+   "other": {
+    "n": 51,
+    "share": 0.018531976744186048,
+    "ci": [
+     0.011024007839294463,
+     0.0288153681963714
+    ]
+   }
+  },
+  "class_gold": {
+   "tool": {
+    "gold": 57856,
+    "share": 0.23616236162361623,
+    "ci": [
+     0.11022633216314182,
+     0.3248200873069693
+    ]
+   },
+   "potion": {
+    "gold": 39251,
+    "share": 0.16021862652254842,
+    "ci": [
+     0.10226627502000707,
+     0.24437530393703913
+    ]
+   },
+   "scroll": {
+    "gold": 41434,
+    "share": 0.16912941253306338,
+    "ci": [
+     0.12891487926724365,
+     0.21665165419123403
+    ]
+   },
+   "food": {
+    "gold": 12469,
+    "share": 0.05089720144989061,
+    "ci": [
+     0.029586143321527338,
+     0.08097168239866741
+    ]
+   },
+   "armor": {
+    "gold": 41372,
+    "share": 0.16887633478104694,
+    "ci": [
+     0.08757500989978373,
+     0.23067670128549642
+    ]
+   },
+   "spellbook": {
+    "gold": 18611,
+    "share": 0.07596822649642426,
+    "ci": [
+     0.03715028119119499,
+     0.13112497147638244
+    ]
+   },
+   "wand": {
+    "gold": 12624,
+    "share": 0.05152989582993175,
+    "ci": [
+     0.03362344752080435,
+     0.07295094812725278
+    ]
+   },
+   "ring": {
+    "gold": 2444,
+    "share": 0.00997616170851974,
+    "ci": [
+     0.00501270491271054,
+     0.017191402900495843
+    ]
+   },
+   "amulet": {
+    "gold": 3100,
+    "share": 0.012653887600822911,
+    "ci": [
+     0.006580926594464501,
+     0.02196937629975891
+    ]
+   },
+   "weapon": {
+    "gold": 1551,
+    "share": 0.006331025699637527,
+    "ci": [
+     0.0021918321468714875,
+     0.013090966892229439
+    ]
+   },
+   "gem": {
+    "gold": 10595,
+    "share": 0.04324772230023185,
+    "ci": [
+     0.00922680858428522,
+     0.09266617423567068
+    ]
+   },
+   "other": {
+    "gold": 3677,
+    "share": 0.015009143454266401,
+    "ci": [
+     0.007798430331942787,
+     0.026460886068161275
+    ]
+   }
+  },
+  "class_by_band": {
+   "1-4": {
+    "food": 68,
+    "armor": 239,
+    "scroll": 70,
+    "potion": 77,
+    "tool": 62,
+    "ring": 9,
+    "gem": 3,
+    "other": 22,
+    "weapon": 14,
+    "spellbook": 13,
+    "amulet": 5,
+    "wand": 5
+   },
+   "5-9": {
+    "food": 215,
+    "other": 24,
+    "tool": 871,
+    "scroll": 252,
+    "potion": 158,
+    "weapon": 28,
+    "amulet": 8,
+    "armor": 132,
+    "spellbook": 60,
+    "wand": 44,
+    "ring": 6,
+    "gem": 30
+   },
+   "10-14": {
+    "potion": 92,
+    "scroll": 75,
+    "food": 30,
+    "tool": 3,
+    "wand": 14,
+    "armor": 16,
+    "amulet": 2,
+    "spellbook": 2,
+    "ring": 1
+   },
+   "15+": {
+    "tool": 3,
+    "scroll": 48,
+    "other": 5,
+    "potion": 28,
+    "spellbook": 1,
+    "amulet": 2,
+    "food": 14,
+    "armor": 1
+   }
+  },
+  "bag_types": {
+   "C container only (price = container price)": 8,
+   "B basket identified (put-ins sum to price)": 4,
+   "B2 basket partly identified": 2,
+   "A buy-back of own container after selling it": 250,
+   "D contents unknown": 44
+  },
+  "bag_by_account": {
+   "Lemni": 281,
+   "bobapplepie": 12,
+   "Arakanox": 3,
+   "Brudee": 2,
+   "choedev": 2,
+   "efot": 2
+  },
+  "bag_total": 308,
+  "top_bag_account": [
+   "Lemni",
+   281
+  ],
+  "shops": {
+   "general store": 790,
+   "hardware store": 527,
+   "lighting store": 447,
+   "unknown": 266,
+   "used armor dealership": 207,
+   "delicatessen": 181,
+   "second-hand bookstore": 98,
+   "liquor emporium": 82,
+   "health food store": 80,
+   "rare books": 60
+  },
+  "izchak_lighting": 447,
+  "dlvl5_8": 1808,
+  "visits": 621,
+  "median_items_per_visit": 2,
+  "median_spend_per_visit": 106
+ },
+ "without_beginnerplayer": {
+  "ascended": {
+   "purchases": 1208,
+   "class_share": {
+    "tool": 0.185,
+    "potion": 0.185,
+    "scroll": 0.223,
+    "food": 0.133,
+    "armor": 0.131,
+    "spellbook": 0.033,
+    "wand": 0.038,
+    "ring": 0.026,
+    "amulet": 0.008,
+    "weapon": 0.012,
+    "gem": 0.004,
+    "other": 0.022
+   },
+   "gold_share": {
+    "tool": 0.078,
+    "potion": 0.255,
+    "scroll": 0.263,
+    "food": 0.069,
+    "armor": 0.066,
+    "spellbook": 0.086,
+    "wand": 0.08,
+    "ring": 0.052,
+    "amulet": 0.014,
+    "weapon": 0.004,
+    "gem": 0.019,
+    "other": 0.012
+   }
+  },
+  "near": {
+   "purchases": 2628,
+   "class_share": {
+    "tool": 0.318,
+    "potion": 0.135,
+    "scroll": 0.169,
+    "food": 0.123,
+    "armor": 0.146,
+    "spellbook": 0.029,
+    "wand": 0.022,
+    "ring": 0.006,
+    "amulet": 0.006,
+    "weapon": 0.016,
+    "gem": 0.013,
+    "other": 0.019
+   },
+   "gold_share": {
+    "tool": 0.193,
+    "potion": 0.171,
+    "scroll": 0.179,
+    "food": 0.054,
+    "armor": 0.179,
+    "spellbook": 0.081,
+    "wand": 0.052,
+    "ring": 0.01,
+    "amulet": 0.013,
+    "weapon": 0.006,
+    "gem": 0.046,
+    "other": 0.016
+   }
+  }
+ },
+ "non_loop_bag_purchases": [
+  {
+   "game": "Arakanox",
+   "t": 2735,
+   "d": 8,
+   "shop": "Wonotobo's general store",
+   "item": "an unpaid unlocked large box and its contents",
+   "amount": 12,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Arakanox",
+   "t": 13134,
+   "d": 5,
+   "shop": null,
+   "item": "an unpaid unlocked large box and its contents",
+   "amount": 8,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Arakanox",
+   "t": 5024,
+   "d": 5,
+   "shop": null,
+   "item": "the contents of your bag called BoH",
+   "amount": 12,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a brass lantern",
+     12
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "Brudee",
+   "t": 3038,
+   "d": 6,
+   "shop": "Akalapi's general store",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 408,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a +0 pair of combat boots",
+     38
+    ],
+    [
+     "2 sprigs of wolfsbane",
+     10
+    ],
+    [
+     "an uncursed scroll of amnesia",
+     150
+    ],
+    [
+     "an uncursed scroll of create monster",
+     150
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "Brudee",
+   "t": 5464,
+   "d": 8,
+   "shop": "Akalapi's general store",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 35,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a small mimic corpse",
+     35
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "DrabEmordnilap",
+   "t": 9472,
+   "d": 11,
+   "shop": "Sarangan's delicatessen",
+   "item": "an ice box and its contents",
+   "amount": 134,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2609,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "a bag and its contents",
+   "amount": 1700,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "2 food rations",
+     120
+    ],
+    [
+     "2 tripe rations",
+     40
+    ],
+    [
+     "a scroll called id",
+     27
+    ]
+   ],
+   "sold": [
+    [
+     2604,
+     "the contents of your bag",
+     613
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2735,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "11 candles",
+     143
+    ],
+    [
+     "a candle",
+     27
+    ],
+    [
+     "a candle",
+     18
+    ],
+    [
+     "a candle",
+     36
+    ]
+   ],
+   "sold": [
+    [
+     2730,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2738,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2736,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2741,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2739,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2744,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2742,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2747,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2745,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2750,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2748,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2753,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2751,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2756,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2754,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2759,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2757,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2762,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2760,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2766,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2763,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2768,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2767,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2771,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2769,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2774,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2772,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2777,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2775,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2781,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2778,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2784,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2782,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2787,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2785,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2791,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2788,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2794,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2792,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2798,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2795,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2801,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2799,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2832,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2802,
+     "the contents of a bag",
+     80
+    ],
+    [
+     2828,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2835,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2833,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2838,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2836,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2841,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2839,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2844,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2842,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2847,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2845,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2853,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2848,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2856,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2854,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2862,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2857,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2865,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 259,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2863,
+     "the contents of a bag",
+     80
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2923,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2909,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2926,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2924,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2929,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2927,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2932,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2930,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2935,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2933,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2938,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2936,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2941,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2939,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2944,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2942,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2947,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2945,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2950,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2948,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2956,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2951,
+     "the contents of a bag",
+     124
+    ],
+    [
+     2955,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2959,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2957,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2962,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2960,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2965,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2963,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2986,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2966,
+     "the contents of a bag",
+     124
+    ],
+    [
+     2984,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2989,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2987,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2992,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2990,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2996,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2993,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2999,
+   "d": 7,
+   "shop": "Bordeyri's general store",
+   "item": "the contents of your bag",
+   "amount": 332,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2997,
+     "the contents of a bag",
+     124
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1918,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1913,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1924,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1919,
+     "the contents of your unlocked large box",
+     159
+    ],
+    [
+     1922,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1930,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1925,
+     "the contents of your unlocked large box",
+     159
+    ],
+    [
+     1929,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1933,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1931,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1936,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1934,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1939,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1937,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1942,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1940,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1945,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1943,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1948,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1946,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1951,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1949,
+     "the contents of your unlocked large box",
+     159
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 1954,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "an unlocked large box and its contents",
+   "amount": 434,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     1952,
+     "the contents of your unlocked large box",
+     148
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2089,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2076,
+     "the contents of an unlocked large box",
+     10
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2093,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2091,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2096,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2094,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2099,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2097,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2102,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2100,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2105,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2103,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2108,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 617,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2106,
+     "the contents of an unlocked large box",
+     207
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2202,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2177,
+     "the contents of an unlocked large box",
+     121
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2205,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2203,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2208,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2207,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2211,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2209,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2214,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2212,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2217,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2215,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2220,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2218,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2223,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2221,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2226,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2224,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2229,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2227,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2232,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2230,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2289,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2286,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2294,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2290,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2302,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2296,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2304,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2302,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2307,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2305,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2313,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2308,
+     "the contents of an unlocked large box",
+     133
+    ],
+    [
+     2312,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2316,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2314,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2319,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2317,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2322,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2320,
+     "the contents of an unlocked large box",
+     97
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2325,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2323,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2328,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2326,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2332,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2329,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2334,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2332,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2338,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2335,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2346,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2339,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2349,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2347,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2352,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2350,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2355,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2353,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2358,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2356,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2361,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2359,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2364,
+   "d": 5,
+   "shop": "Papar's delicatessen",
+   "item": "the contents of your unlocked large box",
+   "amount": 355,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2362,
+     "the contents of an unlocked large box",
+     133
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2744,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2714,
+     "the contents of an unlocked large box",
+     239
+    ],
+    [
+     2718,
+     "the contents of an unlocked large box",
+     239
+    ],
+    [
+     2722,
+     "the contents of an unlocked large box",
+     239
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2745,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2746,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2745,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2748,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2746,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2749,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2749,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2750,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2750,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2751,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2753,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2753,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2754,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2755,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2754,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2756,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2756,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2758,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2759,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2759,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2760,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2760,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2762,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2763,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2763,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2764,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2766,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2793,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2773,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2776,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2791,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2795,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2796,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2795,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2797,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2798,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2797,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2798,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2799,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2800,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2801,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2801,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2803,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2803,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2804,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2805,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2805,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2806,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2806,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2807,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2808,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2807,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2809,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2808,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2811,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2809,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2811,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2813,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2814,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2813,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2815,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2814,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2816,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2815,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2817,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2817,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2819,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2820,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2821,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2821,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2822,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2823,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2822,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2824,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2823,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2825,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2826,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2826,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2827,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2918,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2914,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2915,
+     "the contents of your unlocked large box",
+     165
+    ],
+    [
+     2916,
+     "the contents of your unlocked large box",
+     165
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2919,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2920,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2920,
+     "the contents of your unlocked large box",
+     164
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 2921,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 2922,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "an unlocked large box and its contents",
+   "amount": 469,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     2921,
+     "the contents of your unlocked large box",
+     164
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3092,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3087,
+     "the contents of an unlocked large box",
+     145
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3093,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3094,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3094,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3095,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3096,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3096,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3098,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3097,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3099,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3098,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3100,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3099,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3101,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3100,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3103,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3101,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3102,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3105,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3103,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3105,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3106,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3107,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3106,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3108,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3107,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3109,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3108,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3111,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3109,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3112,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3111,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3113,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3112,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3115,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3113,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3115,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3116,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3117,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3116,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3118,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3120,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3120,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3121,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3123,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3121,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3122,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3125,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3126,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3125,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3127,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3128,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3127,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3129,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3128,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3130,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3129,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3131,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3130,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3132,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3131,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3132,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3133,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3135,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3133,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3136,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3135,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3137,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3136,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3137,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3138,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3140,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3138,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3141,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3140,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3142,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3141,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3143,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3142,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3144,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3143,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3145,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3148,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 487,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3145,
+     "the contents of an unlocked large box",
+     185
+    ],
+    [
+     3146,
+     "the contents of an unlocked large box",
+     185
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3220,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3209,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3210,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3221,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3220,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3222,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3221,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3224,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3222,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3225,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3224,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3226,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3225,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3227,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3226,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3228,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3227,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3229,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3228,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3229,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3230,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3231,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3230,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3233,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3231,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3234,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3233,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3234,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3235,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3236,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3235,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3236,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3237,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3238,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3237,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3239,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3238,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3241,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3239,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3241,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3242,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3243,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3243,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3244,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3245,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3244,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3246,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3245,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3247,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3246,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3247,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3248,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3249,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3248,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3250,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3249,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3251,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3250,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3252,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3251,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3253,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3252,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3254,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3253,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3255,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3255,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3256,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3257,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3256,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3258,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3257,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3259,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3258,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3260,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3259,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3261,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3260,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3262,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3261,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3262,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3263,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3264,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3263,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3265,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3264,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3266,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3265,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3268,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3266,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3269,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3268,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3271,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3269,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3272,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3271,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3273,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3272,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3274,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3273,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3275,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3274,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3277,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3278,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3277,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3279,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3280,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3279,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3281,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3280,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3282,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3283,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3282,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3285,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3283,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3287,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3285,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3288,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3287,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3289,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3289,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3290,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3290,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3291,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3292,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3291,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3293,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3292,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3294,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3293,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3295,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3294,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3296,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3295,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3298,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3296,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3299,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3298,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3300,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3299,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3301,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3300,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3302,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3301,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3303,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3302,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3304,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3303,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3305,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3304,
+     "the contents of an unlocked large box",
+     106
+    ],
+    [
+     3305,
+     "the contents of an unlocked large box",
+     106
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3307,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Lemni",
+   "t": 3308,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3307,
+     "the contents of an unlocked large box",
+     67
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3310,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     3308,
+     "the contents of an unlocked large box",
+     67
+    ]
+   ]
+  },
+  {
+   "game": "Lemni",
+   "t": 3311,
+   "d": 7,
+   "shop": "Droichead Atha's rare books",
+   "item": "the contents of your unlocked large box",
+   "amount": 307,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "MayrWil",
+   "t": 20645,
+   "d": 3,
+   "shop": "Narodnaja's liquor emporium",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 2504,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a smoky potion",
+     100
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "PawnOfGerald",
+   "t": 30447,
+   "d": 20,
+   "shop": "Telloc Cyaj's hardware store",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 20,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "2 candles",
+     20
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "Perugi",
+   "t": 2448,
+   "d": 4,
+   "shop": "Makin's delicatessen",
+   "item": "an unpaid unlocked chest and its contents",
+   "amount": 12,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Prowler",
+   "t": 3439,
+   "d": 3,
+   "shop": "Nenagh's second-hand bookstore",
+   "item": "the contents of your cursed bag called sack",
+   "amount": 150,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "Prowler",
+   "t": 27267,
+   "d": 3,
+   "shop": "Brzeg's liquor emporium",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 4170,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a potion of healing",
+     20
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "ShayB3gorr4h",
+   "t": 2999,
+   "d": 5,
+   "shop": "Tsurphu's health food store",
+   "item": "an unpaid sack and its contents",
+   "amount": 3,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "a scroll called DF s40",
+     107
+    ],
+    [
+     "a scroll called GD 267",
+     267
+    ],
+    [
+     "a scroll called DF s40",
+     107
+    ],
+    [
+     "a scroll called GD 267",
+     267
+    ]
+   ],
+   "sold": [
+    [
+     2999,
+     "the contents of your uncursed sack",
+     1
+    ]
+   ]
+  },
+  {
+   "game": "ais523",
+   "t": 2976,
+   "d": 6,
+   "shop": "Ouiatchouane's general store",
+   "item": "a bag and its contents",
+   "amount": 11,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5253,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 4577,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5215,
+     "the contents of your uncursed sack",
+     235
+    ],
+    [
+     5253,
+     "the contents of your uncursed sack",
+     1685
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5255,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 4577,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5254,
+     "the contents of your uncursed sack",
+     1394
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5300,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 4577,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5299,
+     "the contents of your uncursed sack",
+     1685
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5529,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5525,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5535,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5530,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5541,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5537,
+     "the contents of an uncursed sack",
+     490
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 5577,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "the contents of your uncursed sack",
+   "amount": 1440,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     5543,
+     "the contents of an uncursed sack",
+     490
+    ],
+    [
+     5574,
+     "the contents of an uncursed sack",
+     20
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6097,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6092,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6098,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6097,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6101,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6099,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6106,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6103,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "bobapplepie",
+   "t": 6108,
+   "d": 5,
+   "shop": "Skibbereen's rare books",
+   "item": "an uncursed sack and its contents",
+   "amount": 189,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     6107,
+     "the contents of your uncursed sack",
+     64
+    ]
+   ]
+  },
+  {
+   "game": "choedev",
+   "t": 5227,
+   "d": 4,
+   "shop": "Wonotobo's general store",
+   "item": "an unpaid bag called holding and its contents",
+   "amount": 100,
+   "type": "C container only (price = container price)",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "choedev",
+   "t": 11384,
+   "d": 4,
+   "shop": "Wonotobo's general store",
+   "item": "a bag called oilskin and its contents",
+   "amount": 153,
+   "type": "D contents unknown",
+   "puts": [],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 5105,
+   "d": 8,
+   "shop": "Enrobwem's hardware store",
+   "item": "the contents of your uncursed sack",
+   "amount": 178,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a key",
+     13
+    ],
+    [
+     "a looking glass",
+     18
+    ],
+    [
+     "a clear potion",
+     178
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 34962,
+   "d": 4,
+   "shop": "Annootok's general store",
+   "item": "the contents of your uncursed sack",
+   "amount": 285,
+   "type": "B2 basket partly identified",
+   "puts": [
+    [
+     "a violet spellbook",
+     267
+    ]
+   ],
+   "sold": []
+  },
+  {
+   "game": "efot",
+   "t": 2733,
+   "d": 4,
+   "shop": "Kabalebo's general store",
+   "item": "the contents of your uncursed sack",
+   "amount": 274,
+   "type": "A buy-back of own container after selling it",
+   "puts": [
+    [
+     "8 crossbow bolts",
+     24
+    ],
+    [
+     "a crude dagger",
+     5
+    ]
+   ],
+   "sold": [
+    [
+     2714,
+     "the contents of an uncursed sack",
+     53
+    ],
+    [
+     2719,
+     "the contents of an uncursed sack",
+     53
+    ],
+    [
+     2727,
+     "the contents of an uncursed sack",
+     103
+    ]
+   ]
+  },
+  {
+   "game": "efot",
+   "t": 4418,
+   "d": 7,
+   "shop": "Kabalebo's general store",
+   "item": "an uncursed sack and its contents",
+   "amount": 3159,
+   "type": "A buy-back of own container after selling it",
+   "puts": [],
+   "sold": [
+    [
+     4379,
+     "the contents of your uncursed sack",
+     1002
+    ],
+    [
+     4412,
+     "the contents of your uncursed sack",
+     1180
+    ],
+    [
+     4416,
+     "the contents of your uncursed sack",
+     1098
+    ]
+   ]
+  },
+  {
+   "game": "magnolian",
+   "t": 9713,
+   "d": 14,
+   "shop": "Holmavik's general store",
+   "item": "the contents of your blessed bag of holding",
+   "amount": 267,
+   "type": "B basket identified (put-ins sum to price)",
+   "puts": [
+    [
+     "a scroll of taming",
+     267
+    ]
+   ],
+   "sold": []
+  }
+ ]
+}

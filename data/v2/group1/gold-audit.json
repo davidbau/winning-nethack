@@ -1,0 +1,3334 @@
+{
+ "meta": {
+  "games": 708
+ },
+ "vault": {
+  "ascended": {
+   "visits": 60,
+   "games_with_visit": 20,
+   "gold": 206866,
+   "strict_2x2_visits": 12,
+   "strict_gold": 36702,
+   "visits_with_guard_message": 2,
+   "visits_with_opening_message": 25,
+   "by_depth": {
+    "10-19": 21,
+    "1-9": 33,
+    "20+": 6
+   }
+  },
+  "near": {
+   "visits": 107,
+   "games_with_visit": 43,
+   "gold": 495609,
+   "strict_2x2_visits": 27,
+   "strict_gold": 126009,
+   "visits_with_guard_message": 4,
+   "visits_with_opening_message": 64,
+   "by_depth": {
+    "1-9": 52,
+    "10-19": 37,
+    "20+": 18
+   }
+  }
+ },
+ "ledger_floor_gold_holding_vault": {
+  "ascended": {
+   "vault_gold_inside_floor_rises": 153250,
+   "those_rises_total": 156581
+  },
+  "near": {
+   "vault_gold_inside_floor_rises": 327026,
+   "those_rises_total": 340782
+  }
+ },
+ "pickup_sizes": {
+  "ascended": {
+   "<100": {
+    "pickups": 4493,
+    "gold": 136811,
+    "share_by_class": {
+     "floor_new": 0.487,
+     "monster_drop": 0.295,
+     "takeout": 0.056,
+     "room_zoo": 0.05,
+     "regained_drop": 0.043,
+     "ludios": 0.027,
+     "regained_theft": 0.026,
+     "room_morgue": 0.005,
+     "room_court": 0.005,
+     "room_barracks": 0.002,
+     "room_beehive": 0.002,
+     "room_cocknest": 0.001,
+     "room_leprehall": 0.001,
+     "room_swamp": 0.0
+    }
+   },
+   "100-499": {
+    "pickups": 2280,
+    "gold": 487726,
+    "share_by_class": {
+     "floor_new": 0.358,
+     "monster_drop": 0.342,
+     "takeout": 0.1,
+     "vault": 0.055,
+     "regained_drop": 0.052,
+     "room_zoo": 0.028,
+     "ludios": 0.028,
+     "regained_theft": 0.023,
+     "room_leprehall": 0.01,
+     "room_morgue": 0.002,
+     "room_court": 0.001,
+     "room_beehive": 0.001,
+     "room_barracks": 0.0,
+     "room_cocknest": 0.0,
+     "room_anthole": 0.0
+    }
+   },
+   "500-999": {
+    "pickups": 752,
+    "gold": 554347,
+    "share_by_class": {
+     "regained_drop": 0.33,
+     "ludios": 0.24,
+     "monster_drop": 0.128,
+     "takeout": 0.124,
+     "vault": 0.081,
+     "floor_new": 0.043,
+     "room_zoo": 0.027,
+     "room_leprehall": 0.015,
+     "regained_theft": 0.007,
+     "room_morgue": 0.003,
+     "room_court": 0.002
+    }
+   },
+   "1000-4999": {
+    "pickups": 599,
+    "gold": 1295627,
+    "share_by_class": {
+     "takeout": 0.417,
+     "monster_drop": 0.18,
+     "floor_pile_1000plus": 0.144,
+     "vault": 0.104,
+     "regained_drop": 0.08,
+     "room_zoo": 0.034,
+     "ludios": 0.019,
+     "regained_theft": 0.01,
+     "room_leprehall": 0.009,
+     "room_beehive": 0.001
+    }
+   },
+   "5000+": {
+    "pickups": 300,
+    "gold": 5243925,
+    "share_by_class": {
+     "takeout": 0.821,
+     "monster_drop": 0.053,
+     "floor_pile_1000plus": 0.046,
+     "ludios": 0.035,
+     "regained_drop": 0.033,
+     "room_zoo": 0.01,
+     "room_leprehall": 0.001
+    }
+   }
+  },
+  "near": {
+   "<100": {
+    "pickups": 5245,
+    "gold": 139212,
+    "share_by_class": {
+     "floor_new": 0.543,
+     "monster_drop": 0.268,
+     "room_zoo": 0.07,
+     "takeout": 0.048,
+     "ludios": 0.02,
+     "regained_drop": 0.014,
+     "room_court": 0.012,
+     "regained_theft": 0.012,
+     "room_beehive": 0.003,
+     "room_leprehall": 0.003,
+     "vault": 0.002,
+     "room_barracks": 0.002,
+     "room_morgue": 0.001,
+     "room_swamp": 0.001,
+     "room_anthole": 0.001,
+     "room_cocknest": 0.0
+    }
+   },
+   "100-499": {
+    "pickups": 1895,
+    "gold": 419138,
+    "share_by_class": {
+     "floor_new": 0.334,
+     "monster_drop": 0.298,
+     "takeout": 0.135,
+     "vault": 0.077,
+     "room_zoo": 0.051,
+     "regained_drop": 0.04,
+     "ludios": 0.023,
+     "room_leprehall": 0.017,
+     "regained_theft": 0.014,
+     "room_court": 0.006,
+     "room_barracks": 0.002,
+     "room_morgue": 0.001,
+     "room_beehive": 0.001,
+     "room_swamp": 0.001,
+     "room_cocknest": 0.0
+    }
+   },
+   "500-999": {
+    "pickups": 559,
+    "gold": 406583,
+    "share_by_class": {
+     "ludios": 0.307,
+     "vault": 0.214,
+     "monster_drop": 0.136,
+     "takeout": 0.122,
+     "floor_new": 0.113,
+     "room_zoo": 0.031,
+     "regained_drop": 0.031,
+     "room_leprehall": 0.023,
+     "regained_theft": 0.021,
+     "room_court": 0.002
+    }
+   },
+   "1000-4999": {
+    "pickups": 590,
+    "gold": 1324330,
+    "share_by_class": {
+     "vault": 0.284,
+     "takeout": 0.26,
+     "floor_pile_1000plus": 0.141,
+     "monster_drop": 0.124,
+     "regained_drop": 0.099,
+     "ludios": 0.026,
+     "room_leprehall": 0.025,
+     "room_zoo": 0.02,
+     "regained_theft": 0.016,
+     "room_anthole": 0.007
+    }
+   },
+   "5000+": {
+    "pickups": 180,
+    "gold": 2784267,
+    "share_by_class": {
+     "takeout": 0.745,
+     "regained_drop": 0.087,
+     "monster_drop": 0.084,
+     "floor_pile_1000plus": 0.077,
+     "ludios": 0.007
+    }
+   }
+  }
+ },
+ "monster_drop_gold_by_monster": {
+  "near": [
+   [
+    "leprechaun",
+    128649
+   ],
+   [
+    "?",
+    84327
+   ],
+   [
+    "priest of Thoth",
+    82171
+   ],
+   [
+    "watchman",
+    56518
+   ],
+   [
+    "red dragon",
+    25271
+   ],
+   [
+    "white dragon",
+    13148
+   ],
+   [
+    "Emile's ghost",
+    11972
+   ],
+   [
+    "dwarf",
+    9870
+   ],
+   [
+    "gold golem",
+    9441
+   ],
+   [
+    "dingo",
+    8681
+   ],
+   [
+    "quivering blob",
+    5746
+   ],
+   [
+    "ogre king",
+    5591
+   ],
+   [
+    "hill orc",
+    5442
+   ],
+   [
+    "leocrotta",
+    5437
+   ],
+   [
+    "plains centaur",
+    5335
+   ]
+  ],
+  "ascended": [
+   [
+    "leprechaun",
+    181583
+   ],
+   [
+    "?",
+    124308
+   ],
+   [
+    "priestess of Ptah",
+    81193
+   ],
+   [
+    "priest of Athena",
+    37440
+   ],
+   [
+    "human zombie",
+    34639
+   ],
+   [
+    "black dragon",
+    25086
+   ],
+   [
+    "red dragon",
+    22920
+   ],
+   [
+    "zruty",
+    12171
+   ],
+   [
+    "gelatinous cube",
+    11528
+   ],
+   [
+    "priestess of Thoth",
+    11281
+   ],
+   [
+    "dwarf mummy",
+    10076
+   ],
+   [
+    "forest centaur",
+    9355
+   ],
+   [
+    "gold golem",
+    8492
+   ],
+   [
+    "purple worm",
+    7612
+   ],
+   [
+    "priest of Blind Io",
+    7113
+   ]
+  ]
+ },
+ "special_room_gold": {
+  "near": {
+   "room_morgue": 741,
+   "room_leprehall": 49398,
+   "room_court": 4889,
+   "room_zoo": 69768,
+   "room_beehive": 744,
+   "room_swamp": 337,
+   "room_barracks": 1152,
+   "room_anthole": 8810,
+   "room_cocknest": 152
+  },
+  "ascended": {
+   "room_zoo": 133991,
+   "room_leprehall": 30746,
+   "room_morgue": 3446,
+   "room_anthole": 127,
+   "room_beehive": 2366,
+   "room_court": 1952,
+   "room_barracks": 463,
+   "room_cocknest": 273,
+   "room_swamp": 50
+  }
+ },
+ "drops": {
+  "ascended": {
+   "drop_gold_repicked": 501566,
+   "games_with_drops": 90,
+   "drops": 397,
+   "drop_gold": 690082,
+   "no_clue": 367,
+   "drops_1000plus": 139,
+   "leprechaun_adjacent": 4,
+   "pet_adjacent": 18,
+   "altar": 6,
+   "shop": 2,
+   "median_size": 470
+  },
+  "near": {
+   "games_with_drops": 88,
+   "drops": 255,
+   "drop_gold": 869670,
+   "no_clue": 190,
+   "drops_1000plus": 121,
+   "drop_gold_repicked": 404898,
+   "nymph_adjacent": 1,
+   "pet_adjacent": 18,
+   "shop": 27,
+   "leprechaun_adjacent": 18,
+   "altar": 1,
+   "median_size": 849
+  }
+ },
+ "examples": {
+  "near|monster_drop": [
+   {
+    "game": "ARFwashere",
+    "t": 20352,
+    "loc": "20",
+    "amt": 2774,
+    "xl": 9,
+    "ctx": [
+     "You kill the leprechaun!",
+     "You miss wildly and stumble forwards.",
+     "You have a little trouble lifting $ - 2774 gold pieces."
+    ]
+   },
+   {
+    "game": "ARFwashere",
+    "t": 20420,
+    "loc": "20",
+    "amt": 1668,
+    "xl": 9,
+    "ctx": [
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1668 gold pieces."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 9529,
+    "loc": "2",
+    "amt": 1846,
+    "xl": 10,
+    "ctx": [
+     "You kill the wolf!",
+     "You see here 1846 gold pieces.",
+     "$ - 1846 gold pieces (3950 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 1406,
+    "loc": "3",
+    "amt": 1990,
+    "xl": 4,
+    "ctx": [
+     "You swap places with Sparky.",
+     "L - a wand called STRIKING.",
+     "$ - 1990 gold pieces (2070 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 1713,
+    "loc": "2",
+    "amt": 2860,
+    "xl": 6,
+    "ctx": [
+     "O - a wand of cold.",
+     "P - a wand called STRIKING.",
+     "$ - 2860 gold pieces (4930 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 2084,
+    "loc": "4",
+    "amt": 1636,
+    "xl": 6,
+    "ctx": [
+     "p - a wand of magic missile.",
+     "r - a wand called STRIKING.",
+     "$ - 1636 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 7292,
+    "loc": "11",
+    "amt": 1130,
+    "xl": 9,
+    "ctx": [
+     "You joust the leprechaun!",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1130 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 12109,
+    "loc": "12",
+    "amt": 1870,
+    "xl": 10,
+    "ctx": [
+     "You have a little trouble lifting $ - 1886 gold pieces.",
+     "You have a little trouble lifting $ - 632 gold pieces (2518 in total).",
+     "You have a little trouble lifting $ - 1870 gold pieces (4388 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 9816,
+    "loc": "14",
+    "amt": 1761,
+    "xl": 11,
+    "ctx": [
+     "The yeti wakes up!",
+     "Pick up what?",
+     "$ - 1761 gold pieces (2044 in total)."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 12655,
+    "loc": "17",
+    "amt": 1591,
+    "xl": 11,
+    "ctx": [
+     "You try to feel what is lying here on the floor.",
+     "You feel here 1591 gold pieces.",
+     "$ - 1591 gold pieces."
+    ]
+   }
+  ],
+  "near|regained_theft": [
+   {
+    "game": "ARFwashere",
+    "t": 20362,
+    "loc": "20",
+    "amt": 1488,
+    "xl": 9,
+    "ctx": [
+     "You hit the leprechaun.",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1488 gold pieces."
+    ]
+   },
+   {
+    "game": "ARFwashere",
+    "t": 20393,
+    "loc": "20",
+    "amt": 1802,
+    "xl": 9,
+    "ctx": [
+     "You hit the leprechaun.",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1802 gold pieces."
+    ]
+   },
+   {
+    "game": "ARFwashere",
+    "t": 20609,
+    "loc": "20",
+    "amt": 1044,
+    "xl": 9,
+    "ctx": [
+     "The leprechaun hits!",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1044 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 12107,
+    "loc": "12",
+    "amt": 1886,
+    "xl": 10,
+    "ctx": [
+     "Autopickup: OFF.",
+     "Autopickup: ON, for $!=+?/\" objects.",
+     "You have a little trouble lifting $ - 1886 gold pieces."
+    ]
+   },
+   {
+    "game": "jannesarvikivi",
+    "t": 5068,
+    "loc": "7",
+    "amt": 2421,
+    "xl": 8,
+    "ctx": [
+     "You have a little trouble lifting 2421 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 2421 gold pieces."
+    ]
+   },
+   {
+    "game": "marzhikh",
+    "t": 4947,
+    "loc": "5",
+    "amt": 3295,
+    "xl": 15,
+    "ctx": [
+     "You hit the grid bug.",
+     "You kill the grid bug!",
+     "$ - 3295 gold pieces (3325 in total)."
+    ]
+   },
+   {
+    "game": "rhys",
+    "t": 7406,
+    "loc": "6",
+    "amt": 2643,
+    "xl": 9,
+    "ctx": [
+     "W - a lembas wafer.",
+     "e - a ring.",
+     "$ - 2643 gold pieces (4598 in total)."
+    ]
+   },
+   {
+    "game": "rhys",
+    "t": 18278,
+    "loc": "21",
+    "amt": 1976,
+    "xl": 12,
+    "ctx": [
+     "You destroy the dwarf mummy!",
+     "The leprechaun just misses!",
+     "You have a little trouble lifting $ - 1976 gold pieces (4314 in total)"
+    ]
+   },
+   {
+    "game": "rhys",
+    "t": 18337,
+    "loc": "21",
+    "amt": 4915,
+    "xl": 12,
+    "ctx": [
+     "You see here 4915 gold pieces.",
+     "You see here 4915 gold pieces.",
+     "You have a little trouble lifting $ - 4915 gold pieces (8359 in total)"
+    ]
+   }
+  ],
+  "near|room_leprehall": [
+   {
+    "game": "ARFwashere",
+    "t": 20404,
+    "loc": "20",
+    "amt": 2683,
+    "xl": 9,
+    "ctx": [
+     "You try to feel what is lying here on the floor.",
+     "You feel here a leprechaun corpse.",
+     "You have a little trouble lifting $ - 2683 gold pieces (3249 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 7163,
+    "loc": "11",
+    "amt": 4510,
+    "xl": 9,
+    "ctx": [
+     "You see here a leprechaun corpse.",
+     "You have a little trouble lifting $ - 4510 gold pieces (5824 in total)"
+    ]
+   },
+   {
+    "game": "Lanfaedhe",
+    "t": 23080,
+    "loc": "25",
+    "amt": 2045,
+    "xl": 13,
+    "ctx": [
+     "Things that are here:",
+     "You have a little trouble lifting $ - 2045 gold pieces."
+    ]
+   },
+   {
+    "game": "Lanfaedhe",
+    "t": 23083,
+    "loc": "25",
+    "amt": 1256,
+    "xl": 13,
+    "ctx": [
+     "You see here a leprechaun corpse.",
+     "You have a little trouble lifting $ - 393 gold pieces (2438 in total).",
+     "You have a little trouble lifting $ - 1256 gold pieces (3694 in total)"
+    ]
+   },
+   {
+    "game": "Lanfaedhe",
+    "t": 23085,
+    "loc": "25",
+    "amt": 1486,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting $ - 1256 gold pieces (3694 in total)",
+     "You see here a leprechaun corpse.",
+     "You have a little trouble lifting $ - 1486 gold pieces (5180 in total)"
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 38982,
+    "loc": "15",
+    "amt": 1221,
+    "xl": 11,
+    "ctx": [
+     "You see here a leprechaun corpse.",
+     "$ - 278 gold pieces.",
+     "$ - 1221 gold pieces (1499 in total)."
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 34710,
+    "loc": "16",
+    "amt": 1135,
+    "xl": 13,
+    "ctx": [
+     "You put a blessed potion called water into the sack.",
+     "You put a potion called water into the sack.",
+     "You have a little trouble lifting $ - 1135 gold pieces."
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 16961,
+    "loc": "19",
+    "amt": 1959,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting o - a milky potion.",
+     "Your movements are slowed slightly because of your load.",
+     "You have a little trouble lifting $ - 1959 gold pieces (2285 in total)"
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 16961,
+    "loc": "19",
+    "amt": 1831,
+    "xl": 13,
+    "ctx": [
+     "Your movements are slowed slightly because of your load.",
+     "You have a little trouble lifting $ - 1959 gold pieces (2285 in total)",
+     "You have a little trouble lifting $ - 1831 gold pieces (4116 in total)"
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 16963,
+    "loc": "19",
+    "amt": 1101,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting $ - 536 gold pieces (4652 in total).",
+     "You see here a leprechaun corpse.",
+     "You have a little trouble lifting $ - 1101 gold pieces (5753 in total)"
+    ]
+   }
+  ],
+  "near|takeout": [
+   {
+    "game": "Anarchos",
+    "t": 45271,
+    "loc": "30",
+    "amt": 1017,
+    "xl": 17,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 1017 gold pieces (1288 in total"
+    ]
+   },
+   {
+    "game": "Anarchos",
+    "t": 38275,
+    "loc": "19",
+    "amt": 3952,
+    "xl": 13,
+    "ctx": [
+     "You have trouble removing 3952 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have trouble removing $ - 3952 gold pieces."
+    ]
+   },
+   {
+    "game": "Anarchos",
+    "t": 43083,
+    "loc": "11",
+    "amt": 1851,
+    "xl": 13,
+    "ctx": [
+     "You have trouble removing 1851 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have trouble removing $ - 1851 gold pieces."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 5024,
+    "loc": "5",
+    "amt": 3390,
+    "xl": 9,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "$ - 3390 gold pieces (3393 in total)."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 5136,
+    "loc": "5",
+    "amt": 3381,
+    "xl": 9,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "$ - 3381 gold pieces."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 5987,
+    "loc": "7",
+    "amt": 3086,
+    "xl": 9,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 3086 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 18716,
+    "loc": "18",
+    "amt": 27489,
+    "xl": 13,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have trouble removing $ - 27489 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 5687,
+    "loc": "4",
+    "amt": 6921,
+    "xl": 8,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have trouble removing $ - 6921 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 2365,
+    "loc": "5",
+    "amt": 1110,
+    "xl": 4,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 1110 gold pieces (1135 in total"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 2993,
+    "loc": "6",
+    "amt": 3569,
+    "xl": 5,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 3569 gold pieces."
+    ]
+   }
+  ],
+  "near|floor_pile_1000plus": [
+   {
+    "game": "Arakanox",
+    "t": 9481,
+    "loc": "2",
+    "amt": 1784,
+    "xl": 10,
+    "ctx": [
+     "You see here 1784 gold pieces.",
+     "$ - 1784 gold pieces."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 8892,
+    "loc": "6",
+    "amt": 3198,
+    "xl": 10,
+    "ctx": [
+     "There are many objects here.",
+     "Pick up what?",
+     "$ - 3198 gold pieces (6078 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 7093,
+    "loc": "9",
+    "amt": 1621,
+    "xl": 7,
+    "ctx": [
+     "You have a little trouble lifting $ - 1621 gold pieces (2459 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 7093,
+    "loc": "9",
+    "amt": 1788,
+    "xl": 7,
+    "ctx": [
+     "You have a little trouble lifting $ - 1621 gold pieces (2459 in total)",
+     "You have a little trouble lifting $ - 1788 gold pieces (4247 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 6944,
+    "loc": "9",
+    "amt": 1003,
+    "xl": 10,
+    "ctx": [
+     "$ - 326 gold pieces (5236 in total).",
+     "You see here 1003 gold pieces.",
+     "$ - 1003 gold pieces (6239 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 12110,
+    "loc": "12",
+    "amt": 2038,
+    "xl": 10,
+    "ctx": [
+     "You have a little trouble lifting $ - 632 gold pieces (2518 in total).",
+     "You have a little trouble lifting $ - 1870 gold pieces (4388 in total)",
+     "You have a little trouble lifting $ - 2038 gold pieces (6426 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 12113,
+    "loc": "12",
+    "amt": 1317,
+    "xl": 10,
+    "ctx": [
+     "You see here a leprechaun corpse.",
+     "You swap places with the peaceful warhorse.",
+     "You have a little trouble lifting $ - 1317 gold pieces (7743 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 12683,
+    "loc": "17",
+    "amt": 1420,
+    "xl": 11,
+    "ctx": [
+     "You see here 1420 gold pieces.",
+     "$ - 1420 gold pieces."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 12698,
+    "loc": "17",
+    "amt": 2214,
+    "xl": 11,
+    "ctx": [
+     "$ - 886 gold pieces (2651 in total).",
+     "You see here 2214 gold pieces.",
+     "$ - 2214 gold pieces (4865 in total)."
+    ]
+   },
+   {
+    "game": "Hickman",
+    "t": 52497,
+    "loc": "12",
+    "amt": 1006,
+    "xl": 24,
+    "ctx": [
+     "In what direction?",
+     "You see here 1006 gold pieces.",
+     "$ - 1006 gold pieces."
+    ]
+   }
+  ],
+  "near|regained_drop": [
+   {
+    "game": "Arakanox",
+    "t": 8847,
+    "loc": "6",
+    "amt": 1889,
+    "xl": 10,
+    "ctx": [
+     "There are several objects here.",
+     "Pick up what?",
+     "$ - 1889 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 5944,
+    "loc": "3",
+    "amt": 2844,
+    "xl": 8,
+    "ctx": [
+     "You have a little trouble lifting $ - 2844 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 6117,
+    "loc": "7",
+    "amt": 2844,
+    "xl": 8,
+    "ctx": [
+     "You have a little trouble lifting $ - 2844 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 6209,
+    "loc": "7",
+    "amt": 2844,
+    "xl": 8,
+    "ctx": [
+     "You have a little trouble lifting $ - 2844 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 5236,
+    "loc": "6",
+    "amt": 1132,
+    "xl": 8,
+    "ctx": [
+     "You have a little trouble lifting $ - 1132 gold pieces (1169 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 7199,
+    "loc": "11",
+    "amt": 5823,
+    "xl": 9,
+    "ctx": [
+     "You have a little trouble lifting $ - 5823 gold pieces (5824 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 2350,
+    "loc": "3",
+    "amt": 1590,
+    "xl": 4,
+    "ctx": [
+     "There are many objects here.",
+     "Pick up what?",
+     "$ - 1590 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 6880,
+    "loc": "9",
+    "amt": 4910,
+    "xl": 10,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 4910 gold pieces."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 4761,
+    "loc": "7",
+    "amt": 1168,
+    "xl": 8,
+    "ctx": [
+     "The throne vanishes in a puff of logic.",
+     "You see here 1168 gold pieces.",
+     "You have a little trouble lifting $ - 1168 gold pieces."
+    ]
+   },
+   {
+    "game": "Lemni",
+    "t": 2611,
+    "loc": "7",
+    "amt": 1677,
+    "xl": 2,
+    "ctx": [
+     "Your credit is erased.",
+     "You owe Bordeyri 961 zorkmids.",
+     "$ - 1677 gold pieces (2026 in total)."
+    ]
+   }
+  ],
+  "ascended|floor_pile_1000plus": [
+   {
+    "game": "Arakanox",
+    "t": 5501,
+    "loc": "3",
+    "amt": 1870,
+    "xl": 8,
+    "ctx": [
+     "You see here 1870 gold pieces.",
+     "$ - 1870 gold pieces (3200 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 11649,
+    "loc": "3",
+    "amt": 2890,
+    "xl": 9,
+    "ctx": [
+     "You hear a door open.",
+     "What do you want to throw? [$ or ?*]",
+     "$ - 2890 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 13400,
+    "loc": "3",
+    "amt": 3056,
+    "xl": 10,
+    "ctx": [
+     "You swap places with your horse.",
+     "You see here a dart.",
+     "$ - 3056 gold pieces (7673 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15595,
+    "loc": "12",
+    "amt": 1334,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 1334 gold pieces (2536 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15840,
+    "loc": "11",
+    "amt": 2647,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 2647 gold pieces (9562 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 16126,
+    "loc": "9",
+    "amt": 2614,
+    "xl": 11,
+    "ctx": [
+     "There is an amber flash as the blessed rustproof +5 Excalibur hits the",
+     "Pick up what?",
+     "$ - 2614 gold pieces."
+    ]
+   },
+   {
+    "game": "Corncycle",
+    "t": 4150,
+    "loc": "7",
+    "amt": 2229,
+    "xl": 7,
+    "ctx": [
+     "The leprechaun suddenly disappears!",
+     "The housecat misses the leprechaun.",
+     "$ - 2229 gold pieces."
+    ]
+   },
+   {
+    "game": "Corncycle",
+    "t": 11570,
+    "loc": "3",
+    "amt": 1268,
+    "xl": 9,
+    "ctx": [
+     "b - 7 +0 daggers (at the ready) (12 in total).",
+     "There are several more objects here.",
+     "$ - 1268 gold pieces."
+    ]
+   },
+   {
+    "game": "CyberFan",
+    "t": 12475,
+    "loc": "12",
+    "amt": 1092,
+    "xl": 10,
+    "ctx": [
+     "You drop a green gem.",
+     "U - a tripe ration.",
+     "$ - 1092 gold pieces (2237 in total)."
+    ]
+   },
+   {
+    "game": "Eol01",
+    "t": 41852,
+    "loc": "42",
+    "amt": 9811,
+    "xl": 19,
+    "ctx": [
+     "You have a little trouble lifting 9811 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 9811 gold pieces (9902 in total)"
+    ]
+   }
+  ],
+  "ascended|regained_drop": [
+   {
+    "game": "Arakanox",
+    "t": 12555,
+    "loc": "7",
+    "amt": 3999,
+    "xl": 10,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 3999 gold pieces (4006 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 6669,
+    "loc": "6",
+    "amt": 2308,
+    "xl": 8,
+    "ctx": [
+     "Other things that are here:",
+     "You have a little trouble lifting O - 2 potions of see invisible.",
+     "$ - 2308 gold pieces (2324 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 13393,
+    "loc": "3",
+    "amt": 3683,
+    "xl": 10,
+    "ctx": [
+     "You see here an ape corpse.",
+     "You swap places with the peaceful white unicorn.",
+     "$ - 3683 gold pieces (4617 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 14174,
+    "loc": "6",
+    "amt": 7892,
+    "xl": 10,
+    "ctx": [
+     "There are many objects here.",
+     "Pick up what?",
+     "You have a little trouble lifting $ - 7892 gold pieces (7962 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15533,
+    "loc": "12",
+    "amt": 1194,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 1194 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15588,
+    "loc": "12",
+    "amt": 1202,
+    "xl": 11,
+    "ctx": [
+     "The leprechaun hits!",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1202 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15740,
+    "loc": "11",
+    "amt": 1301,
+    "xl": 11,
+    "ctx": [
+     "You miss wildly and stumble forwards.",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 1301 gold pieces."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15743,
+    "loc": "11",
+    "amt": 3979,
+    "xl": 11,
+    "ctx": [
+     "The tengu appears close by!",
+     "The tengu vanishes!",
+     "You have a little trouble lifting $ - 3979 gold pieces (5280 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15751,
+    "loc": "11",
+    "amt": 3513,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 3513 gold pieces (8793 in total)"
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15827,
+    "loc": "11",
+    "amt": 1795,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 852 gold pieces.",
+     "Other things that are here:",
+     "You have a little trouble lifting $ - 1795 gold pieces (2647 in total)"
+    ]
+   }
+  ],
+  "ascended|takeout": [
+   {
+    "game": "Arakanox",
+    "t": 22756,
+    "loc": "15",
+    "amt": 1591,
+    "xl": 12,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have trouble removing $ - 1591 gold pieces."
+    ]
+   },
+   {
+    "game": "BaeHund",
+    "t": 3418,
+    "loc": "6",
+    "amt": 1255,
+    "xl": 4,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 1255 gold pieces."
+    ]
+   },
+   {
+    "game": "BaeHund",
+    "t": 6602,
+    "loc": "6",
+    "amt": 1228,
+    "xl": 7,
+    "ctx": [
+     "Do what with your sack?",
+     "Take out what?",
+     "$ - 1228 gold pieces (1235 in total)."
+    ]
+   },
+   {
+    "game": "BaeHund",
+    "t": 6241,
+    "loc": "8",
+    "amt": 1254,
+    "xl": 8,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "$ - 1254 gold pieces."
+    ]
+   },
+   {
+    "game": "BaeHund",
+    "t": 9078,
+    "loc": "8",
+    "amt": 1345,
+    "xl": 9,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "$ - 1345 gold pieces."
+    ]
+   },
+   {
+    "game": "Burrrrp",
+    "t": 76415,
+    "loc": "41",
+    "amt": 1408,
+    "xl": 17,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 1408 gold pieces (2368 in total"
+    ]
+   },
+   {
+    "game": "Burrrrp",
+    "t": 40299,
+    "loc": "37",
+    "amt": 1000,
+    "xl": 14,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 1000 gold pieces (2401 in total"
+    ]
+   },
+   {
+    "game": "Chickenmagic",
+    "t": 37047,
+    "loc": "4",
+    "amt": 78352,
+    "xl": 29,
+    "ctx": [
+     "You have trouble removing 78352 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have trouble removing $ - 78352 gold pieces."
+    ]
+   },
+   {
+    "game": "Chickenmagic",
+    "t": 37067,
+    "loc": "4",
+    "amt": 20000,
+    "xl": 30,
+    "ctx": [
+     "Take out what type of objects?",
+     "Take out what?",
+     "You have a little trouble removing $ - 20000 gold pieces."
+    ]
+   },
+   {
+    "game": "Corncycle",
+    "t": 4438,
+    "loc": "7",
+    "amt": 2229,
+    "xl": 7,
+    "ctx": [
+     "You put 945 gold pieces into the bag called holding.",
+     "What do you want to use or apply? [egijlptzMPY or ?*]",
+     "$ - 2229 gold pieces."
+    ]
+   }
+  ],
+  "ascended|vault": [
+   {
+    "game": "Arakanox",
+    "t": 41953,
+    "loc": "15",
+    "amt": 1253,
+    "xl": 30,
+    "ctx": [
+     "Autopickup: ON, for all objects.",
+     "$ - 1253 gold pieces."
+    ]
+   },
+   {
+    "game": "Arakanox",
+    "t": 41955,
+    "loc": "15",
+    "amt": 1739,
+    "xl": 30,
+    "ctx": [
+     "$ - 841 gold pieces (3037 in total).",
+     "Really step into that magic portal? [yn] (n)",
+     "$ - 1739 gold pieces (4776 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 35020,
+    "loc": "12",
+    "amt": 1796,
+    "xl": 15,
+    "ctx": [
+     "You see here 2478 gold pieces.",
+     "You see here 1796 gold pieces.",
+     "$ - 1796 gold pieces (1800 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 35021,
+    "loc": "12",
+    "amt": 2478,
+    "xl": 15,
+    "ctx": [
+     "$ - 1796 gold pieces (1800 in total).",
+     "You see here 2478 gold pieces.",
+     "$ - 2478 gold pieces (4278 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 35022,
+    "loc": "12",
+    "amt": 1873,
+    "xl": 15,
+    "ctx": [
+     "$ - 2478 gold pieces (4278 in total).",
+     "You see here 1873 gold pieces.",
+     "$ - 1873 gold pieces (6151 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 35023,
+    "loc": "12",
+    "amt": 1260,
+    "xl": 15,
+    "ctx": [
+     "$ - 1873 gold pieces (6151 in total).",
+     "You see here 1260 gold pieces.",
+     "$ - 1260 gold pieces (7411 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 49043,
+    "loc": "22",
+    "amt": 2537,
+    "xl": 17,
+    "ctx": [
+     "What do you want to zap?",
+     "In what direction?",
+     "$ - 2537 gold pieces (3496 in total)."
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 49044,
+    "loc": "22",
+    "amt": 2190,
+    "xl": 17,
+    "ctx": [
+     "You have a little trouble lifting 2190 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 2190 gold pieces (5686 in total)"
+    ]
+   },
+   {
+    "game": "KnightLite",
+    "t": 49046,
+    "loc": "22",
+    "amt": 1564,
+    "xl": 17,
+    "ctx": [
+     "You have a little trouble lifting $ - 2190 gold pieces (5686 in total)",
+     "Your movements are slowed slightly because of your load.",
+     "You have a little trouble lifting $ - 1564 gold pieces (7250 in total)"
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 15983,
+    "loc": "14",
+    "amt": 1167,
+    "xl": 11,
+    "ctx": [
+     "$ - 907 gold pieces (917 in total).",
+     "$ - 539 gold pieces (1456 in total).",
+     "$ - 1167 gold pieces (2623 in total)."
+    ]
+   }
+  ],
+  "ascended|monster_drop": [
+   {
+    "game": "BaeHund",
+    "t": 11153,
+    "loc": "5",
+    "amt": 2315,
+    "xl": 10,
+    "ctx": [
+     "You resume your meal.",
+     "You finish eating the elf-lady corpse.",
+     "$ - 2315 gold pieces (2387 in total)."
+    ]
+   },
+   {
+    "game": "Brudee",
+    "t": 15836,
+    "loc": "11",
+    "amt": 6915,
+    "xl": 11,
+    "ctx": [
+     "You caitiff!",
+     "You kill the leprechaun!",
+     "You have a little trouble lifting $ - 6915 gold pieces."
+    ]
+   },
+   {
+    "game": "Corncycle",
+    "t": 11818,
+    "loc": "3",
+    "amt": 1040,
+    "xl": 9,
+    "ctx": [
+     "There are several more objects here.",
+     "The gecko turns to flee.",
+     "$ - 1040 gold pieces (1386 in total)."
+    ]
+   },
+   {
+    "game": "CyberFan",
+    "t": 6902,
+    "loc": "2",
+    "amt": 3126,
+    "xl": 9,
+    "ctx": [
+     "You hit the dust vortex.",
+     "You destroy the dust vortex!",
+     "$ - 3126 gold pieces (3711 in total)."
+    ]
+   },
+   {
+    "game": "CyberFan",
+    "t": 16955,
+    "loc": "5",
+    "amt": 3442,
+    "xl": 11,
+    "ctx": [
+     "What do you want to zap? [eijmqCO or ?*]",
+     "Nothing happens.",
+     "$ - 3442 gold pieces (5167 in total)."
+    ]
+   },
+   {
+    "game": "DiePARTEI",
+    "t": 12110,
+    "loc": "4",
+    "amt": 1770,
+    "xl": 9,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "You have a little trouble lifting $ - 1770 gold pieces (1783 in total)"
+    ]
+   },
+   {
+    "game": "DiePARTEI",
+    "t": 12193,
+    "loc": "4",
+    "amt": 1890,
+    "xl": 9,
+    "ctx": [
+     "There is an open door here.",
+     "You see here 1890 gold pieces.",
+     "You have a little trouble lifting $ - 1890 gold pieces."
+    ]
+   },
+   {
+    "game": "DiePARTEI",
+    "t": 12962,
+    "loc": "7",
+    "amt": 1280,
+    "xl": 9,
+    "ctx": [
+     "There are several objects here.",
+     "Pick up what?",
+     "You have a little trouble lifting $ - 1280 gold pieces (1302 in total)"
+    ]
+   },
+   {
+    "game": "Eol01",
+    "t": 41587,
+    "loc": "42",
+    "amt": 4635,
+    "xl": 19,
+    "ctx": [
+     "You see a gas cloud dissipate.",
+     "Pick up what?",
+     "$ - 4635 gold pieces."
+    ]
+   },
+   {
+    "game": "Eol01",
+    "t": 41600,
+    "loc": "42",
+    "amt": 1645,
+    "xl": 19,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 1645 gold pieces (6280 in total)."
+    ]
+   }
+  ],
+  "ascended|room_leprehall": [
+   {
+    "game": "Brudee",
+    "t": 15016,
+    "loc": "11",
+    "amt": 1007,
+    "xl": 10,
+    "ctx": [
+     "You have a little trouble lifting $ - 1007 gold pieces (2910 in total)"
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 39001,
+    "loc": "24",
+    "amt": 2090,
+    "xl": 20,
+    "ctx": [
+     "You see here an uncursed leprechaun corpse.",
+     "You see here an uncursed stalker corpse.",
+     "$ - 2090 gold pieces."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 17549,
+    "loc": "22",
+    "amt": 1144,
+    "xl": 12,
+    "ctx": [
+     "What do you want to drop? [$ad-gik-qs-wzA-MOQ-UW-Z or ?*]",
+     "You drop a leprechaun corpse.",
+     "You have a little trouble lifting $ - 1144 gold pieces (7775 in total)"
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 21189,
+    "loc": "15",
+    "amt": 1025,
+    "xl": 12,
+    "ctx": [
+     "$ - 642 gold pieces (7820 in total).",
+     "You see here a leprechaun corpse.",
+     "$ - 1025 gold pieces (8845 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 47543,
+    "loc": "25",
+    "amt": 5254,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting 5254 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 5254 gold pieces (6648 in total)"
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 47546,
+    "loc": "25",
+    "amt": 2784,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting $ - 5254 gold pieces (6648 in total)",
+     "Your movements are slowed slightly because of your load.",
+     "You have a little trouble lifting $ - 2784 gold pieces (9432 in total)"
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 47567,
+    "loc": "25",
+    "amt": 1046,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting D - a blessed +6 dart (at the ready)",
+     "total).",
+     "$ - 1046 gold pieces (12040 in total)."
+    ]
+   },
+   {
+    "game": "Yurla",
+    "t": 23531,
+    "loc": "14",
+    "amt": 2059,
+    "xl": 11,
+    "ctx": [
+     "The leprechaun vanishes!",
+     "You see here 2059 gold pieces.",
+     "You have a little trouble lifting $ - 2059 gold pieces (2121 in total)"
+    ]
+   },
+   {
+    "game": "bwv",
+    "t": 21780,
+    "loc": "14",
+    "amt": 1038,
+    "xl": 12,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 1038 gold pieces."
+    ]
+   }
+  ],
+  "near|room_zoo": [
+   {
+    "game": "Brudee",
+    "t": 6465,
+    "loc": "5",
+    "amt": 2767,
+    "xl": 9,
+    "ctx": [
+     "There are many objects here.",
+     "Pick up what?",
+     "$ - 2767 gold pieces (3171 in total)."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 9838,
+    "loc": "14",
+    "amt": 1382,
+    "xl": 11,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 1382 gold pieces (3426 in total)."
+    ]
+   },
+   {
+    "game": "Dragonsploder",
+    "t": 7749,
+    "loc": "2",
+    "amt": 1423,
+    "xl": 9,
+    "ctx": [
+     "Pick up what?",
+     "a - an Uruk-hai corpse",
+     "You have a little trouble lifting $ - 1423 gold pieces (2169 in total)"
+    ]
+   },
+   {
+    "game": "Drastanta",
+    "t": 13660,
+    "loc": "15",
+    "amt": 2618,
+    "xl": 11,
+    "ctx": [
+     "D - a wand of teleportation.",
+     "$ - 2618 gold pieces (3011 in total)."
+    ]
+   },
+   {
+    "game": "PawnOfGerald",
+    "t": 21499,
+    "loc": "9",
+    "amt": 1010,
+    "xl": 11,
+    "ctx": [
+     "$ - 38 gold pieces (1213 in total).",
+     "You see here a large kobold corpse.",
+     "$ - 1010 gold pieces (2223 in total)."
+    ]
+   },
+   {
+    "game": "Silvie",
+    "t": 5102,
+    "loc": "4",
+    "amt": 1665,
+    "xl": 9,
+    "ctx": [
+     "The fire vortex spits venom!",
+     "A splash of venom misses you.",
+     "$ - 1665 gold pieces (4562 in total)."
+    ]
+   },
+   {
+    "game": "beginnerplayer",
+    "t": 11794,
+    "loc": "4",
+    "amt": 3403,
+    "xl": 10,
+    "ctx": [
+     "Welcome to David's treasure zoo!",
+     "j - a food ration.",
+     "$ - 3403 gold pieces (3748 in total)."
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 11212,
+    "loc": "6",
+    "amt": 1180,
+    "xl": 10,
+    "ctx": [
+     "$ - 1180 gold pieces (6335 in total)."
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 8719,
+    "loc": "6",
+    "amt": 1004,
+    "xl": 8,
+    "ctx": [
+     "You see here a lizard corpse.",
+     "You see here a blue jelly corpse.",
+     "$ - 1004 gold pieces (4669 in total)."
+    ]
+   },
+   {
+    "game": "choedev",
+    "t": 24346,
+    "loc": "12",
+    "amt": 1164,
+    "xl": 11,
+    "ctx": [
+     "$ - 67 gold pieces (542 in total).",
+     "$ - 146 gold pieces (688 in total).",
+     "$ - 1164 gold pieces (1852 in total)."
+    ]
+   }
+  ],
+  "near|vault": [
+   {
+    "game": "DaveT",
+    "t": 7317,
+    "loc": "7",
+    "amt": 1011,
+    "xl": 9,
+    "ctx": [
+     "You see here 1011 gold pieces.",
+     "$ - 1011 gold pieces (1467 in total)."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 7320,
+    "loc": "7",
+    "amt": 1275,
+    "xl": 9,
+    "ctx": [
+     "$ - 897 gold pieces (2364 in total).",
+     "You see here 1275 gold pieces.",
+     "$ - 1275 gold pieces (3639 in total)."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 10984,
+    "loc": "15",
+    "amt": 2293,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting 2293 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 2293 gold pieces."
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 10986,
+    "loc": "15",
+    "amt": 1144,
+    "xl": 11,
+    "ctx": [
+     "Your movements are slowed slightly because of your load.",
+     "You see here 1144 gold pieces.",
+     "You have a little trouble lifting $ - 1144 gold pieces (3437 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 10988,
+    "loc": "15",
+    "amt": 1031,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 1144 gold pieces (3437 in total)",
+     "You see here 1031 gold pieces.",
+     "You have a little trouble lifting $ - 1031 gold pieces (4468 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 10989,
+    "loc": "15",
+    "amt": 2315,
+    "xl": 11,
+    "ctx": [
+     "You have a little trouble lifting $ - 1031 gold pieces (4468 in total)",
+     "You see here 2315 gold pieces.",
+     "You have a little trouble lifting $ - 2315 gold pieces (6783 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 15971,
+    "loc": "25",
+    "amt": 3433,
+    "xl": 12,
+    "ctx": [
+     "You have a little trouble lifting 3433 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 3433 gold pieces (4098 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 15974,
+    "loc": "25",
+    "amt": 1446,
+    "xl": 12,
+    "ctx": [
+     "Your movements are slowed slightly because of your load.",
+     "You see here 1446 gold pieces.",
+     "You have a little trouble lifting $ - 1446 gold pieces (5544 in total)"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 15976,
+    "loc": "25",
+    "amt": 4708,
+    "xl": 12,
+    "ctx": [
+     "You have a little trouble lifting $ - 1446 gold pieces (5544 in total)",
+     "You see here 4708 gold pieces.",
+     "You have a little trouble lifting $ - 4708 gold pieces (10252 in total"
+    ]
+   },
+   {
+    "game": "DaveT",
+    "t": 15977,
+    "loc": "25",
+    "amt": 3194,
+    "xl": 12,
+    "ctx": [
+     "You have a little trouble lifting $ - 4708 gold pieces (10252 in total",
+     "You see here 3194 gold pieces.",
+     "You have a little trouble lifting $ - 3194 gold pieces (13446 in total"
+    ]
+   }
+  ],
+  "near|ludios": [
+   {
+    "game": "DrabEmordnilap",
+    "t": 13787,
+    "loc": "Fort Ludios",
+    "amt": 1401,
+    "xl": 11,
+    "ctx": [
+     "$ - 584 gold pieces (678 in total).",
+     "$ - 985 gold pieces (1663 in total).",
+     "$ - 1401 gold pieces (3064 in total)."
+    ]
+   },
+   {
+    "game": "DrabEmordnilap",
+    "t": 15195,
+    "loc": "Fort Ludios",
+    "amt": 1186,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting $ - 1186 gold pieces (1968 in total)"
+    ]
+   },
+   {
+    "game": "DrabEmordnilap",
+    "t": 15199,
+    "loc": "Fort Ludios",
+    "amt": 1067,
+    "xl": 13,
+    "ctx": [
+     "You find a land mine.",
+     "You have a little trouble lifting $ - 1067 gold pieces (3035 in total)"
+    ]
+   },
+   {
+    "game": "Kwijibo4686",
+    "t": 41437,
+    "loc": "Fort Ludios",
+    "amt": 1866,
+    "xl": 13,
+    "ctx": [
+     "You have penetrated a high security area!",
+     "An alarm sounds!",
+     "$ - 1866 gold pieces (6798 in total)."
+    ]
+   },
+   {
+    "game": "Kwijibo4686",
+    "t": 41539,
+    "loc": "Fort Ludios",
+    "amt": 1105,
+    "xl": 13,
+    "ctx": [
+     "You hear a chugging sound.",
+     "Welcome to David's treasure zoo!",
+     "$ - 1105 gold pieces (9769 in total)."
+    ]
+   },
+   {
+    "game": "Kwijibo4686",
+    "t": 41579,
+    "loc": "Fort Ludios",
+    "amt": 1177,
+    "xl": 13,
+    "ctx": [
+     "You hit the glass piercer!",
+     "You kill the glass piercer!",
+     "$ - 1177 gold pieces (11639 in total)."
+    ]
+   },
+   {
+    "game": "Kwijibo4686",
+    "t": 41581,
+    "loc": "Fort Ludios",
+    "amt": 1449,
+    "xl": 13,
+    "ctx": [
+     "You have a little trouble lifting 1449 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 1449 gold pieces (13088 in total"
+    ]
+   },
+   {
+    "game": "Kwijibo4686",
+    "t": 41584,
+    "loc": "Fort Ludios",
+    "amt": 1327,
+    "xl": 13,
+    "ctx": [
+     "Continue? [ynq] (q)",
+     "Your movements are slowed slightly because of your load.",
+     "You have a little trouble lifting $ - 1327 gold pieces (14415 in total"
+    ]
+   },
+   {
+    "game": "Lemni",
+    "t": 24305,
+    "loc": "Fort Ludios",
+    "amt": 2364,
+    "xl": 14,
+    "ctx": [
+     "$ - 31 gold pieces (2572 in total).",
+     "$ - 66 gold pieces (2541 in total).",
+     "$ - 2364 gold pieces (4936 in total)."
+    ]
+   },
+   {
+    "game": "Lemni",
+    "t": 24308,
+    "loc": "Fort Ludios",
+    "amt": 2364,
+    "xl": 14,
+    "ctx": [
+     "$ - 814 gold pieces (5853 in total).",
+     "$ - 427 gold pieces (6280 in total).",
+     "$ - 2364 gold pieces (4936 in total)."
+    ]
+   }
+  ],
+  "ascended|room_zoo": [
+   {
+    "game": "Eol01",
+    "t": 61283,
+    "loc": "40",
+    "amt": 12531,
+    "xl": 30,
+    "ctx": [
+     "You have a little trouble lifting 12531 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 12531 gold pieces."
+    ]
+   },
+   {
+    "game": "MalcolmMasher",
+    "t": 12529,
+    "loc": "6",
+    "amt": 2552,
+    "xl": 10,
+    "ctx": [
+     "There are several objects here.",
+     "Pick up what?",
+     "$ - 2552 gold pieces (2697 in total)."
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 6215,
+    "loc": "2",
+    "amt": 1730,
+    "xl": 8,
+    "ctx": [
+     "Your movements are slowed slightly because of your load.",
+     "You see here a little dog corpse.",
+     "You have a little trouble lifting $ - 1730 gold pieces (2961 in total)"
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 13610,
+    "loc": "6",
+    "amt": 1184,
+    "xl": 10,
+    "ctx": [
+     "There are several objects here.",
+     "The golden haze around you becomes less dense.",
+     "$ - 1184 gold pieces (1214 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 19445,
+    "loc": "2",
+    "amt": 2003,
+    "xl": 11,
+    "ctx": [
+     "$ - 2003 gold pieces."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 10790,
+    "loc": "5",
+    "amt": 1024,
+    "xl": 10,
+    "ctx": [
+     "You attack thin air.",
+     "You see here a violet fungus corpse.",
+     "$ - 1024 gold pieces (1335 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 53886,
+    "loc": "40",
+    "amt": 1537,
+    "xl": 21,
+    "ctx": [
+     "$ - 457 gold pieces (2291 in total).",
+     "$ - 437 gold pieces (2728 in total).",
+     "$ - 1537 gold pieces (4265 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 53887,
+    "loc": "40",
+    "amt": 1844,
+    "xl": 21,
+    "ctx": [
+     "$ - 437 gold pieces (2728 in total).",
+     "$ - 1537 gold pieces (4265 in total).",
+     "$ - 1844 gold pieces (6109 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 53888,
+    "loc": "40",
+    "amt": 2374,
+    "xl": 21,
+    "ctx": [
+     "$ - 1844 gold pieces (6109 in total).",
+     "$ - 965 gold pieces (7074 in total).",
+     "$ - 2374 gold pieces (9448 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 53888,
+    "loc": "40",
+    "amt": 1007,
+    "xl": 21,
+    "ctx": [
+     "$ - 965 gold pieces (7074 in total).",
+     "$ - 2374 gold pieces (9448 in total).",
+     "$ - 1007 gold pieces (10455 in total)."
+    ]
+   }
+  ],
+  "ascended|ludios": [
+   {
+    "game": "MrSnide",
+    "t": 28232,
+    "loc": "Fort Ludios",
+    "amt": 1522,
+    "xl": 11,
+    "ctx": [
+     "You feel slightly dizzy.",
+     "$ - 152",
+     "$ - 1522 gold pieces."
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 28318,
+    "loc": "Fort Ludios",
+    "amt": 1315,
+    "xl": 11,
+    "ctx": [
+     "$ - 83 gold pieces (6689 in total).",
+     "$ - 447 gold pieces (7136 in total).",
+     "$ - 1315 gold pieces (8451 in total)."
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 26664,
+    "loc": "Fort Ludios",
+    "amt": 1129,
+    "xl": 13,
+    "ctx": [
+     "$ - 44 gold pieces (5003 in total).",
+     "$ - 14 gold pieces (5017 in total).",
+     "$ - 1129 gold pieces (6146 in total)."
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 21404,
+    "loc": "Fort Ludios",
+    "amt": 1006,
+    "xl": 11,
+    "ctx": [
+     "$ - 445 gold pieces (1833 in total).",
+     "$ - 505 gold pieces (2338 in total).",
+     "$ - 1006 gold pieces (3344 in total)."
+    ]
+   },
+   {
+    "game": "Yurla",
+    "t": 36871,
+    "loc": "Fort Ludios",
+    "amt": 5968,
+    "xl": 16,
+    "ctx": [
+     "There are several objects here.",
+     "Pick up what?",
+     "$ - 5968 gold pieces."
+    ]
+   },
+   {
+    "game": "bwv",
+    "t": 22647,
+    "loc": "Fort Ludios",
+    "amt": 2337,
+    "xl": 12,
+    "ctx": [
+     "$ - 80 gold pieces (853 in total).",
+     "You see here 2337 gold pieces.",
+     "$ - 2337 gold pieces (3190 in total)."
+    ]
+   },
+   {
+    "game": "nowis",
+    "t": 57768,
+    "loc": "Fort Ludios",
+    "amt": 2092,
+    "xl": 30,
+    "ctx": [
+     "You see here a large mimic corpse.",
+     "Things that are here:",
+     "$ - 2092 gold pieces."
+    ]
+   },
+   {
+    "game": "rschaff",
+    "t": 29043,
+    "loc": "Fort Ludios",
+    "amt": 2015,
+    "xl": 14,
+    "ctx": [
+     "Things that are here:",
+     "Pick up what?",
+     "$ - 2015 gold pieces (3121 in total)."
+    ]
+   },
+   {
+    "game": "rschaff",
+    "t": 29049,
+    "loc": "Fort Ludios",
+    "amt": 1116,
+    "xl": 14,
+    "ctx": [
+     "$ - 102 gold pieces (3223 in total).",
+     "You see here 1116 gold pieces.",
+     "$ - 1116 gold pieces (4339 in total)."
+    ]
+   },
+   {
+    "game": "rschaff",
+    "t": 30206,
+    "loc": "Fort Ludios",
+    "amt": 42093,
+    "xl": 14,
+    "ctx": [
+     "You have a little trouble lifting 42093 gold pieces.",
+     "Continue? [ynq] (q)",
+     "You have a little trouble lifting $ - 42093 gold pieces (44867 in tota"
+    ]
+   }
+  ],
+  "ascended|room_beehive": [
+   {
+    "game": "MrSnide",
+    "t": 42363,
+    "loc": "43",
+    "amt": 1849,
+    "xl": 19,
+    "ctx": [
+     "You see here a chest.",
+     "$ - 1849 gold pieces (3413 in total)."
+    ]
+   }
+  ],
+  "ascended|regained_theft": [
+   {
+    "game": "MrSnide",
+    "t": 13994,
+    "loc": "10",
+    "amt": 1677,
+    "xl": 10,
+    "ctx": [
+     "You knock the leprechaun back with a powerful blow!",
+     "You kill the leprechaun!",
+     "$ - 1677 gold pieces."
+    ]
+   },
+   {
+    "game": "MrSnide",
+    "t": 21406,
+    "loc": "Fort Ludios",
+    "amt": 1736,
+    "xl": 11,
+    "ctx": [
+     "You feel a mild chill.",
+     "You kill the blue jelly!",
+     "$ - 1736 gold pieces (5080 in total)."
+    ]
+   },
+   {
+    "game": "Nestorix",
+    "t": 9467,
+    "loc": "10",
+    "amt": 1001,
+    "xl": 9,
+    "ctx": [
+     "Pick up what?",
+     "Things that are here:",
+     "$ - 1001 gold pieces (1207 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 16830,
+    "loc": "9",
+    "amt": 1115,
+    "xl": 11,
+    "ctx": [
+     "$ - 516 gold pieces.",
+     "You see here 3 darts.",
+     "$ - 1115 gold pieces (1631 in total)."
+    ]
+   },
+   {
+    "game": "Prowler",
+    "t": 16873,
+    "loc": "9",
+    "amt": 1808,
+    "xl": 11,
+    "ctx": [
+     "You kill the leprechaun!",
+     "$ - 592 gold pieces.",
+     "$ - 1808 gold pieces (2400 in total)."
+    ]
+   },
+   {
+    "game": "pugman",
+    "t": 6795,
+    "loc": "7",
+    "amt": 1256,
+    "xl": 6,
+    "ctx": [
+     "The Archon picks up an egg.",
+     "Pick up what?",
+     "$ - 1256 gold pieces (1268 in total)."
+    ]
+   },
+   {
+    "game": "pugman",
+    "t": 22579,
+    "loc": "9",
+    "amt": 1810,
+    "xl": 9,
+    "ctx": [
+     "The Archon picks up a pair of leather gloves.",
+     "Pick up what?",
+     "$ - 1810 gold pieces (3141 in total)."
+    ]
+   },
+   {
+    "game": "rschaff",
+    "t": 7908,
+    "loc": "4",
+    "amt": 2286,
+    "xl": 9,
+    "ctx": [
+     "The soldier ant turns to flee.",
+     "Pick up what?",
+     "$ - 2286 gold pieces (2437 in total)."
+    ]
+   }
+  ],
+  "near|room_anthole": [
+   {
+    "game": "Trystero",
+    "t": 22565,
+    "loc": "21",
+    "amt": 2175,
+    "xl": 14,
+    "ctx": [
+     "You have a little trouble lifting $ - 2175 gold pieces (2919 in total)"
+    ]
+   },
+   {
+    "game": "Trystero",
+    "t": 22565,
+    "loc": "21",
+    "amt": 2357,
+    "xl": 14,
+    "ctx": [
+     "You have a little trouble lifting $ - 2175 gold pieces (2919 in total)",
+     "You have a little trouble lifting $ - 2357 gold pieces (5276 in total)"
+    ]
+   },
+   {
+    "game": "Trystero",
+    "t": 22566,
+    "loc": "21",
+    "amt": 2462,
+    "xl": 14,
+    "ctx": [
+     "You have a little trouble lifting $ - 2175 gold pieces (2919 in total)",
+     "You have a little trouble lifting $ - 2357 gold pieces (5276 in total)",
+     "You have a little trouble lifting $ - 2462 gold pieces (7738 in total)"
+    ]
+   },
+   {
+    "game": "Trystero",
+    "t": 22567,
+    "loc": "21",
+    "amt": 1743,
+    "xl": 14,
+    "ctx": [
+     "You have a little trouble lifting $ - 2357 gold pieces (5276 in total)",
+     "You have a little trouble lifting $ - 2462 gold pieces (7738 in total)",
+     "You have a little trouble lifting $ - 1743 gold pieces (9481 in total)"
+    ]
+   }
+  ]
+ },
+ "mix": {
+  "ascended": {
+   "games": 112,
+   "accounts": 94,
+   "all_rises_gold": 7559139,
+   "takeout_gold": 4626215,
+   "regained_gold": 440413,
+   "regained_drop": 415333,
+   "regained_theft": 25080,
+   "share_of_new_income_incl_unexplained": {
+    "floor_new": [
+     0.096,
+     0.069,
+     0.134
+    ],
+    "floor_pile_1000plus": [
+     0.161,
+     0.083,
+     0.283
+    ],
+    "monster_drop": [
+     0.283,
+     0.212,
+     0.365
+    ],
+    "vault": [
+     0.076,
+     0.043,
+     0.125
+    ],
+    "ludios": [
+     0.131,
+     0.01,
+     0.251
+    ],
+    "special_room": [
+     0.054,
+     0.024,
+     0.091
+    ],
+    "sale": [
+     0.072,
+     0.035,
+     0.114
+    ],
+    "credit": [
+     0.0,
+     0.0,
+     0.001
+    ],
+    "unexplained_menu": [
+     0.013,
+     0.005,
+     0.023
+    ],
+    "unexplained_plain": [
+     0.068,
+     0.017,
+     0.132
+    ],
+    "unattributed": [
+     0.046,
+     0.029,
+     0.065
+    ]
+   },
+   "share_of_explained_income": {
+    "floor_new": [
+     0.11,
+     0.076,
+     0.152
+    ],
+    "floor_pile_1000plus": [
+     0.184,
+     0.093,
+     0.308
+    ],
+    "monster_drop": [
+     0.324,
+     0.241,
+     0.414
+    ],
+    "vault": [
+     0.087,
+     0.047,
+     0.135
+    ],
+    "ludios": [
+     0.15,
+     0.01,
+     0.29
+    ],
+    "special_room": [
+     0.061,
+     0.031,
+     0.099
+    ],
+    "sale": [
+     0.082,
+     0.044,
+     0.128
+    ],
+    "credit": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "gold": {
+    "floor_new": 238634,
+    "floor_pile_1000plus": 400404,
+    "monster_drop": 705585,
+    "vault": 189830,
+    "ludios": 327373,
+    "special_room": 133585,
+    "sale": 179061,
+    "credit": 1227,
+    "unexplained_menu": 33518,
+    "unexplained_plain": 168262,
+    "unattributed": 115031
+   }
+  },
+  "near": {
+   "games": 202,
+   "accounts": 168,
+   "all_rises_gold": 4582624,
+   "takeout_gold": 2038792,
+   "regained_gold": 280178,
+   "regained_drop": 252214,
+   "regained_theft": 27964,
+   "share_of_new_income_incl_unexplained": {
+    "floor_new": [
+     0.103,
+     0.084,
+     0.127
+    ],
+    "floor_pile_1000plus": [
+     0.145,
+     0.101,
+     0.193
+    ],
+    "monster_drop": [
+     0.244,
+     0.181,
+     0.308
+    ],
+    "vault": [
+     0.193,
+     0.142,
+     0.261
+    ],
+    "ludios": [
+     0.07,
+     0.024,
+     0.122
+    ],
+    "special_room": [
+     0.052,
+     0.034,
+     0.07
+    ],
+    "sale": [
+     0.067,
+     0.044,
+     0.1
+    ],
+    "credit": [
+     0.04,
+     0.005,
+     0.088
+    ],
+    "unexplained_menu": [
+     0.015,
+     0.004,
+     0.029
+    ],
+    "unexplained_plain": [
+     0.049,
+     0.03,
+     0.07
+    ],
+    "unattributed": [
+     0.024,
+     0.015,
+     0.034
+    ]
+   },
+   "share_of_explained_income": {
+    "floor_new": [
+     0.113,
+     0.094,
+     0.14
+    ],
+    "floor_pile_1000plus": [
+     0.158,
+     0.11,
+     0.214
+    ],
+    "monster_drop": [
+     0.267,
+     0.201,
+     0.329
+    ],
+    "vault": [
+     0.212,
+     0.15,
+     0.273
+    ],
+    "ludios": [
+     0.077,
+     0.028,
+     0.13
+    ],
+    "special_room": [
+     0.057,
+     0.039,
+     0.076
+    ],
+    "sale": [
+     0.073,
+     0.048,
+     0.105
+    ],
+    "credit": [
+     0.044,
+     0.007,
+     0.093
+    ]
+   },
+   "gold": {
+    "floor_new": 233332,
+    "floor_pile_1000plus": 327147,
+    "monster_drop": 551464,
+    "vault": 436967,
+    "ludios": 158116,
+    "special_room": 117340,
+    "sale": 151627,
+    "credit": 89886,
+    "unexplained_menu": 33267,
+    "unexplained_plain": 110964,
+    "unattributed": 53544
+   }
+  }
+ },
+ "ledger_unlabelled_before": {
+  "steps": 1511,
+  "gold": 249032
+ },
+ "protection": {
+  "ascended": {
+   "all": {
+    "purchases": 155,
+    "games": 23,
+    "median_offer": 5456,
+    "median_income_observed_before": 20871.0,
+    "share": {
+     "floor_new": [
+      0.087,
+      0.054,
+      0.12
+     ],
+     "floor_pile_1000plus": [
+      0.123,
+      0.066,
+      0.221
+     ],
+     "monster_drop": [
+      0.267,
+      0.169,
+      0.361
+     ],
+     "vault": [
+      0.125,
+      0.055,
+      0.219
+     ],
+     "ludios": [
+      0.107,
+      0.009,
+      0.231
+     ],
+     "special_room": [
+      0.065,
+      0.029,
+      0.095
+     ],
+     "sale": [
+      0.121,
+      0.058,
+      0.188
+     ],
+     "credit": [
+      0.001,
+      0.0,
+      0.003
+     ],
+     "unexplained_menu": [
+      0.034,
+      0.008,
+      0.084
+     ],
+     "unexplained_plain": [
+      0.033,
+      0.017,
+      0.045
+     ],
+     "unattributed": [
+      0.037,
+      0.024,
+      0.049
+     ]
+    }
+   },
+   "income_seen_at_least_half_price": {
+    "purchases": 146,
+    "games": 20,
+    "median_offer": 5432.0,
+    "median_income_observed_before": 22901.496662556863,
+    "share": {
+     "floor_new": [
+      0.079,
+      0.047,
+      0.108
+     ],
+     "floor_pile_1000plus": [
+      0.129,
+      0.072,
+      0.233
+     ],
+     "monster_drop": [
+      0.274,
+      0.165,
+      0.365
+     ],
+     "vault": [
+      0.131,
+      0.064,
+      0.232
+     ],
+     "ludios": [
+      0.112,
+      0.011,
+      0.258
+     ],
+     "special_room": [
+      0.061,
+      0.026,
+      0.092
+     ],
+     "sale": [
+      0.127,
+      0.06,
+      0.187
+     ],
+     "credit": [
+      0.001,
+      0.0,
+      0.003
+     ],
+     "unexplained_menu": [
+      0.014,
+      0.005,
+      0.021
+     ],
+     "unexplained_plain": [
+      0.034,
+      0.02,
+      0.046
+     ],
+     "unattributed": [
+      0.037,
+      0.025,
+      0.052
+     ]
+    }
+   },
+   "from_game_start": {
+    "purchases": 31,
+    "games": 10,
+    "median_offer": 3960,
+    "median_income_observed_before": 14071.0,
+    "share": {
+     "floor_new": [
+      0.086,
+      0.058,
+      0.134
+     ],
+     "floor_pile_1000plus": [
+      0.06,
+      0.029,
+      0.116
+     ],
+     "monster_drop": [
+      0.187,
+      0.094,
+      0.241
+     ],
+     "vault": [
+      0.161,
+      0.091,
+      0.269
+     ],
+     "ludios": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "special_room": [
+      0.039,
+      0.0,
+      0.083
+     ],
+     "sale": [
+      0.396,
+      0.231,
+      0.544
+     ],
+     "credit": [
+      0.008,
+      0.0,
+      0.017
+     ],
+     "unexplained_menu": [
+      0.016,
+      0.0,
+      0.05
+     ],
+     "unexplained_plain": [
+      0.017,
+      0.008,
+      0.024
+     ],
+     "unattributed": [
+      0.029,
+      0.001,
+      0.085
+     ]
+    }
+   },
+   "confirmed_only": {
+    "purchases": 142,
+    "games": 23,
+    "median_offer": 5464.0,
+    "median_income_observed_before": 23241.996662556863,
+    "share": {
+     "floor_new": [
+      0.082,
+      0.054,
+      0.111
+     ],
+     "floor_pile_1000plus": [
+      0.127,
+      0.068,
+      0.218
+     ],
+     "monster_drop": [
+      0.254,
+      0.173,
+      0.339
+     ],
+     "vault": [
+      0.131,
+      0.061,
+      0.228
+     ],
+     "ludios": [
+      0.112,
+      0.008,
+      0.224
+     ],
+     "special_room": [
+      0.065,
+      0.032,
+      0.098
+     ],
+     "sale": [
+      0.123,
+      0.052,
+      0.191
+     ],
+     "credit": [
+      0.001,
+      0.0,
+      0.004
+     ],
+     "unexplained_menu": [
+      0.035,
+      0.007,
+      0.089
+     ],
+     "unexplained_plain": [
+      0.033,
+      0.017,
+      0.045
+     ],
+     "unattributed": [
+      0.037,
+      0.024,
+      0.052
+     ]
+    }
+   },
+   "purchases_listed": 155
+  },
+  "near": {
+   "all": {
+    "purchases": 150,
+    "games": 38,
+    "median_offer": 2669.0,
+    "median_income_observed_before": 10960.0,
+    "share": {
+     "floor_new": [
+      0.147,
+      0.072,
+      0.251
+     ],
+     "floor_pile_1000plus": [
+      0.123,
+      0.067,
+      0.184
+     ],
+     "monster_drop": [
+      0.19,
+      0.14,
+      0.241
+     ],
+     "vault": [
+      0.174,
+      0.105,
+      0.268
+     ],
+     "ludios": [
+      0.097,
+      0.015,
+      0.181
+     ],
+     "special_room": [
+      0.053,
+      0.023,
+      0.088
+     ],
+     "sale": [
+      0.111,
+      0.049,
+      0.193
+     ],
+     "credit": [
+      0.031,
+      0.009,
+      0.069
+     ],
+     "unexplained_menu": [
+      0.007,
+      0.001,
+      0.014
+     ],
+     "unexplained_plain": [
+      0.043,
+      0.026,
+      0.065
+     ],
+     "unattributed": [
+      0.025,
+      0.007,
+      0.042
+     ]
+    }
+   },
+   "income_seen_at_least_half_price": {
+    "purchases": 134,
+    "games": 31,
+    "median_offer": 2669.0,
+    "median_income_observed_before": 10960.0,
+    "share": {
+     "floor_new": [
+      0.072,
+      0.053,
+      0.096
+     ],
+     "floor_pile_1000plus": [
+      0.145,
+      0.08,
+      0.224
+     ],
+     "monster_drop": [
+      0.154,
+      0.111,
+      0.201
+     ],
+     "vault": [
+      0.205,
+      0.132,
+      0.291
+     ],
+     "ludios": [
+      0.114,
+      0.021,
+      0.194
+     ],
+     "special_room": [
+      0.063,
+      0.025,
+      0.101
+     ],
+     "sale": [
+      0.125,
+      0.066,
+      0.205
+     ],
+     "credit": [
+      0.037,
+      0.008,
+      0.078
+     ],
+     "unexplained_menu": [
+      0.008,
+      0.001,
+      0.017
+     ],
+     "unexplained_plain": [
+      0.05,
+      0.029,
+      0.078
+     ],
+     "unattributed": [
+      0.029,
+      0.008,
+      0.049
+     ]
+    }
+   },
+   "from_game_start": {
+    "purchases": 107,
+    "games": 25,
+    "median_offer": 972,
+    "median_income_observed_before": 9433.0,
+    "share": {
+     "floor_new": [
+      0.094,
+      0.062,
+      0.123
+     ],
+     "floor_pile_1000plus": [
+      0.132,
+      0.058,
+      0.251
+     ],
+     "monster_drop": [
+      0.174,
+      0.105,
+      0.234
+     ],
+     "vault": [
+      0.127,
+      0.08,
+      0.184
+     ],
+     "ludios": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "special_room": [
+      0.092,
+      0.028,
+      0.138
+     ],
+     "sale": [
+      0.233,
+      0.128,
+      0.355
+     ],
+     "credit": [
+      0.052,
+      0.007,
+      0.122
+     ],
+     "unexplained_menu": [
+      0.013,
+      0.0,
+      0.026
+     ],
+     "unexplained_plain": [
+      0.067,
+      0.032,
+      0.107
+     ],
+     "unattributed": [
+      0.015,
+      0.007,
+      0.023
+     ]
+    }
+   },
+   "confirmed_only": {
+    "purchases": 118,
+    "games": 37,
+    "median_offer": 3571.5,
+    "median_income_observed_before": 8470.49367930805,
+    "share": {
+     "floor_new": [
+      0.139,
+      0.077,
+      0.219
+     ],
+     "floor_pile_1000plus": [
+      0.127,
+      0.067,
+      0.188
+     ],
+     "monster_drop": [
+      0.186,
+      0.137,
+      0.243
+     ],
+     "vault": [
+      0.185,
+      0.121,
+      0.283
+     ],
+     "ludios": [
+      0.104,
+      0.025,
+      0.186
+     ],
+     "special_room": [
+      0.057,
+      0.024,
+      0.095
+     ],
+     "sale": [
+      0.117,
+      0.053,
+      0.193
+     ],
+     "credit": [
+      0.015,
+      0.003,
+      0.032
+     ],
+     "unexplained_menu": [
+      0.007,
+      0.001,
+      0.015
+     ],
+     "unexplained_plain": [
+      0.035,
+      0.023,
+      0.054
+     ],
+     "unattributed": [
+      0.027,
+      0.009,
+      0.048
+     ]
+    }
+   },
+   "purchases_listed": 150
+  }
+ }
+}

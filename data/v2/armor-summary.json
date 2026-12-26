@@ -1,0 +1,6571 @@
+{
+ "ledger_summary": {
+  "coverage": {
+   "asc": {
+    "games": 277,
+    "with_snapshots": 261,
+    "start_le_300": 97,
+    "start_le_3000": 126,
+    "ends_in_last_10pct": 138,
+    "median_snapshots": 64,
+    "median_span": 3118
+   },
+   "near": {
+    "games": 431,
+    "with_snapshots": 408,
+    "start_le_300": 127,
+    "start_le_3000": 193,
+    "ends_in_last_10pct": 227,
+    "median_snapshots": 28,
+    "median_span": 2116
+   }
+  },
+  "keep_vs_tryon": {
+   "body": {
+    "asc": {
+     "kept": 137,
+     "tryon": 108,
+     "unknown": 36
+    },
+    "near": {
+     "kept": 210,
+     "tryon": 107,
+     "unknown": 30
+    }
+   },
+   "cloak": {
+    "asc": {
+     "kept": 166,
+     "tryon": 171,
+     "unknown": 57
+    },
+    "near": {
+     "kept": 236,
+     "tryon": 169,
+     "unknown": 44
+    }
+   },
+   "shirt": {
+    "asc": {
+     "kept": 29,
+     "tryon": 20,
+     "unknown": 15
+    },
+    "near": {
+     "kept": 14,
+     "tryon": 0,
+     "unknown": 7
+    }
+   },
+   "helm": {
+    "asc": {
+     "kept": 150,
+     "tryon": 115,
+     "unknown": 47
+    },
+    "near": {
+     "kept": 208,
+     "tryon": 100,
+     "unknown": 33
+    }
+   },
+   "gloves": {
+    "asc": {
+     "kept": 91,
+     "tryon": 85,
+     "unknown": 33
+    },
+    "near": {
+     "kept": 126,
+     "tryon": 59,
+     "unknown": 23
+    }
+   },
+   "boots": {
+    "asc": {
+     "kept": 235,
+     "tryon": 225,
+     "unknown": 61
+    },
+    "near": {
+     "kept": 256,
+     "tryon": 147,
+     "unknown": 47
+    }
+   },
+   "shield": {
+    "asc": {
+     "kept": 70,
+     "tryon": 78,
+     "unknown": 37
+    },
+    "near": {
+     "kept": 74,
+     "tryon": 56,
+     "unknown": 18
+    }
+   }
+  },
+  "tryon_reasons": [
+   [
+    "situational (same item swapped in 3+ times)",
+    603
+   ],
+   [
+    "tried, then the old piece came back",
+    420
+   ],
+   [
+    "tried, then removed with no old piece back",
+    385
+   ],
+   [
+    "cursed",
+    16
+   ],
+   [
+    "negative enchantment",
+    16
+   ]
+  ],
+  "tryon_names": [
+   [
+    [
+     "boots",
+     "water walking boots"
+    ],
+    89
+   ],
+   [
+    [
+     "boots",
+     "speed boots"
+    ],
+    79
+   ],
+   [
+    [
+     "cloak",
+     "robe"
+    ],
+    74
+   ],
+   [
+    [
+     "gloves",
+     "gauntlets of power"
+    ],
+    66
+   ],
+   [
+    [
+     "body",
+     "mithril-coat"
+    ],
+    60
+   ],
+   [
+    [
+     "cloak",
+     "cloak of protection"
+    ],
+    51
+   ],
+   [
+    [
+     "cloak",
+     "cloak of magic resistance"
+    ],
+    41
+   ],
+   [
+    [
+     "helm",
+     "helmet"
+    ],
+    39
+   ],
+   [
+    [
+     "helm",
+     "helm of brilliance"
+    ],
+    38
+   ],
+   [
+    [
+     "cloak",
+     "mummy wrapping"
+    ],
+    38
+   ],
+   [
+    [
+     "cloak",
+     "dwarvish cloak"
+    ],
+    37
+   ],
+   [
+    [
+     "body",
+     "other dragon scale mail"
+    ],
+    32
+   ],
+   [
+    [
+     "gloves",
+     "leather gloves"
+    ],
+    30
+   ],
+   [
+    [
+     "shield",
+     "small shield"
+    ],
+    23
+   ],
+   [
+    [
+     "cloak",
+     "cloak of displacement"
+    ],
+    23
+   ],
+   [
+    [
+     "boots",
+     "hard shoes"
+    ],
+    22
+   ],
+   [
+    [
+     "helm",
+     "dwarvish iron helm"
+    ],
+    22
+   ],
+   [
+    [
+     "helm",
+     "elven leather helm"
+    ],
+    21
+   ],
+   [
+    [
+     "boots",
+     "iron shoes"
+    ],
+    21
+   ],
+   [
+    [
+     "body",
+     "silver dragon scale mail"
+    ],
+    20
+   ],
+   [
+    [
+     "boots",
+     "levitation boots"
+    ],
+    19
+   ],
+   [
+    [
+     "helm",
+     "orcish helm"
+    ],
+    19
+   ],
+   [
+    [
+     "gloves",
+     "gauntlets of dexterity"
+    ],
+    16
+   ],
+   [
+    [
+     "boots",
+     "elven boots"
+    ],
+    15
+   ],
+   [
+    [
+     "body",
+     "gray dragon scale mail"
+    ],
+    14
+   ]
+  ],
+  "situational": [
+   [
+    [
+     "boots",
+     "water walking boots"
+    ],
+    70
+   ],
+   [
+    [
+     "boots",
+     "speed boots"
+    ],
+    46
+   ],
+   [
+    [
+     "gloves",
+     "gauntlets of power"
+    ],
+    43
+   ],
+   [
+    [
+     "cloak",
+     "robe"
+    ],
+    42
+   ],
+   [
+    [
+     "cloak",
+     "cloak of protection"
+    ],
+    34
+   ],
+   [
+    [
+     "body",
+     "mithril-coat"
+    ],
+    29
+   ],
+   [
+    [
+     "helm",
+     "helm of brilliance"
+    ],
+    26
+   ],
+   [
+    [
+     "body",
+     "other dragon scale mail"
+    ],
+    22
+   ],
+   [
+    [
+     "cloak",
+     "cloak of magic resistance"
+    ],
+    22
+   ],
+   [
+    [
+     "cloak",
+     "cloak of displacement"
+    ],
+    15
+   ],
+   [
+    [
+     "shield",
+     "small shield"
+    ],
+    14
+   ],
+   [
+    [
+     "boots",
+     "levitation boots"
+    ],
+    13
+   ],
+   [
+    [
+     "cloak",
+     "mummy wrapping"
+    ],
+    13
+   ],
+   [
+    [
+     "gloves",
+     "leather gloves"
+    ],
+    12
+   ],
+   [
+    [
+     "helm",
+     "helmet"
+    ],
+    11
+   ]
+  ],
+  "tryon_share": [
+   1440,
+   3930
+  ],
+  "special_items": [
+   {
+    "slot": "body",
+    "item": "silver dragon scale mail",
+    "asc_games": 75,
+    "near_games": 58,
+    "asc_pct": 29,
+    "near_pct": 14,
+    "asc_first_T_median": 30915,
+    "asc_first_T_n": 25,
+    "asc_T_interval": [
+     22451,
+     43148
+    ],
+    "asc_early_T_median": 22170,
+    "asc_early_n": 13,
+    "asc_D_median": 8,
+    "asc_XL_median": 14,
+    "near_first_T_median": 16175,
+    "near_first_T_n": 23,
+    "near_T_interval": [
+     6754,
+     27612
+    ],
+    "near_early_T_median": 5168,
+    "near_early_n": 14,
+    "near_D_median": 9,
+    "near_XL_median": 12
+   },
+   {
+    "slot": "body",
+    "item": "mithril-coat",
+    "asc_games": 31,
+    "near_games": 83,
+    "asc_pct": 12,
+    "near_pct": 20,
+    "asc_first_T_median": 2556,
+    "asc_first_T_n": 30,
+    "asc_T_interval": [
+     2256,
+     3051
+    ],
+    "asc_early_T_median": 2556,
+    "asc_early_n": 30,
+    "asc_D_median": 4,
+    "asc_XL_median": 6,
+    "near_first_T_median": 3484,
+    "near_first_T_n": 61,
+    "near_T_interval": [
+     2862,
+     4326
+    ],
+    "near_early_T_median": 3036,
+    "near_early_n": 56,
+    "near_D_median": 6,
+    "near_XL_median": 7
+   },
+   {
+    "slot": "body",
+    "item": "gray dragon scale mail",
+    "asc_games": 30,
+    "near_games": 53,
+    "asc_pct": 11,
+    "near_pct": 13,
+    "asc_first_T_median": 8469,
+    "asc_first_T_n": 15,
+    "asc_T_interval": [
+     3685,
+     41961
+    ],
+    "asc_early_T_median": 3334,
+    "asc_early_n": 9,
+    "asc_D_median": 8,
+    "asc_XL_median": 9,
+    "near_first_T_median": 4303,
+    "near_first_T_n": 23,
+    "near_T_interval": [
+     3556,
+     6412
+    ],
+    "near_early_T_median": 3671,
+    "near_early_n": 19,
+    "near_D_median": 6,
+    "near_XL_median": 7
+   },
+   {
+    "slot": "body",
+    "item": "leather armor",
+    "asc_games": 10,
+    "near_games": 29,
+    "asc_pct": 4,
+    "near_pct": 7,
+    "asc_first_T_median": 783,
+    "asc_first_T_n": 6,
+    "asc_T_interval": [
+     352,
+     883
+    ],
+    "asc_early_T_median": 783,
+    "asc_early_n": 6,
+    "asc_D_median": 2,
+    "asc_XL_median": 2,
+    "near_first_T_median": 758,
+    "near_first_T_n": 16,
+    "near_T_interval": [
+     631,
+     1512
+    ],
+    "near_early_T_median": 682,
+    "near_early_n": 14,
+    "near_D_median": 2,
+    "near_XL_median": 3
+   },
+   {
+    "slot": "body",
+    "item": "ring mail",
+    "asc_games": 11,
+    "near_games": 16,
+    "asc_pct": 4,
+    "near_pct": 4,
+    "asc_first_T_median": 142,
+    "asc_first_T_n": 3,
+    "asc_T_interval": null,
+    "asc_early_T_median": 142,
+    "asc_early_n": 3,
+    "asc_D_median": 1,
+    "asc_XL_median": 1,
+    "near_first_T_median": 815,
+    "near_first_T_n": 7,
+    "near_T_interval": [
+     594,
+     1934
+    ],
+    "near_early_T_median": 815,
+    "near_early_n": 7,
+    "near_D_median": 3,
+    "near_XL_median": 3
+   },
+   {
+    "slot": "body",
+    "item": "other dragon scale mail",
+    "asc_games": 11,
+    "near_games": 14,
+    "asc_pct": 4,
+    "near_pct": 3,
+    "asc_first_T_median": 57764,
+    "asc_first_T_n": 7,
+    "asc_T_interval": [
+     50239,
+     69079
+    ],
+    "asc_early_T_median": 56045,
+    "asc_early_n": 2,
+    "asc_D_median": 8,
+    "asc_XL_median": 20,
+    "near_first_T_median": 30630,
+    "near_first_T_n": 8,
+    "near_T_interval": null,
+    "near_early_T_median": 5749,
+    "near_early_n": 5,
+    "near_D_median": 8,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "body",
+    "item": "studded leather armor",
+    "asc_games": 11,
+    "near_games": 10,
+    "asc_pct": 4,
+    "near_pct": 2,
+    "asc_first_T_median": 2455,
+    "asc_first_T_n": 11,
+    "asc_T_interval": [
+     1052,
+     3567
+    ],
+    "asc_early_T_median": 2168,
+    "asc_early_n": 10,
+    "asc_D_median": 4,
+    "asc_XL_median": 4,
+    "near_first_T_median": 1463,
+    "near_first_T_n": 9,
+    "near_T_interval": [
+     614,
+     2108
+    ],
+    "near_early_T_median": 1463,
+    "near_early_n": 9,
+    "near_D_median": 3,
+    "near_XL_median": 2
+   },
+   {
+    "slot": "body",
+    "item": "splint mail",
+    "asc_games": 8,
+    "near_games": 11,
+    "asc_pct": 3,
+    "near_pct": 3,
+    "asc_first_T_median": 297,
+    "asc_first_T_n": 1,
+    "asc_T_interval": null,
+    "asc_early_T_median": 297,
+    "asc_early_n": 1,
+    "asc_D_median": 1,
+    "asc_XL_median": 1,
+    "near_first_T_median": 802,
+    "near_first_T_n": 3,
+    "near_T_interval": null,
+    "near_early_T_median": 802,
+    "near_early_n": 3,
+    "near_D_median": 4,
+    "near_XL_median": 3
+   },
+   {
+    "slot": "body",
+    "item": "leather jacket",
+    "asc_games": 5,
+    "near_games": 11,
+    "asc_pct": 2,
+    "near_pct": 3,
+    "asc_first_T_median": 801,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 801,
+    "asc_early_n": 2,
+    "asc_D_median": 3,
+    "asc_XL_median": 2,
+    "near_first_T_median": null,
+    "near_first_T_n": 0,
+    "near_T_interval": null,
+    "near_early_T_median": null,
+    "near_early_n": 0,
+    "near_D_median": null,
+    "near_XL_median": null
+   },
+   {
+    "slot": "body",
+    "item": "scale mail",
+    "asc_games": 5,
+    "near_games": 8,
+    "asc_pct": 2,
+    "near_pct": 2,
+    "asc_first_T_median": 370,
+    "asc_first_T_n": 5,
+    "asc_T_interval": [
+     233,
+     1118
+    ],
+    "asc_early_T_median": 370,
+    "asc_early_n": 5,
+    "asc_D_median": 2,
+    "asc_XL_median": 1,
+    "near_first_T_median": 2360,
+    "near_first_T_n": 6,
+    "near_T_interval": [
+     1891,
+     6011
+    ],
+    "near_early_T_median": 2360,
+    "near_early_n": 6,
+    "near_D_median": 4,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "body",
+    "item": "banded mail",
+    "asc_games": 3,
+    "near_games": 10,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 5178,
+    "asc_first_T_n": 3,
+    "asc_T_interval": null,
+    "asc_early_T_median": 5178,
+    "asc_early_n": 3,
+    "asc_D_median": 2,
+    "asc_XL_median": 4,
+    "near_first_T_median": 1773,
+    "near_first_T_n": 9,
+    "near_T_interval": [
+     1167,
+     1941
+    ],
+    "near_early_T_median": 1773,
+    "near_early_n": 9,
+    "near_D_median": 4,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "body",
+    "item": "chain mail",
+    "asc_games": 3,
+    "near_games": 9,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 54,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 54,
+    "asc_early_n": 2,
+    "asc_D_median": 1,
+    "asc_XL_median": 1,
+    "near_first_T_median": 991,
+    "near_first_T_n": 8,
+    "near_T_interval": [
+     629,
+     4262
+    ],
+    "near_early_T_median": 991,
+    "near_early_n": 8,
+    "near_D_median": 4,
+    "near_XL_median": 2
+   },
+   {
+    "slot": "cloak",
+    "item": "cloak of magic resistance",
+    "asc_games": 72,
+    "near_games": 96,
+    "asc_pct": 28,
+    "near_pct": 24,
+    "asc_first_T_median": 45803,
+    "asc_first_T_n": 27,
+    "asc_T_interval": [
+     31050,
+     52096
+    ],
+    "asc_early_T_median": 11553,
+    "asc_early_n": 11,
+    "asc_D_median": 9,
+    "asc_XL_median": 19,
+    "near_first_T_median": 29335,
+    "near_first_T_n": 34,
+    "near_T_interval": [
+     18130,
+     34815
+    ],
+    "near_early_T_median": 4714,
+    "near_early_n": 17,
+    "near_D_median": 11,
+    "near_XL_median": 13
+   },
+   {
+    "slot": "cloak",
+    "item": "robe",
+    "asc_games": 38,
+    "near_games": 53,
+    "asc_pct": 15,
+    "near_pct": 13,
+    "asc_first_T_median": 38556,
+    "asc_first_T_n": 20,
+    "asc_T_interval": [
+     5735,
+     48378
+    ],
+    "asc_early_T_median": 3646,
+    "asc_early_n": 8,
+    "asc_D_median": 8,
+    "asc_XL_median": 14,
+    "near_first_T_median": 7192,
+    "near_first_T_n": 25,
+    "near_T_interval": [
+     3194,
+     14495
+    ],
+    "near_early_T_median": 3194,
+    "near_early_n": 17,
+    "near_D_median": 6,
+    "near_XL_median": 9
+   },
+   {
+    "slot": "cloak",
+    "item": "cloak of protection",
+    "asc_games": 26,
+    "near_games": 44,
+    "asc_pct": 10,
+    "near_pct": 11,
+    "asc_first_T_median": 19274,
+    "asc_first_T_n": 17,
+    "asc_T_interval": [
+     7860,
+     32066
+    ],
+    "asc_early_T_median": 4529,
+    "asc_early_n": 10,
+    "asc_D_median": 9,
+    "asc_XL_median": 11,
+    "near_first_T_median": 8514,
+    "near_first_T_n": 20,
+    "near_T_interval": [
+     2400,
+     14514
+    ],
+    "near_early_T_median": 2472,
+    "near_early_n": 14,
+    "near_D_median": 8,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "cloak",
+    "item": "dwarvish cloak",
+    "asc_games": 17,
+    "near_games": 31,
+    "asc_pct": 7,
+    "near_pct": 8,
+    "asc_first_T_median": 2312,
+    "asc_first_T_n": 17,
+    "asc_T_interval": [
+     1997,
+     2556
+    ],
+    "asc_early_T_median": 2312,
+    "asc_early_n": 17,
+    "asc_D_median": 4,
+    "asc_XL_median": 5,
+    "near_first_T_median": 3266,
+    "near_first_T_n": 29,
+    "near_T_interval": [
+     1902,
+     3496
+    ],
+    "near_early_T_median": 3266,
+    "near_early_n": 29,
+    "near_D_median": 5,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "cloak",
+    "item": "cloak of displacement",
+    "asc_games": 9,
+    "near_games": 36,
+    "asc_pct": 3,
+    "near_pct": 9,
+    "asc_first_T_median": 25504,
+    "asc_first_T_n": 9,
+    "asc_T_interval": [
+     3678,
+     44175
+    ],
+    "asc_early_T_median": 3678,
+    "asc_early_n": 5,
+    "asc_D_median": 9,
+    "asc_XL_median": 12,
+    "near_first_T_median": 5121,
+    "near_first_T_n": 23,
+    "near_T_interval": [
+     4032,
+     10589
+    ],
+    "near_early_T_median": 4206,
+    "near_early_n": 18,
+    "near_D_median": 5,
+    "near_XL_median": 8
+   },
+   {
+    "slot": "cloak",
+    "item": "elven cloak",
+    "asc_games": 6,
+    "near_games": 18,
+    "asc_pct": 2,
+    "near_pct": 4,
+    "asc_first_T_median": 8034,
+    "asc_first_T_n": 4,
+    "asc_T_interval": [
+     2292,
+     12790
+    ],
+    "asc_early_T_median": 12101,
+    "asc_early_n": 3,
+    "asc_D_median": 4,
+    "asc_XL_median": 8,
+    "near_first_T_median": 3106,
+    "near_first_T_n": 9,
+    "near_T_interval": [
+     883,
+     21035
+    ],
+    "near_early_T_median": 1446,
+    "near_early_n": 6,
+    "near_D_median": 7,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "cloak",
+    "item": "cloak of invisibility",
+    "asc_games": 5,
+    "near_games": 13,
+    "asc_pct": 2,
+    "near_pct": 3,
+    "asc_first_T_median": 3469,
+    "asc_first_T_n": 5,
+    "asc_T_interval": [
+     3363,
+     8896
+    ],
+    "asc_early_T_median": 3469,
+    "asc_early_n": 5,
+    "asc_D_median": 6,
+    "asc_XL_median": 6,
+    "near_first_T_median": 5153,
+    "near_first_T_n": 9,
+    "near_T_interval": [
+     1379,
+     10007
+    ],
+    "near_early_T_median": 4450,
+    "near_early_n": 8,
+    "near_D_median": 5,
+    "near_XL_median": 8
+   },
+   {
+    "slot": "cloak",
+    "item": "mummy wrapping",
+    "asc_games": 2,
+    "near_games": 14,
+    "asc_pct": 1,
+    "near_pct": 3,
+    "asc_first_T_median": 41828,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 3925,
+    "asc_early_n": 1,
+    "asc_D_median": 22,
+    "asc_XL_median": 13,
+    "near_first_T_median": 6955,
+    "near_first_T_n": 11,
+    "near_T_interval": [
+     6351,
+     12842
+    ],
+    "near_early_T_median": 6651,
+    "near_early_n": 9,
+    "near_D_median": 6,
+    "near_XL_median": 9
+   },
+   {
+    "slot": "cloak",
+    "item": "apron",
+    "asc_games": 3,
+    "near_games": 7,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 1147,
+    "asc_first_T_n": 3,
+    "asc_T_interval": null,
+    "asc_early_T_median": 1147,
+    "asc_early_n": 3,
+    "asc_D_median": 4,
+    "asc_XL_median": 2,
+    "near_first_T_median": 2196,
+    "near_first_T_n": 6,
+    "near_T_interval": [
+     597,
+     6763
+    ],
+    "near_early_T_median": 2196,
+    "near_early_n": 6,
+    "near_D_median": 5,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "shirt",
+    "item": "Hawaiian shirt",
+    "asc_games": 75,
+    "near_games": 52,
+    "asc_pct": 29,
+    "near_pct": 13,
+    "asc_first_T_median": 46732,
+    "asc_first_T_n": 18,
+    "asc_T_interval": [
+     39296,
+     53238
+    ],
+    "asc_early_T_median": 46145,
+    "asc_early_n": 9,
+    "asc_D_median": 6,
+    "asc_XL_median": 20,
+    "near_first_T_median": 20569,
+    "near_first_T_n": 14,
+    "near_T_interval": [
+     17031,
+     31581
+    ],
+    "near_early_T_median": 16982,
+    "near_early_n": 6,
+    "near_D_median": 11,
+    "near_XL_median": 12
+   },
+   {
+    "slot": "shirt",
+    "item": "T-shirt",
+    "asc_games": 28,
+    "near_games": 8,
+    "asc_pct": 11,
+    "near_pct": 2,
+    "asc_first_T_median": 53155,
+    "asc_first_T_n": 11,
+    "asc_T_interval": [
+     40718,
+     78339
+    ],
+    "asc_early_T_median": 41132,
+    "asc_early_n": 4,
+    "asc_D_median": 12,
+    "asc_XL_median": 20,
+    "near_first_T_median": null,
+    "near_first_T_n": 0,
+    "near_T_interval": null,
+    "near_early_T_median": null,
+    "near_early_n": 0,
+    "near_D_median": null,
+    "near_XL_median": null
+   },
+   {
+    "slot": "helm",
+    "item": "dwarvish iron helm",
+    "asc_games": 33,
+    "near_games": 60,
+    "asc_pct": 13,
+    "near_pct": 15,
+    "asc_first_T_median": 1983,
+    "asc_first_T_n": 29,
+    "asc_T_interval": [
+     1739,
+     2818
+    ],
+    "asc_early_T_median": 1883,
+    "asc_early_n": 27,
+    "asc_D_median": 5,
+    "asc_XL_median": 5,
+    "near_first_T_median": 2663,
+    "near_first_T_n": 39,
+    "near_T_interval": [
+     2318,
+     3082
+    ],
+    "near_early_T_median": 2370,
+    "near_early_n": 34,
+    "near_D_median": 6,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "helm",
+    "item": "elven leather helm",
+    "asc_games": 41,
+    "near_games": 47,
+    "asc_pct": 16,
+    "near_pct": 12,
+    "asc_first_T_median": 24786,
+    "asc_first_T_n": 18,
+    "asc_T_interval": [
+     16192,
+     40649
+    ],
+    "asc_early_T_median": 14898,
+    "asc_early_n": 10,
+    "asc_D_median": 8,
+    "asc_XL_median": 12,
+    "near_first_T_median": 7258,
+    "near_first_T_n": 23,
+    "near_T_interval": [
+     4880,
+     12408
+    ],
+    "near_early_T_median": 4880,
+    "near_early_n": 16,
+    "near_D_median": 7,
+    "near_XL_median": 9
+   },
+   {
+    "slot": "helm",
+    "item": "helm of brilliance",
+    "asc_games": 44,
+    "near_games": 38,
+    "asc_pct": 17,
+    "near_pct": 9,
+    "asc_first_T_median": 53238,
+    "asc_first_T_n": 15,
+    "asc_T_interval": [
+     38572,
+     57501
+    ],
+    "asc_early_T_median": 38572,
+    "asc_early_n": 5,
+    "asc_D_median": 14,
+    "asc_XL_median": 20,
+    "near_first_T_median": 36469,
+    "near_first_T_n": 12,
+    "near_T_interval": [
+     25603,
+     45371
+    ],
+    "near_early_T_median": 26553,
+    "near_early_n": 6,
+    "near_D_median": 22,
+    "near_XL_median": 17
+   },
+   {
+    "slot": "helm",
+    "item": "orcish helm",
+    "asc_games": 18,
+    "near_games": 42,
+    "asc_pct": 7,
+    "near_pct": 10,
+    "asc_first_T_median": 605,
+    "asc_first_T_n": 15,
+    "asc_T_interval": [
+     514,
+     1629
+    ],
+    "asc_early_T_median": 605,
+    "asc_early_n": 15,
+    "asc_D_median": 3,
+    "asc_XL_median": 1,
+    "near_first_T_median": 1592,
+    "near_first_T_n": 28,
+    "near_T_interval": [
+     1400,
+     2417
+    ],
+    "near_early_T_median": 1486,
+    "near_early_n": 26,
+    "near_D_median": 4,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "helm",
+    "item": "iron skull cap",
+    "asc_games": 20,
+    "near_games": 30,
+    "asc_pct": 8,
+    "near_pct": 7,
+    "asc_first_T_median": 514,
+    "asc_first_T_n": 19,
+    "asc_T_interval": [
+     394,
+     716
+    ],
+    "asc_early_T_median": 514,
+    "asc_early_n": 19,
+    "asc_D_median": 2,
+    "asc_XL_median": 1,
+    "near_first_T_median": 1032,
+    "near_first_T_n": 26,
+    "near_T_interval": [
+     770,
+     1320
+    ],
+    "near_early_T_median": 1032,
+    "near_early_n": 26,
+    "near_D_median": 3,
+    "near_XL_median": 3
+   },
+   {
+    "slot": "helm",
+    "item": "helmet",
+    "asc_games": 12,
+    "near_games": 26,
+    "asc_pct": 5,
+    "near_pct": 6,
+    "asc_first_T_median": 2562,
+    "asc_first_T_n": 8,
+    "asc_T_interval": [
+     649,
+     6408
+    ],
+    "asc_early_T_median": 2562,
+    "asc_early_n": 8,
+    "asc_D_median": 6,
+    "asc_XL_median": 5,
+    "near_first_T_median": 1828,
+    "near_first_T_n": 19,
+    "near_T_interval": [
+     1244,
+     4067
+    ],
+    "near_early_T_median": 1636,
+    "near_early_n": 17,
+    "near_D_median": 4,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "helm",
+    "item": "helm of telepathy",
+    "asc_games": 6,
+    "near_games": 14,
+    "asc_pct": 2,
+    "near_pct": 3,
+    "asc_first_T_median": 21044,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 21044,
+    "asc_early_n": 2,
+    "asc_D_median": 14,
+    "asc_XL_median": 11,
+    "near_first_T_median": 4679,
+    "near_first_T_n": 5,
+    "near_T_interval": [
+     3615,
+     10923
+    ],
+    "near_early_T_median": 4147,
+    "near_early_n": 4,
+    "near_D_median": 3,
+    "near_XL_median": 8
+   },
+   {
+    "slot": "helm",
+    "item": "fedora",
+    "asc_games": 7,
+    "near_games": 10,
+    "asc_pct": 3,
+    "near_pct": 2,
+    "asc_first_T_median": null,
+    "asc_first_T_n": 0,
+    "asc_T_interval": null,
+    "asc_early_T_median": null,
+    "asc_early_n": 0,
+    "asc_D_median": null,
+    "asc_XL_median": null,
+    "near_first_T_median": 2558,
+    "near_first_T_n": 2,
+    "near_T_interval": null,
+    "near_early_T_median": 2558,
+    "near_early_n": 2,
+    "near_D_median": 4,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "helm",
+    "item": "helm of caution",
+    "asc_games": 2,
+    "near_games": 10,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 45803,
+    "asc_first_T_n": 1,
+    "asc_T_interval": null,
+    "asc_early_T_median": null,
+    "asc_early_n": 0,
+    "asc_D_median": 19,
+    "asc_XL_median": 20,
+    "near_first_T_median": 6977,
+    "near_first_T_n": 4,
+    "near_T_interval": [
+     1738,
+     33614
+    ],
+    "near_early_T_median": 2326,
+    "near_early_n": 3,
+    "near_D_median": 6,
+    "near_XL_median": 8
+   },
+   {
+    "slot": "helm",
+    "item": "leather hat",
+    "asc_games": 1,
+    "near_games": 10,
+    "asc_pct": 0,
+    "near_pct": 2,
+    "asc_first_T_median": 9655,
+    "asc_first_T_n": 1,
+    "asc_T_interval": null,
+    "asc_early_T_median": 9655,
+    "asc_early_n": 1,
+    "asc_D_median": 6,
+    "asc_XL_median": 7,
+    "near_first_T_median": 12702,
+    "near_first_T_n": 8,
+    "near_T_interval": [
+     6992,
+     20335
+    ],
+    "near_early_T_median": 6992,
+    "near_early_n": 6,
+    "near_D_median": 8,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "helm",
+    "item": "cornuthaum",
+    "asc_games": 2,
+    "near_games": 7,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 42462,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 30292,
+    "asc_early_n": 1,
+    "asc_D_median": 26,
+    "asc_XL_median": 20,
+    "near_first_T_median": 2578,
+    "near_first_T_n": 4,
+    "near_T_interval": [
+     955,
+     23477
+    ],
+    "near_early_T_median": 1274,
+    "near_early_n": 3,
+    "near_D_median": 3,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "gloves",
+    "item": "gauntlets of power",
+    "asc_games": 58,
+    "near_games": 90,
+    "asc_pct": 22,
+    "near_pct": 22,
+    "asc_first_T_median": 15349,
+    "asc_first_T_n": 24,
+    "asc_T_interval": [
+     3954,
+     33447
+    ],
+    "asc_early_T_median": 2809,
+    "asc_early_n": 15,
+    "asc_D_median": 8,
+    "asc_XL_median": 9,
+    "near_first_T_median": 2808,
+    "near_first_T_n": 36,
+    "near_T_interval": [
+     1941,
+     4788
+    ],
+    "near_early_T_median": 1956,
+    "near_early_n": 30,
+    "near_D_median": 5,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "gloves",
+    "item": "leather gloves",
+    "asc_games": 50,
+    "near_games": 85,
+    "asc_pct": 19,
+    "near_pct": 21,
+    "asc_first_T_median": 12991,
+    "asc_first_T_n": 24,
+    "asc_T_interval": [
+     8050,
+     15853
+    ],
+    "asc_early_T_median": 9662,
+    "asc_early_n": 20,
+    "asc_D_median": 6,
+    "asc_XL_median": 10,
+    "near_first_T_median": 8591,
+    "near_first_T_n": 38,
+    "near_T_interval": [
+     5206,
+     10618
+    ],
+    "near_early_T_median": 5161,
+    "near_early_n": 29,
+    "near_D_median": 7,
+    "near_XL_median": 9
+   },
+   {
+    "slot": "gloves",
+    "item": "gauntlets of dexterity",
+    "asc_games": 37,
+    "near_games": 40,
+    "asc_pct": 14,
+    "near_pct": 10,
+    "asc_first_T_median": 54632,
+    "asc_first_T_n": 13,
+    "asc_T_interval": [
+     51838,
+     65363
+    ],
+    "asc_early_T_median": 35472,
+    "asc_early_n": 2,
+    "asc_D_median": 14,
+    "asc_XL_median": 25,
+    "near_first_T_median": 8038,
+    "near_first_T_n": 17,
+    "near_T_interval": [
+     6376,
+     27439
+    ],
+    "near_early_T_median": 6708,
+    "near_early_n": 13,
+    "near_D_median": 7,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "gloves",
+    "item": "padded gloves",
+    "asc_games": 4,
+    "near_games": 4,
+    "asc_pct": 2,
+    "near_pct": 1,
+    "asc_first_T_median": 6450,
+    "asc_first_T_n": 4,
+    "asc_T_interval": [
+     2110,
+     10676
+    ],
+    "asc_early_T_median": 6450,
+    "asc_early_n": 4,
+    "asc_D_median": 7,
+    "asc_XL_median": 8,
+    "near_first_T_median": 1637,
+    "near_first_T_n": 2,
+    "near_T_interval": null,
+    "near_early_T_median": 1637,
+    "near_early_n": 2,
+    "near_D_median": 4,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "boots",
+    "item": "speed boots",
+    "asc_games": 107,
+    "near_games": 109,
+    "asc_pct": 41,
+    "near_pct": 27,
+    "asc_first_T_median": 33427,
+    "asc_first_T_n": 55,
+    "asc_T_interval": [
+     26080,
+     37882
+    ],
+    "asc_early_T_median": 5687,
+    "asc_early_n": 23,
+    "asc_D_median": 12,
+    "asc_XL_median": 15,
+    "near_first_T_median": 2882,
+    "near_first_T_n": 47,
+    "near_T_interval": [
+     2134,
+     4684
+    ],
+    "near_early_T_median": 1770,
+    "near_early_n": 36,
+    "near_D_median": 5,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "boots",
+    "item": "iron shoes",
+    "asc_games": 21,
+    "near_games": 44,
+    "asc_pct": 8,
+    "near_pct": 11,
+    "asc_first_T_median": 1786,
+    "asc_first_T_n": 20,
+    "asc_T_interval": [
+     1412,
+     4093
+    ],
+    "asc_early_T_median": 1786,
+    "asc_early_n": 20,
+    "asc_D_median": 4,
+    "asc_XL_median": 5,
+    "near_first_T_median": 2368,
+    "near_first_T_n": 37,
+    "near_T_interval": [
+     1996,
+     2671
+    ],
+    "near_early_T_median": 2357,
+    "near_early_n": 36,
+    "near_D_median": 5,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "boots",
+    "item": "water walking boots",
+    "asc_games": 17,
+    "near_games": 29,
+    "asc_pct": 7,
+    "near_pct": 7,
+    "asc_first_T_median": 32997,
+    "asc_first_T_n": 14,
+    "asc_T_interval": [
+     25108,
+     48256
+    ],
+    "asc_early_T_median": 23660,
+    "asc_early_n": 7,
+    "asc_D_median": 12,
+    "asc_XL_median": 15,
+    "near_first_T_median": 25217,
+    "near_first_T_n": 15,
+    "near_T_interval": [
+     18730,
+     38674
+    ],
+    "near_early_T_median": 6550,
+    "near_early_n": 5,
+    "near_D_median": 24,
+    "near_XL_median": 14
+   },
+   {
+    "slot": "boots",
+    "item": "hard shoes",
+    "asc_games": 16,
+    "near_games": 26,
+    "asc_pct": 6,
+    "near_pct": 6,
+    "asc_first_T_median": 2322,
+    "asc_first_T_n": 16,
+    "asc_T_interval": [
+     1913,
+     3136
+    ],
+    "asc_early_T_median": 2322,
+    "asc_early_n": 16,
+    "asc_D_median": 4,
+    "asc_XL_median": 4,
+    "near_first_T_median": 1850,
+    "near_first_T_n": 25,
+    "near_T_interval": [
+     1621,
+     2271
+    ],
+    "near_early_T_median": 1850,
+    "near_early_n": 25,
+    "near_D_median": 5,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "boots",
+    "item": "elven boots",
+    "asc_games": 9,
+    "near_games": 19,
+    "asc_pct": 3,
+    "near_pct": 5,
+    "asc_first_T_median": 5016,
+    "asc_first_T_n": 8,
+    "asc_T_interval": [
+     1646,
+     14786
+    ],
+    "asc_early_T_median": 1646,
+    "asc_early_n": 5,
+    "asc_D_median": 5,
+    "asc_XL_median": 8,
+    "near_first_T_median": 2728,
+    "near_first_T_n": 13,
+    "near_T_interval": [
+     1715,
+     7473
+    ],
+    "near_early_T_median": 2618,
+    "near_early_n": 12,
+    "near_D_median": 4,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "boots",
+    "item": "jumping boots",
+    "asc_games": 7,
+    "near_games": 18,
+    "asc_pct": 3,
+    "near_pct": 4,
+    "asc_first_T_median": 8055,
+    "asc_first_T_n": 5,
+    "asc_T_interval": [
+     984,
+     30848
+    ],
+    "asc_early_T_median": 4520,
+    "asc_early_n": 4,
+    "asc_D_median": 4,
+    "asc_XL_median": 9,
+    "near_first_T_median": 31581,
+    "near_first_T_n": 13,
+    "near_T_interval": [
+     7769,
+     51599
+    ],
+    "near_early_T_median": 6934,
+    "near_early_n": 7,
+    "near_D_median": 15,
+    "near_XL_median": 12
+   },
+   {
+    "slot": "boots",
+    "item": "high boots",
+    "asc_games": 3,
+    "near_games": 13,
+    "asc_pct": 1,
+    "near_pct": 3,
+    "asc_first_T_median": 3469,
+    "asc_first_T_n": 3,
+    "asc_T_interval": null,
+    "asc_early_T_median": 2854,
+    "asc_early_n": 2,
+    "asc_D_median": 6,
+    "asc_XL_median": 6,
+    "near_first_T_median": 2046,
+    "near_first_T_n": 6,
+    "near_T_interval": [
+     1011,
+     4809
+    ],
+    "near_early_T_median": 1654,
+    "near_early_n": 5,
+    "near_D_median": 5,
+    "near_XL_median": 6
+   },
+   {
+    "slot": "boots",
+    "item": "kicking boots",
+    "asc_games": 3,
+    "near_games": 12,
+    "asc_pct": 1,
+    "near_pct": 3,
+    "asc_first_T_median": 4255,
+    "asc_first_T_n": 3,
+    "asc_T_interval": null,
+    "asc_early_T_median": 4255,
+    "asc_early_n": 3,
+    "asc_D_median": 3,
+    "asc_XL_median": 7,
+    "near_first_T_median": 13280,
+    "near_first_T_n": 10,
+    "near_T_interval": [
+     6165,
+     18972
+    ],
+    "near_early_T_median": 9164,
+    "near_early_n": 8,
+    "near_D_median": 6,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "boots",
+    "item": "low boots",
+    "asc_games": 2,
+    "near_games": 6,
+    "asc_pct": 1,
+    "near_pct": 1,
+    "asc_first_T_median": 840,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 840,
+    "asc_early_n": 2,
+    "asc_D_median": 4,
+    "asc_XL_median": 4,
+    "near_first_T_median": 1234,
+    "near_first_T_n": 6,
+    "near_T_interval": [
+     912,
+     1886
+    ],
+    "near_early_T_median": 1234,
+    "near_early_n": 6,
+    "near_D_median": 3,
+    "near_XL_median": 4
+   },
+   {
+    "slot": "boots",
+    "item": "walking shoes",
+    "asc_games": 5,
+    "near_games": 3,
+    "asc_pct": 2,
+    "near_pct": 1,
+    "asc_first_T_median": 2852,
+    "asc_first_T_n": 5,
+    "asc_T_interval": [
+     1486,
+     3139
+    ],
+    "asc_early_T_median": 2852,
+    "asc_early_n": 5,
+    "asc_D_median": 7,
+    "asc_XL_median": 2,
+    "near_first_T_median": 2723,
+    "near_first_T_n": 3,
+    "near_T_interval": null,
+    "near_early_T_median": 2723,
+    "near_early_n": 3,
+    "near_D_median": 5,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "shield",
+    "item": "small shield",
+    "asc_games": 27,
+    "near_games": 84,
+    "asc_pct": 10,
+    "near_pct": 21,
+    "asc_first_T_median": 10836,
+    "asc_first_T_n": 12,
+    "asc_T_interval": [
+     5014,
+     14675
+    ],
+    "asc_early_T_median": 7847,
+    "asc_early_n": 10,
+    "asc_D_median": 5,
+    "asc_XL_median": 10,
+    "near_first_T_median": 12610,
+    "near_first_T_n": 12,
+    "near_T_interval": [
+     1315,
+     19436
+    ],
+    "near_early_T_median": 2250,
+    "near_early_n": 8,
+    "near_D_median": 4,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "shield",
+    "item": "shield of reflection",
+    "asc_games": 21,
+    "near_games": 27,
+    "asc_pct": 8,
+    "near_pct": 7,
+    "asc_first_T_median": 35414,
+    "asc_first_T_n": 12,
+    "asc_T_interval": [
+     29966,
+     48279
+    ],
+    "asc_early_T_median": 16660,
+    "asc_early_n": 4,
+    "asc_D_median": 25,
+    "asc_XL_median": 18,
+    "near_first_T_median": 13542,
+    "near_first_T_n": 12,
+    "near_T_interval": [
+     3642,
+     24447
+    ],
+    "near_early_T_median": 3642,
+    "near_early_n": 7,
+    "near_D_median": 8,
+    "near_XL_median": 10
+   },
+   {
+    "slot": "shield",
+    "item": "wooden shield",
+    "asc_games": 10,
+    "near_games": 11,
+    "asc_pct": 4,
+    "near_pct": 3,
+    "asc_first_T_median": 6120,
+    "asc_first_T_n": 10,
+    "asc_T_interval": [
+     3548,
+     17877
+    ],
+    "asc_early_T_median": 4267,
+    "asc_early_n": 8,
+    "asc_D_median": 7,
+    "asc_XL_median": 6,
+    "near_first_T_median": 3497,
+    "near_first_T_n": 11,
+    "near_T_interval": [
+     1026,
+     4851
+    ],
+    "near_early_T_median": 3497,
+    "near_early_n": 11,
+    "near_D_median": 6,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "shield",
+    "item": "shield of drain resistance",
+    "asc_games": 7,
+    "near_games": 8,
+    "asc_pct": 3,
+    "near_pct": 2,
+    "asc_first_T_median": 53935,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": null,
+    "asc_early_n": 0,
+    "asc_D_median": 24,
+    "asc_XL_median": 28,
+    "near_first_T_median": 26308,
+    "near_first_T_n": 8,
+    "near_T_interval": [
+     10923,
+     46014
+    ],
+    "near_early_T_median": 9058,
+    "near_early_n": 3,
+    "near_D_median": 20,
+    "near_XL_median": 12
+   },
+   {
+    "slot": "shield",
+    "item": "shield of shock resistance",
+    "asc_games": 4,
+    "near_games": 7,
+    "asc_pct": 2,
+    "near_pct": 2,
+    "asc_first_T_median": 28777,
+    "asc_first_T_n": 4,
+    "asc_T_interval": [
+     16285,
+     56860
+    ],
+    "asc_early_T_median": 26885,
+    "asc_early_n": 3,
+    "asc_D_median": 8,
+    "asc_XL_median": 14,
+    "near_first_T_median": 8176,
+    "near_first_T_n": 2,
+    "near_T_interval": null,
+    "near_early_T_median": 8176,
+    "near_early_n": 2,
+    "near_D_median": 7,
+    "near_XL_median": 8
+   },
+   {
+    "slot": "shield",
+    "item": "dwarvish roundshield",
+    "asc_games": 2,
+    "near_games": 7,
+    "asc_pct": 1,
+    "near_pct": 2,
+    "asc_first_T_median": 7273,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 7273,
+    "asc_early_n": 2,
+    "asc_D_median": 7,
+    "asc_XL_median": 8,
+    "near_first_T_median": 1328,
+    "near_first_T_n": 3,
+    "near_T_interval": null,
+    "near_early_T_median": 1328,
+    "near_early_n": 3,
+    "near_D_median": 4,
+    "near_XL_median": 5
+   },
+   {
+    "slot": "shield",
+    "item": "elven shield",
+    "asc_games": 3,
+    "near_games": 6,
+    "asc_pct": 1,
+    "near_pct": 1,
+    "asc_first_T_median": 8934,
+    "asc_first_T_n": 2,
+    "asc_T_interval": null,
+    "asc_early_T_median": 8934,
+    "asc_early_n": 2,
+    "asc_D_median": 4,
+    "asc_XL_median": 8,
+    "near_first_T_median": 4901,
+    "near_first_T_n": 5,
+    "near_T_interval": null,
+    "near_early_T_median": 4681,
+    "near_early_n": 4,
+    "near_D_median": 8,
+    "near_XL_median": 7
+   }
+  ],
+  "n_games": {
+   "asc": 261,
+   "near": 408
+  },
+  "exchanges": {
+   "body": [
+    [
+     "ring mail",
+     "mithril-coat",
+     13,
+     8
+    ],
+    [
+     "mithril-coat",
+     "silver dragon scale mail",
+     10,
+     5
+    ],
+    [
+     "chain mail",
+     "mithril-coat",
+     8,
+     2
+    ],
+    [
+     "leather armor",
+     "mithril-coat",
+     7,
+     0
+    ],
+    [
+     "mithril-coat",
+     "gray dragon scale mail",
+     7,
+     2
+    ],
+    [
+     "leather jacket",
+     "mithril-coat",
+     6,
+     0
+    ],
+    [
+     "scale mail",
+     "mithril-coat",
+     6,
+     2
+    ],
+    [
+     "studded leather armor",
+     "mithril-coat",
+     5,
+     3
+    ],
+    [
+     "banded mail",
+     "mithril-coat",
+     5,
+     1
+    ],
+    [
+     "leather armor",
+     "silver dragon scale mail",
+     5,
+     1
+    ],
+    [
+     "leather armor",
+     "banded mail",
+     4,
+     1
+    ],
+    [
+     "splint mail",
+     "mithril-coat",
+     4,
+     3
+    ],
+    [
+     "splint mail",
+     "gray dragon scale mail",
+     3,
+     1
+    ],
+    [
+     "banded mail",
+     "gray dragon scale mail",
+     3,
+     1
+    ]
+   ],
+   "cloak": [
+    [
+     "cloak of magic resistance",
+     "robe",
+     7,
+     4
+    ],
+    [
+     "cloak of protection",
+     "cloak of magic resistance",
+     6,
+     4
+    ],
+    [
+     "cloak of magic resistance",
+     "cloak of protection",
+     5,
+     1
+    ],
+    [
+     "dwarvish cloak",
+     "cloak of displacement",
+     4,
+     1
+    ],
+    [
+     "robe",
+     "cloak of displacement",
+     4,
+     1
+    ],
+    [
+     "robe",
+     "cloak of magic resistance",
+     4,
+     3
+    ],
+    [
+     "mummy wrapping",
+     "cloak of magic resistance",
+     3,
+     0
+    ],
+    [
+     "dwarvish cloak",
+     "mummy wrapping",
+     3,
+     0
+    ],
+    [
+     "cloak of magic resistance",
+     "mummy wrapping",
+     3,
+     0
+    ],
+    [
+     "cloak of displacement",
+     "robe",
+     2,
+     1
+    ],
+    [
+     "cloak of protection",
+     "robe",
+     2,
+     0
+    ],
+    [
+     "elven cloak",
+     "cloak of magic resistance",
+     2,
+     0
+    ],
+    [
+     "cloak of magic resistance",
+     "cloak of displacement",
+     2,
+     0
+    ],
+    [
+     "mummy wrapping",
+     "cloak of protection",
+     2,
+     1
+    ]
+   ],
+   "shirt": [
+    [
+     "Hawaiian shirt",
+     "T-shirt",
+     1,
+     1
+    ]
+   ],
+   "helm": [
+    [
+     "orcish helm",
+     "dwarvish iron helm",
+     10,
+     5
+    ],
+    [
+     "iron skull cap",
+     "dwarvish iron helm",
+     9,
+     4
+    ],
+    [
+     "fedora",
+     "iron skull cap",
+     6,
+     3
+    ],
+    [
+     "helmet",
+     "dwarvish iron helm",
+     5,
+     3
+    ],
+    [
+     "helmet",
+     "elven leather helm",
+     4,
+     2
+    ],
+    [
+     "dwarvish iron helm",
+     "leather hat",
+     4,
+     1
+    ],
+    [
+     "dwarvish iron helm",
+     "elven leather helm",
+     4,
+     2
+    ],
+    [
+     "dwarvish iron helm",
+     "helm of brilliance",
+     4,
+     2
+    ],
+    [
+     "orcish helm",
+     "elven leather helm",
+     4,
+     2
+    ],
+    [
+     "fedora",
+     "helmet",
+     3,
+     0
+    ],
+    [
+     "iron skull cap",
+     "helmet",
+     3,
+     1
+    ],
+    [
+     "fedora",
+     "dwarvish iron helm",
+     3,
+     0
+    ],
+    [
+     "dwarvish iron helm",
+     "helmet",
+     3,
+     0
+    ],
+    [
+     "iron skull cap",
+     "elven leather helm",
+     2,
+     0
+    ]
+   ],
+   "gloves": [
+    [
+     "leather gloves",
+     "gauntlets of power",
+     7,
+     4
+    ],
+    [
+     "leather gloves",
+     "gauntlets of dexterity",
+     7,
+     2
+    ],
+    [
+     "fencing gloves",
+     "gauntlets of power",
+     3,
+     0
+    ],
+    [
+     "gauntlets of power",
+     "gauntlets of dexterity",
+     3,
+     3
+    ],
+    [
+     "padded gloves",
+     "leather gloves",
+     2,
+     1
+    ],
+    [
+     "padded gloves",
+     "gauntlets of power",
+     1,
+     1
+    ],
+    [
+     "old gloves",
+     "leather gloves",
+     1,
+     1
+    ],
+    [
+     "gloves called leather",
+     "gloves called dex?",
+     1,
+     0
+    ],
+    [
+     "gauntlets of power",
+     "fencing gloves",
+     1,
+     1
+    ],
+    [
+     "gauntlets of power",
+     "leather gloves",
+     1,
+     0
+    ]
+   ],
+   "boots": [
+    [
+     "water walking boots",
+     "speed boots",
+     15,
+     12
+    ],
+    [
+     "speed boots",
+     "water walking boots",
+     12,
+     8
+    ],
+    [
+     "iron shoes",
+     "speed boots",
+     6,
+     3
+    ],
+    [
+     "iron shoes",
+     "elven boots",
+     6,
+     1
+    ],
+    [
+     "hard shoes",
+     "speed boots",
+     5,
+     1
+    ],
+    [
+     "iron shoes",
+     "water walking boots",
+     5,
+     5
+    ],
+    [
+     "hard shoes",
+     "iron shoes",
+     4,
+     1
+    ],
+    [
+     "high boots",
+     "water walking boots",
+     3,
+     0
+    ],
+    [
+     "elven boots",
+     "speed boots",
+     3,
+     2
+    ],
+    [
+     "elven boots",
+     "water walking boots",
+     3,
+     2
+    ],
+    [
+     "water walking boots",
+     "jumping boots",
+     2,
+     0
+    ],
+    [
+     "riding boots",
+     "boots called jump",
+     2,
+     0
+    ],
+    [
+     "hard shoes",
+     "kicking boots",
+     2,
+     1
+    ],
+    [
+     "jumping boots",
+     "speed boots",
+     2,
+     1
+    ]
+   ],
+   "shield": [
+    [
+     "small shield",
+     "shield of reflection",
+     10,
+     5
+    ],
+    [
+     "shield of reflection",
+     "small shield",
+     3,
+     2
+    ],
+    [
+     "small shield",
+     "wooden shield",
+     3,
+     0
+    ],
+    [
+     "wooden shield",
+     "elven shield",
+     3,
+     1
+    ],
+    [
+     "wooden shield",
+     "small shield",
+     2,
+     1
+    ],
+    [
+     "small shield",
+     "shield of shock resistance",
+     2,
+     2
+    ],
+    [
+     "large round shield",
+     "wooden shield",
+     1,
+     0
+    ],
+    [
+     "Uruk-hai shield",
+     "small shield",
+     1,
+     1
+    ],
+    [
+     "shield called WOOD_1",
+     "shield of drain resistance",
+     1,
+     0
+    ],
+    [
+     "dwarvish roundshield",
+     "blue and green shield",
+     1,
+     1
+    ],
+    [
+     "D) an uncursed +0 shield called shock resistance",
+     "D) an uncursed burnt +0 shield called shock resistance",
+     1,
+     1
+    ],
+    [
+     "orcish shield (unpaid, 5 zorkmids)",
+     "orcish shield",
+     1,
+     0
+    ],
+    [
+     "shield called shock/drain",
+     "polished silver shield",
+     1,
+     1
+    ],
+    [
+     "polished silver shield",
+     "shield called drain",
+     1,
+     1
+    ]
+   ]
+  },
+  "directions": [
+   [
+    "boots",
+    "speed boots",
+    "water walking boots",
+    12,
+    15
+   ],
+   [
+    "body",
+    "ring mail",
+    "mithril-coat",
+    13,
+    0
+   ],
+   [
+    "shield",
+    "shield of reflection",
+    "small shield",
+    3,
+    10
+   ],
+   [
+    "cloak",
+    "cloak of magic resistance",
+    "cloak of protection",
+    5,
+    6
+   ],
+   [
+    "cloak",
+    "cloak of magic resistance",
+    "robe",
+    7,
+    4
+   ],
+   [
+    "helm",
+    "orcish helm",
+    "dwarvish iron helm",
+    10,
+    1
+   ],
+   [
+    "body",
+    "mithril-coat",
+    "silver dragon scale mail",
+    10,
+    0
+   ],
+   [
+    "helm",
+    "iron skull cap",
+    "dwarvish iron helm",
+    9,
+    0
+   ],
+   [
+    "body",
+    "chain mail",
+    "mithril-coat",
+    8,
+    0
+   ],
+   [
+    "helm",
+    "helmet",
+    "dwarvish iron helm",
+    5,
+    3
+   ],
+   [
+    "gloves",
+    "leather gloves",
+    "gauntlets of power",
+    7,
+    1
+   ],
+   [
+    "body",
+    "leather armor",
+    "mithril-coat",
+    7,
+    0
+   ],
+   [
+    "body",
+    "mithril-coat",
+    "gray dragon scale mail",
+    7,
+    0
+   ],
+   [
+    "gloves",
+    "leather gloves",
+    "gauntlets of dexterity",
+    7,
+    0
+   ],
+   [
+    "boots",
+    "iron shoes",
+    "elven boots",
+    6,
+    1
+   ],
+   [
+    "body",
+    "leather jacket",
+    "mithril-coat",
+    6,
+    0
+   ],
+   [
+    "body",
+    "scale mail",
+    "mithril-coat",
+    6,
+    0
+   ],
+   [
+    "cloak",
+    "robe",
+    "cloak of displacement",
+    4,
+    2
+   ],
+   [
+    "cloak",
+    "mummy wrapping",
+    "cloak of magic resistance",
+    3,
+    3
+   ],
+   [
+    "helm",
+    "fedora",
+    "iron skull cap",
+    6,
+    0
+   ],
+   [
+    "boots",
+    "iron shoes",
+    "speed boots",
+    6,
+    0
+   ],
+   [
+    "boots",
+    "iron shoes",
+    "water walking boots",
+    5,
+    1
+   ],
+   [
+    "body",
+    "studded leather armor",
+    "mithril-coat",
+    5,
+    0
+   ],
+   [
+    "body",
+    "banded mail",
+    "mithril-coat",
+    5,
+    0
+   ],
+   [
+    "body",
+    "leather armor",
+    "silver dragon scale mail",
+    5,
+    0
+   ],
+   [
+    "boots",
+    "hard shoes",
+    "speed boots",
+    5,
+    0
+   ],
+   [
+    "shield",
+    "small shield",
+    "wooden shield",
+    3,
+    2
+   ]
+  ],
+  "stage": {
+   "body": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        60
+       ],
+       [
+        "leather armor",
+        10
+       ],
+       [
+        "ring mail",
+        9
+       ],
+       [
+        "splint mail",
+        8
+       ],
+       [
+        "leather jacket",
+        6
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        45
+       ],
+       [
+        "mithril-coat",
+        13
+       ],
+       [
+        "leather armor",
+        9
+       ],
+       [
+        "leather jacket",
+        6
+       ],
+       [
+        "ring mail",
+        6
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        34
+       ],
+       [
+        "mithril-coat",
+        20
+       ],
+       [
+        "leather armor",
+        7
+       ],
+       [
+        "gray dragon scale mail",
+        6
+       ],
+       [
+        "silver dragon scale mail",
+        6
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        19
+       ],
+       [
+        "mithril-coat",
+        13
+       ],
+       [
+        "gray dragon scale mail",
+        7
+       ],
+       [
+        "studded leather armor",
+        5
+       ],
+       [
+        "silver dragon scale mail",
+        5
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "silver dragon scale mail",
+        19
+       ],
+       [
+        "gray dragon scale mail",
+        11
+       ],
+       [
+        "(none seen worn)",
+        11
+       ],
+       [
+        "mithril-coat",
+        4
+       ],
+       [
+        "other dragon scale mail",
+        3
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "silver dragon scale mail",
+        58
+       ],
+       [
+        "(none seen worn)",
+        36
+       ],
+       [
+        "gray dragon scale mail",
+        20
+       ],
+       [
+        "other dragon scale mail",
+        12
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        97
+       ],
+       [
+        "leather armor",
+        20
+       ],
+       [
+        "ring mail",
+        14
+       ],
+       [
+        "leather jacket",
+        11
+       ],
+       [
+        "splint mail",
+        11
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        60
+       ],
+       [
+        "mithril-coat",
+        24
+       ],
+       [
+        "leather armor",
+        20
+       ],
+       [
+        "ring mail",
+        13
+       ],
+       [
+        "splint mail",
+        10
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "mithril-coat",
+        46
+       ],
+       [
+        "(none seen worn)",
+        33
+       ],
+       [
+        "gray dragon scale mail",
+        13
+       ],
+       [
+        "leather armor",
+        8
+       ],
+       [
+        "silver dragon scale mail",
+        8
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "mithril-coat",
+        35
+       ],
+       [
+        "(none seen worn)",
+        21
+       ],
+       [
+        "gray dragon scale mail",
+        16
+       ],
+       [
+        "silver dragon scale mail",
+        9
+       ],
+       [
+        "other dragon scale mail",
+        5
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "mithril-coat",
+        27
+       ],
+       [
+        "silver dragon scale mail",
+        25
+       ],
+       [
+        "(none seen worn)",
+        23
+       ],
+       [
+        "gray dragon scale mail",
+        23
+       ],
+       [
+        "other dragon scale mail",
+        5
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "silver dragon scale mail",
+        37
+       ],
+       [
+        "(none seen worn)",
+        32
+       ],
+       [
+        "gray dragon scale mail",
+        28
+       ],
+       [
+        "other dragon scale mail",
+        10
+       ],
+       [
+        "mithril-coat",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "cloak": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        81
+       ],
+       [
+        "cloak of magic resistance",
+        15
+       ],
+       [
+        "robe",
+        8
+       ],
+       [
+        "elven cloak",
+        2
+       ],
+       [
+        "oilskin cloak",
+        1
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        57
+       ],
+       [
+        "cloak of magic resistance",
+        15
+       ],
+       [
+        "dwarvish cloak",
+        15
+       ],
+       [
+        "robe",
+        7
+       ],
+       [
+        "cloak of protection",
+        4
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        33
+       ],
+       [
+        "cloak of magic resistance",
+        14
+       ],
+       [
+        "dwarvish cloak",
+        11
+       ],
+       [
+        "robe",
+        8
+       ],
+       [
+        "cloak of protection",
+        5
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        21
+       ],
+       [
+        "cloak of magic resistance",
+        9
+       ],
+       [
+        "cloak of protection",
+        6
+       ],
+       [
+        "robe",
+        4
+       ],
+       [
+        "cloak of invisibility",
+        4
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "cloak of magic resistance",
+        14
+       ],
+       [
+        "cloak of protection",
+        13
+       ],
+       [
+        "(none seen worn)",
+        9
+       ],
+       [
+        "robe",
+        6
+       ],
+       [
+        "cloak of displacement",
+        2
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "cloak of magic resistance",
+        52
+       ],
+       [
+        "(none seen worn)",
+        33
+       ],
+       [
+        "robe",
+        23
+       ],
+       [
+        "cloak of protection",
+        14
+       ],
+       [
+        "cloak of displacement",
+        3
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        98
+       ],
+       [
+        "cloak of magic resistance",
+        39
+       ],
+       [
+        "robe",
+        16
+       ],
+       [
+        "elven cloak",
+        8
+       ],
+       [
+        "cloak of displacement",
+        4
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        59
+       ],
+       [
+        "cloak of magic resistance",
+        31
+       ],
+       [
+        "robe",
+        16
+       ],
+       [
+        "dwarvish cloak",
+        14
+       ],
+       [
+        "cloak of displacement",
+        11
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "(none seen worn)",
+        28
+       ],
+       [
+        "cloak of magic resistance",
+        22
+       ],
+       [
+        "dwarvish cloak",
+        19
+       ],
+       [
+        "cloak of displacement",
+        14
+       ],
+       [
+        "robe",
+        13
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "robe",
+        17
+       ],
+       [
+        "(none seen worn)",
+        12
+       ],
+       [
+        "cloak of magic resistance",
+        12
+       ],
+       [
+        "cloak of protection",
+        10
+       ],
+       [
+        "cloak of displacement",
+        10
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "cloak of magic resistance",
+        27
+       ],
+       [
+        "cloak of protection",
+        19
+       ],
+       [
+        "robe",
+        15
+       ],
+       [
+        "(none seen worn)",
+        13
+       ],
+       [
+        "cloak of displacement",
+        11
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "cloak of magic resistance",
+        35
+       ],
+       [
+        "(none seen worn)",
+        27
+       ],
+       [
+        "cloak of protection",
+        20
+       ],
+       [
+        "robe",
+        15
+       ],
+       [
+        "cloak of displacement",
+        11
+       ]
+      ]
+     ]
+    }
+   },
+   "shirt": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        99
+       ],
+       [
+        "Hawaiian shirt",
+        12
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        100
+       ],
+       [
+        "Hawaiian shirt",
+        8
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        77
+       ],
+       [
+        "Hawaiian shirt",
+        7
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        49
+       ],
+       [
+        "Hawaiian shirt",
+        5
+       ],
+       [
+        "T-shirt",
+        1
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "(none seen worn)",
+        22
+       ],
+       [
+        "Hawaiian shirt",
+        20
+       ],
+       [
+        "T-shirt",
+        6
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "Hawaiian shirt",
+        55
+       ],
+       [
+        "(none seen worn)",
+        45
+       ],
+       [
+        "T-shirt",
+        26
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        170
+       ],
+       [
+        "Hawaiian shirt",
+        5
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        163
+       ],
+       [
+        "Hawaiian shirt",
+        4
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "(none seen worn)",
+        130
+       ],
+       [
+        "Hawaiian shirt",
+        7
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "(none seen worn)",
+        84
+       ],
+       [
+        "Hawaiian shirt",
+        9
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        81
+       ],
+       [
+        "Hawaiian shirt",
+        23
+       ],
+       [
+        "T-shirt",
+        4
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "(none seen worn)",
+        73
+       ],
+       [
+        "Hawaiian shirt",
+        35
+       ],
+       [
+        "T-shirt",
+        6
+       ]
+      ]
+     ]
+    }
+   },
+   "helm": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        72
+       ],
+       [
+        "iron skull cap",
+        16
+       ],
+       [
+        "orcish helm",
+        10
+       ],
+       [
+        "fedora",
+        6
+       ],
+       [
+        "helmet",
+        5
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        55
+       ],
+       [
+        "dwarvish iron helm",
+        20
+       ],
+       [
+        "iron skull cap",
+        10
+       ],
+       [
+        "orcish helm",
+        10
+       ],
+       [
+        "helmet",
+        5
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        35
+       ],
+       [
+        "dwarvish iron helm",
+        24
+       ],
+       [
+        "iron skull cap",
+        7
+       ],
+       [
+        "orcish helm",
+        7
+       ],
+       [
+        "helmet",
+        5
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        21
+       ],
+       [
+        "dwarvish iron helm",
+        11
+       ],
+       [
+        "orcish helm",
+        7
+       ],
+       [
+        "elven leather helm",
+        6
+       ],
+       [
+        "iron skull cap",
+        3
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "elven leather helm",
+        14
+       ],
+       [
+        "(none seen worn)",
+        13
+       ],
+       [
+        "helm of brilliance",
+        9
+       ],
+       [
+        "dwarvish iron helm",
+        6
+       ],
+       [
+        "helm of telepathy",
+        3
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "helm of brilliance",
+        41
+       ],
+       [
+        "(none seen worn)",
+        41
+       ],
+       [
+        "elven leather helm",
+        30
+       ],
+       [
+        "helm of telepathy",
+        5
+       ],
+       [
+        "dwarvish iron helm",
+        4
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        120
+       ],
+       [
+        "iron skull cap",
+        14
+       ],
+       [
+        "orcish helm",
+        14
+       ],
+       [
+        "helmet",
+        11
+       ],
+       [
+        "fedora",
+        10
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        65
+       ],
+       [
+        "orcish helm",
+        29
+       ],
+       [
+        "iron skull cap",
+        24
+       ],
+       [
+        "dwarvish iron helm",
+        17
+       ],
+       [
+        "helmet",
+        14
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "dwarvish iron helm",
+        31
+       ],
+       [
+        "(none seen worn)",
+        30
+       ],
+       [
+        "orcish helm",
+        22
+       ],
+       [
+        "iron skull cap",
+        16
+       ],
+       [
+        "helmet",
+        10
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "elven leather helm",
+        22
+       ],
+       [
+        "dwarvish iron helm",
+        21
+       ],
+       [
+        "(none seen worn)",
+        13
+       ],
+       [
+        "orcish helm",
+        11
+       ],
+       [
+        "helmet",
+        6
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "elven leather helm",
+        26
+       ],
+       [
+        "dwarvish iron helm",
+        21
+       ],
+       [
+        "(none seen worn)",
+        14
+       ],
+       [
+        "helm of brilliance",
+        13
+       ],
+       [
+        "orcish helm",
+        9
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "(none seen worn)",
+        32
+       ],
+       [
+        "helm of brilliance",
+        31
+       ],
+       [
+        "elven leather helm",
+        15
+       ],
+       [
+        "dwarvish iron helm",
+        11
+       ],
+       [
+        "helm of telepathy",
+        9
+       ]
+      ]
+     ]
+    }
+   },
+   "gloves": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        95
+       ],
+       [
+        "leather gloves",
+        12
+       ],
+       [
+        "gauntlets of power",
+        2
+       ],
+       [
+        "padded gloves",
+        1
+       ],
+       [
+        "gloves called leathergloves",
+        1
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        79
+       ],
+       [
+        "leather gloves",
+        15
+       ],
+       [
+        "gauntlets of power",
+        8
+       ],
+       [
+        "padded gloves",
+        1
+       ],
+       [
+        "riding gloves",
+        1
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        53
+       ],
+       [
+        "leather gloves",
+        13
+       ],
+       [
+        "gauntlets of power",
+        10
+       ],
+       [
+        "padded gloves",
+        2
+       ],
+       [
+        "old gloves",
+        2
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        22
+       ],
+       [
+        "leather gloves",
+        21
+       ],
+       [
+        "gauntlets of power",
+        8
+       ],
+       [
+        "padded gloves",
+        2
+       ],
+       [
+        "gloves called leather",
+        1
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "leather gloves",
+        18
+       ],
+       [
+        "gauntlets of power",
+        15
+       ],
+       [
+        "(none seen worn)",
+        8
+       ],
+       [
+        "gauntlets of dexterity",
+        6
+       ],
+       [
+        "padded gloves",
+        1
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "gauntlets of power",
+        40
+       ],
+       [
+        "gauntlets of dexterity",
+        34
+       ],
+       [
+        "(none seen worn)",
+        33
+       ],
+       [
+        "leather gloves",
+        19
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        139
+       ],
+       [
+        "leather gloves",
+        21
+       ],
+       [
+        "gauntlets of power",
+        7
+       ],
+       [
+        "gauntlets of dexterity",
+        3
+       ],
+       [
+        "fencing gloves",
+        2
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        116
+       ],
+       [
+        "leather gloves",
+        24
+       ],
+       [
+        "gauntlets of power",
+        17
+       ],
+       [
+        "gauntlets of dexterity",
+        4
+       ],
+       [
+        "fencing gloves",
+        3
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "(none seen worn)",
+        68
+       ],
+       [
+        "gauntlets of power",
+        29
+       ],
+       [
+        "leather gloves",
+        25
+       ],
+       [
+        "gauntlets of dexterity",
+        8
+       ],
+       [
+        "gloves called leather",
+        3
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "(none seen worn)",
+        26
+       ],
+       [
+        "gauntlets of power",
+        24
+       ],
+       [
+        "leather gloves",
+        23
+       ],
+       [
+        "gauntlets of dexterity",
+        9
+       ],
+       [
+        "gloves called leather",
+        4
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "gauntlets of power",
+        37
+       ],
+       [
+        "leather gloves",
+        34
+       ],
+       [
+        "(none seen worn)",
+        17
+       ],
+       [
+        "gauntlets of dexterity",
+        15
+       ],
+       [
+        "padded gloves",
+        2
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "gauntlets of power",
+        38
+       ],
+       [
+        "(none seen worn)",
+        28
+       ],
+       [
+        "gauntlets of dexterity",
+        27
+       ],
+       [
+        "leather gloves",
+        20
+       ],
+       [
+        "old gloves",
+        1
+       ]
+      ]
+     ]
+    }
+   },
+   "boots": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        94
+       ],
+       [
+        "speed boots",
+        5
+       ],
+       [
+        "hiking boots",
+        3
+       ],
+       [
+        "walking shoes",
+        2
+       ],
+       [
+        "jumping boots",
+        2
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        52
+       ],
+       [
+        "iron shoes",
+        16
+       ],
+       [
+        "hard shoes",
+        11
+       ],
+       [
+        "speed boots",
+        9
+       ],
+       [
+        "hiking boots",
+        4
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        26
+       ],
+       [
+        "iron shoes",
+        17
+       ],
+       [
+        "speed boots",
+        12
+       ],
+       [
+        "hard shoes",
+        8
+       ],
+       [
+        "walking shoes",
+        5
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        14
+       ],
+       [
+        "speed boots",
+        11
+       ],
+       [
+        "iron shoes",
+        9
+       ],
+       [
+        "hard shoes",
+        4
+       ],
+       [
+        "high boots",
+        3
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "speed boots",
+        29
+       ],
+       [
+        "(none seen worn)",
+        7
+       ],
+       [
+        "jumping boots",
+        3
+       ],
+       [
+        "iron shoes",
+        3
+       ],
+       [
+        "water walking boots",
+        2
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "speed boots",
+        79
+       ],
+       [
+        "(none seen worn)",
+        30
+       ],
+       [
+        "water walking boots",
+        8
+       ],
+       [
+        "jumping boots",
+        6
+       ],
+       [
+        "high boots",
+        1
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        148
+       ],
+       [
+        "speed boots",
+        8
+       ],
+       [
+        "elven boots",
+        3
+       ],
+       [
+        "iron shoes",
+        2
+       ],
+       [
+        "hard shoes",
+        2
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        69
+       ],
+       [
+        "iron shoes",
+        25
+       ],
+       [
+        "speed boots",
+        23
+       ],
+       [
+        "hard shoes",
+        17
+       ],
+       [
+        "elven boots",
+        6
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "iron shoes",
+        28
+       ],
+       [
+        "speed boots",
+        27
+       ],
+       [
+        "(none seen worn)",
+        25
+       ],
+       [
+        "hard shoes",
+        17
+       ],
+       [
+        "low boots",
+        6
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "speed boots",
+        29
+       ],
+       [
+        "(none seen worn)",
+        13
+       ],
+       [
+        "iron shoes",
+        8
+       ],
+       [
+        "kicking boots",
+        6
+       ],
+       [
+        "high boots",
+        6
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "speed boots",
+        44
+       ],
+       [
+        "(none seen worn)",
+        15
+       ],
+       [
+        "water walking boots",
+        12
+       ],
+       [
+        "elven boots",
+        9
+       ],
+       [
+        "iron shoes",
+        7
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "speed boots",
+        48
+       ],
+       [
+        "(none seen worn)",
+        29
+       ],
+       [
+        "jumping boots",
+        12
+       ],
+       [
+        "water walking boots",
+        12
+       ],
+       [
+        "iron shoes",
+        4
+       ]
+      ]
+     ]
+    }
+   },
+   "shield": {
+    "asc": {
+     "0-1000": [
+      111,
+      [
+       [
+        "(none seen worn)",
+        92
+       ],
+       [
+        "small shield",
+        18
+       ],
+       [
+        "wooden shield {buy 67}",
+        1
+       ]
+      ]
+     ],
+     "1000-3000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        84
+       ],
+       [
+        "small shield",
+        16
+       ],
+       [
+        "wooden shield",
+        2
+       ],
+       [
+        "white-handed shield",
+        1
+       ],
+       [
+        "shield called shock/drain",
+        1
+       ]
+      ]
+     ],
+     "3000-8000": [
+      84,
+      [
+       [
+        "(none seen worn)",
+        57
+       ],
+       [
+        "small shield",
+        14
+       ],
+       [
+        "wooden shield",
+        6
+       ],
+       [
+        "dwarvish roundshield",
+        2
+       ],
+       [
+        "shield of shock resistance",
+        1
+       ]
+      ]
+     ],
+     "8000-20000": [
+      55,
+      [
+       [
+        "(none seen worn)",
+        28
+       ],
+       [
+        "small shield",
+        11
+       ],
+       [
+        "shield of reflection",
+        4
+       ],
+       [
+        "elven shield",
+        2
+       ],
+       [
+        "wooden shield",
+        2
+       ]
+      ]
+     ],
+     "20000-40000": [
+      48,
+      [
+       [
+        "(none seen worn)",
+        27
+       ],
+       [
+        "shield of reflection",
+        10
+       ],
+       [
+        "small shield",
+        6
+       ],
+       [
+        "shield of shock resistance",
+        2
+       ],
+       [
+        "D) an uncursed +0 shield called shock resistance",
+        1
+       ]
+      ]
+     ],
+     "40000-400000": [
+      126,
+      [
+       [
+        "(none seen worn)",
+        92
+       ],
+       [
+        "shield of reflection",
+        12
+       ],
+       [
+        "shield of drain resistance",
+        8
+       ],
+       [
+        "small shield",
+        4
+       ],
+       [
+        "shield of shock resistance",
+        3
+       ]
+      ]
+     ]
+    },
+    "near": {
+     "0-1000": [
+      175,
+      [
+       [
+        "(none seen worn)",
+        122
+       ],
+       [
+        "small shield",
+        48
+       ],
+       [
+        "wooden shield",
+        2
+       ],
+       [
+        "shield called Wooden-ShockResistant",
+        1
+       ],
+       [
+        "orcish shield (unpaid, 5 zorkmids)",
+        1
+       ]
+      ]
+     ],
+     "1000-3000": [
+      167,
+      [
+       [
+        "(none seen worn)",
+        105
+       ],
+       [
+        "small shield",
+        47
+       ],
+       [
+        "wooden shield",
+        5
+       ],
+       [
+        "dwarvish roundshield",
+        3
+       ],
+       [
+        "large round shield",
+        1
+       ]
+      ]
+     ],
+     "3000-8000": [
+      137,
+      [
+       [
+        "(none seen worn)",
+        73
+       ],
+       [
+        "small shield",
+        31
+       ],
+       [
+        "wooden shield",
+        8
+       ],
+       [
+        "shield of reflection",
+        6
+       ],
+       [
+        "dwarvish roundshield",
+        4
+       ]
+      ]
+     ],
+     "8000-20000": [
+      93,
+      [
+       [
+        "(none seen worn)",
+        48
+       ],
+       [
+        "small shield",
+        23
+       ],
+       [
+        "wooden shield",
+        6
+       ],
+       [
+        "shield of reflection",
+        5
+       ],
+       [
+        "dwarvish roundshield",
+        3
+       ]
+      ]
+     ],
+     "20000-40000": [
+      108,
+      [
+       [
+        "(none seen worn)",
+        58
+       ],
+       [
+        "small shield",
+        19
+       ],
+       [
+        "shield of reflection",
+        14
+       ],
+       [
+        "shield of shock resistance",
+        5
+       ],
+       [
+        "shield of drain resistance",
+        4
+       ]
+      ]
+     ],
+     "40000-400000": [
+      114,
+      [
+       [
+        "(none seen worn)",
+        71
+       ],
+       [
+        "small shield",
+        17
+       ],
+       [
+        "shield of reflection",
+        13
+       ],
+       [
+        "dwarvish roundshield",
+        4
+       ],
+       [
+        "shield of drain resistance",
+        4
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "weapon_exchanges": [
+   [
+    "quarterstaff",
+    "Magicbane",
+    23,
+    9
+   ],
+   [
+    "spear",
+    "Mjollnir",
+    11,
+    1
+   ],
+   [
+    "long sword",
+    "Excalibur",
+    7,
+    5
+   ],
+   [
+    "katana",
+    "Snickersnee",
+    7,
+    4
+   ],
+   [
+    "silver saber",
+    "Stormbringer",
+    7,
+    7
+   ],
+   [
+    "Stormbringer",
+    "silver saber",
+    6,
+    6
+   ],
+   [
+    "dagger",
+    "daggers",
+    5,
+    4
+   ],
+   [
+    "daggers",
+    "dagger",
+    5,
+    4
+   ],
+   [
+    "dwarvish spear",
+    "Mjollnir",
+    4,
+    0
+   ],
+   [
+    "runed dagger",
+    "orcish bow",
+    3,
+    3
+   ],
+   [
+    "orcish bow",
+    "runed dagger",
+    3,
+    3
+   ],
+   [
+    "Excalibur",
+    "lance",
+    3,
+    1
+   ],
+   [
+    "mace",
+    "Demonbane",
+    3,
+    2
+   ],
+   [
+    "bullwhip",
+    "curved sword",
+    3,
+    1
+   ],
+   [
+    "Mjollnir",
+    "Excalibur",
+    3,
+    0
+   ],
+   [
+    "Demonbane",
+    "Sceptre of Might",
+    3,
+    3
+   ],
+   [
+    "battle-axe",
+    "Cleaver",
+    3,
+    2
+   ],
+   [
+    "Excalibur",
+    "Mjollnir",
+    3,
+    0
+   ],
+   [
+    "battle-axe",
+    "short sword",
+    3,
+    0
+   ],
+   [
+    "scalpel",
+    "dagger",
+    3,
+    1
+   ],
+   [
+    "lance",
+    "long sword",
+    2,
+    1
+   ],
+   [
+    "Frost Brand",
+    "Mjollnir",
+    2,
+    0
+   ],
+   [
+    "dagger",
+    "Magicbane",
+    2,
+    0
+   ],
+   [
+    "dwarvish spear",
+    "Excalibur",
+    2,
+    0
+   ],
+   [
+    "dagger",
+    "dwarvish spear",
+    2,
+    2
+   ]
+  ],
+  "weapon_kept_games": {
+   "asc": [
+    [
+     "silver saber",
+     36
+    ],
+    [
+     "Magicbane",
+     28
+    ],
+    [
+     "quarterstaff",
+     19
+    ],
+    [
+     "katana",
+     16
+    ],
+    [
+     "Excalibur",
+     14
+    ],
+    [
+     "dagger",
+     12
+    ],
+    [
+     "long sword",
+     11
+    ],
+    [
+     "Vorpal Blade",
+     11
+    ],
+    [
+     "Stormbringer",
+     9
+    ],
+    [
+     "Mjollnir",
+     9
+    ],
+    [
+     "bullwhip",
+     8
+    ],
+    [
+     "battle-axe",
+     8
+    ],
+    [
+     "mace",
+     7
+    ],
+    [
+     "Snickersnee",
+     7
+    ],
+    [
+     "scalpel",
+     7
+    ],
+    [
+     "dwarvish spear",
+     6
+    ],
+    [
+     "Demonbane",
+     6
+    ],
+    [
+     "Staff of Aesculapius",
+     6
+    ],
+    [
+     "spear",
+     6
+    ],
+    [
+     "club",
+     5
+    ]
+   ],
+   "near": [
+    [
+     "Mjollnir",
+     53
+    ],
+    [
+     "Magicbane",
+     47
+    ],
+    [
+     "quarterstaff",
+     40
+    ],
+    [
+     "Excalibur",
+     33
+    ],
+    [
+     "spear",
+     25
+    ],
+    [
+     "silver saber",
+     20
+    ],
+    [
+     "dagger",
+     18
+    ],
+    [
+     "long sword",
+     17
+    ],
+    [
+     "dwarvish spear",
+     15
+    ],
+    [
+     "mace",
+     14
+    ],
+    [
+     "Snickersnee",
+     12
+    ],
+    [
+     "katana",
+     12
+    ],
+    [
+     "Fire Brand",
+     9
+    ],
+    [
+     "Staff of Aesculapius",
+     8
+    ],
+    [
+     "scalpel",
+     8
+    ],
+    [
+     "Vorpal Blade",
+     8
+    ],
+    [
+     "Frost Brand",
+     7
+    ],
+    [
+     "daggers",
+     6
+    ],
+    [
+     "Cleaver",
+     6
+    ],
+    [
+     "short sword",
+     6
+    ]
+   ]
+  },
+  "weapon_first_T": {
+   "long sword": {
+    "asc": [
+     11,
+     1162
+    ],
+    "near": [
+     17,
+     2177
+    ]
+   },
+   "dwarvish spear": {
+    "asc": [
+     6,
+     32
+    ],
+    "near": [
+     15,
+     495
+    ]
+   },
+   "Mjollnir": {
+    "asc": [
+     9,
+     53238
+    ],
+    "near": [
+     53,
+     22546
+    ]
+   },
+   "silver saber": {
+    "asc": [
+     36,
+     45801
+    ],
+    "near": [
+     20,
+     42103
+    ]
+   },
+   "daggers": {
+    "asc": [
+     3,
+     4715
+    ],
+    "near": [
+     6,
+     5374
+    ]
+   },
+   "dagger": {
+    "asc": [
+     12,
+     3340
+    ],
+    "near": [
+     18,
+     1265
+    ]
+   },
+   "Staff of Aesculapius": {
+    "asc": [
+     6,
+     41282
+    ],
+    "near": [
+     8,
+     44038
+    ]
+   },
+   "quarterstaff": {
+    "asc": [
+     19,
+     1
+    ],
+    "near": [
+     40,
+     1
+    ]
+   },
+   "elven dagger": {
+    "asc": [
+     4,
+     13380
+    ],
+    "near": [
+     5,
+     11116
+    ]
+   },
+   "Magicbane": {
+    "asc": [
+     28,
+     35463
+    ],
+    "near": [
+     47,
+     23072
+    ]
+   },
+   "bullwhip": {
+    "asc": [
+     8,
+     244
+    ],
+    "near": [
+     5,
+     7
+    ]
+   },
+   "battle-axe": {
+    "asc": [
+     8,
+     1
+    ],
+    "near": [
+     6,
+     16
+    ]
+   },
+   "katana": {
+    "asc": [
+     16,
+     351
+    ],
+    "near": [
+     12,
+     542
+    ]
+   },
+   "Cleaver": {
+    "asc": [
+     4,
+     6532
+    ],
+    "near": [
+     6,
+     29186
+    ]
+   },
+   "Stormbringer": {
+    "asc": [
+     9,
+     68851
+    ],
+    "near": [
+     4,
+     33904
+    ]
+   },
+   "scalpel": {
+    "asc": [
+     7,
+     2
+    ],
+    "near": [
+     8,
+     37
+    ]
+   },
+   "Fire Brand": {
+    "asc": [
+     4,
+     33793
+    ],
+    "near": [
+     9,
+     27619
+    ]
+   },
+   "Excalibur": {
+    "asc": [
+     14,
+     30692
+    ],
+    "near": [
+     33,
+     32130
+    ]
+   },
+   "Frost Brand": {
+    "asc": [
+     1,
+     105304
+    ],
+    "near": [
+     7,
+     48956
+    ]
+   },
+   "Werebane": {
+    "asc": [
+     5,
+     43245
+    ],
+    "near": [
+     5,
+     18125
+    ]
+   },
+   "mace": {
+    "asc": [
+     7,
+     44
+    ],
+    "near": [
+     14,
+     175
+    ]
+   },
+   "Vorpal Blade": {
+    "asc": [
+     11,
+     55870
+    ],
+    "near": [
+     8,
+     93147
+    ]
+   },
+   "Snickersnee": {
+    "asc": [
+     7,
+     9653
+    ],
+    "near": [
+     12,
+     20885
+    ]
+   },
+   "club": {
+    "asc": [
+     5,
+     1
+    ],
+    "near": [
+     4,
+     241
+    ]
+   },
+   "Demonbane": {
+    "asc": [
+     6,
+     45737
+    ],
+    "near": [
+     6,
+     31292
+    ]
+   },
+   "spear": {
+    "asc": [
+     6,
+     348
+    ],
+    "near": [
+     25,
+     531
+    ]
+   }
+  }
+ },
+ "enchant": {
+  "games": {
+   "asc": 261,
+   "near": 408
+  },
+  "asc": {
+   "games_with_any_enchant_armor_read": 78,
+   "games": 261,
+   "arm_reads_total": 721,
+   "wep_reads_total": 474,
+   "arm_reads_per_game_median_among_readers": 5.5,
+   "confused_reads_total": 132,
+   "games_with_confused_read": 36,
+   "cursed_black_total": 5,
+   "arm_read_T_median": 46126,
+   "arm_read_D_median": 10,
+   "arm_read_XL_median": 18,
+   "wep_read_T_median": 45457.5,
+   "wep_read_D_median": 10,
+   "wep_read_XL_median": 17.0,
+   "targets": [
+    [
+     "cloak",
+     173
+    ],
+    [
+     "helm",
+     157
+    ],
+    [
+     "gloves",
+     110
+    ],
+    [
+     "boots",
+     110
+    ],
+    [
+     "body",
+     75
+    ],
+    [
+     "shirt",
+     46
+    ],
+    [
+     "shield",
+     41
+    ],
+    [
+     "?",
+     9
+    ]
+   ],
+   "conf_targets": [
+    [
+     "?",
+     44
+    ],
+    [
+     "cloak",
+     27
+    ],
+    [
+     "boots",
+     26
+    ],
+    [
+     "gloves",
+     13
+    ],
+    [
+     "helm",
+     13
+    ],
+    [
+     "shield",
+     9
+    ]
+   ],
+   "while_vs_moment": {
+    "while": 323,
+    "moment": 398
+   },
+   "armor_bursts": 119,
+   "armor_burst_start_hist": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     52
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     3,
+     29
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "armor_burst_end_hist": [
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     4,
+     55
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "armor_burst_reads_hist": [
+    [
+     1,
+     89
+    ],
+    [
+     2,
+     19
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     14,
+     1
+    ]
+   ],
+   "armor_burst_examples": [
+    [
+     3,
+     5,
+     1
+    ],
+    [
+     2,
+     4,
+     1
+    ],
+    [
+     0,
+     5,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     4,
+     3
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     0,
+     4,
+     3
+    ],
+    [
+     0,
+     4,
+     4
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     2,
+     4,
+     2
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     1
+    ]
+   ],
+   "weapon_bursts": 31,
+   "weapon_burst_start_hist": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "weapon_burst_end_hist": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "weapon_burst_reads_hist": [
+    [
+     1,
+     27
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "pieces_worn_at_read": [
+    [
+     0,
+     233
+    ],
+    [
+     1,
+     200
+    ],
+    [
+     2,
+     95
+    ],
+    [
+     3,
+     57
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     5,
+     62
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "cloak_on_at_read": {
+    "true": 177,
+    "false": 512
+   },
+   "stripped_within_200_turns": [
+    681,
+    689
+   ],
+   "scroll_stack_buc": {
+    "unknown": 4,
+    "blessed": 189,
+    "uncursed": 21,
+    "cursed": 1
+   },
+   "dipped_scroll_before_read_600": [
+    271,
+    689
+   ],
+   "dips": [
+    [
+     [
+      "dip_bless",
+      "potion"
+     ],
+     1130
+    ],
+    [
+     [
+      "dip_bless",
+      "other scroll"
+     ],
+     485
+    ],
+    [
+     [
+      "dip_bless",
+      "weapon/other"
+     ],
+     396
+    ],
+    [
+     [
+      "dip_bless",
+      "ring/amulet"
+     ],
+     366
+    ],
+    [
+     [
+      "dip_bless",
+      "tool"
+     ],
+     159
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of enchant weapon"
+     ],
+     131
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of enchant armor"
+     ],
+     124
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of remove curse"
+     ],
+     100
+    ],
+    [
+     [
+      "dip_bless",
+      "stone/gem"
+     ],
+     96
+    ],
+    [
+     [
+      "dip_bless",
+      "wand"
+     ],
+     91
+    ],
+    [
+     [
+      "dip_bless",
+      "container"
+     ],
+     90
+    ],
+    [
+     [
+      "dip_bless",
+      "unicorn horn"
+     ],
+     85
+    ],
+    [
+     [
+      "dip_bless",
+      "spellbook"
+     ],
+     38
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (gloves)"
+     ],
+     31
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (cloak)"
+     ],
+     20
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (boots)"
+     ],
+     18
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (body)"
+     ],
+     12
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (helm)"
+     ],
+     10
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (shirt)"
+     ],
+     10
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (shield)"
+     ],
+     8
+    ]
+   ],
+   "dip_bless_T_median": 49410.0,
+   "dip_unc_T_median": null,
+   "games_with_dip_bless": 163,
+   "dip_bless_total": 3400
+  },
+  "near": {
+   "games_with_any_enchant_armor_read": 91,
+   "games": 408,
+   "arm_reads_total": 403,
+   "wep_reads_total": 242,
+   "arm_reads_per_game_median_among_readers": 3,
+   "confused_reads_total": 73,
+   "games_with_confused_read": 17,
+   "cursed_black_total": 8,
+   "arm_read_T_median": 21547,
+   "arm_read_D_median": 10.5,
+   "arm_read_XL_median": 13,
+   "wep_read_T_median": 18493.0,
+   "wep_read_D_median": 7.0,
+   "wep_read_XL_median": 12.0,
+   "targets": [
+    [
+     "gloves",
+     80
+    ],
+    [
+     "cloak",
+     77
+    ],
+    [
+     "helm",
+     73
+    ],
+    [
+     "boots",
+     65
+    ],
+    [
+     "body",
+     53
+    ],
+    [
+     "shirt",
+     41
+    ],
+    [
+     "shield",
+     13
+    ],
+    [
+     "?",
+     1
+    ]
+   ],
+   "conf_targets": [
+    [
+     "boots",
+     34
+    ],
+    [
+     "gloves",
+     14
+    ],
+    [
+     "cloak",
+     12
+    ],
+    [
+     "helm",
+     10
+    ],
+    [
+     "?",
+     2
+    ],
+    [
+     "shield",
+     1
+    ]
+   ],
+   "while_vs_moment": {
+    "moment": 162,
+    "while": 241
+   },
+   "armor_bursts": 100,
+   "armor_burst_start_hist": [
+    [
+     -3,
+     2
+    ],
+    [
+     -2,
+     1
+    ],
+    [
+     -1,
+     2
+    ],
+    [
+     0,
+     52
+    ],
+    [
+     1,
+     19
+    ],
+    [
+     2,
+     13
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "armor_burst_end_hist": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     17
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     3,
+     27
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "armor_burst_reads_hist": [
+    [
+     1,
+     77
+    ],
+    [
+     2,
+     20
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "armor_burst_examples": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     5,
+     2
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     2,
+     5,
+     1
+    ],
+    [
+     0,
+     0,
+     3
+    ]
+   ],
+   "weapon_bursts": 25,
+   "weapon_burst_start_hist": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "weapon_burst_end_hist": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "weapon_burst_reads_hist": [
+    [
+     1,
+     22
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "pieces_worn_at_read": [
+    [
+     0,
+     116
+    ],
+    [
+     1,
+     122
+    ],
+    [
+     2,
+     39
+    ],
+    [
+     3,
+     23
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "cloak_on_at_read": {
+    "true": 103,
+    "false": 247
+   },
+   "stripped_within_200_turns": [
+    320,
+    350
+   ],
+   "scroll_stack_buc": {
+    "blessed": 68,
+    "uncursed": 24,
+    "unknown": 9
+   },
+   "dipped_scroll_before_read_600": [
+    166,
+    350
+   ],
+   "dips": [
+    [
+     [
+      "dip_bless",
+      "potion"
+     ],
+     312
+    ],
+    [
+     [
+      "dip_bless",
+      "other scroll"
+     ],
+     299
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of enchant armor"
+     ],
+     80
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of enchant weapon"
+     ],
+     67
+    ],
+    [
+     [
+      "dip_bless",
+      "weapon/other"
+     ],
+     64
+    ],
+    [
+     [
+      "dip_bless",
+      "stone/gem"
+     ],
+     61
+    ],
+    [
+     [
+      "dip_bless",
+      "tool"
+     ],
+     60
+    ],
+    [
+     [
+      "dip_bless",
+      "ring/amulet"
+     ],
+     56
+    ],
+    [
+     [
+      "dip_bless",
+      "container"
+     ],
+     50
+    ],
+    [
+     [
+      "dip_bless",
+      "unicorn horn"
+     ],
+     37
+    ],
+    [
+     [
+      "dip_bless",
+      "scroll of remove curse"
+     ],
+     37
+    ],
+    [
+     [
+      "dip_bless",
+      "spellbook"
+     ],
+     30
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (shield)"
+     ],
+     7
+    ],
+    [
+     [
+      "dip_bless",
+      "wand"
+     ],
+     6
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (boots)"
+     ],
+     4
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (cloak)"
+     ],
+     4
+    ],
+    [
+     [
+      "dip_bless",
+      "worn armor piece (gloves)"
+     ],
+     2
+    ]
+   ],
+   "dip_bless_T_median": 19939.5,
+   "dip_unc_T_median": null,
+   "games_with_dip_bless": 151,
+   "dip_bless_total": 1176
+  },
+  "evaporations_armor": [
+   [
+    "Eol01",
+    "asc",
+    "armor",
+    "pair of leather gloves",
+    43557,
+    11,
+    "Your pair of leather gloves violently glows silver for a while, then evaporates."
+   ],
+   [
+    "Hickman",
+    "near",
+    "armor",
+    "helm of brilliance",
+    56986,
+    3,
+    "Your helm of brilliance violently glows silver for a while, then evaporates."
+   ],
+   [
+    "Hickman",
+    "near",
+    "armor",
+    "helm of brilliance",
+    57782,
+    3,
+    "Your helm of brilliance violently glows silver for a while, then evaporates."
+   ],
+   [
+    "Hickman",
+    "near",
+    "armor",
+    "helm of brilliance",
+    57793,
+    3,
+    "Your helm of brilliance violently glows silver for a while, then evaporates."
+   ],
+   [
+    "PawnOfGerald",
+    "near",
+    "armor",
+    "cloak of protection",
+    24637,
+    12,
+    "Your cloak of protection violently glows silver for a while, then evaporates."
+   ],
+   [
+    "Spelric",
+    "asc",
+    "armor",
+    "pair of gauntlets of power",
+    71002,
+    12,
+    "Your pair of gauntlets of power violently glows silver for a while, then evapora"
+   ],
+   [
+    "androo",
+    "asc",
+    "armor",
+    "silver dragon scale mail",
+    4968,
+    7,
+    "Your silver dragon scale mail violently glows for a moment."
+   ],
+   [
+    "jannesarvikivi",
+    "near",
+    "armor",
+    "set of gray dragon scales",
+    43796,
+    null,
+    "Your set of gray dragon scales violently glows silver for a while, then evaporat"
+   ],
+   [
+    "jdjenk",
+    "near",
+    "armor",
+    "cloak of magic resistance",
+    25596,
+    26,
+    "Your cloak of magic resistance violently glows silver for a while, then"
+   ],
+   [
+    "rschaff",
+    "asc",
+    "armor",
+    "pair of gauntlets of dexterity",
+    62675,
+    4,
+    "Your pair of gauntlets of dexterity violently glows silver for a moment."
+   ],
+   [
+    "unknownuser",
+    "near",
+    "armor",
+    "small shield",
+    16738,
+    19,
+    "Your small shield violently glows silver for a while, then evaporates."
+   ],
+   [
+    "unknownuser",
+    "near",
+    "armor",
+    "small shield",
+    16739,
+    19,
+    "Your small shield violently glows silver for a while, then evaporates."
+   ],
+   [
+    "zwarf",
+    "asc",
+    "armor",
+    "Hawaiian shirt",
+    40488,
+    22,
+    "Your Hawaiian shirt violently glows silver for a while, then evaporates."
+   ]
+  ],
+  "evaporations_weapon": [
+   [
+    "Spelric",
+    "asc",
+    "silver spear",
+    70837,
+    12,
+    "Your silver spear violently glows blue for a while and then evaporates."
+   ],
+   [
+    "Spelric",
+    "asc",
+    "27 elven daggers",
+    70929,
+    12,
+    "Your 27 elven daggers violently glow blue for a while and then evaporate."
+   ],
+   [
+    "Spelric",
+    "asc",
+    "13 elven daggers",
+    70932,
+    12,
+    "Your 13 elven daggers violently glow blue for a while and then evaporate."
+   ]
+  ]
+ },
+ "end_state_dumplogs": {
+  "asc": {
+   "games": 383,
+   "body": {
+    "worn_pct": 96,
+    "n": 367,
+    "mean": 3.83,
+    "pct_le2": 4,
+    "pct_3": 8,
+    "pct_4": 88,
+    "pct_ge5": 1
+   },
+   "cloak": {
+    "worn_pct": 99,
+    "n": 380,
+    "mean": 3.68,
+    "pct_le2": 8,
+    "pct_3": 12,
+    "pct_4": 78,
+    "pct_ge5": 2
+   },
+   "shirt": {
+    "worn_pct": 90,
+    "n": 345,
+    "mean": 4.3,
+    "pct_le2": 2,
+    "pct_3": 3,
+    "pct_4": 57,
+    "pct_ge5": 37
+   },
+   "helm": {
+    "worn_pct": 90,
+    "n": 346,
+    "mean": 4.39,
+    "pct_le2": 10,
+    "pct_3": 7,
+    "pct_4": 50,
+    "pct_ge5": 33
+   },
+   "gloves": {
+    "worn_pct": 98,
+    "n": 375,
+    "mean": 3.78,
+    "pct_le2": 7,
+    "pct_3": 9,
+    "pct_4": 80,
+    "pct_ge5": 5
+   },
+   "boots": {
+    "worn_pct": 99,
+    "n": 379,
+    "mean": 3.7,
+    "pct_le2": 7,
+    "pct_3": 11,
+    "pct_4": 81,
+    "pct_ge5": 1
+   },
+   "shield": {
+    "worn_pct": 32,
+    "n": 123,
+    "mean": 3.65,
+    "pct_le2": 10,
+    "pct_3": 15,
+    "pct_4": 69,
+    "pct_ge5": 7
+   },
+   "pieces_mean": 3.92,
+   "pieces_ge4_pct": 85,
+   "proofed_pct": 59,
+   "greased_pct": 21,
+   "total_median": 24,
+   "weapon_n": 337,
+   "weapon_mean": 6.23,
+   "weapon_pct": {
+    "le2": 3,
+    "3-4": 2,
+    "5-6": 52,
+    "ge7": 43
+   }
+  },
+  "near": {
+   "games": 571,
+   "body": {
+    "worn_pct": 82,
+    "n": 466,
+    "mean": 2.54,
+    "pct_le2": 44,
+    "pct_3": 15,
+    "pct_4": 39,
+    "pct_ge5": 2
+   },
+   "cloak": {
+    "worn_pct": 88,
+    "n": 502,
+    "mean": 2.17,
+    "pct_le2": 50,
+    "pct_3": 16,
+    "pct_4": 34,
+    "pct_ge5": 1
+   },
+   "shirt": {
+    "worn_pct": 43,
+    "n": 244,
+    "mean": 3.69,
+    "pct_le2": 14,
+    "pct_3": 10,
+    "pct_4": 52,
+    "pct_ge5": 25
+   },
+   "helm": {
+    "worn_pct": 85,
+    "n": 488,
+    "mean": 2.52,
+    "pct_le2": 47,
+    "pct_3": 12,
+    "pct_4": 27,
+    "pct_ge5": 14
+   },
+   "gloves": {
+    "worn_pct": 87,
+    "n": 499,
+    "mean": 2.3,
+    "pct_le2": 49,
+    "pct_3": 15,
+    "pct_4": 34,
+    "pct_ge5": 2
+   },
+   "boots": {
+    "worn_pct": 85,
+    "n": 486,
+    "mean": 1.99,
+    "pct_le2": 55,
+    "pct_3": 13,
+    "pct_4": 31,
+    "pct_ge5": 1
+   },
+   "shield": {
+    "worn_pct": 38,
+    "n": 218,
+    "mean": 1.89,
+    "pct_le2": 55,
+    "pct_3": 22,
+    "pct_4": 20,
+    "pct_ge5": 3
+   },
+   "pieces_mean": 2.39,
+   "pieces_ge4_pct": 39,
+   "proofed_pct": 34,
+   "greased_pct": 12,
+   "total_median": 13,
+   "weapon_n": 475,
+   "weapon_mean": 4.48,
+   "weapon_pct": {
+    "le2": 22,
+    "3-4": 18,
+    "5-6": 39,
+    "ge7": 20
+   }
+  },
+  "near_maxlvl_ge40": {
+   "games": 212,
+   "pieces_mean": 3.32,
+   "pieces_ge4_pct": 63
+  }
+ }
+}
