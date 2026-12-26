@@ -1,0 +1,52 @@
+## The Quest {#quest}
+
+<!-- audit
+2026-12-26 data: data/late1-summary.md and data/late1-summary.json (stage timing from 954 dumplog livelogs; quest tables; arrival kit from ttyrec recordings), data/late1-spot.md (12 random detections per detector), data/late2-timeline.json (order of Quest against Medusa and Gehennom). Cohort: 383 ascenders and 570 near-ascenders (killed Medusa, entered Gehennom or reached Dlvl 20, did not ascend). Shares come from whole-game livelogs; arrival kit, time per level and danger per level come from partial recordings (22 and 49 games at Home 1), so they are lower bounds or small samples and the text says so.
+2026-12-26 caveats: the late1 screen-message detectors (quest text, arrival) were spot-checked by reading 12 random hits each (data/late1-spot.md) but their precision was NOT measured, and nothing here was replayed on screen frames. "First arrival seen" is the first arrival inside a recording, not the first arrival in the game: for ascenders the median turn is 35,500 against a median first entry of 24,050 in the livelog, so most of their arrival rows are later visits. The XL figures in the stage table are rank-title lower bounds (10, 14, 18 ...), not exact levels, so I use them only as "at least 14".
+2026-12-26 C source (nethack-c/upstream, re-read for this chapter):
+- quest.c: MIN_QUEST_LEVEL 14 and MIN_QUEST_ALIGN 20 (quest.h). chat_with_leader: below XL 14 the leader says the "badlevel" text, then expulsion(FALSE) sends you back to the main dungeon; alignment record under 20 (is_pure returns 0) gives "badalign" and the same expulsion; neither sets pissed_off, so you can return. A hero whose current alignment differs from the original (is_pure -1) gets "banished", pissed_off is set and the leader never speaks again. expulsion(FALSE) does not remove the portal.
+- pray.c offer_different_alignment_altar: a corpse offered on another god's altar while your alignment record is negative (ugod_is_angry, corrected in the second pass; it is not the god's anger) converts you (uchangealign, Luck -3, prayer timeout +300). That is the road to is_pure -1.
+- makemon.c m_initinv: the quest nemesis (MS_NEMESIS) is given the Bell of Opening; mkobj.c gives the Bell 3 charges; quest.c finish_quest and dat/*-goal.lua: the artifact is the other prize. The quest dungeon is "base 5, range 2" in dat/dungeon.lua and dungeon.c sets the level count to base + rn2(range): 5 or 6 levels, matching the deepest level seen (5 in 197 ascender games, 6 in 185).
+- spell.c deadbook: the invocation needs the Bell (u.uhave.bell), so the Quest is not optional for a winning game.
+2026-12-26 computed here from data/late2-timeline.json (tools/brief_late_data.py): Medusa killed before the Bell in 247 of 379 ascender games (65%) and 195 of 355 near-ascender games; Bell before Gehennom entry in 263 of 382 ascender games (69%, matching late1). Portal level (Dlvl) from data/late1-summary.json quest_arrival.portal_level: ascenders 8:1, 11:1, 12:3, 13:4, 14:7, 15:4, 16:1, 40:1 (the 40 is a level-change artefact I did not chase).
+LEFT OUT as unverified: which quest monsters kill near-ascenders (kill tables count what the hero killed, not what killed the hero); why a near-ascender stopped at Home 1 (the data cannot tell XL, alignment, death and quitting apart); whether the nemesis is more dangerous at the goal level than the levels above it.
+2026-12-26 recheck (second pass): quest portal level is oracle level (Dlvl 5 to 9, dungeon.lua base 5 range 5) plus 6 or 7 (branch base 6 range 2), so Dlvl 11 to 16 always; the recorded 8 and 40 are tooling artefacts and the 20-of-22 line was dropped. quest.c ok_to_quest is true when got_quest or got_thanks and is_pure > 0, or when the leader was killed. do.c: "A mysterious force prevents you from descending" on the first quest level until ok_to_quest. pray.c ugod_is_angry is u.ualign.record < 0 (not ugangr), so the conversion needs a negative record. artifact.c: the Tsurugi cuts a normal-size hero in half when the to-hit die shows 1 (1 in 20 hits), damage set to twice current HP. quest.c finish_quest: presenting the artifact fully identifies it and sets qcompleted; the Bell comes from the nemesis (makemon.c), not the leader. The leader stays reachable by a banished hero only if the leader is killed.
+2026-12-26 data added: data/nemesis-summary.md (recorded nemesis fights: 11 ascender and 15 near-ascender fights on tape, six Samurai fights read from per-piece message tables; no frame replay) and data/rolegroups-summary.md section 7 and 10 (Fighter near-ascenders reach the Quest earlier; intervals touch at the Quest). Review fixes: the ascender rows (100% by definition) and the arrival-kit panel were removed from the figure and text; the advice no longer rests on the XL 13 first-arrival kit, which is 49 recordings and not the 103 who stopped on the first level. The late1 detectors have no screen-replay precision (spot-checked only, data/late1-spot.md).
+TODO-data: none needed for the text as written. Samurai nemesis question answered from data/nemesis-summary.md: too few fights on tape (6) for statistics, text says so.
+-->
+
+{{figure:quest-progress}}
+
+*Nine in ten near-ascenders enter the Quest and two in three finish it; one in five of those who enter never gets past the first level.*
+
+The Quest is where the Bell of Opening comes from, and the invocation needs the Bell, so no one wins without it. By definition every ascender finishes it, so the numbers here are about the others: a near-ascender is a game that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend.
+
+### What the leader wants
+
+The portal is on Dlvl 11 to 16, always: the Oracle is on 5 to 9 and the portal sits six or seven levels below it. The first time you arrive on that level you get a faint telepathic message. The portal puts you on the Quest's home level (Home 1), where the leader waits.
+
+The leader wants experience level 14 and an alignment record of at least 20. Below either he sends you back to the dungeon, at no cost, and the portal stays open. Until he has accepted you, "a mysterious force prevents you from descending" at the first level's stairs, so the visit is not optional. A first look costs nothing; then leave and come back when you qualify.
+
+One thing is not forgiven. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. With a record of zero or more the offering does not convert you. You would normally be under 20 anyway, so there is no reason to do it.
+
+### What the Quest gives you
+
+The Quest has five or six levels, with the nemesis and the artifact on the last. The nemesis carries the Bell: kill him and take it. The artifact is yours to keep, and carrying it back to the leader identifies it and ends the Quest, but the Bell does not come from the leader.
+
+The nemesis is a fight of its own. In the recordings that caught one (11 ascender and 15 near-ascender fights, out of 794 recorded games), ascenders arrived at about AC -21 and near-ascenders at -16, and ascenders stayed near full hit points (lowest point 92% of the maximum, against 75%). Five of the 15 near-ascender fights ended with the hero dead. Twelve of the 460 recorded near-ascender games ended at the nemesis's hands. The best-recorded case is the Samurai, six fights on tape. His nemesis picks up the Tsurugi of Muramasa if it lies on the floor and wields it, and teleports to the hero again and again. Each hit with the Tsurugi cuts a normal-size hero in half one time in twenty, whatever the armor, and an amulet of life saving is the only thing that stops it. Of those six, a hero at AC -2 took 15 to 27 hit points a round, and another died to the cut from 147 of 160 hit points. Six fights are too few for a rate: the recordings do not show how the Samurai ascenders who are not on tape avoided him.
+
+### What the numbers say
+
+Ascenders enter the Quest at a median of turn 24,050 and near-ascenders at 20,250; 90% of near-ascenders enter at all. The leader accepts the median ascender at turn 32,400, a median of 7,300 turns after the first step through the portal (quartiles 350 to 13,400). The long gap suggests the look-in-and-return pattern above, but the data cannot tell waiting from walking away. Once accepted, the Quest takes about 1,300 turns from access to the Bell for both groups (quartiles 890 to 2,480 for ascenders).
+
+Of near-ascenders who enter, 80% are accepted and 72% finish. The other 20% never leave the first level: 103 of 513 games. The data cannot say why: low level, low alignment, death and quitting look the same in it. Where the recordings catch the leader sending the hero away for being too low, it was at about XL 12 in both groups (2 ascender and 5 near-ascender games).
+
+The order against the rest of the game is loose. Ascenders enter the Quest before killing Medusa in 79% of games, but finish it after Medusa in 65%, and 31% walk into the Valley with the Bell still to fetch. Between Medusa and the Valley the median is 3,800 turns. Among the fighter roles, near-ascenders reached the Quest earlier than ascenders did (turn 18,700 against 23,350, intervals touching), and the other role groups show no such gap; that fits arriving underprepared, but it is a correlation.
+
+In the recordings the hero's hit points fell below a third of the maximum on the fifth Quest level in 1 of 16 ascender games and 10 of 31 near-ascender games, and on the sixth in 0 of 10 against 9 of 11. The samples are small and partial, and ascenders cannot have died there, so the comparison is not like for like. What it does say is that the last two levels are where hit points collapse.
+
+### What to do
+
+Stand in front of the leader once when you find the portal, then forget the Quest until you are XL 14 or better and in good standing; below XL 14 you gain nothing by going down. Go stronger than that if you can: the fifth and sixth levels are the dangerous ones.
+
+Fetch the Bell before you go below the Castle if you can. The Valley is on Dlvl 26 to 30 and the portal on 11 to 16, so from the Valley it is a climb of 10 to 19 levels to get back to it. Never offer a corpse at another god's altar.
