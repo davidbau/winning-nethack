@@ -35,40 +35,40 @@ for k in ('bottom_first', 'soko_prize_first', 'interleave', 'soko_before_town', 
     rows.append((c['label'], c['n'], c['share'], {e: c['med_' + e] for e in 'MTSEP'}))
 x0, x1, hi = 20, W - 20, 22000
 sx = lambda t: x0 + (x1 - x0) * t / hi
-KIND = dict(M=('M', GOOD), T=('T', GOOD), E=('E', GOOD), S=('S', ACCENT), P=('P', ACCENT))
-b = title(W, 'Between the Mines and Sokoban', 'Median turn of each first arrival, by route pattern, ascenders')
-y = 62
+MINES, SOKO = '#8a5a2b', '#3a6ea5'
+KIND = dict(M=('M', MINES), T=('T', MINES), E=('E', MINES), S=('S', SOKO), P=('P', SOKO))
+b = title(W, 'Between the Mines and Sokoban')
+y = 54
 for k, (nm, c) in zip('MTSEP', [('entered the Mines', GOOD), ('reached Minetown', GOOD), ('entered Sokoban', ACCENT),
                                  ("Mines' End luckstone", GOOD), ('Sokoban prize', ACCENT)]):
     pass
 lx = 20
-for k, nm in [('M', 'Mines entered'), ('T', 'Minetown'), ('S', 'Sokoban entered'), ('E', "Mines' End luckstone"), ('P', 'Sokoban prize')]:
+for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('S', 'Sokoban'), ('E', "Mines' End luckstone"), ('P', 'Sokoban prize')]:
     ch, col = KIND[k]
-    b += f'<circle cx="{lx + 7}" cy="{y}" r="7" fill="{col}"/>' + text(lx + 7, y + 4, ch, 10.5, '#fffff8', 'middle', 700)
-    b += text(lx + 19, y + 4, nm, 12.5)
-    lx += 19 + 7.2 * len(nm) + 18
-y += 22
+    b += f'<circle cx="{lx + 9}" cy="{y}" r="9" fill="{col}"/>' + text(lx + 9, y + 5, ch, 12.5, '#fffff8', 'middle', 700)
+    b += text(lx + 24, y + 5, nm, 15.5)
+    lx += 24 + 7.3 * len(nm) + 14
+y += 28
 top = y
-rh = 58
+rh = 70
 n = len(rows)
 for t in range(0, hi + 1, 5000):
     b += f'<line x1="{sx(t):.1f}" y1="{top + 12}" x2="{sx(t):.1f}" y2="{top + n * rh + 6}" stroke="{RULE}" stroke-width=".6"/>'
-    b += text(sx(t), top + 6, f'{t:,}', 11.5, MUTED, 'middle')
+    b += text(sx(t), top + 6, f'{t:,}', 14, MUTED, 'middle')
 y = top + 14
 for i, (lab, cnt, share, med) in enumerate(rows):
     ry = y + i * rh
     head = i == 0
-    b += text(x0, ry + 14, lab, 13.5, INK, weight=700 if head else 400)
-    b += text(x1, ry + 14, f'{cnt} games' + ('' if head else f', {share:.0f}%'), 12.5, MUTED, 'end')
+    b += text(x0, ry + 16, lab, 16.5, INK, weight=700 if head else 400)
+    b += text(x1, ry + 16, f'{cnt} games' + ('' if head else f', {share:.0f}%'), 15, MUTED, 'end')
     pts = sorted(((t, k) for k, t in med.items() if t is not None))
-    cy = ry + 36
+    cy = ry + 44
     b += f'<line x1="{sx(pts[0][0]):.1f}" y1="{cy}" x2="{sx(pts[-1][0]):.1f}" y2="{cy}" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
     for t, k in pts:
         ch, col = KIND[k]
-        b += f'<circle cx="{sx(t):.1f}" cy="{cy}" r="8" fill="{col}" stroke="#fffff8" stroke-width="1.5"/>' + text(sx(t), cy + 4, ch, 11.5, '#fffff8', 'middle', 700)
+        b += f'<circle cx="{sx(t):.1f}" cy="{cy}" r="11" fill="{col}" stroke="#fffff8" stroke-width="1.5"/>' + text(sx(t), cy + 5, ch, 14, '#fffff8', 'middle', 700)
     if not head:
         b += f'<line x1="{x0}" y1="{ry - 5}" x2="{x1}" y2="{ry - 5}" stroke="{RULE}" stroke-width=".5"/>'
 h = y + n * rh + 8
-b += text(x0, h + 6, 'Turn number on the status line. Each ascender is counted once, by the order of their first arrivals.', 11.5, MUTED, style='font-style="italic"')
-open('brief/figures/dungeon-paths.svg', 'w').write(svg(W, h + 16, b, 'Route patterns between the Mines and Sokoban'))
+open('brief/figures/dungeon-paths.svg', 'w').write(svg(W, h - 4, b, 'Route patterns between the Mines and Sokoban'))
 print('ok')
