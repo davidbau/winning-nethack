@@ -126,16 +126,25 @@
  {
   "id": "travel",
   "chapter": "01-nethackrc",
-  "piece": "Drastanta-1795484323.ttyrec",
-  "t_lo": 5694,
-  "t_hi": 5712,
-  "mode": "anim",
-  "key": "Where do you want to travel to",
-  "before": 0,
-  "after": 6,
-  "max": 10,
-  "caption": "Travel: press underscore, move the cursor, press the dot or comma, and the hero walks there.",
-  "alt": "Animation of the travel command prompt and the hero walking."
+  "piece": "Drastanta-1793827231.ttyrec",
+  "mode": "range",
+  "ranges": [
+   [
+    2909,
+    2934
+   ],
+   [
+    3123,
+    3133
+   ]
+  ],
+  "max": 45,
+  "d_lead": 0.4,
+  "d_prompt": 1.0,
+  "d_walk": 0.09,
+  "d_end": 1.2,
+  "caption": "Travel: press underscore, then > or < to put the cursor on the stairs, then the period key, and the hero walks there. It does it twice, in opposite directions.",
+  "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back."
  },
  {
   "id": "marker-write",

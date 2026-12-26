@@ -190,53 +190,674 @@ through doors, <code>x</code> and <code>X</code> through unexplored
 spots, and <code>a</code> and <code>A</code> through anything notable.
 If something interrupts a trip, the cursor starts on the old
 destination.</p>
-<div class="scene anim " id="scene-travel" role="img" aria-label="Animation of the travel command prompt and the hero walking." data-delays='[0.35, 1.2]' data-key="1"><pre class="frame">Where do you want to travel to?  (For instructions type a &#x27;?&#x27;)                 
-                                                                               
-                                    <span style="color:#c89a4f">┌───────┐</span>                  <span style="color:#c89a4f">┌──┐</span>            
-                         <span style="color:#c89a4f">┌──┐</span>    <span style="color:#c89a4f">┌──┘</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">└┐┌──┐</span>             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-                      <span style="color:#c89a4f">┌──┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>  <span style="color:#c89a4f">┌─┘</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">····</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">└┐</span>            <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-                     <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└┐</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">*·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·········</span><span style="color:#c89a4f">└──┐</span>        <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-               <span style="color:#c89a4f">┌─┐┌──┘</span>···<span style="color:#9a9ab5">····</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">│%┌─┘└──┘└─┐</span><span style="color:#9a9ab5">·······^··</span><span style="color:#c89a4f">│</span>        <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└─────┐</span>      
-             <span style="color:#c89a4f">┌─┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┘</span>········<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>        <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">········</span><span style="color:#c89a4f">└────┬─</span>#<span style="color:#c89a4f">┬┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">│</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">······</span>·········<span style="color:#c89a4f">└─┘</span>+<span style="color:#c89a4f">└┐</span>         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">─</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>#<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">├─┐</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">│</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··········</span>··········<span style="color:#c89a4f">└─┐</span>       <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#4fc0c0">)</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌────┐</span><span style="color:#9a9ab5">······</span><span style="color:#c89a4f">┌┘</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span>········<span style="color:#c060c0">!</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">····</span><span style="color:#c89a4f">│</span>    <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└</span>  <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-        <span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└──┘</span><span style="color:#9a9ab5">··········</span><span style="color:#c89a4f">┌├──</span>···<span style="color:#000000;background:#4fc0c0">[</span>····<span style="color:#c89a4f">└──┐┌──┐</span>  <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">··</span><span style="color:#000000;background:#c89a4f">[</span><span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">└</span>#<span style="color:#9a9ab5">·····</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-         <span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">··············</span><span style="color:#c89a4f">└┘</span>···········<span style="color:#9a9ab5">)</span>·<span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>   <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">······</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·················</span><span style="color:#c89a4f">─</span>·<span style="color:#9a9ab5">)</span>······<span style="color:#000000;background:#4fc0c0">(</span><span class="cur" style="color:#ffffff">@</span>·····<span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>#<span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">┌───┐</span> 
-         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span>··················<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┐</span>    <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>     <span style="color:#c89a4f">└──┘└─</span>#  #<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┐│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span> 
-       <span style="color:#c89a4f">└─┴─</span>······················<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌─┘</span> <span style="color:#c89a4f">└─┘│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>    <span style="color:#c89a4f">└───</span>             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┤</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└┐</span>
-     <span style="color:#c89a4f">┐</span>·······*·········<span style="color:#86a6ff">`</span>·······<span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span>      <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>                    <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">├┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│├─</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span>
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span> <span style="color:#c89a4f">──</span>··················<span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└</span>      <span style="color:#c89a4f">└──┘</span>                    <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">┌┘</span>
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span>····················<span style="color:#9a9ab5">·········</span><span style="color:#c89a4f">└</span>                            <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span> 
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span>  <span style="color:#c89a4f">┌─┐</span>·<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┐</span>········<span style="color:#9a9ab5">············</span><span style="color:#c89a4f">│</span>                           <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘</span> 
-     <span style="color:#c89a4f">└─</span>    <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘└┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┘</span>                           <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┘└─┘</span>  
-            <span style="color:#c89a4f">└─┘</span>  <span style="color:#c89a4f">└─┘└─┴──┘└─┘└─┴─┘──┘</span>                              <span style="color:#c89a4f">└─┴──┘</span>      
-[<span style="color:#000000;background:#c8c8c8">Hero      the Ninja           </span>] St:16 Dx:18 Co:20 In:9 Wi:8 Ch:7 Lawful       
-Dlvl:9 $:56 HP:99(99) Pw:36(36) AC:0 Xp:9 T:5700                               </pre><pre class="frame key">a rotted oilskin cloak                                                         
-                                                                               
-                                    <span style="color:#c89a4f">┌───────┐</span>                  <span style="color:#c89a4f">┌──┐</span>            
-                         <span style="color:#c89a4f">┌──┐</span>    <span style="color:#c89a4f">┌──┘</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">└┐┌──┐</span>             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-                      <span style="color:#c89a4f">┌──┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>  <span style="color:#c89a4f">┌─┘</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">····</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">└┐</span>            <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-                     <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└┐</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">*·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·········</span><span style="color:#c89a4f">└──┐</span>        <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>            
-               <span style="color:#c89a4f">┌─┐┌──┘</span>···<span style="color:#9a9ab5">····</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">│%┌─┘└──┘└─┐</span><span style="color:#9a9ab5">·······^··</span><span style="color:#c89a4f">│</span>        <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└─────┐</span>      
-             <span style="color:#c89a4f">┌─┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┘</span>········<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>        <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">········</span><span style="color:#c89a4f">└────┬─</span>#<span style="color:#c89a4f">┬┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">│</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">······</span>·········<span style="color:#c89a4f">└─┘</span>+<span style="color:#c89a4f">└┐</span>         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">─</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>#<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">├─┐</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">│</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··········</span>··········<span style="color:#c89a4f">└─┐</span>       <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#4fc0c0">)</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌────┐</span><span style="color:#9a9ab5">······</span><span style="color:#c89a4f">┌┘</span> <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘</span>      
-             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span>········<span style="color:#c060c0">!</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">····</span><span style="color:#c89a4f">│</span>    <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└</span>  <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-        <span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└──┘</span><span style="color:#9a9ab5">··········</span><span style="color:#c89a4f">┌├──</span>···<span style="color:#000000;background:#4fc0c0">[</span>····<span style="color:#c89a4f">└──┐┌──┐</span>  <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">··</span><span class="cur" style="color:#000000;background:#c89a4f">[</span><span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">└</span>#<span style="color:#9a9ab5">·····</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-         <span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">··············</span><span style="color:#c89a4f">└┘</span>···········<span style="color:#9a9ab5">)</span>·<span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>   <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">······</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span>       
-         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·················</span><span style="color:#c89a4f">─</span>·<span style="color:#9a9ab5">)</span>······<span style="color:#000000;background:#4fc0c0">(</span><span style="color:#ffffff">@</span>·····<span style="color:#c89a4f">│</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└</span>     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>#<span style="color:#c89a4f">┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌</span># <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span> <span style="color:#c89a4f">┌───┐</span> 
-         <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span>··················<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┐</span>    <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span>     <span style="color:#c89a4f">└──┘└─</span>#  #<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┐│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span> 
-       <span style="color:#c89a4f">└─┴─</span>······················<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌─┘</span> <span style="color:#c89a4f">└─┘│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>    <span style="color:#c89a4f">└───</span>             <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┤</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">││</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└┐</span>
-     <span style="color:#c89a4f">┐</span>·······*·········<span style="color:#86a6ff">`</span>·······<span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span>      <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">│</span>                    <span style="color:#c89a4f">┌┘</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">├┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│├─</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">│</span>
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span> <span style="color:#c89a4f">──</span>··················<span style="color:#9a9ab5">·····</span><span style="color:#c89a4f">└</span>      <span style="color:#c89a4f">└──┘</span>                    <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">└┘</span><span style="color:#9a9ab5">···</span><span style="color:#c89a4f">┌┘</span>
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span>····················<span style="color:#9a9ab5">·········</span><span style="color:#c89a4f">└</span>                            <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">···········</span><span style="color:#c89a4f">│</span> 
-     <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span>  <span style="color:#c89a4f">┌─┐</span>·<span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┐</span>········<span style="color:#9a9ab5">············</span><span style="color:#c89a4f">│</span>                           <span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·······</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘</span> 
-     <span style="color:#c89a4f">└─</span>    <span style="color:#c89a4f">└┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┘└┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">┌┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┘</span>                           <span style="color:#c89a4f">└─┐</span><span style="color:#9a9ab5">·</span><span style="color:#c89a4f">│</span><span style="color:#9a9ab5">··</span><span style="color:#c89a4f">┌┘└─┘</span>  
-            <span style="color:#c89a4f">└─┘</span>  <span style="color:#c89a4f">└─┘└─┴──┘└─┘└─┴─┘──┘</span>                              <span style="color:#c89a4f">└─┴──┘</span>      
-[<span style="color:#000000;background:#c8c8c8">Hero      the Ninja           </span>] St:16 Dx:18 Co:20 In:9 Wi:8 Ch:7 Lawful       
-Dlvl:9 $:56 HP:99(99) Pw:36(36) AC:0 Xp:9 T:5700                               </pre><p class="cap">Travel: press underscore, move the cursor, press the dot or comma, and the hero walks there.</p></div>
+<div class="scene anim" id="scene-travel" role="img" aria-label="Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back." data-delays='[0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2, 0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2]'><pre class="frame">(For instructions type a &#x27;?&#x27;)  Move cursor to the desired destination:   
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │···········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#ffffff">@</span><span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │···········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │············##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │··&gt;········│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                           </pre><pre class="frame">(For instructions type a &#x27;?&#x27;)  Move cursor to the desired destination:   
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │···········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#ffffff">@</span><span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │···········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │············##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │··&gt;········│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │···········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#ffffff">@</span><span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │···········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │············##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │··&gt;········│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span><span class="cur" style="color:#c8c8c8">&lt;</span><span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │···········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ##<span style="color:#ffffff">#@</span>···········│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │·<span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │···········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">·</span>···········##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">·</span>·&gt;········│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1039                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">·</span>··········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         #<span style="color:#ffffff">#@</span>············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···</span>········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">·····</span>·······##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">····</span>····│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1040                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">··</span>·········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">#@#</span>············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">······</span>·····│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">··········</span>··##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1041                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">##</span>#·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">@</span>  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1042                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         <span style="color:#ffffff">@</span>  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">@</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ##<span style="color:#ffffff">##</span>  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          #<span style="color:#ffffff">#@#</span>  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1045                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          <span style="color:#ffffff">#@#</span>#  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          <span style="color:#ffffff">#</span>     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1046                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          <span style="color:#ffffff">##</span>##  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          <span style="color:#ffffff">@</span>     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          <span style="color:#ffffff">#</span>                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          <span style="color:#ffffff">#</span>     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          <span style="color:#ffffff">@</span>                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ##<span style="color:#ffffff">##</span>                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        <span style="color:#ffffff">#</span>                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        <span style="color:#ffffff">@</span>                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  <span style="color:#ffffff">##</span>                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        <span style="color:#ffffff">#</span>                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  <span style="color:#ffffff">@#</span>                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·#<span style="color:#ffffff">##</span>                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  <span style="color:#ffffff">#</span>#                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·<span style="color:#ffffff">#@#</span>                                │<span style="color:#9a9ab5">············</span>·               
+ │····<span style="color:#9a9ab5">··</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1052                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·<span style="color:#ffffff">@#</span>#                                │<span style="color:#9a9ab5">············</span>·               
+ │·····<span style="color:#9a9ab5">·</span>│                                   └────────────┘               
+ │···<span style="color:#9a9ab5">·</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1053                           </pre><pre class="frame">staircase up                                                             
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span><span style="color:#ffffff">@#</span>##                                │<span style="color:#9a9ab5">············</span>·               
+ │······│                                   └────────────┘               
+ │····&lt;·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1054                           </pre><pre class="frame">                                                                         
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │·····<span style="color:#ffffff">@</span>│                                   └────────────┘               
+ │····&lt;·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                           </pre><pre class="frame">                                                                         
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │······│                                   └────────────┘               
+ │····<span style="color:#ffffff">@</span>·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                           </pre><pre class="frame">Where do you want to travel to?  (For instructions type a &#x27;?&#x27;)           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │······│                                   └────────────┘               
+ │····<span class="cur" style="color:#ffffff">@</span>·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                           </pre><pre class="frame">Where do you want to travel to?  (For instructions type a &#x27;?&#x27;)           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │······│                                   └────────────┘               
+ │····<span style="color:#ffffff">@</span>·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │·····<span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │······│                                   └────────────┘               
+ │····<span style="color:#ffffff">@</span>·│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        <span style="color:#ffffff">#</span>                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        <span style="color:#ffffff">@</span>                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  <span style="color:#ffffff">##</span>                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        <span style="color:#ffffff">##</span>##                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        <span style="color:#ffffff">@</span>                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        <span style="color:#ffffff">#</span>                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          #<span style="color:#ffffff">#@#</span>  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">@</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ##<span style="color:#ffffff">##</span>  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###·<span style="color:#9a9ab5">···········</span>│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">·</span><span style="color:#c89a4f">(</span><span style="color:#9a9ab5">·········</span>·        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         <span style="color:#ffffff">@</span>  │<span style="color:#9a9ab5">···········</span>│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            <span style="color:#ffffff">#</span>  │<span style="color:#9a9ab5">···········</span>·##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │<span style="color:#9a9ab5">··</span>&gt;<span style="color:#9a9ab5">········</span>│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                           </pre><pre class="frame">staircase down                                                           
+                                                                         
+ ┌──────┐                                                                
+ │<span style="color:#9a9ab5">······</span>│                                 ┌─────────────┐                
+ │<span style="color:#9a9ab5">······</span>·########    ┌───────────┐        │<span style="color:#9a9ab5">·············</span>│                
+ │<span style="color:#9a9ab5">······</span>│       ##   │···········│        │<span style="color:#9a9ab5">····</span><span style="color:#4fb85a">*</span><span style="color:#9a9ab5">········</span>·###             
+ │<span style="color:#9a9ab5">······</span>│         ###············│        │<span style="color:#9a9ab5">·············</span>│  #             
+ │<span style="color:#9a9ab5">······</span>│         #  │·<span style="color:#c89a4f">(</span>··········        │<span style="color:#9a9ab5">·············</span>│  #             
+ └───·──┘         #  │···········│   ##  #<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">·············</span>│  #####┌───┐    
+    ##            #  │············##<span style="color:#9a9ab5">[</span>#####└─────────·───┘      #│<span style="color:#9a9ab5">···</span>│    
+    #          ####  │··<span class="cur" style="color:#ffffff">@</span>········│     #                     ###·<span style="color:#9a9ab5">···</span>│    
+    #          #     └───────────┘     #                     #  │<span style="color:#9a9ab5">···</span>│    
+   ##          #                       #                        │<span style="color:#9a9ab5">···</span>│    
+   #        ####                       ####                     │<span style="color:#9a9ab5">···</span>│    
+   #        #                             # ┌─────<span style="color:#c89a4f">+</span>──────┐      │<span style="color:#9a9ab5">···</span>│    
+  ##        #                             ##<span style="color:#c89a4f">#</span><span style="color:#9a9ab5">············</span>│      └───┘    
+ ┌<span style="color:#c89a4f">#</span>──<span style="color:#c89a4f">+</span>──┐  ##                               │<span style="color:#9a9ab5">············</span>│               
+ │<span style="color:#9a9ab5">·····</span><span style="color:#4fc0c0">)</span>·###                                │<span style="color:#9a9ab5">············</span>·               
+ │<span style="color:#9a9ab5">······</span>│                                   └────────────┘               
+ │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                
+ └─────<span style="color:#4fc0c0">≠</span>┘                                                                
+                                                                         
+[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful
+Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1127                           </pre><p class="cap">Travel: press underscore, then &gt; or &lt; to put the cursor on the stairs, then the period key, and the hero walks there. It does it twice, in opposite directions.</p></div>
 </section>
 <section id="farlook" class="level3">
 <h3>Farlook with <code>;</code></h3>

@@ -13,6 +13,67 @@ out = sys.argv[1]; only = set(sys.argv[2:])
 specs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scene_specs.json')))
 os.makedirs(out, exist_ok=True)
 CACHE = os.path.expanduser('~/nao/ttyrec-cache')
+def build_range(sp, path, name):
+    """mode 'range': every screen state of the record ranges sp['ranges'] ([[lo, hi], ...], inclusive record indices,
+    one range per leg), consecutive duplicates dropped. Prompt frames (turn unchanged since the leg began) are all kept;
+    walking frames are thinned to 1 in k so the whole animation has at most sp['max'] frames. Delays: sp['d_prompt'] on
+    the last prompt frame of a leg (cursor on the destination), sp['d_walk'] on walking frames, sp['d_end'] on the final
+    frame. No control div or script: the page's own player supplies them."""
+    import html as H
+    rngs = sp['ranges']
+    want = {}
+    for li, (lo, hi) in enumerate(rngs):
+        for i in range(lo, hi + 1):
+            want[i] = li
+    legs = [[] for _ in rngs]
+    rp = S.Replay(path)
+    for i, (ts, data) in enumerate(S.records(path)):
+        rp.feed(data)
+        if i in want:
+            sn = S.relayout(S.snapshot(rp.screen))
+            if sn is not None:
+                legs[want[i]].append((i, sn))
+        if i > rngs[-1][1]:
+            break
+    kinds = []   # (record, snap, 'prompt'|'walk')
+    for leg in legs:
+        t0 = S.turn_of(leg[0][1])
+        last, ent = None, []
+        for i, sn in leg:
+            key = ('\n'.join(S.text(sn, r) for r in range(24)), sn['cx'], sn['cy'])
+            if key == last:
+                continue
+            last = key
+            ent.append([i, sn, 'prompt' if S.turn_of(sn) == t0 else 'walk'])
+        ent[-1][2] = 'end'
+        kinds.append(ent)
+    npro = sum(e[2] != 'walk' for ent in kinds for e in ent)
+    nwalk = sum(e[2] == 'walk' for ent in kinds for e in ent)
+    k = 1
+    while npro + (nwalk + k - 1) // k > sp.get('max', 45):
+        k += 1
+    chosen, delays = [], []
+    for ent in kinds:
+        walk = 0
+        lastp = max(j for j, e in enumerate(ent) if e[2] == 'prompt')
+        for j, (i, sn, kind) in enumerate(ent):
+            if kind == 'walk':
+                walk += 1
+                if (walk - 1) % k:
+                    continue
+            chosen.append((i, sn))
+            delays.append(sp.get('d_end', 1.2) if kind == 'end' else sp.get('d_prompt', 1.0) if j == lastp
+                          else sp.get('d_walk', 0.09) if kind == 'walk' else sp.get('d_lead', 0.4))
+    snaps = [S.redact(sn, [name]) for _, sn in chosen]
+    frames = [S.render_frame(sn) for sn in snaps]
+    cap = sp['caption']
+    h = (f'<div class="scene anim" id="scene-{sp["id"]}" role="img" aria-label="{H.escape(sp["alt"], quote=True)}" '
+         f'data-delays=\'{json.dumps(delays)}\'>' + ''.join(frames) + f'<p class="cap">{H.escape(cap)}</p></div>\n')
+    open(f'{out}/{sp["id"]}.html', 'w').write(h)
+    json.dump([(c[0], S.turn_of(c[1])) for c in chosen], open(f'{out}/{sp["id"]}.json', 'w'))
+    print(sp['id'], len(chosen), 'frames, walking 1 in', k, [S.turn_of(c[1]) for c in chosen], len(h), 'bytes', flush=True)
+
+
 for sp in specs:
     if only and sp['id'] not in only:
         continue
@@ -21,6 +82,9 @@ for sp in specs:
         alt = path[:-4] if path.endswith('.bz2') else path + '.bz2'
         path = alt if os.path.exists(alt) else path
     name = sp['piece'].split('-')[0]
+    if sp['mode'] == 'range':
+        build_range(sp, path, name)
+        continue
     fr = S.settled(path, sp['t_lo'], sp['t_hi'], gap=sp.get('gap', 0.12))
     n0 = len(fr)
     fr = [(i, ts, sn) for i, ts, sn in fr if S.clean(sn)] if sp.get('clean', True) else fr
