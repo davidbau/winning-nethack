@@ -26,7 +26,14 @@ LETTERS = os.environ.get('PET_BY_LETTER') == '1'   # pet = any adjacent d/f/u, f
 PETSET = os.environ.get('PET_LETTERSET', 'dfu')
 MSG = os.environ.get('PET_MSG') == '1'   # pet letters per game come from pet-only messages (Your X ..., swap places with your X)
 GAMELET = set()
-def flagged(c): return (c[0] in (GAMELET if MSG else PETSET)) if LETTERS else ('u' in c[2] or 'r' in c[2])
+COMB = os.environ.get('PET_COMBINED') == '1'   # highlighted games: the highlight; others: pet-message letters or a magic whistle just before
+WH_WIN = int(os.environ.get('PET_WHISTLE_WINDOW', '20'))
+WT = []; GAMEHIL = [False]
+def flagged(c, t=None):
+    if COMB:
+        if GAMEHIL[0]: return 'u' in c[2] or 'r' in c[2]
+        return c[0] in GAMELET or (t is not None and any(0 <= t - tw <= WH_WIN for tw in WT))
+    return (c[0] in (GAMELET if MSG else PETSET)) if LETTERS else ('u' in c[2] or 'r' in c[2])
 
 HOSTILE = re.compile(r"^\W*The ([a-z][a-z -]*?) (?:bites|hits|misses|kicks|butts|claws|stings|touches|breathes|spits|grabs|slashes|swings|thrusts|bashes|pricks|gores|lashes|wraps|engulfs|tries)(?: you)?!\W*$")
 HOSTILE_ON = os.environ.get('PET_HOSTILE') == '1'
@@ -39,13 +46,14 @@ MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
 NOTMON = {'corpse', 'egg', 'eggs', 'tin', 'tins', 'figurine', 'statue', 'statues'}
 def pet_letters(pieces, role):
-    out = set(); del HT[:]; del PT[:]
+    out = set(); del HT[:]; del PT[:]; del WT[:]
     for e in pieces:
         for l in open(os.path.join(RAWN, e['path'])):
             if '"k":"m"' not in l or not ('our ' in l or HOSTILE_ON and 'The ' in l): continue
             try: r_ = json.loads(l); x = r_['x']
             except ValueError: continue
             if not x: continue
+            if 'whistling sound' in x and 'creature' in x and r_.get('t') is not None: WT.append(r_['t'])
             if HOSTILE_ON and r_.get('t') is not None:
                 h = HOSTILE.match(x)
                 if h and h.group(1) in MONL: HT.append((r_['t'], MONL[h.group(1)]))
@@ -85,11 +93,11 @@ def classify(recs, role, fromstart):
             if state == 'with': state = 'dead'
             continue
         fd, td = r['from'][1], r['to'][1]
-        pets = [c for c in r['before'] if flagged(c)]
+        pets = [c for c in r['before'] if flagged(c, t)]
         after = set()
         for item in r['after']:
             for c in item[1]:
-                if flagged(c) and abs(c[3]) <= 4 and abs(c[4]) <= 4: after.add(c[0])
+                if flagged(c, t) and abs(c[3]) <= 4 and abs(c[4]) <= 4: after.add(c[0])
         letters = {c[0] for c in pets}
         if lin is None and letters & set('df') and fd <= 4 and t < 6000: lin = sorted(letters & set('df'))[0]
         kind = None
@@ -126,7 +134,8 @@ def main():
             GAMELET = pet_letters(pieces, pieces[0]['role']) | ({ROLE_LETTER[pieces[0]['role']]} if pieces[0]['role'] in ROLE_LETTER else set('df'))
         CURGAME[0] = g
         recs, hil = run_game(pieces)
-        if LETTERS: hil = HIL_SET is None or g in HIL_SET   # letter rule: all games, or only those in the highlighted set
+        if COMB: hil = True; GAMEHIL[0] = g in HIL_SET
+        elif LETTERS: hil = HIL_SET is None or g in HIL_SET   # letter rule: all games, or only those in the highlighted set
         if not hil: continue
         nh += 1; hilgames.append(g)
         fromstart = min(e['first_T'] for e in pieces) <= 60

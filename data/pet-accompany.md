@@ -1,28 +1,28 @@
 # Pet accompaniment by Dlvl (ascenders)
 
-Ascender and near-ascender games in rawN (PET_GROUPS=ascended,near) (tty and curses layouts): 708; with the pet drawn highlighted: 230 (183 recorded from the start). Unit: every descent from each Dlvl N to a deeper level, first or later (EVERY=1 in tools/pet_accompany.py). Accompanied: a highlighted adjacent monster at departure and a highlighted monster within 4 squares on arrival (the pet_trip_h test, tools/events_fix.py). Original pet: letter lineage of the starting pet (Cav/Ran/Sam d, Wiz f, Kni u in 5.0 role.c; others the first highlighted d/f seen by Dlvl 4) while no death message (sad feeling, Your X is killed, shrieks of anguish) has been seen and the pet was with the hero or left on the level the hero is leaving. Any other accompanying pet is new. Levels 20 and deeper are pooled into one bar.
+Ascender and near-ascender games in rawN (PET_GROUPS=ascended,near) (tty and curses layouts): 708; pet drawn highlighted in 230 of them; in the others a pet is a following monster in a game with a pet-only message of its species, or just after a magic whistle (PET_COMBINED=1). Unit: every descent from each Dlvl N to a deeper level, first or later (EVERY=1 in tools/pet_accompany.py). Accompanied: a highlighted adjacent monster at departure and a highlighted monster within 4 squares on arrival (the pet_trip_h test, tools/events_fix.py). Original pet: letter lineage of the starting pet (Cav/Ran/Sam d, Wiz f, Kni u in 5.0 role.c; others the first highlighted d/f seen by Dlvl 4) while no death message (sad feeling, Your X is killed, shrieks of anguish) has been seen and the pet was with the hero or left on the level the hero is leaving. Any other accompanying pet is new. Levels 20 and deeper are pooled into one bar.
 
 | Dlvl | n | original | new | no pet | pet adjacent before | % original | % new |
 |---|---|---|---|---|---|---|---|
-| 1 | 509 | 250 | 16 | 243 | 268 | 49.1 | 3.1 |
-| 2 | 1102 | 376 | 84 | 642 | 465 | 34.1 | 7.6 |
-| 3 | 1348 | 338 | 129 | 881 | 473 | 25.1 | 9.6 |
-| 4 | 1346 | 267 | 149 | 930 | 430 | 19.8 | 11.1 |
-| 5 | 1113 | 164 | 140 | 809 | 310 | 14.7 | 12.6 |
-| 6 | 959 | 95 | 126 | 738 | 229 | 9.9 | 13.1 |
-| 7 | 728 | 53 | 101 | 574 | 159 | 7.3 | 13.9 |
-| 8 | 566 | 35 | 80 | 451 | 121 | 6.2 | 14.1 |
-| 9 | 509 | 23 | 77 | 409 | 104 | 4.5 | 15.1 |
-| 10 | 346 | 17 | 41 | 288 | 59 | 4.9 | 11.8 |
-| 11 | 250 | 9 | 23 | 218 | 32 | 3.6 | 9.2 |
-| 12 | 154 | 2 | 9 | 143 | 13 | 1.3 | 5.8 |
-| 13 | 132 | 2 | 8 | 122 | 10 | 1.5 | 6.1 |
-| 14 | 125 | 2 | 8 | 115 | 10 | 1.6 | 6.4 |
-| 15 | 126 | 1 | 3 | 122 | 4 | 0.8 | 2.4 |
-| 16 | 104 | 1 | 2 | 101 | 3 | 1.0 | 1.9 |
-| 17 | 99 | 1 | 1 | 97 | 2 | 1.0 | 1.0 |
-| 18 | 93 | 1 | 2 | 90 | 3 | 1.1 | 2.2 |
-| 19 | 87 | 1 | 1 | 85 | 2 | 1.1 | 1.1 |
-| 20+ | 1032 | 0 | 15 | 1017 | 15 | 0.0 | 1.5 |
+| 1 | 764 | 289 | 16 | 459 | 312 | 37.8 | 2.1 |
+| 2 | 1582 | 399 | 98 | 1085 | 507 | 25.2 | 6.2 |
+| 3 | 1908 | 341 | 141 | 1426 | 491 | 17.9 | 7.4 |
+| 4 | 1996 | 270 | 161 | 1565 | 449 | 13.5 | 8.1 |
+| 5 | 1668 | 167 | 156 | 1345 | 334 | 10.0 | 9.4 |
+| 6 | 1426 | 97 | 140 | 1189 | 247 | 6.8 | 9.8 |
+| 7 | 1114 | 55 | 119 | 940 | 180 | 4.9 | 10.7 |
+| 8 | 868 | 38 | 96 | 734 | 140 | 4.4 | 11.1 |
+| 9 | 812 | 25 | 93 | 694 | 122 | 3.1 | 11.5 |
+| 10 | 590 | 19 | 57 | 514 | 79 | 3.2 | 9.7 |
+| 11 | 500 | 11 | 41 | 448 | 52 | 2.2 | 8.2 |
+| 12 | 363 | 4 | 25 | 334 | 33 | 1.1 | 6.9 |
+| 13 | 333 | 4 | 25 | 304 | 29 | 1.2 | 7.5 |
+| 14 | 322 | 4 | 21 | 297 | 25 | 1.2 | 6.5 |
+| 15 | 321 | 3 | 16 | 302 | 20 | 0.9 | 5.0 |
+| 16 | 299 | 4 | 18 | 277 | 22 | 1.3 | 6.0 |
+| 17 | 295 | 5 | 19 | 271 | 24 | 1.7 | 6.4 |
+| 18 | 275 | 5 | 15 | 255 | 21 | 1.8 | 5.5 |
+| 19 | 264 | 3 | 17 | 244 | 22 | 1.1 | 6.4 |
+| 20+ | 4958 | 7 | 323 | 4628 | 377 | 0.1 | 6.5 |
 
 Games not recorded from the start assume the first starting-lineage pet seen is the original; the from-start-only counts are in the json.
