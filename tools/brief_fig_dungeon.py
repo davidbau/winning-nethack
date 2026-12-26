@@ -43,7 +43,7 @@ for k, (nm, c) in zip('MTSEP', [('entered the Mines', GOOD), ('reached Minetown'
                                  ("Mines' End luckstone", GOOD), ('Sokoban prize', ACCENT)]):
     pass
 lx = 20
-for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('S', 'Sokoban'), ('E', "Mines' End luckstone"), ('P', 'Sokoban prize')]:
+for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('E', "Mines' End luckstone"), ('S', 'Sokoban'), ('P', 'Sokoban prize')]:
     ch, col = KIND[k]
     b += f'<circle cx="{lx + 9}" cy="{y}" r="9" fill="{col}"/>' + text(lx + 9, y + 5, ch, 12.5, '#fffff8', 'middle', 700)
     b += text(lx + 22, y + 5, nm, 14.5)
