@@ -10,6 +10,13 @@ def scene(m):
     h = re.sub(r'<div class="ctl">.*?</div>', '', h, flags=re.S)   # the page script supplies playback
     h = re.sub(r'<script>.*?</script>', '', h, flags=re.S)
     return '```{=html}\n' + h + '\n```'
+def scenegroup(m):
+    inner = ''.join(open(f'brief/scenes/{n}.html').read().strip() for n in m.group(1).split(','))
+    inner = re.sub(r'<div class="ctl">.*?</div>', '', inner, flags=re.S)
+    inner = re.sub(r'<script>.*?</script>', '', inner, flags=re.S)
+    return '```{=html}\n<div class="scenegroup">' + inner + '</div>\n```'
+text = re.sub(r'\{\{html:([\w-]+)\}\}', lambda m: '```{=html}\n' + open(f'brief/interactive/{m.group(1)}.html').read().strip() + '\n```', text)
+text = re.sub(r'\{\{scenegroup:([\w,-]+)\}\}', scenegroup, text)
 text = re.sub(r'\{\{scene:([\w-]+)\}\}', scene, text)
 text = re.sub(r'\{\{figure:([\w-]+)\}\}', fig, text)
 open('brief/brief.md', 'w').write(text)

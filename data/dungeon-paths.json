@@ -1,0 +1,182 @@
+{
+ "n": 383,
+ "categories": {
+  "bottom_first": {
+   "label": "Mines to the bottom, then Sokoban",
+   "n": 132,
+   "share": 34.5,
+   "med_M": 1360,
+   "n_M": 132,
+   "med_T": 3470,
+   "n_T": 132,
+   "med_S": 13680,
+   "n_S": 132,
+   "med_E": 9230,
+   "n_E": 132,
+   "med_P": 17140,
+   "n_P": 115
+  },
+  "soko_prize_first": {
+   "label": "Minetown, Sokoban to the prize, then the Mines' bottom",
+   "n": 125,
+   "share": 32.6,
+   "med_M": 1140,
+   "n_M": 125,
+   "med_T": 3350,
+   "n_T": 125,
+   "med_S": 8080,
+   "n_S": 125,
+   "med_E": 20290,
+   "n_E": 125,
+   "med_P": 12890,
+   "n_P": 125
+  },
+  "interleave": {
+   "label": "Minetown, part of Sokoban, the Mines' bottom, back to finish Sokoban",
+   "n": 44,
+   "share": 11.5,
+   "med_M": 980,
+   "n_M": 44,
+   "med_T": 2590,
+   "n_T": 44,
+   "med_S": 7420,
+   "n_S": 44,
+   "med_E": 13960,
+   "n_E": 44,
+   "med_P": 20530,
+   "n_P": 31
+  },
+  "soko_before_town": {
+   "label": "Sokoban before Minetown",
+   "n": 36,
+   "share": 9.4,
+   "med_M": 1080,
+   "n_M": 36,
+   "med_T": 7150,
+   "n_T": 36,
+   "med_S": 3390,
+   "n_S": 36,
+   "med_E": 14470,
+   "n_E": 36,
+   "med_P": 12030,
+   "n_P": 33
+  },
+  "no_stone": {
+   "label": "No luckstone taken at the bottom",
+   "n": 43,
+   "share": 11.2,
+   "med_M": 1120,
+   "n_M": 43,
+   "med_T": 2900,
+   "n_T": 43,
+   "med_S": 8010,
+   "n_S": 43,
+   "med_E": null,
+   "n_E": 0,
+   "med_P": 13040,
+   "n_P": 32
+  },
+  "other": {
+   "label": "Other",
+   "n": 3,
+   "share": 0.8,
+   "med_M": 860,
+   "n_M": 2,
+   "med_T": 3960,
+   "n_T": 2,
+   "med_S": null,
+   "n_S": 0,
+   "med_E": 12040,
+   "n_E": 1,
+   "med_P": null,
+   "n_P": 0
+  }
+ },
+ "overall": {
+  "M": {
+   "n": 382,
+   "median": 1160,
+   "quartiles": [
+    720,
+    1160,
+    1880
+   ]
+  },
+  "T": {
+   "n": 382,
+   "median": 3500,
+   "quartiles": [
+    2460,
+    3500,
+    5120
+   ]
+  },
+  "S": {
+   "n": 380,
+   "median": 9500,
+   "quartiles": [
+    6460,
+    9500,
+    13960
+   ]
+  },
+  "E": {
+   "n": 338,
+   "median": 13780,
+   "quartiles": [
+    9570,
+    13780,
+    19590
+   ]
+  },
+  "P": {
+   "n": 336,
+   "median": 14820,
+   "quartiles": [
+    11390,
+    14820,
+    21510
+   ]
+  },
+  "Q": {
+   "n": 382,
+   "median": 24050,
+   "quartiles": [
+    17750,
+    24050,
+    32370
+   ]
+  }
+ },
+ "facts": {
+  "mines_entered": 382,
+  "sokoban_before_mines": 5,
+  "sokoban_before_minetown": 38,
+  "sokoban_before_luckstone": 205,
+  "luckstone_before_sokoban": 132,
+  "luckstone_taken": 338,
+  "returned_to_mines_after_sokoban": 207,
+  "prize_before_luckstone": 146,
+  "luckstone_before_prize": 158,
+  "mines_levels_reached": {
+   "3": 3,
+   "4": 1,
+   "5": 2,
+   "7": 1,
+   "8": 201,
+   "9": 174
+  },
+  "mines_bottom_depth_reached": 375,
+  "mines_with_overview": 382,
+  "branch_level": {
+   "2": 127,
+   "3": 126,
+   "4": 129
+  },
+  "sokoban_level_minus_oracle": {
+   "1": 335
+  },
+  "median_turns_mines_entry_to_minetown": 1880,
+  "median_turns_minetown_to_sokoban": 6400
+ }
+}

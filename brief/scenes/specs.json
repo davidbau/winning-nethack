@@ -202,5 +202,85 @@
   "caption": "Reflection turns Medusa's gaze back on her.",
   "alt": "Animation of Medusa being turned to stone by her own reflected gaze.",
   "gap": 0.05
+ },
+ {
+  "id": "pet-wait",
+  "chapter": "02b-pet",
+  "piece": "Nestorix-1785227214.ttyrec",
+  "mode": "range",
+  "ranges": [
+   [
+    788,
+    808
+   ]
+  ],
+  "max": 30,
+  "d_lead": 0.5,
+  "d_prompt": 0.5,
+  "d_walk": 0.5,
+  "d_end": 1.5,
+  "caption": "The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.",
+  "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog."
+ },
+ {
+  "id": "pet-buc",
+  "chapter": "02b-pet",
+  "piece": "Dragonsploder-1792816315.ttyrec",
+  "mode": "range",
+  "ranges": [
+   [
+    235,
+    257
+   ],
+   [
+    357,
+    365
+   ]
+  ],
+  "max": 32,
+  "d_lead": 0.5,
+  "d_prompt": 0.7,
+  "d_walk": 0.45,
+  "d_end": 1.5,
+  "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.",
+  "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet."
+ },
+ {
+  "id": "pet-steal",
+  "chapter": "02b-pet",
+  "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
+  "mode": "range",
+  "ranges": [
+   [
+    511,
+    532
+   ]
+  ],
+  "max": 30,
+  "d_lead": 0.5,
+  "d_prompt": 0.7,
+  "d_walk": 0.45,
+  "d_end": 1.5,
+  "caption": "The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it.",
+  "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero."
+ },
+ {
+  "id": "pet-between",
+  "chapter": "02b-pet",
+  "piece": "Arakanox-1794332898.ttyrec",
+  "mode": "range",
+  "ranges": [
+   [
+    1404,
+    1432
+   ]
+  ],
+  "max": 32,
+  "d_lead": 0.5,
+  "d_prompt": 0.7,
+  "d_walk": 0.5,
+  "d_end": 1.5,
+  "caption": "The hero meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.",
+  "alt": "Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph."
  }
 ]

@@ -74,4 +74,5 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 
 ### Fire: `f` {#fire}
 
-`f` fires whatever is in your quiver, and if you wield the right launcher (a bow with arrows, a sling with stones) it fires a volley of up to several at once, which is how strong players kill things at range without taking a hit. Fill the quiver with `Q` before the fight, not during it. Daggers thrown from the quiver also fly in volleys when your skill is high enough.
+`f` fires the stack in your quiver in a direction you choose; set the quiver with `Q`. A stack of ammo shot from the matching launcher you wield, or a stack of daggers or darts, can go out as a volley of up to one extra missile at Skilled and two at Expert, plus bonuses for some roles and races (a Samurai with a yumi and ya, an elf with an elven bow and arrows). Wizards, Priests, Healers and Tourists get less. Fill the quiver before the fight, not during it.
+

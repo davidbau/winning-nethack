@@ -938,23 +938,56 @@ $body$
 })();
 </script>
 <script>
-// Scenes: play each ttyrec animation once when it first scrolls into view; moving the mouse over it plays it again.
+// Scenes: a ttyrec animation plays once when it first scrolls into view; hovering replays it.
+// A .scenegroup holds several scenes under tab buttons, with a play button and a scrubber.
 (function(){
-  function setup(sc){
-    var fr=sc.querySelectorAll('pre.frame'),d=JSON.parse(sc.getAttribute('data-delays')),t=null,run=0;
+  function player(sc){
+    var fr=sc.querySelectorAll('pre.frame'),d=JSON.parse(sc.getAttribute('data-delays')),t=null,run=0,cur=0,onframe=null;
     sc.classList.add('js');
-    var cap=sc.querySelector('.cap'); if(cap){var h=document.createElement('span');h.className='hint';h.textContent=' (hover to replay)';cap.appendChild(h);}
-    function show(k){for(var j=0;j<fr.length;j++)fr[j].classList.toggle('on',j==k);}
+    function show(k){cur=k;for(var j=0;j<fr.length;j++)fr[j].classList.toggle('on',j==k);if(onframe)onframe(k);}
+    function stop(){clearTimeout(t);run++;}
     function play(){
       clearTimeout(t);var my=++run,i=0;show(0);
-      (function step(){ if(my!=run)return; if(i<fr.length-1){t=setTimeout(function(){i++;show(i);step();},d[i]*1000);} })();
+      (function step(){ if(my!=run)return; if(i<fr.length-1){t=setTimeout(function(){if(my!=run)return;i++;show(i);step();},d[i]*1000);} })();
     }
     show(0);
-    var seen=false;
-    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;play();}});},{threshold:0.6}).observe(sc);
-    sc.addEventListener('mouseenter',function(){if(seen)play();});
+    return {n:fr.length,show:show,stop:stop,play:play,cur:function(){return cur;},on:function(f){onframe=f;}};
   }
-  document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.scene.anim').forEach(setup);});
+  function visible(el,fn){var seen=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;fn();}});},{threshold:0.6}).observe(el);return function(){return seen;};}
+  function single(sc){
+    var pl=player(sc),cap=sc.querySelector('.cap');
+    if(cap){var h=document.createElement('span');h.className='hint';h.textContent=' (hover to replay)';cap.appendChild(h);}
+    var seen=visible(sc,pl.play);
+    sc.addEventListener('mouseenter',function(){if(seen())pl.play();});
+  }
+  function group(g){
+    var scenes=[].slice.call(g.querySelectorAll('.scene.anim')),pls=scenes.map(player),sel=0;
+    var tabs=document.createElement('div');tabs.className='sg-tabs';
+    var ctl=document.createElement('div');ctl.className='sg-ctl';
+    var pb=document.createElement('button');pb.type='button';pb.textContent='replay';
+    var rg=document.createElement('input');rg.type='range';rg.min=0;rg.value=0;
+    ctl.appendChild(pb);ctl.appendChild(rg);
+    scenes.forEach(function(sc,i){
+      var b=document.createElement('button');b.type='button';b.textContent=sc.getAttribute('data-title')||('Scene '+(i+1));
+      b.onclick=function(){select(i,true);};tabs.appendChild(b);
+    });
+    g.insertBefore(tabs,g.firstChild);g.appendChild(ctl);
+    function select(i,go){
+      pls[sel].stop();sel=i;
+      scenes.forEach(function(sc,j){sc.style.display=j==i?'block':'none';});
+      [].forEach.call(tabs.children,function(b,j){b.classList.toggle('sel',j==i);});
+      rg.max=pls[i].n-1;pls[i].on(function(k){rg.value=k;});
+      if(go)pls[i].play();else pls[i].show(0);
+    }
+    pb.onclick=function(){pls[sel].play();};
+    rg.oninput=function(){pls[sel].stop();pls[sel].show(+rg.value);};
+    select(0,false);
+    visible(g,function(){pls[sel].play();});
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    document.querySelectorAll('.scenegroup').forEach(group);
+    document.querySelectorAll('.scene.anim').forEach(function(sc){if(!sc.closest('.scenegroup'))single(sc);});
+  });
 })();
 </script>
 </body>

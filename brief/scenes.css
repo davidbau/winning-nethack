@@ -36,3 +36,12 @@ header.book-title .subtitle { font-style: italic; font-size: 1.2rem; color: #6b6
 svg a.ms { cursor: pointer; }
 svg a.ms:hover text { fill: #6b2a2a; text-decoration: underline; }
 svg a.ms:hover rect { fill-opacity: .05; fill: #c4a882; }
+
+/* scene groups: tabs, play button and scrubber */
+.scenegroup { margin: 1.2em auto; max-width: 46em; }
+.scenegroup .scene { margin: 0; }
+.scenegroup .sg-tabs { display: flex; flex-wrap: wrap; gap: .4em; margin-bottom: .5em; }
+.scenegroup .sg-tabs button, .scenegroup .sg-ctl button { font: inherit; font-size: .86rem; padding: .15em .8em; border: 1px solid #c4a882; background: #f5f0e8; color: #1a1a1a; border-radius: 3px; cursor: pointer; }
+.scenegroup .sg-tabs button.sel { background: #6b2c2c; color: #fffff8; border-color: #6b2c2c; }
+.scenegroup .sg-ctl { display: flex; gap: .8em; align-items: center; margin-top: .5em; }
+.scenegroup .sg-ctl input[type=range] { flex: 1; accent-color: #6b2c2c; }

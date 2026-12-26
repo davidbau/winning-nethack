@@ -14,58 +14,62 @@ LEFT OUT as unverified: purchase timing relative to the first visit of a given g
 2026-12-26 v2 refresh (data/v2/group1-compare.md ch07, shops-compare.md, gold-audit.md, group1/events-matched.json; rawN, legacy 80x24 out; dd variant): depth-matched protection ratio 0.92 (0.32 to 2.08) -> 1.32 (0.85 to 1.85), tty 1.35: direction flipped, interval includes 1, "buy at the same rate" still the only reading and no sentence in the text rests on it. First priest protection in games recorded from the start: ascender 13,245 (12 games, Dlvl 8) -> 11,904 (23 games, Dlvl 6), near 4,703 -> 4,785 (40 games): updated in the figure only; the visible 17,600 first purchase (protbuy, dumplog end state) is not a rerun output and stays. Protection purchases (all, confirmed or probable) ascender 108 -> 155 (raw 207), median offer 6,132 -> 5,456, median XL 14 -> 12, turn 27,831 -> 23,714, Dlvl 12 -> 7.5; near median offer 3,600 -> 2,669 (tty 3,543; the XL 9 -> 6 change is curses). Visible "XL 12 to 14" kept (12 is inside). Traceback of ascender protection money: monster drops 17% -> 27% (tty 21%), vault 15% -> 13%, Ludios 14% -> 11%, unexplained 13% -> 7%: the visible "floor gold, kill drops, vaults and Fort Ludios" still holds, now with kill drops largest. Protection rows in the figure: 207 and 211 raw rows reduced to 159 and 141 by removing repeats of the same game, offer, level and Dlvl within 300 turns (curses repaint); 125 of 159 ascender rows inside 300 to 500 gold per level. Accounts with a purchase 22 / 31 -> 23 / 37. Camps (pipelines): ascender 62 -> 81 camps, near 55 -> 59 (tty 41 and 53), not quoted in the visible text. Stage medians (Mines 1,160, Minetown 3,500, luckstone 13,800) are dumplog-based and unchanged.
 -->
 <!-- 2026-12-26 rewritten for readers: protection rewritten from data/protbuy-summary.md (87% of ascenders hold priest points; first purchase median turn 17,600, middle half 11,900 to 21,300; typical final 9 points; any priest sells it: 112 of 135 purchases with known mood were at a forbidding-feeling temple). Dropped the old 13,200 first-purchase figure (wrong, early-biased), the XL 14 / turn 27,800 all-purchase medians, gold-source percentages, Dlvl 5 to 8 purchase counts, camp counts and stage quartiles. -->
+<!-- 2026-12-26 mines rewrite for players, checked against nethack-c/upstream: dat/dungeon.lua: Mines branch base 2 range 3 (Dlvl 2 to 4), Mines length rn1(2,8) = 8 or 9 levels (dungeon.c), Minetown base 3 range 2 of the Mines (Mines level 3 or 4, Dlvl 5 to 8), nlevels 7; Mines' End last, nlevels 3. dat/minefill.lua: 6 to 8 gnomes, a gnome lord, 2 dwarves, 2 random G, one random h or G; no hill orcs (they are only in dat/minetn-1.lua, Orcish Town, 5 to 15 orcs and shamans, hostile). role.c: dwarf and gnome hero races have gnomes and dwarves as race-peaceful (peace_minded race_peaceful). u_init.c: only the Archeologist starts with a pick-axe (the dwarf-race mattock line is commented out). dig.c: effort 10 + rn2(5) + abon + spe - erosion + udaminc, doubled for a dwarvish hero; down done at effort > 250; W_NONDIGGABLE walls; dungeon.c Can_dig_down = not hardfloor, not the dungeon's last level, not the invocation level. Hard floor flag (dat/*.lua): Sokoban entry, Quest levels, Wizard's Tower, Vlad's Tower, Valley, Sanctum, Planes; Castle and Mines' End are last levels. Sokoban: every level has non_diggable walls. shk.c: a shopkeeper at the door says "Will you please leave your pick-axe outside?" and blocks it. Minetown variants (dat/minetn-1..7.lua; there is no plain Frontier Town file in 5.0: minetn-1 is Orcish Town): 2 Town Square, 3 Alley Town, 4 College Town, 5 Grotto Town, 6 Bustling Town, 7 Bazaar Town. Fountains: 1:2, 2:2, 3:2, 4:2, 5:3, 6:0, 7:2. Shops with chance: 2 general 90, tool 90, food 90, candle sure; 3 general and candle sure, tool 30 and 40, food 90, wand 30; 4 books and candle sure, tool, food, general 90; 5 and 6 candle, general, tool, food all fixed (6 has 2 watch captains); 7 candle sure, general 60, food 50 twice, tool 50 and 30. Temples have no chance roll in 2 to 7; altar align from the shuffled list. Orcish Town: shops dead (shopkeeper corpses, 7 candles scattered, empty wands), altar "noalign" defiled, no priest. Mines' End: minend-1 luckstone in niche place[5] (rubies), a mimic posing as a luckstone at place[7], loadstone at place[4], flint absent; minend-2 luckstone at (70,5) in the gem chamber, 9 potions at x10 (booze, object detection) at the west end; minend-3 nommap, luckstone at place[2] and flint at place[1], level teleporters on both, 5 scrolls, 4 spellbooks. Not verified: Catacombs undead count; digging down on the middle Sokoban floors. Stage turns kept from data/events-progression.md. -->
 
 {{figure:mines-minetown}}
 
 *Ascenders reach the Mines and Minetown on the same schedule as everyone else. A typical protection purchase costs 300 to 500 gold for each level you have reached.*
 
-About 87% of ascenders end the game with protection from a temple priest, and the first purchase comes late, around turn 17,600 (middle half 11,900 to 21,300). Save gold for it and keep it in a bag until you are at the priest.
+Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone at the bottom. Ascenders enter the Mines at about turn 1,160, reach Minetown at about turn 3,500, and get the luckstone around turn 13,800; 88% get it, and at the end 90% carry it blessed. See [Holy water](#holy-water).
 
-### On the same schedule as everyone else
+### The branch
 
-Ascenders enter the Mines at about turn 1,160 and reach Minetown at about turn 3,500. Almost all go. At Mines' End the luckstone comes around turn 13,800, and 88% of ascenders get it; at the end 90% carry it blessed. See [Holy water](#holy-water).
+A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, they are peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
+
+### A pickaxe from the dwarves
+
+One dwarf in four carries a pick-axe and one in eight a mattock. Either lets you:
+
+- dig down for a fast descent and an escape from a bad fight (apply, direction `>`);
+- dig through walls to shortcut a level;
+- break into a closed vault: [Vaults](#vaults).
+
+It takes turns, so do not start with a monster adjacent. A dwarvish hero digs far faster. Only the Archeologist starts with one.
+
+You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower, Vlad's Tower, the Valley, the Sanctum, the Planes, the Castle or Mines' End. Sokoban walls are undiggable on every level, and so are the Castle's.
+
+A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. Minetown's watchmen warn you once when you dig a wall, door, tree or fountain and arrest you on the next try; a zapped wand of digging gets no warning. When one turns hostile they all do.
+
+### Minetown
+
+Every variant but Orcish Town has a temple with a priest and a candle shop run by Izchak. Shops marked "maybe" may be missing.
+
+| Variant | Shops | Fountains | Note |
+|---|---|---|---|
+| Orcish Town | none; shopkeepers dead | 2 | no priest, defiled altar, orcs |
+| Town Square | general, tool, food: maybe | 2 | |
+| Alley Town | general; tool, food, wand: maybe | 2 | |
+| College Town | books; general, tool, food: maybe | 2 | |
+| Grotto Town | general, tool, food | 3 | mostly dark |
+| Bustling Town | general, tool, food | 0 | two watch captains |
+| Bazaar Town | general, tool, food: maybe | 2 | small shops |
+
+In the six ordinary towns the altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells protection; [Altars](#altars) covers sacrifice and conversion. Orcish Town is one in seven: the altar is defiled (good for finding blessed and cursed items, never yours) and there is no Izchak, only a few candles on the floor.
+
+Dipping in a fountain in town draws the watch. A dip dries a fountain 1 time in 6 to 1 in 3. The first time, a watchman who sees you yells "Hey, stop using that fountain!"; the next time it dries and the watch turns hostile. Dip elsewhere.
 
 ### Protection from the priest
 
-Most ascenders buy it, and they buy it late and more than once. Protection points at the end of the game for those who have any: usually 9, which is roughly six or seven purchases. Typical purchases cost several thousand gold at XL 12 to 14, because the price follows your highest level. Most offers are 300 to 500 gold per level, one point each time.
+About 87% of ascenders end the game with protection, and the first purchase comes late, around turn 17,600 (middle half 11,900 to 21,300). Most end with 9 points, at 300 to 500 gold per level reached, one point each time. Keep your gold in a bag and take out only what you will spend: gold in a bag is not counted.
 
-Any temple priest will sell it, whatever his god. Of the purchases where the temple's mood was visible, most were in temples with a "forbidding feeling": a priest of another god. The temple does not need to be yours; the priest must be peaceful and in his temple.
+Chat to a temple priest. He quotes two numbers; pay at least the second and less than three times the first (type the second). The first purchase gives 2 to 4 points of armor class, the best value you will get. Offering 0 or Escape, or an offer below the first number when you could pay twice it, raises that priest's later quotes by 40 gold per level. Any peaceful temple priest sells it, whatever his god. Money comes mostly from floor gold, kill drops, vaults and Fort Ludios. See [Shops](#shops).
 
-Money mostly comes from floor gold, kill drops, vaults and Fort Ludios; honest shop sales are a small share. See [Shops](#shops). Ascenders take the gold out of a bag just before they chat to the priest.
+### Mines' End
 
-### Camps in the Mines
+Three layouts; the luckstone is in a different place in each:
 
-Some players spend 2,500 or more turns on a Mines level, mostly offering at the temple altar. It is a habit of a few players. See [Altars](#altars).
-
-### How the priest's price works
-
-When you chat to a temple priest and have gold, he quotes two numbers. The first buys a blessing: several hundred turns of clairvoyance. The second, double the first, buys protection. Pay at least the second and less than three times the first; type the larger quoted number.
-
-The quote starts from a base: the highest level you have ever reached, times a number from 150 to 250 drawn afresh at every chat. A level lost to draining does not make it cheaper. One point of protection costs twice the base, 300 to 500 gold per level. The first purchase gives 2 to 4 points of armor class at once, so it is the best value you will get; each further payment of that size adds 1, always until you have 9, then less and less often.
-
-The quote also grows with the gold you carry: for every three bases in your pockets the quote asks for one more. Carry less than three bases and the quote is one base. Carry nine and you must pay for three at once. Gold in a bag does not count, so take only what you mean to spend out of the bag before you chat.
-
-Refusing costs. Offer 0 or press Escape and every later quote from that priest rises by 40 gold per level, and at a priest of your own god you also lose a point of alignment. So does an offer below the first number while you could afford twice the offer ("Cheapskate"). The count is kept per priest, and nothing resets it.
-
-### Which temple you get
-
-One Minetown in seven is Orcish Town: no priest, no shopkeepers, an altar that has been defiled (good for testing curses, never yours) and orcs in the street. In the other six the temple altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells you protection. Only the altar is not yours; [Altars](#altars) says what that means for sacrifice and conversion.
-
-### The Mines for everyone else
-
-If you are a gnome or a dwarf, most of the Mines' gnomes and dwarves are peaceful; killing a peaceful costs Luck and alignment. If you are another race they are hostile, and the first Mines levels are crowded. About one dwarf in four carries a pick-axe and one in eight a mattock; a pick-axe is the tool that lets you dig down.
-
-Minetown has a watch. A watchman who sees you dig a wall, a door, a tree or a fountain warns you once ("Hey, stop damaging that wall!") and arrests you on the next try; a zapped wand of digging gets no warning. When one watchman turns hostile they all do. Minetown's shops are ordinary shops; [Shops](#shops) covers buying and selling.
-
-Mines' End has three layouts, and the luckstone is in a different place in each:
-
-- Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, with gems and rubies. Mimics pose as other gray stones in some of the other niches, and one niche holds a loadstone.
-- Gnome King's wine cellar: the luckstone is in the treasure chamber at the far east end of the level, under a pile of gems.
-- Catacombs: the luckstone is at one of three fixed spots chosen at random; its square, like the flint stone's, holds a level teleporter.
+- Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. In another niche a mimic poses as a luckstone, and one niche holds a loadstone.
+- Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
+- Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
 
 A gray stone you cannot lift is a loadstone: kick it first, and never pick up a gray stone you have not tested.
-
-### Fountains in town
-
-Minetown has fountains, and dipping is how you make water for [holy water](#holy-water). The watch notices. A dip dries the fountain with a chance between 1 in 6 and 1 in 3. The first time that would happen, a watchman who can see you yells "Hey, stop using that fountain!" and the fountain is marked. After that, the next dip that gets that far dries it and the watch turns hostile. Dip somewhere else.
-
