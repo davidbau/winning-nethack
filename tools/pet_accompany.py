@@ -20,7 +20,10 @@ def load():
         if e['group'] in GROUPS and e['layout_class'] in ('tty', 'curses'):
             games[tuple(e['game'])].append(e)
     return games
-def flagged(c): return 'u' in c[2] or 'r' in c[2]
+HIL_SET = None
+if os.environ.get('PET_HIL_FILE'): HIL_SET = {tuple(x) for x in json.load(open(os.environ['PET_HIL_FILE']))}
+LETTERS = os.environ.get('PET_BY_LETTER') == '1'   # pet = any adjacent d/f/u, for games without a highlighted pet
+def flagged(c): return (c[0] in 'dfu') if LETTERS else ('u' in c[2] or 'r' in c[2])
 def run_game(pieces):
     pieces.sort(key=lambda e: e['first_T'])
     recs = []; seen = set()
@@ -79,12 +82,13 @@ def classify(recs, role, fromstart):
 def main():
     games = load()
     stats = collections.defaultdict(lambda: collections.Counter())
-    ng = nh = ns = 0; per = {}
+    ng = nh = ns = 0; per = {}; hilgames = []
     for g, pieces in sorted(games.items()):
         ng += 1
         recs, hil = run_game(pieces)
+        if LETTERS: hil = HIL_SET is None or g in HIL_SET   # letter rule: all games, or only those in the highlighted set
         if not hil: continue
-        nh += 1
+        nh += 1; hilgames.append(g)
         fromstart = min(e['first_T'] for e in pieces) <= 60
         ns += fromstart
         role = pieces[0]['role']
@@ -95,6 +99,7 @@ def main():
                 stats[(scope, d)][kind] += 1
                 stats[(scope, d)]['n'] += 1
                 if adj: stats[(scope, d)]['adj'] += 1
+    if os.environ.get('PET_DUMP_HIL'): json.dump([list(g) for g in hilgames], open(os.environ['PET_DUMP_HIL'], 'w'))
     out = {'games_total': ng, 'games_highlight': nh, 'games_highlight_fromstart': ns,
            'by_dlvl': {s: {str(d): dict(stats[(s, d)]) for (sc, d) in sorted(stats) if sc == s} for s in ('all', 'start')}}
     json.dump(out, open(sys.argv[1], 'w'), indent=1)
