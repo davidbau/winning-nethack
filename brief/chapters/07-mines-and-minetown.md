@@ -12,32 +12,29 @@
 2026-12-26 (second pass) rechecked after review. priest.c priest_talk read again: the cheapskate count is kept per priest (EPRI); offer 0 or Escape (bribe returns 0) adds 1 and costs 1 alignment if co-aligned; an offer below suggested x quan adds 1 only if gold carried exceeds twice the offer; protection needs an offer of at least twice the first quoted number and less than three times it, so 500 per level in loose gold gives quan 1 but the buyer must still type the second quoted number (an offer of three times the first number or more buys nothing); an offer at or above the gold carried is capped to all gold. Clairvoyance is HClairvoyant incremented by 500 x offer / suggested up to double: a temporary intrinsic, not a spell. In the stage rows "others" are the 571 near-ascender dumplogs; the purchase rows (108 and 107 purchases, 37 and 45 games) come from 22 and 31 accounts. shopgold2-summary.md: honest sales 15% (29 purchases, 10 games) and 12% (74, 21 games) of early protection money, trick 25% and 9% (mostly three or four accounts). events-progression matched: priest protection ratio 0.92 (0.32 to 2.08), no depth difference. Median purchase Dlvl 12; 43 of 104 with a known level at Dlvl 5 to 8; rows carry no branch, so a trip back to Minetown is not shown. Mines content from C: makemon.c m_initweap (dwarf: 3 in 4 get no weapon-and-shield set, of which 1 in 3 gets a pick-axe = 1 in 4 of all dwarves; mattock 1 in 4 x 1 in 2 = 1 in 8), role.c (gnome and dwarf heroes: gnomes and dwarves are "lovers", mostly peaceful), dig.c watch_dig (one warning, then arrest; walls, doors, fountains, trees in town; zapped digging arrests at once), dat/minend-1/2/3.lua (seven niches and a shuffled place list; treasure chamber at x 69-70, y 4-5; three corner spots with level teleporters at two of them), dat/minetn-1.lua Orcish Town. Not verified in this pass: how many Catacombs undead there are (left out).
 LEFT OUT as unverified: purchase timing relative to the first visit of a given game (rows do not carry visit order); how many ascenders enter the temple on first arrival; shop behaviour in Minetown specifically.
 -->
+<!-- 2026-12-26 rewritten for readers: protection rewritten from data/protbuy-summary.md (87% of ascenders hold priest points; first purchase median turn 17,600, middle half 11,900 to 21,300; typical final 9 points; any priest sells it: 112 of 135 purchases with known mood were at a forbidding-feeling temple). Dropped the old 13,200 first-purchase figure (wrong, early-biased), the XL 14 / turn 27,800 all-purchase medians, gold-source percentages, Dlvl 5 to 8 purchase counts, camp counts and stage quartiles. -->
 
 {{figure:mines-minetown}}
 
-*Ascenders reach the Mines and Minetown on the same schedule as everyone else. They buy protection at the same pace by depth; a typical purchase costs 300 to 500 gold for each level you have reached.*
+*Ascenders reach the Mines and Minetown on the same schedule as everyone else. A typical protection purchase costs 300 to 500 gold for each level you have reached.*
 
-Everyone goes to the Mines, and ascenders go at the same time as everyone else. Minetown is a place to test curses, sell, buy protection and, for a few players, camp. Stage times below compare ascenders with other deep games (the 571 near-ascender dumplogs). The purchase tables come from recorded games of about 22 ascenders and 31 near-ascenders, a thin base.
+About 87% of ascenders end the game with protection from a temple priest, and the first purchase comes late, around turn 17,600 (middle half 11,900 to 21,300). Save gold for it and keep it in a bag until you are at the priest.
 
 ### On the same schedule as everyone else
 
-Ascenders enter the Mines at median turn 1,160 (quartiles 716 and 1,883; 382 games), against 1,197 for other deep games. They reach Minetown at 3,502 (2,462 to 5,118), against 3,273. Almost all go: 382 of 383 ascender dumplogs show both. At Mines' End the luckstone comes at turn 13,800 (quartiles 9,600 and 19,600), later than the others' 12,300, and 88% of ascenders get it (338 of 383). At the end 90% carry it blessed, against 67% of the others; see [Holy water](#holy-water).
+Ascenders enter the Mines at about turn 1,160 and reach Minetown at about turn 3,500. Almost all go. At Mines' End the luckstone comes around turn 13,800, and 88% of ascenders get it; at the end 90% carry it blessed. See [Holy water](#holy-water).
 
 ### Protection from the priest
 
-Matched by depth, ascenders buy protection at the same rate as near-ascenders (ratio 0.92, interval 0.32 to 2.08). In turns they buy later because they play longer. The first purchase in games recorded from the start comes at median turn 13,200 on Dlvl 8 for ascenders (12 games) and 4,700 on Dlvl 7 for near-ascenders (17 games). Across all recorded purchases the typical ascender buys at XL 14, turn 27,800 and Dlvl 12 for 6,100 gold; the typical near-ascender at XL 9, turn 7,600, Dlvl 7, for 3,600. The all-purchase medians lean on late recordings, so they show where the recordings are as much as when ascenders pay. The median ascender game has 2 purchases (up to 11), a median of about 4,700 turns apart.
+Most ascenders buy it, and they buy it late and more than once. Protection points at the end of the game for those who have any: usually 9, which is roughly six or seven purchases. Typical purchases cost several thousand gold at XL 12 to 14, because the price follows your highest level. Most offers are 300 to 500 gold per level, one point each time.
 
-In 83 of 108 ascender purchases and 88 of 107 near-ascender purchases, the gold offered is between 300 and 500 times the player's level: one unit of protection each time.
+Any temple priest will sell it, whatever his god. Of the purchases where the temple's mood was visible, most were in temples with a "forbidding feeling": a priest of another god. The temple does not need to be yours; the priest must be peaceful and in his temple.
 
-Some purchases happen at Dlvl 5 to 8: 43 of the 104 ascender purchases with a known level, with a median turn of 16,400 (near-ascenders: 65 of 107, turn 5,100, median offer 2,400). That is the depth of Minetown, but the same depths can hold a main-dungeon temple and the rows do not say which, so these may or may not be trips back to Minetown.
-
-Most early money is floor gold. Of the price of each purchase, weighted by size: kill drops 18%, vaults 16%, Fort Ludios 14%, floor piles of 1,000 or more 14%, honest shop sales 4%, shop credit tricks 4%, unexplained 21%, and the rest ordinary floor gold. In games recorded from turn 1, honest sales pay 15% of early protection money for ascenders (29 purchases in 10 games) and 12% for near-ascenders (74 purchases in 21 games); a credit trick pays another 25% and 9%, mostly from three or four players. See [Shops](#shops).
-
-Ascenders also bring the gold out of a bag: 83% of the gold in their pockets before a purchase had just come out of a container (66% for near-ascenders). The reason is in the mechanics below.
+Money mostly comes from floor gold, kill drops, vaults and Fort Ludios; honest shop sales are a small share. See [Shops](#shops). Ascenders take the gold out of a bag just before they chat to the priest.
 
 ### Camps in the Mines
 
-Camps (2,500 or more turns on one level in one recording) are 62 for ascenders and 55 for near-ascenders. Twenty of the ascender camps and 28 of the near-ascender ones are on Mines levels, and 18 and 28 are labelled altar or temple work. One player alone supplies 16 of the 117 camps, so read this as a habit of a few players. Of the 71 ascender games that saw an altar or temple in the Mines, 11 spent a long stretch offering there (see [Altars](#altars)).
+Some players spend 2,500 or more turns on a Mines level, mostly offering at the temple altar. It is a habit of a few players. See [Altars](#altars).
 
 ### How the priest's price works
 
@@ -73,10 +70,10 @@ Minetown has fountains, and dipping is how you make water for [holy water](#holy
 
 ### What to do
 
-Go through the Mines early, as ascenders do, and test everything unknown on the temple altar. Do not wait for the priest with empty pockets. Ascenders typically bought protection at XL 14 with about 6,000 gold, at median Dlvl 12, and bought again about 4,700 turns later; the rows do not say which temple.
-
-Keep your gold in a bag. To buy, take out 500 gold for each level you have reached (the dearest the quote can be) and no more, chat, and offer the larger quoted number. Never offer 0 and never escape out of the prompt: both raise every later quote from that priest by 40 gold per level. Buying early is cheaper, since the price follows your highest level and the same protection costs less at XL 8 than at XL 14, but the data show no difference by depth between ascenders and near-ascenders, so do not scrape for it.
-
-Do not dip in Minetown fountains. If the altar is yours, sacrifice there; if it is not, read [Altars](#altars) before you convert it.
+- Go through the Mines early, as ascenders do, and test everything unknown on the temple altar.
+- Plan to buy protection. Keep gold in a bag. To buy, take out 500 gold for each level you have reached (the dearest the quote can be) and no more, chat, and offer the larger quoted number.
+- Never offer 0 and never escape out of the prompt: both raise every later quote from that priest by 40 gold per level.
+- Any temple will do, yours or not. Buying earlier is cheaper, since the price follows your highest level, but strong players mostly buy late, so do not scrape for it.
+- Do not dip in Minetown fountains. If the altar is yours, sacrifice there; if not, read [Altars](#altars) before you convert it.
 
 <!-- TODO-data: how long ascenders stay on each Mines level, whether they clear Mines level 1 and 2 before Minetown, shop and temple visits on arrival, what is sold off; no recorded counts of pick-axe sourcing from dwarves or hostile gnome fights. The events table has timing but not these behaviours; they need a frame or message-context pass. -->

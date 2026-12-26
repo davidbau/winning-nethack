@@ -13,19 +13,20 @@
 LEFT OUT as unverified: what each wish returned beyond the livelog's description (the "got" text is in the log but not used here); who drowned at the Plane of Water because sea monsters were not genocided (no death table by plane); whether a blessed scroll of genocide found loose or one written is more common (the log does not say where the scroll came from).
 2026-12-26 recheck (second pass), reviewer findings handled: (1) krakens: 9 not 3, plus 4 sharks (water.lua 57 to 69). (2) writing by label works for a scroll type you have seen (write.c, by_descr and oc_encountered); text changed. (3) the median of five is not the Castle: 219 of 348 placed first wishes are before Medusa dies, so the text lists the sources the C code has (wand, magic lamp or bottle djinni, fountain water demon, throne, Amulet) and says the log does not say which. (4) genocide: do_class_genocide kills the hero if the class contains the hero's role or race (read.c 2699 to 2733, 2904), so class @ is fatal to every hero and the race symbol to that race; a monster name typed at the class prompt becomes its class (read.c 2687). (5) the 63% became "two thirds" (66% in events-progression.md; 224 of 337 recomputed by the reviewer). (6) near-ascender wishes come earlier because their games end earlier; text says so. (7) the whole-game dragon scale mail share is 49% against 47%: equal; the figure dropped that row. NOT adopted: the reviewer's "+3 request comes out +2 one in five": objnam.c 5102 sets the enchantment to 0 when the request exceeds rnd(5) and exceeds the object's own, so +3 gives +3 (3 in 5) or +0 (2 in 5), +2 gives +2 (4 in 5) or +0 (1 in 5), +1 never fails; text uses that. Wish sources checked: fountain water demon grants a wish when rnd(100) > 80 + level difficulty (fountain.c), so it is gone by Dlvl 20; throne: one sit in three has an effect and the wish is 1 of 13 effects, refused when Luck + rn2(5) is negative (sit.c case 6); bottle djinni: blessed 4 in 5, uncursed 1 in 5, cursed 1 in 20 (potion.c); the Vlad's Tower throne is a special case, not read. Role groups (data/rolegroups-summary.md section 8): mean wishes of ascenders by group Casters 7.6, Fighters 5.3, Weak starts 5.0, Skirmishers 4.5 (318 dumplog ascenders); one sentence. This chapter uses whole-game livelogs, so detector precision does not apply.
 TODO-data: the source of each wish (lamp, throne, fountain, wand) is not in the livelog or any data file.
+2026-12-26 rewritten for readers: cut sample sizes, group ratios, recording caveats and death tables from the visible text; kept in the audit above.
 -->
 
 {{figure:wishes-genocide}}
 
-*Ascenders wish more, wish for the marker more often as the wishes go on, and genocide liches and sea monsters far more often than near-ascenders do.*
+*Ascenders wish more, spend later wishes on the marker, and genocide liches and sea monsters far more often than weaker players do.*
 
-A near-ascender is a game that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend. Every number here comes from whole-game logs of 383 ascenders and 571 near-ascenders.
+Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Nine in ten ascenders make at least one wish, and the median makes five.
 
-### How many, how early, what for
+### How many, what for
 
-92% of ascenders made at least one wish, against 75% of near-ascenders. Among those who made any, the median ascender made 5 (quartiles 4 to 7) and the median near-ascender 3 (2 to 5). Ascenders get further, so they wish more: at the same depth the recordings show the two groups wishing about equally often. The first wish is at median turn 23,700 for ascenders and 13,200 for near-ascenders, but near-ascender games end earlier, so everything they do comes earlier. Ascenders make a median of 1 wish before Medusa dies, 1 between Medusa and the Valley and 3 more once in Gehennom (quartiles 2 to 4), against none for the median near-ascender after the Valley (0 to 2). Casters (Wizard and Priest) made the most, a mean of 7.6 against 5.3 for the fighter roles.
+The first wish comes at about turn 23,700. A median ascender makes one wish before Medusa dies, one between Medusa and the Valley and three more in Gehennom. Casters (Wizard and Priest) make the most, fighters fewer.
 
-The first wish is most often dragon scale mail: 42% of ascenders' first wishes name it (silver 22%, gray 15%), against 52% for near-ascenders. Over a whole game the two groups are equal on it, 49% and 47%. Ask for gray (magic resistance) or silver (reflection) if you do not have the property. After the first wish the marker takes over for ascenders: it is 7% of first wishes, 17% of second, 26% of third, 30% of fourth and 39% of fifth, while for near-ascenders it stays near 24% after the third. The intervals overlap up to the fourth wish, so only the fifth separates them. Over a whole game, 62% of ascenders wished for a marker at least once and 28% of near-ascenders did. Other repeat requests, in small numbers: speed boots, a bag of holding, gauntlets of power, a cloak of magic resistance. 35 ascender games (9%) spent a wish on life saving.
+The first wish is most often dragon scale mail: 42% of ascenders' first wishes name it (silver 22%, gray 15%). Ask for gray (magic resistance) or silver (reflection) if you do not have the property. After that the marker takes over: it is 7% of first wishes but 39% of fifth wishes, and 62% of ascenders wish for one at some point. Other repeat requests, in small numbers: speed boots, a bag of holding, gauntlets of power, a cloak of magic resistance. About one ascender in ten spends a wish on life saving.
 
 ### How to ask
 
@@ -33,9 +34,9 @@ Ask for "blessed fixed greased +2" plus the item. Anything above +2 is a gamble:
 
 ### Where wishes come from
 
-The log says what was asked and got, not where the wish came from, so the data cannot say which source gave which wish. The source code has five. The wand of wishing: the Castle holds one, with one charge. A magic lamp or smoky potion's djinni: 4 times in 5 if blessed, 1 in 5 uncursed, 1 in 20 cursed. A throne: a sit has an effect one time in three, and a wish is one effect in thirteen. A fountain: when a water demon comes out it grants a wish with a chance of (20 minus the level's difficulty) percent, so only on shallow levels. And the Amulet of Yendor, once, the first time you pick it up.
+The game has five sources. The wand of wishing: the Castle holds one, with one charge. The djinni of a magic lamp or smoky potion: 4 times in 5 if blessed, 1 in 5 uncursed, 1 in 20 cursed. A throne: a sit has an effect one time in three, and a wish is one effect in thirteen. A fountain: a water demon grants a wish with a chance of (20 minus the level's difficulty) percent, so only on shallow levels. And the Amulet of Yendor, once, the first time you pick it up.
 
-Most ascenders' first wish is not from the Castle: 219 of 348 placed first wishes came before Medusa died, 79 between Medusa and the Valley and 50 in Gehennom. A median of five wishes is the sum of those sources, not the Castle wand and the Amulet alone.
+Most ascenders get their first wish before the Castle: about two thirds before Medusa dies. A median of five wishes is the sum of these sources, not the Castle wand and the Amulet alone.
 
 ### The Castle wand and the Amulet
 
@@ -43,12 +44,12 @@ The Castle wand has one charge. A scroll of charging adds one more, so a wand ch
 
 ### Genocide: liches, then sea monsters, then h
 
-88% of ascenders genocide at least once, against 64%, and those who do it do it more: a median of 4 times (3 to 5) against 2 (1 to 3). The first one comes at median turn 30,200, close to the time Medusa dies. It is the liches (class L) in two thirds of first genocides. Over a whole game the classes ascenders pick are:
+Nearly nine in ten ascenders genocide at least once, a median of four times, and the first is usually about when Medusa dies. It is the liches (class L) in two thirds of first genocides. Over a whole game the classes ascenders pick are:
 
-- Liches, 85% of ascenders against 52%.
-- Sea monsters, 58% against 13%. This is the biggest gap in the chapter.
-- Mind flayers, by class h or by name, 58% against 38%.
-- Rust monsters and disenchanters (class R), 47% against 19%.
+- Liches, 85% of ascenders.
+- Sea monsters, 58%, against 13% of weaker players. This is the biggest gap in the chapter.
+- Mind flayers, by class h or by name, 58%.
+- Rust monsters and disenchanters (class R), 47%.
 
 The reasons are in the game. Master liches and arch-liches are made only in Gehennom, and one blessed scroll naming L removes all four kinds. The class `;` holds the giant eels, electric eels and krakens that drown players at Medusa's island and the Castle moat and that crowd the Plane of Water: eight giant eels, eight electric eels, nine krakens and four sharks are placed there at the start. The reason for h is the mind flayers.
 
@@ -56,6 +57,6 @@ A blessed scroll genocides a class, an uncursed one a single species, and a curs
 
 ### What to do
 
-Armor with the first wish. Then the marker, because a marker keeps paying while a wand has two charges; that is my view, and the data only shows that ascenders end up spending a growing share of their wishes on it. See [The marker](#the-marker).
+Armor with the first wish. Then the marker, because a marker keeps paying while a wand has two charges; that is my view. See [The marker](#the-marker).
 
 Genocide L before you go down the Castle trap doors, and `;` before Medusa if you can get a scroll that early. Never name @: every player role is in that class, and the scroll kills you. Never name your own race's symbol either (h for a dwarf, G for a gnome, o for an orc, @ for a human or elf). Name mind flayers and master mind flayers one by one with an uncursed scroll: with a blessed one, a monster name typed at the class prompt is turned into its whole class, so "mind flayer" removes every h. A scroll you write comes out blessed only if the marker or the blank scroll is blessed and neither is cursed, so bless one of them first. Write a scroll you have identified or at least seen by its label; for one you have never seen the marker succeeds about 1 time in 15, and the ink and paper are lost. A genocide scroll costs 15 to 29 charges.

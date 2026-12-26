@@ -15,23 +15,24 @@
 - A cursed scroll of scare monster turns to dust when picked up (pickup.c). A bag of holding explodes if a wand of cancellation, a bag of tricks or another bag of holding goes in (pickup.c).
 - Companion/ch05 error found: the "bag three times in four" claim is only half right (see above).
 Left out as unverified: where the two mimics stand; how much the zoo's monsters differ by entry depth.
+2026-12-26 rewritten for readers: cut from visible text: sample sizes, intervals, killer counts, dumplog shares, camp counts, pet remark. Heading ids unchanged.
 -->
 
 {{figure:sokoban}}
 
 *Ascenders finish Sokoban more often than near-ascenders. They arrive about 1,700 turns later and take the prize about 1,300 turns later.*
 
-Nearly every ascension went through Sokoban. Of the 335 ascensions in the cohort, 333 entered and 297 (89%) took the prize; two never went in. Among near-ascenders 461 of 607 (76%) took it. The dumplogs say the same thing with timing: ascenders step in at turn 9,500 (others 7,800) and take the prize at 14,800 (13,500). They get there later, not slower: the gap between entry and prize is about the same in both groups (read from medians of different games, so only roughly). Dumplog shares are 88% of 383 ascender games against 81% of 571 deep games that did not ascend, and 90% of ascenders carry a blessed luckstone at the end against 67%. There are no intervals on the dumplog numbers. Among ordinary games that last 15,000 turns, 79% enter Sokoban and 33% take the prize; all 35 ascender games that long entered and 83% took it. Those are survivors on both sides.
+Nearly every ascender went through Sokoban, and nine in ten took the prize (76% of near-ascenders did). They go in late, around turn 9,500, and take the prize near turn 14,800. Go in when you are strong, not early. 90% of ascenders end the game carrying a blessed luckstone, against 67% of the others.
 
 ### A third of the games that enter end there
 
-Of 3,288 cohort games that entered Sokoban, 1,096 (33%) ended inside it, at a median of turn 6,961; 45 of them had already taken the prize. The commonest killers: leocrotta (62), soldier ant (43), owlbear (36), energy vortex (35), gargoyle (30), mumak (29), white unicorn (26), giant mimic (19), and cockatrice touches or corpses (47). Thirty-seven more quit. The log has no experience level at entry, so it cannot say what level is safe. Ascenders go in around turn 9,500; do not go in much sooner than that unless you are already killing soldier ants and owlbears.
+A third of the games that enter Sokoban end inside it, at a median of turn 6,961. The commonest killers are leocrottas, soldier ants, owlbears, energy vortices, gargoyles, mumakils and white unicorns, then giant mimics and cockatrices. Do not go in much before turn 9,500 unless you are already killing soldier ants and owlbears.
 
 ### Keep the rules: it is cheap
 
-Seven in ten ascenders who entered never broke a Sokoban rule (229 of 333). For near-ascenders it is six in ten (343 of 582). The 95% intervals (64 to 74% and 55 to 63%) do not overlap, but the groups here come from the cohort log, where a near-ascender is a non-ascender who reached Gehennom or Dlvl 20, so read it as a lean. A break costs one point of Luck and matters only if you need Luck soon. Rule breakers also ascend: the cohort includes 104 of them. The data cannot say how many others lost a game to the missing Luck.
+Seven in ten ascenders who entered never broke a Sokoban rule. A break costs one point of Luck, which matters only if you need Luck soon. Rule breakers also ascend, so this is a cheap habit, not a requirement.
 
-Sokoban is also where players park. Of 62 long stays by ascenders (2,500 or more turns on one level), 21 were puzzle work, and 20 were in the Sokoban branch. See [Camps and long stays](#camps-and-long-stays).
+Sokoban is also where players park: a third of the long stays by ascenders were puzzle work in the branch. See [Camps and long stays](#camps-and-long-stays).
 
 ### What breaks the rules, and what it costs
 
@@ -43,7 +44,7 @@ You push boulders straight, never diagonally, into pits and holes. Each of these
 - reading a scroll of earth
 - dismounting onto one
 
-The first floor has two scrolls of earth near the start. Reading one costs a point of Luck and counts as a break.
+The first floor has two scrolls of earth near the start. Leave them on the floor.
 
 Luck drifts back by one point every 600 turns, so one slip leaves you unable to pray safely for up to 600 turns: praying at negative Luck angers your god. Sacrifice at a co-aligned altar repairs it faster: "a hopeful feeling" adds one Luck if it is negative, and "a feeling of reconciliation" sets negative Luck to zero (see [Camps and long stays](#camps-and-long-stays)). A luckstone changes the drift. An uncursed stone freezes Luck where it is, penalty included. A blessed stone lets a penalty heal and still protects good Luck. Carry the Mines' End stone blessed ([Holy water](#holy-water) does that), or leave it in the sack until you are done.
 
@@ -51,16 +52,17 @@ Flying and levitating do not get you across the pits and holes. In Sokoban they 
 
 ### The top floor
 
-The last floor is a treasure zoo behind closed doors, one of them locked. Its monsters are made asleep, and they are generated as if you were four levels deeper than the level you left by the stairs (the entry floor counts as one). Two giant mimics are placed on the floor posing as boulders, at random spots, so a boulder the puzzle does not need can bite, and both of its claws stick to you.
+The last floor is a treasure zoo behind closed doors, one of them locked. Its monsters are made asleep, and they are generated as if you were four levels deeper than the level you left by the stairs. Two giant mimics pose as boulders at random spots, so a boulder the puzzle does not need can bite, and both of its claws stick to you.
 
-The prize is a bag of holding or an amulet of reflection. The floor comes in two maps, and the map decides: one gives the bag three times in four, the other one time in four. Overall it is a coin flip, not the three-in-four you may have read. You cannot choose the map, so take what is there.
+The prize is a bag of holding or an amulet of reflection. The floor comes in two maps: one gives the bag three times in four, the other one time in four. Overall it is a coin flip, not the three-in-four you may have read. You cannot choose the map, so take what is there.
 
-The prize lies on a square with a burned Elbereth and a cursed scroll of scare monster. That is the safest spot on the floor if the zoo wakes. The scroll does the work: it scares everything except humans, elves and a few special monsters, and it keeps working when you attack from the square. Attacking costs you the engraving and about five points of alignment, not the scroll. Take the prize and leave the scroll, which turns to dust when you pick it up. When you pick up, choose the prize from the menu: a plain pick-up of the pile can offer both.
+The prize lies on a square with a burned Elbereth and a cursed scroll of scare monster. That is the safest spot on the floor if the zoo wakes. The scroll scares everything except humans, elves and a few special monsters, and it keeps working when you attack from the square. Attacking costs you the engraving and about five points of alignment, not the scroll. Take the prize and leave the scroll, which turns to dust when you pick it up. Choose the prize from the pick-up menu: a plain pick-up of the pile can offer both.
 
-Put the amulet on at once. The bag of holding is useful the moment you have it, but keep wands of cancellation, bags of tricks and other bags of holding out of it. Any of them blows the bag up and takes everything inside.
+Put the amulet on at once. Keep wands of cancellation, bags of tricks and other bags of holding out of the bag of holding. Any of them blows it up and takes everything inside.
 
 ### What to do
 
-Go in with a way to kill at range and a way to get out. The pet is an opinion, not a finding: the data shows no effect from keeping one.
-
-Do the puzzle by the rules. It costs little, and a blessed luckstone makes the odd mistake free. Leave the earth scrolls on the floor, take the prize, and leave.
+- Go in around turn 9,500 or later, with a way to kill at range and a way to get out.
+- Push boulders straight. Leave the earth scrolls alone.
+- Carry a blessed luckstone so the odd mistake heals.
+- Take the prize from the menu, leave the scroll, and leave.

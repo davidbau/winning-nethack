@@ -1,4 +1,4 @@
-## Polypiling and the other pipelines
+## Polypiling and the other pipelines {#polypiling-and-the-other-pipelines}
 
 <!-- audit
 2026-12-26 second pass (zap.c obj_shudders, do_osshock, create_polymon, bhito; uhitm.c mhitm_ad_heal; exper.c): shudder odds per zap: wands 1/3, cursed 1/3, blessed 1/12, otherwise 1/8, and for a stack of more than 4 the odds are halved by integer division (cursed 3/2 = 1, so a cursed stack of 5+ is always destroyed; uncursed 1/4, blessed 1/6). Golems: each object destroyed has a 1 in (Luck + 45) chance to set the pile's golem material (do_osshock); after the zap create_polymon makes a golem of that material from what is left, unless only one object remains (iron golem for iron, metal, mithril; stone or clay for copper, silver, gems, minerals; flesh for food; wood, leather, rope, gold, glass, paper, straw otherwise; bone gives a skeleton) and polyuse eats matching pile objects. Nurse: no wielded weapon or weptool, no armor at all; each hit heals rnd(7) and cures sickness; one hit in 7 adds a point of maximum HP while maximum HP is below 5*XL + d(2*XL,10), and then one in 13 she leaves; one hit in 33 she teleports away and flees. A non-weapon item in hand (not a weapon or weptool) does not stop it. Trolls: revive 1/37 per turn for 50 turns (about 74% if not eaten, tinned or iced); exper.c halves the experience for revived or cloned monsters beyond the 20th kill of the kind, then further. Wand of polymorph at the Castle: the 26-pickup count is a pickup list for the whole level (late1-summary.md), not use, so it is dropped. The outline's '203 of 383 carry a wand of polymorph at the end' is in no data file; the dumplog end-state table (data/rolegroups-summary.md section 6, 318 and 358 dumplogs) gives 49% (38-59) of ascenders and 46% (40-50) of near-ascenders carrying one, no difference, and that replaces it. Holy water paragraph shortened to a link: early-water advice is mechanical (blesses scrolls, uncurses armor); near-ascenders make theirs earlier (4,600 against 6,800) and the depth-matched batches ratio is 2.8 (0.3 to 8.9). Pipeline dates (dilution median 36,189 / XL 15, wraith 46,243) are dropped: ascender recordings are mostly late-game pieces, so they date the recordings. The 'loose reading' polypile timing (16,100) is dropped from text and figure: about half its hits were real. Ratio note: the 7.2 for marker-writing runs counts games with a run of four or more writes in short gaps; the marker chapter's 3.2 is writes per turn at matched depth; different measures. Elbereth: 32 against 62 games; ascender recordings are few and one ascender account supplies most of the screen-counted engravings (data/elb2-summary.md), so the 0.5 rests on few players, and near-ascenders are in more trouble by design.
@@ -12,49 +12,51 @@ data/pipelines-summary.md (games of 1,000+ observed turns: 214 ascender, 308 nea
 - eat.c: wraith corpse gives pluslvl. hack.h/mkobj.c: troll corpses revive with chance 1/37 per turn for 50 turns, about 75%.
 - uhitm.c mhitm_ad_heal: a nurse heals only if you wield nothing weapon-like and wear no armor; each hit heals d7; one in seven adds a point of maximum HP while it is under 5*XL + 2*XL d10; then one in 13 the nurse leaves.
 Left out: wand of polymorph at the end; polymorph traps (they do not polymorph objects); pudding farming (1 ascender game); item yields per pile (not in the data).
+2026-12-26 polypile: data/polypile2-summary.md: the old 84% is the polyless conduct (upper bound); deliberate pile zaps about 50% of ascenders (range 35-70), first pile zap median 20,200, median 23 stacks, 3 zaps per game.
+2026-12-26 rewritten for readers: cut sample sizes, group ratios, recording caveats and death tables from the visible text; kept in the audit above.
 -->
 
 {{figure:pipelines}}
 
-*Most ascenders polymorph objects. The other pipelines are used about as often by both groups, except the marker, blank paper and Elbereth, which ascenders use less.*
+*About half of ascenders polymorph piles of items with a wand on purpose; the other pipelines are used about as often by strong players and weak ones, except the marker, which ascenders use more.*
 
-Eighty-four percent of ascenders polymorphed at least one object (280 of 335), against 45% of near-ascenders (274 of 607). That is the one hard number: the game records it, and a destroyed object counts. It covers dips into a potion of polymorph and zaps, on purpose or not, including objects in the path of a bolt aimed at a monster. The recordings give the timing with less certainty. Taking only the unmistakable message (the shuddering vibrations), the first polypile is at median turn 22,400, on Dlvl 10 at experience level 12, from nine ascender games. In well-recorded games 12 of 32 ascenders show a polypile by that test, against 7 of 63 near-ascenders. About half of ascenders also end the game carrying a wand of polymorph, and so do near-ascenders (49% and 46% of dumplogs), so the wand itself does not separate them.
+About half of ascenders deliberately polymorph piles of items with a wand, and they do it late: the first pile zap is at about turn 20,000, usually on Dlvl 10 or so at experience level 12. They do it big (a typical pile is 20 or more stacks) and they repeat it, about three pile zaps in a game that has any. Apply the same idea: collect the rings, amulets, wands and spellbooks you cannot use, pile them, and zap.
 
 ### How a polypile works
 
-Pile what you want to change on the floor, stand on it, and zap a wand of polymorph downward. Down hits the pile at your feet. Zapping yourself polymorphs you: do not, unless you mean to.
+Drop what you want to change on the floor, stand on it, and zap a wand of polymorph downward. Down hits the pile at your feet. Zapping yourself polymorphs you: do not, unless you mean to.
 
 Every object is rolled on its own. One in twenty resists and stays as it is; artifacts resist 19 times in 20. Wands, spellbooks and potions of polymorph, the Amulet and the invocation items cannot be changed at all. The rest turn into a random object of the same class: a weapon into a weapon, a ring into a ring. Blessed or cursed status and quantity carry over, and so do the charges on a wand and the enchantment on weapons and armor. The new object tries to be magical if the old one was and mundane if it was not. Wands never turn into wishing or polymorph.
 
 Some objects are destroyed instead, on every zap. The odds are one in eight if uncursed, one in twelve if blessed, one in three if cursed, and one in three for any wand. A stack of more than four doubles the chance, so a cursed stack of five or more is always lost. You get one message, "You feel shuddering vibrations," and no count of what went. So:
 
-- uncurse the pile first, since a cursed item is lost one zap in three instead of one in eight; blessing buys much less (one in eight becomes one in twelve) and costs a dip per item
+- uncurse the pile first: a cursed item is lost one zap in three instead of one in eight
 - keep stacks to four or fewer
-- do not put in anything you could not stand to lose, and no artifacts
-- one zap does not finish a job: a pile of wands loses a third of them each time
+- put in nothing you could not stand to lose, and no artifacts
+- expect to zap more than once: a pile of wands loses a third of them each time
 
-Rings, amulets, spellbooks and wands you do not want are what a pile is for. Do not polypile in Sokoban: polymorphing a boulder costs Luck.
+Do not polypile in Sokoban: polymorphing a boulder costs Luck.
 
-Metal and heavy piles carry a risk the message does not mention. Each object lost has a small chance (about one in 45) of setting a golem material for the pile, and a golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of monsters while you zap and leave room to retreat.
+Metal and heavy piles carry a risk the message does not mention. Each object lost has a small chance (about one in 45) of setting a golem material for the pile, and a golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
 
 ### Marker, blank paper, Elbereth
 
-In games with at least 1,000 observed turns (214 ascender, 308 near-ascender), only three pipelines have rate ratios with intervals that exclude 1, ascenders over near-ascenders, matched by depth:
+Ascenders write with the marker far more than others do, and they make more blank scrolls to write on. See [The marker](#the-marker). They engrave Elbereth less often, partly because they are in less trouble: see [Camps and long stays](#camps-and-long-stays).
 
-| pipeline | ascender games with a run | near-ascender games | ratio of rates |
-|---|---|---|---|
-| marker writing | 32 | 8 | 7.2 (2.9 to 19.4) |
-| blank scrolls | 17 | 6 | 3.7 (1.1 to 21.6) |
-| Elbereth clusters | 32 | 62 | 0.5 (0.3 to 0.9) |
-
-The 7.2 counts games with a run of four or more writes in short gaps; the 3.2 in [The marker](#the-marker) counts writes per turn. They measure different things. Elbereth is the other way round, and the ratio rests on few ascender players, while near-ascenders are in more trouble by design: see [Camps and long stays](#camps-and-long-stays). The rest look the same in both groups: diluting potions 1.7 (0.9 to 3.1), holy-water batches 2.8 (0.3 to 8.9), troll revival 1.2 (0.3 to 4.1), wraith experience 1.0 (0.3 to 4.2), altar sacrifice 0.9 (0.3 to 2.9), protection purchases 0.8 (0.1 to 2.9). Charging loops: five ascender games, none near. The recordings cannot date these runs: ascender recordings are mostly late-game stretches.
+Diluting potions, holy-water batches, altar sacrifice, protection purchases, wraith corpses and troll revival are used about as much by both groups, so there is no sign that doing more of them helps.
 
 ### Holy water, wraiths, trolls and nurses
 
-Make holy water early. The reason is mechanical, not that ascenders do: it blesses scrolls and uncurses armor. The data does not support more than that: near-ascenders made their first batch earlier (turn 4,600 against 6,800 for ascenders in recordings from the start). The recipe and the prayer it needs are in [Holy water](#holy-water).
+Make holy water early: it blesses scrolls and uncurses armor. The recipe and the prayer it needs are in [Holy water](#holy-water).
 
-A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse revives about three times in four unless it is eaten, tinned or iced, so one troll can be killed several times for the experience, though past the twentieth kill the reward is cut in half repeatedly. Nurse dancing is the third: with no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off. Forty of the 57 nurse episodes are ascenders' (seven accounts, turns 33,900 to 56,600).
+A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse revives about three times in four unless it is eaten, tinned or iced, so one troll can be killed several times for the experience, though past the twentieth kill the reward is cut in half repeatedly.
+
+Nurse dancing is the third. With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
 
 ### What to do
 
-If you have a wand of polymorph, uncurse the pile, keep stacks small and zap it somewhere with room to retreat. Do not polypile the thing you cannot replace. Everything else on the list is optional, and the data does not show that doing more of it makes you more likely to win, except the marker.
+If you have a wand of polymorph, uncurse a pile of junk, keep stacks small and zap it somewhere with room to retreat. Do not polypile the thing you cannot replace. Expect to do it around turn 20,000, not before you have a wand to spare. Everything else on the list is optional, except the marker.
+
+### On screen
+
+{{scene:polypile}}

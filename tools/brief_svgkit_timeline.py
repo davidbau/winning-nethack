@@ -60,3 +60,68 @@ def strip(rows, t, sub, note=None, note2=None, W=940, x0=220, x1=690, tmax=70000
         b += text(8, ly + 26 + 14 * k, s, 11, MUTED, style='font-style="italic"')
     H = ly + 26 + 14 * 2 + 4
     return svg(W, H, b, t)
+
+
+def pie(cx, cy, r, share, fill=ACCENT):
+    """Small pie: a pale disc with the share filled in clockwise from twelve o'clock."""
+    b = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="#fffff8" stroke="{fill}" stroke-width="1.4"/>'
+    if share >= .995:
+        return b + f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{fill}"/>'
+    a = 2 * math.pi * share
+    x, y = cx + r * math.sin(a), cy - r * math.cos(a)
+    return b + f'<path d="M{cx:.1f} {cy:.1f} L{cx:.1f} {cy - r:.1f} A{r} {r} 0 {1 if share > .5 else 0} 1 {x:.1f} {y:.1f} Z" fill="{fill}"/>'
+
+
+def strip2(rows, surv, sub, W=700, x0=200, x1=670, tmax=70000, rh=21, S=.78):
+    """Two panels on one turn axis. Top: survival curve, surv = [(turn, percent still playing)].
+    Bottom: one row per milestone: a small pie at the ascender median filled to the share of
+    ascenders who do it; bar for the middle half where known. rows: label, med, q1, q3, share (0..1).
+    Turn labels sit under the top panel and under the bottom one."""
+    X = lambda v: x0 + (x1 - x0) * v / tmax
+    ph = 150; ytop = 20
+    Y = lambda p: ytop + ph * (1 - p / 100)
+    ymid = ytop + ph + 18          # turn labels between the panels
+    top2 = ymid + 38
+    ybot = top2 + len(rows) * rh - 8
+    b = ''
+    for a, c in ((0, 10000), (30000, tmax)):
+        b += f'<rect x="{X(a):.1f}" y="{ytop - 6}" width="{X(c) - X(a):.1f}" height="{ph + 12}" fill="{PALE}"/>'
+        b += f'<rect x="{X(a):.1f}" y="{top2 - 8}" width="{X(c) - X(a):.1f}" height="{ybot - top2 + 18}" fill="{PALE}"/>'
+    for v in range(0, tmax + 1, 10000):
+        b += f'<line x1="{X(v):.1f}" y1="{ytop - 6}" x2="{X(v):.1f}" y2="{ytop + ph + 6}" stroke="{RULE}" stroke-width=".6"/>'
+        b += f'<line x1="{X(v):.1f}" y1="{top2 - 8}" x2="{X(v):.1f}" y2="{ybot + 10}" stroke="{RULE}" stroke-width=".6"/>'
+        b += text(X(v), ymid, f'{v:,}', 12.5, MUTED, 'middle')
+        b += text(X(v), ybot + 22, f'{v:,}', 12.5, MUTED, 'middle')
+    b += text(x0 - 8, ymid, 'turn', 12.5, MUTED, 'end')
+    b += text(x0 - 8, ybot + 22, 'turn', 12.5, MUTED, 'end')
+    for p in (0, 25, 50, 75, 100):
+        b += f'<line x1="{x0}" y1="{Y(p):.1f}" x2="{x1}" y2="{Y(p):.1f}" stroke="{RULE}" stroke-width=".6"/>'
+        b += text(x0 - 8, Y(p) + 5, f'{p}%', 12.5, MUTED, 'end')
+    for k, w in enumerate(('still playing', 'of games', 'past turn 100')):
+        b += text(x0 - 50, ytop + ph / 2 - 12 + 17 * k, w, round(18*S,1) if k == 0 else round(16*S,1), INK if k == 0 else MUTED, 'end')
+    pts = ' '.join(f'{X(t):.1f},{Y(p):.1f}' for t, p in surv)
+    b += f'<polyline points="{pts}" fill="none" stroke="{ACCENT}" stroke-width="3" stroke-linejoin="round"/>'
+    b += text(X(5000), ytop + 22, 'early', 14.8, MUTED, 'middle', style='font-style="italic"') + text(X(20000), ytop + 22, 'midgame', 14.8, MUTED, 'middle', style='font-style="italic"') + text(X(50000), ytop + 22, 'lategame', 14.8, MUTED, 'middle', style='font-style="italic"')
+    half = next(t for t, p in surv if p <= 50)
+    b += f'<circle cx="{X(half):.1f}" cy="{Y(50):.1f}" r="4.5" fill="{ACCENT}"/>' + text(X(half) + 10, Y(50) - 10, f'50% at turn {half:,}', 14.8, INK)
+    for t in (10000, 30000):
+        pv = dict(surv)[t]
+        b += f'<circle cx="{X(t):.1f}" cy="{Y(pv):.1f}" r="4.5" fill="{ACCENT}"/>' + text(X(t) + 10, Y(pv) - 10, f'{pv:.0f}%' if pv >= 10 else f'{pv:.1f}%', 14.8, INK)
+    b += text(8, top2 - 16, 'Events in a typical ascension', 14.8, INK)
+    for i, r in enumerate(rows):
+        y = top2 + i * rh + 8
+        row = text(x0 - 12, y + 5, r['label'], 15.6, INK, 'end')
+        row += pie(X(r['med']), y, 7, r['share'])
+        if r.get('q1') is not None:
+            row = f'<line x1="{X(r["q1"]):.1f}" y1="{y}" x2="{X(r["q3"]):.1f}" y2="{y}" stroke="{ACCENT}" stroke-width="3.5" opacity=".4" stroke-linecap="round"/>' + row
+        hit = f'<rect x="0" y="{y - rh / 2:.1f}" width="{W}" height="{rh}" fill="#fff" fill-opacity="0"/>'
+        b += f'<a class="ms" href="#{r["href"]}">{hit}{row}</a>' if r.get('href') else row
+    ly = ybot + 50
+    b += text(8, ly + 5, 'pie: share of ascenders who do it', 13.3)
+    cx = 250
+    for sh in (.25, .5, .75, 1.0):
+        b += pie(cx, ly, 7, sh) + text(cx + 13, ly + 5, f'{round(sh * 100)}%', 13.3, MUTED)
+        cx += 58
+    b += f'<line x1="470" y1="{ly}" x2="495" y2="{ly}" stroke="{ACCENT}" stroke-width="3.5" opacity=".4" stroke-linecap="round"/>' + text(502, ly + 5, 'middle half', 13.3)
+    out = svg(W, ly + 20, b, 'Survival and milestones')
+    return out

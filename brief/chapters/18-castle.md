@@ -12,40 +12,39 @@
 - read.c, zap.c: the Castle wand, see [Wishes and genocide](#wishes-and-genocide).
 LEFT OUT as unverified: how ascenders enter the Castle (no detector); which tower the wand is in; the "burned Elbereth read" detector as a sign of having reached the wand chest (no evidence the chest was reached); that soldiers drop bugles (not read in this pass); that the cursed ring of levitation cannot be removed at the bridge.
 2026-12-26 recheck (second pass): castle.lua giant eels at (5,7), (5,9), (57,7), (57,9): two beside the bridge, two at the far end; sharks at the four corners. The cursed scroll of scare monster (buc="cursed") crumbles when picked up. pray.c pat_on_head case 3: a successful prayer with nothing wrong and Luck of 2 or more (rn2((Luck+6)>>1) reaching 3) can give "Hark, mortal! To enter the castle, thou must play the right tune!" and on the next such prayer "a divine music... it sounds like", skipped once the bridge is open or the hero has been past the Valley. Map: the four towers are the corner rooms, reached only by the long halls along the north and south walls (doors at x=7 and x=55, row 3 and row 13); the halls open from the throne room by the locked doors at (32,4) and (32,12); the trap-door hall (row 8, x 40 to 55) opens from the throne room by the locked door at (38,8). The four dragons are random D at (47,5), (47,6), (47,10), (47,11). The 37 and the minotaur counts: only 7 of 37 deaths at the Castle are minotaur; the band of 155 deaths "castle depth unknown" can be any Dungeon level and the figure shows both separately. The castle has no down stairs (trap doors only). The kit paragraph and panel were cut (ascender rows are the return climb, turn 57,600; near-ascenders' first descent). The late1 detectors have no screen-replay precision.
+2026-12-26 rewritten for readers: cut kit and detector counts (bridge seen, instrument played), arrival and time-on-level medians, death counts; moved to a lead on the drawbridge.
 -->
 
 {{figure:castle-kit}}
 
-*At least 37 near-ascenders died at the Castle itself, 7 of them to a minotaur; another 155 died on Dungeon levels whose depth the log could not resolve, and 28 of those to a minotaur.*
+*Near-ascenders who died on the way to the Castle most often met a minotaur, then the drawbridge, a giant eel or a soldier.*
 
-The Castle is the last level of the Dungeons of Doom. It has a moat, a drawbridge, a wand of wishing, and a set of trap doors that lead to the Valley of the Dead. A near-ascender is a game that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend.
+The Castle is a mistake waiting for anyone who arrives without a plan for the drawbridge. Destroy the bridge while you stand on it or in front of the portcullis and you die. Bring a way to open it, or a way to fly over.
 
 ### What the Castle does to you
 
-The drawbridge is closed. Ways in: open it (knock, a wand of opening, or the tune on an instrument), destroy it (force bolt or striking), or cross the moat by levitation or flying. The walls cannot be dug through and you cannot teleport on the level.
+The drawbridge is closed. Ways in: open it (knock, a wand of opening, or the tune on an instrument), destroy it (force bolt or striking), or cross the moat by levitation or flying. The walls cannot be dug and you cannot teleport on the level.
 
-Destroying the bridge kills you at once if you stand in the portcullis square. On the span you escape 5 times in 8 flying, 3 in 8 levitating and 2 in 8 otherwise, and then you are in the moat. The recorded drawbridge deaths are 12 by a collapsing bridge (the span) and 2 by an exploding one (the portcullis).
+Destroying the bridge kills you at once if you stand in the portcullis square. On the span you have only a 2 in 8 chance to escape, 3 in 8 levitating and 5 in 8 flying, and then you are in the moat.
 
-The moat has two giant eels beside the bridge, two at the far end, and a shark in each corner. A giant eel grabs you on one hit in ten and drowns you on the next; levitation does not stop it. Stay off the squares beside the water when you can.
+Two giant eels lie beside the bridge, two at the far end, and a shark sits in each corner. A giant eel grabs you on one hit in ten and drowns you on the next; levitation does not stop it. Stay off the squares beside the water.
 
-The tune is five notes from A to G. Play a guess on a flute, horn or bugle when you stand near the bridge, and the game tells you how many tumblers click (right note, right place) and how many gears turn (right note, wrong place). It is the Mastermind game and takes a handful of tries. Prayer can also teach it: a successful prayer with nothing wrong and Luck of 2 or more can give a hint, and the next such prayer plays the tune.
+The tune is five notes from A to G. Play a guess on a flute, horn or bugle near the bridge. The game tells you how many tumblers click (right note, right place) and how many gears turn (right note, wrong place). It is the Mastermind game and takes a handful of tries. Prayer can also teach it: a successful prayer with nothing wrong and Luck of 2 or more can give a hint, and the next such prayer plays the tune.
 
-Inside the walls, the entry hall holds eight soldiers and a lieutenant, the throne room is behind it, four dragons guard the storerooms and more soldiers hold the towers. Soldiers are the most common kill in the recordings (246 by ascenders, 293 by near-ascenders). The wand is in a locked chest in one of the four corner towers, with a potion of gain level. The only ways to a tower are the long halls along the north and south walls, which open from the throne room by a locked door in the middle of each. The chest's square also has a burned Elbereth and a scroll of scare monster, which is cursed: standing on it works, picking it up turns it to dust.
+Inside, the entry hall holds eight soldiers and a lieutenant, the throne room is behind it, four dragons guard the storerooms and more soldiers hold the towers. The wand is in a locked chest in one of the four corner towers, with a potion of gain level. The only ways to a tower are the long halls along the north and south walls, which open from the throne room by a locked door in the middle of each. The chest's square also has a burned Elbereth and a cursed scroll of scare monster: standing on it works, picking it up turns it to dust.
 
-Five trap doors lie in a hall behind the throne room, at the east end of the castle, inside the walls; the hall opens from the throne room by a locked door. They drop you to the Valley. Digging down on the Castle floor makes only a pit.
+Five trap doors lie in a hall at the east end of the castle, behind a locked door off the throne room. They drop you to the Valley. Digging down on the Castle floor makes only a pit.
 
-Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs are also found in the maze levels between Medusa and the Castle, where each filler level has up to two.
+Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs also fill the maze levels between Medusa and the Castle.
 
 ### What the numbers say
 
-Time on the level is short. In the recordings the median ascender spent 85 turns there and the median near-ascender 126, though recordings are partial. The way out is almost always a trap door or hole: 21 of 22 ascender exits and 26 of 27 near-ascender exits whose way down was seen.
+Strong players do not linger. Most spend a hundred turns or so on the level, and nearly all leave by a trap door or hole. Soldiers are the most common kill there.
 
-The recordings show how rarely the bridge is solved. In 79 ascender and 57 near-ascender games, the bridge was seen coming down in 2 and 7, an instrument was played in 1 and 8, tune hints in 0 and 4, the bridge destroyed in 5 and 2, and a wish prompt at the Castle in 6 and 5. All are lower bounds. The ascenders mostly are not recorded doing any of it, so the data cannot say how they crossed.
-
-Of the 37 near-ascender deaths recorded at the Castle itself, 7 were a minotaur, 5 the drawbridge (3 collapsing and 2 exploding), 3 a giant eel and 2 a lieutenant. In a wider band of 155 deaths on Dungeon levels whose depth could not be resolved, the top killers were a minotaur (28), the drawbridge (9, all collapsing), a quit (9), a cockatrice (7), a giant eel (5), an Olog-hai (5), a captain (4) and a mind flayer (4, brainlessness). That band can include any level from Dlvl 20 to the Castle, so it says what kills near-ascenders near the Castle, not at it.
+Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collapsing or exploding), a giant eel or a lieutenant. On the maze levels above it, minotaurs again lead, then the drawbridge, a cockatrice, a giant eel, an Olog-hai and a mind flayer.
 
 ### What to do
 
-Arrive with a way to open the bridge: knock, a wand of opening or an instrument; or with levitation or flying, which are the other way across (and stay off the squares beside the water). Do not destroy the bridge while you stand on it or in front of the portcullis.
+Arrive with a way to open the bridge: knock, a wand of opening or an instrument. Or arrive with levitation or flying. Never destroy the bridge while you stand on it or in front of the portcullis.
 
 Take the wand: it is one wish, a second if you charge it once, as described in [Wishes and genocide](#wishes-and-genocide). Then use the trap doors, and read [Gehennom](#gehennom).

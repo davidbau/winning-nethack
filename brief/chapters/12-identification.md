@@ -10,15 +10,16 @@
 - objects.h gray stones: luckstone wt 10 price 60; loadstone wt 500 price 1; touchstone wt 10 price 45; flint wt 10 price 1. mkobj.c: a loadstone is always generated cursed; do.c: a cursed loadstone cannot be dropped or thrown. dokick.c: range = Str/2 - weight/40; below 2 prints "Thump!" and the object does not move; for a loadstone that is true at any strength.
 - engrave.c: engraving with a wand uses a charge; a cursed wand explodes 1 time in 100; light, secret door detection, create monster, enlightenment, stasis and wishing are zapped as if read (zapnodir); slow monster and speed monster: "The bugs on the <floor> slow down / speed up"; sleep and death: bugs "stop moving"; striking: "wand unsuccessfully fights your attempt to write"; magic missile: "floor is riddled by bullet holes"; cold: "A few ice cubes drop from the wand"; digging, fire, lightning: engrave deeper and name themselves; cancellation, make invisible, teleportation: "The engraving on the floor vanishes" and polymorph rewrites it, but only if an engraving is already there; opening, locking, probing, undead turning, nothing: no message.
 Not verified, left out: gem identification by unicorn or touchstone; how many price quotes players actually read (the text scan cannot tell reading from looking).
+2026-12-26 rewritten for readers: cut from visible text: account/accounts shares, per-1,000-turn rates, pickup/kick counts, hedging. Link #sinks changed to #fountains-and-sinks.. Heading ids unchanged.
 -->
 
 ### Gray stones: kick first, and not at a wall
 
-Both groups mostly pick up gray stones: 83 pickups against 18 kicks for ascenders, 120 against 31 for the rest. That is the same share (18% and 21% of first touches were a kick). Two near-ascenders ended with a cursed loadstone, no ascender did. It is a small sample, but the mechanics are not in doubt.
+Most players pick up a gray stone without testing it, ascenders included. Two near-ascenders ended with a cursed loadstone, no ascender did. Kick first.
 
 A loadstone is always created cursed, and a cursed loadstone cannot be dropped. It weighs 500, so for almost everyone a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a luckstone kicked at a wall or a closed door also says "Thump!". A martial artist with very high Strength can shift a loadstone, so for them "it moved" is not proof. A pet is a second test: it walks over an uncursed stone and avoids a cursed one, and every loadstone is cursed.
 
-The price tells these apart too. An unidentified luckstone is quoted at 60 (or 80 on one stone in four), a touchstone at 45 (or 60), a loadstone or a flint at 1 (Charisma 11 to 15). Gray stones are not covered by the gem rule below, so a shopkeeper buys them at half base.
+The price tells these apart too. An unidentified luckstone is quoted at 60 (or 80 on one stone in four), a touchstone at 45 (or 60), a loadstone or a flint at 1 (Charisma 11 to 15). A shopkeeper buys gray stones at half base.
 
 At Mines' End in the Mimic of the Mines, four of the gray stones are mimics and one is a real loadstone, besides the luckstone. Kick before you pick up ([The Mines and Minetown](#the-mines-and-minetown)).
 
@@ -46,7 +47,7 @@ Light, create monster, enlightenment and the others in that group are used up as
 
 ### Rings: use a sink if there is one
 
-A ring dropped down a sink names many ring types by what the sink does, and costs you the ring (see [Sinks](#sinks)). Without a sink there is no cheap test: price narrows it, and an identify scroll settles it.
+A ring dropped down a sink names many ring types by what the sink does, and costs you the ring (see [Fountains and sinks](#fountains-and-sinks)). Without a sink there is no cheap test: price narrows it, and an identify scroll settles it.
 
 ### Looking and naming
 
@@ -54,8 +55,12 @@ A ring dropped down a sink names many ring types by what the sink does, and cost
 
 *Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
 
-What can be counted is the habit. Ascenders use the call and name command at a median 0.29 times per 1,000 turns, near-ascenders 0.12, ordinary games 0.05 (88%, 56% and 54% of accounts), and they farlook at floor objects three times as often (2.4 against 0.75). The recordings are mostly late-game and a few accounts weigh heavily, so the per-account medians are the safer read. Nothing here shows that naming makes anyone win. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
+Ascenders use the call and name command far more than other players and farlook at floor objects about three times as often. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
 ### What to do
 
-Kick gray stones toward open floor, engrave-test every wand in a safe place, and name what you learn. Read the quote against the base price before you read an unknown scroll, and do not price-check gems. Drop rings down a sink if you can spare them; keep an identify scroll for amulets, which have no cheap test.
+- Kick gray stones toward open floor before you pick them up.
+- Engrave-test every wand in a safe place.
+- Read the quote against the base price before you read an unknown scroll, and do not price-check gems.
+- Drop rings down a sink if you can spare them.
+- Keep an identify scroll for amulets, which have no cheap test.

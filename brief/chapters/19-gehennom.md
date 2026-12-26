@@ -15,39 +15,42 @@
 2026-12-26 computed from data/late2-timeline.json: Vlad destroyed before the Wizard killed in 375 of 378 ascender and 136 of 139 near-ascender games with both; medians from Valley entry: Vlad 8,068 (ascenders) and 8,638 (near), Wizard 14,232 and 13,056, invocation 14,402 and 13,165.
 LEFT OUT as unverified: whether level teleport is faster in turns than stairs after correcting for what the player wanted (the late2 3.6x arrival ratio is a rate of "arrived by teleport" lines, not a speed); why 66% of near-ascenders who entered died before the invocation (the death table gives place and killer, not cause); what "grave levels" with bones are (not read); that a hero in the Valley is safer with a resting spot: unverified.
 2026-12-26 recheck (second pass): hardfloor and dig limits: Can_dig_down is false for hardfloor levels, the bottom level (Sanctum) and the invocation (vibrating square) level (dungeon.c 1649). minion.c demon_talk: demand = cash x (rnd(80) + 20 if the prince is at home) / (100 x (1 + 1 if your alignment sign matches his)); no gold means hostile at once; Excalibur or Demonbane in hand also makes him hostile; a paid prince vanishes. Wizard's tower: wizard1.lua holds the Wizard and the Book at (16,5); wizard3.lua has a magic portal back to "fakewiz1" at (25,11) and fakewiz1.lua has the portal to the tower at (4,4), so the tower is entered by a portal on a fake Wizard level; walls are non-diggable and non-passwall. Review fixes: the lead and the first figure panel now use everyone who entered Gehennom (759: 382 ascenders and 377 near-ascenders), because ascender rows on Vlad, the Wizard and the invocation are 100% by definition; the kit panel and paragraph (14 and 13 recordings) were cut; the prince-fight rates and the conflict ratio were cut (conflict_on matched ratio is 1.06 with interval 0.74 to 1.62, against a crude 2x; the prince-fight detectors have no measured precision and count fights the hero chose); "go for Vlad first" no longer presented as an insight (near-ascenders did the same order, 136 of 139); the quit line is now neutral (22 games ended by quitting, the data cannot say why). The late2 detectors have no screen-replay precision.
+2026-12-26 rewritten for readers: cut entrant counts, rate ratios, kill shares, prayer counts, quartiles and per-level death counts; led with no prayer in Gehennom.
 -->
 
 {{figure:gehennom-sinks}}
 
-*Of 759 games that entered Gehennom, 511 got as far as the invocation; the 248 that did not were all near-ascenders, and they fell all through the descent, not at one level.*
+*Of the games that entered Gehennom, about two in three performed the invocation; the rest all died or quit along the descent, spread over many levels.*
 
-Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. A near-ascender is a game that killed Medusa, entered Gehennom or reached Dlvl 20 and did not ascend. The median ascender enters the Valley at turn 37,400 (quartiles 30,700 to 47,000) and the median near-ascender at 34,500.
+Do not pray in Gehennom. Your god "can't help you" here and almost always smites you instead. Elbereth does nothing here either. Go in with fire resistance and plan to survive without either.
 
 ### What Gehennom does to you
 
-Praying in Gehennom does not help and almost always angers your god: the game says he "can't help you", and then smites you unless your alignment record is above zero and a Luck-adjusted roll comes up zero. Elbereth does nothing here either. The recordings show no ascender prayers in Gehennom and five by near-ascenders.
+Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. The median ascender enters the Valley around turn 37,000.
 
-Fire traps cost maximum hit points unless you resist fire; with resistance the damage is a point or two and the maximum stays. Ascenders' rate of lava burns was 0.08 of the near-ascenders' (0.02 to 0.38).
+A prayer here angers your god unless your alignment record is above zero and a Luck-adjusted roll comes up zero. In practice it does not work.
 
-Demons call for help. An ordinary demon summons a demon lord 1 time in 20, or another ordinary demon 1 time in 6; a lord summons a prince 1 time in 50 or a lord 1 in 20; a prince or the Wizard a prince 1 time in 20 or a lord 1 in 4. Teleporting fails on a Gehennom level while a demon lord or prince is on it, and the Valley does not allow teleporting at all. Minotaurs fill the mazes here as they did above.
+Fire traps cost maximum hit points unless you resist fire; with resistance the damage is a point or two and the maximum stays. Ascenders were burned by lava far less often than near-ascenders.
+
+Demons call for help. An ordinary demon summons a demon lord 1 time in 20, or another ordinary demon 1 time in 6. A lord summons a prince 1 time in 50 or a lord 1 in 20. A prince or the Wizard summons a prince 1 time in 20 or a lord 1 in 4. Teleporting fails on a Gehennom level while a demon lord or prince is on it, and the Valley does not allow teleporting at all. Minotaurs fill the mazes here as they did above.
 
 You can dig down on every Gehennom level except the Valley, the Wizard's and Vlad's tower levels, the level with the vibrating square, and the Sanctum. Bring a pick-axe or a wand of digging for the mazes, and a way over lava.
 
-Four princes can be paid off: Geryon, Dispater, Baalzebub and Asmodeus. They are generated peaceful and invisible. A prince asks for a share of your gold: from about 1 to 80 percent of it, up to 100 percent in his own lair, and half that if you are chaotic like him. If you carry no gold he turns hostile at once, and if you wield Excalibur or Demonbane he is hostile anyway. A prince who is paid vanishes. So carry a small amount of gold, not none and not your wealth.
+Four princes can be paid off: Geryon, Dispater, Baalzebub and Asmodeus. They are generated peaceful and invisible. A prince asks for a share of your gold, from about 1 to 80 percent of it, up to 100 percent in his own lair, and half that if you are chaotic like him. If you carry no gold he turns hostile at once, and if you wield Excalibur or Demonbane he is hostile anyway. A prince who is paid vanishes. So carry a modest amount of gold, not none and not your fortune.
 
-The Wizard's tower is reached by a magic portal on one of the fake Wizard levels, in its upper left, which puts you on the tower's lowest floor. The Wizard and the Book of the Dead are at the top. The walls cannot be dug or walked through.
+The Wizard's tower is reached by a magic portal on one of the fake Wizard levels, in its upper left, which puts you on the tower's lowest floor. The Wizard and the Book of the Dead are at the top. The walls cannot be dug or walked through. The Book is cursed only about 3% of the time, so you can usually pick it up and read it.
 
-The Book is cursed only about 3% of the time, so most of the time you can pick it up and read it. The Candelabrum is in Vlad's tower, in a branch that rises from the Gehennom level 9 to 13 counting the Valley as the first; four to eight wax and four to eight tallow candles lie in chests there.
+The Candelabrum is in Vlad's tower, a branch that rises from Gehennom level 9 to 13 counting the Valley as the first. Four to eight wax and four to eight tallow candles lie in chests there.
 
-After the Wizard's first death, or after the invocation, he sends something at you every 50 to 249 turns: curses on your items, nasties, aggravation, his own return. Random monsters also appear twice as often as they did below the Castle.
+Once the Wizard has died, or after the invocation, he sends something at you every 50 to 249 turns: curses on your items, nasties, aggravation, his own return. Random monsters also appear twice as often as they did below the Castle.
 
 ### What the numbers say
 
-759 games entered Gehennom: 382 ascenders and 377 near-ascenders. 558 destroyed Vlad and 522 killed the Wizard, and 511 performed the invocation, a two in three. Every game that did not get that far was a near-ascender, by definition, so the figure is a survival count, not a contrast: 248 of the 377 near-ascender entrants (66%) died or quit before the invocation. Vlad comes before the Wizard in nearly every game that has both (375 of 378 ascender and 136 of 139 near-ascender games). From entering the Valley the median ascender destroys Vlad after 8,100 turns, kills the Wizard after 14,200 and performs the invocation after 14,400; the near-ascenders who got that far were on the same schedule, 8,600, 13,100 and 13,200.
+Nearly everyone destroys Vlad before killing the Wizard. From the Valley, the median ascender destroys Vlad after about 8,100 turns, kills the Wizard after about 14,200 and performs the invocation a couple of hundred turns later.
 
-Of the 299 near-ascender deaths with a known level, 32 were above the Valley, 5 in the Valley, 42 on the first five levels below it, 56 on the next six, 60 deeper, 2 at the vibrating square, 10 at the Sanctum, 15 on the planes and 77 on the Astral Plane. The recorded causes before the invocation: 22 games ended by quitting (the data cannot say why), a cockatrice corpse (14), lava (11), Yeenoghu (11), a minotaur (10), a cockatrice (8), Demogorgon (8) and Asmodeus (6). There is no single level to blame: the deaths spread over the whole descent.
+Deaths here spread over the whole descent: some above the Valley, many on the first eleven levels below it, more deeper, and a few at the Sanctum and beyond. Before the invocation the killers are cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus. There is no single level to blame.
 
-The named demons, as the share of entrants who killed each: Juiblex 97% of ascenders against 67% of near-ascenders, Orcus 97% against 49%, Baalzebub 66% against 36%, Asmodeus 62% against 38%, Yeenoghu 50% against 27%. "Killed" is the log line and does not say the hero struck the blow. How they went down differs little: stairs were 81% of ascender descents and 83% of near-ascender ones, level teleport 15% against 9%.
+Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
 ### What to do
 

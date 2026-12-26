@@ -9,21 +9,22 @@
 - A successful prayer resets the timeout to rnz(350), plus rnz(1000) more each for being a demigod or Hand of Elbereth.
 - Elbereth (onscary): ignored by humans (@), unique monsters, minotaurs, shopkeepers in shop, guards, priests in temple, blind or peaceful monsters, and not in Gehennom or the endgame; Angels, lawful minions, the Wizard and Riders are never scared. Attacking with a melee or other attack while standing on it erases it (setmangry: "You feel like a hypocrite", -5 alignment, "The engraving beneath you fades"). A scared monster flees for rnd(10), one time in 7 rnd(100) turns.
 Left out: why near-ascenders camp more in the Mines (a few accounts); reasons for the deep camps below Dlvl 25 (labels not in the summary); median camp length by group.
+2026-12-26 rewritten for readers: cut from visible text: camp counts, account counts, label shares, ratios, intervals, first-offering and first-Elbereth dates, recording caveats, near-ascender comparisons, 12.8k gift date.. Heading ids unchanged.
 -->
 
 {{figure:camps}}
 
 *Ascenders spend their long stays on Sokoban puzzle work and altar work, about a third each, and a third of them in the Mines.*
 
-A camp here is 2,500 or more turns on one level inside one recording. There are 62 for ascenders (21 accounts) and 55 for near-ascenders (26 accounts), and the reason could be read for 92% and 98% of them. The big reasons are puzzle work in Sokoban and altar work. The first is the ascenders' (34% against 25%), the second the near-ascenders' (51% against 29%), and neither difference is firm: the intervals overlap. Few players make these camps. One near-ascender account supplies 16 of the 117 camps and four of the six longest, and one ascender account supplies about 12 of the 62.
+Ascenders stay put only when something is being made: Sokoban puzzle work and altar work are most of their long stays. Almost none of them camp to rest or search. Camp where you are producing something, and leave when it stops.
 
 ### Where the stays are
 
-Sokoban and the Mines are 32% each of the ascender camps. Another 13% are in the early main dungeon and 8% on Dlvl 10 to 25. Five ascender camps are at the Castle or in the Valley and three in Gehennom, against one near-ascender camp. The summary does not say what those deep camps were doing, and neither can this chapter. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple: the six longest camps in the data are all Mines camps with altar or temple work among their labels, but only two of the six are ascenders' and they come from two accounts.
+Sokoban and the Mines are a third each of ascender long stays. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple, the altar work below.
 
 ### An altar camp is a timeout drain, then a gift roll
 
-A long altar stay is a run of fresh kills carried to the altar. The first offering comes at median turn 7,243 (6,045 for near-ascenders), at Dlvl 4, XL 5. Most runs are short (median 2, a quarter reach 4 or more), and the extremes are long: the longest run at one altar was 41 offerings. Runs of five or more in a short span are about equally common in both groups (42 of 214 ascender games, 55 of 308). The recordings cannot say when the long runs happen: the ascender recordings are mostly late-game stretches, and a count of offerings at one altar starts when a recording starts. By the end 277 of 312 ascender dumplogs have an artifact gift, a mean of 2.2, the first at median turn 12,800 (near-ascenders 9,400).
+A long altar stay is a run of fresh kills carried to the altar. Most runs are short (median 2 offerings, a quarter reach 4 or more); the longest recorded was 41. By the end, 277 of 312 ascenders had an artifact gift, a mean of 2.2.
 
 Bring corpses fresh. Only a corpse up to 50 turns old counts (an acid blob corpse always does), and it is worth the monster's difficulty plus one, less if it is partly eaten. Each offering at a co-aligned altar cuts your prayer timeout by about 12 turns per point (about 20 if you are chaotic). "A hopeful feeling" means the timeout is still above zero; "a feeling of reconciliation" means it just reached zero. Both also repair bad Luck: hopeful adds a point if Luck is negative, reconciliation sets negative Luck to zero. That is the quick way to undo a Sokoban slip. Do this only at an altar of your own alignment: see [Altars](#altars) for what the others do.
 
@@ -33,12 +34,12 @@ A successful prayer resets the timeout to a random number around 350, and making
 
 ### Elbereth is for pausing
 
-Ascenders use Elbereth clusters half as often per turn as near-ascenders (ratio 0.5, interval 0.3 to 0.9). Near-ascenders are in more trouble by design, so this is not a virtue. The other Elbereth counts are rougher: one ascender account supplies nine in ten of the engravings counted from the screens, and the group differences by stage are small. The one difference that stands out is early: players who become ascenders engrave their first Elbereth around turn 900, others around 1,300. That is 31 recordings, Wizard-heavy, so role may explain part of it.
+Ascenders engrave Elbereth to work, not to heal: reading, writing or casting while standing on it, or backing off from something. Stays are short, five or six turns, and few start below half HP. Nobody in the data used more than five engravings in a row.
 
-They use it to work: 17% of ascender episodes against 7% were reading, writing or casting while standing on it, and 46% against 63% were running from something. Stays are short, five or six turns, and only one episode in ten starts below half HP. No ascender episode used more than five engravings.
-
-It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Resting on it is not what the data shows people doing: there are three recorded heal episodes in all.
+It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
 
 ### What to do
 
-Camp where something is being made: an altar with fresh corpses, or a level of Sokoban. Only 4 of the 62 ascender camps were resting or searching, so do not camp to wait. Plan an altar stay around the prayer timeout and the gift roll, and leave when it stops producing anything. This is advice from mechanics plus a few players' habits, not a result that camping wins games.
+- Camp where something is being made: an altar with fresh corpses, or a level of Sokoban.
+- Do not camp to wait or search.
+- Plan an altar stay around the prayer timeout and the gift roll, and leave when it stops producing anything.

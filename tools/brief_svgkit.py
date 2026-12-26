@@ -168,37 +168,28 @@ def stackbars(groups, cats, colors, t, sub, note=None, pw=532, x0=150):
 RW = 860
 
 def rate_dots(rows, t, sub, note=None, x0=210, x1=540.15, vmax=14, c=0.05):
-    """rows: [(label, rate_a, rate_n, rate_o, share_a, share_n, share_o)], shares as fractions."""
+    """rows: [(label, rate_a, rate_n, rate_o, share_a, share_n, share_o)]. Plain version: dots on a log-like axis,
+    no title, no number columns; the picture carries the stats."""
     sx = lambda v: x0 + (x1 - x0) * math.log(1 + v / c) / math.log(1 + vmax / c)
-    n = len(rows)
-    gbot = 88 + 30 * n
-    b = title(RW, t, sub)
+    n = len(rows); W = 600
+    top = 30; gbot = top + 26 * n
+    b = ''
     for v in (0, 0.1, 0.3, 1, 3, 10):
-        b += f'<line x1="{sx(v):.1f}" y1="88" x2="{sx(v):.1f}" y2="{gbot}" stroke="{RULE}" stroke-width=".6"/>' + text(sx(v), 82, f'{v:g}', 11.5, MUTED, 'middle')
-    b += text(375, gbot + 20, 'median per account, uses per 1,000 turns (log-like axis, zero at the left edge)', 12.5, INK, 'middle')
-    b += text(632, 68, 'per 1,000 turns', 12, MUTED, 'middle') + text(765, 68, 'accounts that use it', 12, MUTED, 'middle')
-    for nm, xa, xb in (('asc.', 594, 724), ('near', 632, 762), ('ord.', 670, 800)):
-        b += text(xa, 84, nm, 11.5, MUTED, 'middle') + text(xb, 84, nm, 11.5, MUTED, 'middle')
-    fr = lambda v: f'{v:.1f}' if v >= 1 else f'{v:.2g}'
+        b += f'<line x1="{sx(v):.1f}" y1="{top}" x2="{sx(v):.1f}" y2="{gbot}" stroke="{RULE}" stroke-width=".6"/>' + text(sx(v), top - 8, f'{v:g}', 12, MUTED, 'middle')
+    b += text((x0 + x1) / 2, gbot + 22, 'uses per 1,000 turns, median account', 13, INK, 'middle')
     for i, (lab, ra, rn, ro, sa, sn, so) in enumerate(rows):
-        y = 102 + 30 * i
-        b += text(200, y + 4, lab, 14, anchor='end')
+        y = top + 13 + 26 * i
+        b += text(200, y + 5, lab, 15, anchor='end')
         xs = [sx(ra), sx(rn), sx(ro)]
         b += f'<line x1="{min(xs):.1f}" y1="{y}" x2="{max(xs):.1f}" y2="{y}" stroke="{RULE}" stroke-width="2"/>'
         b += f'<rect x="{sx(ro) - 4:.1f}" y="{y - 4}" width="8" height="8" fill="#9a9283"/>'
         b += f'<circle cx="{sx(rn):.1f}" cy="{y}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>'
         b += f'<circle cx="{sx(ra):.1f}" cy="{y}" r="5.4" fill="{ACCENT}" stroke="#fffff8" stroke-width="1.2"/>'
-        for xx, v, col in ((594, ra, ACCENT), (632, rn, MUTED), (670, ro, MUTED)):
-            b += text(xx, y + 4, fr(v), 12.5, col, 'middle')
-        for xx, v, col in ((724, sa, ACCENT), (762, sn, MUTED), (800, so, MUTED)):
-            b += text(xx, y + 4, f'{100 * v:.0f}%', 12.5, col, 'middle')
-    ly = gbot + 54
-    b += f'<circle cx="210" cy="{ly}" r="5.4" fill="{ACCENT}"/>' + text(220, ly + 4, 'ascenders', 12)
-    b += f'<circle cx="300" cy="{ly}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>' + text(310, ly + 4, 'near-ascenders', 12)
-    b += f'<rect x="416" y="{ly - 4}" width="8" height="8" fill="#9a9283"/>' + text(430, ly + 4, 'ordinary games', 12)
-    if note:
-        b += text(8, ly + 20, note, 11, MUTED, style='font-style="italic"')
-    return svg(RW, ly + 24, b, t)
+    ly = gbot + 48
+    b += f'<circle cx="150" cy="{ly}" r="5.4" fill="{ACCENT}"/>' + text(160, ly + 5, 'ascenders', 13)
+    b += f'<circle cx="260" cy="{ly}" r="5" fill="#fffff8" stroke="{INK}" stroke-width="1.6"/>' + text(270, ly + 5, 'near-ascenders', 13)
+    b += f'<rect x="396" y="{ly - 4}" width="8" height="8" fill="#9a9283"/>' + text(410, ly + 5, 'ordinary games', 13)
+    return svg(W, ly + 16, b, t)
 
 
 # ---- heatstrip: cells by level, one panel per cohort ----

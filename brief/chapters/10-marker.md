@@ -14,25 +14,26 @@
 - trap.c water_damage(): scroll in a fountain dip (force=TRUE) always becomes blank paper (blank paper and mail excepted); the whole stack changes type. Potion dipped: first diluted, second time water. fountain.c dipfountain(): after a damaging dip, half the time nothing more; otherwise rnd(30) effects (1/30 each: curse, water demon, water nymph, snakes ...) and then dryup 1 in 3. Minetown: first would-be dry-up only warns the Watch (flag), the next dries up and angers the Watch.
 - polymorph keeps magic marker recharged=1 (zap.c poly_obj).
 Left out: price of markers at shops (not checked); wishing for a marker's starting ink.
+2026-12-26 rewritten for readers: cut from visible text: depth-matched ratio intervals and game counts, recording caveats, episode counts. Marker carried at end is 82% of 318 ascender dumplogs (data/rolegroups-summary.md; brief quotes about 83%), but writing seen in only 14 of 32 well-covered ascender games (44%); the two are not equated.. Heading ids unchanged.
 -->
 
 {{figure:marker}}
 
 *Ascenders write about three times as much as near-ascenders at the same depth, and the first scroll comes near turn 10,000.*
 
-The marker is the largest depth-matched gap between ascenders and near-ascenders in the data, and the best-supported advice in this book. At the same depth ascenders write 3.2 times as often (interval 1.6 to 6.2) and run a marker dry 3.8 times as often (1.7 to 9.3). The comparison is 95 ascender games against 58 near-ascender games, from partial recordings. At the end of the game 82% of ascender dumplogs list a marker, against 58% of near-ascender ones. This is correlation: ascenders also live longer to use it.
+Most ascenders end the game carrying a magic marker (about 83%), but carrying is not writing. Where we could watch closely, writing shows up in only about 44% of ascender games. Treat the marker as a mid-game tool that the best players use heavily, not as something every winner leans on. At the same depth ascenders write about three times as often as near-ascenders. Wish for one as your second wish.
 
 ### When it starts, and when it matters
 
-The first scroll comes early for those who have one: median turn 9,900 on Dlvl 6 at experience level 9, from 15 ascenders whose recordings start in the opening. Near-ascenders who have one start at 8,100 (20 games), so nothing separates the first scroll. The difference is what follows. In games that are well recorded, 14 of 32 ascenders wrote at least once against 16 of 63 near-ascenders. And ascenders keep writing: 32 of 214 games have a run of four or more writes within a short stretch, against 8 of 308, a ratio of 7.2 (2.9 to 19.4). The recordings cannot date those runs: most ascender recordings are of late-game stretches, so a median turn would show where the recordings are.
+The first scroll comes around turn 9,900, at about Dlvl 6 and experience level 9. Near-ascenders start about as early. The difference is that ascenders keep writing: runs of four or more scrolls in a short stretch turn up several times as often in their games.
 
-So the marker is a mid-game habit that continues late. Many markers are wished for: it is the commonest request for the second, third and fourth wish (17%, 26% and 30% of them), after dragon scale mail in four first wishes in ten (counting requests that name it). Sixty-two percent of ascenders wished for a marker at least once. See [Wishes and genocide](#wishes-and-genocide).
+So the marker is a mid-game habit that continues late. It is the commonest request for the second, third and fourth wish (17%, 26% and 30% of them), after dragon scale mail. Sixty-two percent of ascenders wished for one at least once. See [Wishes and genocide](#wishes-and-genocide).
 
 ### Enchant armor, charging and genocide
 
-Ascenders write enchant armor, charging, genocide, identify and magic mapping. Near-ascenders write identify and spellbooks. That is the late-game kit: enchantment, charges, a genocide. See [Armor and enchantment](#armor-and-enchantment) for what the armor scrolls do.
+Ascenders write enchant armor, charging, genocide, identify and magic mapping: enchantment, charges, a genocide. See [Armor and enchantment](#armor-and-enchantment) for what the armor scrolls do. Near-ascenders mostly write identify and spellbooks.
 
-Blank scrolls have to come from somewhere. Seventeen ascender games and six near-ascender games show a run of four or more scrolls fading, from any water (3.7 times as often, interval 1.1 to 21.6).
+Blank scrolls have to come from somewhere, and ascenders blank them in water more often too.
 
 ### Ink runs out: write the expensive one first
 
@@ -52,7 +53,7 @@ A recharge scroll helps once. A marker takes one recharge in its life: a second 
 
 ### You can write what you have only seen
 
-You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it, never write by a guess.
+You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Never write by a guess.
 
 New scrolls inherit blessing. A blessed blank scroll in an uncursed marker comes out blessed. That is worth a minute at an altar or a splash of holy water before you write genocide: a blessed one removes a whole class, an uncursed one a single kind.
 
@@ -64,4 +65,11 @@ Dip stacks, not single scrolls. Dip the junk first: identified scrolls you have 
 
 ### What to do
 
-Take the marker as your second wish unless you already have one. Write the expensive scroll first, genocide before the rest, then enchant armor until each piece is at +4 and no further, and charging after that. Write by label or by a name you gave, never by a guess, and do not start a scroll the marker cannot pay for.
+- Wish for the marker second, unless you already have one.
+- Write the expensive scroll first: genocide, then enchant armor until each piece is at +4 and no further, then charging.
+- Write by label or by a name you gave, never by a guess.
+- Do not start a scroll the marker cannot pay for.
+
+### On screen
+
+{{scene:marker-write}}

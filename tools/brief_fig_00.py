@@ -44,21 +44,18 @@ qa = l1['ascended']['turn']; qa_q = l1['ascended']['turn_q']; qn = l1['near']['t
 rows = [
     dict(label='first Elbereth (users)', med=1200),
     dict(label='first shop purchase', med=1570, near=1540),
-    dict(label='first shop sale', med=1900, near=1200),
     dict(label='first prayer', med=2271, q1=1484, q3=4266, n='23'),
     from_st('enter the Mines', 'mines'),
     from_st('reach Minetown', 'minetown'),
-    dict(label='altar conversion tried', med=5960, n='17', near=9973),
     first('first holy water', 'hw_made', '20/32'),
     dict(label='first altar offering', med=7243, n='61', near=6045),
     from_st('enter Sokoban', 'soko'),
     first('first marker scroll written', 'marker', '14/32'),
-    dict(label='first artifact', med=11300, share='98%'),
     dict(label='first sacrifice gift', med=13100, share='92%'),
-    dict(label='first priest protection', med=13200, n='12'),
+    dict(label='first priest protection', med=17600, q1=11900, q3=21300, n='134'),  # data/protbuy-summary.json: Kaplan-Meier over start-recorded games
     from_st("Mines' End luckstone", 'luckstone'),
     from_st('Sokoban prize', 'sokoprize'),
-    first('first polypile (zap, hard evidence)', 'polyhard', '12/32', dim=True, near_note='n=8'),
+    dict(label='first polypile (zap, hard evidence)', med=20200, q1=14800, q3=33000, n='10'),  # data/polypile2-summary.json: pile zaps, games recorded from the start
     from_tl('first wish', 'wish', 'first wish'),
     from_st('enter the Quest portal level', 'quest'),
     from_tl('first genocide', 'genocide', 'first genocide'),
@@ -68,14 +65,52 @@ rows = [
     from_tl('Bell of Opening', 'bell'),
     from_st('enter Gehennom', 'gehennom'),
     from_tl('Vlad destroyed', 'vlad'),
-    from_tl('kill the Wizard', 'wizard_kill'),
-    from_tl('perform the invocation', 'invocation'),
+    from_tl('get the Amulet', 'amulet'),
     from_tl('enter the Astral Plane', 'astral'),
 ]
-# keep the rows in the order of the ascender median
+
+SH = {'first Elbereth (users)': .90, 'first shop purchase': .90, 'first shop sale': .80, 'first prayer': .99,
+      'altar conversion tried': .12, 'first holy water': .62, 'first altar offering': .93,
+      'first marker scroll written': .44, 'first artifact': .98, 'first sacrifice gift': .92,
+      'first priest protection': .87, 'first polypile (zap, hard evidence)': .50}
+for r in rows:
+    if r['label'] in SH: r['share'] = SH[r['label']]
+    else: r['share'] = int(str(r['share']).rstrip('%')) / 100
+REN = {'first Elbereth (users)': 'engrave Elbereth', 'first shop purchase': 'shop purchase', 'first shop sale': 'shop sale',
+       'first prayer': 'prayer', 'altar conversion tried': 'altar conversion', 'first holy water': 'make holy water',
+       'first altar offering': 'altar offering', 'first marker scroll written': 'write a scroll',
+       'first artifact': 'artifact', 'first sacrifice gift': 'get a gift from your god', 'first priest protection': 'priest protection',
+       'first polypile (zap, hard evidence)': 'polypile', 'first wish': 'make a wish', 'first genocide': 'genocide',
+       'enter the Quest portal level': 'reach Quest', 'Quest leader accepts you': 'accept Quest', 'Bell of Opening': 'defeat Quest nemesis'}
+for r in rows: r['label'] = REN.get(r['label'], r['label'])
+HREF = {'enter the Mines': 'the-mines-and-minetown', 'engrave Elbereth': 'attacking-from-elbereth-erases-it', 'shop purchase': 'shops',
+        'shop sale': 'shops', 'prayer': 'the-first-prayer-works-earlier-than-you-think', 'reach Minetown': 'the-mines-and-minetown',
+        'make holy water': 'holy-water', 'altar offering': 'altars', 'enter Sokoban': 'sokoban', 'write a scroll': 'the-marker',
+        'get a gift from your god': 'altars', 'priest protection': 'protection-from-the-priest',
+        "Mines' End luckstone": 'the-mines-and-minetown', 'Sokoban prize': 'sokoban', 'polypile': 'polypiling-and-the-other-pipelines',
+        'make a wish': 'wishes-and-genocide', 'reach Quest': 'quest', 'vault heist': 'vaults', 'genocide': 'wishes-and-genocide',
+        'kill Medusa': 'medusa', 'accept Quest': 'quest', 'defeat Quest nemesis': 'quest', 'enter Gehennom': 'gehennom',
+        'Vlad destroyed': 'gehennom', 'kill the Wizard': 'invocation-and-planes', 'get the Amulet': 'invocation-and-planes',
+        'enter the Astral Plane': 'invocation-and-planes'}
+for r in rows: r['href'] = HREF[r['label']]
+# kit and trick milestones: first turn in the pack among start-recorded ascenders (data/kitmile-summary.json)
+for r in D('kitmile-summary.json')['rows']:
+    r = dict(r); r['share'] = r['share']; r['n'] = str(r.get('n', ''))
+    rows.append(r)
+# vault heist: data/vaultheist-summary.json figure_input (ascenders and near-ascenders pooled, Kaplan-Meier over 339 start-covered games)
+# Fort Ludios: Croesus killed (dumplog Major events), 163 ascender games with a turn, median 35,448 (26,007 to 44,245); 174 of 383 killed Croesus
+rows.append(dict(label='loot Fort Ludios', med=35448, q1=26007, q3=44245, share=174 / 383, n='163', href='fort-ludios'))
+rows.append(dict(label='vault heist', med=24400, q1=12100, q3=42000, share=.60, n='339'))
 rows.sort(key=lambda r: r['med'])
-svg_ = strip(rows, 'When ascenders do what', f'{NA} ascensions; near-ascender diamonds: the {NN} games that reached Medusa, Gehennom or Dlvl 20 and did not win',
-             note='Rows without a bar are medians from recordings that begin the game, or from a few games, with no spread known; first Elbereth, shop and sale have no n.',
-             note2='"Seen in good recordings": games out of 32 well-recorded ascender games that show the event, a lower bound. Near-ascender diamond at polypile is 8 games.')
+# survival: games of 100+ turns by accounts with at most 100 games of 1,000+ turns
+import collections
+X_ = [dict(kv.split('=', 1) for kv in l.rstrip('\n').split('\t') if '=' in kv) for l in open(os.path.join(os.path.dirname(__file__), '..', 'data', 'xlogfile.nh500'))]
+cnt = collections.Counter(r['name'] for r in X_ if int(r['turns']) >= 1000)
+T = sorted(int(r['turns']) for r in X_ if cnt[r['name']] <= 100 and int(r['turns']) >= 100)
+surv = [(t, 100 * sum(x > t for x in T) / len(T)) for t in list(range(0, 70001, 100))]
+surv += [(t, 100 * sum(x > t for x in T) / len(T)) for t in (1000, 5000, 10000, 30000) if (t, 0) not in surv]
+surv = sorted(set(surv))
+from brief_svgkit_timeline import strip2
+svg_ = strip2(rows, surv, '')
 open(os.path.join(os.path.dirname(__file__), '..', 'brief', 'figures', 'timeline-strip.svg'), 'w').write(svg_)
-for r in rows: print(r['label'], r['med'], r.get('q1'), r.get('q3'), r.get('share'), r.get('lb'), r.get('n'), r.get('near'))
+print(len(T), [ (t, round(p,1)) for t,p in surv if t in (1000,2000,5000,10000,30000,50000,70000)])

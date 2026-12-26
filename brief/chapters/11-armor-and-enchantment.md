@@ -11,48 +11,52 @@ data/armorbuy-summary.md: 53 bought pieces in 34 ascender games, 14 kept; median
 - seffect_enchant_weapon / chwepon: gain 1 (uncursed), blessed rnd(3 - spe/3), at spe >= 9 only a 1/spe chance of +1; evaporates with chance 2/3 when spe > 5; spe capped at 99.
 - dogmove.c: pets avoid a cursed object's square when another is open and print "steps reluctantly onto" when they take it anyway.
 Helm and shirt +5: the scroll rules do explain it (see the second-pass note), but whether that is why is a likely reason, not shown by the data.
+2026-12-26 rewritten for readers: cut from visible text: sample sizes, recording counts, strip-habit and read counts, slot-by-slot shares, buy/sell counts, put-on counts. Dropped the 43% at +7 weapon figure from visible text and the "likely reason" hedges.. Heading ids unchanged.
 -->
 
 {{figure:armor-ladder}}
 
 *Ascenders finish with most pieces at +4, near-ascenders with most below it.*
 
-Four out of five pieces an ascender wears at the end are at +4 or more, against two in five for near-ascenders: mean +3.92 against +2.39, median total 24 against 13. Even near-ascenders who reached Dlvl 40 or deeper (212 games) average only +3.32. Ascenders wield a weapon at +5 or more 95% of the time, near-ascenders 59%. The numbers come from the dumplogs, so there are no intervals; the gaps are large enough not to need them.
+Four out of five pieces an ascender wears at the end are at +4 or more, against two in five for near-ascenders. Even near-ascenders who got to Dlvl 40 or deeper average only +3.3. The tip: strip to the one piece you are enchanting, read a blessed scroll at +3, and stop at +4.
 
 ### Dragon scale mail is the body armor
 
-Body armor ends as wished dragon scale mail more than anything else: 163 of 367 end-of-game body armors. Before that, about a tenth of ascender games show a mithril-coat (30 of 272 recordings, first kept near turn 2,400, Dlvl 4, XL 5), and a fifth of near-ascender games. The data shows ten swaps from mithril to silver dragon scale mail (five by ascenders) and none the other way, a small count.
+Body armor ends as wished dragon scale mail more than anything else: 163 of 367 end-of-game body armors. Before that, mithril is the usual stopgap, and ten recorded swaps went from mithril to silver dragon scale mail, none the other way.
 
-The rest of the set is bought, found and wished. The recordings caught speed boots in 37% of ascender games (near-ascenders 26%), a cloak of magic resistance 25% (23%), gauntlets of power 20% (21%), a helm of brilliance 17% (10%) and a shield of reflection 8% (6%). Those are lower bounds: they count games where a screen showed the piece worn. The end-of-game dumplogs give the fuller picture: 75% of ascenders end wearing speed boots against 51%, and 99% have magic resistance against 73%.
+The rest of the set is bought, found and wished. At the end 75% of ascenders wear speed boots (51% of near-ascenders) and 99% have magic resistance (73%). Ascenders wield a weapon at +5 or more 95% of the time, near-ascenders 59%.
 
-One surprise: ascenders wear a shield in only 32% of games, near-ascenders in 38%. At the end 38% of ascenders are fighting with two weapons, against 17%, and a shield rules that out.
+One surprise: ascenders wear a shield in only a third of games. At the end 38% of ascenders fight with two weapons, against 17%, and a shield rules that out.
 
 ### Everyone strips; ascenders read more
 
-Most of the enchanting is late, and the recordings cannot date it: ascender recordings are mostly late-game stretches. What they do show is the habit. In 71 of 116 ascender reads the hero was wearing exactly one piece, and in 11, none. In 107 the hero had taken something off in the 200 turns before. Near-ascenders do the same: take-off before 93 of 104 reads, exactly one piece worn in 59. Of the scrolls whose state was known, 48 of 51 ascender ones were blessed and 34 of 43 near-ascender ones. So stripping and blessing do not separate the groups. The number of scrolls does: the ascender recordings show 116 armor reads in 31 games, a lower bound, and [the marker](#the-marker) is one way to get that many scrolls.
+The habit is the same in both groups: take everything off but the piece you want, and read a blessed scroll. What separates them is how many scrolls they read, and [the marker](#the-marker) is one way to get that many.
 
 The game picks the piece for you. A scroll goes to your cloak. With no cloak, it goes to the suit, and without that the shirt. Then each of helm, gloves, boots and shield has a one in four chance of taking over. To enchant what you actually want, take off everything else.
 
 ### Where the +4 comes from
 
-The rule is that a scroll is safe at +3 or less. Above +3 the piece evaporates unless a roll of one in its enchantment comes up: three times in four at +4. Elven armor and a Wizard's cornuthaum get +5 before that starts.
+A scroll is safe at +3 or less. Above +3 the piece evaporates unless a roll of one in its enchantment comes up: three times in four at +4. Elven armor and a Wizard's cornuthaum get +5 before that starts.
 
-What the scroll adds depends on the armor and on the scroll. Plain armor at +3 gains one point with an uncursed scroll and one or two with a blessed one. Magical armor (a cloak of magic resistance, speed boots, dragon scale mail) at +3 gains a point from a blessed scroll every time, but from an uncursed one only one time in three. That is a second reason to read blessed. So you read at +3 to reach +4, and that is where ascenders stop: 78 to 88% of their suits, cloaks, gloves and boots sit at exactly +4 and 1 to 5% above it.
+What the scroll adds depends on the armor and on the scroll. Plain armor at +3 gains one point with an uncursed scroll and one or two with a blessed one. Magical armor (a cloak of magic resistance, speed boots, dragon scale mail) at +3 gains a point from a blessed scroll every time, but from an uncursed one only one time in three. That is a second reason to read blessed. So you read at +3 to reach +4, and that is where ascenders stop: most of their suits, cloaks, gloves and boots sit at exactly +4.
 
-Helms and shirts are different: a third are at +5 or more. The likely reason is the plain-armor bonus. Helmets, elven leather helms and shirts are not magical, so a blessed scroll at +2 rolls up to three points and a plain helm can reach +5 in one read. That is a likely reason, not something the data shows.
+Helms and shirts often go past it: a third are at +5 or more. Plain armor gets a bonus from the scroll, so a blessed scroll at +2 can add up to three points and a plain helm can reach +5 in one read.
 
-Weapons are looser. A weapon is safe to read at +5 or lower, so it can reach +6; at +6 or above two scrolls in three destroy it. Ascenders end at +6 on average and 43% are at +7 or more. Artifacts and wished weapons start higher.
+Weapons are looser. A weapon is safe to read at +5 or lower, so it can reach +6; at +6 or above two scrolls in three destroy it. Ascenders end at +6 on average. Artifacts and wished weapons start higher.
 
 Dragon scales are worth a scroll: wear them, take off the cloak, read any non-cursed scroll, and they merge into mail (a blessed scroll adds a point).
 
-A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Ascenders proof more: 54 confused reads in 22 games, against 11 in 9 near-ascender games. Do it to the iron you will wear for the rest of the game, before you start enchanting.
+A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Ascenders do it more. Do it to the iron you will wear for the rest of the game, before you start enchanting.
 
 ### Test cheap armor before you wear it
 
-Of the ascender pieces found on the floor and later worn, 11 of 395 untested ones turned out cursed (3%), against 1 of 117 tested on an altar. Near-ascenders show the same shape: 12 of 382 and 3 of 174. Only pieces that ended up worn are counted, so this understates the risk. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". In 28 such ascender episodes (83 for near-ascenders) none of the pieces was worn afterward. The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
+About 3% of untested pieces found on the floor and worn turned out cursed, against about 1% of those tested on an altar. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". In the games where that message appeared, none of those pieces was worn afterward. The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
 
-Ascenders buy little armor: 9% of their purchases, 53 pieces in 34 games, median price 67 zorkmids, mostly cheap boots and cloaks on Dlvl 4, and only 14 of the 53 were kept. They sell far more (169 pieces: orcish helms, iron shoes, dwarvish cloaks out of the Mines). A try-on is normal. Of 3,182 put-ons recorded for both groups, 918 were off again inside 300 turns. The pieces tried most and not kept were water walking boots (55) and speed boots (52).
+Ascenders buy little armor, mostly cheap boots and cloaks on Dlvl 4, and keep few of them. They sell far more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 
 ### What to do
 
-Strip to the one piece you are enchanting. Read at +3, never above, and read blessed. Put your first wish into dragon scale mail ([Wishes and genocide](#wishes-and-genocide)). Keep the cloak of magic resistance as the outer layer, and take it off when you read.
+- Strip to the one piece you are enchanting.
+- Read at +3, never above, and read blessed.
+- Put your first wish into dragon scale mail ([Wishes and genocide](#wishes-and-genocide)).
+- Keep the cloak of magic resistance as the outer layer, and take it off when you read.

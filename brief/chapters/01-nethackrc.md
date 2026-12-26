@@ -1,4 +1,4 @@
-## The nethackrc and the commands ascenders use more {#nethackrc}
+## Winning options and commands {#nethackrc}
 
 <!-- audit
 2026-12-26 sources and checks:
@@ -16,42 +16,59 @@
 - Weapon skill in two-weapon fighting (weapon.c weapon_hit_bonus): the penalty uses the lower of the two-weapon skill and the skill of the weapon being swung.
 - Carried over from the old chapter's audit of 2026-12-25 (re-read today, unchanged): the boulder's default symbol is the rock-class backtick; "<" and ">" prefixes; the "+" in disclose means show without asking; with implicit_uncursed off a known-uncursed item always says "uncursed"; 325 of 335 NAO ascensions kept the starting inventory unrerolled.
 - Left out as unverifiable here: that the options themselves help win (the data shows no difference between groups; see the text); getpos hotkeys and shift-run use (not observable in the recordings).
+- 2026-12-26 rewritten for readers: cut from visible text the per-1,000-turn rates and account shares, the 60%/38%/19% two-weapon end-state percentages and confounding discussion, the Dlvl/ranges of rc-file sampling, the scare-monster and pickup details kept shorter, source function names. Removed the claim that ascenders open the overview 2x as often (kept in audit rates). Two-weapon text keeps only the role-confound caveat.
 -->
+
+There are a couple of things about the game that you should know.
+
+First: strong players use a handful of commands much more often than beginners.
 
 {{figure:command-rates}}
 
-*Median uses per 1,000 turns of nine commands, by account, for 45 ascender, 104 near-ascender and 170 ordinary-game accounts, with the share of accounts that use each at all. Recordings are partial and the ascender pieces come mostly from late game.*
+*How often each command is used by strong players, by players who got deep, and by ordinary players.*
 
-Ascenders do not play with different options, with one exception. In 136 rc files, from the 27 ascender, 48 near-ascender and 64 other accounts that publish one, the groups match on autopickup, autoopen, autodig, showexp and number_pad, at 44%, 48% and 42% for autopickup. Autopickup exceptions are the difference: 26% of ascender files and 38% of near-ascender files have them, against 6% of the others. What separates the groups in play shows in the figure: ascenders use a few commands several times as often, and travel is the largest gap at about 13 uses per 1,000 turns against 3 and 2. The recordings are partial and ascender pieces come mostly from the late game, where long walks are more common, so the gap is partly depth. The file below is not what wins. It is a convenience: it marks what is cursed and keeps the things that ruin games out of your pack.
+`_` is travel: pick a destination and the game walks you there. `;` is farlook: it tells you what any symbol on the map is, and `;o` jumps straight to the nearest object. `Ctrl-O` is the overview of every shop, temple and altar you have seen. `x` swaps your two weapons. `X` fights with both at once. `f` fires a volley from your quiver. `#name` lets you leave notes on a level. Each has a short section below.
+
+The other thing to know: experienced players use a detailed nethackrc file to warn you about danger and to tune autopickup so that bad items stay out of your pack. The file and what it does are next.
 
 ### The file
 
-Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines, shows the turn count, and keeps the things that ruin games out of your pack.
+Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines and shows the turn count.
 
 {{figure:rc-screen}}
 
 *A mock-up of the screen the file gives you.*
 
-Pickup is automatic and the rules are strict. You take gold, scrolls, potions, rings, wands, amulets, tools and food while unencumbered. You never take chests, rocks, unidentified gray stones (one kind is a loadstone, always generated cursed, and a cursed one cannot be dropped), scare monster scrolls once you know them (a scroll survives being picked up once, twice if blessed, and a cursed one crumbles at once), or any helmet, cloak, gloves or boots by plain name, since those may be cursed. You always take what is rare, including an identified luckstone: wands you have named for wishing, teleportation, fire, lightning or death, magic markers, amulets of life saving, and armor with the odd appearances that belong to magic items. When two lines match, the one lower in the file wins, which the file relies on: it forbids corpses first and then allows the safe ones. The file is plain text. Change any line you disagree with. If the walls show as letters on your terminal, comment out the `symset` line.
+Pickup is automatic and strict. You take gold, scrolls, potions, rings, wands, amulets, tools and food while unencumbered. You never take chests, rocks, unidentified gray stones (one kind is a loadstone, always cursed and impossible to drop), scare monster scrolls once you know them, or any helmet, cloak, gloves or boots by plain name, since those may be cursed. A scare monster scroll survives one pickup if uncursed and two if blessed; a cursed one crumbles at once. You always take what is rare: an identified luckstone, wands you have named for wishing, teleportation, fire, lightning or death, magic markers, amulets of life saving, and armor with the odd appearances of magic items. When two lines match, the one lower in the file wins, and the file relies on that. The file is plain text: change any line you disagree with. If the walls show as letters on your terminal, comment out the `symset` line.
 
 ### Travel: type `_`
 
-Ascenders travel at 13 uses per 1,000 turns against 3 for near-ascenders, and 84% of them use it at all. `_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. If something interrupts a trip, the cursor starts on the old destination, so `_` and `.` finishes it. Inside the prompt, `<` and `>` jump to a staircase, and `m`, `o`, `d`, `x` and `a` step through monsters, objects, doors, unexplored spots and anything notable. Travel never autopicks up, even on the square where it ends: press `,` there. `m` before `_` lists the interesting places in view as a menu. Use it for any walk you would otherwise make with six key presses.
+`_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it about four times as often as the rest.
+
+In the prompt, `<` and `>` jump to a staircase, and `m`, `o`, `d`, `x` and `a` step through monsters, objects, doors, unexplored spots and anything notable. Pressing `m` before `_` lists the interesting places in view as a menu. If something interrupts a trip, the cursor starts on the old destination, so `_` then `.` finishes it. Travel never picks anything up, even where it ends: press `,` there.
 
 ### Look at things with `;`
 
-Farlook is used 4.3 times per 1,000 turns against 1.4 and 0.8. The gap is widest on two targets. Ascenders look at objects on the floor three times as often. And 71% of ascender accounts farlook a priest, against 30% and 19%, though that is partly who finds a temple. The name reads "peaceful priest of" and then the god, so you can tell whose temple it is before you go in. My advice: look at every priest. It costs no time.
+Press `;` and look at every object you cannot name before you walk over it, and every monster you do not recognize. It costs no time. Strong players farlook about three times as often as others, and floor objects most of all.
+
+In the prompt, `o` jumps the cursor to the nearest object (`O` goes back), `m` to the next monster, `d` to doors, `x` to unexplored places and `a` to anything of interest; `.` reads what is there.
 
 ### `Ctrl-O` and `#name`
 
-The overview lists every shop, temple, altar and fountain you have seen, by level, and your own notes. It says "to" and your god only if every altar on the level is your alignment, so it answers "where is my altar?" in one screen. Ascenders open it 0.24 times per 1,000 turns against 0.12. Two more commands show the map's history: `#terrain` draws the level without monsters and objects, and `#chronicle` lists the major events so far.
+Press `Ctrl-O` when you enter a level and whenever you want an altar. The overview lists every shop, temple, altar and fountain you have seen, by level, with your own notes. It shows "to" and your god only if every altar on that level is your alignment, so it answers "where is my altar?" in one screen. `#terrain` draws the level without monsters and objects, and `#chronicle` lists the major events so far.
 
-`#name` looks like a command for naming potions, and 92% of ascender uses are something else: a note on the level. Choose the last menu line and type "shop, Izchak" or "co-aligned temple". The note appears in the overview. If you have a way to control level teleports, the prompt accepts it as a destination, so "temple" is a place you can go.
+`#name` looks like a command for naming potions, but nearly all ascender uses are something else: a note on the level. Choose the last menu line and type "shop, Izchak" or "co-aligned temple". The note appears in the overview, and if you have a controlled level teleport, the prompt accepts it as a destination.
 
 ### Two weapons and `x`
 
-Swapping weapons with `x` is 0.78 uses per 1,000 turns for ascenders, against 0.47 and 0.14. Two-weapon fighting with `X` is stranger: 60% of ascender accounts begin it, against 20% and 7%, and 38% of ascenders have it on at the end, against 17%. It does not work with a shield, a two-handed weapon, an artifact as the second weapon (it resists), or a cursed second weapon (it drops). Starting costs the turn with a chance of (20 minus Dexterity) in 20, about one in ten at Dexterity 18. The price is to-hit: minus 9 unskilled, 7 at basic, 5 skilled and 3 expert, using the lower of your two-weapon skill and the skill of the weapon you swing. The 38% is confounded by role: some roles ascend more and also use two weapons more. Ascenders also end with an alternate weapon set less often than near-ascenders (19% against 25%), so I would not call `x` a winning habit. Do not start two-weapon fighting before you have trained the skill with `#enhance`, and keep the second weapon known and uncursed.
+Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. If the wielded weapon is cursed it will not let go.
+
+`#twoweapon` (`X`) is more of a gamble. It fails with a shield, a two-handed weapon, an artifact as the second weapon (it resists), or a cursed second weapon (it drops). Starting costs your turn with a chance of (20 minus Dexterity) in 20, about one in ten at Dexterity 18; stopping is free. The price is to-hit: minus 9 unskilled, 7 at basic, 5 skilled and 3 expert, using the lower of your two-weapon skill and the skill of the weapon you swing. Many ascenders end the game fighting with two weapons, but some roles do this more and also ascend more, so I would not call it a winning habit. Train the skill with `#enhance` first, and keep the second weapon known and uncursed.
 
 ### What to do
 
-Install the file before turn 1. Then change four habits. Walk with `_`. Farlook priests, floor items and unexplored corners. Press `Ctrl-O` when you enter a level and when you want the altar. Annotate any level you will want again. Learn `x` if you fight with more than one weapon.
+Install the file before turn 1. Walk with `_`. Farlook floor items and unknown monsters. Press `Ctrl-O` on arriving at a level. Annotate any level you will want again. Learn `x` if you fight with more than one weapon.
+
+### On screen
+
+{{scene:travel}}

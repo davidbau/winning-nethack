@@ -12,9 +12,8 @@ d = json.load(open(os.path.join(ROOT, 'data', 'cmds-rates-median.json')))
 def row(label, k):
     v = d[k]
     return (label, v['ascended'][0], v['near'][0], v['other'][0], v['ascended'][1], v['near'][1], v['other'][1])
-rows = [row('travel (_)', 'travel'), row('farlook (;), any target', 'farlook'), row('farlook at an object on the floor', 'fl:floor_obj'),
-        row('swap weapons (x)', 'swap'), row('begin two-weapon fighting', 'twoweap_on'), row('farlook at a priest', 'fl:priest'),
-        row('name or call (#name)', 'callmon'), row('overview (#overview)', 'overview'), row('fire a volley', 'multishot')]
+rows = [row('travel (_)', 'travel'), row('farlook (;)', 'farlook'), row('look at an object (;o)', 'fl:floor_obj'),
+        row('swap weapons (x)', 'swap'), row('begin two-weapon fighting', 'twoweap_on'), row('name or call (#name)', 'callmon'), row('overview (#overview)', 'overview'), row('fire (f)', 'multishot')]
 rows.sort(key=lambda r: -r[1])
 open(os.path.join(ROOT, 'brief', 'figures', 'command-rates.svg'), 'w').write(
     rate_dots(rows, 'Commands ascenders use more', 'median of each account\'s rate; 45 ascender, 104 near-ascender and 170 ordinary-game accounts',

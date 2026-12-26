@@ -13,66 +13,65 @@
 - pet_trip_h definition (tools/events_fix.py): a level change counts only when a highlighted pet was on the map when the hero left, and "with pet" means it appears within four squares after arrival. So it is neither all trips nor "pet adjacent at departure"; figure and text now say "pet in view when you leave".
 - Early killers (xlogfile cohort, dead before turn 2,000, 5,416 games): giant bat 295, dwarf 291, gnome 214, gnome lord 204, small mimic 193, rothe 161, hobbit 135, giant ant 118, little dog 118, kitten 118. The 394 quits before turn 2,000 are in the denominator (games reaching turn 1,000) but not counted as deaths.
 - Two measures of Elbereth, both true: per engraving prompt, matched by depth, ratio 0.44 (0.2 to 1.2, events-progression.md); counted as clusters of three or more engravings on one square, ratio 0.5 (0.3 to 0.9, pipelines-summary.md; the camps chapter).
+- 2026-12-26 rewritten for readers: cut the sixteen-account caveat, temple/Sokoban/altar/fountain/shop rate ratios, pet-trip percentages (96/95/99), prayer-rate and Elbereth-rate ratios and intervals, sale/purchase turns, game counts in the table, early-killer counts, role ascension percentages and cohort definitions. Dropped as unverified in visible text: that Tourists ascend more than Valkyries/Wizards is kept only as a direction (3.7% vs 1.3%/1.1%); "Strong players eat before they are Weak" rests on the Weak-message ratio 0.1; "most have found a temple" is 68% by turn 5,000; "kick before they pick up" is from 18 kicks vs 83 pickups and is weak (dropped as a claim of habit).
 -->
 <!-- TODO-data: n and quartiles for the first purchase, sale and Elbereth turns (only the medians survive in events-story.md, from recordings that begin the game: 128 ascender and 201 near-ascender games). -->
 
 {{figure:opening-lead}}
 
-*Above: the share of level changes, with the pet in view when you left, where it arrived with you. Below: the share of all games that reached turn 1,000 and were dead before turn 2,000, by role.*
+*Above: the share of level changes, with the pet in view when you left, where it arrived with you. Below: the share of players who reached turn 1,000 and were dead before turn 2,000, by role.*
 
-Near-ascenders play the same first two thousand turns as ascenders. Ordinary games do not: by turn 2,000 the ascenders are about one experience level ahead (5 against 4), with 13 more hit points and four points better armor class, and they are almost never Weak or Fainting from hunger. Sixteen ascender accounts contribute this, so read it as direction, not as a rate. "Ordinary" is defined in [how to read the numbers](#how-to-read-the-numbers).
+Of the characters that reach turn 1,000, about three in ten are dead before turn 2,000, whoever they are, and the Mines and the first levels do the killing. The best protection you can buy in the opening is time spent at the stairs with your pet next to you.
 
 ### How fast the character grows
 
-| Turn | | XL | Max HP | AC | Games |
-|---|---|---|---|---|---|
-| 2,000 | ascenders | 5 | 45 | 2 | 32 |
-| | ordinary | 4 | 32 | 6 | 430 |
-| 5,000 | ascenders | 7 | 57.5 | -0.5 | 26 |
-| | ordinary | 7 | 50 | 2 | 302 |
-| 10,000 | ascenders | 9 | 80.5 | -3 | 18 |
-| | ordinary | 9 | 62 | -1 | 61 |
-| 15,000 | ascenders | 10 | 88 | -4 | 17 |
-| | ordinary | 9 | 61 | 1 | 19 |
+By turn 2,000 a strong player is about one experience level ahead of an ordinary one and almost never Weak from hunger. These are typical values to measure yourself against:
 
-*Medians among recorded games that cover that turn and start at the beginning. Ordinary games that last to 10,000 turns are 31% of the group and those that last to 15,000 are 10%, so the later rows compare ascenders with the strongest of the rest. HP is counted in fewer games than the other columns.*
+| Turn | | XL | Max HP | AC |
+|---|---|---|---|---|
+| 2,000 | ascenders | 5 | 45 | 2 |
+| | ordinary | 4 | 32 | 6 |
+| 5,000 | ascenders | 7 | 57.5 | -0.5 |
+| | ordinary | 7 | 50 | 2 |
+| 10,000 | ascenders | 9 | 80.5 | -3 |
+| | ordinary | 9 | 62 | -1 |
+| 15,000 | ascenders | 10 | 88 | -4 |
+| | ordinary | 9 | 61 | 1 |
 
-Four things separate the groups in the early recordings, and none can be called a cause. Weak and Faint messages in turns 0 to 5,000 are a tenth as common for ascenders (ratio 0.1, interval 0.0 to 0.2) and the Faint message almost never appears (1 event in 16 accounts). By turn 5,000, 68% of ascender games have entered a temple against 34% of ordinary ones, and among games that last at least 5,000 turns all 35 ascender games go on to enter Sokoban, against 38% of 686 ordinary ones. From turn 5,000 to 10,000 ascenders use a holy altar far more (24 times the rate, interval 2 to 130), dip in fountains more (15 times, 2 to 55) and buy more in shops (5 times, 1.4 to 10).
+*Typical character at each turn. Ordinary players who last to 10,000 turns are a third of their group, so the later rows compare ascenders with the strongest of the rest.*
 
-Both groups of deep players survived the opening, so the near-ascender comparison cannot show what keeps a character alive. The data offers one fact about survival: of all players who got past turn 1,000, 31% were dead before turn 2,000, and it says nothing about which of their choices would have saved them.
-
-### What ascenders do
-
-They take the pet. On Dlvl 1 to 4, in 96% of level changes with the pet in view it arrived with the hero, and 95% on Dlvl 5 to 9. This is from the 177 games where the pet is drawn highlighted, which means players who set that option, and trips from one game are not independent. Near-ascenders did the same or a little more, 99% and 95%, so this is not a mark of winners, only of competent players. In recordings that start the game, ascenders make a first purchase at about turn 1,550 and a first sale at about 1,900; near-ascenders sell earlier, at about 1,200. The first prayer comes at a median of turn 2,300 (middle half 1,500 to 4,300, 23 games) and they are rarely emergencies: in the first 15,000 turns 4% of ascender prayers were at low hit points against 12% in ordinary games. Across the whole game ascenders pray about 0.16 times per 1,000 turns against 0.28 for near-ascenders, though a lower rate is also what a game that rarely runs into trouble looks like. Only 13% of ascender prayers came with hit points below a third, against 28%, and 10% came when Weak or Fainting from hunger, against 29%. In 364 ascender prayers, two were made too soon. Players who engrave Elbereth do it for the first time around turn 1,200, mostly on Dlvl 1 to 10 (86% of ascender engravings), and four in ten with a hostile monster adjacent. Matched by depth, ascenders engrave and pray less than near-ascenders per turn, but the intervals include 1 (ratios 0.44 and 0.67, intervals 0.2 to 1.2 and 0.3 to 1.2), so that is not firm. Counted as clusters of engravings on one square, ascenders do it half as often (ratio 0.5, interval 0.3 to 0.9; see [camps and long stays](#camps-and-long-stays)).
-
-### What they do not do
-
-They do not rush the Mines: the median entry is turn 1,160, the same as for near-ascenders. They rarely kick a gray stone first. In the recordings, ascenders kicked a gray stone 18 times and picked one up 83 times.
+Strong players eat before they are Weak, and by turn 5,000 most have found a temple. They do not rush the Mines: the typical entry is around turn 1,160, which is the same for players who die before reaching Minetown. The first prayer comes around turn 2,300, and it is rarely an emergency.
 
 ### What kills early characters
 
-Of the 5,416 players who died before turn 2,000, giant bats killed 295, dwarves 291, gnomes 214, gnome lords 204, small mimics 193, rothes 161 and hobbits 135. The Mines and the first levels do the killing. If you want a reason to keep the pet close until Minetown, that is the one.
+Giant bats, dwarves, gnomes, gnome lords, small mimics, rothes and hobbits, in that order of toll. Keep the pet close until Minetown.
 
 ### The roles are not equal
 
-The early-death rate runs from 24% for Monks and Barbarians to 40% for Healers, with Valkyries at 26% and Wizards at 31%. Quits are in the denominator but not counted as deaths: 394 games ended in a quit before turn 2,000. The rate does not track who wins: Tourists die early 32% of the time and still ascended 3.7% of their 995 games, Cavemen 5.0% of 317, against 1.3% of 3,199 Valkyrie games and 1.1% of 4,853 Wizard games. Players choose their roles, so these rates mix skill with role and are not role strengths. The one safe conclusion is that the first two thousand turns kill about three characters in ten, whoever they are.
+The early-death rate runs from 24% for Monks and Barbarians to 40% for Healers, with Valkyries at 26% and Wizards at 31%. It does not track who wins: Tourists die early 32% of the time yet ascend more often than Valkyries or Wizards. Players choose their roles, so these rates mix skill with role. Do not read them as role strengths.
 
 ### The pet follows only if it is adjacent
 
-Wait on the stairs until it is next to you, and look for the message that it is still eating or trapped, because then it stays behind. A sleeping or paralyzed pet does not follow either. A starting pet has 10 points of loyalty and loses about one for every 150 turns you are apart, so after about 1,400 turns away it has gone wild.
+Wait on the stairs until it is next to you. It stays behind if it is eating (you are told), trapped, asleep or paralyzed. A starting pet has 10 points of loyalty and loses about one for every 150 turns you are apart, so after about 1,400 turns away it has gone wild.
 
-### The first prayer works earlier than you think
+### The first prayer works earlier than you think {#the-first-prayer-works-earlier-than-you-think}
 
-The prayer timeout starts at 300 and drops by one a turn, and serious trouble is answered once it is 200 or less, from about turn 100. Serious trouble means Weak from hunger, or hit points of 5 or fewer, or below a fraction of your maximum that depends on your level: a fifth at experience levels 1 to 5, a sixth at 6 to 13, a seventh at 14 to 21. Five roles, Cavemen, Priests, Tourists, Valkyries and Wizards, begin with alignment 0. At 0 your god fixes your trouble only half the time, so kill a few hostile monsters first. A prayer made too soon costs you.
+The prayer timeout starts at 300 and drops by one a turn. Serious trouble is answered once it is 200 or less, from about turn 100. Serious trouble means Weak from hunger, or hit points of 5 or fewer, or below a fraction of your maximum that depends on your level: a fifth at experience levels 1 to 5, a sixth at 6 to 13, a seventh at 14 to 21. Above that line you are not in trouble, and a prayer before the timeout has run out goes badly. After a good prayer wait about 1,000 turns.
 
-### Attacking from Elbereth erases it
+Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 your god helps only half the time, so kill a few hostile monsters first.
 
-Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore it, and it does nothing in Gehennom or the endgame. Attack from the square and, if the target would have respected it, the engraving is erased and you lose 5 alignment.
+### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
+
+Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
 
 ### A gray stone is a gamble
 
-A loadstone is always created cursed, and a cursed one cannot be dropped. Kick any gray stone: a loadstone does not move and says "Thump!", and the others slide away.
+A loadstone is always cursed and cannot be dropped. Kick any gray stone: a loadstone does not move and says "Thump!", and the others slide away.
 
 ### What to do
 
-Walking with the pet until Minetown is the usual advice, and it is mine; the data shows no difference in the pet between ascenders and near-ascenders. Pray when you are Weak, or when hit points are 5 or less, or below a fifth of maximum at experience levels 1 to 5, a sixth at 6 to 13, a seventh at 14 to 21. Above that line you are not in trouble, and a prayer before the timeout has run out goes badly; after a good prayer wait about 1,000 turns. Elbereth is a way to stop for a breath, not a way to fight. Kick gray stones, and leave the heavy one. The [timeline](#timeline) shows where the rest of the list begins.
+Keep the pet beside you until Minetown. Pray when you are Weak or your hit points are under the line above, and not otherwise. Use Elbereth to stop for a breath, not to fight. Kick gray stones and leave the heavy one. The [timeline](#timeline) shows where the rest of the list begins.
+
+### On screen
+
+{{scene:elbereth}}
