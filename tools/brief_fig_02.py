@@ -57,10 +57,18 @@ print(N, E, A, {NAMES[k]: (tot[k], round(100 * tot[k] / N, 1), round(100 * early
 import json
 MILES = [2000, 5000, 10000, 30000]
 DLVLS = [5, 10, 20]
-data = dict(N=N, roles=[dict(name=NAMES[k], n=tot[k], asc=asc[k],
-                               dead={str(m): sum(1 for r in C if r['role'] == k and r['dead'] and int(r['turns']) < m) for m in MILES},
-                               deep={str(d): sum(1 for r in C if r['role'] == k and int(r['maxlvl']) >= d) for d in DLVLS})
-                          for k in roles], miles=MILES, dlvls=DLVLS)
+RACES = dict(Hum='Human', Dwa='Dwarf', Elf='Elf', Gno='Gnome', Orc='Orc')
+def stat(sel):
+    return dict(n=len(sel), asc=sum(1 for r in sel if r['death'] == 'ascended'),
+                dead={str(m): sum(1 for r in sel if r['dead'] and int(r['turns']) < m) for m in MILES},
+                deep={str(d): sum(1 for r in sel if int(r['maxlvl']) >= d) for d in DLVLS})
+rr = []
+for k in roles:
+    sel = [r for r in C if r['role'] == k]
+    e = dict(name=NAMES[k], **stat(sel))
+    e['races'] = [dict(name=RACES[x], **stat([r for r in sel if r['race'] == x])) for x in sorted({r['race'] for r in sel}, key=lambda x: -sum(1 for r in sel if r['race'] == x))]
+    rr.append(e)
+data = dict(N=N, roles=rr, miles=MILES, dlvls=DLVLS)
 tpl = open(os.path.join(HERE, 'role_stats_template.html')).read()
 os.makedirs('brief/interactive', exist_ok=True)
 open('brief/interactive/role-stats.html', 'w').write(tpl.replace('/*DATA*/null', json.dumps(data)))

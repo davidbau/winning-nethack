@@ -1,82 +1,91 @@
 <div class="rolestats" id="rolestats"><svg role="img" aria-label="Role statistics"></svg></div>
 <script>
 (function(){
-  var D={"N": 25548, "roles": [{"name": "Wizard", "n": 7521, "asc": 54, "dead": {"2000": 3634, "5000": 5515, "10000": 6251, "30000": 6559}, "deep": {"5": 3860, "10": 612, "20": 161}}, {"name": "Valkyrie", "n": 4066, "asc": 43, "dead": {"2000": 1456, "5000": 2700, "10000": 3179, "30000": 3484}, "deep": {"5": 2568, "10": 681, "20": 190}}, {"name": "Tourist", "n": 2277, "asc": 37, "dead": {"2000": 1004, "5000": 1326, "10000": 1457, "30000": 1570}, "deep": {"5": 824, "10": 191, "20": 60}}, {"name": "Archeologist", "n": 1862, "asc": 18, "dead": {"2000": 833, "5000": 1422, "10000": 1614, "30000": 1685}, "deep": {"5": 900, "10": 109, "20": 45}}, {"name": "Barbarian", "n": 1508, "asc": 30, "dead": {"2000": 538, "5000": 997, "10000": 1186, "30000": 1296}, "deep": {"5": 944, "10": 282, "20": 96}}, {"name": "Rogue", "n": 1507, "asc": 25, "dead": {"2000": 776, "5000": 1145, "10000": 1268, "30000": 1348}, "deep": {"5": 755, "10": 218, "20": 64}}, {"name": "Priest", "n": 1354, "asc": 24, "dead": {"2000": 703, "5000": 1032, "10000": 1147, "30000": 1212}, "deep": {"5": 687, "10": 111, "20": 44}}, {"name": "Knight", "n": 1226, "asc": 19, "dead": {"2000": 561, "5000": 894, "10000": 991, "30000": 1059}, "deep": {"5": 651, "10": 145, "20": 57}}, {"name": "Samurai", "n": 1100, "asc": 24, "dead": {"2000": 473, "5000": 771, "10000": 881, "30000": 944}, "deep": {"5": 698, "10": 191, "20": 60}}, {"name": "Monk", "n": 992, "asc": 17, "dead": {"2000": 369, "5000": 651, "10000": 771, "30000": 845}, "deep": {"5": 683, "10": 254, "20": 75}}, {"name": "Healer", "n": 891, "asc": 13, "dead": {"2000": 480, "5000": 688, "10000": 760, "30000": 797}, "deep": {"5": 428, "10": 87, "20": 31}}, {"name": "Ranger", "n": 806, "asc": 15, "dead": {"2000": 378, "5000": 597, "10000": 672, "30000": 719}, "deep": {"5": 412, "10": 89, "20": 29}}, {"name": "Caveman", "n": 438, "asc": 16, "dead": {"2000": 217, "5000": 323, "10000": 359, "30000": 383}, "deep": {"5": 248, "10": 61, "20": 30}}], "miles": [2000, 5000, 10000, 30000], "dlvls": [5, 10, 20]}, root=document.getElementById('rolestats'), svg=root.querySelector('svg'), NS='http://www.w3.org/2000/svg';
-  var W=640, LW=100, PW=134, GAP=44, X0=LW+8, TOP=96, RH=31, INK='#1a1a1a', ACC='#6b2c2c', MUT='#6b6358', RULE='#d9ccb4';
-  var state={col:'share',dir:-1,mile:'t2000'};
-  function wilson(k,n){var z=1.96,p=k/n,d=1+z*z/n,c=p+z*z/(2*n),r=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n));return [100*p,100*(c-r)/d,100*(c+r)/d];}
-  var rows=D.roles.map(function(r){return {name:r.name,n:r.n,share:[100*r.n/D.N],asc:wilson(r.asc,r.n),dead:{}, raw:r};});
+  var D={"N": 25548, "roles": [{"name": "Wizard", "n": 7521, "asc": 54, "dead": {"2000": 3634, "5000": 5515, "10000": 6251, "30000": 6559}, "deep": {"5": 3860, "10": 612, "20": 161}, "races": [{"name": "Elf", "n": 3126, "asc": 18, "dead": {"2000": 1508, "5000": 2207, "10000": 2500, "30000": 2607}, "deep": {"5": 1480, "10": 232, "20": 59}}, {"name": "Human", "n": 2914, "asc": 24, "dead": {"2000": 1381, "5000": 2176, "10000": 2491, "30000": 2641}, "deep": {"5": 1592, "10": 275, "20": 75}}, {"name": "Gnome", "n": 1078, "asc": 9, "dead": {"2000": 528, "5000": 812, "10000": 894, "30000": 932}, "deep": {"5": 583, "10": 66, "20": 21}}, {"name": "Orc", "n": 403, "asc": 3, "dead": {"2000": 217, "5000": 320, "10000": 366, "30000": 379}, "deep": {"5": 205, "10": 39, "20": 6}}]}, {"name": "Valkyrie", "n": 4066, "asc": 43, "dead": {"2000": 1456, "5000": 2700, "10000": 3179, "30000": 3484}, "deep": {"5": 2568, "10": 681, "20": 190}, "races": [{"name": "Dwarf", "n": 2112, "asc": 15, "dead": {"2000": 732, "5000": 1402, "10000": 1654, "30000": 1782}, "deep": {"5": 1336, "10": 318, "20": 65}}, {"name": "Human", "n": 1954, "asc": 28, "dead": {"2000": 724, "5000": 1298, "10000": 1525, "30000": 1702}, "deep": {"5": 1232, "10": 363, "20": 125}}]}, {"name": "Tourist", "n": 2277, "asc": 37, "dead": {"2000": 1004, "5000": 1326, "10000": 1457, "30000": 1570}, "deep": {"5": 824, "10": 191, "20": 60}, "races": [{"name": "Human", "n": 2277, "asc": 37, "dead": {"2000": 1004, "5000": 1326, "10000": 1457, "30000": 1570}, "deep": {"5": 824, "10": 191, "20": 60}}]}, {"name": "Archeologist", "n": 1862, "asc": 18, "dead": {"2000": 833, "5000": 1422, "10000": 1614, "30000": 1685}, "deep": {"5": 900, "10": 109, "20": 45}, "races": [{"name": "Human", "n": 1058, "asc": 9, "dead": {"2000": 465, "5000": 812, "10000": 941, "30000": 977}, "deep": {"5": 481, "10": 55, "20": 20}}, {"name": "Dwarf", "n": 571, "asc": 3, "dead": {"2000": 246, "5000": 424, "10000": 466, "30000": 494}, "deep": {"5": 312, "10": 43, "20": 16}}, {"name": "Gnome", "n": 233, "asc": 6, "dead": {"2000": 122, "5000": 186, "10000": 207, "30000": 214}, "deep": {"5": 107, "10": 11, "20": 9}}]}, {"name": "Barbarian", "n": 1508, "asc": 30, "dead": {"2000": 538, "5000": 997, "10000": 1186, "30000": 1296}, "deep": {"5": 944, "10": 282, "20": 96}, "races": [{"name": "Human", "n": 1017, "asc": 24, "dead": {"2000": 313, "5000": 637, "10000": 781, "30000": 864}, "deep": {"5": 667, "10": 210, "20": 71}}, {"name": "Orc", "n": 491, "asc": 6, "dead": {"2000": 225, "5000": 360, "10000": 405, "30000": 432}, "deep": {"5": 277, "10": 72, "20": 25}}]}, {"name": "Rogue", "n": 1507, "asc": 25, "dead": {"2000": 776, "5000": 1145, "10000": 1268, "30000": 1348}, "deep": {"5": 755, "10": 218, "20": 64}, "races": [{"name": "Human", "n": 1251, "asc": 16, "dead": {"2000": 634, "5000": 939, "10000": 1048, "30000": 1114}, "deep": {"5": 640, "10": 190, "20": 51}}, {"name": "Orc", "n": 256, "asc": 9, "dead": {"2000": 142, "5000": 206, "10000": 220, "30000": 234}, "deep": {"5": 115, "10": 28, "20": 13}}]}, {"name": "Priest", "n": 1354, "asc": 24, "dead": {"2000": 703, "5000": 1032, "10000": 1147, "30000": 1212}, "deep": {"5": 687, "10": 111, "20": 44}, "races": [{"name": "Human", "n": 869, "asc": 17, "dead": {"2000": 430, "5000": 651, "10000": 727, "30000": 777}, "deep": {"5": 457, "10": 76, "20": 28}}, {"name": "Elf", "n": 485, "asc": 7, "dead": {"2000": 273, "5000": 381, "10000": 420, "30000": 435}, "deep": {"5": 230, "10": 35, "20": 16}}]}, {"name": "Knight", "n": 1226, "asc": 19, "dead": {"2000": 561, "5000": 894, "10000": 991, "30000": 1059}, "deep": {"5": 651, "10": 145, "20": 57}, "races": [{"name": "Human", "n": 1226, "asc": 19, "dead": {"2000": 561, "5000": 894, "10000": 991, "30000": 1059}, "deep": {"5": 651, "10": 145, "20": 57}}]}, {"name": "Samurai", "n": 1100, "asc": 24, "dead": {"2000": 473, "5000": 771, "10000": 881, "30000": 944}, "deep": {"5": 698, "10": 191, "20": 60}, "races": [{"name": "Human", "n": 1100, "asc": 24, "dead": {"2000": 473, "5000": 771, "10000": 881, "30000": 944}, "deep": {"5": 698, "10": 191, "20": 60}}]}, {"name": "Monk", "n": 992, "asc": 17, "dead": {"2000": 369, "5000": 651, "10000": 771, "30000": 845}, "deep": {"5": 683, "10": 254, "20": 75}, "races": [{"name": "Human", "n": 992, "asc": 17, "dead": {"2000": 369, "5000": 651, "10000": 771, "30000": 845}, "deep": {"5": 683, "10": 254, "20": 75}}]}, {"name": "Healer", "n": 891, "asc": 13, "dead": {"2000": 480, "5000": 688, "10000": 760, "30000": 797}, "deep": {"5": 428, "10": 87, "20": 31}, "races": [{"name": "Human", "n": 634, "asc": 9, "dead": {"2000": 341, "5000": 506, "10000": 556, "30000": 577}, "deep": {"5": 299, "10": 56, "20": 22}}, {"name": "Gnome", "n": 257, "asc": 4, "dead": {"2000": 139, "5000": 182, "10000": 204, "30000": 220}, "deep": {"5": 129, "10": 31, "20": 9}}]}, {"name": "Ranger", "n": 806, "asc": 15, "dead": {"2000": 378, "5000": 597, "10000": 672, "30000": 719}, "deep": {"5": 412, "10": 89, "20": 29}, "races": [{"name": "Elf", "n": 333, "asc": 5, "dead": {"2000": 167, "5000": 255, "10000": 284, "30000": 301}, "deep": {"5": 160, "10": 32, "20": 9}}, {"name": "Human", "n": 282, "asc": 4, "dead": {"2000": 122, "5000": 205, "10000": 234, "30000": 254}, "deep": {"5": 150, "10": 32, "20": 10}}, {"name": "Gnome", "n": 105, "asc": 3, "dead": {"2000": 49, "5000": 74, "10000": 87, "30000": 91}, "deep": {"5": 60, "10": 12, "20": 6}}, {"name": "Orc", "n": 86, "asc": 3, "dead": {"2000": 40, "5000": 63, "10000": 67, "30000": 73}, "deep": {"5": 42, "10": 13, "20": 4}}]}, {"name": "Caveman", "n": 438, "asc": 16, "dead": {"2000": 217, "5000": 323, "10000": 359, "30000": 383}, "deep": {"5": 248, "10": 61, "20": 30}, "races": [{"name": "Dwarf", "n": 210, "asc": 9, "dead": {"2000": 88, "5000": 137, "10000": 159, "30000": 178}, "deep": {"5": 131, "10": 40, "20": 19}}, {"name": "Human", "n": 157, "asc": 4, "dead": {"2000": 87, "5000": 129, "10000": 140, "30000": 143}, "deep": {"5": 84, "10": 16, "20": 6}}, {"name": "Gnome", "n": 71, "asc": 3, "dead": {"2000": 42, "5000": 57, "10000": 60, "30000": 62}, "deep": {"5": 33, "10": 5, "20": 5}}]}], "miles": [2000, 5000, 10000, 30000], "dlvls": [5, 10, 20]}, root=document.getElementById('rolestats'), svg=root.querySelector('svg'), NS='http://www.w3.org/2000/svg';
+  var W=640, LW=114, PW=124, GAP=40, X0=LW+8, TOP=74, RH=31, INK='#1a1a1a', ACC='#6b2c2c', MUT='#6b6358', RULE='#d9ccb4';
+  var state={col:'share',dir:-1,mile:'t2000'}, open={};
+  function wilson(k,n){if(!n)return [0,0,0];var z=1.96,p=k/n,d=1+z*z/n,c=p+z*z/(2*n),r=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n));return [100*p,100*(c-r)/d,100*(c+r)/d];}
   var CHOICES=D.miles.map(function(m){return {key:'t'+m,label:m.toLocaleString('en-US'),head:'Survives to'};}).concat(D.dlvls.map(function(d){return {key:'d'+d,label:'Dlvl '+d,head:'Reaches'};}));
-  rows.forEach(function(r){D.miles.forEach(function(m){r.dead['t'+m]=wilson(r.n-r.raw.dead[m],r.n);});D.dlvls.forEach(function(d){r.dead['d'+d]=wilson(r.raw.deep[d],r.n);});});
-  var totDead={},totAsc=D.roles.reduce(function(a,r){return a+r.asc;},0);
-  D.miles.forEach(function(m){totDead['t'+m]=100-100*D.roles.reduce(function(a,r){return a+r.dead[m];},0)/D.N;});D.dlvls.forEach(function(d){totDead['d'+d]=100*D.roles.reduce(function(a,r){return a+r.deep[d];},0)/D.N;});
-  var avgAsc=100*totAsc/D.N;
+  function mk(e,parent){
+    var o={name:e.name,n:e.n,parent:parent,kids:[],share:[100*e.n/D.N],asc:wilson(e.asc,e.n),dead:{},raw:e};
+    D.miles.forEach(function(m){o.dead['t'+m]=wilson(e.n-e.dead[m],e.n);});
+    D.dlvls.forEach(function(d){o.dead['d'+d]=wilson(e.deep[d],e.n);});
+    return o;
+  }
+  var rows=D.roles.map(function(r){var o=mk(r,null);o.kids=r.races.length>1?r.races.map(function(x){return mk(x,o);}):[];return o;});
+  var all=[];rows.forEach(function(r){all.push(r);r.kids.forEach(function(k){all.push(k);});});
+  var totDead={},avgAsc=100*D.roles.reduce(function(a,r){return a+r.asc;},0)/D.N;
+  D.miles.forEach(function(m){totDead['t'+m]=100-100*D.roles.reduce(function(a,r){return a+r.dead[m];},0)/D.N;});
+  D.dlvls.forEach(function(d){totDead['d'+d]=100*D.roles.reduce(function(a,r){return a+r.deep[d];},0)/D.N;});
   function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
   function val(r,c){return c=='share'?r.share[0]:c=='dead'?r.dead[state.mile][0]:r.asc[0];}
   var cols=[{id:'share',max:30,step:10,head:function(){return 'Share of games';}},
-            {id:'dead',max:50,step:10,head:function(){return 'Dead before turn';}},
+            {id:'dead',max:100,step:50},
             {id:'asc',max:6,step:2,head:function(){return 'Ascended';}}];
-  var H=TOP+rows.length*RH+36;
-  svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.style.width='100%';svg.style.height='auto';svg.style.display='block';
+  svg.style.width='100%';svg.style.height='auto';svg.style.display='block';
   var g=el('g',{});svg.appendChild(g);
-  g.appendChild(el('text',{x:W/2,y:28,'text-anchor':'middle','font-size':26,'font-weight':600,fill:ACC,'font-family':'inherit'},'Role Stats'));
-  var heads={},rowg={};
-  var DEADAX={2000:[100,50],5000:[100,50],10000:[100,50],20000:[100,50],30000:[100,50]};
+  var heads={},nvis=0;
   cols.forEach(function(c,j){c.x=X0+j*(PW+GAP);c.gridg=el('g',{});g.appendChild(c.gridg);});
   function grid(c){
     if(c.id=='dead'){var mx=Math.max.apply(null,rows.map(function(r){return r.dead[state.mile][2];}));c.max=[20,40,60,100].filter(function(m){return m>=mx;})[0]||100;c.step=c.max/2;}
     c.sx=function(v){return c.x+PW*v/c.max;};
     while(c.gridg.firstChild)c.gridg.removeChild(c.gridg.firstChild);
     for(var v=0;v<=c.max;v+=c.step){
-      c.gridg.appendChild(el('line',{x1:c.sx(v),y1:TOP-14,x2:c.sx(v),y2:TOP+rows.length*RH-12,stroke:RULE,'stroke-width':.7}));
+      c.gridg.appendChild(el('line',{x1:c.sx(v),y1:TOP-14,x2:c.sx(v),y2:TOP+nvis*RH-12,stroke:RULE,'stroke-width':.7}));
       c.gridg.appendChild(el('text',{x:c.sx(v),y:TOP-20,'text-anchor':'middle','font-size':14,fill:MUT,'font-family':'inherit'},v+'%'));
     }
   }
-  // headers (clickable)
   cols.forEach(function(c){
     var h=el('text',{x:c.x,y:TOP-46,'font-size':18,'font-weight':700,fill:ACC,'font-family':'inherit',style:'cursor:pointer'});
-    h.addEventListener('click',function(){if(state.col==c.id)state.dir*=-1;else{state.col=c.id;state.dir=-1;}render(true);});
+    h.addEventListener('click',function(){if(state.col==c.id)state.dir*=-1;else{state.col=c.id;state.dir=-1;}render();});
     g.appendChild(h);heads[c.id]=h;
   });
-  // milestone dropdown, placed by the second column header
-  var fo=el('foreignObject',{x:cols[1].x+98,y:TOP-68,width:78,height:28});
+  var fo=el('foreignObject',{x:cols[1].x+92,y:TOP-68,width:74,height:28});
   var sel=document.createElement('select');
   CHOICES.forEach(function(c){var o=document.createElement('option');o.value=c.key;o.textContent=c.label;sel.appendChild(o);});
   sel.style.cssText='font:inherit;font-size:15px;padding:1px 2px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;';
-  sel.onchange=function(){state.mile=sel.value;state.col='dead';state.dir=-1;render(true);};
+  sel.onchange=function(){state.mile=sel.value;state.col='dead';state.dir=-1;render();};
   fo.appendChild(sel);g.appendChild(fo);
-  var refs=[];cols.forEach(function(c){var l=el('line',{y1:TOP-14,y2:TOP+rows.length*RH-12,stroke:INK,'stroke-width':1.3,'stroke-dasharray':'4 3'});var t=el('text',{y:TOP+rows.length*RH+10,'text-anchor':'middle','font-size':13,fill:INK,'font-family':'inherit'});g.appendChild(l);g.appendChild(t);refs.push([c,l,t]);});
-  rows.forEach(function(r){
-    var rg=el('g',{style:'transition:transform .45s ease'});g.appendChild(rg);rowg[r.name]=rg;
-    rg.appendChild(el('text',{x:LW,y:5,'text-anchor':'end','font-size':19,fill:INK,'font-family':'inherit'},r.name));
+  var refs=[];cols.forEach(function(c){var l=el('line',{y1:TOP-14,stroke:INK,'stroke-width':1.3,'stroke-dasharray':'4 3'});var t=el('text',{'text-anchor':'middle','font-size':13,fill:INK,'font-family':'inherit'});g.appendChild(l);g.appendChild(t);refs.push([c,l,t]);});
+  all.forEach(function(r){
+    var kid=!!r.parent;
+    var rg=el('g',{style:'transition:transform .45s ease'});g.appendChild(rg);r.g=rg;
+    var lab=el('text',{x:kid?LW:LW,y:5,'text-anchor':'end','font-size':kid?15:19,fill:kid?MUT:INK,'font-family':'inherit',style:r.kids&&r.kids.length?'cursor:pointer':''},kid?r.name:r.name+(r.kids&&r.kids.length?' \u25B8':''));
+    r.label=lab;rg.appendChild(lab);
+    if(r.kids&&r.kids.length)lab.addEventListener('click',function(){open[r.name]=!open[r.name];render();});
     r.parts={};
     cols.forEach(function(c){
-      var line=el('line',{y1:0,y2:0,stroke:ACC,'stroke-width':2.4,opacity:.5}),dot=el('circle',{cy:0,r:5.6,fill:ACC}),lab=el('text',{y:5,'font-size':15,fill:MUT,'font-family':'inherit'});
-      rg.appendChild(line);rg.appendChild(dot);rg.appendChild(lab);r.parts[c.id]={line:line,dot:dot,lab:lab};
+      var line=el('line',{y1:0,y2:0,stroke:ACC,'stroke-width':2.4,opacity:.5}),dot=el('circle',{cy:0,r:kid?4.2:5.6,fill:kid?'#a07070':ACC}),t=el('text',{y:5,'font-size':kid?13:15,fill:MUT,'font-family':'inherit'});
+      rg.appendChild(line);rg.appendChild(dot);rg.appendChild(t);r.parts[c.id]={line:line,dot:dot,lab:t};
     });
   });
   function render(){
+    var by=function(a,b){return (val(b,state.col)-val(a,state.col))*(-state.dir);};
+    rows.sort(by);
+    var vis=[];rows.forEach(function(r){vis.push(r);if(open[r.name])r.kids.slice().sort(by).forEach(function(k){vis.push(k);});});
+    nvis=vis.length;
+    svg.setAttribute('viewBox','0 0 '+W+' '+(TOP+nvis*RH+36));
     cols.forEach(grid);
     cols.forEach(function(c){
       var t=c.id=='dead'?CHOICES.filter(function(x){return x.key==state.mile;})[0].head:c.head();
       heads[c.id].textContent=t+(state.col==c.id?(state.dir<0?' \u25BE':' \u25B4'):'');
     });
     sel.value=state.mile;
-    rows.sort(function(a,b){return state.dir*(val(b,state.col)-val(a,state.col))*-1;});
-    // dir -1 = descending
-    rows.sort(function(a,b){return (val(b,state.col)-val(a,state.col))*(-state.dir);});
-    rows.forEach(function(r,i){
-      rowg[r.name].setAttribute('style','transition:transform .45s ease;transform:translate(0px,'+(TOP+i*RH)+'px)');
+    all.forEach(function(r){r.g.style.display='none';});
+    vis.forEach(function(r,i){
+      r.g.style.display='';
+      r.g.setAttribute('style','transition:transform .45s ease;transform:translate(0px,'+(TOP+i*RH)+'px)');
+      if(r.kids.length)r.label.textContent=r.name+(open[r.name]?' \u25BE':' \u25B8');
       cols.forEach(function(c){
         var p=r.parts[c.id],v=c.id=='share'?r.share:c.id=='dead'?r.dead[state.mile]:r.asc;
         p.dot.setAttribute('cx',c.sx(v[0]));p.lab.setAttribute('x',c.x+PW+8);
         p.lab.textContent=v[0].toFixed(c.id=='asc'?1:0)+'%';
-        if(v.length>1){p.line.setAttribute('x1',c.sx(Math.min(v[1],c.max)));p.line.setAttribute('x2',c.sx(Math.min(v[2],c.max)));p.line.style.display='';}else p.line.style.display='none';
+        if(v.length>1&&r.n>0){p.line.setAttribute('x1',c.sx(Math.min(v[1],c.max)));p.line.setAttribute('x2',c.sx(Math.min(v[2],c.max)));p.line.style.display='';}else p.line.style.display='none';
       });
     });
     refs.forEach(function(a){var c=a[0],v=c.id=='share'?null:c.id=='dead'?totDead[state.mile]:avgAsc;
       if(v==null){a[1].style.display='none';a[2].textContent='';return;}
-      a[1].style.display='';a[1].setAttribute('x1',c.sx(v));a[1].setAttribute('x2',c.sx(v));a[2].setAttribute('x',c.sx(v));a[2].textContent='all '+(c.id=='asc'?v.toFixed(1):v.toFixed(0))+'%';});
+      a[1].style.display='';a[1].setAttribute('y2',TOP+nvis*RH-12);a[1].setAttribute('x1',c.sx(v));a[1].setAttribute('x2',c.sx(v));a[2].setAttribute('x',c.sx(v));a[2].setAttribute('y',TOP+nvis*RH+10);a[2].textContent='all '+(c.id=='asc'?v.toFixed(1):v.toFixed(0))+'%';});
   }
   render();
 })();
