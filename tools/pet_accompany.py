@@ -41,6 +41,7 @@ PT = []   # (turn, letter) of pet-only messages (Your X ..., swap places with yo
 RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a message within this many turns before the descent
 ALLRECENT = os.environ.get('PET_ALLRECENT') == '1'   # d, f, u pets too need a recent pet-only message
 CAND = []; CURGAME = [None]
+ANY = os.environ.get('PET_ANY') == '1'
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
 MONL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
 YOUR = re.compile(r"[Yy]ou swap places with your ([a-z][a-z -]*)|(?:^|[^a-z])[Yy]our ([a-z][a-z-]*(?: [a-z-]+){0,3})")
@@ -142,6 +143,12 @@ def main():
         ns += fromstart
         role = pieces[0]['role']
         lin, fd = classify(recs, role, fromstart)
+        if ANY:   # one count per game and level: 1 if any descent from that level had a pet along (original beats new)
+            best = {}
+            for d, v in fd:
+                rank = {'orig': 2, 'new': 1}.get(v[0], 0)
+                if d not in best or rank > best[d][0]: best[d] = (rank, v)
+            fd = [(d, v) for d, (r, v) in best.items()]
         for d, (kind, adj, let) in fd:
             if kind == 'new': NEWLET[let] += 1
             if kind == 'orig': ORIGLET[(role, let)] += 1
