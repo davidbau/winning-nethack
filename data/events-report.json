@@ -1,0 +1,602 @@
+{
+ "pet_trip_h": {
+  "ascended": {
+   "1-4": {
+    "trips": 899,
+    "with_pet_share": 0.961,
+    "games": 71
+   },
+   "5-9": {
+    "trips": 809,
+    "with_pet_share": 0.948,
+    "games": 59
+   },
+   "10-14": {
+    "trips": 126,
+    "with_pet_share": 0.944,
+    "games": 15
+   },
+   "15-19": {
+    "trips": 1,
+    "with_pet_share": 1.0,
+    "games": 1
+   },
+   "25-29": {
+    "trips": 1,
+    "with_pet_share": 0.0,
+    "games": 1
+   },
+   "30+": {
+    "trips": 2,
+    "with_pet_share": 0.0,
+    "games": 1
+   }
+  },
+  "near": {
+   "1-4": {
+    "trips": 764,
+    "with_pet_share": 0.987,
+    "games": 105
+   },
+   "5-9": {
+    "trips": 654,
+    "with_pet_share": 0.953,
+    "games": 92
+   },
+   "10-14": {
+    "trips": 95,
+    "with_pet_share": 0.905,
+    "games": 30
+   },
+   "15-19": {
+    "trips": 17,
+    "with_pet_share": 0.706,
+    "games": 3
+   },
+   "20-24": {
+    "trips": 7,
+    "with_pet_share": 1.0,
+    "games": 3
+   },
+   "25-29": {
+    "trips": 1,
+    "with_pet_share": 1.0,
+    "games": 1
+   },
+   "30+": {
+    "trips": 2,
+    "with_pet_share": 1.0,
+    "games": 1
+   }
+  }
+ },
+ "pet_trip_u": {
+  "ascended": {
+   "1-4": {
+    "trips": 105,
+    "with_pet_share": 0.733,
+    "games": 55
+   },
+   "5-9": {
+    "trips": 103,
+    "with_pet_share": 0.495,
+    "games": 57
+   },
+   "10-14": {
+    "trips": 51,
+    "with_pet_share": 0.451,
+    "games": 28
+   },
+   "15-19": {
+    "trips": 39,
+    "with_pet_share": 0.359,
+    "games": 23
+   },
+   "20-24": {
+    "trips": 30,
+    "with_pet_share": 0.467,
+    "games": 22
+   },
+   "25-29": {
+    "trips": 43,
+    "with_pet_share": 0.628,
+    "games": 30
+   },
+   "30+": {
+    "trips": 227,
+    "with_pet_share": 0.568,
+    "games": 58
+   }
+  },
+  "near": {
+   "1-4": {
+    "trips": 223,
+    "with_pet_share": 0.722,
+    "games": 64
+   },
+   "5-9": {
+    "trips": 205,
+    "with_pet_share": 0.727,
+    "games": 56
+   },
+   "10-14": {
+    "trips": 140,
+    "with_pet_share": 0.8,
+    "games": 40
+   },
+   "15-19": {
+    "trips": 138,
+    "with_pet_share": 0.594,
+    "games": 39
+   },
+   "20-24": {
+    "trips": 96,
+    "with_pet_share": 0.75,
+    "games": 39
+   },
+   "25-29": {
+    "trips": 63,
+    "with_pet_share": 0.603,
+    "games": 27
+   },
+   "30+": {
+    "trips": 45,
+    "with_pet_share": 0.533,
+    "games": 19
+   }
+  }
+ },
+ "pet_last_with_h": {
+  "ascended": {
+   "n": 2,
+   "median_dlvl": 6.5,
+   "median_turn": 14391.5,
+   "dlvl_quartiles": [
+    6,
+    7
+   ]
+  },
+  "near": {
+   "n": 0,
+   "median_dlvl": null,
+   "median_turn": null,
+   "dlvl_quartiles": null
+  }
+ },
+ "pet_death_games": {
+  "near": 23,
+  "ascended": 35
+ },
+ "vault": {
+  "ascended": {
+   "games": 5,
+   "visits": 7,
+   "caught": 2,
+   "dug_in": 0,
+   "median_gold": 1784,
+   "median_dlvl": 3,
+   "heist_clean": 5
+  },
+  "near": {
+   "games": 18,
+   "visits": 18,
+   "caught": 3,
+   "dug_in": 0,
+   "median_gold": 2065.0,
+   "median_dlvl": 7.0,
+   "heist_clean": 15
+  }
+ },
+ "medusa_crossing": {
+  "ascended": {
+   "games": 25,
+   "levitating or flying": 20,
+   "dug down": 1,
+   "no sign (water walking, other)": 4
+  },
+  "near": {
+   "games": 52,
+   "levitating or flying": 31,
+   "dug down": 7,
+   "no sign (water walking, other)": 14
+  }
+ },
+ "altar_conversion": {
+  "ascended": {
+   "converted": 22,
+   "failed": 28,
+   "games": 17,
+   "median_xl": 7.0,
+   "median_turn": 5960.5,
+   "median_dlvl": 5
+  },
+  "near": {
+   "converted": 43,
+   "failed": 22,
+   "games": 32,
+   "median_xl": 9,
+   "median_turn": 9973,
+   "median_dlvl": 7.0
+  }
+ },
+ "drops_top": {
+  "ascended": [
+   [
+    "gold pieces",
+    45
+   ],
+   [
+    "wand of digging",
+    41
+   ],
+   [
+    "pick-axe",
+    37
+   ],
+   [
+    "scrolls of teleportation",
+    31
+   ],
+   [
+    "wand of digging (0:0)",
+    28
+   ],
+   [
+    "dagger",
+    28
+   ],
+   [
+    "wand of create monster",
+    28
+   ],
+   [
+    "darts",
+    27
+   ],
+   [
+    "pick-axe.  Your movements are now unencumbered",
+    27
+   ],
+   [
+    "orcish helm",
+    26
+   ],
+   [
+    "daggers",
+    25
+   ],
+   [
+    "scrolls of blank paper",
+    24
+   ],
+   [
+    "scrolls of create monster",
+    22
+   ],
+   [
+    "food rations",
+    22
+   ],
+   [
+    "scroll of create monster",
+    21
+   ],
+   [
+    "dwarvish cloak",
+    20
+   ],
+   [
+    "mummy wrapping",
+    20
+   ],
+   [
+    "iron skull cap",
+    20
+   ],
+   [
+    "pair of iron shoes",
+    19
+   ],
+   [
+    "Candelabrum of Invocation (0 of 7 candles attached",
+    18
+   ],
+   [
+    "oil lamp",
+    18
+   ],
+   [
+    "rocks",
+    17
+   ],
+   [
+    "ring of levitation",
+    16
+   ],
+   [
+    "food rations.  Your movements are now unencumbered",
+    16
+   ],
+   [
+    "wand of striking",
+    16
+   ],
+   [
+    "arrows",
+    16
+   ],
+   [
+    "whistle called tin",
+    16
+   ],
+   [
+    "pair of hard shoes",
+    16
+   ],
+   [
+    "rocks.  Your movements are now unencumbered",
+    15
+   ],
+   [
+    "Book of the Dead",
+    15
+   ],
+   [
+    "wand of teleportation (0:0)",
+    15
+   ],
+   [
+    "lamp",
+    14
+   ],
+   [
+    "tripe ration",
+    14
+   ],
+   [
+    "scroll of teleportation",
+    14
+   ],
+   [
+    "wand of lightning",
+    14
+   ],
+   [
+    "crossbow bolt",
+    14
+   ],
+   [
+    "crude dagger",
+    13
+   ],
+   [
+    "whistle",
+    13
+   ],
+   [
+    "gray stone",
+    13
+   ],
+   [
+    "gold pieces.  Your movements are now unencumbered",
+    13
+   ]
+  ],
+  "near": [
+   [
+    "pick-axe",
+    57
+   ],
+   [
+    "gold pieces",
+    51
+   ],
+   [
+    "darts",
+    50
+   ],
+   [
+    "dagger",
+    35
+   ],
+   [
+    "dwarvish cloak",
+    31
+   ],
+   [
+    "daggers",
+    30
+   ],
+   [
+    "iron skull cap",
+    30
+   ],
+   [
+    "pair of iron shoes",
+    28
+   ],
+   [
+    "pick-axe.  Your movements are now unencumbered",
+    28
+   ],
+   [
+    "orcish helm",
+    28
+   ],
+   [
+    "crossbow bolts",
+    27
+   ],
+   [
+    "arrows",
+    24
+   ],
+   [
+    "lamp",
+    23
+   ],
+   [
+    "pair of hard shoes",
+    22
+   ],
+   [
+    "unicorn horn",
+    22
+   ],
+   [
+    "hooded cloak",
+    21
+   ],
+   [
+    "tripe ration",
+    21
+   ],
+   [
+    "wand of create monster",
+    21
+   ],
+   [
+    "leather armor",
+    21
+   ],
+   [
+    "rocks",
+    20
+   ],
+   [
+    "gray stone",
+    19
+   ],
+   [
+    "orcish dagger",
+    19
+   ],
+   [
+    "elven mithril-coat",
+    19
+   ],
+   [
+    "oil lamp",
+    19
+   ],
+   [
+    "crude dagger",
+    19
+   ],
+   [
+    "sling",
+    18
+   ],
+   [
+    "ring mail",
+    18
+   ],
+   [
+    "dwarvish mithril-coat",
+    18
+   ],
+   [
+    "bow",
+    17
+   ],
+   [
+    "crossbow",
+    17
+   ],
+   [
+    "food rations",
+    17
+   ],
+   [
+    "lock pick",
+    16
+   ],
+   [
+    "whistle",
+    16
+   ],
+   [
+    "pair of leather gloves",
+    16
+   ],
+   [
+    "spellbook of force bolt",
+    16
+   ],
+   [
+    "small shield",
+    16
+   ],
+   [
+    "brass lantern",
+    15
+   ],
+   [
+    "spellbook of healing",
+    15
+   ],
+   [
+    "looking glass",
+    15
+   ],
+   [
+    "helmet",
+    15
+   ]
+  ]
+ },
+ "games_by_kind": {
+  "near": 460,
+  "ascended": 334
+ },
+ "troll": {
+  "ascended": {
+   "revived_events": 286,
+   "eaten_events": 103,
+   "games_revive": 62,
+   "games_eat": 45
+  },
+  "near": {
+   "revived_events": 198,
+   "eaten_events": 97,
+   "games_revive": 66,
+   "games_eat": 63
+  }
+ },
+ "unicorn_horn_like_cures": {
+  "ascended": {
+   "confusion": {
+    "cures": 1511,
+    "after_apply": 1098,
+    "games": 161
+   },
+   "stun": {
+    "cures": 1757,
+    "after_apply": 1353,
+    "games": 164
+   },
+   "blind": {
+    "cures": 5930,
+    "after_apply": 2495,
+    "games": 179
+   }
+  },
+  "near": {
+   "confusion": {
+    "cures": 769,
+    "after_apply": 326,
+    "games": 121
+   },
+   "stun": {
+    "cures": 856,
+    "after_apply": 462,
+    "games": 127
+   },
+   "blind": {
+    "cures": 3490,
+    "after_apply": 1203,
+    "games": 188
+   }
+  }
+ }
+}

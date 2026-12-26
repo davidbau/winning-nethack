@@ -1,0 +1,5332 @@
+[
+ {
+  "id": "pet_keep_starting_pet",
+  "name": "Keep the starting pet alive and with you",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Starting Pets, Keeping Your Pet Alive",
+   "line": 4926
+  },
+  "description": "Bring the starting pet down every staircase (it must be adjacent), feed it, and avoid losing it to traps, Sokoban, or abandonment.",
+  "why": "A grown large dog or cat is a major fighter in the early and mid game, tests curses, and gives sacrifice corpses; losing it early removes a safety net.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "hard/none",
+  "caveats": "No record says the pet lived. Only a few events leave a trace: the unseen-pet-death message, the \"murdered your faithful pet\" livelog (not present in the 954 dumplogs), and the petless conduct (never HAD a pet, which is a different thing). Pets left behind alive produce no message.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You have a sad feeling for a moment, then it passes\\.",
+    "c_source": "mon.c:3101, mon.c:3564",
+    "verified": true,
+    "note": "A pet died out of sight on this level."
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "petless",
+    "note": "Token present = hero never had a pet at all (dog.c). Absence = a pet existed at some point; says nothing about survival."
+   },
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You never had a pet\\.",
+    "note": "insight.c show_conduct: you_have_never(\"had a pet\"). Not seen in the 30 local dumplogs (all had pets)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_curse_test",
+  "name": "Drop-and-watch pet curse test",
+  "group": "pets",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "BUC testing / Pet testing",
+   "line": 5175
+  },
+  "description": "Drop unknown items where the pet will walk; a pet that steps onto an item \"reluctantly\" signals a cursed item.",
+  "why": "Cheap, early BUC identification when no altar is available; prevents wearing cursed rings, amulets and armor.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The message only tells you a cursed object was stepped on; it does not show that the player noticed or acted on it. Pets also step reluctantly when pulled by a whistle.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "reluctantly (onto|over) ",
+    "c_source": "dogmove.c:1307 (\"%s %s reluctantly %s %s.\")",
+    "verified": true,
+    "note": "Full text e.g. \"Fido steps reluctantly onto a dagger.\" Verified source format."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_magic_whistle",
+  "name": "Use a magic whistle to pull the pet along",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Upgrading your pet",
+   "line": 5034
+  },
+  "description": "Apply a magic whistle to teleport all tame pets next to you before taking stairs.",
+  "why": "Keeps a strong pet at your side through branch changes, Sokoban and fights without waiting for it.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "A tin whistle gives \"high\"/\"shrill\"; a magic whistle gives \"strange\". Cannot tell whether a pet then arrived. Also needs the inventory to confirm the item.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You produce a strange whistling sound\\.",
+    "c_source": "apply.c:472 whistle_str, apply.c:509-510 (\"strange\")",
+    "verified": true,
+    "note": "Magic whistle. Tin whistle is \"high\" or \"shrill\" (apply.c:11 of use_whistle)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "magic whistle",
+    "note": "Final inventory if identified/kept."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_feed_tripe",
+  "name": "Feed the pet (tripe, meat) to keep it tame and grow it",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Feeding and Loyalty",
+   "line": 4951
+  },
+  "description": "Throw or drop food the pet likes (tripe rations for dogs/cats, apples and carrots for horses) and pick up tripe rations on the way.",
+  "why": "Prevents starvation and loyalty loss, and fed pets grow into large dogs/cats.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "hard/none",
+  "caveats": "Pet eating messages exist in dogmove.c but are not verified here; and an eaten item is not distinguishable from random pet foraging.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "(devours|eats) ",
+    "c_source": "dogmove.c (dog_eat; exact text not verified)",
+    "verified": false,
+    "note": "Unverified."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "tripe ration",
+    "note": "Only if carried at the end."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_shoplift",
+  "name": "Pet-shoplifting",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / What Pets Do for You",
+   "line": 5016
+  },
+  "description": "Let a pet carry unpaid shop items out the door; the shopkeeper does not charge you.",
+  "why": "Free items from shops, including a wand of wishing in the right shop.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "No dedicated message. Would require diffing shop inventory vs. owned items; practically undetectable.",
+  "signals": [],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_new_tame",
+  "name": "Tame new pets (taming scroll/spell, thrown food)",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Taming New Creatures",
+   "line": 4985
+  },
+  "description": "Read a scroll of taming (or cast charm monster) to turn strong monsters into pets; confused reading widens the radius to 11x11.",
+  "why": "Replaces a lost pet or builds an army (purple worms, dragons, an Archon).",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Scroll of taming has no unique message when it works; the dumplog Inventory may show \"scroll of taming\" left over, and the spell list may show charm monster.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Spells",
+    "pattern": "charm monster",
+    "note": "Spell known (spell.c)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of taming",
+    "note": "Leftover scrolls only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_polymorph_upgrade",
+  "name": "Polymorph the pet into a stronger form",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Upgrading your pet",
+   "line": 5039
+  },
+  "description": "Zap a wand of polymorph at the pet (or use a polytrap) hoping for a titan, gray dragon, etc.",
+  "why": "A late-game pet that can carry fights.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "hard/none",
+  "caveats": "Only the wand of polymorph in inventory and the polyless conduct (item polymorph, not pet) are visible. Zapping a pet gives no unique line.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "wand of polymorph",
+    "note": "Possession only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_altar_revival",
+  "name": "Revive a dead pet at a co-aligned altar by praying",
+  "group": "pets",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Making Friends / Keeping Your Pet Alive",
+   "line": 5089
+  },
+  "description": "Stand on the pet corpse (or statue) on a co-aligned altar and pray when the prayer is safe.",
+  "why": "Gets a grown pet back; 5.0 addition.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Revival message not verified; indistinguishable from an ordinary prayer in the message list.",
+  "signals": [],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pet_riding",
+  "name": "Ride a steed (Knight pony, saddled warhorse)",
+  "group": "pets",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Enhancing Skills / Spending Slots Wisely (Riding is a skill)",
+   "line": 8865
+  },
+  "description": "Saddle and mount a tame horse and train riding skill.",
+  "why": "A fast mount that fights with you; the Knight starts with one.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Skills section shows riding level; messages for mounting not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Skills",
+    "pattern": "riding +\\[(Basic|Skilled|Expert)\\]",
+    "note": "Riding row in the Skills list."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Status",
+    "pattern": "riding",
+    "note": "Not seen in local files (unverified)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "mines_early_entry",
+  "name": "Enter the Gnomish Mines",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks / The Gnomish Mines",
+   "line": 1615
+  },
+  "description": "Take the Mines branch (Dlvl 2-4) for Minetown (temple, shops, altar) and a possible dwarvish pick-axe/mithril.",
+  "why": "Source of armor, a pick-axe, a co-aligned temple and Mines' End luckstone; also a classic early death place.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Entry does not say what was done there.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_the_gnomish_mines",
+    "note": "Also entered_mine_town; ranks etc. share this list."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "entered the Gnomish Mines",
+    "regex": "^entered the Gnomish Mines$",
+    "c_source": "do.c:1959",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You entered the Gnomish Mines\\.",
+    "note": "No turn."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "entered the Gnomish Mines",
+     "regex": "^entered the Gnomish Mines$",
+     "c_source": "do.c:1959"
+    }
+   ]
+  }
+ },
+ {
+  "id": "minetown_visit",
+  "name": "Reach Minetown (temple, shops, altar)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "The Gnomish Mines / Minetown",
+   "line": 1680
+  },
+  "description": "Go to Mine Town for the temple (protection, holy water, BUC), co-aligned altar and shops.",
+  "why": "Enables priest donations, altar BUC-testing and shop identification early.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Orcish Town variant (1 in 7) has no priest or shops.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_mine_town",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "reached Mine Town",
+    "regex": "^reached Mine Town$",
+    "c_source": "insight.c:2466 achievement livelog",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You entered Minetown\\.",
+    "note": ""
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_a_temple|entered_a_shop",
+    "note": "Generic temple/shop entry achievements."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "reached Mine Town",
+     "regex": "^reached Mine Town$",
+     "c_source": "insight.c:2466 achievement livelog"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mines_end_luckstone",
+  "name": "Get the Mines' End luckstone",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "The Gnomish Mines / Mine's End",
+   "line": 1713
+  },
+  "description": "Clear the Mines to the bottom and pick the right gray stone at Mines' End (not the cursed loadstone or mimics).",
+  "why": "A luckstone makes Luck stick (bless it) and supports prayer, to-hit and wishes.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Does not show it was blessed or kept out of a bag (bag = no effect).",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "obtained_the_luckstone_from_the_mines",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Mines' End luckstone",
+    "regex": "^acquired the Mines' End luckstone$",
+    "c_source": "insight.c achievement",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You completed the Gnomish Mines\\.",
+    "note": "Earlier phrasing; the completion line appears when the stone is taken."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "acquired the Mines' End luckstone",
+     "regex": "^acquired the Mines' End luckstone$",
+     "c_source": "insight.c achievement"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sokoban_climb",
+  "name": "Climb Sokoban",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks / Sokoban",
+   "line": 1733
+  },
+  "description": "Solve the four Sokoban levels for the guaranteed prize (bag of holding or amulet of reflection).",
+  "why": "Early reflection or bag of holding; safe food, rings and wands on the way.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Prize may be taken without completing all rules; luck penalties are separate.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_sokoban|obtained_the_sokoban_prize",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "entered Sokoban",
+    "regex": "^entered Sokoban$",
+    "c_source": "do.c:1959",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "completed %d%s Sokoban level",
+    "regex": "^completed (\\d+)(st|nd|rd|th) Sokoban level$",
+    "c_source": "trap.c:7091",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Sokoban bag of holding / amulet of reflection",
+    "regex": "^acquired the Sokoban (bag of holding|amulet of reflection)$",
+    "c_source": "insight.c achievement",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You completed Sokoban\\.",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "entered Sokoban",
+     "regex": "^entered Sokoban$",
+     "c_source": "do.c:1959"
+    },
+    {
+     "template": "completed %d%s Sokoban level",
+     "regex": "^completed (\\d+)(st|nd|rd|th) Sokoban level$",
+     "c_source": "trap.c:7091"
+    },
+    {
+     "template": "acquired the Sokoban bag of holding / amulet of reflection",
+     "regex": "^acquired the Sokoban (bag of holding|amulet of reflection)$",
+     "c_source": "insight.c achievement"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sokoban_prize_choice",
+  "name": "Which Sokoban prize: bag of holding vs amulet of reflection",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Sokoban",
+   "line": 1735
+  },
+  "description": "The prize depends on the map variant; some players deliberately choose the variant or re-roll the branch.",
+  "why": "Reflection early vs a bag of holding early.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Variant is random in vanilla; the livelog line says which prize but not why.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Sokoban bag of holding",
+    "regex": "^acquired the Sokoban (bag of holding|amulet of reflection)$",
+    "c_source": "insight.c achievement",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "acquired the Sokoban bag of holding",
+     "regex": "^acquired the Sokoban (bag of holding|amulet of reflection)$",
+     "c_source": "insight.c achievement"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sokoban_rules_clean",
+  "name": "Solve Sokoban without breaking rules",
+  "group": "branches",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges / Sokoban (new in 5.0)",
+   "line": 11505
+  },
+  "description": "Never squeeze past boulders, fracture or polymorph them, or read earth; avoids -1 Luck each.",
+  "why": "Luck penalties spoil prayer and other Luck-based benefits.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "5.0-only conduct; counts violations.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You did not violate any of the special Sokoban rules\\.|You violated the special Sokoban rules (once|twice|\\d+ times)\\.",
+    "note": "insight.c show_conduct"
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "sokoban",
+    "note": "Token present = no violation. Only written when Sokoban was entered (topten.c)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "oracle_consult",
+  "name": "Consult the Oracle",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks / The Oracle",
+   "line": 1833
+  },
+  "description": "Pay for a minor (50) or major consultation; major ones score exp and give a rumor.",
+  "why": "Cheap XP and a rumor; minor consultation scores exp for the first time.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Sold as XP-only trick; does not change survival much.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "consulted_the_oracle",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "consulted the Oracle",
+    "regex": "^consulted the Oracle$",
+    "c_source": "insight.c achievement (appears in 73 of 954 dumplogs)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You consulted the Oracle",
+    "note": "Possible, wording unverified."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "consulted the Oracle",
+     "regex": "^consulted the Oracle$",
+     "c_source": "insight.c achievement (appears in 73 of 954 dumplogs)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "quest_early_entry",
+  "name": "Do the Quest early (portal at XL 14, quest leader access)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks / The Quest",
+   "line": 1860
+  },
+  "description": "Reach XL 14 and take the quest portal; the leader grants access to proceed deeper into the quest and the artifact/Bell.",
+  "why": "The quest artifact and (via the nemesis) the Bell of Opening; skipping the quest prevents ascension.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Expulsion by the leader (low alignment) is also logged.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "entered Home N, the Quest",
+    "regex": "^entered Home (\\d+), the Quest$",
+    "c_source": "do.c:1959",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "<leader> has granted access to proceed deeper into the quest",
+    "regex": "^(.+) has granted access to proceed deeper into the quest$",
+    "c_source": "quest.c:364",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "<leader> has expelled you from the quest",
+    "regex": "^(.+) has expelled you from the quest$",
+    "c_source": "quest.c:346",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Bell of Opening",
+    "regex": "^acquired the Bell of Opening$",
+    "c_source": "insight.c achievement",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "obtained_the_bell_of_opening",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "entered Home N, the Quest",
+     "regex": "^entered Home (\\d+), the Quest$",
+     "c_source": "do.c:1959"
+    },
+    {
+     "template": "<leader> has granted access to proceed deeper into the quest",
+     "regex": "^(.+) has granted access to proceed deeper into the quest$",
+     "c_source": "quest.c:364"
+    },
+    {
+     "template": "<leader> has expelled you from the quest",
+     "regex": "^(.+) has expelled you from the quest$",
+     "c_source": "quest.c:346"
+    },
+    {
+     "template": "acquired the Bell of Opening",
+     "regex": "^acquired the Bell of Opening$",
+     "c_source": "insight.c achievement"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fort_ludios",
+  "name": "Visit Fort Ludios",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks / Fort Ludios",
+   "line": 1982
+  },
+  "description": "Reach Ludios via a magic portal in a vault and raid or avoid Croesus and the soldiers.",
+  "why": "Large gold supply for protection or Croesus kill.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "No achievement; only dungeon overview or kill of Croesus.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "dungeon overview",
+    "pattern": "Fort Ludios",
+    "note": "Overview lists branch levels (exact wording unverified)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "Croesus has been killed",
+    "regex": "^Croesus has been killed$",
+    "c_source": "mon.c:3063 (21 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "Croesus has been killed",
+     "regex": "^Croesus has been killed$",
+     "c_source": "mon.c:3063 (21 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "medusa_reflection",
+  "name": "Kill Medusa with reflection (or by reflecting her gaze)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Medusa's Island / Surviving Medusa's gaze",
+   "line": 2070
+  },
+  "description": "Wear reflection (amulet, shield, silver dragon scale mail) so the gaze bounces and turns Medusa to stone.",
+  "why": "The standard safe way past Medusa.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Reflection killing needs the gaze to land; fighting blind or using a mirror gives different messages.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Medusa's gaze is reflected by your ",
+    "c_source": "mhitu.c:1726 (format \"%s gaze is reflected by your %s.\")",
+    "verified": true,
+    "note": "Shown when reflection saves you."
+   },
+   {
+    "type": "messages",
+    "regex": "Medusa is turned to stone!",
+    "c_source": "mhitu.c:1739",
+    "verified": true,
+    "note": "Kill by her own reflected gaze."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "killed Medusa",
+    "regex": "^killed Medusa$",
+    "c_source": "mon.c:3059",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "defeated_medusa",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had reflection\\.",
+    "note": "End state only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "killed Medusa",
+     "regex": "^killed Medusa$",
+     "c_source": "mon.c:3059"
+    }
+   ]
+  }
+ },
+ {
+  "id": "medusa_blindfold",
+  "name": "Cross to Medusa blindfolded (or with telepathy)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Medusa's Island / Surviving Medusa's gaze",
+   "line": 2076
+  },
+  "description": "Wear a blindfold or towel before Medusa is in line of sight and fight with telepathy.",
+  "why": "Avoids instant stoning without reflection.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Equipment is gone/changed by game end; messages for blindness are generic.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "blindfold|towel",
+    "note": "Left in pack at end (weak)."
+   },
+   {
+    "type": "messages",
+    "regex": "You (can no longer see|are blinded)",
+    "c_source": "unverified generic",
+    "verified": false,
+    "note": "Unverified."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "medusa_water_crossing",
+  "name": "Cross Medusa's water (levitation, water walking, ice, earth)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Medusa's Island / Crossing the water",
+   "line": 2088
+  },
+  "description": "Levitate, water-walk, freeze water with a wand of cold, or drop boulders with scroll of earth.",
+  "why": "Required to reach the down stairs.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "No unique message; presence of items at end is circumstantial.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "levitation|water walking|wand of cold",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "perseus_statue",
+  "name": "Break the Perseus statue for its gear",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Medusa's Island / The Perseus statue",
+   "line": 2059
+  },
+  "description": "Break the named statue on Medusa's island for a cursed shield of reflection, levitation boots, scimitar, or sack.",
+  "why": "Reflection and levitation without wishes.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Breaking a statue: statue-break message not verified here.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "shield of reflection|levitation boots",
+    "note": "End inventory only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "castle_wand_of_wishing",
+  "name": "Take the Castle wand of wishing (and wrest/recharge it)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / The Castle",
+   "line": 9343
+  },
+  "description": "Find the wand in a tower chest and zap it for a wish; recharge once with scroll of charging, then wrest the last charge.",
+  "why": "The biggest single source of wishes.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "The livelog line shows what was wished for, not the source (wand vs. throne vs. amulet). Cross-check with turn number and level in the Major events list.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"%s\", got \"%s\"",
+    "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6397 (2749 occurrences in 954 dumplogs)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "messages",
+    "regex": "For what do you wish\\?",
+    "c_source": "zap.c:6329",
+    "verified": true,
+    "note": "Prompt before typing the wish."
+   },
+   {
+    "type": "messages",
+    "regex": "You wrest one last charge from the worn-out wand\\.",
+    "c_source": "zap.c:2519",
+    "verified": true,
+    "note": "Wresting."
+   },
+   {
+    "type": "xlog",
+    "field": "wish_cnt",
+    "pattern": ">=1",
+    "note": "Total wishes; arti_wish_cnt for artifacts."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"%s\", got \"%s\"",
+     "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6397 (2749 occurrences in 954 dumplogs)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "castle_tune",
+  "name": "Learn the Castle drawbridge tune (Mastermind or prayer)",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / The Castle",
+   "line": 9371
+  },
+  "description": "Play instruments near the drawbridge to deduce the five-note tune; a prayer reward can also tell it.",
+  "why": "Opens the drawbridge without wand/spell/striking, preserving the bridge.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Alternative openings (wand of opening, striking) leave no trace here.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "learned_castle_drawbridge_tune",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You learned the tune to open and close the Castle's drawbridge\\.",
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "You hear .* tumbler.*gear",
+    "c_source": "music.c:~869 (exact text partially verified)",
+    "verified": false,
+    "note": "Mastermind feedback."
+   },
+   {
+    "type": "messages",
+    "regex": "divine music",
+    "c_source": "pray.c (\"You hear a divine music...\" then \"It sounds like:\")",
+    "verified": true,
+    "note": "Prayer reveals the tune."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "demon_prince_bribe",
+  "name": "Bribe a demon prince for safe passage",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / The demon-prince lairs",
+   "line": 9551
+  },
+  "description": "Carry a small stash of open gold, stash the rest in a bag, and pay Asmodeus, Baalzebub, Geryon or Dispater to pass.",
+  "why": "Skips a dangerous fight; wielding Excalibur or Demonbane forbids it.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Amount paid is a random fraction of the open gold.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "bribed %s with %ld zorkmids for safe passage",
+    "regex": "^bribed (.+) with (\\d+) zorkmids? for safe passage$",
+    "c_source": "minion.c:353 (e.g. 13 Asmodeus, 7 Baalzebub in 30 dumplogs)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "bribed %s with %ld zorkmids for safe passage",
+     "regex": "^bribed (.+) with (\\d+) zorkmids? for safe passage$",
+     "c_source": "minion.c:353 (e.g. 13 Asmodeus, 7 Baalzebub in 30 dumplogs)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "vlad_tower_candelabrum",
+  "name": "Kill Vlad for the Candelabrum",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / Vlad's Tower",
+   "line": 9571
+  },
+  "description": "Ascend Vlad's Tower with levitation/digging and kill Vlad to get the Candelabrum of Invocation.",
+  "why": "Required for the invocation.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Milestone, not a style choice.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "destroyed Vlad the Impaler",
+    "regex": "^destroyed Vlad the Impaler$",
+    "c_source": "mon.c:3730 family",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Candelabrum of Invocation",
+    "regex": "^acquired the Candelabrum of Invocation$",
+    "c_source": "insight.c",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "obtained_the_candelabrum_of_invocation",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "destroyed Vlad the Impaler",
+     "regex": "^destroyed Vlad the Impaler$",
+     "c_source": "mon.c:3730 family"
+    },
+    {
+     "template": "acquired the Candelabrum of Invocation",
+     "regex": "^acquired the Candelabrum of Invocation$",
+     "c_source": "insight.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "amulet_pickup_wish",
+  "name": "Take the free wish when picking up the Amulet of Yendor",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "The Ascension / The Ascension Run (free wish on pickup)",
+   "line": 9814
+  },
+  "description": "Picking up the real Amulet of Yendor grants one wish on the next turn; prepare the wish.",
+  "why": "A last gear fix (life saving, gauntlets of power, etc.) before the climb.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "A \"declined to make a wish\" livelog line shows a refusal.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired The Amulet of Yendor",
+    "regex": "^acquired The Amulet of Yendor$",
+    "c_source": "insight.c achievement",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for ... (same turn as the amulet)",
+    "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6397",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "declined to make a wish",
+    "regex": "^declined to make a wish$",
+    "c_source": "zap.c:6372 (58 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "obtained_the_amulet_of_yendor",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "acquired The Amulet of Yendor",
+     "regex": "^acquired The Amulet of Yendor$",
+     "c_source": "insight.c achievement"
+    },
+    {
+     "template": "wished for ... (same turn as the amulet)",
+     "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6397"
+    },
+    {
+     "template": "declined to make a wish",
+     "regex": "^declined to make a wish$",
+     "c_source": "zap.c:6372 (58 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "invocation_ritual",
+  "name": "Perform the invocation and reach the Sanctum",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / Moloch's Sanctum",
+   "line": 9645
+  },
+  "description": "Gather Bell, Book and Candelabrum and perform the invocation at the vibrating square.",
+  "why": "Opens the Sanctum.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Milestone.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "performed the invocation",
+    "regex": "^performed the invocation$",
+    "c_source": "insight.c",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "performed_the_invocation_ritual",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "performed the invocation",
+     "regex": "^performed the invocation$",
+     "c_source": "insight.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ascension_run_planes",
+  "name": "Ascend through the Elemental Planes to the Astral",
+  "group": "branches",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "The Ascension / The Elemental Planes",
+   "line": 9918
+  },
+  "description": "Take the Amulet through four planes, genociding or evading as planned, and offer it on the correct Astral altar.",
+  "why": "The win condition; wrong altar ends the game.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Milestone.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "entered the Elemental Planes / Plane of X / the Astral Plane",
+    "regex": "^entered (the Elemental Planes|Plane of (Earth|Air|Fire|Water)|the Astral Plane)$",
+    "c_source": "do.c:1959",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "ascended",
+    "regex": "^ascended$",
+    "c_source": "end.c",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "ascended|entered_astral_plane|entered_elemental_planes",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "entered the Elemental Planes / Plane of X / the Astral Plane",
+     "regex": "^entered (the Elemental Planes|Plane of (Earth|Air|Fire|Water)|the Astral Plane)$",
+     "c_source": "do.c:1959"
+    },
+    {
+     "template": "ascended",
+     "regex": "^ascended$",
+     "c_source": "end.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "shop_price_identify",
+  "name": "Price-identify items by shopkeeper quotes",
+  "group": "shops",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Price Is Right",
+   "line": 5199
+  },
+  "description": "Stand on an item in a shop (`:`) or pick it up and read the quote, then map price to candidate base-price groups.",
+  "why": "Narrows scroll/potion/wand/ring identities without risk.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "A price quote message shows the price but not that the player reasoned from it; identities appear as formal names later in Inventory.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "\\(for sale, \\d+ zorkmids?\\)",
+    "c_source": "objnam.c:1673 (\"(for sale, N zorkmids)\")",
+    "verified": true,
+    "note": "Appears whenever the hero looks at or picks up a shop item."
+   },
+   {
+    "type": "messages",
+    "regex": "offers( only)? \\d+ gold pieces? for ",
+    "c_source": "shk.c:4137",
+    "verified": true,
+    "note": "The sell offer is also a price-ID signal."
+   },
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_a_shop",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "shop_sell_for_gold_big",
+  "name": "Sell more than N zorkmids to shopkeepers (gold funding)",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops: Credit, Debt, and Trouble",
+   "line": 11542
+  },
+  "description": "Sell excess loot (armor, gems, weapons) to raise gold for protection and shop purchases.",
+  "why": "Gold buys protection from the temple priest (400*XL zm per point) and key purchases.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "The message reports each sale; sum them per game. Does not show the buyer shop type unless read from preceding messages.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You sold .* for (\\d+) gold pieces?",
+    "c_source": "shk.c:4185 (\"sold %s for %ld gold piece%s.%s\", via shk_names_obj -> You(...))",
+    "verified": true,
+    "note": "Parse group 1 as zorkmids."
+   },
+   {
+    "type": "messages",
+    "regex": "You sold some items inside .* for (\\d+) gold pieces?",
+    "c_source": "shk.c:4184",
+    "verified": true,
+    "note": "Container sale."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "shop_buy_big",
+  "name": "Buy expensive items (over N zorkmids)",
+  "group": "shops",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Shops (Early Shopping List, price tables)",
+   "line": 5199
+  },
+  "description": "Spend gold on armor, wands, bags, or protection items in shops.",
+  "why": "Quick gear upgrade; indicates a gold-rich game.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Item and shop type are in the same message.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You bought .* for (\\d+) gold pieces?",
+    "c_source": "shk.c:2293 (\"bought %s for %ld gold piece%s.%s\")",
+    "verified": true,
+    "note": "Parse group 1."
+   },
+   {
+    "type": "messages",
+    "regex": "You paid for .* at a cost of (\\d+) gold pieces?",
+    "c_source": "shk.c:2292",
+    "verified": true,
+    "note": "Consumed item paid for."
+   },
+   {
+    "type": "messages",
+    "regex": "Thank you for shopping in ",
+    "c_source": "shk.c:2014",
+    "verified": true,
+    "note": "Leaving after paying."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "shop_credit_bank",
+  "name": "Use shop credit or sell to a broke shopkeeper",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops: Credit, Debt, and Trouble / Credit and Debt",
+   "line": 11580
+  },
+  "description": "Drop gold on a shop floor or accept credit; use credit later.",
+  "why": "Credit cannot be stolen by leprechauns.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Credit message wording not verified here.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "cannot pay you at present",
+    "c_source": "shk.c:4054",
+    "verified": true,
+    "note": "Shopkeeper short on gold: offers credit."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "shop_gem_sale_id",
+  "name": "Identify gems by offering them to shopkeepers",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops / Gem Identification Through Selling",
+   "line": 11713
+  },
+  "description": "Offer gems; real unidentified gems get a very low quote, glass the same as real unless identified.",
+  "why": "Tells valuable gems from glass without a touchstone, for unicorn gifts.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Quote messages exist but do not say a gem test was intended.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "offers( only)? \\d+ gold pieces? for ",
+    "c_source": "shk.c:4137",
+    "verified": true,
+    "note": "Check object name for gem."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "shop_steal_dig_out",
+  "name": "Rob a shop (dig out / teleport out)",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops: Credit, Debt, and Trouble / Shopkeeper Behavior",
+   "line": 11645
+  },
+  "description": "Take unpaid goods and escape via digging, teleportation or magic.",
+  "why": "Free gear at the cost of angering the shopkeeper and the Kops.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Dig-down inside a shop produces a shopkeeper grabbing your pack instead.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "stole %ld zorkmids worth of merchandise from <shk>'s <shop>",
+    "regex": "^stole (\\d+) zorkmids worth of merchandise from (.+)$",
+    "c_source": "shk.c:710 (seen in 954 dumplogs, e.g. 8528 zm)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "messages",
+    "regex": "Be careful, (sir|madam), or you might fall through the floor\\.",
+    "c_source": "shk.c:5049",
+    "verified": true,
+    "note": "Shopkeeper warning when digging a pit in a shop."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "stole %ld zorkmids worth of merchandise from <shk>'s <shop>",
+     "regex": "^stole (\\d+) zorkmids worth of merchandise from (.+)$",
+     "c_source": "shk.c:710 (seen in 954 dumplogs, e.g. 8528 zm)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "shopkeeper_kill",
+  "name": "Kill a shopkeeper",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops: Credit, Debt, and Trouble / Shopkeeper Behavior",
+   "line": 11645
+  },
+  "description": "Fight and kill the shopkeeper (needs strong offense: wand of sleep/digging, etc.) for all the stock.",
+  "why": "The whole stock for free; dangerous without escape tools.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Livelog line exists for the shopkeeper kill.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "<name>, the <shop type> proprietor/proprietrix, has been killed",
+    "regex": "^(.+), the (.+) (proprietor|proprietrix), has been killed$",
+    "c_source": "mon.c:3063",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "Izchak, the lighting store proprietor, has been killed",
+    "regex": "^Izchak, the lighting store proprietor, has been killed$",
+    "c_source": "mon.c:3063 (78 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "<name>, the <shop type> proprietor/proprietrix, has been killed",
+     "regex": "^(.+), the (.+) (proprietor|proprietrix), has been killed$",
+     "c_source": "mon.c:3063"
+    },
+    {
+     "template": "Izchak, the lighting store proprietor, has been killed",
+     "regex": "^Izchak, the lighting store proprietor, has been killed$",
+     "c_source": "mon.c:3063 (78 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "shop_pick_axe_entry",
+  "name": "Digging in shops / pick-axe handling",
+  "group": "shops",
+  "companion": {
+   "part": "Appendices",
+   "section": "Shops: Credit, Debt, and Trouble / Shopkeeper Behavior",
+   "line": 11645
+  },
+  "description": "Leave the pick-axe outside or dig in carefully; shopkeepers repair holes.",
+  "why": "Avoids the shopkeeper refusing entry.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Message not verified.",
+  "signals": [],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "vault_gold_guard_out",
+  "name": "Take vault gold and follow the guard out",
+  "group": "vault",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Vaults",
+   "line": 1542
+  },
+  "description": "Enter a vault (dig or teleport), wait for the guard, drop the gold if asked (or keep it) and follow the corridor out.",
+  "why": "A big early gold source for protection (honest answer costs the gold; keeping it needs digging out).",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Answer \"Croesus\" lets you keep the gold but stay sealed; this is the better trick if you can dig.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Suddenly one of the Vault's (guards|guard) enters!",
+    "c_source": "vault.c:445",
+    "verified": true,
+    "note": "Guard appears after ~30 turns inside."
+   },
+   {
+    "type": "messages",
+    "regex": "Hello stranger, who are you\\?",
+    "c_source": "vault.c:503",
+    "verified": true,
+    "note": "Prompt text includes the quote marks."
+   },
+   {
+    "type": "messages",
+    "regex": "Oh, yes, of course\\.  Sorry to have disturbed you\\.",
+    "c_source": "vault.c (near line 519, the Croesus branch)",
+    "verified": true,
+    "note": "Answered Croesus/Kroisos/Creosote."
+   },
+   {
+    "type": "messages",
+    "regex": "Please drop that gold and follow me\\.",
+    "c_source": "vault.c:582",
+    "verified": true,
+    "note": "Tell-the-truth route with gold."
+   },
+   {
+    "type": "messages",
+    "regex": "Please follow me\\.",
+    "c_source": "vault.c (near 558)",
+    "verified": true,
+    "note": "Without gold."
+   },
+   {
+    "type": "messages",
+    "regex": "You hear the footsteps of a guard on patrol\\.",
+    "c_source": "sounds.c:270",
+    "verified": true,
+    "note": "A vault exists on the level (hint)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "vault_dig_in",
+  "name": "Dig into the vault with a pick-axe or wand of digging",
+  "group": "vault",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Vaults",
+   "line": 1542
+  },
+  "description": "Dig through stone from a nearby corridor into the vault to grab the gold without the guard.",
+  "why": "Gold; also hides in vault closet.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "hard/none",
+  "caveats": "Digging messages are generic; no way to tell the target was a vault.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You dig a (pit|hole) (in|through) the ",
+    "c_source": "dig.c:707 (\"You dig %s %s the %s.\")",
+    "verified": true,
+    "note": "Generic digging."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "ad_aerarium_vault_teleporter",
+  "name": "Use an \"ad aerarium\" closet (vault teleporter)",
+  "group": "vault",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Engravings and Elbereth (two engravings worth recognizing)",
+   "line": 2745
+  },
+  "description": "Read the \"ad aerarium\" engraving, find the closet and step on the teleporter to land in the vault.",
+  "why": "Access to vault gold without digging.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The engraving is read by walking over it; reading is passive.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You read: \"ad aerarium\"",
+    "c_source": "engrave.c:396 (\"You %s: \\\"%s\\\"%s\")",
+    "verified": true,
+    "note": "Read it."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "priest_donate_protection",
+  "name": "Buy protection from a temple priest",
+  "group": "temple",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Donating to Priests",
+   "line": 4769
+  },
+  "description": "Chat with a peaceful temple priest and donate at least the larger suggested sum (up to just under three times the smaller), ideally many times early.",
+  "why": "Permanent AC; stacking; the classic gold sink. A failed prayer later erases it.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Message says protection (or clairvoyance, or nothing) was granted. The dumplog \"defense bonus\" line mixes divine protection and spell protection; cannot separate. Entered-a-temple achievement is unrelated.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Thou hast been rewarded for thy devotion\\.",
+    "c_source": "priest.c:703",
+    "verified": true,
+    "note": "Protection point gained."
+   },
+   {
+    "type": "messages",
+    "regex": "Thou art indeed a pious individual\\.",
+    "c_source": "priest.c (near 670)",
+    "verified": true,
+    "note": "Clairvoyance tier only."
+   },
+   {
+    "type": "messages",
+    "regex": "I bestow upon thee a blessing\\.",
+    "c_source": "priest.c (near 680)",
+    "verified": true,
+    "note": "Clairvoyance granted."
+   },
+   {
+    "type": "messages",
+    "regex": "Cheapskate\\.",
+    "c_source": "priest.c:663",
+    "verified": true,
+    "note": "Underpaid; priest's ask rises next time."
+   },
+   {
+    "type": "messages",
+    "regex": "Thy selfless generosity is deeply appreciated\\.",
+    "c_source": "priest.c:704, 708",
+    "verified": true,
+    "note": "Over 3x the ask or no gain; wasted gold."
+   },
+   {
+    "type": "messages",
+    "regex": "I thank thee for thy contribution\\.",
+    "c_source": "priest.c (near 668)",
+    "verified": true,
+    "note": "Tiny donation when poor."
+   },
+   {
+    "type": "messages",
+    "regex": "Thou shalt regret thine action!",
+    "c_source": "priest.c (near 655)",
+    "verified": true,
+    "note": "Refused / offered 0 or less."
+   },
+   {
+    "type": "messages",
+    "regex": "How much will you offer \\(suggested: (\\d+) or (\\d+)\\)\\?",
+    "c_source": "priest.c:645",
+    "verified": true,
+    "note": "Prompt; the two numbers are the thresholds."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had a (moderate|large|huge)? ?defense bonus \\(\\+\\d+\\)",
+    "note": "Includes divine protection (u.ublessed), spell protection, but not worn AC (insight.c:1795)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "protection_donation_early_stacking",
+  "name": "Donate repeatedly at Minetown each Mines trip",
+  "group": "temple",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Donating to Priests (Practical guidance)",
+   "line": 4818
+  },
+  "description": "Visit the Minetown temple at low XL and donate (400 x XL) each time you have gold; price scales with level so early gold buys more points.",
+  "why": "Same AC for far less gold at XL 1-5.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "Two \"rewarded\" messages in the same game at low turn counts.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Thou hast been rewarded for thy devotion\\.",
+    "c_source": "priest.c:703",
+    "verified": true,
+    "note": "Count occurrences and associate with turn."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pray_emergency",
+  "name": "Pray when HP < 1/7 or other major trouble",
+  "group": "temple",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Prayer",
+   "line": 4575
+  },
+  "description": "Pray (#pray) once low on HP (<1/7 max or <6), weak from hunger, stoning, strangling, etc., when prayer timeout and Luck allow.",
+  "why": "Full heal for free; the commonest life-saver.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The shimmering-light line means the prayer was safe. It also appears with no trouble. Outcome message (HP restored) not verified generically.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You are surrounded by a shimmering light\\.",
+    "c_source": "pray.c:2268 (p_type 3, not in Gehennom)",
+    "verified": true,
+    "note": "Safe prayer (not shown when Blind)."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel much better\\.",
+    "c_source": "pray.c:425",
+    "verified": true,
+    "note": "Low HP fixed."
+   },
+   {
+    "type": "messages",
+    "regex": "Your stomach feels content\\.",
+    "c_source": "pray.c (fix_worst_trouble hunger; unverified)",
+    "verified": false,
+    "note": "Hunger fixed."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel that .* is (well-pleased|pleased|satisfied)\\.",
+    "c_source": "pray.c:1077-1082",
+    "verified": true,
+    "note": "Pat on the head with no trouble."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel that .* is displeased\\.",
+    "c_source": "pray.c:728 (angrygods, mildest)",
+    "verified": true,
+    "note": "Prayer too soon/with bad luck."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pray_gehennom_failure",
+  "name": "Praying in Gehennom (a mistake)",
+  "group": "temple",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Prayer",
+   "line": 4640
+  },
+  "description": "Praying in Gehennom does not help; avoid it.",
+  "why": "Wasted prayer and timeout.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "A negative marker.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Since you are in Gehennom, .* can't help you\\.",
+    "c_source": "pray.c ~2308",
+    "verified": true,
+    "note": "Prayer ignored."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "prayer_timeout_knowledge",
+  "name": "Learn the prayer timeout from sacrifice messages",
+  "group": "temple",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Sacrifice (altar timeout feedback)",
+   "line": 4720
+  },
+  "description": "Offer a fresh corpse on a co-aligned altar; \"hopeful feeling\" means the timeout dropped, \"reconciliation\" means it is now zero.",
+  "why": "Know when it is safe to pray again.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Messages occur only with sacrifices that do not give a gift.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You have a hopeful feeling\\.",
+    "c_source": "pray.c:2076",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "You have a feeling of reconciliation\\.",
+    "c_source": "pray.c:2083",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "You have a feeling of inadequacy\\.",
+    "c_source": "pray.c:2056",
+    "verified": true,
+    "note": "Angry god, corpse too weak."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "sacrifice_for_artifact",
+  "name": "Sacrifice fresh corpses for an artifact gift",
+  "group": "altars",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Sacrifice",
+   "line": 4712
+  },
+  "description": "On a co-aligned altar, offer fresh (under 50 turns) corpses of tough monsters after XL 3 with Luck >= 0 until the god gifts an artifact weapon.",
+  "why": "The standard early-mid source of a strong artifact (Excalibur-class and Mjollnir for Valk).",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Livelog gives the artifact, god and turn. Sacrifices that did not gift are visible only as consumed/feeling messages.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was bestowed with %s by %s",
+    "regex": "^was bestowed with (.+?) by (.+)$",
+    "c_source": "pray.c:1821 (e.g. Vorpal Blade, Mjollnir, Magicbane; 100s in 954 dumplogs)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was bestowed with <role gift>",
+    "regex": "^was bestowed with (.+)$",
+    "c_source": "pray.c:889, 936, 962 (crowning/class gifts: spellbook of finger of death, restore ability)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "messages",
+    "regex": "Use my gift wisely!",
+    "c_source": "pray.c:1817",
+    "verified": true,
+    "note": "Gift voice."
+   },
+   {
+    "type": "messages",
+    "regex": "Your sacrifice is consumed in a (flash of light|burst of flame)!",
+    "c_source": "pray.c:1464",
+    "verified": true,
+    "note": "Accepted offering."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "the (blessed|uncursed|cursed)? ?(\\+\\d+ )?(Excalibur|Mjollnir|Grayswandir|Magicbane|Vorpal Blade|Cleaver|Snickersnee|Stormbringer|Frost Brand|Fire Brand|Werebane|Trollsbane|Ogresmasher|Giantslayer|Dragonbane|Sunsword|Demonbane|Orcrist|Sting)",
+    "note": "Artifact owned at end."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "was bestowed with %s by %s",
+     "regex": "^was bestowed with (.+?) by (.+)$",
+     "c_source": "pray.c:1821 (e.g. Vorpal Blade, Mjollnir, Magicbane; 100s in 954 dumplogs)"
+    },
+    {
+     "template": "was bestowed with <role gift>",
+     "regex": "^was bestowed with (.+)$",
+     "c_source": "pray.c:889, 936, 962 (crowning/class gifts: spellbook of finger of death, restore ability)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sacrifice_first_gift_time",
+  "name": "First artifact gift by turn N",
+  "group": "altars",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Sacrifice (first gift: 1 in 6 per qualifying sacrifice)",
+   "line": 4750
+  },
+  "description": "Shows how early the first sacrifice gift happens (earliest XL 3).",
+  "why": "Early weapon = early power.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Livelog line needed; gifts of \"spellbook of finger of death/restore ability\" come from crowning, not sacrifice.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was bestowed with %s by %s (take the first by turn)",
+    "regex": "^was bestowed with (.+?) by (.+)$",
+    "c_source": "pray.c:1821",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "was bestowed with %s by %s (take the first by turn)",
+     "regex": "^was bestowed with (.+?) by (.+)$",
+     "c_source": "pray.c:1821"
+    }
+   ]
+  }
+ },
+ {
+  "id": "altar_buc_test",
+  "name": "BUC-test items on an altar",
+  "group": "identification",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Blessed, Uncursed, Cursed (BUC) / Altar testing",
+   "line": 5167
+  },
+  "description": "Drop unknown items on an altar and read the flash: amber = blessed, black = cursed, none = uncursed.",
+  "why": "Prevents cursed equipment; the cheapest BUC test.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The flash message identifies each drop but does not say which item; the dumplog Inventory later shows \"uncursed\" etc. for items that were BUC-tested.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "There is an? (amber|black) flash as .* hits the altar\\.",
+    "c_source": "do.c:380 (\"There is %s flash as %s %s the altar.\")",
+    "verified": true,
+    "note": "Verified template; the exact verb (\"hits\"/\"hit\") unverified."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "(uncursed|blessed|cursed) ",
+    "note": "Known BUC for most items at end suggests testing (weak)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "holy_water_making",
+  "name": "Make holy water at an altar (pray with water on it)",
+  "group": "altars",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Apothecary / Key Potions: Holy water",
+   "line": 6319
+  },
+  "description": "Put uncursed water on a co-aligned altar and pray successfully; every potion of water on the square becomes holy.",
+  "why": "Uncurse and bless items; a stack of water can be diluted into more holy water by dipping.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Counting holy water at the end is a strong proxy.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "(The|One of the|Some of the) potions? on the altar glows? light blue for a moment\\.",
+    "c_source": "pray.c:1405-1409 (hcolor light blue vs black for unholy)",
+    "verified": true,
+    "note": "Water became holy."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "potions? of holy water",
+    "note": "Final holdings."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "blessed potions? of water",
+    "note": "Alternative name before identification."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "holy_water_dip_bless",
+  "name": "Dip items into holy water (bless/uncurse)",
+  "group": "altars",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Curses and How to Break Them / Removing Curses",
+   "line": 8203
+  },
+  "description": "Dip a cursed item into holy water to uncurse it; dip uncursed to bless (luckstone, unicorn horn, bag).",
+  "why": "Fixes curses without remove curse scrolls and blesses key items.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Message shows the effect, not which item name (name is in the message).",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "(glows|glow) (with an? )?(amber|light blue)",
+    "c_source": "potion.c:1507-1535 (glowcolor amber = uncursed, light blue = blessed, with \"aura\" format for bless)",
+    "verified": true,
+    "note": "Dip result; exact full sentence differs by altfmt."
+   },
+   {
+    "type": "messages",
+    "regex": "You dip ",
+    "c_source": "potion.c (dip prompt; unverified)",
+    "verified": false,
+    "note": "Generic dip."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "altar_conversion",
+  "name": "Convert an altar",
+  "group": "altars",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Altars and Alignment",
+   "line": 4843
+  },
+  "description": "Sacrifice on a cross-aligned altar to convert it (risk Luck loss, hostile priest and minions).",
+  "why": "Gives a co-aligned altar for sacrifices and holy water.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Conversion messages not verified here.",
+  "signals": [],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "crowning",
+  "name": "Get crowned by your god (alignment 20+, Luck 10+ prayer)",
+  "group": "altars",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Crowning",
+   "line": 4873
+  },
+  "description": "Maintain high alignment and Luck and pray successfully for the crowning (and Excalibur for lawfuls).",
+  "why": "Resistances, sword skill, and the Hand of Elbereth title.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Requires positive Luck and high alignment; needs luckstone usually.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was crowned \"%s\" by %s",
+    "regex": "^was crowned \"?(.+?)\"? by (.+)$",
+    "c_source": "pray.c:843 (104 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "became <god>'s Envoy of Balance / was chosen to take lives for the Glory of <god>",
+    "regex": "^(became .+ Envoy of Balance|was chosen to (take lives|steal souls|\\w+) for the Glory of .+)$",
+    "c_source": "pray.c:853, 866 (neutral/chaotic crowning)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were (the Hand of Elbereth|the Envoy of Balance|the Glory of \\w+)\\.",
+    "note": "insight.c:1503"
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "had %s wielded %s transformed into Excalibur",
+    "regex": "^had (his|her|their) wielded long sword transformed into Excalibur$",
+    "c_source": "pray.c:912 (9 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "was crowned \"%s\" by %s",
+     "regex": "^was crowned \"?(.+?)\"? by (.+)$",
+     "c_source": "pray.c:843 (104 of 954)"
+    },
+    {
+     "template": "became <god>'s Envoy of Balance / was chosen to take lives for the Glory of <god>",
+     "regex": "^(became .+ Envoy of Balance|was chosen to (take lives|steal souls|\\w+) for the Glory of .+)$",
+     "c_source": "pray.c:853, 866 (neutral/chaotic crowning)"
+    },
+    {
+     "template": "had %s wielded %s transformed into Excalibur",
+     "regex": "^had (his|her|their) wielded long sword transformed into Excalibur$",
+     "c_source": "pray.c:912 (9 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "excalibur_dip",
+  "name": "Dip a long sword in a fountain for Excalibur (XL 5, lawful)",
+  "group": "altars",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Fountains (Dipping)",
+   "line": 1361
+  },
+  "description": "At XL 5 or higher, a lawful dips a long sword in non-Minetown fountains until the Lady of the Lake gives Excalibur (1/6 Knight, 1/30 others).",
+  "why": "Excalibur: strong weapon, auto-searching, level-drain resistance.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Cursing (non-lawful) outcome also logged.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was given Excalibur by the Lady of the Lake",
+    "regex": "^was given Excalibur by the Lady of the Lake$",
+    "c_source": "fountain.c:438 (136 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "was denied Excalibur!  The Lady of the Lake has deemed %s unworthy",
+    "regex": "^was denied Excalibur!",
+    "c_source": "fountain.c:423 (1 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "messages",
+    "regex": "From the murky depths, a hand reaches up to bless the sword\\.",
+    "c_source": "fountain.c:429",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "As the hand retreats, the fountain disappears!",
+    "c_source": "fountain.c:430",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "A freezing mist rises from the water and envelopes the sword\\.",
+    "c_source": "fountain.c:411-412",
+    "verified": true,
+    "note": "Non-lawful attempt."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "was given Excalibur by the Lady of the Lake",
+     "regex": "^was given Excalibur by the Lady of the Lake$",
+     "c_source": "fountain.c:438 (136 of 954)"
+    },
+    {
+     "template": "was denied Excalibur!  The Lady of the Lake has deemed %s unworthy",
+     "regex": "^was denied Excalibur!",
+     "c_source": "fountain.c:423 (1 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fountain_quaff_wish",
+  "name": "Quaff from fountains hoping for a water demon wish",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Fountains (Quaffing)",
+   "line": 1331
+  },
+  "description": "Quaff from fountains on shallow levels and accept the demon fight for a ~1/150 wish chance.",
+  "why": "Rare free wish; also risks water moccasins, nymphs, curses.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "Demon grant is a distinct message; failed quaffs have many generic outcomes.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Grateful for (his|her|its) release, (he|she|it) grants you a wish!",
+    "c_source": "fountain.c:79 (format \"Grateful for %s release, %s grants you a wish!\")",
+    "verified": true,
+    "note": "Also logs as a wish."
+   },
+   {
+    "type": "messages",
+    "regex": "You unleash ",
+    "c_source": "fountain.c:73 (\"You unleash %s!\")",
+    "verified": true,
+    "note": "Water demon released."
+   },
+   {
+    "type": "messages",
+    "regex": "The water is contaminated!",
+    "c_source": "fountain.c:300",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "This water's no good!",
+    "c_source": "fountain.c:321",
+    "verified": true,
+    "note": "Curses items."
+   },
+   {
+    "type": "messages",
+    "regex": "Wow!  This makes you feel great!",
+    "c_source": "fountain.c:257",
+    "verified": true,
+    "note": "Magic fountain."
+   },
+   {
+    "type": "messages",
+    "regex": "The fountain dries up!",
+    "c_source": "fountain.c:227",
+    "verified": true,
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "throne_sit",
+  "name": "Sit on thrones hoping for wishes/genocide",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Thrones",
+   "line": 1410
+  },
+  "description": "Sit (#sit) on a throne with Luck >= 0 and HP to spare; outcomes include wishes, genocide, identify.",
+  "why": "Rare wishes, genocide, free identify; risk of curses, summoning.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "The wish shows only as the generic wish prompt; genocide prompt differs.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "For what do you wish\\?",
+    "c_source": "zap.c:6329 (makewish called from sit.c:110, 251)",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "A voice echoes:",
+    "c_source": "sit.c:117, 127",
+    "verified": true,
+    "note": "Throne summons or identify (unverified which)"
+   },
+   {
+    "type": "messages",
+    "regex": "You feel your luck is changing\\.",
+    "c_source": "sit.c:107",
+    "verified": true,
+    "note": "Luck-adjust branch of the same roll"
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "throne",
+    "note": "Dungeon overview \"A throne.\" lines show where, not use."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "vlad_throne_wish",
+  "name": "Sit on Vlad's throne for a guaranteed wish",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Wishes and Wishing / Sources of Wishes (Vlad's throne)",
+   "line": 8901
+  },
+  "description": "Keep sitting on the throne in Vlad's Tower until it grants a wish.",
+  "why": "Guaranteed wish in 5.0.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "partial",
+  "caveats": "Wish line has no source field; match turn to being in Vlad's Tower.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"%s\", got \"%s\" (during Vlad's Tower window)",
+    "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6397",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "dungeon overview",
+    "pattern": "Vlad's Tower",
+    "note": "Overview lines mark the tower (throne at its top level)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"%s\", got \"%s\" (during Vlad's Tower window)",
+     "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6397"
+    }
+   ]
+  }
+ },
+ {
+  "id": "magic_lamp_wish",
+  "name": "Rub a blessed magic lamp for a wish",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Wishes and Wishing / Sources of Wishes (magic lamp)",
+   "line": 8910
+  },
+  "description": "Bless a magic lamp (holy water) and rub it until the djinni appears (~27% wish per rub).",
+  "why": "An extra wish.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Djinni messages are verified; success of the wish is the usual wished-for line.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "In a cloud of smoke, .* emerges!",
+    "c_source": "potion.c:2826",
+    "verified": true,
+    "note": "Djinni appears."
+   },
+   {
+    "type": "messages",
+    "regex": "I am in your debt\\.  I will grant one wish!",
+    "c_source": "potion.c:2843",
+    "verified": true,
+    "note": "Wish granted."
+   },
+   {
+    "type": "messages",
+    "regex": "You freed me!|Thank you for freeing me!|It is about time!",
+    "c_source": "potion.c:2846-2850",
+    "verified": true,
+    "note": "Other djinni lines (not a wish)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "magic lamp",
+    "note": "If still held."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "wish_choices",
+  "name": "What was wished for (dragon scale mail, speed boots, etc.)",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Wishes and Wishing / What to Wish For",
+   "line": 8930
+  },
+  "description": "The text of each wish and the thing received; standard choices: gray DSM (MR), silver DSM (reflection), speed boots, gauntlets of power, amulet of life saving, magic marker, artifacts.",
+  "why": "Shows which defences and gear were prioritized.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "The \"got\" part is the unidentified appearance name (e.g. \"a greased pair of combat boots\" = speed boots), so map appearances to items per game.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"%s\", got \"%s\"",
+    "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6397",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "made her/his first wish - \"%s\", got \"%s\"",
+    "regex": "^made (his|her|their) first wish - \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6392 (780 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "made her/his first artifact wish - ...",
+    "regex": "^made (his|her|their) first artifact wish - \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6395 (95 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You used (\\d+|no) wish(es)?( \\((\\d+|all|both) for (an artifact|artifacts)\\))?\\.",
+    "note": "insight.c:96-124"
+   },
+   {
+    "type": "xlog",
+    "field": "wish_cnt",
+    "pattern": "integer",
+    "note": "Total wishes; arti_wish_cnt for artifact wishes."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"%s\", got \"%s\"",
+     "regex": "^wished for \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6397"
+    },
+    {
+     "template": "made her/his first wish - \"%s\", got \"%s\"",
+     "regex": "^made (his|her|their) first wish - \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6392 (780 of 954)"
+    },
+    {
+     "template": "made her/his first artifact wish - ...",
+     "regex": "^made (his|her|their) first artifact wish - \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6395 (95 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "wish_magic_marker",
+  "name": "Wish for a magic marker",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Tools (magic marker)",
+   "line": 7297
+  },
+  "description": "Spend a wish on a (blessed) magic marker to write scrolls of enchant armor/weapon, genocide, charging.",
+  "why": "An almost endless supply of key scrolls; popular in strong runs.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "\"got a magic marker\" shows it worked; use after depends on writing.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"..magic marker..\", got \"a magic marker\"",
+    "regex": "^wished for \"[^\"]*magic marker\", got \"",
+    "c_source": "zap.c:6397 (25 of the 30 local ascension dumplogs wished for a magic marker)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"..magic marker..\", got \"a magic marker\"",
+     "regex": "^wished for \"[^\"]*magic marker\", got \"",
+     "c_source": "zap.c:6397 (25 of the 30 local ascension dumplogs wished for a magic marker)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "wish_artifact",
+  "name": "Wish for an artifact (e.g. Grayswandir)",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Wishes and Wishing / What to Wish For (6)",
+   "line": 8955
+  },
+  "description": "Use a wish on a specific artifact weapon.",
+  "why": "Strong weapon; cannot wish if already owned in the game.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Artifact wishes are logged with a distinct \"first artifact wish\" line the first time.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "made her first artifact wish - \"%s\", got \"%s\"",
+    "regex": "^made (his|her|their) first artifact wish - \"(.*)\", got \"(.*)\"$",
+    "c_source": "zap.c:6395",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "arti_wish_cnt",
+    "pattern": ">=1",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "made her first artifact wish - \"%s\", got \"%s\"",
+     "regex": "^made (his|her|their) first artifact wish - \"(.*)\", got \"(.*)\"$",
+     "c_source": "zap.c:6395"
+    }
+   ]
+  }
+ },
+ {
+  "id": "wish_charging_recharge_wand",
+  "name": "Scroll of charging used on the wand of wishing (once)",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wands / Recharging and Key Wands (Wishing)",
+   "line": 6763
+  },
+  "description": "Recharge the wand of wishing exactly once (adds a wish), never twice.",
+  "why": "One extra wish.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "partial",
+  "caveats": "Wishes numbers vs. charges; recharge messages not verified.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You feel charged up!",
+    "c_source": "read.c:1804 (that is Pw charging; wand recharge text is different, unverified)",
+    "verified": false,
+    "note": "Do not confuse."
+   },
+   {
+    "type": "xlog",
+    "field": "wish_cnt",
+    "pattern": ">=3",
+    "note": "Wand 1 + recharge + wrest suggests 3 from the wand."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "engrave_test_wands",
+  "name": "Engrave-test unknown wands",
+  "group": "identification",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Engrave Test (Wands)",
+   "line": 5591
+  },
+  "description": "E, then pick an unknown wand; the engrave message narrows the wand type (digging, fire, lightning auto-identify).",
+  "why": "Safe early wand identification; finds attack and escape wands.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Messages identify a class of wands, not that the player meant to test; but \"You engrave in/burn into the floor with the wand\" lines with wand names are close to unique to this trick (a wand is never used to engrave otherwise).",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "The bugs on the .* (slow down|speed up|stop moving)!",
+    "c_source": "engrave.c:608, 614, 654",
+    "verified": true,
+    "note": "Slow monster / speed monster / sleep or death."
+   },
+   {
+    "type": "messages",
+    "regex": "The engraving on the .* vanishes!",
+    "c_source": "engrave.c:670, 678",
+    "verified": true,
+    "note": "Cancellation, make invisible, teleportation (needs existing engraving)."
+   },
+   {
+    "type": "messages",
+    "regex": "This .* is a wand of (digging|fire|lightning)!",
+    "c_source": "engrave.c:689, 712, 723",
+    "verified": true,
+    "note": "Auto-identification."
+   },
+   {
+    "type": "messages",
+    "regex": "A few ice cubes drop from the wand\\.",
+    "c_source": "engrave.c:661",
+    "verified": true,
+    "note": "Cold."
+   },
+   {
+    "type": "messages",
+    "regex": "is riddled by bullet holes!",
+    "c_source": "engrave.c:646",
+    "verified": true,
+    "note": "Magic missile."
+   },
+   {
+    "type": "messages",
+    "regex": "You (engrave|burn|write|scrawl|scribble) (in|into|on) the .* with .*wand",
+    "c_source": "engrave.c:1176 (\"You %s the %s with %s%s.\", everb from engrave.c:900-922)",
+    "verified": true,
+    "note": "Wand used as stylus; wand name in object text."
+   },
+   {
+    "type": "messages",
+    "regex": "The wand is too worn out to engrave\\.",
+    "c_source": "engrave.c:814",
+    "verified": true,
+    "note": "Empty wand."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "sink_ring_test",
+  "name": "Identify rings by dropping them down a sink",
+  "group": "identification",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Sink Test (Rings)",
+   "line": 5632
+  },
+  "description": "Drop an unknown ring down a sink; the sink message identifies the ring type (most rings are lost).",
+  "why": "Early ring ID, especially for a duplicate ring.",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Ring is usually lost; trick gives knowledge, not the ring. Hunger/teleport rings destroy items.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You drop .* down the drain\\.",
+    "c_source": "do.c:504 (dosinkring)",
+    "verified": true,
+    "note": "Unique to this trick."
+   },
+   {
+    "type": "messages",
+    "regex": "The sink quivers upward for a moment|You smell rotten|buzz angrily around the sink|Static electricity surrounds the sink|You hear loud noises coming from the drain|The water flow seems fixed|faucets flash brightly|The sink looks as good as new|You don't see anything happen to the sink|ring slide right down the drain|The sink looks nothing like a fountain",
+    "c_source": "do.c:504-625 (message lines 518-625)",
+    "verified": true,
+    "note": "Per-ring messages (partial list)."
+   },
+   {
+    "type": "messages",
+    "regex": "You thought your ring got lost in the sink, but there it is!|The ring is regurgitated!",
+    "c_source": "do.c:508, 511",
+    "verified": true,
+    "note": "Kept rings (searching, slow digestion)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "sink_potion_dip",
+  "name": "Dip potions into a sink for hints",
+  "group": "identification",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Sinks (Pouring potions)",
+   "line": 1522
+  },
+  "description": "Pour unknown potions down a sink to read unique reactions (oil, levitation, acid, polymorph, object detection).",
+  "why": "Risk-free partial identification.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "Potion is used up. Message wording for some cases unverified.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "It leaves an oily film on the basin\\.",
+    "c_source": "fountain.c:749",
+    "verified": true,
+    "note": "Oil."
+   },
+   {
+    "type": "messages",
+    "regex": "Muddy waste pops up from the drain",
+    "c_source": "fountain.c:810",
+    "verified": true,
+    "note": "Levitation."
+   },
+   {
+    "type": "messages",
+    "regex": "The drain seems less clogged\\.|You hear a sucking sound\\.",
+    "c_source": "fountain.c:759, 761",
+    "verified": true,
+    "note": "Acid."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "sink_kick",
+  "name": "Kick sinks for a ring or black pudding",
+  "group": "identification",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Points of Interest / Sinks (Kicking)",
+   "line": 1461
+  },
+  "description": "Kick a sink hoping for a ring; risks a black pudding or amorous demon.",
+  "why": "Free ring early.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "Most kicks print \"Klunk!\". Ring result message not verified.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "Klunk!",
+    "c_source": "dokick.c:1204, 1206",
+    "verified": true,
+    "note": "Failed kick (a lot of noise)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "gray_stone_tests",
+  "name": "Test gray stones (kick, price, rub) before picking up",
+  "group": "identification",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Gray Stones: Four Stones, One Lucky",
+   "line": 5826
+  },
+  "description": "Kick a gray stone to test for a loadstone; price-check or rub it to tell luckstone, touchstone, flint.",
+  "why": "Avoids a cursed loadstone and finds the real luckstone.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Messages for kicking a loadstone (\"Thump!\") not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "luckstone|touchstone|flint stone|loadstone",
+    "note": "Final possession only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "call_and_name_items",
+  "name": "Name and call identified items (#name / call)",
+  "group": "identification",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Naming What You've Learned",
+   "line": 5911
+  },
+  "description": "Annotate unidentified object types with a call-name so later finds and stacks are understood.",
+  "why": "Remembers price or effect information across the game.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The label shows in the Inventory only for still-unidentified items.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "(called|named) [A-Za-z ]+",
+    "note": "Format of doname() for called types, e.g. \"scroll called enchant armor\"; unverified exact."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "level_annotate",
+  "name": "Annotate levels with #annotate (stash, altar, etc.)",
+  "group": "identification",
+  "companion": {
+   "part": "Appendices",
+   "section": "Advanced Controls / Dungeon overview and event journal",
+   "line": 10213
+  },
+  "description": "Label a level (e.g. \"stash\") so the dungeon overview and recall show it.",
+  "why": "Remembers where the stash, altar, or shops are.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Shows organized play; annotations are free text.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "dungeon overview",
+    "pattern": "^ +Level \\d+: \"[^\"]+\"",
+    "note": "e.g. Level 5: \"stash\". Verified in sample dumplog."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "autopickup_options",
+  "name": "Tune autopickup and options",
+  "group": "identification",
+  "companion": {
+   "part": "Appendices",
+   "section": "Customization / Pickup",
+   "line": 10311
+  },
+  "description": "Set autopickup to `$` and chosen classes, plus pickup_thrown, to avoid stepping onto traps or picking junk.",
+  "why": "Avoids loadstones, cursed items and burden.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Only the final value is shown.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Background",
+    "pattern": "Autopickup was (off|on)( for .*)?\\.",
+    "note": "insight.c:822 (appears under Basics)"
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "genocide_liches",
+  "name": "Genocide liches (class L) with blessed scroll",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / Survival Tips",
+   "line": 9717
+  },
+  "description": "Read a blessed genocide to wipe out all liches (arch-liches, master liches).",
+  "why": "Removes the nastiest casters from Gehennom; the most common blessed target.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Cursed (reverse) genocide would not appear as \"genocided\".",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "performed %s first genocide (class L) / genocided class L",
+    "regex": "^(performed (his|her|their) first genocide \\(class L\\)|genocided class L)$",
+    "c_source": "read.c:2741, 2744 (433 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "genocided <species> (liches, arch-liches, master liches)",
+    "regex": "^(performed (his|her|their) first genocide \\()?(arch-liches|master liches|liches)\\)?$|^genocided (arch-liches|master liches|liches)$",
+    "c_source": "read.c:2958, 2961",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You genocided (\\d+) types? of monsters?\\.",
+    "note": "insight.c:74"
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "performed %s first genocide (class L) / genocided class L",
+     "regex": "^(performed (his|her|their) first genocide \\(class L\\)|genocided class L)$",
+     "c_source": "read.c:2741, 2744 (433 of 954)"
+    },
+    {
+     "template": "genocided <species> (liches, arch-liches, master liches)",
+     "regex": "^(performed (his|her|their) first genocide \\()?(arch-liches|master liches|liches)\\)?$|^genocided (arch-liches|master liches|liches)$",
+     "c_source": "read.c:2958, 2961"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_sea_monsters",
+  "name": "Genocide ; (sea monsters) for the Plane of Water",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "The Ascension / The Plane of Water",
+   "line": 10022
+  },
+  "description": "Genocide class ; (eels, krakens) before crossing the Plane of Water.",
+  "why": "Avoids drowning attacks in the endgame.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "292 of 954 dumplogs have it.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "genocided class ;",
+    "regex": "^genocided class ;$",
+    "c_source": "read.c:2744",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "performed first genocide (class ;)",
+    "regex": "^performed (his|her|their) first genocide \\(class ;\\)$",
+    "c_source": "read.c:2741",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "genocided class ;",
+     "regex": "^genocided class ;$",
+     "c_source": "read.c:2744"
+    },
+    {
+     "template": "performed first genocide (class ;)",
+     "regex": "^performed (his|her|their) first genocide \\(class ;\\)$",
+     "c_source": "read.c:2741"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_mind_flayers",
+  "name": "Genocide mind flayers (and masters)",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Ways to Die Instantly / Brainlessness",
+   "line": 4144
+  },
+  "description": "Genocide mind flayers/master mind flayers (a dwarf must not use class h).",
+  "why": "Removes Int-drain instadeath.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Class h also catches dwarves; races are not shown.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "genocided mind flayers / master mind flayers / class h",
+    "regex": "^(genocided (class h|mind flayers|master mind flayers)|performed (his|her|their) first genocide \\((class h|mind flayers|master mind flayers)\\))$",
+    "c_source": "read.c:2744, 2958-2961",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "genocided mind flayers / master mind flayers / class h",
+     "regex": "^(genocided (class h|mind flayers|master mind flayers)|performed (his|her|their) first genocide \\((class h|mind flayers|master mind flayers)\\))$",
+     "c_source": "read.c:2744, 2958-2961"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_disenchanters",
+  "name": "Genocide disenchanters / class R",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Ways to Die Instantly / Enchantment Drain",
+   "line": 4436
+  },
+  "description": "Genocide disenchanters (or class R) before Gehennom.",
+  "why": "Protects the hard-earned enchantments.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Species or class.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "genocided disenchanters / class R",
+    "regex": "^(genocided (class R|disenchanters)|performed (his|her|their) first genocide \\((class R|disenchanters)\\))$",
+    "c_source": "read.c:2744, 2958-2961",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "genocided disenchanters / class R",
+     "regex": "^(genocided (class R|disenchanters)|performed (his|her|their) first genocide \\((class R|disenchanters)\\))$",
+     "c_source": "read.c:2744, 2958-2961"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_other_choices",
+  "name": "Other genocide targets (green slimes, nagas, vortices, etc.)",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Ways to Die Instantly / Genocide",
+   "line": 4519
+  },
+  "description": "Genocide species chosen for the run's threats; recorded by text.",
+  "why": "Shows the player's threat model.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Exact species strings vary.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "genocided %s",
+    "regex": "^genocided (.+)$",
+    "c_source": "read.c:2744, 2961",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "declined to perform genocide",
+    "regex": "^declined to perform (class )?genocide$",
+    "c_source": "read.c:2674, 2880 (10 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "genocided %s",
+     "regex": "^genocided (.+)$",
+     "c_source": "read.c:2744, 2961"
+    },
+    {
+     "template": "declined to perform genocide",
+     "regex": "^declined to perform (class )?genocide$",
+     "c_source": "read.c:2674, 2880 (10 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_first_time",
+  "name": "Time of first genocide",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Scrolls / Key Scrolls: Genocide",
+   "line": 6555
+  },
+  "description": "Milestone for timing: turn when the first genocide happened.",
+  "why": "Early genocide scrolls (marker, throne) are a late-game luxury.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Source scroll vs. throne vs. wish unknown.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "performed %s first genocide (%s)",
+    "regex": "^performed (his|her|their) first genocide \\((.+)\\)$",
+    "c_source": "read.c:2741, 2958",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "performed %s first genocide (%s)",
+     "regex": "^performed (his|her|their) first genocide \\((.+)\\)$",
+     "c_source": "read.c:2741, 2958"
+    }
+   ]
+  }
+ },
+ {
+  "id": "genocide_blessed_vs_cursed_reverse",
+  "name": "Reverse genocide (cursed scroll) for wraiths/pets",
+  "group": "genocide",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Scrolls / Reverse genocide",
+   "line": 6571
+  },
+  "description": "A cursed genocide spawns 4-6 of the named monster; naming wraiths gives corpses for levels.",
+  "why": "Free levels or an army.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "No livelog \"genocided\" line (nothing is genocided). Messages not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "cursed scrolls? of genocide",
+    "note": "Leftover only."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "wraith_farming",
+  "name": "Farm wraiths for experience levels",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "A Note on Wraiths (Farming wraiths)",
+   "line": 3841
+  },
+  "description": "Create wraiths (cursed genocide) and eat the corpses for level gain.",
+  "why": "Fast levels for HP.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Level gain from wraith is the generic message.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You feel more experienced\\.",
+    "c_source": "exper.c:315",
+    "verified": true,
+    "note": "Also from potion of gain level; frequent repeats suggest farming."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "averted death (choked on a wraith corpse) / choked on a wraith corpse",
+    "regex": "choked on a wraith corpse",
+    "c_source": "end.c (6+5 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "averted death (choked on a wraith corpse) / choked on a wraith corpse",
+     "regex": "choked on a wraith corpse",
+     "c_source": "end.c (6+5 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "scroll_scare_monster",
+  "name": "Stand on a scroll of scare monster (never pick it up twice)",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Scrolls: Scare monster",
+   "line": 6585
+  },
+  "description": "Drop the scroll, stand on it for safety, and avoid picking it up (it dusts on the second pickup).",
+  "why": "A fight-anywhere safe spot, even in Gehennom (not against @ and uniques in 5.0).",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "The dust message means the scroll was lost.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "The scroll turns to dust as you pick it up\\.",
+    "c_source": "pickup.c:1854 (\"The scroll%s %s to dust as you %s %s up.\")",
+    "verified": true,
+    "note": "Scroll lost."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of scare monster",
+    "note": "Rare at end."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "elbereth_engrave",
+  "name": "Engrave Elbereth in the dust",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Engravings and Elbereth / Elbereth",
+   "line": 2759
+  },
+  "description": "Engrave \"Elbereth\" and stand on it to rest and force most monsters to flee; step off to fight.",
+  "why": "A top emergency defense; dead in Gehennom and the endgame.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "The engraving text itself is a typed getlin answer, so the message list shows only the framing text (\"You write in the dust with your fingertip.\" + prompt). Cannot distinguish Elbereth from any other engraving without the typed text.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You write in the dust with your fingertip\\.",
+    "c_source": "engrave.c:1183 (\"You %s the %s with your %s.\", verb from engrave.c:904)",
+    "verified": true,
+    "note": "Finger engraving."
+   },
+   {
+    "type": "messages",
+    "regex": "What do you want to write in the dust here\\?",
+    "c_source": "engrave.c:1187",
+    "verified": true,
+    "note": "Prompt; text typed after is not in the message stream."
+   },
+   {
+    "type": "messages",
+    "regex": "turns to flee\\.",
+    "c_source": "monmove.c:517",
+    "verified": true,
+    "note": "A monster fled from a scary square (scroll or Elbereth)."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel like a hypocrite\\.",
+    "c_source": "mon.c:4271",
+    "verified": true,
+    "note": "Attacked while standing on Elbereth (mistake)."
+   },
+   {
+    "type": "messages",
+    "regex": "The engraving beneath you fades\\.",
+    "c_source": "mon.c:4283",
+    "verified": true,
+    "note": "Elbereth erased by own attack."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "cockatrice_weapon",
+  "name": "Use a cockatrice corpse as a weapon (with gloves)",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Petrification (Stoning) / The other side of the coin",
+   "line": 4333
+  },
+  "description": "Wield a cockatrice corpse in gloves to turn monsters to stone.",
+  "why": "Instant kills; severe risk if you fall, trip or lose gloves.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "The \"turns to stone\" message is shared with other sources.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "turns to stone!",
+    "c_source": "mhitm.c:235, eat.c:645 (formats \"%s turns to stone!\")",
+    "verified": true,
+    "note": "Monster petrified by touch."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "petrified by a cockatrice corpse",
+    "regex": "petrified by a cockatrice( corpse)?",
+    "c_source": "end.c deaths (31 of 954; many are death causes, not tricks)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "petrified by a cockatrice corpse",
+     "regex": "petrified by a cockatrice( corpse)?",
+     "c_source": "end.c deaths (31 of 954; many are death causes, not tricks)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "stoning_cure_lizard",
+  "name": "Carry a lizard corpse for stoning",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Saving Yourself from Imminent Death / Petrification",
+   "line": 4269
+  },
+  "description": "Keep a lizard corpse in the main pack (not a bag) and eat it when \"You are slowing down.\"",
+  "why": "Cures stoning from cockatrices, chickatrices and Medusa-adjacent threats.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Carrying is visible; use is a separate message.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You are slowing down\\.",
+    "c_source": "timeout.c:129 stoned_texts[0]",
+    "verified": true,
+    "note": "Stoning countdown starts."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel limber!",
+    "c_source": "eat.c:875",
+    "verified": true,
+    "note": "Cured."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "lizard corpses?",
+    "note": "Carried at end."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "averted death (petrified by ...)",
+    "regex": "^averted death \\(petrified by .+\\)$",
+    "c_source": "end.c:1100 (lifesaving, not lizard)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "averted death (petrified by ...)",
+     "regex": "^averted death \\(petrified by .+\\)$",
+     "c_source": "end.c:1100 (lifesaving, not lizard)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "amulet_life_saving",
+  "name": "Wear an amulet of life saving",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Rings and Amulets / Key Amulets (life saving)",
+   "line": 7074
+  },
+  "description": "Wear (not just carry) an amulet of life saving, ideally blessed, going into Gehennom/endgame.",
+  "why": "One extra life; the strongest insurance.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Distinguishes carrying vs wearing: Final Attributes shows \"Your life would have been saved\" only when worn.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "Your life would have been saved\\.",
+    "note": "insight.c:1905"
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You survived( after being killed (once|twice|thrice|\\d+ times))?\\.",
+    "note": "Count of saved deaths."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "averted death (%s)",
+    "regex": "^averted death \\((.+)\\)$",
+    "c_source": "end.c:1100 (313 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "amulets? of life saving.*\\(being worn\\)",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "averted death (%s)",
+     "regex": "^averted death \\((.+)\\)$",
+     "c_source": "end.c:1100 (313 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gather_reflection",
+  "name": "Have reflection",
+  "group": "items",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Into Gehennom / Survival",
+   "line": 9702
+  },
+  "description": "Obtain reflection via amulet, shield (Medusa/Sokoban/wish) or silver dragon scale mail.",
+  "why": "Blocks rays, gaze and breath; a threshold item for Medusa and beyond.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "End-state only; turn first acquired not logged (except \"acquired the Sokoban amulet of reflection\").",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had reflection\\.",
+    "note": "insight.c:1900"
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Sokoban amulet of reflection",
+    "regex": "^acquired the Sokoban amulet of reflection$",
+    "c_source": "insight.c",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "shield of reflection|silver dragon scale mail|amulet of reflection",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "acquired the Sokoban amulet of reflection",
+     "regex": "^acquired the Sokoban amulet of reflection$",
+     "c_source": "insight.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gather_magic_resistance",
+  "name": "Have magic resistance",
+  "group": "items",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Wishes / What to Wish For (gray dragon scale mail)",
+   "line": 8935
+  },
+  "description": "Obtain MR via gray dragon scale mail, cloak of magic resistance, Eye of the Aethiopica or Quest artifact.",
+  "why": "Blocks death rays, polymorph traps, level drain via spells etc.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Cloak vs DSM not distinguished except through Inventory.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were magic-protected\\.",
+    "note": "insight.c:1524 (Antimagic)"
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "gray dragon scale mail|cloak of magic resistance|Eye of the Aethiopica",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "gather_core_resistances",
+  "name": "Complete resistance set (fire, cold, shock, sleep, poison, disintegration)",
+  "group": "items",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Intrinsics and Corpse Effects / Intrinsic and Extrinsic Tables",
+   "line": 2537
+  },
+  "description": "Eat corpses (tinning, dragon corpses), wear armor, or accept crowning gifts to collect all key resistances.",
+  "why": "Nearly all endgame instadeaths are resistance checks.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Only the final set is shown.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were (fire|cold|sleep|shock|poison|disintegration) resistant\\.",
+    "note": "insight.c (each line verified in sample)"
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were level-drain resistant\\.|You were immune to sickness\\.",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You (had|saw) (free action|invisible|reflection|teleport control|polymorph control)|You (saw invisible|were (very fast|stealthy|telepathic|warned))\\.",
+    "note": "Other key properties."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "gather_speed",
+  "name": "Be very fast (speed boots, potion, DSM)",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wishes / What to Wish For (speed boots)",
+   "line": 8945
+  },
+  "description": "Wear speed boots or blue dragon scale mail, or drink a potion of speed.",
+  "why": "More actions than monsters; escape and offense.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "\"very fast\" = boots/wand; \"fast\" = intrinsic only.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were (very )?fast\\.",
+    "note": "insight.c"
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "speed boots|blue dragon scale mail|pair of combat boots",
+    "note": "Wished boots may appear as unidentified appearance if not worn... (\"combat boots\" in sample was speed boots)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "gather_free_action",
+  "name": "Have free action",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Rings / Key Rings: Free action",
+   "line": 7013
+  },
+  "description": "Wear a ring of free action (or orange DSM).",
+  "why": "Prevents paralysis deaths (floating eye gaze, ghouls, etc.).",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "End-state.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had free action\\.",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "ring of free action",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "gather_telepathy",
+  "name": "Eat a floating eye corpse for telepathy",
+  "group": "items",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Floating eyes (Dungeon Hazards) / Useful Corpse Effects",
+   "line": 842
+  },
+  "description": "Kill a floating eye safely (ranged) and eat the corpse for telepathy; use blindfold telepathy.",
+  "why": "Detect monsters when blind; Medusa and mind-flayer defense.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "partial",
+  "caveats": "Message says telepathy was gained; may be a helm of telepathy instead.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You feel a strange mental acuity\\.",
+    "c_source": "eat.c:1075",
+    "verified": true,
+    "note": "Floating eye corpse eaten."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were telepathic\\.",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You (were warned|had infravision)",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "ring_of_conflict",
+  "name": "Wear a ring of conflict in tough fights",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Rings / Key Rings: Conflict",
+   "line": 7021
+  },
+  "description": "Put on conflict so monsters fight each other; remove before their attacks turn on you.",
+  "why": "Clears crowds, the Wizard's tower; consumes nutrition.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "partial",
+  "caveats": "No message; only end-state.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You caused conflict\\.",
+    "note": "Only if worn at death/ascension."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "ring of conflict",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "bag_of_holding_use",
+  "name": "Use a bag of holding (and avoid blowing it up)",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Tools of the Trade / Containers",
+   "line": 7147
+  },
+  "description": "Carry loot in a bag of holding; never put wand of cancellation, another BoH, or a charged bag of tricks in it.",
+  "why": "Saves weight and inventory letters; an explosion destroys the bag.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Exploding is logged (a mistake).",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "bag of holding containing (\\d+) items?",
+    "note": "Sample: \"a blessed bag of holding containing 82 items\"."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "Contents of the bag of holding:",
+    "note": "Section header when items are listed."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "just blew up %s bag of holding",
+    "regex": "^just blew up (his|her|their) bag of holding( via tipping)?$",
+    "c_source": "pickup.c:2659, 3778 (29+22 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "messages",
+    "regex": "As you put .* inside, you are blasted by a magical explosion!",
+    "c_source": "pickup.c:2662",
+    "verified": true,
+    "note": "Blow-up message."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "just blew up %s bag of holding",
+     "regex": "^just blew up (his|her|their) bag of holding( via tipping)?$",
+     "c_source": "pickup.c:2659, 3778 (29+22 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "magic_marker_writing",
+  "name": "Write scrolls with a magic marker",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Tools: magic marker",
+   "line": 7298
+  },
+  "description": "Write known scrolls (enchant armor/weapon, charging, genocide) on blank scrolls with a marker.",
+  "why": "Dozens of key scrolls at will.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "partial",
+  "caveats": "Possession of a marker is easy; usage is not logged (literate livelog \"became literate by writing\" is not in the dumplogs).",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "magic marker",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"... magic marker\", got \"a magic marker\"",
+    "regex": "^wished for \"[^\"]*magic marker",
+    "c_source": "zap.c:6397",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "illiterate",
+    "note": "Token ABSENT = hero read or wrote something (includes marker, engraving, reading scrolls)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"... magic marker\", got \"a magic marker\"",
+     "regex": "^wished for \"[^\"]*magic marker",
+     "c_source": "zap.c:6397"
+    }
+   ]
+  }
+ },
+ {
+  "id": "unicorn_horn_blessed",
+  "name": "Carry and bless a unicorn horn",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Tools: unicorn horn",
+   "line": 7298
+  },
+  "description": "Carry a (blessed) unicorn horn to cure confusion, stun, blindness, sickness, and hallucination.",
+  "why": "Reusable status cure that saves prayer and potions.",
+  "importance_guess": 3,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Holding does not show use. 5.0 horn does not restore attributes.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "unicorn horn",
+    "note": "Sample: \"a blessed +0 unicorn horn\" (shows BUC and enchantment)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Skills",
+    "pattern": "unicorn horn +\\[",
+    "note": "Skill row can show training (applying counts)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "unicorn_gem_luck",
+  "name": "Throw gems to co-aligned unicorns for Luck",
+  "group": "luck",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Luck and Fortune / Gaining and Losing Luck",
+   "line": 8502
+  },
+  "description": "Identify real gems, then throw them at a co-aligned unicorn for +5 Luck (+2 named, +1 unknown).",
+  "why": "The strongest active Luck source; keeps prayer, to-hit and wishes safe.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "The message shows how the gift was received; the Luck value is not stated, but the adverb encodes it (identified & co-aligned = gratefully).",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "(gratefully|graciously|hesitatingly) accepts your gift\\.",
+    "c_source": "dothrow.c:2315 area (strings noluck/addluck/maybeluck, \" accepts your gift.\")",
+    "verified": true,
+    "note": "\"gratefully\" = +5 identified co-aligned (or +2/+1 for named/unknown, see table), \"hesitatingly\" = cross-aligned or guess, \"graciously\" = no luck."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were (extremely|very )?lucky\\.",
+    "note": "insight.c:1909 (>=5 very, >=10 extremely)"
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "luckstone_carry_and_bless",
+  "name": "Carry a (blessed) luckstone out of containers",
+  "group": "luck",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Luck and Fortune / How Luck Works (Luckstones)",
+   "line": 8454
+  },
+  "description": "Keep the luckstone in open inventory (not a bag) and bless it with holy water so Luck does not decay.",
+  "why": "Maintains high Luck: prayer, crowning, wishes (fountains/thrones), to-hit.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Dumplog Inventory shows the stone; Final Attributes shows whether good-luck-does-not-time-out applies (carried openly).",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "(blessed|uncursed|cursed) ?luckstone",
+    "note": "Sample: \"P - a blessed luckstone\"."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "Good luck did not time out for you\\.|Bad luck did not time out for you\\.",
+    "note": "insight.c:1925-1929 (carrying a luckstone)"
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had extra luck\\.",
+    "note": "u.moreluck > 0: luckstone effect (insight.c:1919)"
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "acquired the Mines' End luckstone",
+    "regex": "^acquired the Mines' End luckstone$",
+    "c_source": "insight.c",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "acquired the Mines' End luckstone",
+     "regex": "^acquired the Mines' End luckstone$",
+     "c_source": "insight.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "luck_calendar",
+  "name": "Play on full moon / avoid Friday the 13th",
+  "group": "luck",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Luck and Fortune / Calendar Luck",
+   "line": 8472
+  },
+  "description": "Start the game on a full moon night (+1 Luck) and avoid Friday the 13th and new moon dangers.",
+  "why": "Small constant Luck bonus or penalty.",
+  "importance_guess": 1,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Message appears at the start of the game only.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You are lucky!  Full moon tonight\\.",
+    "c_source": "allmain.c:59",
+    "verified": true,
+    "note": "Game-start message."
+   },
+   {
+    "type": "messages",
+    "regex": "Be careful!  New moon tonight\\.",
+    "c_source": "allmain.c:62",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "Watch out!  Bad things can happen on Friday the 13th\\.",
+    "c_source": "allmain.c:66",
+    "verified": true,
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "scroll_charging_use",
+  "name": "Read scroll of charging for wands/tools",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wands / Recharging",
+   "line": 6867
+  },
+  "description": "Recharge wands (once only for wishing), markers or lamps; never blessed-charge wishing twice.",
+  "why": "Extra charges; confused charging restores Pw.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "partial",
+  "caveats": "No unique message found for wand recharge.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You feel charged up!",
+    "c_source": "read.c:1804",
+    "verified": true,
+    "note": "Charging while confused: Pw increase (not a wand recharge)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of charging",
+    "note": "Leftovers e.g. \"4 blessed scrolls of charging\"."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "wand_wresting",
+  "name": "Wrest a last charge from an empty wand",
+  "group": "wishes",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wands / Wresting",
+   "line": 6894
+  },
+  "description": "Zap an empty wand (0:0) repeatedly until it gives a last wish/zap (1/121 chance per zap).",
+  "why": "Extra wishes from the Castle wand.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Repeated failed zaps print \"Nothing happens\"/\"You wrest...\" only the final success.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You wrest one last charge from the worn-out wand\\.",
+    "c_source": "zap.c:2519",
+    "verified": true,
+    "note": "Success."
+   },
+   {
+    "type": "messages",
+    "regex": "Unfortunately, nothing happens\\.",
+    "c_source": "zap.c:2577",
+    "verified": true,
+    "note": "Wished-wand variant or fail; context needed."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "wand_of_digging_descend",
+  "name": "Dig down with a wand of digging or pick-axe",
+  "group": "movement",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Tools: pick-axe / Gehennom survival tips (Dig, don't navigate)",
+   "line": 9708
+  },
+  "description": "Zap digging down or apply a pick-axe downward to descend quickly, bypass mazes or escape fights.",
+  "why": "Fast descents; escape; avoid special-level obstacles.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "A hole is also made by trapdoors/holes; digging down vs falling can be told by \"You dig a hole through the floor\".",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You dig a hole through the (floor|ground)\\.",
+    "c_source": "dig.c:707 (\"You dig %s %s the %s.\", an(tname)=hole, in_thru=through)",
+    "verified": true,
+    "note": "Verified template."
+   },
+   {
+    "type": "messages",
+    "regex": "You fall through\\.\\.\\.",
+    "c_source": "dig.c:785",
+    "verified": true,
+    "note": "Falling after digging."
+   },
+   {
+    "type": "messages",
+    "regex": "You dig a pit in the (floor|ground)\\.",
+    "c_source": "dig.c:707",
+    "verified": true,
+    "note": "Intermediate pit."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "trapdoor_hole_descend",
+  "name": "Use trap doors and holes to descend",
+  "group": "movement",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Traps and Hazards / Movement Traps",
+   "line": 2213
+  },
+  "description": "Step onto a known trap door/hole deliberately to drop one or more levels.",
+  "why": "Quick descent; skips levels (and loot).",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Cannot tell whether the fall was deliberate.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "A trap door opens up under you!",
+    "c_source": "trap.c:626",
+    "verified": true,
+    "note": ""
+   },
+   {
+    "type": "messages",
+    "regex": "There's a gaping hole under you!",
+    "c_source": "trap.c:628",
+    "verified": true,
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "level_teleport_trick",
+  "name": "Use cursed or confused scrolls of teleportation for level teleport",
+  "group": "movement",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Confused Reading (Confused teleportation)",
+   "line": 6647
+  },
+  "description": "Read a cursed (or confused) scroll of teleportation, optionally with teleport control, to jump levels.",
+  "why": "Skips levels and escapes fights (not with the Amulet).",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Prompt appears only with teleport control; otherwise only the arrival message shows.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "To what level do you want to teleport\\?",
+    "c_source": "teleport.c:1194",
+    "verified": true,
+    "note": "Controlled level teleport."
+   },
+   {
+    "type": "messages",
+    "regex": "You materialize on a different level!",
+    "c_source": "teleport.c:1427",
+    "verified": true,
+    "note": "verbose option only."
+   },
+   {
+    "type": "messages",
+    "regex": "You feel a wrenching sensation\\.",
+    "c_source": "teleport.c:1505, 1554",
+    "verified": true,
+    "note": "Level teleport blocked."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "teleport_control_use",
+  "name": "Have teleport control",
+  "group": "movement",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Rings / Key Rings: Teleport control",
+   "line": 7017
+  },
+  "description": "Wear a ring of teleport control for aimed teleports and controlled level teleports.",
+  "why": "Precision escape and descent.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "End-state.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had teleport control\\.",
+    "note": "insight.c:1688"
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "ring of teleport control",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "polypile_items",
+  "name": "Polymorph objects (polypiling) with wand/trap",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wands / Polymorph as a Tool",
+   "line": 6901
+  },
+  "description": "Zap a pile with wand of polymorph or drop items on a polymorph trap to generate new items.",
+  "why": "Gear, wands, and rings from junk.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Item count only; no per-item message.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You polymorphed (\\d+) items?\\.",
+    "note": "insight.c:82; \"You never polymorphed an object.\" means no polypiling."
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "polyless",
+    "note": "Token PRESENT = never polymorphed an object. Absence = polypiled."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "self_polymorph",
+  "name": "Polymorph yourself (control / traps / wand)",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Wands / Polymorph as a Tool",
+   "line": 6901
+  },
+  "description": "Become a powerful form (xorn, dragon, vampire) with polymorph control, or deal with random polymorph.",
+  "why": "Resistances, speed, wall-walking; also risks armor and the system shock.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Counts only.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You changed form (\\d+|once|twice) times?\\.",
+    "note": "insight.c:88-90; \"You never changed form.\" if none"
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "polyselfless",
+    "note": "Token PRESENT = never polymorphed self."
+   },
+   {
+    "type": "messages",
+    "regex": "Become what kind of monster\\? \\[type the name\\]",
+    "c_source": "polyself.c:519",
+    "verified": true,
+    "note": "Polymorph control prompt."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You had polymorph control\\.",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Attributes",
+    "pattern": "You were protected from shape changers\\.",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "pudding_farming",
+  "name": "Farm puddings for XP and items",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "A Note on Puddings",
+   "line": 3708
+  },
+  "description": "Hit a brown/black pudding with an iron weapon to split it repeatedly, killing each for experience and glob resistances.",
+  "why": "Large XP and resistances; risk of a pudding swarm.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "The split line counts splits; XP and resistances are separate.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "divides as you hit it",
+    "c_source": "uhitm.c:1629 (\"%s divides as you hit it%s!\")",
+    "verified": true,
+    "note": "Count occurrences."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "two_weapon_combat",
+  "name": "Two-weapon combat",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "The Art of Combat / Two-Weapon Combat",
+   "line": 3103
+  },
+  "description": "Train two-weapon and wield a primary weapon plus a secondary (Samurai, Valkyrie, Rogue, Knight).",
+  "why": "Doubles attacks for fighter roles.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "End-state.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Final Status",
+    "pattern": "You were wielding two weapons at once\\.",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Skills",
+    "pattern": "two weapon combat +\\[(Basic|Skilled|Expert)\\]",
+    "note": "Skills list."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Status",
+    "pattern": "You could have enhanced skill with two weapons\\.",
+    "note": "Unspent skill slots (not enhanced)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "skill_enhancement_choices",
+  "name": "Enhance skills to Expert/Skilled",
+  "group": "combat",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Enhancing Skills / Spending Slots Wisely",
+   "line": 8837
+  },
+  "description": "Use #enhance to raise the main weapon and key spell schools to the cap.",
+  "why": "Large to-hit and damage bonus.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Final ranks only.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Skills",
+    "pattern": "\\[(Basic|Skilled|Expert|Master|Grand Master)\\]",
+    "note": "e.g. \"mace [Expert]\"."
+   },
+   {
+    "type": "dumplog",
+    "section": "Final Status",
+    "pattern": "You could have enhanced skill with ",
+    "note": "Unspent slots (negative signal)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "spellcasting_attack",
+  "name": "Learn and use attack spells (force bolt, finger of death, chain lightning)",
+  "group": "combat",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Spellcasting / Key Spells",
+   "line": 8343
+  },
+  "description": "Learn spells and train attack/escape schools; keep Pw for them.",
+  "why": "Strong ranged damage for casters.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Spells known at end; failure rate shows armor choice.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Spells",
+    "pattern": "^ +[a-z ]+ +\\d +[a-z]+ +\\d+% +",
+    "note": "Table rows: Name, Level, Category, Fail, Retention."
+   },
+   {
+    "type": "dumplog",
+    "section": "Skills",
+    "pattern": "attack spells +\\[",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "armor_proofing",
+  "name": "Grease, rustproof or fireproof armor and weapons",
+  "group": "armor",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Armory / Erosion and Proofing",
+   "line": 8085
+  },
+  "description": "Use greased/rustproof/fireproof/rotproof items, via confused enchanting/destroy armor or wishes (\"greased fixed\").",
+  "why": "Protects gear from rust, fire, corrosion and grabs.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Wish text also records it.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "greased|rustproof|fireproof|rotproof|corrodeproof",
+    "note": "Sample: \"blessed greased rustproof +4 pair of gauntlets of power\"."
+   },
+   {
+    "type": "messages",
+    "regex": "is covered by a (shimmering|mottled) (golden|black) (shield|layer|glow)!",
+    "c_source": "read.c:1145, 1650 (\"%s covered by a %s %s %s!\")",
+    "verified": true,
+    "note": "Erodeproofing via confused enchant armor/weapon (or its cursed variants)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "armor_ac_stacking",
+  "name": "Stack AC (low AC build)",
+  "group": "armor",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Armory / Armor and AC",
+   "line": 7430
+  },
+  "description": "Enchant and layer armor to AC far below zero.",
+  "why": "Reduces damage taken drastically.",
+  "importance_guess": 2,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Status line shows only the final AC.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Background",
+    "pattern": "Your armor class was (-?\\d+)\\.",
+    "note": "Background section, \"Basics:\" subsection."
+   },
+   {
+    "type": "dumplog",
+    "section": "Latest messages",
+    "pattern": "AC:(-?\\d+)",
+    "note": "Status line printed just above \"Latest messages\"."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "dragon_scale_mail",
+  "name": "Wear dragon scale mail (gray, silver)",
+  "group": "armor",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "The Armory / Dragon Scale Mail",
+   "line": 8106
+  },
+  "description": "Wear dragon scale mail (wished or from killed dragons) for AC and resistance.",
+  "why": "Magic resistance/reflection from body slot.",
+  "importance_guess": 3,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "Wish lines say \"gray dragon scale mail\" is wished; the corresponding identity appears in the Inventory.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "dragon scale mail \\(being worn\\)",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "wished for \"... dragon scale mail\", got \"a ... dragon scale mail\"",
+    "regex": "^wished for \"[^\"]*dragon scale mail",
+    "c_source": "zap.c:6397",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "wished for \"... dragon scale mail\", got \"a ... dragon scale mail\"",
+     "regex": "^wished for \"[^\"]*dragon scale mail",
+     "c_source": "zap.c:6397"
+    }
+   ]
+  }
+ },
+ {
+  "id": "weapon_artifact_use",
+  "name": "Wield a strong artifact (Excalibur, Mjollnir, etc.)",
+  "group": "combat",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Artifacts / Wishable / random artifacts",
+   "line": 9077
+  },
+  "description": "Get and keep a strong artifact weapon, keep it aligned.",
+  "why": "Large damage, specials.",
+  "importance_guess": 3,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Inventory lists the artifact; lines show how obtained (sacrifice, wish, found, crowning).",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "the (blessed|uncursed|cursed)? ?(rustproof )?(\\+\\d+ )?[A-Z][A-Za-z' ]+ \\(weapon in ",
+    "note": "Wielded artifact; artifact names are capitalized with \"the\"."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "found %s on the floor / carried by a monster",
+    "regex": "^found (the )?(.+) (on the floor|carried by a monster)$",
+    "c_source": "artifact.c:456 (record of seeing an artifact)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "found %s on the floor / carried by a monster",
+     "regex": "^found (the )?(.+) (on the floor|carried by a monster)$",
+     "c_source": "artifact.c:456 (record of seeing an artifact)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "name_sting_orcrist",
+  "name": "Name an elven dagger/broadsword Sting/Orcrist",
+  "group": "combat",
+  "companion": {
+   "part": "Part Five: Mastery and Endgame",
+   "section": "Artifacts / Naming Sting and Orcrist",
+   "line": 9197
+  },
+  "description": "Engrave/name an elven dagger \"Sting\" or elven broadsword \"Orcrist\" to get the artifact for free.",
+  "why": "A free artifact weapon (also counts as literate).",
+  "importance_guess": 2,
+  "timing": "early",
+  "detectability": "easy",
+  "caveats": "Livelog line exists.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "chose %s to be named \"%s\"",
+    "regex": "^chose (an|a) (.+) to be named \"(.+)\"$",
+    "c_source": "do_name.c:419 (92+54+34+28 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "became literate by naming %s",
+    "regex": "^became literate by naming (Sting|Orcrist)$",
+    "c_source": "do_name.c:415 (13 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "chose %s to be named \"%s\"",
+     "regex": "^chose (an|a) (.+) to be named \"(.+)\"$",
+     "c_source": "do_name.c:419 (92+54+34+28 of 954)"
+    },
+    {
+     "template": "became literate by naming %s",
+     "regex": "^became literate by naming (Sting|Orcrist)$",
+     "c_source": "do_name.c:415 (13 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "read_discworld_novel",
+  "name": "Read a Discworld novel (tribute achievement)",
+  "group": "meta",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges (achievements)",
+   "line": 11077
+  },
+  "description": "Buy or find a novel and #read it for a tribute achievement (and Luck for tourists in the old version).",
+  "why": "An optional achievement hunted by some players.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Not a power trick.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "read_a_discworld_novel",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "read a Discworld novel",
+    "regex": "^read a Discworld novel$",
+    "c_source": "insight.c (183 of 954)",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You read from a Discworld novel\\.",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "read a Discworld novel",
+     "regex": "^read a Discworld novel$",
+     "c_source": "insight.c (183 of 954)"
+    }
+   ]
+  }
+ },
+ {
+  "id": "enter_big_room",
+  "name": "Enter the Big Room",
+  "group": "branches",
+  "companion": {
+   "part": "Part Two: Dungeon Sights",
+   "section": "Branches and Landmarks",
+   "line": 1581
+  },
+  "description": "Descend into the occasional Big Room level (10-12) and handle the crowd.",
+  "why": "A fixed-room milestone; a XP source or a death trap.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Only exists in about 40% of games.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "achieveX",
+    "pattern": "entered_bigroom",
+    "note": ""
+   },
+   {
+    "type": "dumplog",
+    "section": "Major events",
+    "livelog": true,
+    "turn_stamped": true,
+    "livelog_template": "entered the Bigroom",
+    "regex": "^entered the Bigroom$",
+    "c_source": "do.c:1959",
+    "note": "Line format in dumplog is \"<turn>: <text>\" (regex applies to <text>)."
+   },
+   {
+    "type": "dumplog",
+    "section": "Achievements",
+    "pattern": "You entered the Big Room\\.",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": true,
+   "templates": [
+    {
+     "template": "entered the Bigroom",
+     "regex": "^entered the Bigroom$",
+     "c_source": "do.c:1959"
+    }
+   ]
+  }
+ },
+ {
+  "id": "conduct_atheist",
+  "name": "Never pray (atheist) vs praying",
+  "group": "conducts",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges / Atheist",
+   "line": 11192
+  },
+  "description": "Prayer-free play (also no sacrifice, #turn, or chatting to a priest).",
+  "why": "Praying is the standard emergency tool; atheists give it up.",
+  "importance_guess": 3,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "The atheist conduct is also broken by sacrificing, #turn, and by chatting with a priest (donation).",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You were an atheist\\.",
+    "note": ""
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "atheist",
+    "note": "Token ABSENT means the hero prayed, sacrificed, turned undead or chatted to a priest."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "conduct_weaponless_pacifist",
+  "name": "Weaponless / pacifist styles",
+  "group": "conducts",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges / Weaponless, Pacifist",
+   "line": 11216
+  },
+  "description": "Never hit with a wielded weapon, or never kill anything yourself.",
+  "why": "Different gameplay: pets or spells do the killing.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Rare among ascenders.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You never hit with a wielded weapon\\.|You were a pacifist\\.",
+    "note": ""
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "weaponless|pacifist",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "conduct_vegetarian",
+  "name": "Vegetarian/vegan eating",
+  "group": "conducts",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges / The Food Conducts",
+   "line": 11129
+  },
+  "description": "Avoid meat (vegetarian) or all animal products (vegan).",
+  "why": "Rules out corpse intrinsics and common emergency food.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "You followed a strict vegan diet\\.|You were a vegetarian\\.",
+    "note": ""
+   },
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "vegan|vegetarian|foodless",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "conduct_illiterate_wishless_genocideless",
+  "name": "Other restrictive conducts (illiterate, wishless, genocideless, petless, pauper)",
+  "group": "conducts",
+  "companion": {
+   "part": "Appendices",
+   "section": "Voluntary Challenges",
+   "line": 11077
+  },
+  "description": "Voluntary restrictions that remove a trick (e.g. no wishes, no genocide).",
+  "why": "Shows which tricks were deliberately not used.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Conduct tokens in xlog are the cleanest detection; see tokens.",
+  "signals": [
+   {
+    "type": "xlog",
+    "field": "conductX",
+    "pattern": "illiterate|wishless|artiwishless|genocideless|polyless|polyselfless|petless|pauper|nudist|blind|deaf|bonesless|unrerolled",
+    "note": "Presence = conduct kept."
+   },
+   {
+    "type": "xlog",
+    "field": "conduct",
+    "pattern": "hex bitfield (0xfff means all kept)",
+    "note": "Older numeric field."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "bones_levels",
+  "name": "Visit (and loot) bones levels",
+  "group": "meta",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Saving and Bones",
+   "line": 3927
+  },
+  "description": "Enter a bones level and carefully take the dead player's items (cursed 80%), or avoid it.",
+  "why": "Free gear but risk; bones items usually cursed.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "easy",
+  "caveats": "Dumplog Miscellaneous only counts bones levels met.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Miscellaneous",
+    "pattern": "You encountered (\\d+) bones? levels?\\.",
+    "note": "Verified in sample."
+   },
+   {
+    "type": "xlog",
+    "field": "bones",
+    "pattern": "integer",
+    "note": "xlog \"bones=\" field."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "turn_undead",
+  "name": "Use #turn undead (Knights, Priests)",
+  "group": "combat",
+  "companion": {
+   "part": "Part Three: Survival",
+   "section": "Divine Relations / Turning Undead",
+   "line": 4691
+  },
+  "description": "Turn undead from a distance to rout or destroy zombies, ghosts and liches.",
+  "why": "Strong crowd control for Priests and Knights; not in Gehennom.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Messages not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Voluntary challenges",
+    "pattern": "atheist",
+    "note": "Breaks atheism (\"rejected atheism by turning undead\" livelog is not in dumplogs)."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "potion_of_speed_and_gain_ability",
+  "name": "Save potions of gain ability/speed; bless them first",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Potions",
+   "line": 6296
+  },
+  "description": "Hold gain ability for blessing; drink speed for permanent intrinsic speed.",
+  "why": "Stat boosts and speed.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Quaff messages not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "potions? of (gain ability|speed|gain level|full healing|extra healing)",
+    "note": "Leftover stock."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "healing_potion_hoarding",
+  "name": "Hoard extra/full healing for Gehennom",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Potions: Healing",
+   "line": 6299
+  },
+  "description": "Save non-cursed extra and full healing potions for the late game.",
+  "why": "Emergency restoration and max HP.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "End-state only.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "potions? of (extra|full) healing",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "alchemy_potion_chain",
+  "name": "Alchemy by dipping (potions to holy water / healing chain)",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Alchemy",
+   "line": 6349
+  },
+  "description": "Dip potions into each other to make healing, extra healing, and water; use an alchemy smock to avoid explosions.",
+  "why": "Converts spare potions into healing and holy water.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Dip messages not verified.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "alchemy smock",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "stinking_cloud_use",
+  "name": "Read stinking cloud for crowd control",
+  "group": "combat",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Scrolls: Stinking cloud",
+   "line": 6601
+  },
+  "description": "Read the scroll at a visible spot to damage groups from a distance.",
+  "why": "Clear throne rooms, zoos.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "partial",
+  "caveats": "Unidentified message exists.",
+  "signals": [
+   {
+    "type": "messages",
+    "regex": "You have found a scroll of stinking cloud!",
+    "c_source": "read.c:1999",
+    "verified": true,
+    "note": "Appears when read unidentified."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "magic_mapping_use",
+  "name": "Read magic mapping in mazes",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Scrolls: Magic mapping",
+   "line": 6580
+  },
+  "description": "Use magic mapping scrolls in Gehennom mazes.",
+  "why": "Navigation without digging.",
+  "importance_guess": 1,
+  "timing": "late",
+  "detectability": "easy",
+  "caveats": "End-state only.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of magic mapping",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "enchant_armor_weapon_cap",
+  "name": "Enchant armor/weapon up to safe caps (+3 armor, +5 weapon)",
+  "group": "armor",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Scrolls: Enchant weapon / enchant armor",
+   "line": 6533
+  },
+  "description": "Read enchanting scrolls only to the safe cap (+3 armor, +5 weapon) and stop.",
+  "why": "Avoids armor evaporating or weapon destruction.",
+  "importance_guess": 2,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "Inventory shows +N; scrolls remaining shows restraint.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "\\+(\\d+) ",
+    "note": "Enchantment of worn/wielded items."
+   },
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of enchant (armor|weapon)",
+    "note": "Unused stock."
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "remove_curse_stock",
+  "name": "Carry remove curse/holy water",
+  "group": "items",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Curses and How to Break Them / Removing Curses",
+   "line": 8197
+  },
+  "description": "Keep blessed remove curse scrolls or holy water to fix cursed gear.",
+  "why": "Unlocks stuck armor and rings.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "easy",
+  "caveats": "End-state.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of remove curse",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "use_of_boulder_fort",
+  "name": "Boulder fort (surround with boulders using scroll of earth)",
+  "group": "combat",
+  "companion": {
+   "part": "Part Four: Gear and Provisions",
+   "section": "Key Scrolls (earth) / Combat Smart",
+   "line": 3202
+  },
+  "description": "Read scroll of earth to form a boulder ring to fight from.",
+  "why": "A safe fighting position.",
+  "importance_guess": 1,
+  "timing": "mid",
+  "detectability": "hard/none",
+  "caveats": "Unverified; scroll of earth message not checked here.",
+  "signals": [
+   {
+    "type": "dumplog",
+    "section": "Inventory",
+    "pattern": "scrolls? of earth",
+    "note": ""
+   }
+  ],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ },
+ {
+  "id": "use_travel_and_shortcuts",
+  "name": "Use travel, counts and shortcuts",
+  "group": "meta",
+  "companion": {
+   "part": "Appendices",
+   "section": "Advanced Controls",
+   "line": 10112
+  },
+  "description": "Use _ travel, G/shift movement, and counts for efficiency.",
+  "why": "Turn efficiency and fewer misinputs.",
+  "importance_guess": 1,
+  "timing": "any",
+  "detectability": "hard/none",
+  "caveats": "Input-level; not visible in dumplogs. Only ttyrec key logs can show it.",
+  "signals": [],
+  "livelog": {
+   "turn_stamped_line_exists": false
+  }
+ }
+]

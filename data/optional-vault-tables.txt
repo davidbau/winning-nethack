@@ -1,0 +1,84 @@
+levels dropped because the vault was robbed before the first sound: 22
+heist levels in the game data: 142, of which a vault sound was heard on 130 (92%)
+
+== ascended: known vault levels 387 in 65 games; outcomes {'short': 183, 'digging': 32, 'ignored': 130, 'heist': 30, 'opening': 12}
+all (heist+opening)    known  387 decidable  204  pursued  42 = 20.6% (90% 14 to 29), games 65
+heist only             known  387 decidable  204  pursued  30 = 14.7% (90% 8 to 23), games 65
+heist+opening+dig msgs known  387 decidable  204  pursued  74 = 36.3% (90% 29 to 45), games 65
+  evidence kinds: Counter({'count': 211, 'foot': 139, 'search': 37})
+  by Dlvl
+    1-4                    known  143 decidable   85  pursued  19 = 22.4% (90% 11 to 34), games 45
+    5-9                    known   91 decidable   55  pursued   7 = 12.7% (90% 3 to 19), games 32
+    10-14                  known   74 decidable   33  pursued   7 = 21.2% (90% 10 to 37), games 29
+    15-19                  known   31 decidable   12  pursued   5 = 41.7% (90% 0 to 69), games 16
+    20+                    known   47 decidable   18  pursued   4 = 22.2% (90% 8 to 43), games 20
+  by XL
+    1-7                    known  145 decidable   94  pursued  19 = 20.2% (90% 10 to 33), games 46
+    8-12                   known   91 decidable   70  pursued  18 = 25.7% (90% 16 to 40), games 18
+    13-17                  known   56 decidable   21  pursued   2 =  9.5% (90% 0 to 25), games 13
+    18+                    known   95 decidable   19  pursued   3 = 15.8% (90% 4 to 31), games 28
+  by time observed after
+    300-999                known  301 decidable  118  pursued  27 = 22.9% (90% 12 to 32), games 57
+    1000-2999              known   61 decidable   61  pursued  10 = 16.4% (90% 8 to 32), games 22
+    3000+                  known   25 decidable   25  pursued   5 = 20.0% (90% 8 to 31), games 13
+  by digging tool in final inventory
+    tool                   known  299 decidable  154  pursued  29 = 18.8% (90% 12 to 28), games 58
+    none                   known   59 decidable   31  pursued   7 = 22.6% (90% 14 to 33), games 8
+    no dumplog             known   29 decidable   19  pursued   6 = 31.6% (90% 8 to 70), games 7
+  by heard
+    counting               known  211 decidable  147  pursued  31 = 21.1% (90% 14 to 31), games 48
+    footsteps/search       known  176 decidable   57  pursued  11 = 19.3% (90% 9 to 31), games 47
+  by role (>=15 known levels)
+    Val                    known   63 decidable   36  pursued  12 = 33.3% (90% 15 to 49), games 21
+    Wiz                    known   51 decidable   34  pursued   6 = 17.6% (90% 7 to 29), games 15
+    Tou                    known   47 decidable   23  pursued   0 =  0.0% (90% 0 to 0), games 16
+    Sam                    known   32 decidable   13  pursued   1 =  7.7% (90% 0 to 29), games 9
+    Arc                    known   30 decidable   19  pursued  13 = 68.4% (90% 58 to 80), games 10
+    Pri                    known   30 decidable   11  pursued   1 =  9.1% (90% 0 to 15), games 10
+    Ran                    known   24 decidable   14  pursued   0 =  0.0% (90% 0 to 0), games 7
+    Bar                    known   22 decidable    9  pursued   2 = 22.2% (90% 0 to 38), games 7
+    Kni                    known   20 decidable   12  pursued   0 =  0.0% (90% 0 to 0), games 7
+    Hea                    known   20 decidable   11  pursued   1 =  9.1% (90% 0 to 29), games 7
+    Rog                    known   19 decidable    9  pursued   1 = 11.1% (90% 0 to 60), games 6
+    Cav                    known   18 decidable    7  pursued   1 = 14.3% (90% 0 to 50), games 9
+
+== near: known vault levels 564 in 124 games; outcomes {'short': 245, 'opening': 26, 'ignored': 199, 'heist': 62, 'digging': 32}
+all (heist+opening)    known  564 decidable  319  pursued  88 = 27.6% (90% 21 to 35), games 124
+heist only             known  564 decidable  319  pursued  62 = 19.4% (90% 14 to 25), games 124
+heist+opening+dig msgs known  564 decidable  319  pursued 120 = 37.6% (90% 30 to 44), games 124
+  evidence kinds: Counter({'count': 364, 'foot': 178, 'search': 22})
+  by Dlvl
+    1-4                    known  206 decidable  141  pursued  25 = 17.7% (90% 10 to 26), games 80
+    5-9                    known  129 decidable   77  pursued  25 = 32.5% (90% 23 to 42), games 61
+    10-14                  known   83 decidable   36  pursued  16 = 44.4% (90% 25 to 62), games 41
+    15-19                  known   80 decidable   38  pursued  11 = 28.9% (90% 16 to 46), games 44
+    20+                    known   64 decidable   26  pursued  11 = 42.3% (90% 24 to 60), games 38
+  by XL
+    1-7                    known  261 decidable  185  pursued  37 = 20.0% (90% 13 to 28), games 83
+    8-12                   known  176 decidable   91  pursued  31 = 34.1% (90% 24 to 45), games 55
+    13-17                  known  105 decidable   39  pursued  19 = 48.7% (90% 26 to 67), games 39
+    18+                    known   22 decidable    4  pursued   1 = 25.0% (90% 0 to 67), games 13
+  by time observed after
+    300-999                known  503 decidable  258  pursued  70 = 27.1% (90% 20 to 35), games 123
+    1000-2999              known   45 decidable   45  pursued  12 = 26.7% (90% 14 to 38), games 28
+    3000+                  known   16 decidable   16  pursued   6 = 37.5% (90% 15 to 53), games 13
+  by digging tool in final inventory
+    tool                   known  244 decidable  138  pursued  47 = 34.1% (90% 24 to 45), games 69
+    none                   known   13 decidable    7  pursued   0 =  0.0% (90% 0 to 0), games 5
+    no dumplog             known  307 decidable  174  pursued  41 = 23.6% (90% 16 to 31), games 80
+  by heard
+    counting               known  364 decidable  243  pursued  61 = 25.1% (90% 18 to 32), games 98
+    footsteps/search       known  200 decidable   76  pursued  27 = 35.5% (90% 25 to 46), games 88
+  by role (>=15 known levels)
+    Val                    known  127 decidable   71  pursued   5 =  7.0% (90% 3 to 13), games 30
+    Wiz                    known  123 decidable   80  pursued  18 = 22.5% (90% 13 to 33), games 31
+    Sam                    known   63 decidable   30  pursued  12 = 40.0% (90% 0 to 47), games 9
+    Arc                    known   45 decidable   38  pursued  26 = 68.4% (90% 50 to 88), games 12
+    Kni                    known   33 decidable   13  pursued   4 = 30.8% (90% 12 to 47), games 9
+    Rog                    known   28 decidable   14  pursued   3 = 21.4% (90% 5 to 47), games 8
+    Cav                    known   28 decidable   10  pursued   4 = 40.0% (90% 14 to 80), games 7
+    Tou                    known   28 decidable   11  pursued   1 =  9.1% (90% 0 to 27), games 7
+    Pri                    known   25 decidable   18  pursued   9 = 50.0% (90% 28 to 70), games 10
+    Ran                    known   20 decidable   11  pursued   0 =  0.0% (90% 0 to 0), games 8
+    Hea                    known   18 decidable   11  pursued   2 = 18.2% (90% 0 to 50), games 5
+    Mon                    known   16 decidable    9  pursued   4 = 44.4% (90% 0 to 78), games 9

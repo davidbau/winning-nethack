@@ -1,0 +1,49 @@
+prayer | OK | 2140: You("begin praying to %s.", align_gname(gp.p_aligntyp));
+life_saving_used | OK | 1082: pline("But wait...");
+stoning_start | OK | 129: "You are slowing down.", /Applications /bin /cores /dev /etc /home /Library /opt /private /sbin /System /
+stoning_cure | OK | 875: Strcpy(buf, "You feel limber!");
+charged_up | OK | 1804: You_feel("charged up!");
+magic_mapping | OK | 2142: pline("A map coalesces in your mind!");
+wand_wrest | OK | 2519: You("wrest one last charge from the worn-out wand.");
+unicorn_gift | OK | 2313: acceptgift[] = " accepts your gift.",
+shop_sold | OK | 4186: : "sold %s for %ld gold piece%s.%s")
+shop_bought | OK | 2293: : "bought %s for %ld gold piece%s.%s",
+priest_protection | OK | 702: verbalize("Thou hast been rewarded for thy devotion.");
+vault_guard | OK | 445: pline("Suddenly one of the Vault's %s enters!",
+vault_opening | OK | 501: digtxt = "You make an opening in the wall.";
+grave_dig | NOT FOUND | 
+grave_dig2 | OK | 1075: : "You've disturbed a tomb");
+scroll_earth | OK | 1937: pline_The("%s rumbles %s you!", ceiling(u.ux, u.uy),
+troll_revive | OK | 2173: pline("%s rises from the dead%s!",
+gray_stone_kick_thump | OK | 688: pline("Thump!");
+loadstone_stuck | OK | 693: pline("For some reason, you cannot %s%s the stone%s!", word,
+dip_bless | FOUND-ELSEWHERE | coloratt.c:24: { "light blue", CLR_BRIGHT_BLUE },
+wish_prompt | OK | 6329: Strcpy(promptbuf, "For what do you wish");
+genocide_prompt | OK | 2651: Strcpy(promptbuf, "What class of monsters do you want to genocide?");
+write_prompt | OK | 126: Sprintf(qbuf, "What type of %s do you want to write?", typeword);
+marker_dry | OK | 271: Your("marker dries out!");
+name_prompt | OK | 250: Sprintf(qbuf, "What do you want to call %s?",
+gold_pickup | OK | 2774: bot(); /Applications /bin /cores /dev /etc /home /Library /opt /private /sbin /System /tmp /Users /usr /
+drop_item | FOUND-ELSEWHERE | apply.c:1759: obj = hold_another_object(obj, "You drop %s!", doname(obj),
+poison_res | OK | 1052: You_feel(Poison_resistance ? "especially healthy." : "healthy.");
+telepathy | OK | 1075: : "a strange mental acuity.");
+fire_res | OK | 1014: You(Hallucination ? "be chillin'." : "feel a momentary chill.");
+cold_res | OK | 1028: You_feel("full of hot air.");
+sleep_res | OK | 1021: You_feel("wide awake.");
+shock_res | OK | 1043: You_feel("grounded in reality.");
+teleportitis | OK | 1059: You_feel(Hallucination ? "diffuse." : "very jumpy.");
+teleport_control | OK | 1066: You_feel(Hallucination ? "centered in your personal space."
+speed | NOT FOUND | 
+self_poly_fail | OK | 491: You1(shudder_for_moment);
+elbereth_prompt | OK | 35: const char *everb; /Applications /bin /cores /dev /etc /home /Library /opt /private /sbin /System /tmp /Us
+pet_picks_up | OK | 460: pline_xy(omx, omy, "%s picks up %s.",
+pet_catches | OK | 1205: pline_mon(mtmp, "%s catches %s%s",
+food_misses_pet | OK | 22:staticfn void tmiss(struct obj *, struct monst *, boolean);
+-- corrections after review --
+speed intrinsic: pattern removed (not found in eat.c); detection dropped
+dip_bless/dip_uncurse | OK | potion.c:1517,1521 glowcolor NH_AMBER / NH_LIGHT_BLUE (message "Your X glows <color>")
+holy_water_made | OK | pray.c:~1409 (water_prayer: "potion(s) on the altar glow(s) light blue for a moment"); unholy uses black
+drop_item | OK | do.c:767,775 You("drop %s.", doname(obj))
+grave_dig | OK | dig.c:1062 You("unearth a corpse.")
+gold_pickup | OK | pickup prints "$ - N gold pieces." (seen in real data; invlet '$')
+elbereth | engrave prompt text is "What do you want to write in the dust here?" built from everb "write in" (engrave.c:904); typed text echoes on the prompt line

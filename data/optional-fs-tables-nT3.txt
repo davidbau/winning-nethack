@@ -1,0 +1,105 @@
+cells counted only if the glyph was seen on at least 3 distinct game turns
+
+######## FOUNTAINS
+
+== ascended: 1907 fountain cells seen on 714 (game,level) in 81 games of 334 with replays
+    cell walked onto       n=1907 games= 81  30.3% (90% 24 to 36)
+    cell interacted        n=1907 games= 81  11.0% (90% 6 to 16)
+    interacted: quaff      n=1907 games= 81   0.7% (90% 0 to 1)
+    interacted: dip        n=1907 games= 81  10.3% (90% 6 to 15)
+    interacted: other result n=1907 games= 81   7.8% (90% 4 to 11)
+  per level: 114 of 714 levels with a seen fountain had an interaction (16.0%)
+  per game: 24 of 81 games that saw a fountain interacted at least once (29.6%)
+  by Dlvl: share of levels (game,loc) with an interaction
+    1-4        levels  154 interacted   36 = 23.4%
+    5-9        levels  166 interacted   33 = 19.9%
+    10-14      levels  112 interacted   15 = 13.4%
+    15-19      levels   77 interacted   10 = 13.0%
+    20+        levels  205 interacted   20 =  9.8%
+  by XL when first seen: share of levels (game,loc) with an interaction
+    1-7        levels  178 interacted   49 = 27.5%
+    8-12       levels  133 interacted   43 = 32.3%
+    13-17      levels  122 interacted   23 = 18.9%
+    18+        levels  415 interacted   10 =  2.4%
+  by game turn when first seen: share of levels (game,loc) with an interaction
+    <5k        levels  168 interacted   49 = 29.2%
+    5k-20k     levels  111 interacted   29 = 26.1%
+    20k+       levels  530 interacted   47 =  8.9%
+
+== near: 2567 fountain cells seen on 930 (game,level) in 148 games of 460 with replays
+    cell walked onto       n=2567 games=148  34.8% (90% 31 to 39)
+    cell interacted        n=2567 games=148  11.3% (90% 8 to 15)
+    interacted: quaff      n=2567 games=148   2.3% (90% 1 to 3)
+    interacted: dip        n=2567 games=148   9.3% (90% 6 to 13)
+    interacted: other result n=2567 games=148   7.8% (90% 5 to 11)
+  per level: 154 of 930 levels with a seen fountain had an interaction (16.6%)
+  per game: 44 of 148 games that saw a fountain interacted at least once (29.7%)
+  by Dlvl: share of levels (game,loc) with an interaction
+    1-4        levels  229 interacted   44 = 19.2%
+    5-9        levels  236 interacted   54 = 22.9%
+    10-14      levels  146 interacted   26 = 17.8%
+    15-19      levels  112 interacted   13 = 11.6%
+    20+        levels  207 interacted   17 =  8.2%
+  by XL when first seen: share of levels (game,loc) with an interaction
+    1-7        levels  368 interacted   76 = 20.7%
+    8-12       levels  341 interacted   69 = 20.2%
+    13-17      levels  250 interacted   24 =  9.6%
+    18+        levels  118 interacted    4 =  3.4%
+  by game turn when first seen: share of levels (game,loc) with an interaction
+    <5k        levels  363 interacted   74 = 20.4%
+    5k-20k     levels  273 interacted   58 = 21.2%
+    20k+       levels  425 interacted   39 =  9.2%
+
+######## SINKS
+
+== ascended: 323 sink cells seen on 206 (game,level) in 63 games of 334 with replays
+    cell walked onto       n= 323 games= 63  16.4% (90% 12 to 20)
+    cell interacted        n= 323 games= 63   2.5% (90% 1 to 5)
+    interacted: quaff      n= 323 games= 63   0.0% (90% 0 to 0)
+    interacted: dip        n= 323 games= 63   0.3% (90% 0 to 1)
+    interacted: other result n= 323 games= 63   2.5% (90% 1 to 5)
+  per level: 7 of 206 levels with a seen sink had an interaction (3.4%)
+  per game: 5 of 63 games that saw a sink interacted at least once (7.9%)
+  by Dlvl: share of levels (game,loc) with an interaction
+    1-4        levels   58 interacted    3 =  5.2%
+    5-9        levels   44 interacted    1 =  2.3%
+    10-14      levels   34 interacted    1 =  2.9%
+    15-19      levels   24 interacted    1 =  4.2%
+    20+        levels   46 interacted    1 =  2.2%
+  by XL when first seen: share of levels (game,loc) with an interaction
+    1-7        levels   46 interacted    3 =  6.5%
+    8-12       levels   34 interacted    3 =  8.8%
+    13-17      levels   29 interacted    0 =  0.0%
+    18+        levels  119 interacted    1 =  0.8%
+  by game turn when first seen: share of levels (game,loc) with an interaction
+    <5k        levels   43 interacted    3 =  7.0%
+    5k-20k     levels   29 interacted    1 =  3.4%
+    20k+       levels  150 interacted    3 =  2.0%
+
+== near: 377 sink cells seen on 239 (game,level) in 85 games of 460 with replays
+    cell walked onto       n= 377 games= 85  31.3% (90% 26 to 37)
+    cell interacted        n= 377 games= 85   5.6% (90% 2 to 10)
+    interacted: quaff      n= 377 games= 85   1.6% (90% 0 to 4)
+    interacted: dip        n= 377 games= 85   0.5% (90% 0 to 1)
+    interacted: other result n= 377 games= 85   5.0% (90% 2 to 9)
+  per level: 19 of 239 levels with a seen sink had an interaction (7.9%)
+  per game: 10 of 85 games that saw a sink interacted at least once (11.8%)
+  by Dlvl: share of levels (game,loc) with an interaction
+    1-4        levels   71 interacted    5 =  7.0%
+    5-9        levels   65 interacted    5 =  7.7%
+    10-14      levels   46 interacted    3 =  6.5%
+    15-19      levels   29 interacted    4 = 13.8%
+    20+        levels   28 interacted    2 =  7.1%
+  by XL when first seen: share of levels (game,loc) with an interaction
+    1-7        levels   89 interacted    6 =  6.7%
+    8-12       levels   93 interacted   11 = 11.8%
+    13-17      levels   50 interacted    2 =  4.0%
+    18+        levels   23 interacted    0 =  0.0%
+  by game turn when first seen: share of levels (game,loc) with an interaction
+    <5k        levels   81 interacted    6 =  7.4%
+    5k-20k     levels   77 interacted    8 = 10.4%
+    20k+       levels   93 interacted    5 =  5.4%
+
+######## EXCALIBUR attempts (dip prompt naming a long sword, or the Lady messages)
+  ascended: 10 of 334 games with a long-sword dip or Lady message; blessed 7, denied 0; median XL 12
+  near: 15 of 460 games with a long-sword dip or Lady message; blessed 9, denied 0; median XL 9
