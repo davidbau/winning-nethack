@@ -829,7 +829,7 @@ By turn 2,000 a strong player has the same level and hit points as an ordinary o
 
 *Typical character at each turn. Ordinary players who last to 10,000 turns are a third of their group, so the later rows compare ascenders with the strongest of the rest.*
 
-Strong players eat before they are Weak, and by turn 5,000 most have found a temple. They do not rush the Mines: the typical entry is around turn 1,160, which is the same for players who die before reaching Minetown. The first prayer comes around turn 2,400.
+Strong players rarely let Hungry turn into Weak. Early on they eat the corpses of what they kill (newts, lichens, jackals), and later they carry light food, lembas wafers and K-rations, instead of heavy food rations. By turn 5,000 most have found a temple. They do not rush the Mines: the typical entry is around turn 1,160, which is the same for players who die before reaching Minetown. The first prayer comes around turn 2,400.
 
 ### What kills early characters
 
