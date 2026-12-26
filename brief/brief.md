@@ -897,7 +897,7 @@ Roles are very unevenly played. Wizards are more than a quarter of all games tha
 </script>
 ```
 
-*Click a column heading to sort, or a role to split it by race. Games that lasted past turn 100. "Survives to" is the share still alive at that turn, and the dropdown also offers the depth reached.*
+*Click a column heading to sort, or a role to split it by race. Among games that reached turn 100.*
 
 ### Which role is hardest
 
