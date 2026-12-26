@@ -29,25 +29,22 @@ First: strong players use a handful of commands much more often than beginners.
 
 *How often each command is used by strong players compared to average play.*
 
-The `@` command toggles autopickup. It speeds your hero up by picking items up as soon as you walk onto their squares. Experienced players are judicious about it. In the [nethackrc](nethackrc) we provide, autopickup is customized so that you only pick up gold, scrolls, potions, rings, wands, amulets, tools and food while unencumbered, and never pick up chests, rocks, unidentified gray stones, scare monster scrolls, or helmets, cloaks, gloves and boots that you cannot yet tell are safe. A few rare things are the other way around: you always take an identified luckstone, magic markers, amulets of life saving, and wands of wishing, teleportation, fire, lightning or death.
-
-**Kicking gray stones.** Unidentified "gray stones" are often just flint, but one could be a touchstone, a luckstone or a loadstone. The reason not to pick them up automatically is the loadstone: it is always cursed, it weighs 500 (more than plate mail), and a cursed loadstone cannot be dropped. Experienced heroes kick every unidentified gray stone first with `^D`. A loadstone is too heavy to move and answers "Thump!", while the others slide away. Kick toward open floor, since a stone kicked at a wall or a closed door also says "Thump!". Once a stone has slid, you know it is not a loadstone, and you can `#name` that kind of gray stone ("safe") so that you recognize the same kind next time.
-
-Telling the safe ones apart:
-
-- **Flint** is the common one. Hobbits with slings carry it in stacks, so a stack of three or more gray stones is flint. It is worth almost nothing (1 zorkmid), as is a loadstone, whereas a luckstone is quoted at 60 and a touchstone at 45.
-- **A touchstone** tells real gems from glass. Apply it (`a`) and choose a gem to rub on it: a real gem leaves a streak of its own color, and glass only leaves scratch marks. A touchstone that is blessed, or any uncursed one in the hands of an Archeologist or a gnome, goes further and identifies the gem outright. A cursed touchstone shatters the gems you rub on it. To tell a touchstone from the others without a gem to spare, rub an iron weapon on the stone: any stone but a touchstone makes scratch marks, while a touchstone only goes "scritch, scritch".
-- **A luckstone** is what is left when the other three are ruled out. It is the most precious gray stone, because it keeps your Luck from decaying for the whole game. Normally Luck drifts back toward zero by one point every 600 turns. An uncursed luckstone freezes it where it is, good or bad. A blessed one keeps only good Luck: bad Luck still wears off. A cursed one keeps only bad Luck, so never carry one. While you carry one that is not cursed you also get +3 Luck on top, and a cursed one gives -3. The luckstone at Mines' End is never cursed: see [The Mines and Minetown](#the-mines-and-minetown).
-
-**Scare monster scrolls.** Reading one makes nearby monsters flee for a while, but the best use of the scroll is to lay it on the ground and leave it there. Monsters will not step onto the square, and one that is next to you while you stand on it is too scared to hit you in melee. Unlike a written Elbereth, it does not get scuffed, and it works in Gehennom. Rest on it, fight from it, or drop it by the stairs and use it when you must heal. It does not stop humans (@) and elves, shopkeepers and priests on their own ground, the Wizard, Riders, Angels or other unique monsters, and it does not stop spells or arrows. The catch is that the scroll is fragile. It survives being picked up from the floor once if it is uncursed, twice if it is blessed, and a cursed one turns to dust the first time. After that it crumbles, so lay it down where you need it and do not pick it up again. Only picking it up from the floor counts: one that is already in your pack or in a bag is safe to carry. This is why autopickup skips scare monster scrolls once you know them.
-
 Use `_` to walk to a distant destination: `_` then `>` or `<` puts the cursor on the stairs down or up, and `_` again puts it on an altar; press `.` to go. The `;` command is farlook: it tells you what any symbol on the map is, and `;o` jumps straight to the nearest object. `^O` or `#overview` lists every shop, temple and altar you have seen across levels. `x` swaps your two weapons, and `X` fights with both at once. `f` fires a volley from your quiver. `C` and `#name` let you give names to monsters, objects or levels.
+
 
 The second thing to know: experienced players use a detailed nethackrc file to warn you about danger and to tune autopickup so that bad items stay out of your pack. Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines and shows the turn count.
 
 {{figure:rc-screen}}
 
 The file is plain text, so change any line you disagree with. When two autopickup lines match, the one lower in the file wins, and the file relies on that. If the walls show as letters on your terminal, comment out the `symset` line.
+
+### Picking up items
+
+The `@` command toggles autopickup, which speeds you up by picking items up as soon as you walk onto them. In the nethackrc we provide, autopickup is customized to pick up useful, lightweight items when unburdened while avoiding dangerous pickups. Two special cases it avoids are scare monster scrolls and unidentified gray stones.
+
+**Scare monster scrolls.** Laid on the ground, a scare monster scroll makes adjacent monsters (but not `@`) flee, and unlike [Elbereth](#attacking-from-elbereth-erases-it) it does not get scuffed and it works in Gehennom. The catch is that the scroll is fragile, crumbling to dust the second time it is picked up (one more if blessed, one less if cursed). So do not autopickup it, and carry it in a bag to avoid putting it on the floor by accident.
+
+**Gray stones.** Most unidentified gray stones are **flint** (worthless; hobbits' sling stacks of three or more), but one may be a **touchstone** (rub a gem on it: a real gem leaves a colored streak, glass only scratches), a **luckstone** (the prize, since it freezes your Luck and adds 3; the Mines' End one is never cursed) or a **loadstone** (always cursed, 500 weight, and it cannot be dropped). So kick each one first with `^D` toward open floor: a loadstone only goes "Thump!", the others slide, and you can `#name` that kind of stone "safe".
 
 ### Travel: type `_`
 
