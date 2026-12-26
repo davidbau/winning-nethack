@@ -8,6 +8,7 @@ events_fix.py) a flagged adjacent cell is the pet.  Accompanied = pet adjacent b
 squares after (same test as pet_trip_h).  Original pet = letter lineage of the starting pet (Cav/Ran/Sam d, Wiz f,
 Kni u, others the first flagged d/f seen) while the original is believed alive and with the hero (see state code)."""
 import json, os, re, sys, collections
+EVERY = os.environ.get('EVERY') == '1'   # count every descent from each Dlvl, not only the first
 RAWN = os.path.expanduser('~/nao/events/rawN')
 DEATH = re.compile(r'You have a sad feeling for a moment|^\W*Your [a-z][a-z -]*? is (?:killed|destroyed)!|You hear the shrieks of anguish|You murderer!')
 ROLE_LETTER = {'Cav': 'd', 'Ran': 'd', 'Sam': 'd', 'Wiz': 'f', 'Kni': 'u'}
@@ -42,7 +43,7 @@ def run_game(pieces):
 def classify(recs, role, fromstart):
     lin = ROLE_LETTER.get(role)
     state = 'with'; left = None   # state: with | left | dead
-    firstdesc = {}
+    firstdesc = {}; alldesc = []
     for k, t, r in recs:
         if k == 'D':
             if state == 'with': state = 'dead'
@@ -69,9 +70,11 @@ def classify(recs, role, fromstart):
         else:
             acc = False
             if state == 'with': state = 'left'; left = fd
-        if td > fd and fd not in firstdesc:
-            firstdesc[fd] = (kind if acc else 'none', bool(pets), letters and sorted(letters)[0])
-    return lin, firstdesc
+        if td > fd:
+            d_ = (kind if acc else 'none', bool(pets), letters and sorted(letters)[0])
+            alldesc.append((fd, d_))
+            if fd not in firstdesc: firstdesc[fd] = d_
+    return lin, (alldesc if EVERY else list(firstdesc.items()))
 def main():
     games = load()
     stats = collections.defaultdict(lambda: collections.Counter())
@@ -85,7 +88,7 @@ def main():
         ns += fromstart
         role = pieces[0]['role']
         lin, fd = classify(recs, role, fromstart)
-        for d, (kind, adj, let) in fd.items():
+        for d, (kind, adj, let) in fd:
             for scope in ('all', 'start'):
                 if scope == 'start' and not fromstart: continue
                 stats[(scope, d)][kind] += 1

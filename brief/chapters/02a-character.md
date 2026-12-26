@@ -44,7 +44,3 @@ By turn 2,000 a strong player has the same level and hit points as an ordinary o
 If your armor class is still 6 or worse at turn 2,000, that is the thing to fix first.
 
 Strong players rarely let Hungry turn into Weak. Early on they eat the corpses of what they kill (newts, lichens, jackals); later they carry light food, lembas wafers and K-rations, instead of heavy food rations.
-
-### What kills early characters
-
-Giant bats, dwarves, gnomes, gnome lords, small mimics, rothes and hobbits, in that order of toll.
