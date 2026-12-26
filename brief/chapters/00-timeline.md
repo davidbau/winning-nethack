@@ -16,7 +16,7 @@
 -->
 <!-- TODO-data: IQR and n for the shop, Elbereth, artifact and gift medians; share of ascenders who make an altar offering (first-offering counts only games recorded from the start); Dlvl and XL at each milestone (only XL at the Quest gate is in the data). -->
 
-The first thing to understand is that most games end in death, and quickly. Of the games that last past turn 100, half are over by turn 1,600 and five in six by turn 5,000. Fewer than 3% survive to the lategame, and 1.2% ascend. A typical ascension can run to 70,000 moves.
+The first thing to understand is that most games end in death, and quickly. Of the games that last past turn 100, half are over by turn 1,800 and four in five by turn 5,000. Fewer than 3% survive to the lategame, and 1.3% ascend. A typical ascension can run to 70,000 moves.
 
 {{figure:timeline-strip}}
 

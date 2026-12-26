@@ -9,7 +9,10 @@ def load(path='data/xlogfile.nh500', min_turns=1000):
             rows.append(r)
     # accounts are screened by their count of 1,000+ turn games, whatever min_turns is
     per = collections.Counter(r['name'] for r in rows if int(r['turns']) >= 1000)
-    cohort = [r for r in rows if per[r['name']] <= 100]
+    # an account with more than 500 games of 100+ turns is a bot or a mass experiment (one account has 1,935 short games,
+    # 1,475 of them 'slipped while mounting a saddled pony'), not a player: leave it out
+    per100 = collections.Counter(r['name'] for r in rows)
+    cohort = [r for r in rows if per[r['name']] <= 100 and per100[r['name']] <= 500]
     for r in cohort:
         r['ach'] = set(a for a in r.get('achieveX', '').split(',') if a)
         r['dead'] = r['death'] not in ('quit', 'ascended', 'escaped')

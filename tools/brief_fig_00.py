@@ -106,7 +106,9 @@ rows.sort(key=lambda r: r['med'])
 import collections
 X_ = [dict(kv.split('=', 1) for kv in l.rstrip('\n').split('\t') if '=' in kv) for l in open(os.path.join(os.path.dirname(__file__), '..', 'data', 'xlogfile.nh500'))]
 cnt = collections.Counter(r['name'] for r in X_ if int(r['turns']) >= 1000)
-T = sorted(int(r['turns']) for r in X_ if cnt[r['name']] <= 100 and int(r['turns']) >= 100)
+import collections as _c
+cnt100 = _c.Counter(r['name'] for r in X_ if int(r['turns']) >= 100)  # one account (a bot repeatedly slipping while mounting a pony) has 1,935 short games
+T = sorted(int(r['turns']) for r in X_ if cnt[r['name']] <= 100 and cnt100[r['name']] <= 500 and int(r['turns']) >= 100)
 surv = [(t, 100 * sum(x > t for x in T) / len(T)) for t in list(range(0, 70001, 100))]
 surv += [(t, 100 * sum(x > t for x in T) / len(T)) for t in (1000, 5000, 10000, 30000) if (t, 0) not in surv]
 surv = sorted(set(surv))
