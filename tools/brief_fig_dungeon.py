@@ -29,7 +29,7 @@ open('brief/figures/dungeon-map.svg', 'w').write(m)
 D = json.load(open('data/dungeon-paths.json'))
 W = 720
 ov = D['overall']
-rows = [('All ascenders', D['n'], 100.0, {k: ov[k]['median'] for k in 'MTSEP'})]
+rows = []
 for k in ('bottom_first', 'soko_prize_first', 'interleave', 'soko_before_town', 'no_stone'):
     c = D['categories'][k]
     rows.append((c['label'], c['n'], c['share'], {e: c['med_' + e] for e in 'MTSEP'}))
@@ -48,6 +48,8 @@ for k, nm in [('M', 'Mines'), ('T', 'Minetown'), ('S', 'Sokoban'), ('E', "Mines'
     b += f'<circle cx="{lx + 9}" cy="{y}" r="9" fill="{col}"/>' + text(lx + 9, y + 5, ch, 12.5, '#fffff8', 'middle', 700)
     b += text(lx + 24, y + 5, nm, 15.5)
     lx += 24 + 7.3 * len(nm) + 14
+b += f'<line x1="20" y1="{y + 27}" x2="50" y2="{y + 27}" stroke="{INK}" stroke-width="1.4" opacity=".6" stroke-dasharray="5 4"/>' + text(58, y + 32, 'dashed: back in the main dungeon in between', 15.5)
+y += 24
 y += 28
 top = y
 rh = 70
@@ -58,12 +60,14 @@ for t in range(0, hi + 1, 5000):
 y = top + 14
 for i, (lab, cnt, share, med) in enumerate(rows):
     ry = y + i * rh
-    head = i == 0
+    head = False
     b += text(x0, ry + 16, lab, 16.5, INK, weight=700 if head else 400)
     b += text(x1, ry + 16, f'{cnt} games' + ('' if head else f', {share:.0f}%'), 15, MUTED, 'end')
     pts = sorted(((t, k) for k, t in med.items() if t is not None))
     cy = ry + 44
-    b += f'<line x1="{sx(pts[0][0]):.1f}" y1="{cy}" x2="{sx(pts[-1][0]):.1f}" y2="{cy}" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
+    for (t0, k0), (t1, k1) in zip(pts, pts[1:]):
+        cross = (k0 in 'MTE') != (k1 in 'MTE')   # Mines event next to a Sokoban event: the hero is back in the main dungeon between them
+        b += f'<line x1="{sx(t0):.1f}" y1="{cy}" x2="{sx(t1):.1f}" y2="{cy}" stroke="{INK}" stroke-width="{1.4 if cross else 2.2}" opacity="{.45 if cross else .7}"' + (' stroke-dasharray="5 4"' if cross else '') + '/>'
     for t, k in pts:
         ch, col = KIND[k]
         b += f'<circle cx="{sx(t):.1f}" cy="{cy}" r="11" fill="{col}" stroke="#fffff8" stroke-width="1.5"/>' + text(sx(t), cy + 5, ch, 14, '#fffff8', 'middle', 700)
