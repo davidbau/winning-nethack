@@ -49,9 +49,7 @@ The `@` command toggles autopickup, which speeds you up by picking items up as s
 
 ### Travel: type `_` {#travel}
 
-`_` asks for a destination and walks you there, up to 80 squares a command, stopping the way a run does when something appears. Use it for any walk you would otherwise make with six key presses. Strong players use it three to six times as often as the rest.
-
-At the prompt you move the cursor, then press `.` to go. Typing a map symbol jumps to the next one on screen: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination.
+`_` automatically travels a path to a distant destination. At the prompt move the cursor, then press `.` to travel. Or type a map symbol to go straight to it: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination.
 
 {{scene:travel}}
 
