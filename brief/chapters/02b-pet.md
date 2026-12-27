@@ -13,6 +13,8 @@ About seven in ten players have a pet with them on the top levels, and more than
 
 {{figure:pet-accompany}}
 
+Pet keepers should know how to manage pets at stairs, how pets respond to curses, how pets swipe store items, and how a pet can help in combat. Tips below.
+
 The pet is not lost at the stairs: when it is beside you as you go down, it comes along about 95 times in 100. It is lost because you did not wait for it.
 
 ### Wait for the pet at the stairs
