@@ -82,6 +82,6 @@ For rings, a sink names many types and costs you the ring ([Fountains and sinks]
 
 *Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
 
-Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. It is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
+Ascenders examine objects on the floor about twice as often as near-ascenders and three times as often as ordinary players. Call a scroll by its price and you’ll recognize the next one you see.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

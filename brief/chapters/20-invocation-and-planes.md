@@ -69,17 +69,19 @@ Death can drain maximum HP even through magic resistance. Pestilence makes you s
 
 ### One last look
 
-A Tourist reached Astral on turn 51,273. On turn 51,321 she survived a killing blow from Famine. Eight turns later she killed Famine. Forty-six turns after that, she ascended.
+On Astral, Brudee the Tourist survived a blow from Famine that should have killed her. Eight turns later she killed Famine.
 
-Among the last messages of her game, one line matters more than the blows.
+Brudee still had to find the right altar.
 
 > There is a high altar to The Lady (neutral) here.
 
-She was neutral. Which altar is yours? The three alignments change places every game. Get next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
+The Lady was her goddess. Brudee offered the Amulet and ascended.
+
+Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
 
 **Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
 
-One in six heroes who reached Astral still missed ascension. Some escaped in celestial disgrace. Check before you offer. Stand on your altar, type `#offer` and choose the Amulet of Yendor.
+One in six heroes who reached Astral still missed ascension. Take one last look. When you’re sure, stand on your altar, type `#offer` and choose the Amulet of Yendor.
 
 > An invisible choir sings, and you are bathed in radiance...
 

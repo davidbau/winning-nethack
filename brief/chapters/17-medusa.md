@@ -18,7 +18,7 @@ LEFT OUT as unverified: whether the near-ascenders who dug down later came back 
 
 {{figure:medusa-crossing}}
 
-*Ascenders cross mostly by levitation and a blindfold; weaker players more often dig down or go without a plan.*
+*Winners often put on a blindfold and levitate across. Near-ascenders were about twice as likely to dig down.*
 
 Put on a blindfold before you reach her island and cross by levitation or flying. Almost everyone who gets this far kills Medusa, at about turn 30,000, and few die on her level. What matters is how you cross.
 
@@ -28,11 +28,11 @@ Medusa is generated asleep on the down stairs, in all four versions of the level
 
 Her gaze turns you to stone if she can see you, you can see her, you are not asleep and you do not resist stoning. A blindfold or being blind stops it, because you cannot see her; so does stone resistance. Reflection turns the gaze back on her and kills her, but only if she can see you: if you are invisible and she cannot see invisible, the gaze bounces harmlessly and she lives. Eating her corpse turns you to stone.
 
-Levitation gets you over the water but keeps you off the stairs: with a ring, boots or anything else that makes you float, you cannot go down. Take it off first, or cross by flying, which does not have that restriction.
+**Land before you try the stairs.** Levitation gets you across the water but keeps you floating above the steps. If you flew across, you can go straight down.
 
 Every version has jellyfish in the water. Three have giant eels, and one of those a kraken as well; the fourth has six electric eels beside the arrival island and a titan. An eel grabs on one hit in ten, and the next hit drowns you if you are not swimming, breathing under water or breathless. Levitation does not help once you are held. A greased cloak, or an oilskin cloak, makes the eel slip off (the grease wears off one time in two).
 
 Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1 in 4 in the other), levitation boots (the reverse), a blessed +2 scimitar half the time and a sack half the time. The statue stands on Medusa's square, so you reach it by killing her first; break it with force bolt or a pick-axe. The shield is cursed and +0.
 
-Digging down on the up-stairs island is possible: the floor is not hard. You skip Medusa and drop to the level below at a random spot, but any climb back up comes out on her island with the water between you and the up stairs. Weaker players do this about twice as often as ascenders.
+You can dig down on the island where you arrive. Remember where that leaves you on the way back up. You’ll emerge on Medusa’s island, with the water still to cross.
 

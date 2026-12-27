@@ -23,7 +23,7 @@ By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have 
 
 ### Speed
 
-Be very fast, not just fast. A fast hero gets an extra move on one turn in three. A very fast hero gets one on two turns in three: five moves for every three turns, against four. Intrinsic speed is only fast: most fighters gain it at experience level 7, and Monks and Samurai start with it.
+Over three turns a **fast** hero averages four moves. A **very fast** hero gets five. Most fighters become fast at experience level 7. Monks and Samurai start that way.
 
 Very fast comes from speed boots (often the first special piece an ascender puts on), from blue dragon scale mail (new in this version) or briefly from a potion of speed or a wand of speed monster zapped at yourself.
 
@@ -39,4 +39,4 @@ The usual sources are silver dragon scale mail, an amulet of reflection and a sh
 
 ### Free action
 
-This is the one with the biggest gap after speed. A ring of free action or orange dragon scale mail (new in this version) stops you from being frozen by a gelatinous cube, a paralysis chest trap, a potion of paralysis or sleeping, a monster's paralysis spell, and the floating eye's gaze. With it you can melee a floating eye, and a gelatinous cube stops being a way to die.
+With a ring of free action or orange dragon scale mail, you can hit a floating eye without freezing in place. The same protection works against a gelatinous cube’s paralysis, chest paralysis traps, potions of paralysis or sleeping and a monster’s paralysis spell.

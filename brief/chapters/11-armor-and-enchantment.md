@@ -27,7 +27,7 @@ A Tourist enchanted a Hawaiian shirt around turn 4,000. More than 40,000 turns l
 
 **Enchant the shirt.** When you trade mithril for dragon scale mail, the shirt stays on underneath. A T-shirt works just as well.
 
-Of 54 times we saw a winner improve a suit with a scroll, 53 went to dragon scale mail. The exception was cursed banded mail. The scroll freed the wearer to take it off.
+Of the 54 scrolls we saw winners use on body armor, 53 went to dragon scale mail. The exception? Cursed banded mail. The scroll let the wearer take it off.
 
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
 
@@ -53,7 +53,7 @@ For [weapons](#the-weapon) the last safe starting point is +5.
 
 Wear dragon scales alone and read a non-cursed scroll of enchant armor to turn them into mail. A blessed scroll adds a point too.
 
-A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Do it to the iron you will wear for the rest of the game, before you start enchanting.
+To rustproof a favorite piece of iron armor, read a non-cursed scroll of enchant armor while confused. A cursed scroll strips the protection.
 
 ### Test cheap armor before you wear it
 

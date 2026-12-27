@@ -32,7 +32,9 @@ Two giant eels lie beside the bridge, two at the far end, and a shark sits in ea
 
 Play five notes from A to G on a flute, horn or bugle near the drawbridge. **A gear means the right note in the right place. A tumbler means the right note in the wrong place.** If the tune were ABCDE, a guess of ACBFG would give you one gear and two tumblers. Write down each guess and the reply.
 
-Inside, the entry hall holds eight soldiers and a lieutenant, the throne room is behind it, four dragons guard the storerooms and more soldiers hold the towers. The wand is in a locked chest in one of the four corner towers, with a potion of gain level. The only ways to a tower are the long halls along the north and south walls, which open from the throne room by a locked door in the middle of each. The chest's square also has a burned Elbereth and a cursed scroll of scare monster: standing on it works, picking it up turns it to dust.
+Fight through the entry hall to the throne room. Look for a locked door halfway along each of the north and south walls. Both open onto long halls leading to the corner towers.
+
+One of the four towers holds a locked chest with the [wand of wishing](#wishes-and-genocide) and a potion of gain level. On the floor you’ll find a burned Elbereth and a cursed scroll of scare monster. Stand on the scroll. Pick it up and it crumbles.
 
 Five trap doors lie in a hall at the east end of the castle, behind a locked door off the throne room. They drop you to the Valley. Digging down on the Castle floor makes only a pit.
 

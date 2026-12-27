@@ -31,9 +31,13 @@ A blessed potion of full healing can restore up to 400 HP. Drink it at full heal
 
 On the Astral Plane, fighting Death and Famine, she watched her maximum fall from 366 to 231. At 48/231, one drink gave her back 183 lost points, eight new ones and her sight. Three turns later she was down to 55. She drank again, killed Famine and drank a third time.
 
-At The Lady’s high altar she tried once more. “You don't have anything to drink.” She offered the Amulet to The Lady and ascended, 1,424 turns after packing those potions. Two blessed full healings were still in her bag.
+At The Lady’s high altar she tried to drink again.
 
-**When the healing would take you past your maximum, the maximum itself can rise.** Extra healing buys two points uncursed, five blessed. Full healing buys four or eight. Keep a rescue bottle **outside the bag**. If you’re in trouble, drink it now.
+> You don't have anything to drink.
+
+She still had two blessed potions of full healing. Both were in her bag. She offered the Amulet and ascended.
+
+**Keep a rescue bottle outside the bag.** If the healing would take you past your maximum, extra healing raises it by two points uncursed or five blessed. Full healing buys four or eight.
 
 {{field:potion}}
 
@@ -71,7 +75,7 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 ### What to keep {#marker-blank-paper-elbereth}
 
-Just before the five-bottle decision, our hero dropped hallucination and paralysis on neighboring squares, zapped, then picked up gain energy and blessed it. We can’t follow an individual bottle through the zap. We can see which one was worth a dose of holy water.
+Just before sorting out her healing potions, nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it. We can’t tell which bottle became what, but we know which one got the holy water.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 

@@ -23,13 +23,11 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 *Of the games that entered Gehennom, about two in three performed the invocation; the rest all died or quit along the descent, spread over many levels.*
 
-Do not pray in Gehennom. Your god "can't help you" here and almost always smites you instead. Elbereth does nothing here either. Go in with fire resistance and plan to survive without either.
+**Don’t pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
 ### What Gehennom does to you
 
 Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. The median ascender enters the Valley around turn 37,000.
-
-A prayer here angers your god unless your alignment record is above zero and a Luck-adjusted roll comes up zero. In practice it does not work.
 
 A fire trap can take points off your maximum HP. Fire resistance protects your maximum and cuts the blast to at most one point.
 
@@ -49,7 +47,7 @@ Once you kill the Wizard, random monsters appear twice as often. He can curse yo
 
 Of 378 wins with both kills recorded, 375 took Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
 
-Deaths here spread over the whole descent: some above the Valley, many on the first eleven levels below it, more deeper, and a few at the Sanctum and beyond. Before the invocation the killers are cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus. There is no single level to blame.
+The danger lasts all the way down. Among the killers before the invocation were cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus.
 
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
