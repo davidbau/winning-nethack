@@ -22,13 +22,13 @@ You start with 900 nutrition and burn about one a turn, so Hungry shows up near 
 
 *Share of Hungry spells that run on into Weak, by turn band.*
 
-After turn 30,000 the gap narrows: ascenders let about one spell in seven run on to Weak. When Weak does arrive, a prayer fixes it (see [prayer and Elbereth](#prayer-and-elbereth)).
+When Weak does arrive, a prayer fixes it ([Prayer and Elbereth](#prayer-and-elbereth)).
 
 ### What they carry
 
 Early on, ascenders eat what they kill: newts, lichens and jackals are the first corpses. Lichen corpses never rot, so they are safe to carry.
 
-At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. Food rations are less common (17% against 24%). A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. Other food older than 30 turns goes rotten one time in seven, for everyone.
+At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
 
 ### Corpses
 
