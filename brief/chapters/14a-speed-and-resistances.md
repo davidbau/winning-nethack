@@ -23,19 +23,19 @@ By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have 
 
 ### Speed
 
-Be very fast, not just fast. A fast hero gets an extra move on one turn in three. A very fast hero gets one on two turns in three: five moves for every three turns, against four. Intrinsic speed is only fast: a Valkyrie, Barbarian, Caveman or Knight gains it at experience level 7, an Archeologist at 10, Monks and Samurai start with it.
+Be very fast, not just fast. A fast hero gets an extra move on one turn in three. A very fast hero gets one on two turns in three: five moves for every three turns, against four. Intrinsic speed is only fast: most fighters gain it at experience level 7, and Monks and Samurai start with it.
 
 Very fast comes from speed boots (often the first special piece an ascender puts on), from blue dragon scale mail (new in this version) or briefly from a potion of speed or a wand of speed monster zapped at yourself.
 
 ### Magic resistance
 
-Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest. Magicbane gives it while you wield it.
+Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
 It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the most common first wish after silver: see [Wishes and genocide](#wishes-and-genocide).
 
 ### Reflection
 
-The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games: three in four in one version of the last level, one in four in the other (see [Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze, and turns Medusa's gaze back on her: see [Medusa](#medusa).
+The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games ([Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze and turns Medusa's gaze back on her ([Medusa](#medusa)).
 
 ### Free action
 

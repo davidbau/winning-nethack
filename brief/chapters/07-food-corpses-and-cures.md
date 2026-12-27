@@ -26,25 +26,23 @@ When Weak does arrive, a prayer fixes it ([Prayer and Elbereth](#prayer-and-elbe
 
 ### What they carry
 
-Early on, ascenders eat what they kill: newts, lichens and jackals are the first corpses. Lichen corpses never rot, so they are safe to carry.
-
 At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
 
 ### Corpses
 
-Fresh is safe: a corpse under 30 turns old is always fine. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Do not eat cockatrices (stoned on the first bite, also from a tin), green slime (slimed in 10 turns), the human form of a werecreature (you catch lycanthropy), or dogs and cats (permanent aggravate monster).
+Fresh is safe: a corpse under 30 turns old is always fine. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
-- Floating eye, for telepathy. It is always granted, and 96% of ascenders end with it. Kill it from a distance, or blind, first.
-- Giants, for strength. About half of stone and hill giant corpses give a point or more; fire, frost and storm giants may give their resistance instead. Seven in ten ascenders eat one, typically around turn 21,000, about when near-ascenders do.
+- Floating eye, for telepathy. It is always granted, and 96% of ascenders end with it.
+- Giants, for strength. About half of stone and hill giant corpses give a point or more. Seven in ten ascenders eat one, typically around turn 21,000, about when near-ascenders do.
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
 
 ### Cures
 
-A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of these. Apply it again.
+A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of them. Apply it again.
 
 A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
 
-A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free. Applied toward a wall, it reveals a secret door by its hollow sound.
+A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free.

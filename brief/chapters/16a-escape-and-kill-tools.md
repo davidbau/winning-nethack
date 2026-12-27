@@ -40,7 +40,7 @@ It kills any living monster that does not resist magic; undead, demons and golem
 
 ### Bribing a demon prince
 
-Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom, half that if you are chaotic. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one, half for 149 zorkmids or less.
+Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one.
 
 ### Life saving
 

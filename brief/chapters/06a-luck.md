@@ -24,11 +24,9 @@ Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of 
 
 {{figure:luck}}
 
-Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman), and they are counted above.
-
 ### The luckstone {#the-luckstone}
 
-The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one. Without a stone, Luck moves one point toward zero every 600 turns.
+The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one.
 
 The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
@@ -40,7 +38,6 @@ Up:
 
 - Sacrificing at a co-aligned altar ([Altars](#altars)).
 - Throwing an identified valuable gem to a co-aligned unicorn: +5. Ascenders seldom do it.
-- A full moon: +1 at the start of the game.
 
 Down:
 
@@ -48,7 +45,6 @@ Down:
 - Killing a peaceful: -1, and -2 for a peaceful human if you are lawful or neutral, which also costs you telepathy ("You murderer!").
 - Breaking a mirror: -2.
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
-- Friday the 13th: -1 at the start.
 
 ### Sokoban costs Luck {#sokoban-costs-luck}
 

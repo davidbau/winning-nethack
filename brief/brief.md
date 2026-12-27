@@ -4016,11 +4016,9 @@ Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" role="img" aria-label="Share of ascenders and near-ascenders with a blessed luckstone, Luck 10 or more at the end, and Sokoban rules kept" style="display:block;margin:1.2em auto;max-width:700px;width:100%;height:auto;font-family:'EB Garamond','Garamond','Georgia',serif;"><rect x="250" y="14" width="11" height="11" fill="#6b2c2c" rx="2"/><text x="267.0" y="24.0" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >ascenders</text><rect x="370" y="14" width="11" height="11" fill="#8a8478" rx="2"/><text x="387.0" y="24.0" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >near-ascenders</text><line x1="250.0" x2="250.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="250.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="340.0" x2="340.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="340.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >25%</text><line x1="430.0" x2="430.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="430.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >50%</text><line x1="520.0" x2="520.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="520.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >75%</text><line x1="610.0" x2="610.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="610.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >100%</text><text x="238.0" y="70.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Blessed luckstone carried</text><rect x="250" y="44" width="323.3" height="22" fill="#6b2c2c" rx="2"/><text x="579.3" y="59.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >90%</text><rect x="250" y="70" width="240.8" height="22" fill="#8a8478" rx="2"/><text x="496.8" y="85.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >67%</text><text x="238.0" y="140.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Luck 10 or more at the end</text><rect x="250" y="114" width="288.6" height="22" fill="#6b2c2c" rx="2"/><text x="544.6" y="129.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >80%</text><rect x="250" y="140" width="182.8" height="22" fill="#8a8478" rx="2"/><text x="438.8" y="155.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >51%</text><text x="238.0" y="210.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Sokoban's rules kept</text><rect x="250" y="184" width="240.6" height="22" fill="#6b2c2c" rx="2"/><text x="496.6" y="199.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >67%</text><rect x="250" y="210" width="192.2" height="22" fill="#8a8478" rx="2"/><text x="448.2" y="225.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >53%</text></svg>
 ```
 
-Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman), and they are counted above.
-
 ### The luckstone {#the-luckstone}
 
-The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one. Without a stone, Luck moves one point toward zero every 600 turns.
+The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one.
 
 The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
@@ -4032,7 +4030,6 @@ Up:
 
 - Sacrificing at a co-aligned altar ([Altars](#altars)).
 - Throwing an identified valuable gem to a co-aligned unicorn: +5. Ascenders seldom do it.
-- A full moon: +1 at the start of the game.
 
 Down:
 
@@ -4040,7 +4037,6 @@ Down:
 - Killing a peaceful: -1, and -2 for a peaceful human if you are lawful or neutral, which also costs you telepathy ("You murderer!").
 - Breaking a mirror: -2.
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
-- Friday the 13th: -1 at the start.
 
 ### Sokoban costs Luck {#sokoban-costs-luck}
 
@@ -4080,28 +4076,26 @@ When Weak does arrive, a prayer fixes it ([Prayer and Elbereth](#prayer-and-elbe
 
 ### What they carry
 
-Early on, ascenders eat what they kill: newts, lichens and jackals are the first corpses. Lichen corpses never rot, so they are safe to carry.
-
 At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
 
 ### Corpses
 
-Fresh is safe: a corpse under 30 turns old is always fine. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Do not eat cockatrices (stoned on the first bite, also from a tin), green slime (slimed in 10 turns), the human form of a werecreature (you catch lycanthropy), or dogs and cats (permanent aggravate monster).
+Fresh is safe: a corpse under 30 turns old is always fine. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
-- Floating eye, for telepathy. It is always granted, and 96% of ascenders end with it. Kill it from a distance, or blind, first.
-- Giants, for strength. About half of stone and hill giant corpses give a point or more; fire, frost and storm giants may give their resistance instead. Seven in ten ascenders eat one, typically around turn 21,000, about when near-ascenders do.
+- Floating eye, for telepathy. It is always granted, and 96% of ascenders end with it.
+- Giants, for strength. About half of stone and hill giant corpses give a point or more. Seven in ten ascenders eat one, typically around turn 21,000, about when near-ascenders do.
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
 
 ### Cures
 
-A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of these. Apply it again.
+A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of them. Apply it again.
 
 A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
 
-A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free. Applied toward a wall, it reveals a secret door by its hollow sound.
+A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free.
 
 ## Holy water
 
@@ -6150,19 +6144,19 @@ By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have 
 
 ### Speed
 
-Be very fast, not just fast. A fast hero gets an extra move on one turn in three. A very fast hero gets one on two turns in three: five moves for every three turns, against four. Intrinsic speed is only fast: a Valkyrie, Barbarian, Caveman or Knight gains it at experience level 7, an Archeologist at 10, Monks and Samurai start with it.
+Be very fast, not just fast. A fast hero gets an extra move on one turn in three. A very fast hero gets one on two turns in three: five moves for every three turns, against four. Intrinsic speed is only fast: most fighters gain it at experience level 7, and Monks and Samurai start with it.
 
 Very fast comes from speed boots (often the first special piece an ascender puts on), from blue dragon scale mail (new in this version) or briefly from a potion of speed or a wand of speed monster zapped at yourself.
 
 ### Magic resistance
 
-Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest. Magicbane gives it while you wield it.
+Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
 It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the most common first wish after silver: see [Wishes and genocide](#wishes-and-genocide).
 
 ### Reflection
 
-The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games: three in four in one version of the last level, one in four in the other (see [Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze, and turns Medusa's gaze back on her: see [Medusa](#medusa).
+The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games ([Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze and turns Medusa's gaze back on her ([Medusa](#medusa)).
 
 ### Free action
 
@@ -6600,7 +6594,7 @@ It kills any living monster that does not resist magic; undead, demons and golem
 
 ### Bribing a demon prince
 
-Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom, half that if you are chaotic. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one, half for 149 zorkmids or less.
+Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one.
 
 ### Life saving
 
