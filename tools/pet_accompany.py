@@ -41,6 +41,7 @@ PT = []   # (turn, letter) of pet-only messages (Your X ..., swap places with yo
 RECENT = int(os.environ.get('PET_RECENT', '0'))   # non-d/f/u pets need such a message within this many turns before the descent
 ALLRECENT = os.environ.get('PET_ALLRECENT') == '1'   # d, f, u pets too need a recent pet-only message
 CAND = []; CURGAME = [None]
+END_ON = os.environ.get('PET_END') == '1'; ENDS = []   # per game: the last descent and whether a pet went along (needs EVERY=1)
 ANY = os.environ.get('PET_ANY') == '1'
 POOL = int(os.environ.get('PET_POOL', '0'))
 HT = []   # (turn, letter) of monsters that attack the hero, for the current game
@@ -144,6 +145,7 @@ def main():
         ns += fromstart
         role = pieces[0]['role']
         lin, fd = classify(recs, role, fromstart)
+        if END_ON and EVERY and fd: ENDS.append([role, fd[-1][0], fd[-1][1][0], max(d for d, _ in fd)])   # last descent of the game: depth, pet kind, deepest descent
         if ANY:   # one count per game and level: 1 if any descent from that level had a pet along (original beats new)
             best = {}
             for d, v in fd:
@@ -163,6 +165,7 @@ def main():
     if os.environ.get('PET_DUMP_CAND'): json.dump(CAND, open(os.environ['PET_DUMP_CAND'], 'w'))
     out = {'games_total': ng, 'games_highlight': nh, 'games_highlight_fromstart': ns,
            'by_dlvl': {s: {str(d): dict(stats[(s, d)]) for (sc, d) in sorted(stats) if sc == s} for s in ('all', 'start')}}
+    if END_ON: out['ends'] = ENDS
     out['new_pet_letters'] = dict(NEWLET); out['orig_pet_letters'] = {r + ':' + l: n for (r, l), n in ORIGLET.items()}
     json.dump(out, open(sys.argv[1], 'w'), indent=1)
     print(ng, nh, ns)

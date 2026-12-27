@@ -37,7 +37,7 @@ open('data/pet-accompany.md', 'w').write('\n'.join(md) + '\n')
 W = 700; x0 = 52; x1 = 680; top = 92; H = 190
 NEWC = '#c4a882'
 nb = len(rows); bw = (x1 - x0) / nb
-b = title(W, 'Your pet leaves you quickly', 'Share of games that took a pet down at least once, by level')
+b = title(W, 'Keeping a pet')
 b += f'<rect x="{x0}" y="46" width="11" height="11" fill="{ACCENT}" rx="2"/>' + text(x0 + 16, 56, 'your original pet', 12.5)
 b += f'<rect x="{x0 + 140}" y="46" width="11" height="11" fill="{NEWC}" rx="2"/>' + text(x0 + 156, 56, 'a new pet', 12.5)
 for v in (0, 25, 50, 75, 100):
@@ -53,6 +53,5 @@ for i, r in enumerate(rows):
     if r['dlvl'] in (1, 5, 10, 15) or r['label'] == '20+':
         b += text(x + w / 2, top + H + 15, r['label'], 11, MUTED, 'middle')
 b += text((x0 + x1) / 2, top + H + 33, 'Dlvl the hero goes down from', 12, MUTED, 'middle')
-b += text(x0, top + H + 52, 'Ascender and near-ascender games; one count per game and level; 20+ pools every deeper level.', 11.5, MUTED, style='font-style="italic"')
-open('brief/figures/pet-accompany.svg', 'w').write(svg(W, top + H + 62, b, 'Share of descents accompanied by their original pet or a new pet when going down, by Dlvl'))
+open('brief/figures/pet-accompany.svg', 'w').write(svg(W, top + H + 44, b, 'Share of descents accompanied by their original pet or a new pet when going down, by Dlvl'))
 for r in rows: print(r['dlvl'], r['n'], r['pct_original'], r['pct_new'])
