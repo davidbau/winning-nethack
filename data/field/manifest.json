@@ -1,0 +1,265 @@
+{
+ "note": "Which committed file each field-chart view comes from. order is the order of the chart data. status reduced: rebuilt by tools/field_reduce.py from inputs. status frozen: rows are held here as published, because the per-game event data they came from is not committed (see data/field-notes.md).",
+ "order": [
+  "altar prayer",
+  "dip",
+  "labels",
+  "armor",
+  "weapon",
+  "pack",
+  "belt",
+  "blessed",
+  "list",
+  "ready",
+  "gone",
+  "learn",
+  "cast",
+  "1–5000",
+  "5001–20000",
+  "after 20000",
+  "refresh",
+  "bless",
+  "water",
+  "mix",
+  "marker",
+  "health",
+  "pair",
+  "offhand"
+ ],
+ "views": {
+  "altar prayer": {
+   "home": "water",
+   "status": "frozen",
+   "columns": "[item, matched prayers, games, accounts, median stack, q1, q3, singles, max, -, -]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per prayer matched to the drop of a stack on the altar: game, account, turn, item, stack size, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "dip": {
+   "home": "water",
+   "status": "frozen",
+   "columns": "[type, dips, games, accounts, median stack, q1, q3, singles, max, -, -]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per bless or uncurse dip (light-blue aura): game, account, turn, type name, stack size read from the dip prompt, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "labels": {
+   "home": "water",
+   "status": "frozen",
+   "columns": "[label, scrolls, games, accounts, median stack, q1, q3, singles, max, -, -]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per dipped or blanked scroll stack: game, account, turn, label, stack size, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "armor": {
+   "home": "armor",
+   "status": "frozen",
+   "columns": "[armor, enchant reads, games, accounts, ..., comparable end inventories, matches to same worn type]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per enchant-armor read that improved a piece: game, account, turn, armor type; the last two columns also need each game's final worn armor from the dumplog, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "weapon": {
+   "home": "armor",
+   "status": "frozen",
+   "columns": "[weapon, glows, games, accounts, ...]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per \"glows blue\" weapon event: game, account, turn, displayed weapon name (data/weapons-acq.jsonl is the older corpus and gives different counts), read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "pack": {
+   "home": "potion",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/field-dump-facts.json"
+   ],
+   "extractor": "tools/field_dump_facts.py",
+   "reducer": "pack",
+   "note": "Potion kinds held anywhere in the final inventory, containers included, once per game."
+  },
+  "belt": {
+   "home": "potion",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/field-dump-facts.json"
+   ],
+   "extractor": "tools/field_dump_facts.py",
+   "reducer": "belt",
+   "note": "Potion kinds in the main inventory, containers excluded."
+  },
+  "blessed": {
+   "home": "potion",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/field-dump-facts.json"
+   ],
+   "extractor": "tools/field_dump_facts.py",
+   "reducer": "blessed",
+   "note": "Blessed potion kinds anywhere, plus holy water."
+  },
+  "list": {
+   "home": "spell",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/weapons-dump.json"
+   ],
+   "extractor": "tools/weapons_dump.py",
+   "reducer": "list",
+   "note": "Spells on the final spell list, once per game."
+  },
+  "ready": {
+   "home": "spell",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/weapons-dump.json"
+   ],
+   "extractor": "tools/weapons_dump.py",
+   "reducer": "ready",
+   "note": "Retained with failure at most 30%."
+  },
+  "gone": {
+   "home": "spell",
+   "status": "reduced",
+   "columns": "[name, 0, games, accounts]",
+   "inputs": [
+    "data/weapons-dump.json"
+   ],
+   "extractor": "tools/weapons_dump.py",
+   "reducer": "gone",
+   "note": "Retention reads (gone)."
+  },
+  "learn": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, learn events, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per learn or reread message: game, account, turn, spell name, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "cast": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, casts, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per cast prompt followed within 11 messages by that spell's visible effect: game, account, turn, spell name, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "1–5000": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, casts, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit the cast rows, windowed by turn 1-5000, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "5001–20000": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, casts, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit the cast rows, windowed by turn 5001-20000, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "after 20000": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, casts, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit the cast rows, windowed by turn after 20000, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "refresh": {
+   "home": "spell",
+   "status": "frozen",
+   "columns": "[spell, refreshes, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per reread of a spell that had grown faint: game, account, turn, spell name, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "bless": {
+   "home": "water",
+   "status": "frozen",
+   "columns": "[potion, blessings, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per potion blessed by dip: game, account, turn, potion type, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "water": {
+   "home": "potion",
+   "status": "frozen",
+   "columns": "[potion, dilutions, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per dilution near a dip: game, account, turn, potion type, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "mix": {
+   "home": "potion",
+   "status": "frozen",
+   "columns": "[recipe, mixes, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per potion mix (dip prompt paired with its first result within 11 messages, both orders merged): game, account, turn, recipe, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "marker": {
+   "home": "ink",
+   "status": "frozen",
+   "columns": "[scroll type, write requests, games, accounts]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per scroll type named in a write prompt: game, account, turn, lowercased type, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "health": {
+   "home": "potion",
+   "status": "frozen",
+   "columns": "[potion, drinks that raised max HP, drinks at full HP]",
+   "inputs": [],
+   "extractor": null,
+   "reducer": null,
+   "note": "frozen: extractor not in repo. A new extractor would emit one row per drink at full HP: game, account, turn, potion type, whether max HP rose, read from the ev_dd message tables (~/nao/events/v2/ev_dd/raw/NAME-START*.jsonl; piece layout in tools/v2_spot_pick.py and tools/rx2_*.py)."
+  },
+  "pair": {
+   "home": "saber",
+   "status": "reduced",
+   "columns": "[artifact, games, games with a silver saber off hand]",
+   "inputs": [
+    "data/weapons-dump.json",
+    "data/field-dump-facts.json"
+   ],
+   "extractor": "tools/weapons_dump.py",
+   "reducer": "pair",
+   "note": "Main-hand artifact among two-weapon ascenders with a silver saber in the off hand. Off hand follows handedness. Ties keep start-time order."
+  },
+  "offhand": {
+   "home": "saber",
+   "status": "reduced",
+   "columns": "[off hand, games, two-weapon ascenders]",
+   "inputs": [
+    "data/weapons-dump.json",
+    "data/field-dump-facts.json"
+   ],
+   "extractor": "tools/weapons_dump.py",
+   "reducer": "offhand",
+   "note": "Silver saber against other off-hand weapons among two-weapon ascenders."
+  }
+ }
+}

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Weapons, skills and spells from the dumplogs (ascenders vs near-ascenders).
-usage: weapons_dump.py  -> data/weapons-dump.json
+usage: weapons_dump.py [DUMPLOG_DIR]  -> data/weapons-dump.json (default dir data/weapons-scan/dumplogs)
 Kind/role/skills come from data/kitskills-dump.json (tools/kitskills_dump.py); spells and the wielded weapon are parsed here."""
 import json, re, os
 rows = json.load(open('data/kitskills-dump.json'))
-D = 'data/weapons-scan/dumplogs'
+import sys
+D = sys.argv[1] if len(sys.argv) > 1 else 'data/weapons-scan/dumplogs'
 out = []
 for r in rows:
     f = f"{D}/{r['name']}.{r['start']}.txt"

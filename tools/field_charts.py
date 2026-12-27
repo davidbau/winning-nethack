@@ -3,7 +3,38 @@ from html import escape
 import json
 from pathlib import Path
 
-DATA = json.loads(Path('data/field-charts.json').read_text())
+def load_data():
+    """All views, in the order data/field/manifest.json gives, from the per-chart files in data/field/.
+
+    tools/field_update.py refreshes those files; tools/field_reduce.py shows which views can be rebuilt
+    from committed intermediates."""
+    folder = Path('data/field')
+    held = {}
+    for chart in sorted(folder.glob('*.json')):
+        if chart.name != 'manifest.json':
+            held.update(json.loads(chart.read_text()))
+    return {view: held[view] for view in json.loads((folder / 'manifest.json').read_text())['order']}
+
+
+def check_data(data=None):
+    """Invariants of the chart data, independent of the page."""
+    data = data or DATA
+    for view, rows in data.items():
+        assert rows, view
+    assert sum(n for _, n, _ in data['pair']) == data['offhand'][0][1] == 107
+    assert sum(n for _, n, _ in data['offhand']) == 147
+    for label, n, total in data['health'] + data['pair'] + data['offhand']:
+        assert 0 <= n <= total and total > 0, label
+    for row in data['dip'] + data['labels']:
+        assert 1 <= row[5] <= row[4] <= row[6] <= row[8] and row[7] <= row[1]
+    for row in data['armor']:
+        if row[9] is not None:
+            assert row[10] <= row[9] <= row[2]
+    assert max(data['marker'], key=lambda r: r[1])[0] == 'enchant armor'
+    assert max(data['marker'], key=lambda r: r[2])[0] == 'charging'
+
+
+DATA = load_data()
 CONFIG = {}
 
 
