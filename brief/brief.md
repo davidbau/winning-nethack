@@ -3211,13 +3211,13 @@ Expert in the main weapon separates Rogues (100% against 65% of near-ascenders) 
 
 ### Two weapons
 
-Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand: it adds d20 damage to demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
+Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
 Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands are in [Two weapons, x and X](#two-weapons).
 
 ### Skills
 
-You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap. The first skill reaches its cap around turn 6,000.
+You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap.
 
 ### Spells
 
@@ -3228,9 +3228,7 @@ Ascenders know twice as many spells as near-ascenders (median 21 against 9). The
 - **Metal gloves, helmet and boots** add 6, 4 and 2. A helm of brilliance is glass and adds nothing.
 - **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
 
-Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders.
-
-See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail and enchanting.
+At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders. See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail.
 
 ## Shops
 
