@@ -3708,8 +3708,8 @@
     "Your limbs have turned to stone.",
     "You have turned to stone."
    ],
-   "meaning": "Delayed stoning: you have about five turns.",
-   "next": "Eat a lizard corpse or an acidic corpse, drink acid, or pray if you can. Do it now.",
+   "meaning": "You’re turning to stone.",
+   "next": "Eat a lizard corpse now. If you have none, try an acidic corpse, a potion of acid or a safe prayer.",
    "c": "You are slowing down.",
    "src": [
     "timeout.c:129"
@@ -3725,8 +3725,8 @@
     "Your skin begins to peel away.",
     "You are turning into a green slime."
    ],
-   "meaning": "Sliming (green slime): about ten turns.",
-   "next": "Burn it: wand of fire at yourself, scroll of fire, or fire trap; or pray (not in Gehennom).",
+   "meaning": "You’re turning into green slime.",
+   "next": "Burn it off now. With fire resistance, zap a wand of fire at yourself. Without resistance the blast can kill you. A safe prayer can also cure sliming outside Gehennom.",
    "c": "You are turning a little %s.",
    "src": [
     "timeout.c:381"
@@ -3739,8 +3739,8 @@
    "msgs": [
     "You feel deathly sick."
    ],
-   "meaning": "Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.",
-   "next": "Pray, or apply a unicorn horn, quaff extra healing, or eat a eucalyptus leaf.",
+   "meaning": "You have a fatal illness or food poisoning.",
+   "next": "Drink a non-cursed potion of extra healing or full healing, or apply a non-cursed unicorn horn. If you’re still sick, try again immediately.",
    "c": "You_feel(\"deathly sick.\")",
    "src": [
     "potion.c:154"
@@ -3808,8 +3808,8 @@
     "The pressure on your neck increases.",
     "Your consciousness is fading."
    ],
-   "meaning": "You are strangling: about six turns left.",
-   "next": "Remove the amulet now; pray if cursed.",
+   "meaning": "You’re strangling.",
+   "next": "Remove the amulet now. If it’s cursed, read a non-cursed scroll of remove curse while clearheaded, then take it off. A safe prayer can also save you.",
    "c": "Your %s is becoming constricted.",
    "src": [
     "timeout.c:287"
