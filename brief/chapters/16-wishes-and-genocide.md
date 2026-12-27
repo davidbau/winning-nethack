@@ -41,7 +41,14 @@ Most ascenders get their first wish before the Castle: about two thirds before M
 
 ### The Castle wand and the Amulet
 
-The Castle wand has one charge. A scroll of charging adds one more, so a wand charged before its first zap ends up with two. A second charging always blows it up and a cursed scroll strips it, so you recharge once. Once the wand is at zero each zap has a 1 in 121 chance of wresting a last charge, and the wand turns to dust when it does: stop zapping at zero. See [The Castle](#castle) for where it is.
+The wand in [the Castle](#castle) starts with one charge and can give you **three wishes**. Uncurse it if necessary. Bad Luck can waste a wish. Once you’ve used the first charge, look at the two numbers on the identified wand.
+
+- **`(0:0)`** means empty, never recharged. Read a blessed or uncursed scroll of charging to get one more wish. A cursed scroll wastes your one safe recharge.
+- **`(1:0)`** means empty, already recharged. A second recharge blows it up. Find a quiet spot and keep zapping. Each try costs a turn and has a 1 in 121 chance of giving you the last wish. The wand turns to dust when you succeed.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+mkobj.c initializes spe to 1. objnam.c prints recharged:spe. read.c recharge counts even a cursed attempt and always explodes a second time. Charging before the first use also works (1 becomes 2). zap.c zappable, dozap and zapnodir, include/hack.h WAND_WREST_CHANCE. A cursed wand can backfire and Luck + rn2(5) < 0 wastes the charge.
+Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
 ### Genocide {#genocide-liches-then-sea-monsters-then-h}
 

@@ -38,11 +38,23 @@ A cursed Book gives only scrambled runes. It is cursed about 3% of the time, so 
 
 The invocation opens a way down to Moloch’s temple in the Sanctum. Expect the Wizard to interfere within 12 turns. Kill the high priest and take the Amulet of Yendor. The first time you pick it up, you get a wish.
 
+**Cast before you pick it up.** Once you carry the Amulet, even a 10 Pw spell can fail for lack of power when you have 20. The Amulet drains 1 to 20 Pw first. If that leaves you short, you lose the turn too. Budget 30 Pw to cover both costs.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+spell.c spelleffects_check (1298–1321) checks possession. If you have at least the normal cost, it immediately subtracts rnd(2 * energy), floors Pw at zero and spends the turn even if the second check fails. Having triple the cost covers energy only.
+Cross-check: Companion 3b089ac, lines 9894 and 9997. -->
+
 Climb back to the first level of the Dungeons of Doom. The Amulet blocks level teleport and sometimes defeats ordinary teleport. In Gehennom a mysterious force may put you back on the same level or lower. Keep climbing. Take the upstairs on level one with the Amulet to reach Earth.
 
 ### Finding the portals
 
 Each elemental plane has a magic portal to the next. A portal counts as a trap. A **cursed scroll of gold detection** reveals traps disguised as gold. An uncursed one read while confused detects traps too. Bring several scrolls and note the locations before dismissing the map. You can’t teleport on these planes.
+
+Out of scrolls? **Wield or wear the Amulet.** “Warm” puts the portal within 12 squares in a straight line, “very warm” within eight and “hot” within three. Silence tells you little. The game checks only one turn in 15 on average.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+allmain.c calls amulet each turn with the Amulet. wizard.c amulet checks the neck or primary weapon slot and !rn2(15). include/hack.h distu gives squared distance, tested against 9, 64 and 144.
+Cross-check: Companion 3b089ac, lines 9946–9958. -->
 
 - **Earth.** Dig through the rock from the lower right. You can’t dig down.
 - **Air.** Expect the wind to push you off course.
