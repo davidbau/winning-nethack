@@ -94,7 +94,32 @@ for sp in specs:
     print(sp['id'], 'frames', n0, 'clean', n1, 'relaid out to 80x24', len(fr))
     top = lambda sn: ' '.join(S.text(sn, r) for r in range(3))
     chosen = []
-    if sp['mode'] == 'panels':
+    if sp['mode'] == 'span':
+        # one animation from the first panel pattern to the last: every settled screen between them, thinned to max
+        pats = [re.compile(rx) for rx in sp['panels']]
+        idx, pos = [], 0
+        for pat in pats:
+            k = next((k for k in range(pos, len(fr)) if pat.search(top(fr[k][2]))), None)
+            if k is None:
+                print(sp['id'], 'no frame for', pat.pattern, f'({len(fr)} clean frames)'); idx = None; break
+            idx.append(k); pos = k + 1
+        if idx is None:
+            continue
+        seq, last = [], None
+        for k in range(max(0, idx[0] - sp.get('before', 0)), min(len(fr), idx[-1] + sp.get('after', 1))):
+            t = '\n'.join(S.text(fr[k][2], r) for r in range(len(fr[k][2]['rows'])))
+            if t != last:
+                seq.append((k, fr[k]))
+            last = t
+        mx = sp.get('max', 14)
+        if len(seq) > mx:
+            must = {k for k in idx}
+            rest = [e for e in seq if e[0] not in must]
+            room = max(0, mx - len(must))
+            keep = {rest[int(j * len(rest) / room)][0] for j in range(room)} if room else set()
+            seq = [e for e in seq if e[0] in must or e[0] in keep]
+        chosen = [f for _, f in seq]
+    elif sp['mode'] == 'panels':
         pos = 0
         for rx in sp['panels']:
             pat = re.compile(rx)

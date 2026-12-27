@@ -5,19 +5,15 @@
   "piece": "Eol01-1786861268.ttyrec",
   "t_lo": 11703,
   "t_hi": 11709,
-  "mode": "panels",
+  "mode": "span",
   "panels": [
    "land on the altar",
    "Are you sure you want to pray",
    "glow light blue"
   ],
-  "labels": [
-   "Drop the water on the altar",
-   "Pray",
-   "The water glows"
-  ],
   "caption": "Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.",
-  "alt": "Three terminal screens: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue."
+  "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
+  "max": 14
  },
  {
   "id": "altar-conversion",
@@ -25,19 +21,15 @@
   "piece": "Nestorix-1785227214.ttyrec",
   "t_lo": 4759,
   "t_hi": 4766,
-  "mode": "panels",
+  "mode": "span",
   "panels": [
    "What do you want to sacrifice",
    "sense a conflict",
    "There is an altar to"
   ],
-  "labels": [
-   "Offer a fresh corpse on the other god's altar",
-   "The god notices",
-   "The altar is yours"
-  ],
   "caption": "A level 8 hero offers a fresh corpse on a cross-aligned altar and wins the conflict: the altar changes hands.",
-  "alt": "Terminal screens showing the sacrifice prompt, the message about a conflict between gods, and the altar after conversion."
+  "alt": "Animation showing the sacrifice prompt, the message about a conflict between gods, and the altar after conversion.",
+  "max": 14
  },
  {
   "id": "credit-cloning",
@@ -45,21 +37,16 @@
   "piece": "beginnerplayer-1787381954.ttyrec",
   "t_lo": 3120,
   "t_hi": 3160,
-  "mode": "panels",
+  "mode": "span",
   "panels": [
    "put 136 gold pieces into the bag",
    "established 730 zorkmids credit",
    "large cat picks up a bag",
    "price is deducted from your credit"
   ],
-  "labels": [
-   "Gold goes into a bag",
-   "The bag is dropped in the shop: credit",
-   "The cat carries the bag away",
-   "The credit pays for goods"
-  ],
   "caption": "A bag with gold in it counts as credit in a shop, and a pet can carry the bag out and back.",
-  "alt": "Four terminal screens of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit."
+  "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
+  "max": 14
  },
  {
   "id": "pet-theft",
@@ -67,19 +54,15 @@
   "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
   "t_lo": 519,
   "t_hi": 540,
-  "mode": "panels",
+  "mode": "span",
   "panels": [
    "kitten picks up a scroll",
    "kitten drops a scroll",
    "A - a scroll labeled HAPAX"
   ],
-  "labels": [
-   "The kitten picks up shop goods",
-   "It drops them outside",
-   "The hero picks them up, unpaid for nothing"
-  ],
   "caption": "The hero stands at the door; the kitten carries a scroll out of the shop and drops it.",
-  "alt": "Three terminal screens of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it."
+  "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
+  "max": 14
  },
  {
   "id": "takauji",
