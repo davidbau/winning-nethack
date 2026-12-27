@@ -33,7 +33,7 @@ Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-
 
 ### Two weapons
 
-Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
+Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
 A Valkyrie's saber, capped at Basic, hits at minus 7 whatever her two-weapon skill: to-hit uses the lower of the two. Commands: [Two weapons, x and X](#two-weapons).
 
@@ -43,6 +43,5 @@ Ascenders know twice as many spells as near-ascenders (median 21 against 9). Eve
 
 - **Metal body armor** adds your role's penalty: a Valkyrie with Wisdom 18 fails force bolt 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
 - **Shields** bigger than a small shield divide your chance by four.
-- **Healing spells** get a role bonus, so a fighter casts healing first.
 
 At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%). See [Armor and enchantment](#armor-and-enchantment).
