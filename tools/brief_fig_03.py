@@ -8,7 +8,7 @@ d = json.load(open(os.path.join(ROOT, 'data/v2/shopgold2-tables.json')))
 levels = list(range(2, 15)); panels = []; marks = set()
 for pi, (kind, name) in enumerate((('ascended', 'Ascenders'), ('near', 'Near-ascenders'))):
     dl = d['dlvl'][kind]; rows = []
-    for key, lab, vmax, fmt in (('buy_items_per1k', 'items bought', 2.4, '{:.1f}'), ('sell_items_per1k', 'items sold', 2.4, '{:.1f}'), ('pet_thefts', 'pet thefts (count)', 22, '{:.0f}')):
+    for key, lab, vmax, fmt in (('buy_items_per1k', 'items bought', 2.4, '{:.1f}'), ('sell_items_per1k', 'items sold', 2.4, '{:.1f}'), ('buy_gold_per1k', 'zorkmids spent', 200, '{:.0f}'), ('sell_gold_per1k', 'zorkmids earned', 200, '{:.0f}'), ('pet_thefts', 'pet thefts (count)', 22, '{:.0f}')):
         vals = []
         for L in levels:
             r = dl.get(str(L))
@@ -19,6 +19,6 @@ for pi, (kind, name) in enumerate((('ascended', 'Ascenders'), ('near', 'Near-asc
     total_games = d['bands'][kind]['all']['games_observed']
     panels.append((f'{name} (n={total_games} games with observed shop levels)', rows, foot, 'turns observed (k)'))
 svg = heatstrip(panels, [str(L) for L in levels], 'Shopping by dungeon level, per 1,000 observed turns',
-                'Loop windows removed. Buy and sell are rates; the theft row is the number of pet thefts of shop goods (not a rate).',
+                'Loop windows removed. Buying and selling are rates, in items and in zorkmids; the theft row is the number of pet thefts of shop goods (not a rate).',
                 marks=marks, note='Counts are lower bounds: only turns where the recording shows the purse are observed.')
 open(os.path.join(ROOT, 'brief/figures/shops-by-dlvl.svg'), 'w').write(svg)

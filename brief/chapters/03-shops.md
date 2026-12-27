@@ -1,6 +1,7 @@
 ## Shops
 
 <!-- audit
+2026-12-26 chart gained zorkmids spent and earned per 1,000 observed turns (buy_gold_per1k, sell_gold_per1k in data/v2/shopgold2-tables.json, loop windows removed; colour scale to 200). Ascenders by Dlvl 2 to 9 spent 170, 97, 65, 62, 141, 97, 38, 42 and earned 195, 94, 65, 48, 184, 111, 5, 0; Dlvl 11 to 14 almost nothing (a few single purchases). Single big purchases make the deeper cells noisy.
 2026-12-26 numbers from data/shopgold2-summary.md and shopgold2-tables.json (credit-loop windows removed, the corrected tables; the earlier shopbag and gold tables are superseded), data/petshop-summary.md, data/armorbuy-summary.md, data/credclone-summary.md, data/loopwatch-rounds.md. Cohort: 334 ascender and 460 near-ascender recorded games; rates are per 1,000 observed turns (turns where the recording shows the purse), so counts are lower bounds; intervals are 90%, resampling accounts.
 2026-12-26 mechanics checked in nethack-c/upstream/src:
 - shk.c sellobj: gold lying inside a container dropped in a shop goes through donate_gold and becomes credit whether or not the shopkeeper buys anything; a shopkeeper with no cash offers credit at 90% of the price (offer*9/10).

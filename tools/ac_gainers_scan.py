@@ -7,7 +7,7 @@ ttyrecs, one process per shard.  PLAN.json comes from ac_gainers_plan.py.
 
 The reader follows v3_pace_scan.py: escape sequences become '|', the status line fields T: Dlvl: Xp: AC: are matched in
 the text, and a T that jumps is ignored unless eight consistent values follow.  The scan of a piece stops at turn
-STOP_T (16,000).  Per piece it records, each with the status (T, Xp, AC, Dlvl) last seen:
+STOP_T (40,000; env ACG_STOP_T).  Per piece it records, each with the status (T, Xp, AC, Dlvl) last seen:
   ac   [[T, AC], ...]   every change of the status-line AC
   xl   [[T, Xp], ...]   every change of Xp
   snaps  inventory screens.  A run of "x - item" rows (a menu) is one screen; its class headers (Weapons, Armor, ...)
@@ -39,14 +39,15 @@ import bz2, json, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ac_gainers_lib as L
 
-STOP_T = 16000
+STOP_T = int(os.environ.get('ACG_STOP_T', '40000'))
 ESC = re.compile(rb'\x1b\[[0-9;?]*[A-Za-z]|\x1b[()][A-Z0-9]|\x1b[=>78]|[\x0e\x0f\x08]')
-RX = re.compile(
+RX_HEAD = re.compile(
     rb'(?P<T> T:(?P<Tn>\d+))|(?P<D>Dlvl:(?P<Dn>\d+))|(?P<X>Xp:(?P<Xn>\d+))|(?P<A>AC:(?P<An>-?\d+))'
     rb'|(?P<ROW>(?:^|[|\s])(?P<L>[a-zA-Z$#]) - \|?(?P<IT>[a-zA-Z0-9+\-"\'][^|\r\n]{1,110}))'
     rb'|(?P<HDR>(?<![A-Za-z/])(?:Weapons|Armor|Comestibles|Tools|Rings|Wands|Potions|Scrolls|Spellbooks|Gems/Stones|Gems|Amulets|Coins|Iron balls|Chains|Boulders/Statues|Venom)(?![A-Za-z]))'
-    rb'|(?P<END>\((?:end|(?P<E1>\d+) of (?P<E2>\d+))\))'
-    rb'|(?P<EVAP>Your (?P<EI>[^|.!?]{3,70}?) violently glows?(?: (?P<EC>silver|black))? for a while, then evaporates)'
+    rb'|(?P<END>\((?:end|(?P<E1>\d+) of (?P<E2>\d+))\))')
+MSG_ALT = (
+    rb'(?P<EVAP>Your (?P<EI>[^|.!?]{3,70}?) violently glows?(?: (?P<EC>silver|black))? for a while, then evaporates)'
     rb'|(?P<GLOW>Your (?P<GI>[^|.!?]{3,70}?) (?P<GV>violently )?glows?(?: (?P<GC>silver|black))? for a (?P<GD>moment|while))'
     rb'|(?P<MERGE>(?P<MI>[A-Za-z][^|.!?]{3,60}?) merges and hardens)'
     rb'|(?P<REW>rewarded for thy devotion)|(?P<GEN>selfless generosity is deeply appreciated)|(?P<CHEAP>Cheapskate\.)'
@@ -58,6 +59,8 @@ RX = re.compile(
     rb'|(?P<OFF>You (?:finish taking off|were wearing) (?P<OF>[^|]{3,110}?)\.)'
     rb'|(?P<DRESS>You finish your dressing maneuver)'
     rb'|(?P<PET>(?P<PN>[A-Za-z][^|.]{2,40}?) picks up (?P<PI>[^|.]{3,110})\.)')
+RX = re.compile(RX_HEAD.pattern + b'|' + MSG_ALT)
+RX_MSG = re.compile(MSG_ALT)
 END = (b'You die...', b'Do you want your possessions identified', b'You ascend to the status', b'You escaped the dungeon')
 TAIL = 400
 CHUNK = 4 << 20
@@ -114,6 +117,30 @@ class Scan:
         if len(rows) >= 2 or worn:
             self.snaps.append({'T': g['T'], 'xp': g['Xp'], 'ac': g['AC'], 'dlvl': g['D'], 'type': typ,
                                'n_rows': len(rows), 'hdr': sorted(hdr), 'worn': worn})
+
+    def handle_msg(self, m):
+        if m.group('EVAP'):
+            self.emit('glow', s(m.group('EI')), s(m.group('EC')) or '-', 'violently', 'while', 'evap')
+        elif m.group('GLOW'):
+            self.emit('glow', s(m.group('GI')), s(m.group('GC')) or '-', 'violently' if m.group('GV') else '',
+                      s(m.group('GD')), '')
+        elif m.group('MERGE'):
+            self.emit('merge', s(m.group('MI')))
+        elif m.group('REW'): self.emit('rew')
+        elif m.group('GEN'): self.emit('gen')
+        elif m.group('CHEAP'): self.emit('cheap')
+        elif m.group('PIOUS'): self.emit('pious')
+        elif m.group('OFFER'): self.emit('offer')
+        elif m.group('SPELL'): self.emit('spellprot', s(m.group('SPELL'))[:40])
+        elif m.group('WISH'): self.emit('wish', s(m.group('WISH')))
+        elif m.group('BOUGHT'): self.emit('bought', s(m.group('BI')), int(m.group('BP')))
+        elif m.group('WEAR'): self.emit('wear', s(m.group('WE')))
+        elif m.group('OFF'): self.emit('off', s(m.group('OF')))
+        elif m.group('DRESS'): self.emit('dress')
+        elif m.group('PET'):
+            it = s(m.group('PI'))
+            if L.find_armor(it)[0] is not None:
+                self.emit('petpick', s(m.group('PN')), it)
 
     def feed(self, text, limit, base):
         """Handle matches starting before limit.  base = absolute offset of text[0].  Returns True when done."""
@@ -185,28 +212,7 @@ class Scan:
                 continue
             if self.T is None:
                 continue
-            if m.group('EVAP'):
-                self.emit('glow', s(m.group('EI')), s(m.group('EC')) or '-', 'violently', 'while', 'evap')
-            elif m.group('GLOW'):
-                self.emit('glow', s(m.group('GI')), s(m.group('GC')) or '-', 'violently' if m.group('GV') else '',
-                          s(m.group('GD')), '')
-            elif m.group('MERGE'):
-                self.emit('merge', s(m.group('MI')))
-            elif m.group('REW'): self.emit('rew')
-            elif m.group('GEN'): self.emit('gen')
-            elif m.group('CHEAP'): self.emit('cheap')
-            elif m.group('PIOUS'): self.emit('pious')
-            elif m.group('OFFER'): self.emit('offer')
-            elif m.group('SPELL'): self.emit('spellprot', s(m.group('SPELL'))[:40])
-            elif m.group('WISH'): self.emit('wish', s(m.group('WISH')))
-            elif m.group('BOUGHT'): self.emit('bought', s(m.group('BI')), int(m.group('BP')))
-            elif m.group('WEAR'): self.emit('wear', s(m.group('WE')))
-            elif m.group('OFF'): self.emit('off', s(m.group('OF')))
-            elif m.group('DRESS'): self.emit('dress')
-            elif m.group('PET'):
-                it = s(m.group('PI'))
-                if L.find_armor(it)[0] is not None:
-                    self.emit('petpick', s(m.group('PN')), it)
+            self.handle_msg(m)
         return False
 
 
@@ -239,6 +245,47 @@ def scan_ttyrec(path):
     return sc
 
 
+def scan_jsonl(path):
+    """rawN message table (curses and odd-size pieces): messages with the status fields shown with them.  No inventory
+    screens, so only the AC and XL series and the message events are filled."""
+    sc = Scan()
+    for line in open(path):
+        line = line.strip()
+        if not line:
+            continue
+        r = json.loads(line)
+        if r.get('k') != 'm':
+            continue
+        t = r.get('t')
+        if t is not None:
+            if sc.T is None:
+                sc.T = t; sc.first_T = t
+            elif sc.T <= t <= sc.T + 3000:
+                sc.T = t
+        if sc.T is None:
+            continue
+        if r.get('d') is not None:
+            sc.D = r['d']; sc.maxD = max(sc.maxD, sc.D)
+        if r.get('xl') is not None and r['xl'] != sc.Xp:
+            sc.Xp = r['xl']; sc.xl.append([sc.T, sc.Xp])
+        if r.get('ac') is not None and r['ac'] != sc.AC:
+            sc.AC = r['ac']; sc.ac.append([sc.T, sc.AC])
+            for e in sc.pending_ac:
+                e.append(sc.AC)
+            sc.pending_ac = []
+        x = r.get('x') or ''
+        if x:
+            xb = x.encode('latin-1', 'replace')
+            for m in RX_MSG.finditer(xb):
+                sc.handle_msg(m)
+            mm = re.match(rb'^([a-zA-Z$#]) - (.+\.)$', xb.strip())
+            if mm and L.find_armor(s(mm.group(2)))[0] is not None:
+                sc.ev.append(['got', sc.T, sc.Xp, sc.AC, sc.D, s(mm.group(2))[:110]])
+        if sc.T >= STOP_T:
+            break
+    return sc
+
+
 def main(out, planf, shard, nshard):
     P = json.load(open(planf))['pieces']
     done = set()
@@ -250,10 +297,10 @@ def main(out, planf, shard, nshard):
             if i % nshard != shard or p['id'] in done:
                 continue
             try:
-                sc = scan_ttyrec(p['path'])
+                sc = scan_ttyrec(p['path']) if p.get('reader', 'tty') == 'tty' else scan_jsonl(p['path'])
             except Exception as e:
                 sys.stderr.write('ERR %s %r\n' % (p['id'], e)); continue
-            rec = {k: p[k] for k in ('id', 'key', 'name', 'group', 'role', 'turns')}
+            rec = {k: p[k] for k in ('id', 'key', 'name', 'group', 'role', 'turns')}; rec['reader'] = p.get('reader', 'tty')
             rec.update({'first_T': sc.first_T, 'last_T': sc.T, 'maxD': sc.maxD, 'ac': sc.ac, 'xl': sc.xl,
                         'snaps': sc.snaps, 'ev': sc.ev})
             fo.write(json.dumps(rec, separators=(',', ':')) + '\n'); fo.flush()
