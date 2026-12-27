@@ -24,11 +24,11 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 ### Wand of teleportation
 
-Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. Sokoban and other no-teleport levels block it.
+Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13.
 
 ### Ring of conflict
 
-Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after: it costs extra nutrition.
+Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after.
 
 ### Charging
 
@@ -36,7 +36,7 @@ Ascenders read charging at a median of turn 30,000, mostly on the wand of death,
 
 ### Wand of death
 
-It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces, so stand where it cannot come back, or wear magic resistance or reflection.
+It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces: stand where it cannot come back.
 
 ### Bribing a demon prince
 
