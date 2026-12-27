@@ -937,12 +937,12 @@ Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests
   function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
   function mkBtns(opts,get,set){var d=document.createElement('span'),bs={};d.style.cssText='display:inline-flex;vertical-align:middle;';
     opts.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.textContent=VARS[k].short||VARS[k].label;
-      b.style.cssText='font:inherit;font-size:14px;padding:2px 9px;margin:0;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;'+(i?'margin-left:-1px;':'border-radius:3px 0 0 3px;');
+      b.style.cssText='font:inherit;font-size:14px;padding:2px 7px;margin:0;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;'+(i?'margin-left:-1px;':'border-radius:3px 0 0 3px;');
       if(i==opts.length-1)b.style.borderRadius='0 3px 3px 0';
       b.onclick=function(){if(b.disabled)return;set(k);render();};d.appendChild(b);bs[k]=b;});
     d.sync=function(){opts.forEach(function(k){var b=bs[k],on=get()==k;b.style.background=on?'#6b2c2c':'#f5f0e8';b.style.color=on?'#fff':(b.disabled?'#b5ab98':'#1a1a1a');b.style.cursor=b.disabled?'default':'pointer';});};
     d.bs=bs;return d;}
-  function lab(t,child){var l=document.createElement('label');l.style.cssText='display:inline-block;margin:0 14px 6px 0;white-space:nowrap;font-size:15px;';l.appendChild(document.createTextNode(t+' '));l.appendChild(child);return l;}
+  function lab(t,child){var l=document.createElement('label');l.style.cssText='display:inline-block;margin:0 10px 6px 0;white-space:nowrap;font-size:15px;';l.appendChild(document.createTextNode(t+' '));l.appendChild(child);return l;}
   function chk(text,col,get,set){var l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=get();c.onchange=function(){set(c.checked);render();};
     l.style.cssText='margin-right:14px;white-space:nowrap;font-size:15px;cursor:pointer;';c.style.marginRight='4px';l.appendChild(c);
     if(col){var s=document.createElement('span');s.style.cssText='display:inline-block;width:16px;height:3px;background:'+col+';vertical-align:middle;margin-right:5px;';l.appendChild(s);}
@@ -951,7 +951,7 @@ Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests
       ysel=mkBtns(YS,function(){return st.y;},function(v){st.y=v;});
   function fixy(){YS.forEach(function(k){ysel.bs[k].disabled=(k==st.x);});xsel.sync();ysel.sync();}
   var r1=document.createElement('div'),r2=document.createElement('div');r1.style.marginBottom='6px';
-  r1.appendChild(lab('Across',xsel));r1.appendChild(document.createElement('br'));r1.appendChild(lab('Up',ysel));
+  r1.appendChild(lab('Across',xsel));r1.appendChild(lab('Up',ysel));
   GROUPS.forEach(function(g){r2.appendChild(chk(g.label,g.col,function(){return st.on[g.id];},function(v){st.on[g.id]=v;}));});
   r2.appendChild(chk('Middle half',null,function(){return st.band;},function(v){st.band=v;}));
   ctl.appendChild(r1);ctl.appendChild(r2);
