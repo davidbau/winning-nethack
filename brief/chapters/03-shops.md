@@ -20,7 +20,7 @@ Left out as unverified: that a shopkeeper charges nothing for goods a pet carrie
 
 *Ascenders shop on Dlvl 2 to 8 and hardly at all below 10; pet thefts pile up on Dlvl 2.*
 
-Your pet will sometimes walk out of a shop with goods, and that is the cheapest thing a shop will ever give you. Stand outside the door and let the pet shop alone.
+The cheapest way to shop is to stand outside the door and let your pet go in alone.
 
 Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 9, rarely on Dlvl 10 to 14, and almost never deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something.
 

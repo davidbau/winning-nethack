@@ -14,11 +14,11 @@ Mechanics checked in 5.0 source:
 - Travel (cmd.c dotravel, dotravel_target): up to max(COLNO, ROWNO) = 80 moves per command, nopick set so nothing is picked up on the way, interrupted like a run; farlook (pager.c dolook) returns ECMD_OK, so it takes no time.
 -->
 
-The options you set do not separate players who win from those who do not. In the nethackrc files players publish there is no difference in autopickup, autoopen, autodig, pickup types, showing experience, highlighting the pet or the number pad. The one thing that shows up is a list of autopickup exceptions, which about a quarter of ascenders keep and few ordinary players do. What separates them is how often they use a few commands.
+The settings players publish look much alike. One exception stands out. About a quarter of ascenders’ files list items to pick up or leave behind automatically, compared with 6% of ordinary players’ files. Watch the players at the keyboard and the differences are easier to see.
 
-**Travel.** An ascender opens the travel prompt about ten times in every thousand turns, once per hundred. Ordinary players do it about once. In about six of every ten travel prompts, ascenders and others alike, a key is `<` or `>`: the stairs are the usual destination, and ascenders simply go there with `_` `<` `.` instead of walking. The same trick works for `_` (altar), `{` and `^`, and pressing the symbol again jumps to the next one on the map.
+**Travel.** In 1,000 turns a typical ascender opens the travel prompt about ten times. An ordinary player opens it about once. Both groups reach for `<` or `>` on six trips in ten. If the cursor lands on the wrong staircase, press the same key again.
 
-**Farlook.** Ascenders look at things three to five times as often as other players, and the look costs no time. Nine in ten looks are `;` followed by a few cursor moves, reading the line at the top of the screen, which names whatever is under the cursor after every key, then Escape. When ascenders use a hotkey, `m` (nearest monster) is two and a half times as common as `o` (nearest object), mostly late in the game when the screen is crowded.
+**Farlook.** Ascenders look around three to five times as often. Try it in a crowded room. Press `;`, then `m` to find the nearest monster. Move the cursor and watch the top line change with every keystroke. Press Escape when you’ve seen enough. You haven’t spent a turn.
 
 **Overview and naming.** Ascenders open `^O` a few times in a game and name things far more: seven in ten ascender accounts call a potion or monster something, against half of ordinary players, and the typical ascender does it ten times as often. See [Naming things](#naming).
 

@@ -24,17 +24,13 @@
 2026-12-26 two-weapon paragraph rewritten; checked: u_init.c skill tables (two-weapon max: Archeologist and Barbarian Basic, Knight/Tourist/Valkyrie Skilled, Rogue/Samurai Expert; other roles none), weapon.c weapon_hit_bonus (-9/-7/-5/-3) and weapon_dam_bonus (-3/-1/0/+1) using the lower of two-weapon and weapon skill, wield.c can_twoweapon and TWOWEAPOK.
 -->
 
-There are a couple of things about the game that you should know.
-
-First: strong players use a handful of commands much more often than beginners.
+You’ve cleared a level and want to get back to the upstairs. How many keys do you press? Try three. Type `_` to travel, `<` to find the stairs and `.` to go.
 
 {{figure:command-rates}}
 
 *How often each command is used by strong players compared to average play.*
 
-Each of these commands is discussed below.
-
-The second thing to know: experienced players use a detailed nethackrc file to warn you about danger and to tune autopickup so that bad items stay out of your pack. Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines and shows the turn count.
+Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It highlights danger messages, color-codes blessed and cursed items, draws connected walls and shows the turn count.
 
 {{figure:rc-screen}}
 
@@ -42,11 +38,13 @@ The file is plain text, so change any line you disagree with. When two autopicku
 
 ### Picking up items
 
-The `@` command toggles autopickup, which speeds you up by picking items up as soon as you walk onto them. In the nethackrc we provide, autopickup is customized to pick up useful, lightweight items when unburdened while avoiding dangerous pickups. Two special cases it avoids are scare monster scrolls and unidentified gray stones.
+Press `@` to toggle autopickup. Our settings let you scoop up light, useful items as you walk. Two things are worth leaving underfoot.
 
-**Scare monster scrolls.** Laid on the ground, a scare monster scroll makes adjacent monsters (but not `@`) flee, and unlike [Elbereth](#attacking-from-elbereth-erases-it) it does not get scuffed and it works in Gehennom. The catch is that the scroll is fragile, crumbling to dust the second time it is picked up (one more if blessed, one less if cursed). So do not autopickup it, and carry it in a bag to avoid putting it on the floor by accident.
+**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you don’t drop it by mistake.
 
-**Gray stones.** Most unidentified gray stones are **flint** (worthless; hobbits' sling stacks of three or more), but one may be a **touchstone** (rub a gem on it: a real gem leaves a colored streak, glass only scratches), a **luckstone** (the prize, since it freezes your Luck and adds 3; the Mines' End one is never cursed) or a **loadstone** (always cursed, 500 weight, and it cannot be dropped). So kick each one first with `^D` toward open floor: a loadstone only goes "Thump!", the others slide, and you can `#name` that kind of stone "safe".
+**Gray stones.** Kick one toward open floor with `^D` before you pick it up. If it slides, `#name` that kind of stone “safe.” If you hear “Thump!” leave it alone. A cursed loadstone weighs 500 and you can’t drop it.
+
+A hobbit’s stack of sling stones is usually flint. A touchstone can tell gems from glass. The one you want is the [luckstone at Mines’ End](#the-mines-and-minetown).
 
 ### Travel: type `_` {#travel}
 
