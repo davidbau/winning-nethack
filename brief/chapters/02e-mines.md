@@ -66,6 +66,12 @@ Which payment improved AC? Only the first. The second bought temporary clairvoya
 
 **Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” doesn’t promise a gain.
 
+Don’t round up to 6,072. At three times the lower quote you’ve passed the price of protection and the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusive to 3X exclusive reach the protection loop. Use the displayed X, which includes the loose-gold multiplier. do_wear.c find_ac subtracts u.ublessed. Outside Gehennom, pray.c prayer_done type 0 calls gods_upset then angrygods, which zeros u.ublessed before rolling punishment. A prayer that merely fails to fix a minor trouble is different.
+Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
+
 Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
 
 ### Mines' End

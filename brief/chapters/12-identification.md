@@ -28,6 +28,12 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 
 At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
+If you decide to read an unknown scroll, **keep a hard helmet on**. An uncursed scroll of earth can drop a boulder on your head. A metal helmet cuts the blow to at most 2 HP. A cursed scroll of earth ignores the helmet. Test only at good health and outside [Sokoban](#sokoban).
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+read.c seffect_earth checks ceiling and level, calls sokoban_guilt and drops on the reader only if unblessed. It passes !scursed as helmet_protects to drop_boulder_on_player, which caps damage at 2 only with a hard helmet. do_wear.c hard_helmet accepts metallic or crackable helmets. Assumes ordinary form and no engulfment.
+Cross-check: Companion 3b089ac, Practical Identification, lines 5715–5728, including the cursed exception in the audit. -->
+
 Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
 ::: print-only

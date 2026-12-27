@@ -2836,6 +2836,12 @@ At turn 120, with 4 HP left, can you pray? What if you’re just Hungry?
 
 **At 4 HP, the timer lets you pray. If you’re just Hungry, it’s too soon.** You start with a hidden prayer timeout of 300. Each turn knocks off one. Serious trouble lets you pray with 200 left, minor trouble with 100 left. So Weak qualifies around turn 100, Hungry around turn 200 and a healthy hero around turn 300.
 
+**Don’t spend a prayer on Hungry alone.** Away from an altar, at zero Luck, you can pray on time and still go hungry. Weak counts as serious trouble, so the very same prayer can feed you. Eat if you can.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+pray.c in_trouble checks WEAK before HUNGRY. can_pray sets the timer cutoffs (200 major, 100 minor). In pleased, off an altar at Luck 0 the action roll is 1 or 2. Neither fixes a minor trouble. Low alignment can reduce it further. This concerns relief, separate from whether prayer is premature.
+Cross-check: Companion 3b089ac, Divine Relations, lines 4599–4610. -->
+
 Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
 
 After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
@@ -2843,6 +2849,12 @@ After a successful prayer, allow about 1,000 turns before the next. Bad Luck or 
 Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
+
+Press `E`, write **Elbereth** with your fingers, then check the floor with `:`. About one dust inscription in four comes out wrong. Even a perfect *Elbereth* won’t work if you’ve added it to an old message. Give it a square of its own.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+cmd.c commands E and colon. engrave.c doengrave rolls 1/25 per non-space character in dust even unimpaired. Eight letters give a 27.9% chance of at least one reroll, slightly less of a wrong spelling since a replacement can match. monmove.c onscary calls sengr_at with strict matching. engrave.c compares the entire completed engraving ignoring case.
+Cross-check: Companion 3b089ac, Engravings and Elbereth, lines 2706–2715 and 2815. -->
 
 Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,100 to 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
 
@@ -3174,6 +3186,12 @@ Which payment improved AC? Only the first. The second bought temporary clairvoya
 
 **Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” doesn’t promise a gain.
 
+Don’t round up to 6,072. At three times the lower quote you’ve passed the price of protection and the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusive to 3X exclusive reach the protection loop. Use the displayed X, which includes the loose-gold multiplier. do_wear.c find_ac subtracts u.ublessed. Outside Gehennom, pray.c prayer_done type 0 calls gods_upset then angrygods, which zeros u.ublessed before rolling punishment. A prayer that merely fails to fix a minor trouble is different.
+Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
+
 Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
 
 ### Mines' End
@@ -3283,6 +3301,12 @@ Shops matter in the first third of the game and hardly at all after it. Strong p
 ### Buying and selling
 
 A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
+
+**Buy food before you’re hungry.** The shop doubles a ration’s base price when you’re Hungry and triples it when you’re Weak. The surcharge depends on how hungry you are when you pick it up.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+shk.c getprice, FOOD_CLASS, multiplies the food component by u.uhs only when the shop sells. include/hack.h sets HUNGRY to 2 and WEAK to 3. addtobill and add_one_tobill use get_cost on pickup. Other price adjustments can round the final quote.
+Cross-check: Companion 3b089ac, Provisions and Dining, lines 6217–6222. -->
 
 Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
 
@@ -5764,6 +5788,12 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 ```
 
 At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
+
+If you decide to read an unknown scroll, **keep a hard helmet on**. An uncursed scroll of earth can drop a boulder on your head. A metal helmet cuts the blow to at most 2 HP. A cursed scroll of earth ignores the helmet. Test only at good health and outside [Sokoban](#sokoban).
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+read.c seffect_earth checks ceiling and level, calls sokoban_guilt and drops on the reader only if unblessed. It passes !scursed as helmet_protects to drop_boulder_on_player, which caps damage at 2 only with a hard helmet. do_wear.c hard_helmet accepts metallic or crackable helmets. Assumes ordinary form and no engulfment.
+Cross-check: Companion 3b089ac, Practical Identification, lines 5715–5728, including the cursed exception in the audit. -->
 
 Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 

@@ -6,6 +6,12 @@ At turn 120, with 4 HP left, can you pray? What if you’re just Hungry?
 
 **At 4 HP, the timer lets you pray. If you’re just Hungry, it’s too soon.** You start with a hidden prayer timeout of 300. Each turn knocks off one. Serious trouble lets you pray with 200 left, minor trouble with 100 left. So Weak qualifies around turn 100, Hungry around turn 200 and a healthy hero around turn 300.
 
+**Don’t spend a prayer on Hungry alone.** Away from an altar, at zero Luck, you can pray on time and still go hungry. Weak counts as serious trouble, so the very same prayer can feed you. Eat if you can.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+pray.c in_trouble checks WEAK before HUNGRY. can_pray sets the timer cutoffs (200 major, 100 minor). In pleased, off an altar at Luck 0 the action roll is 1 or 2. Neither fixes a minor trouble. Low alignment can reduce it further. This concerns relief, separate from whether prayer is premature.
+Cross-check: Companion 3b089ac, Divine Relations, lines 4599–4610. -->
+
 Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
 
 After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
@@ -13,6 +19,12 @@ After a successful prayer, allow about 1,000 turns before the next. Bad Luck or 
 Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
+
+Press `E`, write **Elbereth** with your fingers, then check the floor with `:`. About one dust inscription in four comes out wrong. Even a perfect *Elbereth* won’t work if you’ve added it to an old message. Give it a square of its own.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+cmd.c commands E and colon. engrave.c doengrave rolls 1/25 per non-space character in dust even unimpaired. Eight letters give a 27.9% chance of at least one reroll, slightly less of a wrong spelling since a replacement can match. monmove.c onscary calls sengr_at with strict matching. engrave.c compares the entire completed engraving ignoring case.
+Cross-check: Companion 3b089ac, Engravings and Elbereth, lines 2706–2715 and 2815. -->
 
 Humans, elves, minotaurs, shopkeepers, guards, uniques and blind or peaceful monsters ignore Elbereth, and it does nothing in Gehennom or the endgame. If you attack from the square and the target would have respected it, the engraving is erased and you lose 5 alignment. Strong players first engrave it around turn 1,100 to 1,200, mostly on Dlvl 1 to 10, as a way to stop for a breath.
 

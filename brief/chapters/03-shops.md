@@ -28,6 +28,12 @@ Shops matter in the first third of the game and hardly at all after it. Strong p
 
 A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
 
+**Buy food before you’re hungry.** The shop doubles a ration’s base price when you’re Hungry and triples it when you’re Weak. The surcharge depends on how hungry you are when you pick it up.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+shk.c getprice, FOOD_CLASS, multiplies the food component by u.uhs only when the shop sells. include/hack.h sets HUNGRY to 2 and WEAK to 3. addtobill and add_one_tobill use get_cost on pickup. Other price adjustments can round the final quote.
+Cross-check: Companion 3b089ac, Provisions and Dining, lines 6217–6222. -->
+
 Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
 
 What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
