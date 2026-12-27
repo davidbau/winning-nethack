@@ -3266,7 +3266,13 @@ Winners finish with a median of 21 spells on the list, near-ascenders nine. Try 
 
 One Ranger learned healing around turn 3,000 and detect monsters around 10,000. At turn 28,585 the Ranger learned identify, then went back over those first two books. Magic missile came nearly 12,000 turns later.
 
-Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it doesn’t renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip, but don’t waste readings. The print eventually fades.
+Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it doesn’t renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip.
+
+**Apply the book** (`a`) to check the print without using up a reading. A fresh book gives you four readings if you learn the spell once and refresh it three times. “Extremely faded” can mean you have one left or none. Try it at camp while you can still fetch a spare.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+apply.c flip_through_book (sighted, sober, ordinary spellbook) caps the label index at MAX_SPELL_STUDY (3, include/spell.h). In spell.c learn, a spell already on the list blanks the book above 3 prior studies, a new spell at 3 or more.
+Cross-check: Companion 3b089ac, Spellcasting, lines 8326–8332. -->
 
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
 
@@ -4295,7 +4301,17 @@ Drinking holy water cures sickness (food poisoning and illness) and lycanthropy.
 2026-12-26 chapter reduced to the companion's Sokoban solutions (mazesofmenace/spoilers/companion.md; credit in the blockquote). The earlier ascender analysis, figure and prose are saved in brief/old/09-sokoban-analysis.md: there was little contrast between ascenders and others. Flip buttons and coordinate hover: template.html sokobanFlip, style.css.
 -->
 
-If you win the bag of holding, **check what you’re putting in it.** Another bag of holding, a charged bag of tricks or a charged wand of cancellation can blow it up. Keep unidentified wands out.
+A charged wand of cancellation will blow up your bag of holding **even if you put the wand in a sack first**. Carry that sack separately. Keep unidentified wands, other bags of holding and charged bags of tricks out too.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+pickup.c mbag_explodes checks nested contents. For a charged wand of cancellation rn2(1 << depth) <= depth is certain at depths 0 and 1. Empty wands of cancellation and empty bags of tricks are exempt.
+Cross-check: Companion 3b089ac, lines 7140–7179. -->
+
+Bless the bag to cut the weight of its contents from half to a quarter. If you suddenly stagger under twice their normal weight, suspect a curse. **Uncurse the bag before opening it.** Each time you open a cursed bag, each stack inside has a 1 in 13 chance of vanishing. Keep a remedy outside.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+mkobj.c weight rounds up the reduced contents weight and adds the bag separately. pickup.c use_container calls boh_loss before the menu. is_boh_item_gone rolls once per direct object, including a whole stack or a container.
+Cross-check: Companion 3b089ac, lines 7140–7179. -->
 
 ### Sokoban Solutions
 
