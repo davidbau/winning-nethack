@@ -32,7 +32,7 @@ A marker is the most popular [second, third and fourth wish](#wishes-and-genocid
 
 ### Enchant armor, charging and genocide
 
-Charging turns up in the most winning games. [Enchant armor](#armor-and-enchantment) gets the most requests. A marker takes one recharge. You may be wearing seven pieces of armor.
+If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners asked for enchant armor most often. Charging turned up in the most games.
 
 {{field:ink}}
 
@@ -40,7 +40,7 @@ Save some ink for [gold detection on the planes](#finding-the-portals). It’s o
 
 ### Ink runs out: write the expensive one first
 
-A marker starts with 30 to 99 charges. A scroll costs between half its base price and just under the full price, rolled at random:
+A new marker has 30 to 99 charges. The low number below lets you start. The high number guarantees enough ink to finish.
 
 | scroll | ink |
 |---|---|
@@ -50,9 +50,9 @@ A marker starts with 30 to 99 charges. A scroll costs between half its base pric
 | scare monster, teleportation | 10 to 19 |
 | genocide | 15 to 29 |
 
-Your marker has 12 charges. You can start enchant armor, but a roll of 13, 14 or 15 will cost you the paper and the last of the ink. The low number lets you start. The high number guarantees enough ink to finish.
+Your marker reads `(0:12)`. The 0 means you can still recharge it. The 12 means you have 12 charges left. Even if you know how to write charging, only five of the eight possible ink costs fit. Roll 13, 14 or 15 and you lose the blank and every drop of ink.
 
-**Keep 15 charges in reserve** if you’ll have to write your own scroll of charging. Use blessed paper with an uncursed marker. Read the scroll on the marker itself. It takes one recharge in its lifetime, so check the first number in the identified marker’s `(0:12)`. A 1 there means you’ve used your chance.
+Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of charging and choose the marker. Once the first number is 1, you’ve used its only recharge.
 
 {{scene:marker-write}}
 
@@ -65,7 +65,5 @@ An uncursed marker keeps the blessing on a blank scroll. Think twice before usin
 ### Making blank paper
 
 To make blank paper, dip expendable scrolls in water. One dip blanks the stack. Keep your useful scrolls dry and check the [fountain risks](#holy-water) first.
-
-Blank a stack in one dip. Bless it in one more.
 
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->

@@ -4162,7 +4162,7 @@ Your first bottle is the expensive one. Once you have it, you can make a dozen m
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-Half the observed batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
+**Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks we saw winners bless was ten. For [enchant armor](#armor-and-enchantment) it was two.
 
 ```{=html}
 <details class="wn" id="wn-water"><summary><span class="title">How many scrolls per dip?<small></small></span><span class="row"><span>blank paper</span><span class="track"><i style="width:100.00%"></i></span><b>10</b></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:20.00%"></i></span><b>2</b></span><span class="row"><span>genocide</span><span class="track"><i style="width:10.00%"></i></span><b>1</b></span><span class="key">Median pile for three scroll types</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
@@ -5198,7 +5198,7 @@ A marker is the most popular [second, third and fourth wish](#wishes-and-genocid
 
 ### Enchant armor, charging and genocide
 
-Charging turns up in the most winning games. [Enchant armor](#armor-and-enchantment) gets the most requests. A marker takes one recharge. You may be wearing seven pieces of armor.
+If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners asked for enchant armor most often. Charging turned up in the most games.
 
 ```{=html}
 <details class="wn" id="wn-ink"><summary><span class="title">Which scrolls do winners try to write?<small></small></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:100.00%"></i></span><b>286</b></span><span class="row"><span>charging</span><span class="track"><i style="width:70.98%"></i></span><b>203</b></span><span class="row"><span>identify</span><span class="track"><i style="width:46.50%"></i></span><b>133</b></span><span class="key">Requests · Some fail or are cancelled.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
@@ -5208,7 +5208,7 @@ Save some ink for [gold detection on the planes](#finding-the-portals). It’s o
 
 ### Ink runs out: write the expensive one first
 
-A marker starts with 30 to 99 charges. A scroll costs between half its base price and just under the full price, rolled at random:
+A new marker has 30 to 99 charges. The low number below lets you start. The high number guarantees enough ink to finish.
 
 | scroll | ink |
 |---|---|
@@ -5218,9 +5218,9 @@ A marker starts with 30 to 99 charges. A scroll costs between half its base pric
 | scare monster, teleportation | 10 to 19 |
 | genocide | 15 to 29 |
 
-Your marker has 12 charges. You can start enchant armor, but a roll of 13, 14 or 15 will cost you the paper and the last of the ink. The low number lets you start. The high number guarantees enough ink to finish.
+Your marker reads `(0:12)`. The 0 means you can still recharge it. The 12 means you have 12 charges left. Even if you know how to write charging, only five of the eight possible ink costs fit. Roll 13, 14 or 15 and you lose the blank and every drop of ink.
 
-**Keep 15 charges in reserve** if you’ll have to write your own scroll of charging. Use blessed paper with an uncursed marker. Read the scroll on the marker itself. It takes one recharge in its lifetime, so check the first number in the identified marker’s `(0:12)`. A 1 there means you’ve used your chance.
+Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of charging and choose the marker. Once the first number is 1, you’ve used its only recharge.
 
 ```{=html}
 <div class="scene anim " id="scene-marker-write" role="img" aria-label="Animation of writing a scroll with a magic marker." data-delays='[1.2, 1.2, 0.54, 0.35, 0.89, 0.35, 0.35, 0.35, 1.2]' data-key="8"><pre class="frame">d - 2 uncursed scrolls of blank paper.--More--<span class="cur" style="color:#c8c8c8"> </span>                                
@@ -5443,8 +5443,6 @@ An uncursed marker keeps the blessing on a blank scroll. Think twice before usin
 
 To make blank paper, dip expendable scrolls in water. One dip blanks the stack. Keep your useful scrolls dry and check the [fountain risks](#holy-water) first.
 
-Blank a stack in one dip. Bless it in one more.
-
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
 
 ## Armor and enchantment
@@ -5476,15 +5474,17 @@ You’re wearing mithril over a Hawaiian shirt. Which piece deserves your first 
 
 A Tourist enchanted a Hawaiian shirt around turn 4,000. More than 40,000 turns later the hero ascended in a blessed +4 Hawaiian shirt.
 
-The suit has competition. The shirt gets a slot of its own. Wear a T-shirt or Hawaiian shirt under your suit and start enchanting pieces you expect to keep. Of 54 times we saw a winner improve a suit with a scroll, 53 went to dragon scale mail. The odd one out was cursed banded mail. The scroll also freed the wearer to take it off.
+**Enchant the shirt.** When you trade mithril for dragon scale mail, the shirt stays on underneath. A T-shirt works just as well.
+
+Of 54 times we saw a winner improve a suit with a scroll, 53 went to dragon scale mail. The exception was cursed banded mail. The scroll freed the wearer to take it off.
 
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
+
+Rank by games to see how many heroes chose each piece. One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 ```{=html}
 <details class="wn" id="wn-armor"><summary><span class="title">Which armor gets enchanted?<small></small></span><span class="row"><span>cloak of magic resistance</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>speed boots</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>Hawaiian shirt</span><span class="track"><i style="width:86.36%"></i></span><b>19</b></span><span class="key">Winning games with a glow after reading a scroll.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
-
-Check the ranking by games. One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 ### Getting the scroll onto the right piece {#everyone-strips-ascenders-read-more}
 

@@ -27,7 +27,7 @@ Your first bottle is the expensive one. Once you have it, you can make a dozen m
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-Half the observed batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
+**Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks we saw winners bless was ten. For [enchant armor](#armor-and-enchantment) it was two.
 
 {{field:water}}
 
