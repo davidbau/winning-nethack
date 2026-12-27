@@ -43,7 +43,8 @@ def summ(vals):
     return {'median': statistics.median(vals), 'mean': round(statistics.fmean(vals), 3), 'q1': q1, 'q3': q3, 'n': len(vals)}
 
 
-def main(scan_glob, xlogf, out_json, out_md, planf=None):
+def build_games(scan_glob, xlogf):
+    """Returns (GAMES, skip, skipped, recs): GAMES['start'|'chain'] = [(account, group, turns, {checkpoint: fields})]."""
     xl = rawn.load_xlog(xlogf)
     n1000 = collections.Counter(r['name'] for r in xl if int(r['turns']) >= 1000)
     n100 = collections.Counter(r['name'] for r in xl if int(r['turns']) >= 100)
@@ -84,6 +85,11 @@ def main(scan_glob, xlogf, out_json, out_md, planf=None):
                     v = list(v); v[5] = max(v[5], base); ck[c] = v
             base = max(base, r['maxD_end']); last = r['last_T']
         GAMES['chain'].append((r0['name'], r0['group'], r0['turns'], ck))
+    return GAMES, skip, skipped, recs
+
+
+def main(scan_glob, xlogf, out_json, out_md, planf=None):
+    GAMES, skip, skipped, recs = build_games(scan_glob, xlogf)
     res = {'checkpoints': CK, 'modes': {}, 'meta': {
         'scan_pieces': len(recs), 'games_with_a_start_piece': len(GAMES['start']), 'skipped': dict(skipped), 'capped_accounts': len(skip),
         'headline': 'median across accounts of per-account medians; quartiles and mean across the same account medians',
