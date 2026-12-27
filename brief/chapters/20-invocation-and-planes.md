@@ -28,15 +28,15 @@ Walk the passages, covering the squares you missed on the first trip. When the g
 
 Stand on that square with the Bell, the Candelabrum and the Book of the Dead out of their bags. Check that none is cursed.
 
-1. Light the Candelabrum with all seven candles attached. Lighting it elsewhere halves its remaining burn time.
-2. Ring the Bell of Opening. An empty Bell needs charging.
-3. Read the Book within four turns of ringing.
+1. Apply the Candelabrum with `a` to light all seven candles. Lighting it elsewhere halves its remaining burn time.
+2. Apply the Bell of Opening with `a` to ring it. An empty Bell needs charging.
+3. Read the Book with `r` within four turns of ringing.
 
 “A chill runs down your spine” means you’re missing something. If “something is amiss,” check the light and the Bell before trying again. Be ready to fight the dead.
 
 A cursed Book gives only scrambled runes. It is cursed about 3% of the time, so check before you carry it down.
 
-When the invocation succeeds the way down opens to the Sanctum, the temple of Moloch. The high priest there carries the Amulet: kill him and take it. The first time you pick it up it gives a wish. After the invocation the Wizard's interference begins again, within 2 to 12 turns for the first one, then every 50 to 249.
+The invocation opens a way down to Moloch’s temple in the Sanctum. Expect the Wizard to interfere within 12 turns. Kill the high priest and take the Amulet of Yendor. The first time you pick it up, you get a wish.
 
 Climb back to the first level of the Dungeons of Doom. The Amulet blocks level teleport and sometimes defeats ordinary teleport. In Gehennom a mysterious force may put you back on the same level or lower. Keep climbing. Take the upstairs on level one with the Amulet to reach Earth.
 

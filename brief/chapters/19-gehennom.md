@@ -31,23 +31,23 @@ Gehennom is the long middle of the game: about fourteen thousand turns for the m
 
 A prayer here angers your god unless your alignment record is above zero and a Luck-adjusted roll comes up zero. In practice it does not work.
 
-Fire traps cost maximum hit points unless you resist fire; with resistance the damage is a point or two and the maximum stays. Ascenders were burned by lava far less often than near-ascenders.
+A fire trap can take points off your maximum HP. Fire resistance protects your maximum and cuts the blast to at most one point.
 
 Demons summon help. While a demon lord or prince is on the level you can’t count on teleportation. In the Valley it never works. [Set aside a bribe](#bribing-a-demon-prince) before you meet Asmodeus.
 
 You can dig down on every Gehennom level except the Valley, the Wizard's and Vlad's tower levels, the level with the vibrating square, and the Sanctum. Bring a pick-axe or a wand of digging for the mazes, and a way over lava.
 
-Four princes can be paid off: Geryon, Dispater, Baalzebub and Asmodeus. They are generated peaceful and invisible. A prince asks for a share of your gold, from about 1 to 80 percent of it, up to 100 percent in his own lair, and half that if you are chaotic like him. If you carry no gold he turns hostile at once, and if you wield Excalibur or Demonbane he is hostile anyway. A prince who is paid vanishes. So carry a modest amount of gold, not none and not your fortune.
+Keep some gold **outside your bag** for Geryon, Dispater, Baalzebub and Asmodeus. A prince asks for 1% to 80% of your loose gold, or 21% to 100% at home. If you share his alignment, halve the demand. Pay and he vanishes. If the demand rounds down to zero, he attacks. Put away Excalibur or Demonbane before you meet him. If you’re deaf, he’ll demand more than you have.
 
-The Wizard's tower is reached by a magic portal on one of the fake Wizard levels, in its upper left, which puts you on the tower's lowest floor. The Wizard and the Book of the Dead are at the top. The walls cannot be dug or walked through. The Book is cursed only about 3% of the time, so you can usually pick it up and read it.
+**Visit Vlad before you kill the Wizard.** Look for stairs leading up to Vlad’s tower on the ninth through thirteenth levels of Gehennom, counting the Valley as the first. Get the Candelabrum and search the chests for candles. You need seven. Apply the candles with `a` to attach them. Save the flame for the [vibrating square](#what-the-game-does-to-you-1).
 
-The Candelabrum is in Vlad's tower, a branch that rises from Gehennom level 9 to 13 counting the Valley as the first. Four to eight wax and four to eight tallow candles lie in chests there.
+The way into the Wizard’s tower is a magic portal in the upper left of one of the fake Wizard levels. It puts you on the bottom floor. Climb to the top for the Book of the Dead. Leave this errand until last.
 
-Once the Wizard has died, or after the invocation, he sends something at you every 50 to 249 turns: curses on your items, nasties, aggravation, his own return. Random monsters also appear twice as often as they did below the Castle.
+Once you kill the Wizard, random monsters appear twice as often. He can curse your gear, summon monsters, wake them up or come back himself. After the first interruption, expect another every 50 to 249 turns. The invocation starts the harassment even if you’ve spared him.
 
 ### What the numbers say
 
-Nearly everyone destroys Vlad before killing the Wizard. From the Valley, the median ascender destroys Vlad after about 8,100 turns, kills the Wizard after about 14,200 and performs the invocation a couple of hundred turns later.
+Of 378 wins with both kills recorded, 375 took Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
 
 Deaths here spread over the whole descent: some above the Valley, many on the first eleven levels below it, more deeper, and a few at the Sanctum and beyond. Before the invocation the killers are cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus. There is no single level to blame.
 
