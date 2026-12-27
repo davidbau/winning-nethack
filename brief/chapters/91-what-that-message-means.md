@@ -25,20 +25,16 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *You are turning a little green.* Sliming (green slime): about ten turns.
 - *You feel deathly sick.* Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.
 - *Your neck is becoming constricted.* You are strangling: about six turns left.
-- *You feel feverish.* You caught lycanthropy from a were creature's bite.
-- *You have a sad feeling for a moment, then it passes.* Your pet died out of your sight.
 
 **Sounds of the level**
 
 - *You hear a strange wind.* The Oracle is on this level.
-- *You hear bubbling water.* There is a fountain on this level.
 - *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
 - *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
 
 **Prayer and altars**
 
 - *You are surrounded by a shimmering light.* The prayer will succeed: you are invulnerable while it lasts.
-- *You feel that <god> is displeased.* The prayer was too early or your alignment or Luck was poor: you got a warning, not a blow.
 
 **Wands, potions and scrolls**
 
