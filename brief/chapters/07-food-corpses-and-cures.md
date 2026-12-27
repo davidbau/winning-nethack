@@ -26,7 +26,7 @@ After turn 30,000 the gap narrows: ascenders let about one spell in seven run on
 
 ### What they carry
 
-Early on, ascenders eat what they kill: newts, lichens and jackals are the first corpses. They keep eating corpses to the end of the game. Lichen corpses never rot, so they are safe to carry.
+Early on, ascenders eat what they kill: newts, lichens and jackals are the first corpses. Lichen corpses never rot, so they are safe to carry.
 
 At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. Food rations are less common (17% against 24%). A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. Other food older than 30 turns goes rotten one time in seven, for everyone.
 

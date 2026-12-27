@@ -20,11 +20,11 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 Most players pick up a gray stone without testing it, ascenders included. Kick first.
 
-A loadstone is always created cursed, and a cursed loadstone cannot be dropped. It weighs 500, so for almost everyone a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a luckstone kicked at a wall or a closed door also says "Thump!". A martial artist with very high Strength can shift a loadstone, so for them "it moved" is not proof. A pet is a second test: it walks over an uncursed stone and avoids a cursed one, and every loadstone is cursed.
+A loadstone is always created cursed, and a cursed loadstone cannot be dropped. It weighs 500, so for almost everyone a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a luckstone kicked at a wall or a closed door also says "Thump!". A pet is a second test: it avoids a cursed stone, and every loadstone is cursed.
 
 The price tells these apart too. An unidentified luckstone is quoted at 60 (or 80 on one stone in four), a touchstone at 45 (or 60), a loadstone or a flint at 1 (Charisma 11 to 15). A shopkeeper buys gray stones at half base.
 
-At Mines' End in the Mimic of the Mines, four of the gray stones are mimics and one is a real loadstone, besides the luckstone. Kick before you pick up ([The Mines and Minetown](#the-mines-and-minetown)).
+At Mines' End in the Mimic of the Mines, one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
 
 ### Read prices before you read scrolls
 
@@ -72,7 +72,7 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 ### The engrave test
 
-Engrave with each unknown wand, with a dust engraving already on the floor to read the results. Do it somewhere safe: each test spends a charge, a wand at zero can be wrested for a last one, and lightning blinds you for up to 50 turns. Messages sort the wands into the groups you need:
+Engrave with each unknown wand, with a dust engraving already on the floor to read the results. Each test spends a charge, and lightning blinds you for up to 50 turns. Messages sort the wands into the groups you need:
 
 - digging, fire and lightning name themselves
 - "bugs slow down" or "speed up": slow monster or speed monster; "bugs stop moving": sleep or death
@@ -80,7 +80,7 @@ Engrave with each unknown wand, with a dust engraving already on the floor to re
 - "engraving vanishes": cancellation, make invisible or teleportation; the engraving changing: polymorph
 - no message: opening, locking, probing, undead turning, nothing
 
-Light, create monster, enlightenment and the others in that group are used up as if you had zapped them, and a wand of wishing would give you a wish. Without an existing engraving you lose the vanishing and polymorph tests, so write one first. A cursed wand explodes one engraving in a hundred.
+Light, create monster and enlightenment work as if zapped, and a wand of wishing would give you a wish. Without an existing engraving you lose the vanishing and polymorph tests, so write one first.
 
 ### Rings: use a sink if there is one
 
@@ -92,5 +92,5 @@ A ring dropped down a sink names many ring types by what the sink does, and cost
 
 *Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
 
-Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. Nothing shows that naming makes anyone win, but it is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
+Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. It is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
