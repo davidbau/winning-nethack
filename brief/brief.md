@@ -3226,7 +3226,7 @@ At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop th
 Check your row above. If your role can fight with two weapons, save a captain’s silver saber. Put your artifact in your main hand. A second artifact will resist, but an ordinary silver saber makes a fine partner. What did winners pair with a silver saber most often? Another silver saber, Grayswandir.
 
 ```{=html}
-<details class="wn" id="wn-saber"><summary><span class="title">What goes in the other hand?<small></small></span><span class="row"><span>Silver saber</span><span class="track"><i style="width:72.79%"></i></span><b>73%</b></span><span class="row"><span>Other weapons</span><span class="track"><i style="width:27.21%"></i></span><b>27%</b></span><span class="key">Dual-wielding winners · See the main weapons paired with a saber.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
+<details class="wn" id="wn-saber"><summary><span class="title">What goes in the other hand?<small></small></span><span class="row"><span>Silver saber</span><span class="track"><i style="width:72.79%"></i></span><b>73%</b></span><span class="row"><span>Other weapons</span><span class="track"><i style="width:27.21%"></i></span><b>27%</b></span><span class="key">Of 147 dual wielders · Open for the 107 saber pairings.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
 
 Even at +0, silver adds 1d20 damage against demons, vampires and shades. Bless the saber for another 1d4 against demons and undead. Enchantment improves the ordinary hit against everything. Of 107 off-hand sabers at ascension, 98 were +6 or +7.
@@ -5201,7 +5201,7 @@ A marker is the most popular [second, third and fourth wish](#wishes-and-genocid
 Charging turns up in the most winning games. [Enchant armor](#armor-and-enchantment) gets the most requests. A marker takes one recharge. You may be wearing seven pieces of armor.
 
 ```{=html}
-<details class="wn" id="wn-ink"><summary><span class="title">What do winners write?<small></small></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:100.00%"></i></span><b>286</b></span><span class="row"><span>charging</span><span class="track"><i style="width:70.98%"></i></span><b>203</b></span><span class="row"><span>identify</span><span class="track"><i style="width:46.50%"></i></span><b>133</b></span><span class="key">Requests by name · Switch to games to see which scroll leads.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
+<details class="wn" id="wn-ink"><summary><span class="title">Which scrolls do winners try to write?<small></small></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:100.00%"></i></span><b>286</b></span><span class="row"><span>charging</span><span class="track"><i style="width:70.98%"></i></span><b>203</b></span><span class="row"><span>identify</span><span class="track"><i style="width:46.50%"></i></span><b>133</b></span><span class="key">Requests · Some fail or are cancelled.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
 
 Save some ink for [gold detection on the planes](#finding-the-portals). It’s one of the cheapest scrolls you can write.
@@ -5481,7 +5481,7 @@ The suit has competition. The shirt gets a slot of its own. Wear a T-shirt or Ha
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
 
 ```{=html}
-<details class="wn" id="wn-armor"><summary><span class="title">Which armor gets enchanted?<small></small></span><span class="row"><span>cloak of magic resistance</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>speed boots</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>Hawaiian shirt</span><span class="track"><i style="width:86.36%"></i></span><b>19</b></span><span class="key">Winning games · Check which pieces were still worn at the end.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
+<details class="wn" id="wn-armor"><summary><span class="title">Which armor gets enchanted?<small></small></span><span class="row"><span>cloak of magic resistance</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>speed boots</span><span class="track"><i style="width:100.00%"></i></span><b>22</b></span><span class="row"><span>Hawaiian shirt</span><span class="track"><i style="width:86.36%"></i></span><b>19</b></span><span class="key">Winning games with a glow after reading a scroll.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
 
 Check the ranking by games. One hero accounted for 15 of the 44 helm of brilliance enchantments.
@@ -5904,7 +5904,7 @@ At The Lady’s high altar she tried once more. “You don't have anything to dr
 **When the healing would take you past your maximum, the maximum itself can rise.** Extra healing buys two points uncursed, five blessed. Full healing buys four or eight. Keep a rescue bottle **outside the bag**. If you’re in trouble, drink it now.
 
 ```{=html}
-<details class="wn" id="wn-potion"><summary><span class="title">Drinking at full HP<small></small></span><span class="row"><span>Extra healing</span><span class="track"><i style="width:71.48%"></i></span><b>71%</b></span><span class="row"><span>Full healing</span><span class="track"><i style="width:47.50%"></i></span><b>48%</b></span><span class="row"><span>Healing</span><span class="track"><i style="width:47.97%"></i></span><b>48%</b></span><span class="key">Share of drinks · Explore bottles kept, blessed or mixed.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
+<details class="wn" id="wn-potion"><summary><span class="title">Drinking at full HP<small></small></span><span class="row"><span>Extra healing</span><span class="track"><i style="width:71.48%"></i></span><b>71%</b></span><span class="row"><span>Full healing</span><span class="track"><i style="width:47.50%"></i></span><b>48%</b></span><span class="row"><span>Healing</span><span class="track"><i style="width:47.97%"></i></span><b>48%</b></span><span class="key">Share of recorded drinks taken at full HP.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
 
 ### Before you dilute a potion
@@ -7006,7 +7006,7 @@ An **ascender** won the game. A **near-ascender** killed Medusa, entered Gehenno
 | Recordings | pieces of screen recordings from 794 of those games, read for messages | 334 | 460 |
 | Server records | games of 1,000 or more turns by accounts with at most 100 such games | 335 | 607 |
 
-Ordinary games come from 244 accounts, in recordings. The sizes differ because each source covers a different set of games: a count of 383 and a count of 334 are not the same thing.
+Why 383 wins in one chart and 334 in another? We can count the weapons all 383 winners carried at the end. For 334 of them we can also watch some of the play. The ordinary games we watched came from 244 accounts.
 
 ### What a recording piece is
 
@@ -7037,7 +7037,8 @@ One long game can pull up the average. A median is the middle observation. Treat
 | Character, pet, prayer and dungeon | server records for early deaths, recordings for pace and habits, ordinary games |
 | Shops, Fountains, Vaults, Holy water, The marker, Identification, Camps | recordings, with the smaller samples below for the expandable charts |
 | Equipment, spells and potions at the end | inventories and spell lists from 383 wins and 571 deep losses |
-| Expandable charts of recorded actions | available pieces of 277 winning games |
+| Drinking, mixing and casting in the expandable charts | recorded portions of 277 wins |
+| Scroll writing, scroll blessings and enchantments | separate counts from recorded prompts and messages |
 | Altars, The Mines and Minetown, Armor | recordings and dumplogs |
 | Sokoban, Polypiling | server records (335 and 607) with recordings |
 | The Quest, Wishes, Medusa, The Castle, Gehennom, The invocation | dumplogs and dated events (383 and 571), recordings for detail |
@@ -7046,7 +7047,9 @@ One long game can pull up the average. A median is the middle observation. Treat
 
 ### Inside the expandable charts
 
-Try switching the [marker](#wn-ink) from events to games. A player can ask for enchant armor six times in one game. That’s six requests, one game and one account. A request can fail. A stack blessed all at once counts as one dip.
+Switch the [marker chart](#wn-ink) from Events to Games and the winner changes. Players asked for enchant armor 286 times in 48 wins. They asked for charging only 203 times, but in 62 wins. A request can fail. Switch to Accounts to count each player just once, even if they won twenty times.
+
+Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. Open the chart to see what those 107 held in the main hand. Grayswandir leads with 28.
 
 The [spell chart](#wn-spell) separates the spells in the final list from the ones we saw learned, reread or used. A casting prompt followed by a recognizable effect is evidence of use. Silent spells and misses are easy to overlook. More late games were visible than middle games, so compare the kinds of spells within a window rather than totals across windows.
 

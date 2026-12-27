@@ -22,7 +22,7 @@ An **ascender** won the game. A **near-ascender** killed Medusa, entered Gehenno
 | Recordings | pieces of screen recordings from 794 of those games, read for messages | 334 | 460 |
 | Server records | games of 1,000 or more turns by accounts with at most 100 such games | 335 | 607 |
 
-Ordinary games come from 244 accounts, in recordings. The sizes differ because each source covers a different set of games: a count of 383 and a count of 334 are not the same thing.
+Why 383 wins in one chart and 334 in another? We can count the weapons all 383 winners carried at the end. For 334 of them we can also watch some of the play. The ordinary games we watched came from 244 accounts.
 
 ### What a recording piece is
 
@@ -53,7 +53,8 @@ One long game can pull up the average. A median is the middle observation. Treat
 | Character, pet, prayer and dungeon | server records for early deaths, recordings for pace and habits, ordinary games |
 | Shops, Fountains, Vaults, Holy water, The marker, Identification, Camps | recordings, with the smaller samples below for the expandable charts |
 | Equipment, spells and potions at the end | inventories and spell lists from 383 wins and 571 deep losses |
-| Expandable charts of recorded actions | available pieces of 277 winning games |
+| Drinking, mixing and casting in the expandable charts | recorded portions of 277 wins |
+| Scroll writing, scroll blessings and enchantments | separate counts from recorded prompts and messages |
 | Altars, The Mines and Minetown, Armor | recordings and dumplogs |
 | Sokoban, Polypiling | server records (335 and 607) with recordings |
 | The Quest, Wishes, Medusa, The Castle, Gehennom, The invocation | dumplogs and dated events (383 and 571), recordings for detail |
@@ -62,7 +63,9 @@ One long game can pull up the average. A median is the middle observation. Treat
 
 ### Inside the expandable charts
 
-Try switching the [marker](#wn-ink) from events to games. A player can ask for enchant armor six times in one game. That’s six requests, one game and one account. A request can fail. A stack blessed all at once counts as one dip.
+Switch the [marker chart](#wn-ink) from Events to Games and the winner changes. Players asked for enchant armor 286 times in 48 wins. They asked for charging only 203 times, but in 62 wins. A request can fail. Switch to Accounts to count each player just once, even if they won twenty times.
+
+Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. Open the chart to see what those 107 held in the main hand. Grayswandir leads with 28.
 
 The [spell chart](#wn-spell) separates the spells in the final list from the ones we saw learned, reread or used. A casting prompt followed by a recognizable effect is evidence of use. Silent spells and misses are easy to overlook. More late games were visible than middle games, so compare the kinds of spells within a window rather than totals across windows.
 
