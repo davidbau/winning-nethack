@@ -28,7 +28,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 
 Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
-Worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
+Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
 ::: print-only
 Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a third more.
@@ -66,7 +66,7 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 ### The engrave test
 
-Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves; "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing. Light, create monster and enlightenment work as if zapped.
+Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves. "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing.
 
 For rings, a sink names many types and costs you the ring ([Fountains and sinks](#fountains-and-sinks)); without one, price narrows it and an identify scroll settles it.
 
