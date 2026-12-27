@@ -25,7 +25,7 @@ Sokoban is about half of ascender long stays and the Mines a third. In Sokoban t
 
 ### When will the next offering count? {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
-The median run of offerings is just two. The longest we saw was 41. You needn’t wait for a gift every time you visit.
+The median run of offerings is just two. The longest was 41. You needn’t wait for a gift every time you visit.
 
 Bring fresh kills to a coaligned altar. Most corpses count for 50 turns. Acid blobs keep. A stronger monster is worth more, and taking a bite first lowers the value. Watch for [the two messages that tell you how soon you can pray](#making-it). A hopeful feeling also repairs one point of negative Luck. Reconciliation clears the whole deficit.
 

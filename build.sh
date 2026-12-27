@@ -1,55 +1,18 @@
 #!/usr/bin/env bash
-# Build script for "A Traveler's Companion to the Mazes of Menace"
-# Converts briefing.md → index-previous.html → briefing.pdf
+# Build the book, "Winning NetHack", into index.html. This is the only build.
+# The earlier manuscript is retired under previous/.
+# Usage: bash build.sh [--refresh]   (--refresh also reruns the figure generators; needs the raw archive)
 set -euo pipefail
-
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-cd "$SCRIPT_DIR"
-
-
-VENV_DIR="$SCRIPT_DIR/.venv"
-WEASYPRINT="$VENV_DIR/bin/weasyprint"
-
-# Check dependencies
-if ! command -v pandoc &>/dev/null; then
-  echo "Error: pandoc not found. Install with: brew install pandoc" >&2
-  exit 1
-fi
-
-echo "=== Assembling ==="
-python3 -I tools/figures.py >/dev/null
-python3 -I tools/assemble.py
-
-echo "=== Building HTML ==="
-pandoc briefing.md \
-  --from=markdown \
-  --to=html5 \
-  --template=template.html \
-  --section-divs \
-  --syntax-highlighting=none \
-  --output=index-previous.html
-
-echo "    → index-previous.html"
-
-if [ -x "$WEASYPRINT" ]; then
-  echo "=== Building PDF ==="
-  # Print version drops web-only asides ("or more likely scrolling
-  # through" — true in a browser, false on paper). Anything that's
-  # accurate-on-screen-only-and-wrong-in-print belongs in this sed.
-  sed -e 's/ (or more likely scrolling through)//' briefing.md > .briefing-print.md
-  pandoc .briefing-print.md \
-    --from=markdown \
-    --to=html5 \
-    --template=template.html \
-    --section-divs \
-    --syntax-highlighting=none \
-    --output=.briefing-print.html
-  "$WEASYPRINT" .briefing-print.html briefing.pdf 2>&1 | grep -v "^$" || true
-  rm -f .briefing-print.md .briefing-print.html
-  echo "    → briefing.pdf"
+cd "$(dirname "$0")"
+# A release builds from the versioned figures. A data refresh needs the raw archive.
+if [[ ${1:-} == --refresh ]]; then
+  python3 -IB tools/brief_figs.py
 else
-  echo "(PDF skipped: weasyprint not found in .venv. To enable:"
-  echo "   python3 -m venv .venv && .venv/bin/pip install weasyprint)"
+  python3 -IB tools/brief_fig_08.py
 fi
-
-echo "=== Done ==="
+python3 -IB tools/brief_assemble.py
+{ echo '<style>'; cat brief/scenes.css brief/field.css; echo '</style>'; } > .scenes-header.html
+pandoc brief/brief.md --from=markdown --to=html5 --template=template.html --section-divs \
+  --syntax-highlighting=none --include-in-header=.scenes-header.html --output=index.html
+rm -f .scenes-header.html
+echo "built index.html"

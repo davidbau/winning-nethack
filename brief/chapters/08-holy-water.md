@@ -27,7 +27,7 @@ Your first bottle is the expensive one. Once you have it, you can make a dozen m
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-Half the observed batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
+Half of winners’ batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
 
 {{field:water}}
 

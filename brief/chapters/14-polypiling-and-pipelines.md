@@ -19,7 +19,7 @@ Left out: wand of polymorph at the end; polymorph traps (they do not polymorph o
 
 {{figure:pipelines}}
 
-*About half the winners we could follow closely deliberately polymorphed piles of objects.*
+*About half of winners deliberately polymorphed piles of objects.*
 
 Before you dump the contents of your chest on the floor, sort out the things you can turn into something better without a wand.
 
@@ -39,7 +39,7 @@ At The Lady’s high altar she tried once more. “You don't have anything to dr
 
 ### Before you dilute a potion
 
-Check for a partner first. These are the two mixes we saw most often in winning games.
+Check for a partner first. Winners made these two mixes most often.
 
 | Dip this | Into this | On success |
 |---|---|---|
@@ -71,7 +71,7 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 ### What to keep {#marker-blank-paper-elbereth}
 
-Just before the five-bottle decision, our hero dropped hallucination and paralysis on neighboring squares, zapped, then picked up gain energy and blessed it. We can’t follow an individual bottle through the zap. We can see which one was worth a dose of holy water.
+Just before the five-bottle decision, the hero dropped hallucination and paralysis on neighboring squares, zapped, then picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 

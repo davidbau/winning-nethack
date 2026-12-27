@@ -25,7 +25,7 @@ You’re wearing mithril over a Hawaiian shirt. Which piece deserves your first 
 
 A Tourist enchanted a Hawaiian shirt around turn 4,000. More than 40,000 turns later the hero ascended in a blessed +4 Hawaiian shirt.
 
-The suit has competition. The shirt gets a slot of its own. Wear a T-shirt or Hawaiian shirt under your suit and start enchanting pieces you expect to keep. Of 54 times we saw a winner improve a suit with a scroll, 53 went to dragon scale mail. The odd one out was cursed banded mail. The scroll also freed the wearer to take it off.
+The suit has competition. The shirt gets a slot of its own. Wear a T-shirt or Hawaiian shirt under your suit and start enchanting pieces you expect to keep. When winners read a scroll on a suit, 53 of 54 times it was dragon scale mail. The odd one out was cursed banded mail. The scroll also freed the wearer to take it off.
 
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
 

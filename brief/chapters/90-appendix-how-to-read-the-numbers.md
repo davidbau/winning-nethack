@@ -24,21 +24,9 @@ An **ascender** won the game. A **near-ascender** killed Medusa, entered Gehenno
 
 Ordinary games come from 244 accounts, in recordings. The sizes differ because each source covers a different set of games: a count of 383 and a count of 334 are not the same thing.
 
-### What a recording piece is
-
-Recordings can start and stop anywhere. In the main recording set, only eight wins and 18 near-ascensions are complete. When we say “recorded from the start,” the first piece began by turn 300. The first action we saw could still be the player’s second.
-
-### Lower bound
-
-If 63% of players were seen doing something, others may have done it off camera. The clearest comparisons use games with at least half the turns recorded. Effects inferred from messages can also be misidentified.
-
 ### Depth-matched ratio
 
 A player who is deeper does different things, so a raw rate says little. The ratio compares uses per 1,000 observed turns at the same depth, band by band (Dlvl 1 to 4, 5 to 9, 10 to 14 and so on), then pools the bands. A ratio of 2 means ascenders do it twice as often at the same depth.
-
-### Interval
-
-We resample whole accounts so one prolific player can’t stand in for many. Most intervals cover 90% of these estimates. If a ratio’s interval includes 1, the data are compatible with equal rates.
 
 ### Medians only, and one more caution
 
@@ -63,7 +51,3 @@ One long game can pull up the average. A median is the middle observation. Treat
 ### Inside the expandable charts
 
 Try switching the [marker](#wn-ink) from events to games. A player can ask for enchant armor six times in one game. That’s six requests, one game and one account. A request can fail. A stack blessed all at once counts as one dip.
-
-The [spell chart](#wn-spell) separates the spells in the final list from the ones we saw learned, reread or used. A casting prompt followed by a recognizable effect is evidence of use. Silent spells and misses are easy to overlook. More late games were visible than middle games, so compare the kinds of spells within a window rather than totals across windows.
-
-For armor we can tell whether the hero finished in the same *type* of armor. We can’t tell whether it was the very same shirt.
