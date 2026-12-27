@@ -1,0 +1,50 @@
+{
+ "definition": "Weak messages divided by Hungry messages, pooled over recorded pieces in the turn band; others = near-ascenders + ordinary",
+ "rows": [
+  {
+   "band": "0-2k",
+   "asc_hungry": 98,
+   "asc_weak": 9,
+   "asc_pct": 9.2,
+   "oth_hungry": 1677,
+   "oth_weak": 451,
+   "oth_pct": 26.9
+  },
+  {
+   "band": "2-5k",
+   "asc_hungry": 140,
+   "asc_weak": 20,
+   "asc_pct": 14.3,
+   "oth_hungry": 2261,
+   "oth_weak": 754,
+   "oth_pct": 33.3
+  },
+  {
+   "band": "5-15k",
+   "asc_hungry": 272,
+   "asc_weak": 34,
+   "asc_pct": 12.5,
+   "oth_hungry": 1881,
+   "oth_weak": 639,
+   "oth_pct": 34.0
+  },
+  {
+   "band": "15-30k",
+   "asc_hungry": 359,
+   "asc_weak": 26,
+   "asc_pct": 7.2,
+   "oth_hungry": 499,
+   "oth_weak": 159,
+   "oth_pct": 31.9
+  },
+  {
+   "band": "30k+",
+   "asc_hungry": 1836,
+   "asc_weak": 279,
+   "asc_pct": 15.2,
+   "oth_hungry": 600,
+   "oth_weak": 148,
+   "oth_pct": 24.7
+  }
+ ]
+}

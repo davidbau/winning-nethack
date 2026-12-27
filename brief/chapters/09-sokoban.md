@@ -73,7 +73,11 @@ boulders.
 **A note on mirroring.** The level is fully mapped when you arrive.
 Match its outline to the printed version; if it is flipped, swap left
 and right (or up and down) in every step and count columns from the
-opposite edge. The web edition's flip buttons do this visually.
+opposite edge. The web edition's flip buttons do this visually, and its pager steps through each solution one step at a time.
+
+<!-- The pager below is generated from the solutions that follow (tools/soko_extract.py --build). On screen with scripts it replaces them, with a button to show them; in print and without scripts the full text stays. -->
+
+{{html:sokoban}}
 
 #### Level 1, Version A {.sokoban-level data-width=14 data-height=13}
 <!-- audit

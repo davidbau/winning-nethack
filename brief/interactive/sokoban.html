@@ -1,0 +1,185 @@
+<!-- Sokoban pager. Progressive enhancement, not a second copy of the text: the
+chapter markdown keeps all eight solutions in full (print edition, no-JS), and
+this widget is generated from that same text by tools/soko_extract.py --build
+(JSON below). When the script runs it hides the full text on screen behind a
+button. Class names are all sk-*, so template.html's sokobanFlip (which keys on
+section.sokoban-level and .soko-*) neither sees nor fights this widget. -->
+<div class="sk" id="sk-widget" hidden></div>
+<style>
+.sk{margin:1.2em 0;font-size:16px}
+.sk button{font:inherit;font-size:14px;line-height:1.3;padding:.2em .65em;margin:0;border:1px solid var(--color-rule,#d9ccb4);background:var(--color-bg,#fffff8);color:var(--color-text,#1a1a1a);cursor:pointer}
+.sk button:hover:not(:disabled){border-color:var(--color-accent,#6b2c2c);color:var(--color-accent,#6b2c2c)}
+.sk button:disabled{color:#b5ab98;cursor:default}
+.sk button.on{background:var(--color-accent,#6b2c2c);color:var(--color-bg,#fffff8);border-color:var(--color-accent,#6b2c2c)}
+.sk button:focus-visible,.sk input:focus-visible,.sk-body:focus-visible{outline:2px solid #3a6ea5;outline-offset:1px}
+.sk-bar{display:flex;flex-wrap:wrap;gap:.4em 1.1em;align-items:center;margin:0 0 .5em}
+.sk-grp{display:inline-flex;align-items:center;gap:.35em;font-size:14px;color:#6b6358}
+.sk-seg{display:inline-flex}
+.sk-seg button+button{margin-left:-1px}
+.sk-seg button:first-child{border-radius:3px 0 0 3px}.sk-seg button:last-child{border-radius:0 3px 3px 3px;border-radius:0 3px 3px 0}
+.sk-flip button{border-radius:3px;margin-right:.3em}
+.sk-all{margin-left:auto}
+.sk-body{display:flex;flex-wrap:wrap;gap:.6em 1.2em;align-items:flex-start;outline-offset:4px}
+.sk-mapbox{flex:0 0 auto;max-width:100%}
+.sk-map{margin:0;padding:.5em .6em;overflow-x:auto;max-width:100%;box-sizing:border-box;font-family:var(--font-mono,monospace);line-height:1.125;white-space:pre;background:var(--color-code-bg,#f5f0e8)}
+.sk-cell,.sk-ch,.sk-rh{display:inline}
+.sk-cell{cursor:crosshair}
+.sk-cell.sk-b{color:var(--color-accent,#6b2c2c);font-weight:700}
+.sk-cell.sk-t{color:#3a6ea5}
+.sk-cell.sk-h{color:#fff;background:#3a6ea5;border-radius:2px}
+.sk-hl{background:#ffe066!important;box-shadow:0 0 0 1px #d4a017;border-radius:2px;color:#1a1a1a!important}
+.sk-axis{background:#ffe066;color:var(--color-accent,#6b2c2c);font-weight:700;border-radius:2px}
+.sk-cap{font-size:14px;color:#6b6358;margin:.3em 0 0}
+.sk-side{flex:1 1 15em;min-width:0}
+.sk-nav{display:flex;align-items:center;gap:.5em;margin:0 0 .4em}
+.sk-nav input[type=range]{flex:1;min-width:4em;accent-color:var(--color-accent,#6b2c2c)}
+.sk-nav .sk-pos{font-size:14px;white-space:nowrap;color:#6b6358;min-width:6.2em;text-align:right}
+.sk-steps{margin:0;padding:0 0 0 1.7em;max-height:21em;overflow-y:auto;font-size:15.5px;line-height:1.4;position:relative}
+.sk-steps li{padding:.1em .35em;margin:0 0 .1em;border-left:3px solid transparent;cursor:pointer;color:#8a8478}
+.sk-steps li.done{color:var(--color-text,#1a1a1a)}
+.sk-steps li.cur{border-left-color:var(--color-accent,#6b2c2c);background:#f5ecd9;color:var(--color-text,#1a1a1a)}
+.sk-coord{cursor:crosshair;border-bottom:1px dotted #8a8478;white-space:nowrap}
+.sk-coord.sk-act{background:#ffe066;border-radius:2px}
+.sk-note{font-size:15px;margin:.5em 0 0}
+@media screen{
+ #sokoban-solutions.sk-on section.sokoban-level{display:none}
+ #sokoban-solutions.sk-on.sk-showall section.sokoban-level{display:block}
+}
+@media print{.sk{display:none!important}}
+</style>
+<script type="application/json" id="sk-data">[{"id":"level-1-version-a","title":"Level 1, Version A","w":14,"h":13,"boards":[{"after":0,"head":["            11111","   12345678901234"],"rows":[" 1 ┌────┐  ┌───┐"," 2 │····│  │···│"," 3 │·A··└──┘·B·│"," 4 │·C······D··│"," 5 │··┌─┐@┌─┐E·│"," 6 ├──┴─┴─┼─┘·─┴┐"," 7 │·^·^·\u003c│·····│"," 8 │·^┌───┤F····│"," 9 └┐^│   │·G···│","10  │↑└───┘·H···│","11  │^^^^^←I·J··│","12  │··┌────────┘","13  └──┘"]},{"after":5,"head":["            11111","   12345678901234"],"rows":[" 1 ┌────┐  ┌───┐"," 2 │····│  │···│"," 3 │·CA·└──┘·B·│"," 4 │··D········│"," 5 │··┌─┐>┌─┐··│"," 6 ├──┴─┴─┼─┘·─┴┐"," 7 │·^·^·\u003c│··@··│"," 8 │·^┌───┤F·E··│"," 9 └┐^│   │·G···│","10  │↑└───┘·H···│","11  │^^^^^←I·J··│","12  │··┌────────┘","13  └──┘"]}],"steps":["Push A right one square.","Push C up one square.","Push D right one square.","Push D left to (4,4).","Push E down to (11,8).","Push H left one square.","Finish I, J, E, G, H, F, B, D, and C."],"notes":[{"after":7,"text":"One boulder (A) remains. The scrolls at (3,12) and (4,12) are scrolls of earth."}]},{"id":"level-1-version-b","title":"Level 1, Version B","w":15,"h":11,"boards":[{"after":0,"head":["            111111","   123456789012345"],"rows":[" 1 ┌─┬────┐ ┌────┐"," 2 │\u003c│@···└─┘····│"," 3 │^├┐·AB····C··│"," 4 │^││··DE│·F·G·│"," 5 │^││····│·····│"," 6 │^├┴───┬┘H────┤"," 7 │^│    │······│"," 8 │↑└────┘······│"," 9 │^^^^^←IJKL···│","10 │··┌───┐······│","11 └──┘   └──────┘"]},{"after":7,"head":["            111111","   123456789012345"],"rows":[" 1 ┌─┬────┐ ┌────┐"," 2 │\u003c│>···└─┘····│"," 3 │^├┐······BC··│"," 4 │^││·ADE│·F·G·│"," 5 │^││····│·····│"," 6 │^├┴───┬┘·────┤"," 7 │^│    │······│"," 8 │↑└────┘······│"," 9 │@····←·······│","10 │··┌───┐······│","11 └──┘   └──────┘"]}],"steps":["Push A down one square.","Push B right to (11,3).","Push H down to (10,8).","Push J up one square.","Finish I.","Push L up one square.","Finish K, J, H, and L.","Push C down one square.","Push B left to (6,3).","Push G down one square, then left to (10,5).","Finish G.","Finish C and F like G.","Move B right to (11,3), then down two squares, then left to (10,5).","Finish B.","Move A up one square.","Finish A like B."],"notes":[{"after":16,"text":"Two boulders (D and E) remain. The scrolls at (2,10) and (3,10) are scrolls of earth."}]},{"id":"level-2-version-a","title":"Level 2, Version A","w":29,"h":12,"boards":[{"after":0,"head":["            11111111112222222222","   12345678901234567890123456789"],"rows":[" 1 ┌────┬────┐       ┌─────────┐"," 2 │····│····└─┐     │·········│"," 3 │··AB│CD···@│     │·········│"," 4 │·····E···┌─┘     │·········│"," 5 │····│····│       │····\u003c····│"," 6 ├─·──┼────┴┐      │·········│"," 7 │··F·│·····│      │·········│"," 8 │·GH·│I·J·K│      │·········│"," 9 │··L·····M·│      │·········│","10 │·NOP│Q··R·└──────┴────────+┤","11 │····│··S·T→^^^^^^^^^^^^^^^·│","12 └────┴──────────────────────┘"]}],"steps":["Push E left to (3,4).","Push L right to (9,9).","Push R right one square.","Finish T, S, M, R, K, J, and L.","Finish N, O, P, G, and E.","Push F left one square.","Finish H.","Push F up to (3,4).","Finish F and A."],"notes":[{"after":9,"text":"Five boulders (B, C, D, I, and Q) remain."}]},{"id":"level-2-version-b","title":"Level 2, Version B","w":26,"h":14,"boards":[{"after":0,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1  ┌──┐          ┌─────────┐"," 2 ┌┘·@└──────┐   │·········│"," 3 │··········│   │·········│"," 4 │·A┌───┐B─·│   │·········│"," 5 │··│···│·C·│   │····\u003c····│"," 6 │·D·E····F─┤   │·········│"," 7 │·G··H··│··│   │·········│"," 8 │·────I·└┐·│   │·········│"," 9 │··J···K·│·└┐  │·········│","10 │·──┐L─···M·└──┴────────+┤","11 │···│··N─·O→^^^^^^^^^^^^·│","12 │··P······┌──────────────┘","13 └───┐··│··│","14     └──┴──┘"]},{"after":9,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1  ┌──┐          ┌─────────┐"," 2 ┌┘·>└──────┐   │·········│"," 3 │··········│   │·········│"," 4 │·A┌───┐·─·│   │·········│"," 5 │··│···│CF·│   │····\u003c····│"," 6 │·D·E·B···─┤   │·········│"," 7 │·G··H··│··│   │·········│"," 8 │·────I·└┐·│   │·········│"," 9 │··J·····│·└┐  │·········│","10 │·──┐L─@·M··└──┴────────+┤","11 │···│·PK─··→·^^^^^^^^^^^·│","12 │·N·······┌──────────────┘","13 └───┐··│··│","14     └──┴──┘"]},{"after":16,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1  ┌──┐          ┌─────────┐"," 2 ┌┘·>└──────┐   │·········│"," 3 │··········│   │·········│"," 4 │·A┌───┐·─·│   │·········│"," 5 │··│···│CF·│   │····\u003c····│"," 6 │·D·E·B···─┤   │·········│"," 7 │·G··H··│··│   │·········│"," 8 │·────··└┐·│   │·········│"," 9 │········│·└┐  │·········│","10 │·──┐·─·····└──┴────────+┤","11 │···│···─@·→········^^^^·│","12 │·········┌──────────────┘","13 └───┐··│··│","14     └──┴──┘"]}],"steps":["Push B down two squares.","Push C left one square.","Push P right three squares, then up one square, to (7,11).","Finish O.","Push N down one square, then left to (3,12).","Push M left one square.","Push F up one square.","Push B left two squares.","Push K down two squares.","Push M right one square, then down to (11,11). Finish M.","Push N right to (10,12), then up to (10,10). Finish N like M.","Push K down one square, then left to (3,12). Finish K like N.","Push P right one square, then down one square. Finish P like N.","Push L down two squares, then left to (3,12). Finish L like N.","Push I down one square, then right one square, then down to (8,12). Finish I like N.","Push J right to (8,9), then down to (8,12). Finish J like N.","Push H left one square.","Push B down one square, then right one square, then down to (8,12). Finish B.","Push C down one square, then left two squares, to (7,6). Finish C like B.","Push F left one square, then down one square, then left to (7,6). Finish F like C.","Push G right one square. Push D up one square.","Push E right two squares, to (7,6). Finish E like F."],"notes":[{"after":22,"text":"Four boulders (A, D, G, and H) remain."}]},{"id":"level-3-version-a","title":"Level 3, Version A","w":20,"h":12,"boards":[{"after":0,"head":["            11111111112","   12345678901234567890"],"rows":[" 1 ┌────────┬───┬─────┐"," 2 │········│···│·····│"," 3 │·AB··─CD│·─·│·····│"," 4 │··│·E·F·│GH·│·····│"," 5 ├─·│··─··│·─·│··\u003c··│"," 6 │···┌─·······│·····│"," 7 │···│·I·─···─┤·····│"," 8 │·J·│K·│···──┤·····│"," 9 ├─L·│··└─────┴────+┤","10 │··M···→^^^^^^^^^^·│","11 │···│·@┌───────────┘","12 └───┴──┘"]}],"steps":["Push M left one square. Finish M.","Push J right one square.","Finish L, J, A, and B.","Push D down to (9,6).","Finish I.","Push K down two squares, then left to (3,10). Finish K.","Push E up one square.","Push F right one square, then up one square, to (9,3).","Push E down one square, then left one square, to (5,4).","Push E up one square, then left two squares. Finish E.","Push C down one square, then left three squares, to (5,4). Finish C like E.","Push D right two squares, then left to (8,6).","Push D up two squares, then left to (5,4). Finish D like E."],"notes":[{"after":13,"text":"Three boulders (F, G, and H) remain."}]},{"id":"level-3-version-b","title":"Level 3, Version B","w":22,"h":13,"boards":[{"after":0,"head":["            1111111111222","   1234567890123456789012"],"rows":[" 1   ┌─┬────┐"," 2 ┌─┘·│····│"," 3 │···A····├─┬───────┐"," 4 │·─·BC─DE│·│·······│"," 5 │·FG─······│·······│"," 6 │·─··H·│···│·······│"," 7 │····─I└─J─┤···\u003c···│"," 8 │··KL··M···│·······│"," 9 │·──···│···│·······├─┐","10 │····─N├───┤·······+·│","11 └─┐··O·└───┴───────┤·│","12   │··P@→^^^^^^^^^^^+·│","13   └────────────────┴─┘"]},{"after":7,"head":["            1111111111222","   1234567890123456789012"],"rows":[" 1   ┌─┬────┐"," 2 ┌─┘·│····│"," 3 │···A····├─┬───────┐"," 4 │·─·BC─DE│·│·······│"," 5 │·FG─······│·······│"," 6 │·─··H·│···│·······│"," 7 │····─I└─J─┤···\u003c···│"," 8 │······M···│·······│"," 9 │·──···│···│·······├─┐","10 │····─·├───┤·······+·│","11 └─┐····└───┴───────┤·│","12   │··@>→····^^^^^^·+·│","13   └────────────────┴─┘"]}],"steps":["Push O left two squares, to (4,11).","Finish P and N.","Push L down one square, to (5,9).","Push O up one square, to (4,10).","Finish L.","Push K right one square, to (5,8). Finish K.","Push O right one square, to (5,10). Finish O.","Push G down to (4,8), then one square right, to (5,8). Finish G.","Push F one square right. Finish F like G.","Push M two squares right, to (10,8), then left to (5,8). Finish M.","Push J up two squares, to (10,5).","Finish I.","Push H right one square. Finish H.","Push A right two squares, to (7,3).","Push C down two squares, to (6,6). Finish C like H."],"notes":[{"after":15,"text":"Five boulders (A, B, D, E, and J) remain."}]},{"id":"level-4-version-a","title":"Level 4, Version A","w":26,"h":18,"boards":[{"after":0,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1 ┌────────────────────────┐"," 2 │@·····^→^^^^^^^^^^^^^^^·│"," 3 │·······┌──────────────┐·│"," 4 └┬─────·└────┐         │·│"," 5  │···········│         │·│"," 6  │·A·B·C·D·E·│         │·│"," 7 ┌┴──────·────┤         │·│"," 8 │···F·G··H·I·│         │·│"," 9 │···J········│         │·│","10 └┬───·──────┬┘   ┌─────┤·│","11  │··K·L·M···│  ┌─┤·····│·│","12  │·····N····│  │·+·····│·│","13  │·O·P···Q·┌┘  ├─┤·····│·│","14 ┌┴─────·─┬─┘   │·+·····+·│","15 │··R·····│     ├─┤·····├─┘","16 │········│     │·+·····│","17 │···┌────┘     └─┤·····│","18 └───┘            └─────┘"]},{"after":13,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1 ┌────────────────────────┐"," 2 │>·····@→·······^^^^^^^^·│"," 3 │·······┌──────────────┐·│"," 4 └┬─────·└────┐         │·│"," 5  │···········│         │·│"," 6  │A·B·C···D·E│         │·│"," 7 ┌┴──────·────┤         │·│"," 8 │············│         │·│"," 9 │·J··········│         │·│","10 └┬───·──────┬┘   ┌─────┤·│","11  │··········│  ┌─┤·····│·│","12  │··········│  │·+·····│·│","13  │·O·P···Q·┌┘  ├─┤·····│·│","14 ┌┴─────·─┬─┘   │·+·····+·│","15 │··R·····│     ├─┤·····├─┘","16 │········│     │·+·····│","17 │···┌────┘     └─┤·····│","18 └───┘            └─────┘"]}],"steps":["Push A left one square.","Push B left one square.","Push C left one square.","Push E right one square.","Push D right one square.","Push G to (9,8), then up three squares, then left one square. Finish G.","Finish H and I like G.","Push J left two squares, to (3,9).","Finish F like G.","Push N right three squares, to (11,12).","Push L to (6,11), then up three squares. Finish L.","Finish M and K like L.","Push N left three squares, then up one square, to (8,11). Finish N like L.","Push R to (8,15), then up four squares. Finish R like L.","Push Q to (8,13), then down three squares, then left to (3,16). Push Q up one square. Finish Q like R.","Finish P and O like Q.","Push J to (6,9), then down three squares. Finish J like L.","Push C to (9,6), then down three squares. Finish C like J.","Finish B and D like C."],"notes":[{"after":0,"text":"The prize on this version is usually a bag of holding, with a 1 in 4 chance of being an amulet of reflection instead."},{"after":19,"text":"Two boulders (A and E) remain. The bag-or-amulet prize is in one of the small chambers ((17,12), (17,14), or (17,16)) next to the treasure zoo."}]},{"id":"level-4-version-b","title":"Level 4, Version B","w":26,"h":17,"boards":[{"after":0,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1   ┌──────────────────────┐"," 2   │··→^^^^^^^^^^^^^^^^^^·│"," 3   │··┌─────────────────┐·│"," 4 ┌─┴┐·│    ┌───┐        │·│"," 5 │··│A└┐  ┌┘···│        │·│"," 6 │·····├──┤·N··│        │·│"," 7 │·BC··│··│··O·│        │·│"," 8 └┐··DE│···PQ·┌┘        │·│"," 9  │F··G···│R··│   ┌─────┤·│","10  │·HI·│··│··S│ ┌─┤·····│·│","11  │·J·K└──┤·T·│ │·+·····│·│","12  │·······│··┌┘ ├─┤·····│·│","13  └──┐·L··│·┌┘  │·+·····+·│","14     └┬─·─┘·│   ├─┤·····├─┘","15      │·M···│   │·+·····│","16      │@·│··│   └─┤·····│","17      └──┴──┘     └─────┘"]},{"after":11,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1   ┌──────────────────────┐"," 2   │··→·^^^^^^^^^^^^^^^^··│"," 3   │··┌─────────────────┐·│"," 4 ┌─┴┐·│    ┌───┐        │·│"," 5 │··│·└┐  ┌┘···│        │·│"," 6 │·@D··├──┤·N··│        │·│"," 7 │·B···│··│·QO·│        │·│"," 8 └┐···E│P····S┌┘        │·│"," 9  │FG·····│R··│   ┌─────┤·│","10  │·HI·│··│·T·│ ┌─┤·····│·│","11  │·J·K└──┤M··│ │·+·····│·│","12  │·······│··┌┘ ├─┤·····│·│","13  └──┐·L··│·┌┘  │·+·····+·│","14     └┬─·─┘·│   ├─┤·····├─┘","15      │·····│   │·+·····│","16      │>·│··│   └─┤·····│","17      └──┴──┘     └─────┘"]},{"after":16,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1   ┌──────────────────────┐"," 2   │·@→······^^^^^^^^^^^··│"," 3   │··┌─────────────────┐·│"," 4 ┌─┴┐·│    ┌───┐        │·│"," 5 │··│·└┐  ┌┘···│        │·│"," 6 │·····├──┤·N··│        │·│"," 7 │·····│··│·QO·│        │·│"," 8 └┐····│P····S┌┘        │·│"," 9  │·G·····│R··│   ┌─────┤·│","10  │·H··│··│·T·│ ┌─┤·····│·│","11  │·J·K└──┤M··│ │·+·····│·│","12  │·······│··┌┘ ├─┤·····│·│","13  └──┐·L··│·┌┘  │·+·····+·│","14     └┬─·─┘·│   ├─┤·····├─┘","15      │·····│   │·+·····│","16      │>·│··│   └─┤·····│","17      └──┴──┘     └─────┘"]},{"after":21,"head":["            11111111112222222","   12345678901234567890123456"],"rows":[" 1   ┌──────────────────────┐"," 2   │·@→············^^^^^··│"," 3   │··┌─────────────────┐·│"," 4 ┌─┴┐·│    ┌───┐        │·│"," 5 │··│·└┐  ┌┘···│        │·│"," 6 │·····├──┤·N··│        │·│"," 7 │·····│··│·QO·│        │·│"," 8 └┐····│·····S┌┘        │·│"," 9  │·······│R··│   ┌─────┤·│","10  │····│··│·T·│ ┌─┤·····│·│","11  │····└──┤M··│ │·+·····│·│","12  │·······│··┌┘ ├─┤·····│·│","13  └──┐····│·┌┘  │·+·····+·│","14     └┬─·─┘·│   ├─┤·····├─┘","15      │·····│   │·+·····│","16      │>·│··│   └─┤·····│","17      └──┴──┘     └─────┘"]}],"steps":["Push M right three squares, then up four squares to (11, 11).","Push T up one square.","Push S up two squares.","Push Q up one square.","Push P left three squares to (8, 8).","Push G left two squares.","Push D up two squares, then left one square.","Finish A.","Push B up one square.","Push C right one square. Finish C.","Push B down one square.","Push D right one square. Finish D.","Push B right two squares. Finish B.","Finish I.","Push E down one square, then left one square. Finish E.","Push F up three squares, then right two squares. Finish F.","Push G right one square. Finish G.","Finish H and J like G.","Push P down one square, then left three squares, to (5,9). Finish P.","Push K to (6,9), then left one square. Finish K.","Push L right one square, then up one square, then left two squares. Finish L like K.","Push T down one square.","Push R to (11,8), then left three squares. Finish R like P.","Finish M like R.","Push T left one square. Finish T like R.","Push N right one square.","Push Q down to (12,9), then left one square. Finish Q like R.","Push N left one square. Finish N like Q."],"notes":[{"after":0,"text":"The prize on this version is usually an amulet of reflection, with a 1 in 4 chance of being a bag of holding instead."},{"after":28,"text":"Two boulders (O and S) remain. The amulet-or-bag prize is in one of the small chambers ((17,11), (17,13), or (17,15)) next to the treasure zoo."}]}]</script>
+<script>
+(function(){
+  var root=document.getElementById('sk-widget'), full=document.getElementById('sokoban-solutions');
+  var D=JSON.parse(document.getElementById('sk-data').textContent);
+  var H_CHAR={'┌':'┐','┐':'┌','└':'┘','┘':'└','├':'┤','┤':'├','←':'→','→':'←'};
+  var V_CHAR={'┌':'└','└':'┌','┐':'┘','┘':'┐','┬':'┴','┴':'┬','↑':'↓','↓':'↑'};
+  var H_WORD={left:'right',right:'left'}, V_WORD={up:'down',down:'up'};
+  var S={lv:0,ver:0,p:0,h:false,v:false}; // lv 0..3, ver 0=A 1=B
+  function cur(){return D[S.lv*2+S.ver];}
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+  function btn(txt,fn,title){var b=el('button',null,txt);b.type='button';b.onclick=fn;if(title)b.title=title;return b;}
+
+  // Map rows: the same transform the page script applies to the printed maps.
+  // Gutter (row numbers, column header) stays put; content mirrors.
+  function mapHtml(L,bd){
+    var w=L.w,n=bd.rows.length,out=[];
+    bd.head.forEach(function(line){
+      var s='';
+      for(var i=0;i<line.length;i++){var c=line.charAt(i);
+        s+=(i>=3&&c>='0'&&c<='9')?'<span class="sk-ch" data-col="'+(i-2)+'">'+c+'</span>':esc(c);}
+      out.push(s);
+    });
+    bd.rows.forEach(function(orig,i){
+      var y=i+1,src=S.v?bd.rows[n-1-i]:orig,label=orig.substring(0,3),pl=src.substring(3),s='',k;
+      while(pl.length<w)pl+=' ';
+      if(S.h)pl=pl.split('').reverse().join('');
+      pl=pl.replace(/\s+$/,'');
+      for(k=0;k<label.length;k++){var c=label.charAt(k);
+        s+=(c>='0'&&c<='9')?'<span class="sk-rh" data-row="'+y+'">'+c+'</span>':c;}
+      for(k=0;k<pl.length;k++){
+        var ch=pl.charAt(k);
+        if(S.h&&H_CHAR[ch])ch=H_CHAR[ch];
+        if(S.v&&V_CHAR[ch])ch=V_CHAR[ch];
+        var cl='sk-cell'+(/[A-Z]/.test(ch)?' sk-b':ch==='^'?' sk-t':ch==='@'?' sk-h':'');
+        s+='<span class="'+cl+'" data-x="'+(k+1)+'" data-y="'+y+'">'+esc(ch)+'</span>';
+      }
+      out.push(s);
+    });
+    return out.join('\n');
+  }
+  // Step text: mirror direction words and coordinates, then make coordinates hoverable.
+  function prose(t,L){
+    t=esc(t);
+    if(S.h)t=t.replace(/\b(left|right)\b/g,function(w){return H_WORD[w];});
+    if(S.v)t=t.replace(/\b(up|down)\b/g,function(w){return V_WORD[w];});
+    return t.replace(/\((\d+),\s*(\d+)\)/g,function(m,xs,ys){
+      var x=+xs,y=+ys;if(S.h)x=L.w+1-x;if(S.v)y=L.h+1-y;
+      return '<span class="sk-coord" data-x="'+x+'" data-y="'+y+'">('+x+','+y+')</span>';});
+  }
+  function boardFor(L,p){var b=L.boards[0];L.boards.forEach(function(x){if(x.after<=p)b=x;});return b;}
+
+  var ui={};
+  function build(){
+    root.innerHTML='';
+    var bar=el('div','sk-bar'),g1=el('span','sk-grp','Level'),g2=el('span','sk-grp','Version'),g3=el('span','sk-grp sk-flip');
+    var s1=el('span','sk-seg'),s2=el('span','sk-seg');s1.setAttribute('role','group');s2.setAttribute('role','group');
+    ui.lvb=[1,2,3,4].map(function(n,i){var b=btn(n,function(){S.lv=i;S.p=0;render();},'Level '+n);s1.appendChild(b);return b;});
+    ui.verb=['A','B'].map(function(n,i){var b=btn(n,function(){S.ver=i;S.p=0;render();},'Version '+n);s2.appendChild(b);return b;});
+    g1.appendChild(s1);g2.appendChild(s2);
+    ui.fh=btn('Flip \u2194',function(){S.h=!S.h;render();},'Mirror left-right');
+    ui.fv=btn('Flip \u2195',function(){S.v=!S.v;render();},'Mirror top-bottom');
+    g3.appendChild(ui.fh);g3.appendChild(ui.fv);
+    var all=btn('Show all eight as text',function(){
+      var on=full.classList.toggle('sk-showall');all.textContent=on?'Hide the full text':'Show all eight as text';},'The complete solutions, one after another');
+    all.className='sk-all';
+    bar.appendChild(g1);bar.appendChild(g2);bar.appendChild(g3);bar.appendChild(all);
+    var body=el('div','sk-body');body.tabIndex=0;body.setAttribute('aria-label','Sokoban solution. Left and right arrow keys step through the moves.');
+    var mb=el('div','sk-mapbox');ui.map=el('pre','sk-map');ui.cap=el('p','sk-cap');mb.appendChild(ui.map);mb.appendChild(ui.cap);
+    var side=el('div','sk-side'),nav=el('div','sk-nav');
+    ui.prev=btn('\u2190 Prev',function(){go(S.p-1);});ui.next=btn('Next \u2192',function(){go(S.p+1);});
+    ui.range=el('input');ui.range.type='range';ui.range.min=0;ui.range.value=0;ui.range.setAttribute('aria-label','Step');
+    ui.range.oninput=function(){go(+ui.range.value);};
+    ui.pos=el('span','sk-pos');
+    nav.appendChild(ui.prev);nav.appendChild(ui.range);nav.appendChild(ui.next);nav.appendChild(ui.pos);
+    ui.pre=el('div','sk-note');ui.steps=el('ol','sk-steps');ui.post=el('div','sk-note');
+    side.appendChild(nav);side.appendChild(ui.pre);side.appendChild(ui.steps);side.appendChild(ui.post);
+    body.appendChild(mb);body.appendChild(side);
+    root.appendChild(bar);root.appendChild(body);
+    body.addEventListener('keydown',function(e){
+      if(e.target===ui.range||e.altKey||e.ctrlKey||e.metaKey)return;
+      var k=e.key,L=cur(),n=L.steps.length;
+      if(k==='ArrowRight'||k==='ArrowDown')go(S.p+1);
+      else if(k==='ArrowLeft'||k==='ArrowUp')go(S.p-1);
+      else if(k==='Home')go(0);else if(k==='End')go(n);else return;
+      e.preventDefault();
+    });
+    root.addEventListener('mouseover',function(e){
+      var c=e.target.closest&&e.target.closest('.sk-cell,.sk-coord');
+      clearHl();if(!c)return;
+      if(c.classList.contains('sk-coord'))c.classList.add('sk-act');
+      light(c.dataset.x,c.dataset.y);
+    });
+    root.addEventListener('mouseout',function(e){if(e.target.closest&&e.target.closest('.sk-cell,.sk-coord'))clearHl();});
+    root.addEventListener('click',function(e){
+      var li=e.target.closest&&e.target.closest('.sk-steps li');if(li&&!e.target.closest('.sk-coord'))go(+li.dataset.i+1);
+    });
+    window.addEventListener('resize',fit);
+  }
+  function clearHl(){root.querySelectorAll('.sk-hl,.sk-axis,.sk-act').forEach(function(e){e.classList.remove('sk-hl','sk-axis','sk-act');});}
+  function light(x,y){
+    var c=ui.map.querySelector('.sk-cell[data-x="'+x+'"][data-y="'+y+'"]');if(c)c.classList.add('sk-hl');
+    ui.map.querySelectorAll('.sk-ch[data-col="'+x+'"]').forEach(function(e){e.classList.add('sk-axis');});
+    ui.map.querySelectorAll('.sk-rh[data-row="'+y+'"]').forEach(function(e){e.classList.add('sk-axis');});
+  }
+  function fit(){
+    var L=cur(),cols=L.w+3,avail=Math.max(120,(ui.map.parentNode.clientWidth||root.clientWidth)-24);
+    ui.map.style.fontSize=Math.max(9,Math.min(16,Math.floor(avail/(cols*0.602))))+'px';
+  }
+  function go(p){var n=cur().steps.length;S.p=Math.max(0,Math.min(n,p));render();}
+  function render(){
+    var L=cur(),n=L.steps.length,bd=boardFor(L,S.p);
+    ui.lvb.forEach(function(b,i){b.classList.toggle('on',i===S.lv);b.setAttribute('aria-pressed',i===S.lv);});
+    ui.verb.forEach(function(b,i){b.classList.toggle('on',i===S.ver);b.setAttribute('aria-pressed',i===S.ver);});
+    ui.fh.classList.toggle('on',S.h);ui.fv.classList.toggle('on',S.v);
+    ui.fh.setAttribute('aria-pressed',S.h);ui.fv.setAttribute('aria-pressed',S.v);
+    ui.map.innerHTML=mapHtml(L,bd);fit();
+    ui.cap.textContent=bd.after===0?'Opening position'
+      :bd.after===S.p?'Board after step '+bd.after
+      :'Printed board after step '+bd.after+' (later pushes not drawn)';
+    ui.range.max=n;ui.range.value=S.p;ui.pos.textContent=S.p===0?'Start':'Step '+S.p+' of '+n;
+    ui.prev.disabled=S.p===0;ui.next.disabled=S.p===n;
+    ui.steps.innerHTML=L.steps.map(function(t,i){
+      return '<li data-i="'+i+'" class="'+(i+1<S.p?'done':i+1===S.p?'cur done':'')+'">'+prose(t,L)+'</li>';}).join('');
+    ui.pre.innerHTML=L.notes.filter(function(x){return x.after===0;}).map(function(x){return prose(x.text,L);}).join('<br>');
+    ui.post.innerHTML=L.notes.filter(function(x){return x.after>0;}).map(function(x){return prose(x.text,L);}).join('<br>');
+    var c=ui.steps.querySelector('li.cur');
+    if(c){var t=c.offsetTop-ui.steps.offsetTop;
+      if(t<ui.steps.scrollTop||t+c.offsetHeight>ui.steps.scrollTop+ui.steps.clientHeight)ui.steps.scrollTop=Math.max(0,t-ui.steps.clientHeight/3);}
+    else ui.steps.scrollTop=0;
+  }
+  build();root.hidden=false;if(full)full.classList.add('sk-on');render();
+  window.sokoPager={S:S,go:go,render:render,D:D};
+})();
+</script>

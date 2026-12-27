@@ -1,0 +1,118 @@
+<div class="priceid" id="priceid">
+<style>
+.priceid{max-width:640px;margin:1em 0;font-size:15px;color:#1a1a1a}
+.priceid *{box-sizing:border-box}
+.priceid .pi-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:0 0 8px}
+.priceid label{white-space:nowrap;color:#6b6358}
+.priceid select,.priceid input[type=number]{font:inherit;font-size:15px;padding:2px 4px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px}
+.priceid input[type=number]{width:5.2em}
+.priceid input.pi-cha{width:3.8em}
+.priceid .pi-seg{display:inline-flex}
+.priceid .pi-seg button{font:inherit;font-size:15px;padding:3px 10px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
+.priceid .pi-seg button:first-child{margin:0;border-radius:3px 0 0 3px}
+.priceid .pi-seg button:last-child{border-radius:0 3px 3px 0}
+.priceid .pi-wrap{flex-wrap:wrap}.priceid .pi-wrap button{border-radius:3px;margin:0 3px 4px 0;padding:2px 8px}.priceid .pi-seg button[aria-pressed=true]{background:#6b2c2c;color:#fff;border-color:#6b2c2c}
+.priceid select:focus,.priceid input:focus,.priceid button:focus{outline:2px solid #6b2c2c;outline-offset:1px}
+.priceid .pi-out{border-top:1px solid #d9ccb4;margin-top:10px;padding-top:8px}
+.priceid .pi-sum{margin:0 0 6px;color:#6b6358}
+.priceid table{border-collapse:collapse;width:100%;margin:0}
+.priceid td,.priceid th{padding:5px 8px 5px 0;border-bottom:1px solid #d9ccb4;vertical-align:top;text-align:left;font-weight:normal}
+.priceid th{color:#6b2c2c;font-weight:700;font-size:14px}
+.priceid td.pi-b{white-space:nowrap;font-weight:700;color:#6b2c2c;width:5.5em}
+.priceid td.pi-p{white-space:nowrap;width:7em}
+.priceid .pi-bar{display:inline-block;height:8px;background:#6b2c2c;opacity:.55;vertical-align:middle;margin-right:5px;border-radius:1px}
+.priceid .pi-note{color:#6b6358;font-size:14px}
+.priceid .pi-it{white-space:nowrap}
+.priceid .pi-it span{color:#6b6358}
+@media print{.priceid{display:none}}
+</style>
+<div class="pi-row"><span class="pi-seg" id="pi-mode" role="group" aria-label="What you have"></span></div>
+<div class="pi-row" id="pi-r1"></div>
+<div class="pi-row" id="pi-r2"></div>
+<div class="pi-out" id="pi-out" aria-live="polite"></div>
+<script>
+(function(){
+  /*CORE*/
+  var D=/*DATA*/null, root=document.getElementById('priceid');
+  var CL=[['scroll','Scroll'],['potion','Potion'],['wand','Wand'],['ring','Ring'],['amulet','Amulet'],['spellbook','Spellbook'],['armor','Armor'],['tool','Tool'],['gem','Gem'],['any','Any']];
+  var LOOK=[['none','Ordinary'],['tourist','Tourist under XL 15'],['dunce','Dunce cap on'],['shirt','Shirt showing']];
+  var st={mode:'buy',cls:'scroll',price:'133',cha:12,look:'none',spe:0,qty:1,lev:5,color:'',item:0};
+  var out=document.getElementById('pi-out'),r1=document.getElementById('pi-r1'),r2=document.getElementById('pi-r2');
+  function mk(t,a,c){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(c)e.textContent=c;return e;}
+  function lab(text,ctl){var l=mk('label',{});l.appendChild(document.createTextNode(text+' '));l.appendChild(ctl);return l;}
+  function sel(opts,key,after){var d=mk('span',{'class':'pi-seg pi-wrap',role:'group'}),bs=[];
+    opts.forEach(function(o){var b=mk('button',{type:'button'},o[1]);b.onclick=function(){st[key]=o[0];bs.forEach(function(x){x[1].setAttribute('aria-pressed',String(x[0]==st[key]));});after?after():render();};
+      b.setAttribute('aria-pressed',String(String(o[0])==String(st[key])));d.appendChild(b);bs.push([o[0],b]);});return d;}
+  function num(key,min,max,cls){var i=mk('input',{type:'number',min:min,max:max,inputmode:'numeric'});if(cls)i.className=cls;i.value=st[key];
+    i.oninput=function(){st[key]=i.value;render();};return i;}
+  var MODES=[['buy','Buying (quote)'],['sell','Selling (offer)'],['item','Look up an item']],mb={};
+  var mseg=document.getElementById('pi-mode');
+  MODES.forEach(function(m){var b=mk('button',{type:'button'},m[1]);b.onclick=function(){st.mode=m[0];build();};mseg.appendChild(b);mb[m[0]]=b;});
+  function opts(o,f){return (st.mode=='item'?CL.slice(0,9):CL).filter(function(c){return !f||f(c);});}
+  function colors(){var seen={},a=[['','any color']];D.gems.items.forEach(function(it){if(it[1]&&!seen[it[1]]&&it[5]!='mineral'){seen[it[1]]=1;a.push([it[1],it[1]]);}});return a;}
+  function build(){
+    for(var k in mb)mb[k].setAttribute('aria-pressed',st.mode==k);
+    r1.innerHTML='';r2.innerHTML='';
+    if(st.mode=='item'&&st.cls=='any')st.cls='scroll';
+    r1.appendChild(lab('Class',sel(opts(),'cls',function(){st.item=0;build();})));
+    if(st.mode!='item'){
+      r1.appendChild(lab(st.mode=='buy'?'Quote':'Offer',num('price',1,100000)));
+      if(st.mode=='sell')r1.appendChild(lab('Number sold',num('qty',1,1000)));
+    } else {
+      var C=D.classes[st.cls].items.filter(function(it){return it[2]||st.cls=='gem';}),s=mk('select',{});
+      C.forEach(function(it,i){s.appendChild(mk('option',{value:i},it[0]+' ('+it[3]+')'));});
+      s.value=Math.min(st.item,C.length-1);s.onchange=function(){st.item=+s.value;render();};r1.appendChild(lab('Item',s));
+    }
+    if(st.mode!='sell')r2.appendChild(lab('Charisma',num('cha',3,25,'pi-cha')));
+    r2.appendChild(lab('You look like',sel(LOOK,'look')));
+    if(st.cls=='armor')r2.appendChild(lab('Enchantment',sel([[0,'+0'],[1,'+1'],[2,'+2'],[3,'+3']],'spe')));
+    if(st.cls=='gem'){r2.appendChild(lab('Shop level',num('lev',1,50,'pi-cha')));if(st.mode!='item')r2.appendChild(lab('Color',sel(colors(),'color')));}
+    render();
+  }
+  function pct(p){var v=100*p;return v>=10?Math.round(v)+'%':v>=1?(Math.round(v*10)/10)+'%':v>0?'<1%':'0%';}
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function render(){
+    var cha=Math.max(3,Math.min(25,Math.round(+st.cha)||12)),extra=st.look!='none',price=Math.round(+st.price),spe=+st.spe,qty=Math.max(1,Math.round(+st.qty)||1),lev=Math.max(1,Math.round(+st.lev)||1),h='';
+    if(st.mode=='item'){
+      var C=D.classes[st.cls].items.filter(function(it){return it[2]||st.cls=='gem';}),it=C[Math.min(st.item,C.length-1)],base=it[3]+(st.cls=='armor'?10*spe:0),o={extra:extra,cha:cha};
+      h+='<table><tr><th>Shopkeeper</th><th>Price</th></tr>';
+      if(st.cls=='gem'&&it[5]=='glass'){D.glass[it[4]].forEach(function(g){h+='<tr><td>Asks, glass priced as '+g+'</td><td><b>'+PriceId.glassQuote(D.byName[g].cost,o)+'</b></td></tr>';});
+        h+='<tr><td>Offers (each, unidentified)</td><td><b>3 to 8</b></td></tr>';}
+      else if(st.cls=='potion'&&it[0]=='water'){
+        [['Uncursed water',0],['Holy or unholy water',100]].forEach(function(v){
+          h+='<tr><td>'+v[0]+' asks</td><td><b>'+PriceId.buyQuote(v[1],{sucker:false,extra:extra,cha:cha})+'</b>, or <b>'+PriceId.buyQuote(v[1],{sucker:true,extra:extra,cha:cha})+'</b> for one object in four</td></tr>';});
+        h+='<tr><td>Offers</td><td>nothing for uncursed water; <b>'+PriceId.sellOffer(100,1,{extra:extra,lowball:false})+'</b> for holy or unholy</td></tr>';
+      }
+      else{
+        h+='<tr><td>Asks</td><td><b>'+PriceId.buyQuote(base,{sucker:false,extra:extra,cha:cha})+'</b>, or <b>'+PriceId.buyQuote(base,{sucker:true,extra:extra,cha:cha})+'</b> for one object in four</td></tr>';
+        if(st.cls=='gem'&&it[5]=='gem')h+='<tr><td>Offers (each, unidentified)</td><td><b>3 to 8</b> whatever the stone is worth; <b>'+PriceId.sellOffer(base,1,{extra:extra,lowball:false})+'</b> once identified</td></tr>';
+        else{var a=PriceId.sellOffer(base,1,{extra:extra,lowball:false}),b=PriceId.sellOffer(base,1,{extra:extra,lowball:true});
+          h+='<tr><td>Offers</td><td><b>'+a+'</b>'+(st.cls=='gem'&&it[5]=='mineral'?'':', or <b>'+b+'</b> from one shopkeeper in four while the type is unidentified')+'</td></tr>';}
+      }
+      h+='</table><p class="pi-note">Base price '+(st.cls=='potion'&&it[0]=='water'?'0 or 100':base)+'. Prices are for one object; Charisma does not change what he offers.</p>';
+      out.innerHTML=h;return;
+    }
+    if(!(price>0)){out.innerHTML='<p class="pi-sum">Enter the price.</p>';return;}
+    var R=PriceId.candidates(D,{mode:st.mode,cls:st.cls,price:price,cha:cha,extra:extra,spe:spe,qty:qty,lev:lev,color:st.color});
+    var f=PriceId.chaFactor(cha),fs=f[0]+'/'+f[1];
+    if(!R.groups.length){
+      out.innerHTML='<p class="pi-sum">No unidentified '+(st.cls=='any'?'object':st.cls)+' '+(st.mode=='buy'?'is quoted':'draws an offer of')+' '+price+' at these settings.</p><p class="pi-note">Check Charisma, the extra third, '+(st.mode=='buy'?'the enchantment of armor, ':'the number sold, ')+'and whether the type is already identified (an identified type shows its name).</p>';return;}
+    h+='<p class="pi-sum">'+(st.mode=='buy'?(f[0]==f[1]?'Charisma '+cha+' leaves the base as it is':'Charisma '+cha+' scales the base by '+fs)+(extra?', and the extra third applies':'')+'. ':'He pays half the base'+(extra?' (a third for you)':'')+'. ')+R.groups.length+' possible base price'+(R.groups.length>1?'s':'')+'.</p>';
+    h+='<table><tr><th>Base</th><th>Chance</th><th>Could be</th></tr>';
+    R.groups.forEach(function(G){
+      var how=G.items.reduce(function(a,i){for(var k in i.hows)a[k]=(a[k]||0)+i.hows[k];return a;},{}),note='';
+      if(st.mode=='buy'&&!G.label)note=how['a third more']&&!how.plain?'this object is the one in four with the third added':how['a third more']?'plain, or with the third added':'';
+      if(st.mode=='sell'&&!G.label)note=how['three quarters']&&!how.plain?'a shopkeeper who pays three quarters on unidentified goods':how['three quarters']?'':'';
+      h+='<tr><td class="pi-b">'+(G.label?'3 to 8':G.base)+'</td><td class="pi-p"><span class="pi-bar" style="width:'+Math.max(2,Math.round(44*G.p))+'px"></span>'+pct(G.p)+'</td><td>';
+      h+=G.items.slice(0,14).map(function(i){var n=i.name.replace(/^(scroll|potion|wand|ring|amulet|spellbook) of /,'').replace(/^worthless piece of /,'worthless ');return '<span class="pi-it">'+esc(n)+' <span>'+pct(i.p/G.p)+'</span></span>';}).join(', ');
+      if(G.items.length>14)h+=', and '+(G.items.length-14)+' more';
+      if(note)h+='<div class="pi-note">'+note+'</div>';
+      h+='</td></tr>';
+    });
+    h+='</table><p class="pi-note">Chance is the share among everything that fits; the percentage by each name is its share within that base price. '+(st.mode=='buy'?'Enter the price of one object.':'He may pay less if his purse is short, or offer credit at nine tenths.')+'</p>';
+    out.innerHTML=h;
+  }
+  build();
+})();
+</script>
+</div>

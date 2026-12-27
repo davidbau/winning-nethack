@@ -94,8 +94,13 @@ HREF = {'enter the Mines': 'the-mines-and-minetown', 'engrave Elbereth': 'attack
         'enter the Astral Plane': 'invocation-and-planes'}
 for r in rows: r['href'] = HREF[r['label']]
 # kit and trick milestones: first turn in the pack among start-recorded ascenders (data/kitmile-summary.json)
+KIT_HREF = {'get a unicorn horn': 'cures', 'get a lizard corpse': 'cures', 'get a stethoscope': 'cures', 'eat a giant': 'corpses',
+            'get speed': 'speed', 'get reflection': 'reflection', 'get free action': 'free-action', 'get magic resistance': 'magic-resistance',
+            'get a wand of teleportation': 'wand-of-teleportation', 'polymorph yourself': 'polymorphing-yourself', 'get a ring of conflict': 'ring-of-conflict',
+            'read charging': 'charging', 'get a wand of death': 'wand-of-death', 'bribe a demon prince': 'bribing-a-demon-prince', 'get life saving': 'life-saving'}   # headings of the kit chapters
 for r in D('kitmile-summary.json')['rows']:
     r = dict(r); r['share'] = r['share']; r['n'] = str(r.get('n', ''))
+    r['href'] = KIT_HREF.get(r['label'], r.get('href'))
     rows.append(r)
 # vault heist: data/vaultheist-summary.json figure_input (ascenders and near-ascenders pooled, Kaplan-Meier over 339 start-covered games)
 # Fort Ludios: Croesus killed (dumplog Major events), 163 ascender games with a turn, median 35,448 (26,007 to 44,245); 174 of 383 killed Croesus

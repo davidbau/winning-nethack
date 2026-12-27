@@ -12,6 +12,8 @@
 Not verified, left out: gem identification by unicorn or touchstone; how many price quotes players actually read (the text scan cannot tell reading from looking).
 2026-12-26 rewritten for readers: cut from visible text: account/accounts shares, per-1,000-turn rates, pickup/kick counts, hedging. Link #sinks changed to #fountains-and-sinks.. Heading ids unchanged.
 2026-12-26 v2 rerun (native-size tty + curses, per-account medians per 1,000 turns, 72 / 106 / 169 accounts; data/v2/cmds-summary.md): #name/#call 0.29 / 0.12 / 0.05 -> 0.19 / 0.15 / 0.02, share of accounts 88 / 56 / 54% -> 72 / 56 / 52%; farlook at a floor object 2.4 / 0.75 / 0.34 -> 1.48 / 0.72 / 0.47; any farlook 4.3 / 1.4 / 0.8 -> 2.2 / 1.2 / 0.6; travel 13.3 / 3.0 / 1.7 -> 9.4 / 3.2 / 1.5 (tty only 4.9 / 0.27 / 0.30; the ascender excess holds in every variant, its size does not). The near-ascender naming gap closes (0.19 against 0.15): 'far more than other players' now holds against ordinary players only; the visible sentence says 'more'. 'Three times as often' at floor objects now holds against ordinary players only (two times near). Gray stones (events-matched, dd): kicks 18 / 31 -> 28 / 40, pickups 83 / 120 -> 200 / 185, so kicked-first share 18% / 21% -> 12% / 18% (shares overlap; counts are upper bounds because curses repeats lines); kick ratio asc/near 0.71 (0.47-1.04). loadstone_stuck 4 events in 2 ascender games vs 2 in 2 near games (old 4 / 2 and 2 / 2, unchanged): the visible claim 'two near-ascenders got stuck, no ascender' is dropped because the event table shows ascender games too. Price/engrave/ring sections unchanged (source rules). Matched cure_stun 1.67 -> 1.69, cure_confusion 1.55 -> 1.65 unchanged in meaning.
+2026-12-27 price tool: replaced the static price lists in "Read prices before you read scrolls" with the interactive tool brief/interactive/price-id.html (built by tools/price_id_build.py from the NetHack 5.0 source: tools/price_id_core.js, tools/price_id_template.html; data/price-id-data.json; print table between the price-table markers is generated). Mechanics (src/shk.c get_cost 2877, set_cost 3148, getprice 4319, oid_price_adjustment 2864; o_init.c setgemprobs; mkobj.c mkobjprobs): quote = base x (4/3 if the object is not both seen and formally identified and its object id is a multiple of 4; worthless glass is quoted as the real gem its colour is mapped to and gets no id surcharge) x (4/3 once for a dunce cap, a Tourist below XL 15 (MAXULEV/2), or a shirt worn with no body armor or cloak: not a Hawaiian shirt in particular, and no Archeologist or other role malus exists) x Charisma factor (above 18: 1/2; 18: 2/3; 16-17: 3/4; 11-15: 1; 8-10: 4/3; 6-7: 3/2; 5 or less: 2), computed as one product with rounding tmp = (tmp x 10 / divisor + 5) / 10, minimum 1; uncursed water has price 0 and is quoted as 5; armor and weapon enchantment adds 10 per plus before the multipliers; artifacts x4 not handled. Offers: base/2 (base/3 for the dunce cap, Tourist or shirt cases) of the stack total; for an unidentified non-gem with total above 1, 3/4 of that when the SHOPKEEPER's monster id is a multiple of 4 (a fixed property of the shopkeeper, not a per-sale roll: older versions rolled one in three); unidentified gems and glass: ((otyp - first real gem) % (6 - m_id % 3) + 3) each, no division; gray stones take the half-price path with no 3/4 cut; a shopkeeper short of gold offers what he has ("offers only"), with none he offers credit at 9/10. Gem probabilities in the tool follow setgemprobs (the first 9 - level/3 real gems have probability 0 at the shop's level); the class mix for "Any" is mkobjprobs (general store). Probability shown for an item = its generation probability within the class x 1/4 or 3/4 for the id-surcharge or lowball state that makes the price fit (x 1/2 for each of the two real gems a glass colour may be mapped to), normalised over everything that fits; rows that need an unknown map (specialty shops stock a narrower mix) are not adjusted.
+Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/price_id_validate.mjs, tools/price_id_check.mjs): (1) 14 hand-worked examples in the header of tools/price_id_core.js hold (identify 20 -> 27, teleportation 100 Tourist Cha 8 -> 178 or 237, gain ability 300 Cha 18 -> 200 or 267, digging 150 Cha 25 -> 75 or 100, selling enchant armor 80 -> 40, 30, 27 or 20, ruby/diamond/sapphire gem offers). (2) Buying: 88 shop price quotes ('L - a <appearance> (unpaid, N zorkmids)') for unidentified objects whose true type later appeared under the same inventory letter, in 60 games (40 of them confirmed by a later 'You bought ... for N gold pieces'; potion 1, amulet 15, spellbook 3, armor 69; no scroll, wand or ring quote was linkable: link by letter within 5,000 turns, armor also by slot; it is the only link the messages give). The true base price (and type) is among the tool candidates for some Charisma class and extra-third setting in 88 of 88. Charisma at the time of purchase is not in the recordings: with the final Charisma from the dumplog (56 of the quotes) the tool fits 34 of 88 (39%; 43% allowing the extra third), the misses are quotes made at a different Charisma than the final one (it rises during a game); with Charisma inferred from known-type quotes within 2,000 turns (those carry no id surcharge; 52 quotes have one) the true type is among the candidates in 52 of 52 (19 of 19 confirmed purchases); chance level (a different type of the same class would also fit) 56%, because armor prices cluster at 50. Few scrolls and potions are in the link sample, so the high-spread classes are tested thinly. (3) Selling: 1,493 offers for single objects of a type known by name: 1,493 match half base (a third for Tourists below XL 15), enchantment of 0 to +8 allowed on armor and weapons; 2,039 offers for unidentified scrolls (649), potions (591), spellbooks (448), rings (269), wands (78) and amulets (4): all 2,039 are among the offers the tool lists for the class, 348 of them only as the three-quarters offer. Not validated: price of stacks, shirt or dunce cap cases, the per-shopkeeper stability of the three-quarters rule (no shopkeeper id in the recordings), gem quotes, tool and weapon classes.
 -->
 
 ### Gray stones: kick first, and not at a wall
@@ -26,13 +28,47 @@ At Mines' End in the Mimic of the Mines, four of the gray stones are mimics and 
 
 ### Read prices before you read scrolls
 
-The quote starts at the base price. It is a third higher if you are a Tourist below level 15, wear a dunce cap or show a Hawaiian shirt. It is a third higher again for one object in four if you have not identified the object type. That is fixed per object, not a roll each time you ask. Charisma then scales the lot: double at 5 or less, one and a half at 6 or 7, a third more at 8 to 10, unchanged at 11 to 15, three quarters at 16 or 17, two thirds at 18 and half above that. Selling gets half the base price (a third in the unlucky cases above), and one shopkeeper in four offers only three quarters of that for unidentified goods.
+Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. For one object in four the shopkeeper adds a third, and that is fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap, or a shirt showing with no armor or cloak over it adds a third more. Charisma then scales the lot: double at 5 or less, half above 18.
 
-So work back from the quote. At Charisma 11 to 15 a scroll quoted at 20 or 27 is an identify scroll, which is the commonest scroll in the game and the only one with base price 20. Quotes of 80 or 107 are enchant armor or remove curse. At 300 you have genocide, charging, punishment or stinking cloud. The 100 group is the biggest: teleportation, magic mapping, scare monster, fire and more. Selling quotes halve the same numbers.
+{{html:price-id}}
 
-Rings sort the same way. A ring at 300 is conflict, teleport control, polymorph or polymorph control; at 200, one of regeneration, searching, levitation, fire resistance, free action, slow digestion or teleportation; at 150 and 100, the stat rings, resistances, invisibility and the rest. Every amulet costs 150, so price tells you nothing there.
+Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100. A conical hat at 1 is a dunce cap; at 80 or 107 it is a cornuthaum. Every amulet costs 150, so price tells you nothing there.
 
-Gems are the exception. A shopkeeper quotes worthless glass at the price of a real gem, and offers a few gold pieces for any gem you have not identified, real or not. Price does not tell glass from jewels.
+Gems are the exception: worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that for unidentified goods, every time, so a low offer may be the shopkeeper, not the item.
+
+::: print-only
+Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a third more.
+
+<!-- price-table:begin -->
+| Class | Base | Types, commonest first (share of the class) |
+|:--|--:|:--|
+| Scroll | 20 | identify (18%) |
+| Scroll | 50 | light (9%) |
+| Scroll | 60 | enchant weapon, blank paper (11%) |
+| Scroll | 80 | remove curse, enchant armor (13%) |
+| Scroll | 100 | teleportation, confuse monster, magic mapping, 5 more (32%) |
+| Scroll | 200 | create monster, amnesia, earth, 1 more (11%) |
+| Scroll | 300 | stinking cloud, punishment, genocide, 1 more (6%) |
+| Potion | 20 | healing (12%) |
+| Potion | 50 | sickness, see invisible, fruit juice, 1 more (16%) |
+| Potion | 100 | water, extra healing, sleeping, 3 more (28%) |
+| Potion | 150 | object detection, monster detection, invisibility, 2 more (19%) |
+| Potion | 200 | speed, levitation, enlightenment, 2 more (12%) |
+| Potion | 250 | oil, acid (4%) |
+| Potion | 300 | paralysis, gain ability, gain level (10%) |
+| Wand | 100 | light, nothing (12%) |
+| Wand | 150 | undead turning, speed monster, slow monster, 10 more (52%) |
+| Wand | 175 | sleep, lightning, fire, 1 more (17%) |
+| Wand | 200 | create monster, teleportation, polymorph, 1 more (18%) |
+| Wand | 500 | wishing, death (1%) |
+| Ring | 100 | warning, sustain ability, stealth, 4 more (25%) |
+| Ring | 150 | shock resistance, see invisible, poison resistance, 7 more (36%) |
+| Ring | 200 | teleportation, slow digestion, searching, 4 more (25%) |
+| Ring | 300 | teleport control, polymorph control, polymorph, 1 more (14%) |
+| Amulet | 150 | ESP, amulet versus poison, strangulation, 8 more (100%) |
+| Spellbook | 100 to 700 | 100 times the book level |
+<!-- price-table:end -->
+:::
 
 ### The engrave test
 

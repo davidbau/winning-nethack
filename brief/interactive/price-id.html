@@ -1,0 +1,220 @@
+<div class="priceid" id="priceid">
+<style>
+.priceid{max-width:640px;margin:1em 0;font-size:15px;color:#1a1a1a}
+.priceid *{box-sizing:border-box}
+.priceid .pi-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:0 0 8px}
+.priceid label{white-space:nowrap;color:#6b6358}
+.priceid select,.priceid input[type=number]{font:inherit;font-size:15px;padding:2px 4px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px}
+.priceid input[type=number]{width:5.2em}
+.priceid input.pi-cha{width:3.8em}
+.priceid .pi-seg{display:inline-flex}
+.priceid .pi-seg button{font:inherit;font-size:15px;padding:3px 10px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
+.priceid .pi-seg button:first-child{margin:0;border-radius:3px 0 0 3px}
+.priceid .pi-seg button:last-child{border-radius:0 3px 3px 0}
+.priceid .pi-wrap{flex-wrap:wrap}.priceid .pi-wrap button{border-radius:3px;margin:0 3px 4px 0;padding:2px 8px}.priceid .pi-seg button[aria-pressed=true]{background:#6b2c2c;color:#fff;border-color:#6b2c2c}
+.priceid select:focus,.priceid input:focus,.priceid button:focus{outline:2px solid #6b2c2c;outline-offset:1px}
+.priceid .pi-out{border-top:1px solid #d9ccb4;margin-top:10px;padding-top:8px}
+.priceid .pi-sum{margin:0 0 6px;color:#6b6358}
+.priceid table{border-collapse:collapse;width:100%;margin:0}
+.priceid td,.priceid th{padding:5px 8px 5px 0;border-bottom:1px solid #d9ccb4;vertical-align:top;text-align:left;font-weight:normal}
+.priceid th{color:#6b2c2c;font-weight:700;font-size:14px}
+.priceid td.pi-b{white-space:nowrap;font-weight:700;color:#6b2c2c;width:5.5em}
+.priceid td.pi-p{white-space:nowrap;width:7em}
+.priceid .pi-bar{display:inline-block;height:8px;background:#6b2c2c;opacity:.55;vertical-align:middle;margin-right:5px;border-radius:1px}
+.priceid .pi-note{color:#6b6358;font-size:14px}
+.priceid .pi-it{white-space:nowrap}
+.priceid .pi-it span{color:#6b6358}
+@media print{.priceid{display:none}}
+</style>
+<div class="pi-row"><span class="pi-seg" id="pi-mode" role="group" aria-label="What you have"></span></div>
+<div class="pi-row" id="pi-r1"></div>
+<div class="pi-row" id="pi-r2"></div>
+<div class="pi-out" id="pi-out" aria-live="polite"></div>
+<script>
+(function(){
+  var PriceId = (function () {
+  'use strict';
+  /* the shop.c arithmetic: tmp = tmp*mult/div with rounding, minimum 1 */
+  function scale(tmp, mult, div) {
+    tmp *= mult;
+    if (div > 1) { tmp = Math.floor(tmp * 10 / div); tmp += 5; tmp = Math.floor(tmp / 10); }
+    return tmp <= 0 ? 1 : tmp;
+  }
+  /* Charisma factor as [multiplier, divisor] */
+  function chaFactor(cha) {
+    if (cha > 18) return [1, 2];
+    if (cha === 18) return [2, 3];
+    if (cha >= 16) return [3, 4];
+    if (cha <= 5) return [2, 1];
+    if (cha <= 7) return [3, 2];
+    if (cha <= 10) return [4, 3];
+    return [1, 1];
+  }
+  /* get_cost(): what the shopkeeper asks for one object of base price `base` (already including enchantment) */
+  function buyQuote(base, o) {
+    var t = base || 5, m = 1, d = 1, f;
+    if (o.sucker) { m *= 4; d *= 3; }
+    if (o.extra) { m *= 4; d *= 3; }
+    f = chaFactor(o.cha); m *= f[0]; d *= f[1];
+    return scale(t, m, d);
+  }
+  /* get_cost() for worthless glass: the price of a real gem, no id surcharge */
+  function glassQuote(realCost, o) { return buyQuote(realCost, { sucker: false, extra: o.extra, cha: o.cha }); }
+  /* set_cost(): what the shopkeeper offers for qty objects of unit price `unit` (not a gem of value) */
+  function sellOffer(unit, qty, o) {
+    var tmp = unit * qty, m = 1, d = o.extra ? 3 : 2;
+    if (tmp > 1 && o.lowball) { m *= 3; d *= 4; }
+    return tmp >= 1 ? scale(tmp, m, d) : tmp;
+  }
+  /* set_cost() for an unidentified gem or glass: 3 to 8 per stone, from the stone's type and the shopkeeper */
+  function gemOffer(otyp, firstRealGem, mid3, qty) { return ((otyp - firstRealGem) % (6 - mid3) + 3) * qty; }
+
+  /* probabilities of gem types at shop depth lev (o_init.c setgemprobs) */
+  function gemProbs(D, lev) {
+    var g = D.gems, p = {}, i, zero = 9 - Math.floor(lev / 3), first = g.firstReal + zero, n = g.lastReal + 1 - first;
+    g.items.forEach(function (it) { p[it[4]] = it[2]; });
+    for (i = g.firstReal; i < first; i++) p[i] = 0;
+    for (i = first; i <= g.lastReal; i++) p[i] = Math.floor((171 + i - first) / n);
+    return p;
+  }
+
+  /* candidate list.  q: {mode:'buy'|'sell', cls:class key or 'any', price, cha, extra, spe, qty, lev, color}
+     returns {groups:[{base, p, label, items:[{name, p, how}]}], total}.
+     Each item carries p (weight, normalised so that groups sum to 1) and how (a short derivation). */
+  function candidates(D, q) {
+    var rows = [], classes = q.cls === 'any' ? Object.keys(D.classes) : [q.cls];
+    classes.forEach(function (ck) {
+      var C = D.classes[ck], cw = q.cls === 'any' ? D.classProb[ck] / 100 : 1, gp = ck === 'gem' ? gemProbs(D, q.lev) : null, tot = C.total;
+      if (gp) { tot = 0; D.gems.items.forEach(function (it) { tot += gp[it[4]]; }); }
+      C.items.forEach(function (it) {
+        var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], w, quotes = [];
+        if (gp) prob = gp[otyp];
+        if (!prob) return;
+        if (q.color && ck === 'gem' && desc !== q.color) return;
+        w = cw * prob / tot;
+        var base = cost + ((ck === 'armor') ? 10 * q.spe : 0);
+        if (q.mode === 'buy') {
+          if (ck === 'gem' && mat === 'glass') {
+            D.glass[otyp].forEach(function (g) {
+              var gc = D.byName[g].cost;
+              quotes.push({ price: glassQuote(gc, q), w: w / 2, base: gc, name: 'glass, priced as ' + g, how: 'glass is quoted as ' + g + ' (' + gc + ')' });
+            });
+          } else {
+            /* getprice(): uncursed water is priced 0 and so quoted as 5; blessed or cursed water costs 100 (mkobj: one potion in four is not uncursed) */
+            (ck === 'potion' && name === 'water' ? [['uncursed water', 0, 3 / 4], ['holy or unholy water', base, 1 / 4]] : [[name, base, 1]]).forEach(function (v) {
+              quotes.push({ price: buyQuote(v[1], { sucker: false, extra: q.extra, cha: q.cha }), w: w * v[2] * 3 / 4, base: v[1] || 5, name: v[0], how: 'plain' });
+              quotes.push({ price: buyQuote(v[1], { sucker: true, extra: q.extra, cha: q.cha }), w: w * v[2] / 4, base: v[1] || 5, name: v[0], how: 'a third more' });
+            });
+          }
+        } else if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
+          [0, 1, 2].forEach(function (k) {
+            quotes.push({ price: gemOffer(otyp, D.gems.firstReal, k, q.qty), w: w / 3, base: cost, name: name, how: 'unidentified gem' });
+          });
+        } else {
+          quotes.push({ price: sellOffer(base, q.qty, { extra: q.extra, lowball: false }), w: w * 3 / 4, base: base, name: name, how: 'plain' });
+          if (ck !== 'gem') quotes.push({ price: sellOffer(base, q.qty, { extra: q.extra, lowball: true }), w: w / 4, base: base, name: name, how: 'three quarters' });
+          else quotes[0].w = w;
+        }
+        quotes.forEach(function (x) { if (x.price === q.price) rows.push({ cls: ck, name: x.name, base: x.base, how: x.how, w: x.w, desc: desc }); });
+      });
+    });
+    var sum = 0, byKey = {}, groups = [];
+    rows.forEach(function (r) { sum += r.w; });
+    rows.forEach(function (r) {
+      var key = r.how === 'unidentified gem' ? 'gem' : r.base, G = byKey[key];
+      if (!G) { G = byKey[key] = { base: r.base, label: r.how === 'unidentified gem' ? 'unidentified gem or glass' : null, p: 0, items: [] }; groups.push(G); }
+      var it = G.items.filter(function (x) { return x.name === r.name && x.cls === r.cls; })[0];
+      if (!it) { it = { name: r.name, cls: r.cls, p: 0, hows: {} }; G.items.push(it); }
+      it.p += r.w / sum; G.p += r.w / sum; it.hows[r.how] = (it.hows[r.how] || 0) + r.w / sum;
+    });
+    groups.forEach(function (G) { G.items.sort(function (a, b) { return b.p - a.p; }); });
+    groups.sort(function (a, b) { return b.p - a.p; });
+    return { groups: groups, total: sum };
+  }
+  return { scale: scale, chaFactor: chaFactor, buyQuote: buyQuote, sellOffer: sellOffer, gemOffer: gemOffer, glassQuote: glassQuote, candidates: candidates, gemProbs: gemProbs };
+})();
+
+
+  var D={"classes":{"scroll":{"total":1000,"items":[["enchant armor","ZELGO MER",63,80,323,"other"],["destroy armor","JUYED AWK YACC",45,100,324,"other"],["confuse monster","NR 9",53,100,325,"other"],["scare monster","XIXAXA XOXAXA XUXAXA",35,100,326,"other"],["remove curse","PRATYAVAYAH",65,80,327,"other"],["enchant weapon","DAIYEN FOOELS",80,60,328,"other"],["create monster","LEP GEX VEN ZEA",45,200,329,"other"],["taming","PRIRUTSENIE",15,200,330,"other"],["genocide","ELBIB YLOH",15,300,331,"other"],["light","VERR YED HORRE",90,50,332,"other"],["teleportation","VENZAR BORGAVVE",55,100,333,"other"],["gold detection","THARR",33,100,334,"other"],["food detection","YUM YUM",25,100,335,"other"],["identify","KERNOD WEL",180,20,336,"other"],["magic mapping","ELAM EBOW",45,100,337,"other"],["amnesia","DUAM XNAHT",35,200,338,"other"],["fire","ANDOVA BEGARIN",30,100,339,"other"],["earth","KIRJE",18,200,340,"other"],["punishment","VE FORBRYDERNE",15,300,341,"other"],["charging","HACKEM MUCHE",15,300,342,"other"],["stinking cloud","VELOX NEB",15,300,343,"other"],["blank paper","unlabeled",28,60,365,"other"]]},"potion":{"total":1000,"items":[["gain ability","ruby",40,300,297,"glass"],["restore ability","pink",40,100,298,"glass"],["confusion","orange",40,100,299,"glass"],["blindness","yellow",30,150,300,"glass"],["paralysis","emerald",40,300,301,"glass"],["speed","dark green",40,200,302,"glass"],["levitation","cyan",40,200,303,"glass"],["hallucination","sky blue",30,100,304,"glass"],["invisibility","brilliant blue",40,150,305,"glass"],["see invisible","magenta",40,50,306,"glass"],["healing","purple-red",115,20,307,"glass"],["extra healing","puce",45,100,308,"glass"],["gain level","milky",20,300,309,"glass"],["enlightenment","swirly",20,200,310,"glass"],["monster detection","bubbly",40,150,311,"glass"],["object detection","smoky",40,150,312,"glass"],["gain energy","cloudy",40,150,313,"glass"],["sleeping","effervescent",40,100,314,"glass"],["full healing","black",10,200,315,"glass"],["polymorph","golden",10,200,316,"glass"],["booze","brown",40,50,317,"glass"],["sickness","fizzy",40,50,318,"glass"],["fruit juice","dark",40,50,319,"glass"],["acid","white",10,250,320,"glass"],["oil","murky",30,250,321,"glass"],["water","clear",80,100,322,"glass"]]},"wand":{"total":1000,"items":[["light","glass",95,100,410,"glass"],["secret door detection","balsa",50,150,411,"other"],["enlightenment","crystal",15,150,412,"glass"],["create monster","maple",50,200,413,"other"],["wishing","pine",5,500,414,"other"],["stasis","redwood",45,150,415,"other"],["nothing","oak",25,100,416,"other"],["striking","ebony",30,150,417,"other"],["make invisible","marble",45,150,418,"mineral"],["slow monster","tin",50,150,419,"other"],["speed monster","brass",50,150,420,"other"],["undead turning","copper",50,150,421,"other"],["polymorph","silver",45,200,422,"other"],["cancellation","platinum",45,200,423,"other"],["teleportation","iridium",45,200,424,"other"],["opening","zinc",30,150,425,"other"],["locking","aluminum",30,150,426,"other"],["probing","uranium",30,150,427,"other"],["digging","iron",40,150,428,"other"],["magic missile","steel",50,150,429,"other"],["fire","hexagonal",40,175,430,"other"],["cold","short",40,175,431,"other"],["sleep","runed",50,175,432,"other"],["death","long",5,500,433,"other"],["lightning","curved",40,175,434,"other"]]},"ring":{"total":28,"items":[["adornment","wooden",1,100,173,"other"],["gain strength","granite",1,150,174,"mineral"],["gain constitution","opal",1,150,175,"mineral"],["increase accuracy","clay",1,150,176,"mineral"],["increase damage","coral",1,150,177,"mineral"],["protection","black onyx",1,100,178,"mineral"],["regeneration","moonstone",1,200,179,"mineral"],["searching","tiger eye",1,200,180,"gem"],["stealth","jade",1,100,181,"gem"],["sustain ability","bronze",1,100,182,"other"],["levitation","agate",1,200,183,"gem"],["hunger","topaz",1,100,184,"gem"],["aggravate monster","sapphire",1,150,185,"gem"],["conflict","ruby",1,300,186,"gem"],["warning","diamond",1,100,187,"gem"],["poison resistance","pearl",1,150,188,"other"],["fire resistance","iron",1,200,189,"other"],["cold resistance","brass",1,150,190,"other"],["shock resistance","copper",1,150,191,"other"],["free action","twisted",1,200,192,"other"],["slow digestion","steel",1,200,193,"other"],["teleportation","silver",1,200,194,"other"],["teleport control","gold",1,300,195,"other"],["polymorph","ivory",1,300,196,"other"],["polymorph control","emerald",1,300,197,"gem"],["invisibility","wire",1,150,198,"other"],["see invisible","engagement",1,150,199,"other"],["protection from shape changers","shiny",1,100,200,"other"]]},"amulet":{"total":1000,"items":[["amulet of ESP","circular",120,150,201,"other"],["amulet of life saving","spherical",75,150,202,"other"],["amulet of strangulation","oval",115,150,203,"other"],["amulet of restful sleep","triangular",115,150,204,"other"],["amulet versus poison","pyramidal",115,150,205,"other"],["amulet of change","square",115,150,206,"other"],["amulet of unchanging","concave",60,150,207,"other"],["amulet of reflection","hexagonal",75,150,208,"other"],["amulet of magical breathing","octagonal",75,150,209,"other"],["amulet of guarding","perforated",75,150,210,"other"],["amulet of flying","cubical",60,150,211,"other"]]},"spellbook":{"total":1000,"items":[["dig","parchment",20,500,366,"other"],["magic missile","vellum",45,200,367,"other"],["fireball","ragged",20,400,368,"other"],["cone of cold","dog eared",10,400,369,"other"],["sleep","mottled",30,300,370,"other"],["finger of death","stained",5,700,371,"other"],["light","cloth",45,100,372,"other"],["detect monsters","leathery",43,100,373,"other"],["healing","white",40,100,374,"other"],["knock","pink",25,100,375,"other"],["force bolt","red",30,100,376,"other"],["confuse monster","orange",49,100,377,"other"],["cure blindness","yellow",25,200,378,"other"],["drain life","velvet",10,200,379,"other"],["slow monster","light green",30,200,380,"other"],["wizard lock","dark green",25,200,381,"other"],["create monster","turquoise",35,200,382,"other"],["detect food","cyan",30,200,383,"other"],["cause fear","light blue",25,300,384,"other"],["clairvoyance","dark blue",15,300,385,"other"],["cure sickness","indigo",32,300,386,"other"],["charm monster","magenta",20,500,387,"other"],["haste self","purple",33,300,388,"other"],["detect unseen","violet",20,300,389,"other"],["levitation","tan",20,400,390,"other"],["extra healing","plaid",27,300,391,"other"],["restore ability","light brown",25,400,392,"other"],["invisibility","dark brown",20,400,393,"other"],["detect treasure","gray",20,400,394,"other"],["remove curse","wrinkled",25,300,395,"other"],["magic mapping","dusty",18,500,396,"other"],["identify","bronze",20,300,397,"other"],["turn undead","copper",16,600,398,"other"],["polymorph","silver",10,600,399,"other"],["teleport away","gold",15,600,400,"other"],["create familiar","glittering",10,600,401,"other"],["cancellation","shining",15,700,402,"other"],["protection","dull",18,100,403,"other"],["jumping","thin",20,100,404,"other"],["stone to flesh","thick",15,300,405,"other"],["chain lightning","checkered",25,200,406,"other"],["blank paper","plain",18,0,407,"other"],["novel","paperback",1,20,408,"other"]]},"armor":{"total":1000,"items":[["elven leather helm","leather hat",6,8,89,"other","helm"],["orcish helm","iron skull cap",6,10,90,"other","helm"],["dwarvish iron helm","hard hat",6,20,91,"other","helm"],["cornuthaum","conical hat",5,80,93,"other","helm"],["dunce cap","conical hat",5,1,94,"other","helm"],["helm of brilliance","crystal helmet",6,50,96,"glass","helm"],["helmet","plumed helmet",10,10,97,"other","helm"],["helm of caution","etched helmet",6,50,98,"other","helm"],["helm of opposite alignment","crested helmet",10,50,99,"other","helm"],["helm of telepathy","visored helmet",4,50,100,"other","helm"],["orcish chain mail","crude chain mail",19,75,129,"other","body"],["orcish ring mail","crude ring mail",19,80,133,"other","body"],["elven cloak","faded pall",8,60,139,"other","cloak"],["orcish cloak","coarse mantelet",8,40,140,"other","cloak"],["dwarvish cloak","hooded cloak",8,50,141,"other","cloak"],["oilskin cloak","slippery cloak",8,50,142,"other","cloak"],["alchemy smock","apron",11,50,144,"other","cloak"],["cloak of protection","tattered cape",11,50,146,"other","cloak"],["cloak of invisibility","opera cloak",12,60,147,"other","cloak"],["cloak of magic resistance","ornamental cope",6,60,148,"other","cloak"],["cloak of displacement","piece of cloth",12,50,149,"other","cloak"],["small shield","wooden shield",6,3,150,"other","shield"],["shield of drain resistance","wooden shield",12,50,151,"other","shield"],["shield of shock resistance","wooden shield",12,50,152,"other","shield"],["elven shield","blue and green shield",2,7,153,"other","shield"],["Uruk-hai shield","white-handed shield",2,7,154,"other","shield"],["orcish shield","red-eyed shield",2,7,155,"other","shield"],["dwarvish roundshield","large round shield",3,10,157,"other","shield"],["shield of reflection","polished silver shield",7,50,158,"other","shield"],["leather gloves","old gloves",15,8,159,"other","gloves"],["gauntlets of fumbling","padded gloves",8,50,160,"other","gloves"],["gauntlets of power","riding gloves",8,50,161,"other","gloves"],["gauntlets of dexterity","fencing gloves",8,50,162,"other","gloves"],["low boots","walking shoes",23,8,163,"other","boots"],["iron shoes","hard shoes",7,16,164,"other","boots"],["high boots","jackboots",14,12,165,"other","boots"],["speed boots","combat boots",12,50,166,"other","boots"],["water walking boots","jungle boots",12,50,167,"other","boots"],["jumping boots","hiking boots",12,50,168,"other","boots"],["elven boots","mud boots",12,8,169,"other","boots"],["kicking boots","buckled boots",12,8,170,"other","boots"],["fumble boots","riding boots",12,30,171,"other","boots"],["levitation boots","snow boots",12,30,172,"other","boots"]]},"tool":{"total":1000,"items":[["sack","bag",35,2,217,"other"],["oilskin sack","bag",5,100,218,"other"],["bag of holding","bag",20,100,219,"other"],["bag of tricks","bag",20,100,220,"other"],["skeleton key","key",80,10,221,"other"],["tallow candle","candle",20,10,224,"other"],["wax candle","candle",5,20,225,"other"],["oil lamp","lamp",45,10,227,"other"],["magic lamp","lamp",15,50,228,"other"],["mirror","looking glass",45,10,230,"glass"],["crystal ball","glass orb",15,60,231,"glass"],["tin whistle","whistle",100,10,245,"other"],["magic whistle","whistle",30,10,246,"other"],["wooden flute","flute",4,12,247,"other"],["magic flute","flute",2,36,248,"other"],["tooled horn","horn",5,15,249,"other"],["frost horn","horn",2,50,250,"other"],["fire horn","horn",2,50,251,"other"],["horn of plenty","horn",2,50,252,"other"],["wooden harp","harp",4,50,253,"other"],["magic harp","harp",2,50,254,"other"],["leather drum","drum",4,25,257,"other"],["drum of earthquake","drum",2,25,258,"other"]]},"gem":{"total":1000,"items":[["dilithium crystal","white",2,4500,439,"gem"],["diamond","white",3,4000,440,"gem"],["ruby","red",4,3500,441,"gem"],["jacinth","orange",3,3250,442,"gem"],["sapphire","blue",4,3000,443,"gem"],["black opal","black",3,2500,444,"gem"],["emerald","green",5,2500,445,"gem"],["turquoise","green",6,2000,446,"gem"],["citrine","yellow",4,1500,447,"gem"],["aquamarine","green",6,1500,448,"gem"],["amber","yellowish brown",8,1000,449,"gem"],["topaz","yellowish brown",10,900,450,"gem"],["jet","black",6,850,451,"gem"],["opal","white",12,800,452,"gem"],["chrysoberyl","yellow",8,700,453,"gem"],["garnet","red",12,700,454,"gem"],["amethyst","violet",14,600,455,"gem"],["jasper","red",15,500,456,"gem"],["fluorite","violet",15,400,457,"gem"],["obsidian","black",9,200,458,"gem"],["agate","orange",12,200,459,"gem"],["jade","green",10,300,460,"gem"],["worthless piece of white glass","white",77,0,461,"glass"],["worthless piece of blue glass","blue",77,0,462,"glass"],["worthless piece of red glass","red",77,0,463,"glass"],["worthless piece of yellowish brown glass","yellowish brown",77,0,464,"glass"],["worthless piece of orange glass","orange",76,0,465,"glass"],["worthless piece of yellow glass","yellow",77,0,466,"glass"],["worthless piece of black glass","black",76,0,467,"glass"],["worthless piece of green glass","green",77,0,468,"glass"],["worthless piece of violet glass","violet",77,0,469,"glass"],["luckstone","gray",10,60,470,"mineral"],["loadstone","gray",10,1,471,"mineral"],["touchstone","gray",8,45,472,"mineral"],["flint","gray",10,1,473,"mineral"]]}},"classProb":{"weapon":10,"armor":11,"food":20,"tool":8,"gem":7,"potion":16,"scroll":16,"spellbook":4,"wand":4,"ring":3,"amulet":1},"glass":{"461":["diamond","opal"],"462":["sapphire","aquamarine"],"463":["ruby","jasper"],"464":["amber","topaz"],"465":["jacinth","agate"],"466":["citrine","chrysoberyl"],"467":["black opal","jet"],"468":["emerald","jade"],"469":["amethyst","fluorite"]},"byName":{"diamond":{"cost":4000},"opal":{"cost":800},"sapphire":{"cost":3000},"aquamarine":{"cost":1500},"ruby":{"cost":3500},"jasper":{"cost":500},"amber":{"cost":1000},"topaz":{"cost":900},"jacinth":{"cost":3250},"agate":{"cost":200},"citrine":{"cost":1500},"chrysoberyl":{"cost":700},"black opal":{"cost":2500},"jet":{"cost":850},"emerald":{"cost":2500},"jade":{"cost":300},"amethyst":{"cost":600},"fluorite":{"cost":400}},"gems":{"firstReal":439,"lastReal":460,"items":[["dilithium crystal","white",2,4500,439,"gem"],["diamond","white",3,4000,440,"gem"],["ruby","red",4,3500,441,"gem"],["jacinth","orange",3,3250,442,"gem"],["sapphire","blue",4,3000,443,"gem"],["black opal","black",3,2500,444,"gem"],["emerald","green",5,2500,445,"gem"],["turquoise","green",6,2000,446,"gem"],["citrine","yellow",4,1500,447,"gem"],["aquamarine","green",6,1500,448,"gem"],["amber","yellowish brown",8,1000,449,"gem"],["topaz","yellowish brown",10,900,450,"gem"],["jet","black",6,850,451,"gem"],["opal","white",12,800,452,"gem"],["chrysoberyl","yellow",8,700,453,"gem"],["garnet","red",12,700,454,"gem"],["amethyst","violet",14,600,455,"gem"],["jasper","red",15,500,456,"gem"],["fluorite","violet",15,400,457,"gem"],["obsidian","black",9,200,458,"gem"],["agate","orange",12,200,459,"gem"],["jade","green",10,300,460,"gem"],["worthless piece of white glass","white",77,0,461,"glass"],["worthless piece of blue glass","blue",77,0,462,"glass"],["worthless piece of red glass","red",77,0,463,"glass"],["worthless piece of yellowish brown glass","yellowish brown",77,0,464,"glass"],["worthless piece of orange glass","orange",76,0,465,"glass"],["worthless piece of yellow glass","yellow",77,0,466,"glass"],["worthless piece of black glass","black",76,0,467,"glass"],["worthless piece of green glass","green",77,0,468,"glass"],["worthless piece of violet glass","violet",77,0,469,"glass"],["luckstone","gray",10,60,470,"mineral"],["loadstone","gray",10,1,471,"mineral"],["touchstone","gray",8,45,472,"mineral"],["flint","gray",10,1,473,"mineral"],["rock","",100,0,474,"mineral"]]}}, root=document.getElementById('priceid');
+  var CL=[['scroll','Scroll'],['potion','Potion'],['wand','Wand'],['ring','Ring'],['amulet','Amulet'],['spellbook','Spellbook'],['armor','Armor'],['tool','Tool'],['gem','Gem'],['any','Any']];
+  var LOOK=[['none','Ordinary'],['tourist','Tourist under XL 15'],['dunce','Dunce cap on'],['shirt','Shirt showing']];
+  var st={mode:'buy',cls:'scroll',price:'133',cha:12,look:'none',spe:0,qty:1,lev:5,color:'',item:0};
+  var out=document.getElementById('pi-out'),r1=document.getElementById('pi-r1'),r2=document.getElementById('pi-r2');
+  function mk(t,a,c){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(c)e.textContent=c;return e;}
+  function lab(text,ctl){var l=mk('label',{});l.appendChild(document.createTextNode(text+' '));l.appendChild(ctl);return l;}
+  function sel(opts,key,after){var d=mk('span',{'class':'pi-seg pi-wrap',role:'group'}),bs=[];
+    opts.forEach(function(o){var b=mk('button',{type:'button'},o[1]);b.onclick=function(){st[key]=o[0];bs.forEach(function(x){x[1].setAttribute('aria-pressed',String(x[0]==st[key]));});after?after():render();};
+      b.setAttribute('aria-pressed',String(String(o[0])==String(st[key])));d.appendChild(b);bs.push([o[0],b]);});return d;}
+  function num(key,min,max,cls){var i=mk('input',{type:'number',min:min,max:max,inputmode:'numeric'});if(cls)i.className=cls;i.value=st[key];
+    i.oninput=function(){st[key]=i.value;render();};return i;}
+  var MODES=[['buy','Buying (quote)'],['sell','Selling (offer)'],['item','Look up an item']],mb={};
+  var mseg=document.getElementById('pi-mode');
+  MODES.forEach(function(m){var b=mk('button',{type:'button'},m[1]);b.onclick=function(){st.mode=m[0];build();};mseg.appendChild(b);mb[m[0]]=b;});
+  function opts(o,f){return (st.mode=='item'?CL.slice(0,9):CL).filter(function(c){return !f||f(c);});}
+  function colors(){var seen={},a=[['','any color']];D.gems.items.forEach(function(it){if(it[1]&&!seen[it[1]]&&it[5]!='mineral'){seen[it[1]]=1;a.push([it[1],it[1]]);}});return a;}
+  function build(){
+    for(var k in mb)mb[k].setAttribute('aria-pressed',st.mode==k);
+    r1.innerHTML='';r2.innerHTML='';
+    if(st.mode=='item'&&st.cls=='any')st.cls='scroll';
+    r1.appendChild(lab('Class',sel(opts(),'cls',function(){st.item=0;build();})));
+    if(st.mode!='item'){
+      r1.appendChild(lab(st.mode=='buy'?'Quote':'Offer',num('price',1,100000)));
+      if(st.mode=='sell')r1.appendChild(lab('Number sold',num('qty',1,1000)));
+    } else {
+      var C=D.classes[st.cls].items.filter(function(it){return it[2]||st.cls=='gem';}),s=mk('select',{});
+      C.forEach(function(it,i){s.appendChild(mk('option',{value:i},it[0]+' ('+it[3]+')'));});
+      s.value=Math.min(st.item,C.length-1);s.onchange=function(){st.item=+s.value;render();};r1.appendChild(lab('Item',s));
+    }
+    if(st.mode!='sell')r2.appendChild(lab('Charisma',num('cha',3,25,'pi-cha')));
+    r2.appendChild(lab('You look like',sel(LOOK,'look')));
+    if(st.cls=='armor')r2.appendChild(lab('Enchantment',sel([[0,'+0'],[1,'+1'],[2,'+2'],[3,'+3']],'spe')));
+    if(st.cls=='gem'){r2.appendChild(lab('Shop level',num('lev',1,50,'pi-cha')));if(st.mode!='item')r2.appendChild(lab('Color',sel(colors(),'color')));}
+    render();
+  }
+  function pct(p){var v=100*p;return v>=10?Math.round(v)+'%':v>=1?(Math.round(v*10)/10)+'%':v>0?'<1%':'0%';}
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function render(){
+    var cha=Math.max(3,Math.min(25,Math.round(+st.cha)||12)),extra=st.look!='none',price=Math.round(+st.price),spe=+st.spe,qty=Math.max(1,Math.round(+st.qty)||1),lev=Math.max(1,Math.round(+st.lev)||1),h='';
+    if(st.mode=='item'){
+      var C=D.classes[st.cls].items.filter(function(it){return it[2]||st.cls=='gem';}),it=C[Math.min(st.item,C.length-1)],base=it[3]+(st.cls=='armor'?10*spe:0),o={extra:extra,cha:cha};
+      h+='<table><tr><th>Shopkeeper</th><th>Price</th></tr>';
+      if(st.cls=='gem'&&it[5]=='glass'){D.glass[it[4]].forEach(function(g){h+='<tr><td>Asks, glass priced as '+g+'</td><td><b>'+PriceId.glassQuote(D.byName[g].cost,o)+'</b></td></tr>';});
+        h+='<tr><td>Offers (each, unidentified)</td><td><b>3 to 8</b></td></tr>';}
+      else if(st.cls=='potion'&&it[0]=='water'){
+        [['Uncursed water',0],['Holy or unholy water',100]].forEach(function(v){
+          h+='<tr><td>'+v[0]+' asks</td><td><b>'+PriceId.buyQuote(v[1],{sucker:false,extra:extra,cha:cha})+'</b>, or <b>'+PriceId.buyQuote(v[1],{sucker:true,extra:extra,cha:cha})+'</b> for one object in four</td></tr>';});
+        h+='<tr><td>Offers</td><td>nothing for uncursed water; <b>'+PriceId.sellOffer(100,1,{extra:extra,lowball:false})+'</b> for holy or unholy</td></tr>';
+      }
+      else{
+        h+='<tr><td>Asks</td><td><b>'+PriceId.buyQuote(base,{sucker:false,extra:extra,cha:cha})+'</b>, or <b>'+PriceId.buyQuote(base,{sucker:true,extra:extra,cha:cha})+'</b> for one object in four</td></tr>';
+        if(st.cls=='gem'&&it[5]=='gem')h+='<tr><td>Offers (each, unidentified)</td><td><b>3 to 8</b> whatever the stone is worth; <b>'+PriceId.sellOffer(base,1,{extra:extra,lowball:false})+'</b> once identified</td></tr>';
+        else{var a=PriceId.sellOffer(base,1,{extra:extra,lowball:false}),b=PriceId.sellOffer(base,1,{extra:extra,lowball:true});
+          h+='<tr><td>Offers</td><td><b>'+a+'</b>'+(st.cls=='gem'&&it[5]=='mineral'?'':', or <b>'+b+'</b> from one shopkeeper in four while the type is unidentified')+'</td></tr>';}
+      }
+      h+='</table><p class="pi-note">Base price '+(st.cls=='potion'&&it[0]=='water'?'0 or 100':base)+'. Prices are for one object; Charisma does not change what he offers.</p>';
+      out.innerHTML=h;return;
+    }
+    if(!(price>0)){out.innerHTML='<p class="pi-sum">Enter the price.</p>';return;}
+    var R=PriceId.candidates(D,{mode:st.mode,cls:st.cls,price:price,cha:cha,extra:extra,spe:spe,qty:qty,lev:lev,color:st.color});
+    var f=PriceId.chaFactor(cha),fs=f[0]+'/'+f[1];
+    if(!R.groups.length){
+      out.innerHTML='<p class="pi-sum">No unidentified '+(st.cls=='any'?'object':st.cls)+' '+(st.mode=='buy'?'is quoted':'draws an offer of')+' '+price+' at these settings.</p><p class="pi-note">Check Charisma, the extra third, '+(st.mode=='buy'?'the enchantment of armor, ':'the number sold, ')+'and whether the type is already identified (an identified type shows its name).</p>';return;}
+    h+='<p class="pi-sum">'+(st.mode=='buy'?(f[0]==f[1]?'Charisma '+cha+' leaves the base as it is':'Charisma '+cha+' scales the base by '+fs)+(extra?', and the extra third applies':'')+'. ':'He pays half the base'+(extra?' (a third for you)':'')+'. ')+R.groups.length+' possible base price'+(R.groups.length>1?'s':'')+'.</p>';
+    h+='<table><tr><th>Base</th><th>Chance</th><th>Could be</th></tr>';
+    R.groups.forEach(function(G){
+      var how=G.items.reduce(function(a,i){for(var k in i.hows)a[k]=(a[k]||0)+i.hows[k];return a;},{}),note='';
+      if(st.mode=='buy'&&!G.label)note=how['a third more']&&!how.plain?'this object is the one in four with the third added':how['a third more']?'plain, or with the third added':'';
+      if(st.mode=='sell'&&!G.label)note=how['three quarters']&&!how.plain?'a shopkeeper who pays three quarters on unidentified goods':how['three quarters']?'':'';
+      h+='<tr><td class="pi-b">'+(G.label?'3 to 8':G.base)+'</td><td class="pi-p"><span class="pi-bar" style="width:'+Math.max(2,Math.round(44*G.p))+'px"></span>'+pct(G.p)+'</td><td>';
+      h+=G.items.slice(0,14).map(function(i){var n=i.name.replace(/^(scroll|potion|wand|ring|amulet|spellbook) of /,'').replace(/^worthless piece of /,'worthless ');return '<span class="pi-it">'+esc(n)+' <span>'+pct(i.p/G.p)+'</span></span>';}).join(', ');
+      if(G.items.length>14)h+=', and '+(G.items.length-14)+' more';
+      if(note)h+='<div class="pi-note">'+note+'</div>';
+      h+='</td></tr>';
+    });
+    h+='</table><p class="pi-note">Chance is the share among everything that fits; the percentage by each name is its share within that base price. '+(st.mode=='buy'?'Enter the price of one object.':'He may pay less if his purse is short, or offer credit at nine tenths.')+'</p>';
+    out.innerHTML=h;
+  }
+  build();
+})();
+</script>
+</div>
