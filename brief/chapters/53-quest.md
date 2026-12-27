@@ -36,7 +36,7 @@ One thing is not forgiven. If your alignment has changed, the leader banishes yo
 
 The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep; carrying it back to the leader identifies it and ends the Quest.
 
-The nemesis is a hard fight, and the deepest levels are where hit points collapse. Strong players arrive near AC -19 and stay near full hit points; weaker ones arrive around -16 and many die there. Go as strong as you can.
+The nemesis is a hard fight, and the deepest levels are where hit points collapse. Ascenders arrive near AC -19 and stay near full hit points; near-ascenders arrive around -16 and many die there. Go as strong as you can.
 
 The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if it lies on the floor and wields it, and teleports to the hero again and again. Each hit with the Tsurugi cuts a normal-size hero in half one time in twenty, whatever the armor, and an amulet of life saving is the only thing that stops it.
 

@@ -8,13 +8,14 @@
 - Intervals: events-progression.md resamples accounts; the early and commands data use 90% (early-summary.md says 5th to 95th percentile). A good-recording game has at least half its turns recorded (firsts-summary.md: 32 ascender and 63 near-ascender games).
 - Chapter-to-cohort table from each chapter's own audit comment; checked again at the time of writing. Median per game, not mean, except where a chapter says mean.
 - Not claimed: that the groups differ in skill only by what is measured here; the book reports what ascenders do, not proven causes.
+2026-12-27 "strong players" defined as ascenders and near-ascenders pooled (k/n over games, not an average of percentages) wherever the two groups show no real contrast: the fountain, vault, altar, holy-water-first and shopping figures, and the sentences on polymorphing yourself, the Medusa crossing and holy-water timing. Where the contrast is real (luck, armor, kit properties and tools, marker, pipelines, camps, identification habits, Sokoban, wishes and genocide, the Quest, the Castle, Gehennom demons) both groups stay. Cohort table unchanged.
 -->
 
 The numbers in this book come from NetHack 5.0 games on one public server. The players are experienced, and ascenders more than most. Read each number as "what winners did", not as a proven cause.
 
 ### Who is counted
 
-An **ascender** won the game. A **near-ascender** killed Medusa, entered Gehennom or reached Dlvl 20 and did not win. An **ordinary** game lasted 5,000 turns or more and ended above Dlvl 20 without Gehennom. There are three cohorts, and their sizes differ.
+An **ascender** won the game. A **near-ascender** killed Medusa, entered Gehennom or reached Dlvl 20 and did not win. An **ordinary** game lasted 5,000 turns or more and ended above Dlvl 20 without Gehennom. There are three cohorts, and their sizes differ. Where ascenders and near-ascenders differ little, the book pools them as **strong players**.
 
 | Cohort | What it is | Ascenders | Near-ascenders |
 |---|---|---|---|

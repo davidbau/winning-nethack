@@ -103,19 +103,22 @@ def figure(name, t, sub, panels, key_items, note=None, label=None, outdir='brief
 # ---- dumbbell: ascender (filled dot) and near-ascender (diamond) intervals per row ----
 DW = 760
 
-def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10):
-    """rows: [(label, (pct, lo, hi, n), (pct, lo, hi, n))], percentages. Two lines per row."""
+def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, single=None):
+    """rows: [(label, (pct, lo, hi, n), (pct, lo, hi, n))], percentages. Two lines per row.
+    single: the label of one pooled group; rows are then [(label, (pct, lo, hi, n), None)], one line per row."""
     sx = lambda v: label_w + (x1 - label_w) * v / hi
+    rh, ty = (24, 4) if single else (34, 13)
     b = title(DW, t, sub)
-    b += f'<circle cx="{label_w}" cy="62" r="5" fill="{ACCENT}"/>' + text(label_w + 10, 66, 'ascenders', 12.5)
-    b += f'<path d="M{label_w + 130} 56 l6 6 l-6 6 l-6 -6z" fill="none" stroke="{NEAR}" stroke-width="1.8"/>' + text(label_w + 142, 66, 'near-ascenders', 12.5)
-    gtop, gbot = 88, 90 + 34 * len(rows)
+    b += f'<circle cx="{label_w}" cy="62" r="5" fill="{ACCENT}"/>' + text(label_w + 10, 66, single or 'ascenders', 12.5)
+    if not single:
+        b += f'<path d="M{label_w + 130} 56 l6 6 l-6 6 l-6 -6z" fill="none" stroke="{NEAR}" stroke-width="1.8"/>' + text(label_w + 142, 66, 'near-ascenders', 12.5)
+    gtop, gbot = 88, 90 + rh * len(rows)
     for v in range(0, int(hi) + 1, step):
         b += f'<line x1="{sx(v):.1f}" y1="{gtop}" x2="{sx(v):.1f}" y2="{gbot}" stroke="{RULE}" stroke-width=".6"/>'
         b += text(sx(v), gtop - 4, f'{v:g}%', 11.5, MUTED, 'middle')
     for i, (lab, a, n) in enumerate(rows):
-        y = 100 + 34 * i
-        b += text(label_w - 10, y + 13, lab, 13.5, anchor='end')
+        y = 100 + rh * i
+        b += text(label_w - 10, y + ty, lab, 13.5, anchor='end')
         for k, (ser, yy, col) in enumerate(((a, y, ACCENT), (n, y + 15, NEAR))):
             if ser is None:
                 continue

@@ -3,6 +3,7 @@
 import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit import dumbbell, stackbars, NEAR
+from brief_pool import pool_pct, POOLED
 from svgkit import text, title, svg, ACCENT, INK, MUTED, RULE
 ROOT = os.path.dirname(HERE)
 
@@ -38,8 +39,10 @@ rows = [
  ('quaffed from', (0.7, 0, 1, 2022), (2.4, 1, 4, 2336)),
  ('sink cell used', (4.7, 2, 8, 295), (7.5, 4, 11, 293)),
 ]
-base = dumbbell(rows, 'Fountain and sink cells: how much gets used', 'Share of cells seen at least 8 turns; 90% intervals from resampling players. n = cells.', hi=45,
-                note='Fountains and sinks share one map symbol; colour tells them apart. Partial recordings: lower bounds.')
+# ascenders and near-ascenders differ by 3.3 points or less on every row, so they are pooled (brief_pool.pool_pct: k/n share, intervals combined)
+prow = [(lab, pool_pct([a, n]), None) for lab, a, n in rows]
+base = dumbbell(prow, 'Fountain and sink cells: how much gets used', 'Share of cells seen at least 8 turns; 90% intervals from resampling players. n = cells.', hi=45,
+                note='Fountains and sinks share one map symbol; colour tells them apart. Partial recordings: lower bounds.', single=POOLED)
 open(os.path.join(ROOT, 'brief/figures/fountains-use.svg'), 'w').write(base)
 print(counts)
 
@@ -47,9 +50,10 @@ def fold(c):
     o = collections.Counter()
     for k, v in c.items(): o[k if k in ('potion', 'long sword', 'scroll') else 'everything else'] += v
     return o
-st = stackbars([('Ascenders', fold(counts['ascended'])), ('Near-ascenders', fold(counts['near']))],
+pooled = collections.Counter(counts['ascended']) + collections.Counter(counts['near'])
+st = stackbars([('Strong players', fold(pooled))],
                ['potion', 'long sword', 'scroll', 'everything else'],
                {'potion': ACCENT, 'long sword': '#3b3b3b', 'scroll': NEAR, 'everything else': RULE},
-               'What gets dipped', 'Distinct items offered at each fountain cell, from the dip prompt. n = prompts.',
+               'What gets dipped', 'Distinct items offered at each fountain cell, from the dip prompt; ascenders and near-ascenders pooled. n = prompts.',
                note='Lower bounds: only prompts that reached a recorded frame.')
 open(os.path.join(ROOT, 'brief/figures/fountains-dipped.svg'), 'w').write(st)

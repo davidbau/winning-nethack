@@ -16,7 +16,7 @@ disgrace = d.get('escaped (in celestial disgrace)', 0)
 astral_total = S['survival']['near']['Astral']['entered']
 deaths = [('The three Riders', riders), ('Priests and Angels', priests), ('Wrong altar (escaped)', disgrace),
           ('Other or not listed', astral_total - riders - priests - disgrace)]
-blocks = [bar_block(funnel, 'Everyone who got this far, ascenders and near-ascenders together (games)', label_w=210, max_v=550),
+blocks = [bar_block(funnel, 'Strong players who got this far (ascenders and near-ascenders pooled, games)', label_w=210, max_v=550),
           bar_block(deaths, f'How the {astral_total} games that reached Astral and did not ascend ended (recorded killer text)', label_w=210, max_v=80)]
 open('brief/figures/invocation-and-planes.svg', 'w').write(compose(blocks, 'The invocation, the Planes and Astral',
     'all 954 deep games; ascended = 383',

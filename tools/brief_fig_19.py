@@ -21,7 +21,7 @@ deaths = [('Above the Valley (32)', nd['above Valley']), ('In the Valley', nd['V
           ('Planes (earth, air, fire, water)', nd['Plane of earth'] + nd['Plane of air'] + nd['Plane of fire'] + nd['Plane of water']),
           ('Astral Plane', nd['Astral'])]
 deaths[0] = ('Above the Valley', nd['above Valley'])
-blocks = [bar_block(funnel, 'Everyone who got this far: the 382 ascenders and 377 near-ascenders who entered Gehennom (games)', label_w=210, max_v=800),
+blocks = [bar_block(funnel, 'Strong players who got this far (ascenders and near-ascenders pooled): the 382 + 377 who entered Gehennom (games)', label_w=210, max_v=800),
           legend(),
           share_block(rows, f'Share of Gehennom entrants who killed each named demon (90% Wilson interval; n = {na} / {nn})', label_w=210),
           bar_block(deaths, 'Where near-ascenders died (counts, the 299 with a known death level; bands differ in length)', label_w=210, max_v=80)]

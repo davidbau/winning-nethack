@@ -14,11 +14,12 @@
 - end.c done(): Lifesaved (worn amulet) and how <= GENOCIDED: 'But wait...', amulet crumbles, Con -1, savelife: HP = min(max, 50 + 10 * (Con / 2)), hunger reset if under 500 or choking, sickness cured; genocide still kills; livelog 'averted death (cause)'.
 - polyself.c polyself: Unchanging fails; without Polymorph_control, forced control, dragon armor (draconian), lycanthropy or vampirism: system shock if rn2(20) > Con (rnd(30) damage); draconian polymorph without control becomes that dragon: dragon scales stay as skin, dragon scale mail 'reverts to scales'; otherwise random form, 1 in 5 (and your own race) becomes newman(): level changes by -2 to +2, level below 1 kills ('dead'), HP and Pw re-rolled. break_armor: a large form bursts body armor and cloak. trap.c polymorph trap: Antimagic 'You feel momentarily different'.
 2026-12-27 LEFT OUT: what the wands were aimed at (the tables show the zap prompts but not the target), what ascenders engrave-test (no usable engraving record), how each wand of death or teleportation was acquired (no source field), which gold amount the heroes carried before a bribe, and whether ascenders stash gold in a bag first (the small amounts suggest it; unverified).
+2026-12-27 groups: the kit-tools figure keeps both groups (wand of death 88% against 42%, ring of conflict 76% against 36%, life saving 81% against 38%, wand of teleportation 85% against 64% at the end), but polymorphing yourself is not a contrast (end state 158 of 383 ascenders = 41.3% against 279 of 570 near-ascenders = 49.0%, 90% intervals 33 to 50 and 45 to 53 overlap; first turn 15,255 against 13,445). Pooled k/n 437 of 953 = 45.9%, so "half of both groups" became "46% of strong players" and "Both groups do it" became "Strong players do it".
 -->
 
 {{figure:kit-tools}}
 
-*Ascenders hold wands, rings and amulets that end or escape a fight far more often than near-ascenders. Polymorphing yourself is the exception: half of both groups do it. Dot: median turn it first appears; bar: the middle half of games.*
+*Ascenders hold wands, rings and amulets that end or escape a fight far more often than near-ascenders. Polymorphing yourself is the exception: 46% of strong players do it. Dot: median turn it first appears; bar: the middle half of games.*
 
 By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 76% a ring of conflict and four in five a life saving amulet, or have used one. Near-ascenders: 42%, 64%, 36% and 38%. Except for teleportation and polymorph, they arrive after turn 29,000.
 
@@ -52,6 +53,6 @@ The amulet works only when worn. Of the near-ascenders who died with one in thei
 
 ### Polymorphing yourself
 
-Both groups do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Strong players do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
