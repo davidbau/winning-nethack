@@ -5,7 +5,7 @@
 
 You’re back at the Castle with the Amulet of Yendor and 297 hit points out of 297. You’ve just blessed five potions of full healing. How many would you drink?
 
-The Tourist Nowis [drank two](#healing-at-camp) and packed the other three. Those two bottles and a blessed potion of extra healing raised her maximum to 318 HP. An hour later, on the Astral Plane, she needed that reserve. Blind and down to 48 HP, she drank one bottle and could see again, back at full health. Three turns later she was down to 55. Two more bottles and 32 turns later, she ascended.
+More than 51,000 turns into her game, Nowis the Tourist faced that choice on her way home. She [drank two](#healing-at-camp) and packed the other three. Those two bottles and a blessed potion of extra healing raised her maximum to 318 HP. An hour later, on the Astral Plane, she needed that reserve. Blind and down to 48 HP, she drank one bottle and could see again, back at full health. Three turns later she was down to 55. Two more bottles and 32 turns later, she ascended.
 
 ## The path to winning {#timeline}
 
@@ -7593,7 +7593,7 @@ Before you dump the contents of your chest on the floor, sort out the things you
 
 ### How much healing should you drink? {#healing-at-camp}
 
-By the time nowis got back to the Castle, she was a level 29 Tourist carrying the Amulet of Yendor under the name “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
+By the time Nowis got back to the Castle, she was a level 29 Tourist. Her Amulet of Yendor was named “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
 
 A blessed potion of full healing can restore up to 400 HP. Drink it at full health and you get eight more points to live on. Wait until you’re hurt and you can get both.
 

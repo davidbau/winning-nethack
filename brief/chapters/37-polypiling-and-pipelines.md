@@ -25,7 +25,7 @@ Before you dump the contents of your chest on the floor, sort out the things you
 
 ### How much healing should you drink? {#healing-at-camp}
 
-By the time nowis got back to the Castle, she was a level 29 Tourist carrying the Amulet of Yendor under the name “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
+By the time Nowis got back to the Castle, she was a level 29 Tourist. Her Amulet of Yendor was named “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
 
 A blessed potion of full healing can restore up to 400 HP. Drink it at full health and you get eight more points to live on. Wait until you’re hurt and you can get both.
 
