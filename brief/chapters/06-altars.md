@@ -57,6 +57,10 @@ Three offerings go wrong:
 - A former pet's corpse: "So this is how you repay loyalty?", alignment -3 and permanent aggravate monster.
 - A unicorn of your own alignment on your own altar: an insult, Wisdom -1 and the god upset. A unicorn of another alignment on your altar is worth extra.
 
+Offering a fresh corpse on another god's altar starts a contest instead. You win when `rn2(8 + XL)` comes up above 5: at level 8 that is ten chances in sixteen, and every level helps. Win and your god's power increases, Luck rises by one and the altar turns yours; lose and Luck falls by one. The priest of a temple altar you take turns hostile, so try it on a lone altar, and never on a high altar.
+
+{{scene:altar-conversion}}
+
 An old corpse does nothing. Farlook (`;`) an altar to read its alignment before you step on it.
 
 ### Free information from any altar

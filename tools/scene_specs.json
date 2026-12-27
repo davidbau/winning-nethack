@@ -3,8 +3,8 @@
   "id": "holy-water-altar",
   "chapter": "08-holy-water",
   "piece": "Eol01-1786861268.ttyrec",
-  "t_lo": 11703,
-  "t_hi": 11709,
+  "t_lo": 11696,
+  "t_hi": 11712,
   "mode": "span",
   "panels": [
    "land on the altar",
@@ -13,23 +13,25 @@
   ],
   "caption": "Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.",
   "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
-  "max": 14
+  "max": 80
  },
  {
   "id": "altar-conversion",
   "chapter": "06-altars",
-  "piece": "Nestorix-1785227214.ttyrec",
-  "t_lo": 4759,
-  "t_hi": 4766,
+  "piece": "Hugbox-1788792950.ttyrec",
+  "t_lo": 5830,
+  "t_hi": 5845,
   "mode": "span",
   "panels": [
    "What do you want to sacrifice",
    "sense a conflict",
-   "There is an altar to"
+   "altar glows"
   ],
-  "caption": "A level 8 hero offers a fresh corpse on a cross-aligned altar and wins the conflict: the altar changes hands.",
-  "alt": "Animation showing the sacrifice prompt, the message about a conflict between gods, and the altar after conversion.",
-  "max": 14
+  "caption": "Offering a corpse on a cross-aligned altar and winning the conflict: the god's power increases and the altar glows white, a change of ownership.",
+  "alt": "Animation of offering a sacrifice on another god's altar, the conflict message, and the altar glowing white.",
+  "max": 80,
+  "before": 4,
+  "after": 1
  },
  {
   "id": "credit-cloning",
@@ -46,7 +48,7 @@
   ],
   "caption": "A bag with gold in it counts as credit in a shop, and a pet can carry the bag out and back.",
   "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
-  "max": 14
+  "max": 80
  },
  {
   "id": "pet-theft",
@@ -62,7 +64,7 @@
   ],
   "caption": "The hero stands at the door; the kitten carries a scroll out of the shop and drops it.",
   "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
-  "max": 14
+  "max": 80
  },
  {
   "id": "takauji",
