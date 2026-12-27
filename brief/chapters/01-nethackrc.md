@@ -24,17 +24,13 @@
 2026-12-26 two-weapon paragraph rewritten; checked: u_init.c skill tables (two-weapon max: Archeologist and Barbarian Basic, Knight/Tourist/Valkyrie Skilled, Rogue/Samurai Expert; other roles none), weapon.c weapon_hit_bonus (-9/-7/-5/-3) and weapon_dam_bonus (-3/-1/0/+1) using the lower of two-weapon and weapon skill, wield.c can_twoweapon and TWOWEAPOK.
 -->
 
-There are a couple of things about the game that you should know.
-
-First: strong players use a handful of commands much more often than beginners.
+You’ve cleared a level and want to get back to the upstairs. How many keys do you press? Try three. Type `_` to travel, `<` to find the stairs and `.` to go.
 
 {{figure:command-rates}}
 
 *How often each command is used by strong players compared to average play.*
 
-Each of these commands is discussed below.
-
-The second thing to know: experienced players use a detailed nethackrc file to warn you about danger and to tune autopickup so that bad items stay out of your pack. Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It marks blessed and cursed items by color, warns you in color before you are in trouble, draws walls as connected lines and shows the turn count.
+Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It highlights danger messages, color-codes blessed and cursed items, draws connected walls and shows the turn count.
 
 {{figure:rc-screen}}
 
@@ -42,25 +38,23 @@ The file is plain text, so change any line you disagree with. When two autopicku
 
 ### Picking up items
 
-The `@` command toggles autopickup, which speeds you up by picking items up as soon as you walk onto them. In the nethackrc we provide, autopickup is customized to pick up useful, lightweight items when unburdened while avoiding dangerous pickups. Two special cases it avoids are scare monster scrolls and unidentified gray stones. About a quarter of ascenders keep a list of autopickup exceptions like these, and few ordinary players do.
+Press `@` to toggle autopickup. Our settings let you scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders’ files list items to pick up or leave behind automatically, compared with 6% of ordinary players’ files.
 
-**Scare monster scrolls.** Laid on the ground, a scare monster scroll makes adjacent monsters (but not `@`) flee, and unlike [Elbereth](#attacking-from-elbereth-erases-it) it does not get scuffed and it works in Gehennom. The catch is that the scroll is fragile, crumbling to dust the second time it is picked up (one more if blessed, one less if cursed). So do not autopickup it, and carry it in a bag to avoid putting it on the floor by accident.
+**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you don’t drop it by mistake.
 
-**Gray stones.** Most unidentified gray stones are **flint** (worthless; hobbits' sling stacks of three or more), but one may be a **touchstone** (rub a gem on it: a real gem leaves a colored streak, glass only scratches), a **luckstone** (the prize, since it freezes your Luck and adds 3; the Mines' End one is never cursed) or a **loadstone** (always cursed, 500 weight, and it cannot be dropped). So kick each one first with `^D` toward open floor: a loadstone only goes "Thump!", the others slide, and you can `#name` that kind of stone "safe".
+**Gray stones.** Kick one toward open floor with `^D` before you pick it up. Hear “Thump!”? Leave it alone. A loadstone usually stays put, though a hard kick on ice can move one. A cursed loadstone weighs 500 and you can’t drop it.
+
+A hobbit’s stack of sling stones is usually flint. A blessed touchstone identifies gems outright. The one you want is the [luckstone at Mines’ End](#the-mines-and-minetown).
 
 ### Travel: type `_` {#travel}
 
-`_` automatically travels a path to a distant destination. At the prompt move the cursor, then press `.` to travel. Or type a map symbol to go straight to it: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination. Pressing a symbol again jumps to the next one on the map.
-
-An ascender opens the travel prompt about once every hundred turns, an ordinary player about once every thousand. In six of ten prompts a key is `<` or `>`: the stairs are the usual destination, and `_` `<` `.` beats walking there.
+`_` automatically travels a path to a distant destination. At the prompt move the cursor, then press `.` to travel. Or type a map symbol to go straight to it: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination. In 1,000 turns a typical ascender opens the travel prompt about ten times. An ordinary player opens it about once. Both groups reach for `<` or `>` on six trips in ten. If the cursor lands on the wrong staircase, press the same key again.
 
 {{scene:travel}}
 
 ### Farlook with `;` {#farlook}
 
-Press `;` to examine objects from a distance and to check any monster you do not recognize. It costs no time. The hotkeys are the same as travel, so `;o` looks at the nearest object and `;m` the nearest monster, telling you whether it is peaceful, tame or hostile.
-
-Ascenders look three to five times as often as other players. Nine in ten looks are `;` and a few cursor moves, reading the line at the top of the screen, then Escape. When they use a hotkey, `m` is two and a half times as common as `o`, mostly late in the game when the screen is crowded.
+Press `;` to examine objects from a distance and to check any monster you do not recognize. It costs no time. The hotkeys are the same as travel, so `;o` looks at the nearest object and `;m` the nearest monster, telling you whether it is peaceful, tame or hostile. Ascenders look around three to five times as often.
 
 ### Overview: `^O` {#overview}
 
@@ -68,9 +62,9 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 ### Naming things: `#name` {#naming}
 
-`C` and `#name` (the same command) name five kinds of thing. Ascenders mostly name **levels**: choose the last menu line and type "shop, Izchak" or "co-aligned temple", and the note shows in the `^O` overview and works as a destination at a controlled level teleport. Name a **kind of object** after what you suspect or learned ("healing?", "tele", "wish") and the name follows that kind everywhere in your pack and on the floor; the nethackrc's autopickup lines key off these names. Name a **gray stone** kind "safe" once you have kicked it, a **particular object** to mark it (the sack that holds your scare monster scroll), and a **pet** so you can find it in a crowd.
+Try `C` (or `#name`) in Minetown. Choose the last line and type “Izchak.” Now you can find the level in `^O` or type “Izchak” as your destination when you control a level teleport.
 
-Seven in ten ascender accounts name something, against half of ordinary players, and the typical ascender does it ten times as often. Ascenders open `^O` a few times a game.
+Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules use these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd. Seven in ten ascender accounts name something, against half of ordinary players, and the typical ascender does it ten times as often. Ascenders open `^O` a few times a game.
 
 ### Two weapons, `x` and `X` {#two-weapons}
 

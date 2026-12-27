@@ -28,6 +28,12 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 
 At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
+If you decide to read an unknown scroll, **keep a hard helmet on**. An uncursed scroll of earth can drop a boulder on your head. A metal helmet cuts the blow to at most 2 HP. A cursed scroll of earth ignores the helmet. Test only at good health and outside [Sokoban](#sokoban).
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+read.c seffect_earth checks ceiling and level, calls sokoban_guilt and drops on the reader only if unblessed. It passes !scursed as helmet_protects to drop_boulder_on_player, which caps damage at 2 only with a hard helmet. do_wear.c hard_helmet accepts metallic or crackable helmets. Assumes ordinary form and no engulfment.
+Cross-check: Companion 3b089ac, Practical Identification, lines 5715–5728, including the cursed exception in the audit. -->
+
 Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
 ::: print-only
@@ -76,6 +82,6 @@ For rings, a sink names many types and costs you the ring ([Fountains and sinks]
 
 *Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
 
-Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. It is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
+Ascenders examine objects on the floor about twice as often as near-ascenders and three times as often as ordinary players. Call a scroll by its price and you’ll recognize the next one you see.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

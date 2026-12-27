@@ -27,7 +27,7 @@ Your first bottle is the expensive one. Once you have it, you can make a dozen m
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-Half of winners’ batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
+**Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks winners blessed was ten. For [enchant armor](#armor-and-enchantment) it was two.
 
 {{field:water}}
 
@@ -51,7 +51,7 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
 
 One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
 
-Do not dip into water whose state you do not know. If it is uncursed water, your scroll fades, your potion dilutes and your sword rusts, with no luck save. Drop the potion on any altar first: an amber flash is holy, black is unholy, and "lands on the altar" means plain water you would be dipping into.
+**Test the bottle on an altar first.** Amber means holy, black means unholy. If it just “lands on the altar,” it’s plain water. Dip a scroll in that and you’ve made blank paper.
 
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
 

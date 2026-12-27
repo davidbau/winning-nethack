@@ -28,21 +28,33 @@ Walk the passages, covering the squares you missed on the first trip. When the g
 
 Stand on that square with the Bell, the Candelabrum and the Book of the Dead out of their bags. Check that none is cursed.
 
-1. Light the Candelabrum with all seven candles attached. Lighting it elsewhere halves its remaining burn time.
-2. Ring the Bell of Opening. An empty Bell needs charging.
-3. Read the Book within four turns of ringing.
+1. Apply the Candelabrum with `a` to light all seven candles. Lighting it elsewhere halves its remaining burn time.
+2. Apply the Bell of Opening with `a` to ring it. An empty Bell needs charging.
+3. Read the Book with `r` within four turns of ringing.
 
 “A chill runs down your spine” means you’re missing something. If “something is amiss,” check the light and the Bell before trying again. Be ready to fight the dead.
 
 A cursed Book gives only scrambled runes. It is cursed about 3% of the time, so check before you carry it down.
 
-When the invocation succeeds the way down opens to the Sanctum, the temple of Moloch. The high priest there carries the Amulet: kill him and take it. The first time you pick it up it gives a wish. After the invocation the Wizard's interference begins again, within 2 to 12 turns for the first one, then every 50 to 249.
+The invocation opens a way down to Moloch’s temple in the Sanctum. Expect the Wizard to interfere within 12 turns. Kill the high priest and take the Amulet of Yendor. The first time you pick it up, you get a wish.
+
+**Cast before you pick it up.** Once you carry the Amulet, even a 10 Pw spell can fail for lack of power when you have 20. The Amulet drains 1 to 20 Pw first. If that leaves you short, you lose the turn too. Budget 30 Pw to cover both costs.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+spell.c spelleffects_check (1298–1321) checks possession. If you have at least the normal cost, it immediately subtracts rnd(2 * energy), floors Pw at zero and spends the turn even if the second check fails. Having triple the cost covers energy only.
+Cross-check: Companion 3b089ac, lines 9894 and 9997. -->
 
 Climb back to the first level of the Dungeons of Doom. The Amulet blocks level teleport and sometimes defeats ordinary teleport. In Gehennom a mysterious force may put you back on the same level or lower. Keep climbing. Take the upstairs on level one with the Amulet to reach Earth.
 
 ### Finding the portals
 
 Each elemental plane has a magic portal to the next. A portal counts as a trap. A **cursed scroll of gold detection** reveals traps disguised as gold. An uncursed one read while confused detects traps too. Bring several scrolls and note the locations before dismissing the map. You can’t teleport on these planes.
+
+Out of scrolls? **Wield or wear the Amulet.** “Warm” puts the portal within 12 squares in a straight line, “very warm” within eight and “hot” within three. Silence tells you little. The game checks only one turn in 15 on average.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+allmain.c calls amulet each turn with the Amulet. wizard.c amulet checks the neck or primary weapon slot and !rn2(15). include/hack.h distu gives squared distance, tested against 9, 64 and 144.
+Cross-check: Companion 3b089ac, lines 9946–9958. -->
 
 - **Earth.** Dig through the rock from the lower right. You can’t dig down.
 - **Air.** Expect the wind to push you off course.
@@ -57,17 +69,19 @@ Death can drain maximum HP even through magic resistance. Pestilence makes you s
 
 ### One last look
 
-A Tourist reached Astral on turn 51,273. On turn 51,321 she survived a killing blow from Famine. Eight turns later she killed Famine. Forty-six turns after that, she ascended.
+On Astral, Brudee the Tourist survived a blow from Famine that should have killed her. Eight turns later she killed Famine.
 
-Among the last messages of her game, one line matters more than the blows.
+Brudee still had to find the right altar.
 
 > There is a high altar to The Lady (neutral) here.
 
-She was neutral. Which altar is yours? The three alignments change places every game. Get next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
+The Lady was her goddess. Brudee offered the Amulet and ascended.
+
+Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
 
 **Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
 
-One in six heroes who reached Astral still missed ascension. Some escaped in celestial disgrace. Check before you offer. Stand on your altar, type `#offer` and choose the Amulet of Yendor.
+One in six heroes who reached Astral still missed ascension. Take one last look. When you’re sure, stand on your altar, type `#offer` and choose the Amulet of Yendor.
 
 > An invisible choir sings, and you are bathed in radiance...
 

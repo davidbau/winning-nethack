@@ -20,15 +20,15 @@ TODO-data: none needed for the text as written. Samurai nemesis question answere
 
 {{figure:quest-progress}}
 
-*Most players who reach the Quest finish it, but a fifth of those who enter never get past the first level.*
+*A quarter of winners got the leader’s permission within 350 turns of entering the Quest. Another quarter took over 13,000.*
 
-The Bell of Opening comes only from the Quest nemesis. In 5.0 he is created carrying it, so killing him is the only way to get it, and the leader does not hand it over. The invocation needs the Bell, so no one wins without this fight. Ascenders kill him at about turn 34,400.
+If your leader sends you away, go back to building your character. You can even kill [Medusa](#medusa) first. But you’ll have to return for the Bell of Opening. The Quest nemesis carries it, and you need it for the [invocation](#invocation-and-planes).
 
 ### What the leader wants
 
-The portal is on Dlvl 11 to 16, always: the Oracle is on 5 to 9 and the portal sits six or seven levels below it. The first time you arrive on that level you get a faint telepathic message. The portal puts you on the Quest's home level, where the leader waits.
+Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Your Quest leader is waiting on the other side.
 
-The leader wants experience level 14 and an alignment record of at least 20. Below either he sends you back to the dungeon, at no cost, and the portal stays open. Until he has accepted you, "a mysterious force prevents you from descending" at the first level's stairs, so the visit is not optional. A first look costs nothing; then leave and come back when you qualify.
+**Come back at experience level 14 with an alignment record of at least 20.** Fall short on either count and the leader sends you back to the dungeon. The portal stays open. If “a mysterious force prevents you from descending” on the first Quest level, check whether the leader has given you the assignment.
 
 One thing is not forgiven. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
 
@@ -44,4 +44,8 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
 
 ### Timing
 
-Ascenders enter the Quest at a median of turn 24,050. The leader accepts them at about turn 32,400, and once accepted the Quest takes about 1,300 turns to the Bell. Many go through the portal, see the leader and come back later when they are ready. Most ascenders kill Medusa first, and about a third go down to the Valley with the Bell still to fetch.
+For winners, the median wait from first entry to the leader’s permission was about 7,300 turns. Once they had permission, fetching the Bell took just 1,300.
+
+Of 513 heroes who entered the Quest and later lost the game, 103 never got past the home level. Among winners, about a third entered the Valley with the Bell still to fetch.
+
+<!-- 2026-12-27: data/late1-summary.md section 2, paired elapsed times in 381 wins and deepest level among 513 near-ascenders. -->

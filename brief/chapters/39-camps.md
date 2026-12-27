@@ -15,13 +15,13 @@ Left out: why near-ascenders camp more in the Mines (a few accounts); reasons fo
 
 {{figure:camps}}
 
-*Ascenders spend their long stays mostly on Sokoban puzzle work, then altar work, and a third of them in the Mines.*
+*Where do winners spend 2,500 turns or more on one level? About half those stays are in Sokoban and a third in the Mines.*
 
 Leave your books and spare supplies near a coaligned altar. Come back with blank paper, potions to bless and equipment to sort. You’ll have something to do between offerings.
 
 ### Where the stays are
 
-Sokoban is about half of ascender long stays and the Mines a third. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple, the altar work below.
+In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mines, a temple gives you a reason to stay.
 
 ### When will the next offering count? {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
@@ -35,7 +35,7 @@ If you’re hoping for an artifact and can spare the water, keep offering. Prayi
 
 ### Elbereth is for pausing
 
-Ascenders engrave Elbereth to work, not to heal: reading, writing or casting while standing on it, or backing off from something. Stays are short, five or six turns, and few start below half HP. Nobody in the data used more than five engravings in a row.
+What can you do in five or six turns on Elbereth? Read a scroll, write one or cast a spell. That’s about how long winners typically stayed. Few were below half health when they started.
 
 It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
 

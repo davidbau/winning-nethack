@@ -17,7 +17,7 @@
 2026-12-26 pace figure is now interactive (tools/pace_relations.py -> data/pace-relations.json, tools/pace_template.html): across turn, XL or deepest Dlvl; up deepest Dlvl, AC, max HP, XL or turn; groups ascenders (chained), average play, 5,000+ turn games; points where 5+ accounts have (dotted below 10) an observation at that x (observations are 500-turn checkpoints); smoothing is a Gaussian in the browser (sigma 1,000 turns, or 0.8 for XL and Dlvl). 2026-12-26 growth table replaced by data/pace-curves.json (tools/v3_pace_scan.py, tools/pace_curves.py, tools/brief_fig_pace.py): medians across accounts, points drawn only where 10+ accounts contribute; ascenders from the chained sample (2,000: XL 4, HP 36, AC 3, maxDlvl 5; 5,000: 7, 50.5, -1, 7; 10,000: 9, 78.5, -6, 10; 15,000: 10, 90.5, -7, 12; 20,000: 11, 103, -12.5, 13; 30,000: 14, 139, -16.5, 25), average play from-start (2,000: 4, 36, 4.5, 5; 5,000: 6.5, 53, 1, 7; 10,000: 8.5, 71.5, -1.25, 9.75; 15,000: 9, 75.5, 2, 10). Removed the old advice line about AC 6 at turn 2,000 (the ordinary median at 2,000 is 4.5, not 6).
 -->
 
-Which is the best role to play? The most popular roles are Wizard, one of the hardest roles, and Valkyrie, one of the easiest. In the plot below you can explore the difficulty of the roles and races: which win the most, which survive the longest, and which get deeper more often. Each of the 13 roles is its own unique challenge.
+The two most popular roles sit near opposite ends of the difficulty scale. Valkyrie is one of the easiest, Wizard one of the hardest. Does your choice of race change the odds?
 
 {{html:role-stats}}
 
@@ -29,6 +29,6 @@ Which is the best role to play? The most popular roles are Wizard, one of the ha
 
 *Typical character, ascenders against everyone else. Median across players; the band is the middle half. Dotted where fewer than ten players contribute.*
 
-What separates winning players from average players? In many ways they are the same: both gain dungeon levels and experience levels at about the same pace, reaching around level 10 by around 15,000 turns. But while average players stop improving their armor class at around 0, near XL 7, winning players start improving it earlier and keep going, gaining about 2 points of AC for every experience level. A key part of getting deep in the game is to reach AC -10 and beyond.
+Watch the armor class. Winners and ordinary players gain experience and descend at much the same pace. Around experience level 7, the typical ordinary player’s armor stalls near AC 0. Winners keep improving by about two points per level. Aim for **AC −10** and keep going.
 
 To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they bless scrolls of enchant armor with holy water and read them one piece at a time, pay temple priests for protection, and wear dragon scale mail, which a quarter of them have by XL 8, often the first object that they wish for.

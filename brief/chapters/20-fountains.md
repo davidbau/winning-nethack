@@ -20,19 +20,21 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 
 *Fountains are walked past, dipped into sometimes and almost never drunk from.*
 
-Dip, do not quaff. Strong players use about one fountain in seven, nearly always by dipping something into it, and they drink from one about once in 140. If you are a Knight with a long sword and experience level 5 or more, a fountain gives you Excalibur about one time in two.
+**Dip, don’t drink.** For every 140 fountains ascenders see, they use about twenty and drink from just one.
 
-Use drops with depth: levels on Dlvl 1 to 14 get used a fifth to a quarter of the time, deeper ones about a tenth. The reasons to dip are to dilute potions, to blank scrolls and, if you are lawful with a long sword, to try for Excalibur. Sinks look the same and are rarely used.
+Bring spare potions to make water, spare scrolls to make blank paper and, if you’re lawful, a long sword to try for Excalibur.
 
 {{figure:fountains-dipped}}
 
 *Three in four dip prompts are potions.*
 
-Most of what players dip is potions, then scrolls and long swords. Over two in five of the potion dips are potions already diluted: the players are making water.
+In two out of five potion dips the bottle is already diluted. Why dip it again?
 
 ### Dipping potions and scrolls
 
-A dip nearly always works. A scroll that is not blank turns into blank paper, every time, whatever your luck. A spellbook does the same. A potion is diluted the first time, and a diluted potion turns into plain water the second time, with the blessed or cursed state wiped out. The exception is a potion of acid, which the water destroys. The whole stack changes in one dip: two dips of a stack of ten potions give ten potions of uncursed water, and one dip of ten scrolls gives ten blank scrolls. [Holy water](#holy-water) and [the marker](#the-marker) pick it up from there.
+Dip ten identical potions once and you get ten diluted potions. Dip them again and you have ten bottles of uncursed water, ready for [the altar](#holy-water). Keep acid out of the mix. Water destroys it.
+
+Ten scrolls take just one dip. Now you have ten blanks for [the marker](#the-marker). Water can erase a spellbook just as easily.
 
 Each dip then has a second roll, and that is where the risk is. When the dip changed something, half the time that is the end of it. Otherwise one dip in thirty each brings a water demon, a water nymph or a swarm of water moccasins, and one in thirty curses the item. About one in eight uncurses a cursed item. A dip that gets this far dries the fountain up one time in three. Plan on a few dips per fountain, so dip the stack, not the single item.
 
@@ -40,9 +42,11 @@ The water demon can grant a wish, but the chance is (20 minus the level difficul
 
 ### Excalibur
 
-A lawful character at experience level 5 or more who dips a single long sword has a one in thirty chance per dip of being given Excalibur. A Knight has one in six. A hand rises from the water, the sword becomes blessed, rustproof and fully repaired, and the fountain disappears. If you are not lawful, the same roll curses the sword, may take a point of enchantment, strips any rustproofing, and also removes the fountain. Only one Excalibur can exist at a time, and the sword must be a single long sword. A dip that does not fire can still rust it.
+**Wait until experience level 5.** If you’re lawful, dip a single ordinary long sword. Each dip gives a Knight one chance in six of drawing Excalibur, anyone else one in thirty. A hand rises from the water, the sword comes back blessed, rustproof and fully repaired, and the fountain vanishes.
 
-Working it through, a Knight who keeps dipping at one fountain gets Excalibur about one time in two, a non-Knight about one time in eight, and the sword is rusty by then. The first three dips rust the sword, and a dip that changes something skips the dry-up roll half the time, so the fountain lasts longer than one in three per dip suggests.
+If Excalibur already exists, you’re out of luck. If you’re neutral or chaotic, the same hand can curse your sword, strip its rustproofing and even take a point of enchantment.
+
+Worth risking a rusty sword? Keep dipping a fresh long sword until the fountain dries up and a lawful Knight’s odds approach one in two. For other lawful heroes they’re about one in eight.
 
 {{scene:excalibur}}
 

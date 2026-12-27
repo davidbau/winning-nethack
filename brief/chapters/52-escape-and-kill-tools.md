@@ -36,7 +36,11 @@ Ascenders read charging at a median of turn 30,000, mostly on the wand of death,
 
 ### Wand of death
 
-It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces: stand where it cannot come back.
+A death ray bounces. Check where it will go if you miss. Monsters with magic resistance survive it. So do demons, undead, golems and vortices. On Astral you can kill **Famine or Pestilence** with it. Hit **Death** and you heal him.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+zap.c zhitm, ZT_DEATH (wand, not disintegration breath) calls healmon for Death. include/mondata.h nonliving and is_demon, include/monsters.h Rider entries, mondata.c resists_magm. Famine and Pestilence lack M2_DEMON and intrinsic magic resistance despite their glyph and MR score. The kill bypasses the normal saving throw.
+Cross-check: Companion 3b089ac, lines 9727 and 10046–10089. -->
 
 ### Bribing a demon prince
 

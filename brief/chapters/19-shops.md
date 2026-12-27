@@ -20,13 +20,19 @@ Left out as unverified: that a shopkeeper charges nothing for goods a pet carrie
 
 *Ascenders shop on Dlvl 2 to 8 and hardly at all below 10; pet thefts pile up on Dlvl 2.*
 
-Your pet will sometimes walk out of a shop with goods, and that is the cheapest thing a shop will ever give you. Stand outside the door and let the pet shop alone.
+The cheapest way to shop is to stand outside the door and let your pet go in alone.
 
 Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 9, rarely on Dlvl 10 to 14, and almost never deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something.
 
 ### Buying and selling
 
 A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
+
+**Buy food before you’re hungry.** The shop doubles a ration’s base price when you’re Hungry and triples it when you’re Weak. The surcharge depends on how hungry you are when you pick it up.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+shk.c getprice, FOOD_CLASS, multiplies the food component by u.uhs only when the shop sells. include/hack.h sets HUNGRY to 2 and WEAK to 3. addtobill and add_one_tobill use get_cost on pickup. Other price adjustments can round the final quote.
+Cross-check: Companion 3b089ac, Provisions and Dining, lines 6217–6222. -->
 
 Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
 

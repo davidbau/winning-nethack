@@ -12,6 +12,6 @@ rows = [
  ('Dlvl 20+',   (23.5, 8, 50, 17),   (47.4, 33, 61, 38)),
  ('all levels', (26.4, 21, 34, 284), (33.1, 27, 39, 396)),
 ]
-s = dumbbell(rows, 'Vault levels where the hero got in', 'Share of levels with a heard vault that were robbed or broken into; 90% intervals. n = levels with enough observation.',
+s = dumbbell(rows, 'What happened after a vault sound?', 'Share with gold taken or a wall opened after the sound. Bars show 90% intervals. n counts levels.',
              hi=75, note='Levels with too little observation after the first sound are left out. Partial recordings: lower bounds.')
 open(os.path.join(ROOT, 'brief/figures/vaults-robbed.svg'), 'w').write(s)

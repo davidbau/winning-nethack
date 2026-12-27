@@ -13,13 +13,11 @@ About seven in ten players have a pet with them on the top levels, and more than
 
 {{figure:pet-accompany}}
 
-Pet keepers should know how to manage pets at stairs, how pets respond to curses, how pets swipe store items, and how a pet can help in combat. Tips below.
-
-The pet is not lost at the stairs: when it is beside you as you go down, it comes along about 95 times in 100. It is lost because you did not wait for it.
+Before you press `>`, look beside you. In the recorded games, a pet standing next to the hero came along 95 times out of 100.
 
 ### Wait for the pet at the stairs
 
-A pet follows only if it is next to you when you press `>`. It stays behind if it is eating, trapped, asleep or paralyzed. If you can see it, wait a turn or two with `s` until it steps beside you. A pet you leave for more than about a thousand turns goes wild.
+If you can see your pet coming, wait on the stairs with `s`. Even a pet beside you can be left behind if it’s eating, trapped, asleep or paralyzed. Leave it for a thousand turns or so and it may go wild.
 
 ### Use the pet to test for curses
 
@@ -31,10 +29,6 @@ A pet in a shop picks things up and carries them out, most readily when you stan
 
 ### Put the pet between you and a monster you do not want to fight
 
-Walk into your pet to swap places with it. Do this when the next monster is one whose touch costs you: a nymph steals an item, a werecreature in animal form can give you lycanthropy. In a corridor the pet then has to deal with it first.
-
-- Wait on the stairs until the pet is adjacent, then descend.
-- Drop an unknown armor piece or weapon where the pet must cross, and read its steps.
-- Back into a corridor and swap with the pet before a nymph reaches you.
+A nymph is coming down the corridor. Your dog is right behind you. Step back into the dog’s square and you trade places. Now the nymph has to get past the dog to steal your armor.
 
 {{scenegroup:pet-wait,pet-buc,pet-steal,pet-between}}

@@ -20,11 +20,11 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 *Ascenders camp at one altar for a dozen offerings, usually a plain altar they return to late, sometimes Minetown's early.*
 
-Nine in ten ascenders who sacrificed were given at least one artifact, the first around turn 13,100. Offer fresh kills at a co-aligned altar, and offer them once your prayer timeout has run down.
+How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
 ### Who offers, and when
 
-Ascenders start offering early, around turn 6,000 on Dlvl 4 at XL 6. A visit is short: two offerings is typical, and a quarter of visits reach four. Half the time a kill came within 5 turns of the offering, so they kill next to the altar or carry the corpse in.
+Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
 
 ### Camps
 
@@ -38,7 +38,7 @@ Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dung
 
 ### What it pays
 
-Gifts. Of ascender games with recorded offerings, 89% were given an artifact by sacrifice, 2.2 on average, the first at median turn 13,100.
+Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game with recorded offerings.
 
 ### Sacrificing well
 

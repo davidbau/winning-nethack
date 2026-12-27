@@ -25,9 +25,11 @@ Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide 
 
 ### How many, what for
 
-The first wish comes at about turn 23,700. A median ascender makes one wish before Medusa dies, one between Medusa and the Valley and three more in Gehennom. Casters (Wizard and Priest) make the most, fighters fewer.
+The first wish comes around turn 23,700. A typical winner makes one wish before Medusa dies, one between Medusa and the Valley and three more in Gehennom.
 
-The first wish is most often dragon scale mail: 42% of ascenders' first wishes name it (silver 22%, gray 15%). Ask for gray (magic resistance) or silver (reflection) if you do not have the property. After that the marker takes over: it is 7% of first wishes but 39% of fifth wishes, and 62% of ascenders wish for one at some point. Other repeat requests, in small numbers: speed boots, a bag of holding, gauntlets of power, a cloak of magic resistance. About one ascender in ten spends a wish on life saving.
+Dragon scale mail accounts for 42% of first wishes. Choose gray if you lack magic resistance, silver if you lack reflection.
+
+By the fifth wish, the [magic marker](#the-marker) has taken over. It accounts for just 7% of first wishes and 39% of fifth wishes. Nearly two thirds of winners ask for one eventually.
 
 ### How to ask
 
@@ -35,13 +37,24 @@ Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one
 
 ### Where wishes come from
 
-The game has five sources. The wand of wishing: the Castle holds one, with one charge. The djinni of a magic lamp or smoky potion: 4 times in 5 if blessed, 1 in 5 uncursed, 1 in 20 cursed. A throne: a sit has an effect one time in three, and a wish is one effect in thirteen. A fountain: a water demon grants a wish with a chance of (20 minus the level's difficulty) percent, so only on shallow levels. And the Amulet of Yendor, once, the first time you pick it up.
+About two thirds of winners with a recorded first wish made it before Medusa died.
 
-Most ascenders get their first wish before the Castle: about two thirds before Medusa dies. A median of five wishes is the sum of these sources, not the Castle wand and the Amulet alone.
+- **Magic lamp or smoky potion.** If a djinni appears, the chance of a wish is four in five for a blessed item, one in five uncursed and one in twenty cursed.
+- **Throne.** Sitting has an effect one time in three. A wish is one of thirteen possible effects.
+- **Fountain.** A water demon can grant a wish. On Dlvl 5 the chance is about 15%. At level difficulty 20 it’s zero.
+- **Wand of wishing.** There’s one in the Castle.
+- **Amulet of Yendor.** The first time you pick it up, you get a wish.
 
 ### The Castle wand and the Amulet
 
-The Castle wand has one charge. A scroll of charging adds one more, so a wand charged before its first zap ends up with two. A second charging always blows it up and a cursed scroll strips it, so you recharge once. Once the wand is at zero each zap has a 1 in 121 chance of wresting a last charge, and the wand turns to dust when it does: stop zapping at zero. See [The Castle](#castle) for where it is.
+The wand in [the Castle](#castle) starts with one charge and can give you **three wishes**. Uncurse it if necessary. Bad Luck can waste a wish. Once you’ve used the first charge, look at the two numbers on the identified wand.
+
+- **`(0:0)`** means empty, never recharged. Read a blessed or uncursed scroll of charging to get one more wish. A cursed scroll wastes your one safe recharge.
+- **`(1:0)`** means empty, already recharged. A second recharge blows it up. Find a quiet spot and keep zapping. Each try costs a turn and has a 1 in 121 chance of giving you the last wish. The wand turns to dust when you succeed.
+
+<!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
+mkobj.c initializes spe to 1. objnam.c prints recharged:spe. read.c recharge counts even a cursed attempt and always explodes a second time. Charging before the first use also works (1 becomes 2). zap.c zappable, dozap and zapnodir, include/hack.h WAND_WREST_CHANCE. A cursed wand can backfire and Luck + rn2(5) < 0 wastes the charge.
+Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
 ### Genocide {#genocide-liches-then-sea-monsters-then-h}
 

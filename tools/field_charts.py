@@ -69,18 +69,18 @@ def piles():
 FIGURES = {
     'water': summary('water', 'How many scrolls per dip?', 'dip bless labels', 'Median pile',
                      'Median pile for three scroll types', piles()),
-    'ink': summary('ink', 'What do winners write?', 'marker', 'Events',
-                   'Requests by name · Switch to games to see which scroll leads.', top('marker', 1)),
+    'ink': summary('ink', 'Which scrolls do winners try to write?', 'marker', 'Events',
+                   'Requests · Some fail or are cancelled.', top('marker', 1)),
     'armor': summary('armor', 'Which armor gets enchanted?', 'armor weapon', 'Games',
-                     'Winning games · Check which pieces were still worn at the end.', top('armor', 2)),
+                     'Winning games with a glow after reading a scroll.', top('armor', 2)),
     'saber': summary('saber', 'What goes in the other hand?', 'pair weapon armor', 'Share',
-                     'Dual-wielding winners · See the main weapons paired with a saber.', shares('offhand')),
+                     'Of 147 dual wielders · Open for the 107 saber pairings.', shares('offhand')),
     'spell': summary('spell', 'Which spells are ready to cast?', 'ready cast learn refresh list gone',
                      'Share of wins', 'At ascension · Remembered with at most 30% failure.',
                      [(r[0], 100*r[2]/383, f'{r[2]/383:.0%}')
                       for r in sorted(DATA['ready'], key=lambda r: -r[2])[:3]]),
     'potion': summary('potion', 'Drinking at full HP', 'health pack belt blessed bless mix water',
-                      'Share', 'Share of drinks · Explore bottles kept, blessed or mixed.', shares('health')),
+                      'Share', 'Share of recorded drinks taken at full HP.', shares('health')),
 }
 
 

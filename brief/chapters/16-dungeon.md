@@ -23,7 +23,7 @@ The map above also shows the branches you do not have to visit. The Quest portal
 
 Almost every ascender visits the Mines first: they enter at about turn 1,200 and reach Minetown at about 3,500. Sokoban comes later, at about turn 9,500. Hardly anyone does Sokoban before the Mines (about 1 in 100).
 
-After that the routes split, and they split on one question: do you finish the Mines before going up to Sokoban?
+At Minetown, do you press on for the luckstone or turn back for Sokoban?
 
 {{figure:dungeon-paths}}
 
@@ -36,7 +36,5 @@ After that the routes split, and they split on one question: do you finish the M
 - About one in nine never take the luckstone.
 
 More than half of ascenders go back into the Mines after they have entered Sokoban. Practically all of them reach the bottom of the Mines at some point; almost nine in ten take the luckstone.
-
-So there is no fixed order. Minetown comes early for nearly everyone; whether Sokoban or the Mines' bottom comes next is a choice, and strong players make it both ways.
 
 [The Mines and Minetown](#the-mines-and-minetown)

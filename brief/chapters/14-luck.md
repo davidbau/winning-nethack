@@ -26,7 +26,7 @@ Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of 
 
 ### The luckstone {#the-luckstone}
 
-The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one.
+**[Bless the luckstone](#holy-water) from Mines’ End.** An uncursed stone preserves bad Luck as faithfully as good. Bless it and the penalties wear off while the gains stay. A cursed stone does the reverse.
 
 The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
