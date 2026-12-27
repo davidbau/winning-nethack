@@ -62,7 +62,7 @@ $body$
 
   // --- Build TOC from headings ---
   var tocList = document.getElementById('sidebar-toc-list');
-  var headings = document.querySelectorAll('main h2, main h3');
+  var headings = document.querySelectorAll('main h1:not(.book-title h1), main h2, main h3');
   var tocItems = [];
 
   headings.forEach(function(h) {
@@ -75,7 +75,7 @@ $body$
     if (!id) return;
 
     var li = document.createElement('li');
-    li.className = h.tagName === 'H2' ? 'toc-part' : 'toc-chapter';
+    li.className = h.tagName === 'H1' ? 'toc-book' : h.tagName === 'H2' ? 'toc-part' : 'toc-chapter';
     var a = document.createElement('a');
     a.href = '#' + id;
     var icon = sectionIcons[id];

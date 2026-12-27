@@ -5,7 +5,7 @@ Reads nethack-c/upstream (src/objects.c via include/objects.h compiled with the 
 class mix, src/shk.c for the glass-gem mapping, src/o_init.c for the gem depth rule), writes
   data/price-id-data.json            the table the widget and tools/price_id_validate.mjs use
   brief/interactive/price-id.html    tools/price_id_template.html + tools/price_id_core.js + the data inline
-and replaces the print table between the price-table markers in brief/chapters/12-identification.md.
+and replaces the print table between the price-table markers in brief/chapters/34-identification.md.
 
 usage: python3 tools/price_id_build.py [path to nethack-c/upstream]
 """
@@ -93,7 +93,7 @@ def main():
     open(ROOT + '/brief/interactive/price-id.html', 'w').write(html)
     print('wrote data/price-id-data.json and brief/interactive/price-id.html', len(html), 'bytes')
     table = print_table(D)
-    ch = ROOT + '/brief/chapters/12-identification.md'
+    ch = ROOT + '/brief/chapters/34-identification.md'
     t = open(ch).read()
     a, b = '<!-- price-table:begin -->', '<!-- price-table:end -->'
     if a in t:

@@ -678,6 +678,20 @@ body { position: relative; }
     color: var(--color-link);
   }
 
+  /* Book parts in TOC sidebar */
+  #sidebar-toc-list li.toc-book {
+    margin-top: 1.2em;
+  }
+
+  #sidebar-toc-list li.toc-book a {
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text, #1a1a1a);
+    padding: 0.3em 0.5em;
+  }
+
   /* Part headings in TOC sidebar */
   #sidebar-toc-list li.toc-part {
     margin-top: 0.8em;
@@ -1387,3 +1401,6 @@ td.pi-price { color: var(--color-accent); font-weight: 500; }
   #search-input { font-size: 16px; padding: .45rem; flex: 1; min-width: 0; }
   .quick-open .index-title { margin-top: .7rem; font-weight: bold; }
 }
+
+/* Part titles in the text */
+main section.level1 > h1 { font-size: 2rem; margin: 2.2em 0 0.4em; padding-top: 0.6em; border-top: 2px solid #c4a882; }

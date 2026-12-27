@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract the eight Sokoban solutions from brief/chapters/09-sokoban.md into
+"""Extract the eight Sokoban solutions from brief/chapters/18-sokoban.md into
 compact JSON for the pager widget (brief/interactive/sokoban.html).
 
 usage: python3 tools/soko_extract.py            # print a summary
@@ -16,7 +16,7 @@ Per level: id (heading anchor), title, w, h, boards, steps, notes.
 """
 import re, json, sys, os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-SRC = os.path.join(ROOT, 'brief/chapters/09-sokoban.md')
+SRC = os.path.join(ROOT, 'brief/chapters/18-sokoban.md')
 
 def extract(text=None):
     text = text if text is not None else open(SRC).read()
