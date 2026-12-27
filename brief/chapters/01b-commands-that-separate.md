@@ -18,10 +18,10 @@ The options you set do not separate players who win from those who do not. In th
 
 **Travel.** An ascender opens the travel prompt about ten times in every thousand turns, once per hundred. Ordinary players do it about once. In about six of every ten travel prompts, ascenders and others alike, a key is `<` or `>`: the stairs are the usual destination, and ascenders simply go there with `_` `<` `.` instead of walking. The same trick works for `_` (altar), `{` and `^`, and pressing the symbol again jumps to the next one on the map.
 
-**Farlook.** Ascenders look at things three to five times as often as other players, and the look costs no time. Nine in ten looks are not `;m` or `;o`. They are `;` followed by a few cursor moves while reading the line at the top of the screen, which names whatever is under the cursor after every key, and then Escape. You do not need the full description to know that the `d` is a jackal and the `)` a dagger. When ascenders do use a hotkey, `m` (nearest monster, then the next nearest) is about two and a half times as common as `o`, mostly late in the game when the screen is crowded; early on, `o` is the common one.
+**Farlook.** Ascenders look at things three to five times as often as other players, and the look costs no time. Nine in ten looks are `;` followed by a few cursor moves, reading the line at the top of the screen, which names whatever is under the cursor after every key, then Escape. When ascenders use a hotkey, `m` (nearest monster) is two and a half times as common as `o` (nearest object), mostly late in the game when the screen is crowded.
 
 **Overview and naming.** Ascenders open `^O` a few times in a game and name things far more: seven in ten ascender accounts call a potion or monster something, against half of ordinary players, and the typical ascender does it ten times as often. See [Naming things](#naming).
 
 **Swapping.** A typical ascender uses `x` four times as often as an ordinary player. See [Weapons, skills and spells](#weapons-skills-and-spells) for fighting with two weapons.
 
-Some of this follows from being deep in the game, where the screen is busier. All of it is cheap to copy, and none of it needs a setting.
+All of it is cheap to copy, and none of it needs a setting.
