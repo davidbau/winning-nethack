@@ -22,11 +22,11 @@ A loadstone is always cursed, weighs 500 and cannot be dropped. Kick every gray 
 
 ### Read prices before you read scrolls
 
-Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. One object in four costs a third more, fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap, or a shirt showing adds a third more. Charisma scales the lot: double at 5 or less, half above 18.
+Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. One object in four costs a third more, fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap or a shirt showing adds a third more. Charisma scales the lot: double at 5 or less, half above 18.
 
 {{html:price-id}}
 
-Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
+At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
 Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 

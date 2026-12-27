@@ -5480,7 +5480,7 @@ A loadstone is always cursed, weighs 500 and cannot be dropped. Kick every gray 
 
 ### Read prices before you read scrolls
 
-Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. One object in four costs a third more, fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap, or a shirt showing adds a third more. Charisma scales the lot: double at 5 or less, half above 18.
+Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. One object in four costs a third more, fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap or a shirt showing adds a third more. Charisma scales the lot: double at 5 or less, half above 18.
 
 ```{=html}
 <div class="priceid" id="priceid">
@@ -5705,7 +5705,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 </div>
 ```
 
-Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
+At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
 Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
@@ -6725,9 +6725,9 @@ Ordinary games die at turn 1,700 to 3,000 with 30 to 45 maximum hit points. A ne
 
 The leading killers, and what the ascenders do about them:
 
-**Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite puts you to sleep for up to ten turns one hit in five unless you resist sleep.
+**Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite can put you to sleep unless you resist sleep.
 
-**Mines: dwarf, gnome lord, gnome, rothe, giant ant.** Dwarves (speed 6, up to a d12 mattock) and gnomes (6 and 8) are slower than you, so back up the stairs and fight them there. Ants (18) cannot be outrun. See [the Mines](#the-mines-and-minetown).
+**Mines: dwarf, gnome lord, gnome, rothe, giant ant.** Dwarves (speed 6, up to a d12 mattock) and gnomes (6 and 8) are slower than you, so back up the stairs and fight them there. Ants cannot be outrun. See [the Mines](#the-mines-and-minetown).
 
 **Sokoban and Dlvl 5 to 9: rothe, giant ant, soldier ant, leocrotta, giant bat.** Same answer for the speed-18 ones: Elbereth, since none of them is human or a minotaur.
 

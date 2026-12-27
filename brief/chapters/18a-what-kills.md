@@ -29,9 +29,9 @@ Ordinary games die at turn 1,700 to 3,000 with 30 to 45 maximum hit points. A ne
 
 The leading killers, and what the ascenders do about them:
 
-**Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite puts you to sleep for up to ten turns one hit in five unless you resist sleep.
+**Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite can put you to sleep unless you resist sleep.
 
-**Mines: dwarf, gnome lord, gnome, rothe, giant ant.** Dwarves (speed 6, up to a d12 mattock) and gnomes (6 and 8) are slower than you, so back up the stairs and fight them there. Ants (18) cannot be outrun. See [the Mines](#the-mines-and-minetown).
+**Mines: dwarf, gnome lord, gnome, rothe, giant ant.** Dwarves (speed 6, up to a d12 mattock) and gnomes (6 and 8) are slower than you, so back up the stairs and fight them there. Ants cannot be outrun. See [the Mines](#the-mines-and-minetown).
 
 **Sokoban and Dlvl 5 to 9: rothe, giant ant, soldier ant, leocrotta, giant bat.** Same answer for the speed-18 ones: Elbereth, since none of them is human or a minotaur.
 
