@@ -787,6 +787,7 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 ## Your character {#your-character}
 
 <!-- audit
+2026-12-26 AC paragraph from data/ac-gainers.md (tools/ac_gainers_*.py; 241 ascender games / 96 accounts vs 3,669 ordinary / 659): turn 3,000 body armor worn 81% vs 63%, boots 82% vs 49%, gloves 40% vs 25%; priest reward before XL 8 in 14% vs 4%, before XL 10 32% vs 7%; enchant armor reads by XL 10 1.0 vs 0.28 per game (28% vs 18% read at least one); dragon scale mail 24% of body armor at XL 8 and 29% at XL 10 vs 4% and 6%; wished armor by XL 10 24% vs about 0%. Survivorship caveat (kept out of the visible text): against ordinary games of 15,000+ turns the gap through XL 8 is not distinguishable from zero; only XL 10 (6.5 AC) and turn 10,000 (6.2) stay large. Late cells rest on 12-16 ascender accounts; composition only from games where the inventory was opened near the point.
 2026-12-26 intro and pacing paragraphs written by the author; removed the "Which role is hardest" section (its numbers are in the chart). AC per XL from data/pace-relations.json xl>ac: ascenders 7, 6, 4.75, 4, 1.25, -0.5, -2, -4, -5.5, -9.5 at XL 1 to 10 (about 1.7 per level, 2 from XL 5 to 10); average play 7, 6, 6, 5, 3, 2, 1, -0.5, -1, 0 (flat near 0 from XL 8). Level 10 by about 15,000 turns: ascenders XL 10, average XL 9.
 2026-12-26 sources and checks:
 - Cohort for every role number and the figure (tools/brief_fig_02.py, tools/cohort_util.py, data/xlogfile.nh500): games that reached turn 1,000, by accounts with at most 100 such games: 17,558 games, 1,410 accounts. Not the 100-turn cohort: with a 100-turn floor the share of Wizards, Priests and Tourists rises sharply (all 146,517 xlog rows: Wizard 39.3%, Priest 20.4%, Tourist 15.0%, Archeologist 5.1%, Valkyrie 5.1%) because many short games are abandoned starts. Use the 1,000-turn cohort so the three columns share one denominator.
@@ -999,6 +1000,8 @@ Which is the best role to play? The most popular roles are Wizard, one of the ha
 *Typical character, ascenders against everyone else. Median across players; the band is the middle half. Dotted where fewer than ten players contribute.*
 
 What separates winning players from average players? In many ways they are the same: both gain dungeon levels and experience levels at about the same pace, reaching around level 10 by around 15,000 turns. But while average players stop improving their armor class at around 0, near XL 7, winning players start improving it earlier and keep going, gaining about 2 points of AC for every experience level. A key part of getting deep in the game is to reach AC -10 and beyond.
+
+To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they put scrolls of enchant armor into the pieces they keep, pay temple priests for protection, and wear dragon scale mail, which a quarter of them have by XL 8, some of it wished for.
 
 ## Your pet {#your-pet}
 

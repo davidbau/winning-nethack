@@ -77,13 +77,13 @@ class Scan:
         self.T = self.D = self.Xp = self.AC = None
         self.first_T = None; self.bad = []; self.maxD = 0
         self.ac = []; self.xl = []; self.snaps = []; self.ev = []
-        self.grp = None; self.hdrs = []; self.last_ev = None; self.pending_ac = []
+        self.grp = None; self.hdrs = []; self.recent = []; self.pending_ac = []
 
     def emit(self, kind, *text):
         key = (kind, self.T, text)
-        if key == self.last_ev:
+        if key in self.recent:          # the same message redrawn (message history, a repeated record)
             return
-        self.last_ev = key
+        self.recent = (self.recent + [key])[-6:]
         e = [kind, self.T, self.Xp, self.AC, self.D] + list(text)
         self.ev.append(e)
         if kind in ('glow', 'rew', 'spellprot', 'merge'):

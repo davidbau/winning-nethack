@@ -1,5 +1,5 @@
 """Shared helpers for the ac_gainers_* scripts: the armor table (data/ac-gainers-armor.json, built from objects.h by
-ac_gainers_table.py), item-text parsing, and the cohort game selection used by the pace scan."""
+ac_gainers_table.py) and item-text parsing."""
 import collections, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -78,33 +78,3 @@ def ring_prot(text):
         m = re.search(r'([+-]\d+)', text)
         return int(m.group(1)) if m else 0
     return None
-
-
-def build_games(xlog, scan_glob):
-    """The pace scan's game selection.  Returns a list of dicts for the piece recorded from the start of each game
-    that passes the account caps ('ordinary' or 'ascended', tty-readable pieces only), plus counts."""
-    import glob, sys
-    sys.path.insert(0, HERE)
-    import rawn
-    xl = rawn.load_xlog(xlog)
-    n1000 = collections.Counter(r['name'] for r in xl if int(r['turns']) >= 1000)
-    n100 = collections.Counter(r['name'] for r in xl if int(r['turns']) >= 100)
-    skip = {n for n in set(n1000) | set(n100) if n1000[n] > 100 or n100[n] > 500}
-    recs = {}
-    for f in sorted(glob.glob(os.path.expanduser(scan_glob))):
-        for l in open(f):
-            r = json.loads(l); recs[r['id']] = r
-    bykey = collections.defaultdict(list)
-    for r in recs.values():
-        bykey[r['key']].append(r)
-    out = []; skipped = collections.Counter()
-    for key, ps in bykey.items():
-        ps.sort(key=lambda r: r['date'])
-        first = [r for r in ps if r['first_T'] is not None and r['first_T'] <= 300]
-        if not first:
-            skipped['no piece recorded from the start'] += 1; continue
-        r0 = first[0]
-        if r0['name'] in skip:
-            skipped['account over the cohort caps'] += 1; continue
-        out.append({k: r0[k] for k in ('id', 'key', 'name', 'group', 'role', 'turns', 'reader', 'iface')})
-    return out, skipped, skip

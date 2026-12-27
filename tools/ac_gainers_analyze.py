@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Compare ascender and ordinary games on where their armor class comes from, and on the actions that gain AC.
 
-usage: ac_gainers_analyze.py SCAN.jsonl OUT.json [OUT.md]
-  SCAN.jsonl   the merged output of ac_gainers_scan.py (data/ac-gainers-scan/acg.all.jsonl)
-  OUT.json     data/ac-gainers.json;  OUT.md  data/ac-gainers.md (tables written by ac_gainers_report.py from OUT.json)
+usage: ac_gainers_analyze.py OUT.json SCAN.jsonl [SCAN2.jsonl ...]
+  SCAN.jsonl   merged output of ac_gainers_scan.py (data/ac-gainers-scan/acg.all.jsonl; acg.rawn.jsonl for the rawN pieces)
+  OUT.json     data/ac-gainers.json  (tables are written to data/ac-gainers.md by ac_gainers_report.py)
 
 Cells (matched points): XL 3, 5, 8, 10 and turn 3,000, 6,000, 10,000.
   A game is 'reaching' a cell when its recording (from the start of the game) shows Xp >= k (XL cell) or T >= c (turn cell).
@@ -26,8 +26,11 @@ XL_CELLS = [3, 5, 8, 10]
 TURN_CELLS = [3000, 6000, 10000]
 SLOTS = list(L.SLOTS)
 BOOT = 1000
+MAX_READ_GAIN = 4         # an AC change near a read bigger than this is another change (a piece put on), not the read
+MAX_REWARD_GAIN = 8
 DELTA_WINDOW = 3          # turns after an event within which an AC change is credited to it
 TURN_RADIUS = 500
+GROUPS = ('ascended', 'ordinary', 'ordinary_15k')   # ordinary_15k: ordinary games whose whole length is 15,000+ turns (survivors)
 SRC = ('start', 'wish', 'bought', 'petpick', 'other')
 
 
@@ -39,6 +42,10 @@ def ac_at(series, T):
             break
         v = a
     return v
+
+
+def valid_gain(d, hi):
+    return d if d is not None and 1 <= d <= hi else 0
 
 
 def ac_gain_after(series, T, window=DELTA_WINDOW):
@@ -59,13 +66,62 @@ def reach_time_xl(g, k):
     return None
 
 
+UNION_WINDOW = 100
+
+
 def snapshot_for(snaps, kind, k):
-    cands = [s for s in snaps if s['type'] in ('inv', 'armor') and s['ac'] is not None and s['T'] is not None]
+    """The chosen full-inventory screen, with its worn list completed from the other screens of the same game shown within
+    UNION_WINDOW turns of it at the same status AC (a menu that leaves worn items out, such as a put-in-container list, is
+    completed by the full inventory shown a few turns later; a (being worn) row is true whatever menu it is in)."""
+    cands = [s for s in snaps if s['type'] == 'inv' and s['ac'] is not None and s['T'] is not None]
     if kind == 'xl':
-        c = [s for s in cands if s['xp'] == k and s['type'] == 'inv']
-        return c[-1] if c else None
-    c = [s for s in cands if s['type'] == 'inv' and abs(s['T'] - k) <= TURN_RADIUS]
-    return min(c, key=lambda s: (abs(s['T'] - k), -s['T'])) if c else None
+        c = [s for s in cands if s['xp'] == k]
+        if not c:
+            return None
+        s0 = c[-1]
+    else:
+        c = [s for s in cands if abs(s['T'] - k) <= TURN_RADIUS]
+        if not c:
+            return None
+        s0 = min(c, key=lambda s: (abs(s['T'] - k), -s['T']))
+    return complete_worn(snaps, s0)
+
+
+def complete_worn(snaps, s0):
+    seen = {}
+    for q in snaps:
+        if q['ac'] == s0['ac'] and q['T'] is not None and abs(q['T'] - s0['T']) <= UNION_WINDOW and q['xp'] == s0['xp']:
+            for w in q['worn']:
+                seen.setdefault((w[0], w[1][:30]), w)
+    out = dict(s0)
+    out['worn'] = list(seen.values())
+    out['n_union_added'] = len(out['worn']) - len(s0['worn'])
+    return out
+
+
+def validation(games):
+    """Content checks of the decomposition: the unlisted part ('other') of full-inventory screens at XL 1 (should be 0),
+    and after / without a recorded priest reward message (start-recorded games)."""
+    out = {}
+    for grp in ('ascended', 'ordinary'):
+        xl1 = []; after = []; without = []
+        for g in games:
+            if g['group'] != grp:
+                continue
+            st = g['start']
+            for s0 in g['snaps']:
+                if s0['type'] != 'inv' or s0['ac'] is None:
+                    continue
+                d = decompose(complete_worn(g['snaps'], s0))
+                if s0['xp'] == 1:
+                    xl1.append(d['other'])
+                if st is not None and s0['xp'] >= 4 and any(s0['T'] == q['T'] for q in st['snaps']):
+                    (after if any(e[0] == 'rew' and e[1] <= s0['T'] for e in st['ev']) else without).append(d['other'])
+        out[grp] = {'xl1_screens': len(xl1), 'xl1_share_other_zero': (sum(1 for x in xl1 if x == 0) / len(xl1)) if xl1 else None,
+                    'after_reward_screens': len(after), 'after_reward_share_other_positive': (sum(1 for x in after if x > 0) / len(after)) if after else None,
+                    'after_reward_median_other': statistics.median(after) if after else None,
+                    'no_reward_screens': len(without), 'no_reward_share_other_positive': (sum(1 for x in without if x > 0) / len(without)) if without else None}
+    return out
 
 
 def decompose(s):
@@ -146,7 +202,7 @@ def actions_upto(g, t_end):
             else:
                 c['enchant_silver'] += 1
                 d = ac_gain_after(g['ac'], e[1])
-                if d is None:
+                if d is None or not 1 <= d <= MAX_READ_GAIN:
                     c['enchant_silver_unmeasured'] += 1
                 else:
                     pts['enchant_silver'] += d
@@ -155,7 +211,7 @@ def actions_upto(g, t_end):
         elif k == 'rew':
             c['priest_rewards'] += 1
             d = ac_gain_after(g['ac'], e[1])
-            if d is None:
+            if d is None or not 1 <= d <= MAX_REWARD_GAIN:
                 c['priest_rewards_unmeasured'] += 1
             else:
                 pts['priest'] += d
@@ -176,6 +232,11 @@ def actions_upto(g, t_end):
     return c, pts
 
 
+def piece_order(p):
+    m = re.search(r'-(\d{4}-\d\d-\d\d\.[\d_.]+)\.ttyrec', p['id'])
+    return (m.group(1) if m else '', p['id'])      # the undated file first, then by date, as pace_curves does
+
+
 def merge_games(pieces):
     """One entry per game (xlog key): the piece recorded from the start (first T <= 300; the undated file first, as
     pace_curves does) supplies the action history, the AC and XL series; the screens of every piece of the game feed the
@@ -185,10 +246,11 @@ def merge_games(pieces):
         by[p['key']].append(p)
     games = []
     for key, ps in by.items():
-        ps.sort(key=lambda p: p['id'])
+        ps.sort(key=piece_order)
         starts = [p for p in ps if p['first_T'] is not None and p['first_T'] <= 300]
         st = starts[0] if starts else None
         games.append({'key': key, 'name': ps[0]['name'], 'group': ps[0]['group'], 'role': ps[0]['role'], 'start': st,
+                      'turns': ps[0]['turns'],
                       'snaps': [s for p in ps for s in p['snaps'] if s['T'] is not None],
                       'pieces': ps})
     return games
@@ -199,9 +261,10 @@ def build_cells(games):
     todo = [('xl', k) for k in XL_CELLS] + [('turn', c) for c in TURN_CELLS]
     for kind, k in todo:
         name = ('XL%d' % k) if kind == 'xl' else ('T%d' % k)
-        cell = {g: {'reaching': [], 'covered': [], 'covered_start': []} for g in ('ascended', 'ordinary')}
+        cell = {g: {'reaching': [], 'covered': [], 'covered_start': []} for g in GROUPS}
         for g in games:
-            grp = g['group']; st = g['start']
+            groups = [g['group']] + (['ordinary_15k'] if g['group'] == 'ordinary' and g['turns'] >= 15000 else [])
+            st = g['start']
             rec = {'acct': g['name'], 'id': g['key'], 'role': g['role']}
             if st is not None:
                 if kind == 'xl':
@@ -211,7 +274,11 @@ def build_cells(games):
                 if t is not None:
                     rec.update({'t': t, 'ac': ac_at(st['ac'], t)})
                     rec['act'], rec['pts'] = actions_upto(st, t)
-                    cell[grp]['reaching'].append(rec)
+                    a_first = st['ac'][0][1] if st['ac'] else None
+                    rec['ac0'] = a_first
+                    rec['ac_cause'] = dict(attribute_changes(st, st['first_T'], t, a_first)) if a_first is not None else {}
+                    for grp in groups:
+                        cell[grp]['reaching'].append(rec)
             s = snapshot_for(g['snaps'], kind, k)
             if s is None:
                 continue
@@ -222,11 +289,41 @@ def build_cells(games):
             rec2['src'] = {slot: ('start' if p['name'] in start else 'wish' if p['name'] in wished else 'bought' if p['name'] in bought
                                   else 'petpick' if p['name'] in pet else 'other') for slot, p in d['pieces'].items()}
             rec2['has_start_piece'] = st is not None
-            cell[grp]['covered'].append(rec2)
-            if st is not None and any(s['T'] == q['T'] for q in st['snaps']):
-                cell[grp]['covered_start'].append(rec2)
+            if st is not None:
+                rec2['priest_pts'] = sum(valid_gain(ac_gain_after(st['ac'], e[1]), MAX_REWARD_GAIN) for e in st['ev'] if e[0] == 'rew' and e[1] <= s['T'])
+            for grp in groups:
+                cell[grp]['covered'].append(rec2)
+                if st is not None and any(s['T'] == q['T'] for q in st['snaps']):
+                    cell[grp]['covered_start'].append(rec2)
         cells[name] = cell
     return cells
+
+
+def attribute_changes(p, e, x, a0):
+    """Net AC points gained by cause in [e, x]: each change of the status AC is credited to the event seen in the 3 turns
+    before it (a piece taken off and put on again cancels).  Causes: enchant (a glow message), priest (a reward), spell
+    (the protection spell), equipment (a wear, take-off, dressing or pick-up message), unattributed."""
+    net = collections.Counter(); prev = a0
+    for t, a in p['ac']:
+        if t < e or t > x:
+            continue
+        d = prev - a
+        prev = a
+        if d == 0:
+            continue
+        kinds = {q[0] for q in p['ev'] if q[1] is not None and t - 3 <= q[1] <= t}
+        if 'glow' in kinds:
+            cause = 'enchant'
+        elif 'rew' in kinds:
+            cause = 'priest'
+        elif 'spellprot' in kinds:
+            cause = 'spell'
+        elif kinds & {'wear', 'dress', 'off', 'got', 'bought'}:
+            cause = 'equipment'
+        else:
+            cause = 'unattributed'
+        net[cause] += d
+    return net
 
 
 def span_stats(games):
@@ -248,32 +345,12 @@ def span_stats(games):
                 a0 = ac_at(p['ac'], e); a1 = ac_at(p['ac'], x)
                 if a0 is None or a1 is None:
                     continue
-                net = collections.Counter()
-                prev = a0
-                for t, a in acs:
-                    d = prev - a
-                    prev = a
-                    if d == 0:
-                        continue
-                    near = [q for q in p['ev'] if q[1] is not None and t - 3 <= q[1] <= t]
-                    kinds = {q[0] for q in near}
-                    if any(q[0] == 'glow' and q[6] in ('silver', '-') and not q[9] for q in near):
-                        cause = 'enchant'
-                    elif any(q[0] == 'glow' for q in near):
-                        cause = 'enchant'   # black or violent glow: the sign shows in the change itself
-                    elif 'rew' in kinds:
-                        cause = 'priest'
-                    elif 'spellprot' in kinds:
-                        cause = 'spell'
-                    elif kinds & {'wear', 'dress', 'off', 'got', 'bought'}:
-                        cause = 'equipment'
-                    else:
-                        cause = 'unattributed'
-                    net[cause] += d       # a piece taken off and put on again cancels
+                net = attribute_changes(p, e, x, a0)
                 c = collections.Counter(q[0] for q in ev)
                 rows.append({'acct': g['name'], 'group': g['group'], 'xl': j, 'turns': x - e, 'net': a0 - a1,
                              'net_by_cause': dict(net), 'ev': dict(c),
                              'silver': sum(1 for q in ev if q[0] == 'glow' and q[6] in ('silver', '-') and not q[9] and q[7] != 'violently'),
+                             'bought_armor': sum(1 for q in ev if q[0] == 'bought' and name_key(q[5])),
                              'wish_armor': sum(1 for q in ev if q[0] == 'wish' and any(r[0] == 'got' and q[1] <= r[1] <= q[1] + 3 for r in p['ev']))})
     return rows
 
@@ -365,9 +442,29 @@ def gap_decomp(ia, io):
     return out
 
 
+def role_adjusted(A, O):
+    """Components of the ordinary games re-weighted to the ascenders' role mix (share of covered ascender games per role;
+    a role with no ordinary game is dropped and the weights renormalised), and the ascender-minus-adjusted gap."""
+    w = collections.Counter(r['role'] for r in A)
+    roles = [r for r in w if any(o['role'] == r for o in O)]
+    tot = sum(w[r] for r in roles)
+    if not roles or tot == 0:
+        return None
+    out = {'roles_used': {r: w[r] / tot for r in roles}, 'ordinary_adjusted': {}, 'gap_vs_adjusted': {}}
+    for c in COMP:
+        v = 0.0
+        for r in roles:
+            m = acc_mean([o for o in O if o['role'] == r], feature(c))[0]
+            v += w[r] / tot * m
+        out['ordinary_adjusted'][c] = v
+        a = acc_mean(A, feature(c))[0]
+        out['gap_vs_adjusted'][c] = a - v
+    return out
+
+
 def summarize_cell(cell):
     out = {}
-    for grp in ('ascended', 'ordinary'):
+    for grp in GROUPS:
         rc = cell[grp]['reaching']; cv = cell[grp]['covered']
         o = {'reaching_games': len(rc), 'reaching_accounts': len({r['acct'] for r in rc}),
              'covered_games': len(cv), 'covered_accounts': len({r['acct'] for r in cv})}
@@ -378,6 +475,9 @@ def summarize_cell(cell):
         o['status_ac_covered'] = {'median': m, 'n': n, 'accounts': na}
         cs = cell[grp]['covered_start']
         o['covered_start_games'] = len(cs)
+        o['other_split_start_pieces'] = {
+            'priest_points_measured': acc_mean(cs, lambda r: r['priest_pts'])[0],
+            'other_minus_priest': acc_mean(cs, lambda r: r['d']['other'] - r['priest_pts'])[0]}
         o['components_start_pieces_only'] = {c: acc_mean(cs, feature(c))[0] for c in COMP}
         o['components'] = {}
         for c in COMP:
@@ -437,18 +537,26 @@ def summarize_cell(cell):
             share = acc_mean(rc, lambda r: 1.0 if vals_c(r) > 0 else 0.0)[0]
             acts[k] = {'mean_per_game': mean, 'pooled_mean': pooled, 'share_games_any': share}
         o['actions'] = acts
+        o['ac_gain_since_start'] = {
+            'start_ac': acc_mean(rc, lambda r: r.get('ac0'))[0],
+            'ac_now': acc_mean(rc, lambda r: r['ac'])[0],
+            'total_gain': acc_mean(rc, lambda r: (r['ac0'] - r['ac']) if r.get('ac0') is not None and r['ac'] is not None else None)[0],
+            'by_cause': {c: acc_mean(rc, lambda r, c=c: r['ac_cause'].get(c, 0) if r.get('ac0') is not None else None)[0] for c in CAUSES}}
         o['ac_points_measured'] = {k: acc_mean(rc, lambda r, k=k: float(r['pts'].get(k, 0)))[0] for k in ('enchant_silver', 'enchant_black', 'priest')}
         # armor-wish path: share of games with >= 1 armor wish before the point
         o['by_role'] = dict(collections.Counter(r['role'] for r in rc))
         out[grp] = o
-    A = cell['ascended']['covered']; O = cell['ordinary']['covered']
-    out['gap'] = {'components': {}, 'slot_decomposition': gap_decomp(A, O)}
-    for c in COMP:
-        a = out['ascended']['components'][c]['acct_mean']; o_ = out['ordinary']['components'][c]['acct_mean']
-        if a is None or o_ is None:
-            continue
-        ci = bootstrap(A, O, lambda sa, so, c=c: (acc_mean(sa, feature(c))[0] or 0) - (acc_mean(so, feature(c))[0] or 0))
-        out['gap']['components'][c] = {'gap': a - o_, 'ci90': ci}
+    A = cell['ascended']['covered']
+    for key, grp in (('gap', 'ordinary'), ('gap_vs_ordinary_15k', 'ordinary_15k')):
+        O = cell[grp]['covered']
+        out[key] = {'components': {}, 'slot_decomposition': gap_decomp(A, O), 'role_adjusted': role_adjusted(A, O)}
+        for c in COMP:
+            a_ = out['ascended']['components'][c]['acct_mean']; o_ = out[grp]['components'][c]['acct_mean']
+            if a_ is None or o_ is None:
+                continue
+            ci = bootstrap(A, O, lambda sa, so, c=c: (acc_mean(sa, feature(c))[0] or 0) - (acc_mean(so, feature(c))[0] or 0),
+                           n=BOOT if key == 'gap' else 300)
+            out[key]['components'][c] = {'gap': a_ - o_, 'ci90': ci}
     return out
 
 
@@ -469,8 +577,9 @@ def summarize_spans(rows):
             o['net_ac_gain'] = acc_mean(rs, lambda r: r['net'])[0]
             for cause in CAUSES:
                 o['net_' + cause] = acc_mean(rs, lambda r, c=cause: r['net_by_cause'].get(c, 0))[0]
-            for k in ('rew', 'gen', 'offer', 'spellprot', 'wish', 'bought', 'petpick', 'merge', 'wear'):
+            for k in ('rew', 'gen', 'offer', 'spellprot', 'wish', 'petpick', 'merge', 'wear'):
                 o['n_' + k] = acc_mean(rs, lambda r, k=k: r['ev'].get(k, 0))[0]
+            o['n_bought_armor'] = acc_mean(rs, lambda r: r['bought_armor'])[0]
             o['n_enchant_silver'] = acc_mean(rs, lambda r: r['silver'])[0]
             o['n_wish_armor'] = acc_mean(rs, lambda r: r['wish_armor'])[0]
             o['share_with_silver_read'] = acc_mean(rs, lambda r: 1.0 if r['silver'] else 0.0)[0]
@@ -478,7 +587,7 @@ def summarize_spans(rows):
             o['share_with_spellprot'] = acc_mean(rs, lambda r: 1.0 if r['ev'].get('spellprot') else 0.0)[0]
             o['share_with_wish'] = acc_mean(rs, lambda r: 1.0 if r['ev'].get('wish') else 0.0)[0]
             o['share_with_armor_wish'] = acc_mean(rs, lambda r: 1.0 if r['wish_armor'] else 0.0)[0]
-            o['share_with_purchase'] = acc_mean(rs, lambda r: 1.0 if r['ev'].get('bought') else 0.0)[0]
+            o['share_with_armor_purchase'] = acc_mean(rs, lambda r: 1.0 if r['bought_armor'] else 0.0)[0]
             out[grp]['%d-%d' % (lo, hi)] = o
     # gaps with bootstrap over accounts for net gain and the causes
     out['gap'] = {}
@@ -496,8 +605,26 @@ def summarize_spans(rows):
     return out
 
 
-def main(scanf, outj):
-    pieces = [json.loads(l) for l in open(scanf)]
+def per_event_constants(pieces):
+    """Mean AC gain per enchant-armor read and per priest reward over the events whose AC change is plausibly theirs."""
+    r = []; w = []
+    for p in pieces:
+        for e in p['ev']:
+            if e[1] is None:
+                continue
+            if e[0] == 'glow' and e[6] in ('silver', '-') and not e[9] and e[7] != 'violently':
+                d = ac_gain_after(p['ac'], e[1])
+                if d is not None and 1 <= d <= MAX_READ_GAIN:
+                    r.append(d)
+            elif e[0] == 'rew':
+                d = ac_gain_after(p['ac'], e[1])
+                if d is not None and 1 <= d <= MAX_REWARD_GAIN:
+                    w.append(d)
+    return {'ac_per_enchant_read': statistics.fmean(r), 'enchant_reads_measured': len(r), 'ac_per_priest_reward': statistics.fmean(w), 'priest_rewards_measured': len(w)}
+
+
+def main(outj, *scanfs):
+    pieces = [json.loads(l) for f in scanfs for l in open(f)]
     games = merge_games(pieces)
     cells = build_cells(games)
     spans = span_stats(games)
@@ -505,13 +632,13 @@ def main(scanf, outj):
                     'groups': dict(collections.Counter(g['group'] for g in games)),
                     'accounts': {gr: len({g['name'] for g in games if g['group'] == gr}) for gr in ('ascended', 'ordinary')},
                     'games_with_start_piece': dict(collections.Counter(g['group'] for g in games if g['start'] is not None)),
-                    'xl_cells': XL_CELLS, 'turn_cells': TURN_CELLS, 'bootstrap_draws': BOOT, 'turn_radius': TURN_RADIUS,
+                    **per_event_constants(pieces), 'xl_cells': XL_CELLS, 'turn_cells': TURN_CELLS, 'bootstrap_draws': BOOT, 'turn_radius': TURN_RADIUS,
                     'delta_window': DELTA_WINDOW},
            'cells': {name: summarize_cell(cell) for name, cell in cells.items()},
-           'spans': summarize_spans(spans)}
+           'spans': summarize_spans(spans), 'validation': validation(games)}
     json.dump(res, open(outj, 'w'), indent=1)
     print(json.dumps(res['meta']))
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])
