@@ -1,6 +1,7 @@
 ## Your character {#your-character}
 
 <!-- audit
+2026-12-26 intro and pacing paragraphs written by the author; removed the "Which role is hardest" section (its numbers are in the chart). AC per XL from data/pace-relations.json xl>ac: ascenders 7, 6, 4.75, 4, 1.25, -0.5, -2, -4, -5.5, -9.5 at XL 1 to 10 (about 1.7 per level, 2 from XL 5 to 10); average play 7, 6, 6, 5, 3, 2, 1, -0.5, -1, 0 (flat near 0 from XL 8). Level 10 by about 15,000 turns: ascenders XL 10, average XL 9.
 2026-12-26 sources and checks:
 - Cohort for every role number and the figure (tools/brief_fig_02.py, tools/cohort_util.py, data/xlogfile.nh500): games that reached turn 1,000, by accounts with at most 100 such games: 17,558 games, 1,410 accounts. Not the 100-turn cohort: with a 100-turn floor the share of Wizards, Priests and Tourists rises sharply (all 146,517 xlog rows: Wizard 39.3%, Priest 20.4%, Tourist 15.0%, Archeologist 5.1%, Valkyrie 5.1%) because many short games are abandoned starts. Use the 1,000-turn cohort so the three columns share one denominator.
 - Share of games by role (cohort): Wizard 27.6, Valkyrie 18.2, Archeologist 8.2, Barbarian 6.6, Rogue 5.9, Tourist 5.7, Priest 5.2, Knight 5.1, Samurai 4.5, Monk 4.2, Healer 3.5, Ranger 3.3, Caveman 1.8. Race: human 62.2, elf 13.6, dwarf 12.7, gnome 6.8, orc 4.8. Starting alignment: neutral 34.7, lawful 34.5, chaotic 30.9.
@@ -15,15 +16,11 @@
 2026-12-26 pace figure is now interactive (tools/pace_relations.py -> data/pace-relations.json, tools/pace_template.html): across turn, XL or deepest Dlvl; up deepest Dlvl, AC, max HP, XL or turn; groups ascenders (chained), average play, 5,000+ turn games; points where 5+ accounts have (dotted below 10) an observation at that x (observations are 500-turn checkpoints); smoothing is a Gaussian in the browser (sigma 1,000 turns, or 0.8 for XL and Dlvl). 2026-12-26 growth table replaced by data/pace-curves.json (tools/v3_pace_scan.py, tools/pace_curves.py, tools/brief_fig_pace.py): medians across accounts, points drawn only where 10+ accounts contribute; ascenders from the chained sample (2,000: XL 4, HP 36, AC 3, maxDlvl 5; 5,000: 7, 50.5, -1, 7; 10,000: 9, 78.5, -6, 10; 15,000: 10, 90.5, -7, 12; 20,000: 11, 103, -12.5, 13; 30,000: 14, 139, -16.5, 25), average play from-start (2,000: 4, 36, 4.5, 5; 5,000: 6.5, 53, 1, 7; 10,000: 8.5, 71.5, -1.25, 9.75; 15,000: 9, 75.5, 2, 10). Removed the old advice line about AC 6 at turn 2,000 (the ordinary median at 2,000 is 4.5, not 6).
 -->
 
-Roles are very unevenly played. Wizards are more than a quarter of all games that last past turn 100 and Valkyries about one in six; together that is over 45%. Tourists and Archeologists come next at seven to nine percent, then Barbarians, Rogues, Priests, Knights and Samurai at four to six percent each. Cavemen are the rarest, under two percent. Race is lopsided too: humans are 62%, then elves, dwarves, gnomes and orcs. Alignment is split almost evenly in thirds.
+Which is the best role to play? The most popular roles are Wizard, one of the hardest roles, and Valkyrie, one of the easiest. In the plot below you can explore the difficulty of the roles and races: which win the most, which survive the longest, and which get deeper more often. Each of the 13 roles is its own unique challenge.
 
 {{html:role-stats}}
 
 *Click a column heading to sort, or a role to split it by race. Among games that reached turn 100.*
-
-### Which role is hardest
-
-Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests (52%) and Rogues (52%) do worst, Wizards (48%) are a little above average, and Barbarians, Valkyries and Monks do best, at about 36%. Knights, Samurai, Tourists and Archeologists fall in between. Early death does not decide who wins. Cavemen ascend most often (3.7%), then Samurai (2.2%), Barbarians (2.0%) and Rangers (1.9%). Wizards (0.7%) and Archeologists (1.0%) ascend least, and Valkyries, the safest of the common roles, only 1.1%. Overall 1.3% of games that last past turn 100 end in an ascension. Of course, these statistics are confounded by selection effects.
 
 ### Pacing character growth
 
@@ -31,6 +28,6 @@ Nearly half of all characters are dead before turn 2,000. Healers (54%), Priests
 
 *Typical character, ascenders against everyone else. Median across players; the band is the middle half. Dotted where fewer than ten players contribute.*
 
-At turn 2,000 the two groups look alike in level and hit points, though ascenders already wear armor about a point and a half better. By turn 10,000 they are half a level ahead, have seven more hit points and armor class five points better, and the lead keeps growing: at turn 30,000 a typical ascender is XL 14 with 139 hit points and AC -16.
+What separates winning players from average players? In many ways they are the same: both gain dungeon levels and experience levels at about the same pace, reaching around level 10 by around 15,000 turns. But while average players stop improving their armor class at around 0, near XL 7, winning players start improving it earlier and keep going, gaining about 2 points of AC for every experience level. A key part of getting deep in the game is to reach AC -10 and beyond.
 
 Strong players rarely let Hungry turn into Weak. Early on they eat the corpses of what they kill (newts, lichens, jackals); later they carry light food, lembas wafers and K-rations, instead of heavy food rations.
