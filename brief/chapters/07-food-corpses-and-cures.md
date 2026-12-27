@@ -22,7 +22,7 @@ You start with 900 nutrition and burn about one a turn, so Hungry shows up near 
 
 *Share of Hungry spells that run on into Weak, by turn band.*
 
-When Weak does arrive, a prayer fixes it ([Prayer and Elbereth](#prayer-and-elbereth)).
+If you’re Weak and out of food, check [when you last prayed](#prayer-and-elbereth) before you count on divine help.
 
 ### What they carry
 
@@ -30,7 +30,7 @@ At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, 
 
 ### Corpses
 
-Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
@@ -41,7 +41,9 @@ The corpses ascenders eat on purpose:
 
 ### Cures
 
-A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of them. Apply it again.
+**Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
+
+The horn can also clear hallucination, vomiting, confusion, stun and deafness. Nearly every winner carries one.
 
 A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
 

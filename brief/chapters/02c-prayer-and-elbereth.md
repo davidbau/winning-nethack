@@ -1,12 +1,16 @@
 ## Prayer and Elbereth {#prayer-and-elbereth}
 
-Two emergency tools that strong players have ready from the first levels.
+At turn 120, with 4 HP left, can you pray? What if you’re just Hungry?
 
 ### The first prayer works earlier than you think {#the-first-prayer-works-earlier-than-you-think}
 
-The prayer timeout starts at 300 and drops by one a turn. Serious trouble is answered once it is 200 or less, from about turn 100. Serious trouble means Weak from hunger, or hit points of 5 or fewer, or below a fraction of your maximum that depends on your level: a fifth at experience levels 1 to 5, a sixth at 6 to 13, a seventh at 14 to 21. Above that line you are not in trouble, and a prayer before the timeout has run out goes badly. After a good prayer wait about 1,000 turns.
+**At 4 HP, the timer lets you pray. If you’re just Hungry, it’s too soon.** You start with a hidden prayer timeout of 300. Each turn knocks off one. Serious trouble lets you pray with 200 left, minor trouble with 100 left. So Weak qualifies around turn 100, Hungry around turn 200 and a healthy hero around turn 300.
 
-Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 your god helps only half the time, so kill a few hostile monsters first.
+Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
+
+After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
+
+Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
 

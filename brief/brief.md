@@ -2830,13 +2830,17 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:616                              </pre
 
 ## Prayer and Elbereth {#prayer-and-elbereth}
 
-Two emergency tools that strong players have ready from the first levels.
+At turn 120, with 4 HP left, can you pray? What if you’re just Hungry?
 
 ### The first prayer works earlier than you think {#the-first-prayer-works-earlier-than-you-think}
 
-The prayer timeout starts at 300 and drops by one a turn. Serious trouble is answered once it is 200 or less, from about turn 100. Serious trouble means Weak from hunger, or hit points of 5 or fewer, or below a fraction of your maximum that depends on your level: a fifth at experience levels 1 to 5, a sixth at 6 to 13, a seventh at 14 to 21. Above that line you are not in trouble, and a prayer before the timeout has run out goes badly. After a good prayer wait about 1,000 turns.
+**At 4 HP, the timer lets you pray. If you’re just Hungry, it’s too soon.** You start with a hidden prayer timeout of 300. Each turn knocks off one. Serious trouble lets you pray with 200 left, minor trouble with 100 left. So Weak qualifies around turn 100, Hungry around turn 200 and a healthy hero around turn 300.
 
-Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 your god helps only half the time, so kill a few hostile monsters first.
+Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
+
+After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
+
+Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
 
@@ -4098,7 +4102,7 @@ You start with 900 nutrition and burn about one a turn, so Hungry shows up near 
 
 *Share of Hungry spells that run on into Weak, by turn band.*
 
-When Weak does arrive, a prayer fixes it ([Prayer and Elbereth](#prayer-and-elbereth)).
+If you’re Weak and out of food, check [when you last prayed](#prayer-and-elbereth) before you count on divine help.
 
 ### What they carry
 
@@ -4106,7 +4110,7 @@ At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, 
 
 ### Corpses
 
-Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
@@ -4117,7 +4121,9 @@ The corpses ascenders eat on purpose:
 
 ### Cures
 
-A unicorn horn is the one cure everybody has: 99% of ascenders end with one, picked up around turn 8,500 like the near-ascenders. Applied, it clears sickness, blindness, hallucination, vomiting, confusion, stun and deafness, but an uncursed horn clears nothing about a third of the time, and a cursed one gives you one of them. Apply it again.
+**Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
+
+The horn can also clear hallucination, vomiting, confusion, stun and deafness. Nearly every winner carries one.
 
 A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
 
