@@ -29,5 +29,3 @@ Which is the best role to play? The most popular roles are Wizard, one of the ha
 *Typical character, ascenders against everyone else. Median across players; the band is the middle half. Dotted where fewer than ten players contribute.*
 
 What separates winning players from average players? In many ways they are the same: both gain dungeon levels and experience levels at about the same pace, reaching around level 10 by around 15,000 turns. But while average players stop improving their armor class at around 0, near XL 7, winning players start improving it earlier and keep going, gaining about 2 points of AC for every experience level. A key part of getting deep in the game is to reach AC -10 and beyond.
-
-Strong players rarely let Hungry turn into Weak. Early on they eat the corpses of what they kill (newts, lichens, jackals); later they carry light food, lembas wafers and K-rations, instead of heavy food rations.
