@@ -6611,6 +6611,10 @@ Both groups find one around turn 15,000; more ascenders keep it. Zapped at yours
 
 Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
 
+### Ring of conflict
+
+Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after: it costs extra nutrition.
+
 ### Charging
 
 Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
