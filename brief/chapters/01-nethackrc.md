@@ -42,9 +42,9 @@ Press `@` to toggle autopickup. Our settings let you scoop up light, useful item
 
 **Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you don’t drop it by mistake.
 
-**Gray stones.** Kick one toward open floor with `^D` before you pick it up. If it slides, `#name` that kind of stone “safe.” If you hear “Thump!” leave it alone. A cursed loadstone weighs 500 and you can’t drop it.
+**Gray stones.** Kick one toward open floor with `^D` before you pick it up. Hear “Thump!”? Leave it alone. A loadstone usually stays put, though a hard kick on ice can move one. A cursed loadstone weighs 500 and you can’t drop it.
 
-A hobbit’s stack of sling stones is usually flint. A touchstone can tell gems from glass. The one you want is the [luckstone at Mines’ End](#the-mines-and-minetown).
+A hobbit’s stack of sling stones is usually flint. A blessed touchstone identifies gems outright. The one you want is the [luckstone at Mines’ End](#the-mines-and-minetown).
 
 ### Travel: type `_` {#travel}
 
@@ -62,7 +62,9 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 ### Naming things: `#name` {#naming}
 
-`C` and `#name` (the same command) name five kinds of thing. Ascenders mostly name **levels**: choose the last menu line and type "shop, Izchak" or "co-aligned temple", and the note shows in the `^O` overview and works as a destination at a controlled level teleport. Name a **kind of object** after what you suspect or learned ("healing?", "tele", "wish") and the name follows that kind everywhere in your pack and on the floor; the nethackrc's autopickup lines key off these names. Name a **gray stone** kind "safe" once you have kicked it, a **particular object** to mark it (the sack that holds your scare monster scroll), and a **pet** so you can find it in a crowd.
+Try `C` (or `#name`) in Minetown. Choose the last line and type “Izchak.” Now you can find the level in `^O` or type “Izchak” as your destination when you control a level teleport.
+
+Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules use these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd.
 
 ### Two weapons, `x` and `X` {#two-weapons}
 

@@ -50,7 +50,7 @@ A new marker has 30 to 99 charges. The low number below lets you start. The high
 | scare monster, teleportation | 10 to 19 |
 | genocide | 15 to 29 |
 
-Your marker reads `(0:12)`. The 0 means you can still recharge it. The 12 means you have 12 charges left. Even if you know how to write charging, only five of the eight possible ink costs fit. Roll 13, 14 or 15 and you lose the blank and every drop of ink.
+Your marker reads `(0:12)`. You still have a recharge coming, but only 12 charges left to write the scroll. Five of the eight possible ink costs fit. Roll 13, 14 or 15 and you lose the blank and every drop of ink.
 
 Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of charging and choose the marker. Once the first number is 1, you’ve used its only recharge.
 

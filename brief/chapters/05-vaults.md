@@ -19,17 +19,15 @@ Left out as unverified: how the guard's corridor and "follow me" behave (not rea
 
 {{figure:vaults-robbed}}
 
-*About one level in four with a heard vault was robbed by ascenders: heist, not guard.*
+*After hearing a vault, ascenders took gold or opened a wall on 75 of 284 levels. On 34 we saw them take the gold.*
 
 A vault deep in the dungeon may also hold the way to [Fort Ludios](#fort-ludios).
 
-When you hear "someone counting gold coins" and you can dig, go for it. Strong players get in and out with the gold about one time in four, and vaults are about 8% of all the new gold they ever pick up and about a tenth of what they pay priests for protection. That is more than honest shop sales give.
-
-Digging is the usual way in. The rate does not climb with depth or level. The Archeologist, who starts with a pick-axe, is the one role that does it a lot.
+Hear “someone counting gold coins”? Get out your pick-axe. About a tenth of the gold ascenders paid priests came from vaults. Shop sales contributed less.
 
 ### How much it pays
 
-A vault is four squares, each with its own pile, between 51 and 50 plus 100 times the level's depth. On Dlvl 5 that is up to about 2,200 gold, with an average near 1,200; on Dlvl 15, near 3,200. Strong players' vault visits run around 3,400 to 4,800 gold each. Gold is light: 100 gold weighs one unit, so a deep vault's 3,000 gold is 30.
+Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
 
 ### Hearing the vault
 
@@ -37,17 +35,19 @@ Every turn on a level with a vault there is a one in two hundred chance of a vau
 
 ### The guard, and why a heist skips him
 
-The guard is on a timer. The clock counts turns you spend inside the vault and starts again from zero whenever you step out. At 30 turns he arrives, then again every 15. A dug entrance and a fast exit stay under the timer; that is the heist. If you are caught inside, he asks who you are, and the traditional answer is the right one: say "Croesus" and he apologises and leaves, unless Croesus is dead, in which case the guard is hostile. A lawful character who gives a name other than their own loses a point of alignment for the lie.
+**Get out before turn 30.** The clock starts when you step inside and resets when you step out. Dig your way in, scoop up the four piles and leave by the same hole.
+
+If the guard catches you, he asks your name. Say “Croesus” and he’ll apologize and leave. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile.
 
 {{scene:vault-guard}}
 
 ### Fort Ludios {#fort-ludios}
 
-Half of all ascenders visit Fort Ludios, and almost all of them kill Croesus there. Its soldiers carry rations, so go there when you want food as well as gold. Do not go before you are strong.
+Nearly half the winners visited Fort Ludios. Of those, 95% killed Croesus. Come for the gold and take the soldiers’ rations on your way out.
 
 The way in is a vault. On the main dungeon levels from Dlvl 11 down to just above Medusa, a closed vault has a one in three chance of holding a magic portal. You cannot tell which vault it is, so get into every closed vault you can reach on those levels, by digging or by teleporting, and step onto the portal if there is one. A vault on Dlvl 10 or shallower never has it, so an early heist is only for the gold.
 
-About 48 in 100 ascenders visit, and 95 in 100 of those kill Croesus. The median kill is around turn 35,400, with the middle half between 26,000 and 44,200. Most go before Medusa. About a third go after Gehennom and climb back up from the Valley. They arrive at about experience level 16 and armor class -19, and stay about 500 turns.
+How strong should you be? The heroes we saw arrive were around XL 16 with AC −19. Most came before Medusa. About a third came back up from Gehennom.
 
 The fort allows no teleporting and no digging. You arrive in a small chamber on the west side. The fort itself is a ring of moat with no drawbridge, and its walls have secret doors: search for the door, then cross the water by levitating, flying, pushing a boulder in, or freezing it. Giant eels live in the moat, so do not stand next to it.
 

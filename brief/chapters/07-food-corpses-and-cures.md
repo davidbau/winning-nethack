@@ -16,7 +16,7 @@ Ascenders do not eat better than other players in any obvious way. What separate
 
 ### Hungry and Weak
 
-You start with 900 nutrition and burn about one a turn, so Hungry shows up near turn 750 whether you are a strong player or not. Weak is about a hundred turns after that. Up to turn 30,000, about one Hungry spell in ten runs on to Weak for an ascender, against about one in three for everyone else.
+With 900 nutrition at the start and about one spent per turn, you can expect Hungry around turn 750. That leaves about a hundred turns until Weak. In the first 30,000 turns, ascenders let one bout of hunger in ten get that far. Other players let one in three.
 
 {{figure:hunger-weak}}
 
@@ -45,8 +45,8 @@ The corpses ascenders eat on purpose:
 
 The horn can also clear hallucination, vomiting, confusion, stun and deafness. Nearly every winner carries one.
 
-A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
+**Keep a lizard corpse handy.** If a cockatrice starts turning you to stone, eat the lizard. A lizard corpse never rots. Six in ten winners still have one at the end.
 
-A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free.
+**Try a stethoscope before you swing.** It tells you a monster’s HP and AC, and the first use each turn is free. You can check yourself too. Healers start with one.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
