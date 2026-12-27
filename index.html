@@ -3501,7 +3501,6 @@ they stop: at +6 or above, two reads in three destroy the weapon.</p>
 <thead>
 <tr>
 <th>Role</th>
-<th>Usual weapon</th>
 <th>Expert in</th>
 <th>Two weapons (others)</th>
 </tr>
@@ -3509,79 +3508,66 @@ they stop: at +6 or above, two reads in three destroy the weapon.</p>
 <tbody>
 <tr>
 <td>Archeologist</td>
-<td>Grayswandir</td>
 <td>saber 68%</td>
 <td>68% (22%)</td>
 </tr>
 <tr>
 <td>Barbarian</td>
-<td>Cleaver, Grayswandir</td>
 <td>axe 67%</td>
 <td>37% (21%)</td>
 </tr>
 <tr>
 <td>Caveman</td>
-<td>Sceptre of Might</td>
 <td>mace 94%</td>
 <td>cannot</td>
 </tr>
 <tr>
 <td>Healer</td>
-<td>Staff of Aesculapius</td>
 <td>quarterstaff 86%</td>
 <td>cannot</td>
 </tr>
 <tr>
 <td>Knight</td>
-<td>Excalibur</td>
 <td>long sword 82%</td>
 <td>86% (34%)</td>
 </tr>
 <tr>
 <td>Monk</td>
-<td>bare hands</td>
 <td>martial arts 89%</td>
 <td>cannot</td>
 </tr>
 <tr>
 <td>Priest</td>
-<td>Demonbane, Stormbringer</td>
 <td>mace 78%</td>
 <td>cannot</td>
 </tr>
 <tr>
 <td>Ranger</td>
-<td>Longbow of Diana</td>
 <td>bow 79%</td>
 <td>cannot</td>
 </tr>
 <tr>
 <td>Rogue</td>
-<td>Stormbringer</td>
 <td>dagger 100%</td>
 <td>78% (55%)</td>
 </tr>
 <tr>
 <td>Samurai</td>
-<td>Snickersnee, Excalibur</td>
 <td>long sword 100%</td>
 <td>69% (40%)</td>
 </tr>
 <tr>
 <td>Tourist</td>
-<td>Grayswandir, Vorpal Blade</td>
 <td>dagger 38%</td>
 <td>80% (35%)</td>
 </tr>
 <tr>
 <td>Valkyrie</td>
-<td>Mjollnir, Excalibur</td>
 <td>hammer 50%</td>
 <td>54% (19%)</td>
 </tr>
 <tr>
 <td>Wizard</td>
-<td>Magicbane</td>
 <td>dagger 89%</td>
 <td>cannot</td>
 </tr>
@@ -6137,17 +6123,14 @@ Not verified, left out: gem identification by unicorn or touchstone; how many pr
 2026-12-27 price tool: replaced the static price lists in "Read prices before you read scrolls" with the interactive tool brief/interactive/price-id.html (built by tools/price_id_build.py from the NetHack 5.0 source: tools/price_id_core.js, tools/price_id_template.html; data/price-id-data.json; print table between the price-table markers is generated). Mechanics (src/shk.c get_cost 2877, set_cost 3148, getprice 4319, oid_price_adjustment 2864; o_init.c setgemprobs; mkobj.c mkobjprobs): quote = base x (4/3 if the object is not both seen and formally identified and its object id is a multiple of 4; worthless glass is quoted as the real gem its colour is mapped to and gets no id surcharge) x (4/3 once for a dunce cap, a Tourist below XL 15 (MAXULEV/2), or a shirt worn with no body armor or cloak: not a Hawaiian shirt in particular, and no Archeologist or other role malus exists) x Charisma factor (above 18: 1/2; 18: 2/3; 16-17: 3/4; 11-15: 1; 8-10: 4/3; 6-7: 3/2; 5 or less: 2), computed as one product with rounding tmp = (tmp x 10 / divisor + 5) / 10, minimum 1; uncursed water has price 0 and is quoted as 5; armor and weapon enchantment adds 10 per plus before the multipliers; artifacts x4 not handled. Offers: base/2 (base/3 for the dunce cap, Tourist or shirt cases) of the stack total; for an unidentified non-gem with total above 1, 3/4 of that when the SHOPKEEPER's monster id is a multiple of 4 (a fixed property of the shopkeeper, not a per-sale roll: older versions rolled one in three); unidentified gems and glass: ((otyp - first real gem) % (6 - m_id % 3) + 3) each, no division; gray stones take the half-price path with no 3/4 cut; a shopkeeper short of gold offers what he has ("offers only"), with none he offers credit at 9/10. Gem probabilities in the tool follow setgemprobs (the first 9 - level/3 real gems have probability 0 at the shop's level); the class mix for "Any" is mkobjprobs (general store). Probability shown for an item = its generation probability within the class x 1/4 or 3/4 for the id-surcharge or lowball state that makes the price fit (x 1/2 for each of the two real gems a glass colour may be mapped to), normalised over everything that fits; rows that need an unknown map (specialty shops stock a narrower mix) are not adjusted.
 Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/price_id_validate.mjs, tools/price_id_check.mjs): (1) 14 hand-worked examples in the header of tools/price_id_core.js hold (identify 20 -> 27, teleportation 100 Tourist Cha 8 -> 178 or 237, gain ability 300 Cha 18 -> 200 or 267, digging 150 Cha 25 -> 75 or 100, selling enchant armor 80 -> 40, 30, 27 or 20, ruby/diamond/sapphire gem offers). (2) Buying: 88 shop price quotes ('L - a <appearance> (unpaid, N zorkmids)') for unidentified objects whose true type later appeared under the same inventory letter, in 60 games (40 of them confirmed by a later 'You bought ... for N gold pieces'; potion 1, amulet 15, spellbook 3, armor 69; no scroll, wand or ring quote was linkable: link by letter within 5,000 turns, armor also by slot; it is the only link the messages give). The true base price (and type) is among the tool candidates for some Charisma class and extra-third setting in 88 of 88. Charisma at the time of purchase is not in the recordings: with the final Charisma from the dumplog (56 of the quotes) the tool fits 34 of 88 (39%; 43% allowing the extra third), the misses are quotes made at a different Charisma than the final one (it rises during a game); with Charisma inferred from known-type quotes within 2,000 turns (those carry no id surcharge; 52 quotes have one) the true type is among the candidates in 52 of 52 (19 of 19 confirmed purchases); chance level (a different type of the same class would also fit) 56%, because armor prices cluster at 50. Few scrolls and potions are in the link sample, so the high-spread classes are tested thinly. (3) Selling: 1,493 offers for single objects of a type known by name: 1,493 match half base (a third for Tourists below XL 15), enchantment of 0 to +8 allowed on armor and weapons; 2,039 offers for unidentified scrolls (649), potions (591), spellbooks (448), rings (269), wands (78) and amulets (4): all 2,039 are among the offers the tool lists for the class, 348 of them only as the three-quarters offer. Not validated: price of stacks, shirt or dunce cap cases, the per-shopkeeper stability of the three-quarters rule (no shopkeeper id in the recordings), gem quotes, tool and weapon classes.
 -->
-<section id="gray-stones-kick-first-and-not-at-a-wall" class="level3">
-<h3>Gray stones: kick first, and not at a wall</h3>
-<p>A loadstone is always cursed, and a cursed loadstone cannot be
-dropped. It weighs 500, so a kick moves it nowhere and prints “Thump!”.
-A luckstone, a touchstone or a flint weighs 10 and flies. So kick every
-gray stone once before you pick it up, toward open floor: a stone kicked
-at a wall also says “Thump!”. A pet avoids a cursed stone, which is a
-second test. In a shop, a luckstone is quoted at 60 (or 80), a
-touchstone at 45 (or 60), a loadstone or a flint at 1.</p>
-<p>At Mines’ End, one gray stone is a loadstone and four are mimics (<a
-href="#the-mines-and-minetown">The Mines and Minetown</a>).</p>
+<section id="gray-stones-kick-first" class="level3">
+<h3>Gray stones: kick first</h3>
+<p>A loadstone is always cursed, weighs 500 and cannot be dropped. Kick
+every gray stone once before you pick it up, toward open floor: a
+loadstone prints “Thump!” and does not move, while a luckstone, a
+touchstone or a flint flies. At Mines’ End one gray stone is a loadstone
+and four are mimics (<a href="#the-mines-and-minetown">The Mines and
+Minetown</a>).</p>
 </section>
 <section id="read-prices-before-you-read-scrolls" class="level3">
 <h3>Read prices before you read scrolls</h3>
@@ -8680,28 +8663,6 @@ a tainted item: you die in 10 to 20 turns.</li>
 <li><em>Your neck is becoming constricted.</em> You are strangling:
 about six turns left.</li>
 </ul>
-<p><strong>Sounds of the level</strong></p>
-<ul>
-<li><em>You hear a strange wind.</em> The Oracle is on this level.</li>
-<li><em>You hear someone counting gold coins.</em> A closed vault with
-gold in it is on this level.</li>
-<li><em>You suddenly realize it is unnaturally quiet.</em> A graveyard
-is on this level.</li>
-</ul>
-<p><strong>Prayer and altars</strong></p>
-<ul>
-<li><em>You are surrounded by a shimmering light.</em> The prayer will
-succeed: you are invulnerable while it lasts.</li>
-</ul>
-<p><strong>Wands, potions and scrolls</strong></p>
-<ul>
-<li><em>Your <armor> glows silver for a moment.</em> Enchant armor: one
-point added.</li>
-<li><em>Your <armor> violently glows silver for a while, then
-evaporates.</em> Enchant armor on armor above +3 (above +5 for elven
-armor): the armor was destroyed.</li>
-</ul>
-<p><strong>Everything else</strong></p>
 <!-- top-list-hand-edited:end -->
 </section>
 </section>

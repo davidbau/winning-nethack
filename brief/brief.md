@@ -3191,21 +3191,21 @@ Ascenders do not train skills better than near-ascenders: nine in ten of both re
 
 Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-ascenders do. A weapon is safe to read at +5 or lower, and a blessed scroll at +5 adds one or two points. That makes +6 or +7, and they stop: at +6 or above, two reads in three destroy the weapon.
 
-| Role | Usual weapon | Expert in | Two weapons (others) |
-|---|---|---|---|
-| Archeologist | Grayswandir | saber 68% | 68% (22%) |
-| Barbarian | Cleaver, Grayswandir | axe 67% | 37% (21%) |
-| Caveman | Sceptre of Might | mace 94% | cannot |
-| Healer | Staff of Aesculapius | quarterstaff 86% | cannot |
-| Knight | Excalibur | long sword 82% | 86% (34%) |
-| Monk | bare hands | martial arts 89% | cannot |
-| Priest | Demonbane, Stormbringer | mace 78% | cannot |
-| Ranger | Longbow of Diana | bow 79% | cannot |
-| Rogue | Stormbringer | dagger 100% | 78% (55%) |
-| Samurai | Snickersnee, Excalibur | long sword 100% | 69% (40%) |
-| Tourist | Grayswandir, Vorpal Blade | dagger 38% | 80% (35%) |
-| Valkyrie | Mjollnir, Excalibur | hammer 50% | 54% (19%) |
-| Wizard | Magicbane | dagger 89% | cannot |
+| Role | Expert in | Two weapons (others) |
+|---|---|---|
+| Archeologist | saber 68% | 68% (22%) |
+| Barbarian | axe 67% | 37% (21%) |
+| Caveman | mace 94% | cannot |
+| Healer | quarterstaff 86% | cannot |
+| Knight | long sword 82% | 86% (34%) |
+| Monk | martial arts 89% | cannot |
+| Priest | mace 78% | cannot |
+| Ranger | bow 79% | cannot |
+| Rogue | dagger 100% | 78% (55%) |
+| Samurai | long sword 100% | 69% (40%) |
+| Tourist | dagger 38% | 80% (35%) |
+| Valkyrie | hammer 50% | 54% (19%) |
+| Wizard | dagger 89% | cannot |
 
 ### Two weapons
 
@@ -5481,11 +5481,9 @@ Not verified, left out: gem identification by unicorn or touchstone; how many pr
 Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/price_id_validate.mjs, tools/price_id_check.mjs): (1) 14 hand-worked examples in the header of tools/price_id_core.js hold (identify 20 -> 27, teleportation 100 Tourist Cha 8 -> 178 or 237, gain ability 300 Cha 18 -> 200 or 267, digging 150 Cha 25 -> 75 or 100, selling enchant armor 80 -> 40, 30, 27 or 20, ruby/diamond/sapphire gem offers). (2) Buying: 88 shop price quotes ('L - a <appearance> (unpaid, N zorkmids)') for unidentified objects whose true type later appeared under the same inventory letter, in 60 games (40 of them confirmed by a later 'You bought ... for N gold pieces'; potion 1, amulet 15, spellbook 3, armor 69; no scroll, wand or ring quote was linkable: link by letter within 5,000 turns, armor also by slot; it is the only link the messages give). The true base price (and type) is among the tool candidates for some Charisma class and extra-third setting in 88 of 88. Charisma at the time of purchase is not in the recordings: with the final Charisma from the dumplog (56 of the quotes) the tool fits 34 of 88 (39%; 43% allowing the extra third), the misses are quotes made at a different Charisma than the final one (it rises during a game); with Charisma inferred from known-type quotes within 2,000 turns (those carry no id surcharge; 52 quotes have one) the true type is among the candidates in 52 of 52 (19 of 19 confirmed purchases); chance level (a different type of the same class would also fit) 56%, because armor prices cluster at 50. Few scrolls and potions are in the link sample, so the high-spread classes are tested thinly. (3) Selling: 1,493 offers for single objects of a type known by name: 1,493 match half base (a third for Tourists below XL 15), enchantment of 0 to +8 allowed on armor and weapons; 2,039 offers for unidentified scrolls (649), potions (591), spellbooks (448), rings (269), wands (78) and amulets (4): all 2,039 are among the offers the tool lists for the class, 348 of them only as the three-quarters offer. Not validated: price of stacks, shirt or dunce cap cases, the per-shopkeeper stability of the three-quarters rule (no shopkeeper id in the recordings), gem quotes, tool and weapon classes.
 -->
 
-### Gray stones: kick first, and not at a wall
+### Gray stones: kick first
 
-A loadstone is always cursed, and a cursed loadstone cannot be dropped. It weighs 500, so a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a stone kicked at a wall also says "Thump!". A pet avoids a cursed stone, which is a second test. In a shop, a luckstone is quoted at 60 (or 80), a touchstone at 45 (or 60), a loadstone or a flint at 1.
-
-At Mines' End, one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
+A loadstone is always cursed, weighs 500 and cannot be dropped. Kick every gray stone once before you pick it up, toward open floor: a loadstone prints "Thump!" and does not move, while a luckstone, a touchstone or a flint flies. At Mines' End one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
 
 ### Read prices before you read scrolls
 
@@ -7473,22 +7471,5 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *You are turning a little green.* Sliming (green slime): about ten turns.
 - *You feel deathly sick.* Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.
 - *Your neck is becoming constricted.* You are strangling: about six turns left.
-
-**Sounds of the level**
-
-- *You hear a strange wind.* The Oracle is on this level.
-- *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
-- *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
-
-**Prayer and altars**
-
-- *You are surrounded by a shimmering light.* The prayer will succeed: you are invulnerable while it lasts.
-
-**Wands, potions and scrolls**
-
-- *Your <armor> glows silver for a moment.* Enchant armor: one point added.
-- *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-
-**Everything else**
 
 <!-- top-list-hand-edited:end -->

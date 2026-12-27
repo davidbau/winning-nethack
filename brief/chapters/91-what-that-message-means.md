@@ -26,21 +26,4 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *You feel deathly sick.* Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.
 - *Your neck is becoming constricted.* You are strangling: about six turns left.
 
-**Sounds of the level**
-
-- *You hear a strange wind.* The Oracle is on this level.
-- *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
-- *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
-
-**Prayer and altars**
-
-- *You are surrounded by a shimmering light.* The prayer will succeed: you are invulnerable while it lasts.
-
-**Wands, potions and scrolls**
-
-- *Your <armor> glows silver for a moment.* Enchant armor: one point added.
-- *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-
-**Everything else**
-
 <!-- top-list-hand-edited:end -->

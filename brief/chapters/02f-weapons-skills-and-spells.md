@@ -15,21 +15,21 @@ Ascenders do not train skills better than near-ascenders: nine in ten of both re
 
 Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-ascenders do. A weapon is safe to read at +5 or lower, and a blessed scroll at +5 adds one or two points. That makes +6 or +7, and they stop: at +6 or above, two reads in three destroy the weapon.
 
-| Role | Usual weapon | Expert in | Two weapons (others) |
-|---|---|---|---|
-| Archeologist | Grayswandir | saber 68% | 68% (22%) |
-| Barbarian | Cleaver, Grayswandir | axe 67% | 37% (21%) |
-| Caveman | Sceptre of Might | mace 94% | cannot |
-| Healer | Staff of Aesculapius | quarterstaff 86% | cannot |
-| Knight | Excalibur | long sword 82% | 86% (34%) |
-| Monk | bare hands | martial arts 89% | cannot |
-| Priest | Demonbane, Stormbringer | mace 78% | cannot |
-| Ranger | Longbow of Diana | bow 79% | cannot |
-| Rogue | Stormbringer | dagger 100% | 78% (55%) |
-| Samurai | Snickersnee, Excalibur | long sword 100% | 69% (40%) |
-| Tourist | Grayswandir, Vorpal Blade | dagger 38% | 80% (35%) |
-| Valkyrie | Mjollnir, Excalibur | hammer 50% | 54% (19%) |
-| Wizard | Magicbane | dagger 89% | cannot |
+| Role | Expert in | Two weapons (others) |
+|---|---|---|
+| Archeologist | saber 68% | 68% (22%) |
+| Barbarian | axe 67% | 37% (21%) |
+| Caveman | mace 94% | cannot |
+| Healer | quarterstaff 86% | cannot |
+| Knight | long sword 82% | 86% (34%) |
+| Monk | martial arts 89% | cannot |
+| Priest | mace 78% | cannot |
+| Ranger | bow 79% | cannot |
+| Rogue | dagger 100% | 78% (55%) |
+| Samurai | long sword 100% | 69% (40%) |
+| Tourist | dagger 38% | 80% (35%) |
+| Valkyrie | hammer 50% | 54% (19%) |
+| Wizard | dagger 89% | cannot |
 
 ### Two weapons
 
