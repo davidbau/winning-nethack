@@ -3213,7 +3213,7 @@ Expert in the main weapon separates Rogues (100% against 65% of near-ascenders) 
 
 Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
-Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands are in [Two weapons, x and X](#two-weapons).
+Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
 
 ### Skills
 
@@ -3225,7 +3225,6 @@ Ascenders know twice as many spells as near-ascenders (median 21 against 9). The
 
 - **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
 - **Shields** bigger than a small shield divide your chance by four.
-- **Metal gloves, helmet and boots** add 6, 4 and 2. A helm of brilliance is glass and adds nothing.
 - **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
 
 At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders. See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail.
@@ -6608,13 +6607,9 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 ### Wand of teleportation
 
-Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Engraving with it makes the engraving vanish, which is how you name it.
+Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. 
 
 Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
-
-### Ring of conflict
-
-Monsters that fail a check fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, with high Charisma, and take it off after: it costs extra nutrition.
 
 ### Charging
 
@@ -7489,7 +7484,7 @@ function search(P,q){
 </script>
 ```
 
-### The forty that matter most
+### The ones that matter most
 
 Without the lookup, this is the list to know. The first group starts a countdown.
 
@@ -7511,10 +7506,8 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *You hear bubbling water.* There is a fountain on this level.
 - *You hear the tones of courtly conversation.* A throne room is on this level, and its court is asleep.
 - *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
-- *You hear a low buzzing.* A beehive is on this level.
 - *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
 - *You hear a sound reminiscent of an elephant stepping on a peanut.* A zoo is on this level, with its monsters asleep.
-- *You hear a deafening roar!* A magic trap: you are deaf for a while and monsters nearby wake up.
 
 **Prayer and altars**
 
@@ -7527,25 +7520,13 @@ Without the lookup, this is the list to know. The first group starts a countdown
 **Wands, potions and scrolls**
 
 - *For some reason, you feel your presence is known.* A cursed potion of invisibility woke the whole level up.
-- *You are motionlessly suspended.* A potion of paralysis.
-- *You suddenly fall asleep!* A potion of sleeping.
-- *In a cloud of smoke, a djinni emerges!* A smoky potion held a djinni.
 - *Your <armor> glows silver for a moment.* Enchant armor: one point added.
 - *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-- *Your <weapon> violently glows blue for a while, then evaporates.* Enchant weapon on a weapon above +5: it was destroyed.
 - *You are being punished for your misbehavior!* A scroll of punishment: a ball and chain are attached to you.
-- *You feel a wrenching sensation.* A teleport or level teleport trap failed because of magic resistance or no-teleport.
 - *A mysterious force prevents you from teleporting!* Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).
-- *The engraving on the floor vanishes!* You engraved with a wand of cancellation, make invisible or teleportation (on an existing engraving).
-- *The bugs on the floor stop moving!* You engraved with a wand of sleep or death.
-- *A few ice cubes drop from the wand.* You engraved with a wand of cold.
-- *Flames fly from the wand.* You engraved with a wand of fire.
-- *Lightning arcs from the wand.* You engraved with a wand of lightning: you burn a permanent engraving and are blinded for some turns.
 
 **Everything else**
 
-- *You unleash a water demon!* A water demon came out of the fountain.
 - *A cloud of gas puts you to sleep!* A sleeping gas trap.
 - *KAABLAMM!!! You triggered a land mine!* A land mine: damage and wounded legs.
-- *You are a thief!* You stole from a shopkeeper: he is hostile.
 <!-- top40:end -->

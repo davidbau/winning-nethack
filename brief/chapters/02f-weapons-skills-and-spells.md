@@ -37,7 +37,7 @@ Expert in the main weapon separates Rogues (100% against 65% of near-ascenders) 
 
 Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
-Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands are in [Two weapons, x and X](#two-weapons).
+Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
 
 ### Skills
 
@@ -49,7 +49,6 @@ Ascenders know twice as many spells as near-ascenders (median 21 against 9). The
 
 - **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
 - **Shields** bigger than a small shield divide your chance by four.
-- **Metal gloves, helmet and boots** add 6, 4 and 2. A helm of brilliance is glass and adds nothing.
 - **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
 
 At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders. See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail.

@@ -14,7 +14,7 @@ Type a sound, a glow or a feeling, or part of one, and the lookup gives the mean
 
 {{html:message-lookup}}
 
-### The forty that matter most
+### The ones that matter most
 
 Without the lookup, this is the list to know. The first group starts a countdown.
 
@@ -36,10 +36,8 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *You hear bubbling water.* There is a fountain on this level.
 - *You hear the tones of courtly conversation.* A throne room is on this level, and its court is asleep.
 - *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
-- *You hear a low buzzing.* A beehive is on this level.
 - *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
 - *You hear a sound reminiscent of an elephant stepping on a peanut.* A zoo is on this level, with its monsters asleep.
-- *You hear a deafening roar!* A magic trap: you are deaf for a while and monsters nearby wake up.
 
 **Prayer and altars**
 
@@ -52,25 +50,13 @@ Without the lookup, this is the list to know. The first group starts a countdown
 **Wands, potions and scrolls**
 
 - *For some reason, you feel your presence is known.* A cursed potion of invisibility woke the whole level up.
-- *You are motionlessly suspended.* A potion of paralysis.
-- *You suddenly fall asleep!* A potion of sleeping.
-- *In a cloud of smoke, a djinni emerges!* A smoky potion held a djinni.
 - *Your <armor> glows silver for a moment.* Enchant armor: one point added.
 - *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-- *Your <weapon> violently glows blue for a while, then evaporates.* Enchant weapon on a weapon above +5: it was destroyed.
 - *You are being punished for your misbehavior!* A scroll of punishment: a ball and chain are attached to you.
-- *You feel a wrenching sensation.* A teleport or level teleport trap failed because of magic resistance or no-teleport.
 - *A mysterious force prevents you from teleporting!* Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).
-- *The engraving on the floor vanishes!* You engraved with a wand of cancellation, make invisible or teleportation (on an existing engraving).
-- *The bugs on the floor stop moving!* You engraved with a wand of sleep or death.
-- *A few ice cubes drop from the wand.* You engraved with a wand of cold.
-- *Flames fly from the wand.* You engraved with a wand of fire.
-- *Lightning arcs from the wand.* You engraved with a wand of lightning: you burn a permanent engraving and are blinded for some turns.
 
 **Everything else**
 
-- *You unleash a water demon!* A water demon came out of the fountain.
 - *A cloud of gas puts you to sleep!* A sleeping gas trap.
 - *KAABLAMM!!! You triggered a land mine!* A land mine: damage and wounded legs.
-- *You are a thief!* You stole from a shopkeeper: he is hostile.
 <!-- top40:end -->

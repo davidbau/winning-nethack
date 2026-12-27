@@ -24,13 +24,9 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 ### Wand of teleportation
 
-Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Engraving with it makes the engraving vanish, which is how you name it.
+Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. 
 
 Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
-
-### Ring of conflict
-
-Monsters that fail a check fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, with high Charisma, and take it off after: it costs extra nutrition.
 
 ### Charging
 
