@@ -85,7 +85,7 @@ The file is plain text, so change any line you disagree with. When two autopicku
 
 ### Picking up items
 
-The `@` command toggles autopickup, which speeds you up by picking items up as soon as you walk onto them. In the nethackrc we provide, autopickup is customized to pick up useful, lightweight items when unburdened while avoiding dangerous pickups. Two special cases it avoids are scare monster scrolls and unidentified gray stones.
+The `@` command toggles autopickup, which speeds you up by picking items up as soon as you walk onto them. In the nethackrc we provide, autopickup is customized to pick up useful, lightweight items when unburdened while avoiding dangerous pickups. Two special cases it avoids are scare monster scrolls and unidentified gray stones. About a quarter of ascenders keep a list of autopickup exceptions like these, and few ordinary players do.
 
 **Scare monster scrolls.** Laid on the ground, a scare monster scroll makes adjacent monsters (but not `@`) flee, and unlike [Elbereth](#attacking-from-elbereth-erases-it) it does not get scuffed and it works in Gehennom. The catch is that the scroll is fragile, crumbling to dust the second time it is picked up (one more if blessed, one less if cursed). So do not autopickup it, and carry it in a bag to avoid putting it on the floor by accident.
 
@@ -93,7 +93,9 @@ The `@` command toggles autopickup, which speeds you up by picking items up as s
 
 ### Travel: type `_` {#travel}
 
-`_` automatically travels a path to a distant destination. At the prompt move the cursor, then press `.` to travel. Or type a map symbol to go straight to it: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination.
+`_` automatically travels a path to a distant destination. At the prompt move the cursor, then press `.` to travel. Or type a map symbol to go straight to it: `<` and `>` for stairs, `_` for an altar, `{` for a fountain, `^` for a trap. Also `m` and `M` step through monsters, `o` and `O` through objects, `d` and `D` through doors, `x` and `X` through unexplored spots, and `a` and `A` through anything notable. If something interrupts a trip, the cursor starts on the old destination. Pressing a symbol again jumps to the next one on the map.
+
+An ascender opens the travel prompt about once every hundred turns, an ordinary player about once every thousand. In six of ten prompts a key is `<` or `>`: the stairs are the usual destination, and `_` `<` `.` beats walking there.
 
 ```{=html}
 <div class="scene anim" id="scene-travel" role="img" aria-label="Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back." data-delays='[0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2, 0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2]'><pre class="frame">(For instructions type a &#x27;?&#x27;)  Move cursor to the desired destination:   
@@ -770,6 +772,8 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1127                           </pre><
 
 Press `;` to examine objects from a distance and to check any monster you do not recognize. It costs no time. The hotkeys are the same as travel, so `;o` looks at the nearest object and `;m` the nearest monster, telling you whether it is peaceful, tame or hostile.
 
+Ascenders look three to five times as often as other players. Nine in ten looks are `;` and a few cursor moves, reading the line at the top of the screen, then Escape. When they use a hotkey, `m` is two and a half times as common as `o`, mostly late in the game when the screen is crowded.
+
 ### Overview: `^O` {#overview}
 
 Press `^O` (or `#overview`) when you enter a level and whenever you want an altar. It lists every shop, temple, altar and fountain you have seen, by level, with your own notes. It shows "to" and your god only if every altar on that level is your alignment, so it answers "where is my altar?" in one screen. `#terrain` draws the level without monsters and objects, and `#chronicle` lists the major events so far.
@@ -778,9 +782,11 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 `C` and `#name` (the same command) name five kinds of thing. Ascenders mostly name **levels**: choose the last menu line and type "shop, Izchak" or "co-aligned temple", and the note shows in the `^O` overview and works as a destination at a controlled level teleport. Name a **kind of object** after what you suspect or learned ("healing?", "tele", "wish") and the name follows that kind everywhere in your pack and on the floor; the nethackrc's autopickup lines key off these names. Name a **gray stone** kind "safe" once you have kicked it, a **particular object** to mark it (the sack that holds your scare monster scroll), and a **pet** so you can find it in a crowd.
 
+Seven in ten ascender accounts name something, against half of ordinary players, and the typical ascender does it ten times as often. Ascenders open `^O` a few times a game.
+
 ### Two weapons, `x` and `X` {#two-weapons}
 
-Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
+Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. A typical ascender uses `x` four times as often as an ordinary player. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
 
 `#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. It costs to-hit (minus 9 unskilled down to minus 3 at Expert), so train it with `#enhance` first. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
 
@@ -788,9 +794,7 @@ Press `x` to swap primary and alternate weapons at no cost to your turn; it is h
 
 `f` fires the stack in your quiver in a direction you choose; set the quiver with `Q`. A stack of ammo shot from the matching launcher you wield, or a stack of daggers or darts, can go out as a volley of up to one extra missile at Skilled and two at Expert, plus bonuses for some roles and races (a Samurai with a yumi and ya, an elf with an elven bow and arrows). Wizards, Priests, Healers and Tourists get less. Fill the quiver before the fight, not during it.
 
-## Commands that separate {#commands-that-separate}
-
-<!-- audit
+<!-- audit (merged from the retired chapter 'Commands that separate')
 2026-12-27 new chapter, after 01-nethackrc (which already explains travel, farlook, #overview, #name, x and X; this one says which habits separate and why, and does not repeat the how).
 Sources:
 - Travel and farlook rates: data/farlook-keys.md (tty ttyrecs only, keys inferred from cursor paths with the getpos rules; ascended 3,897 farlooks from 35 accounts, near 1,900 / 69, other 1,613 / 90; travel prompts 9,949 / 29 accounts, 3,607 / 35, 2,665 / 44). Travel prompts per 1,000 observed turns, account median: 10.0 ascended, 0.9 near, 0.6 other (pooled 11.2, 4.7, 2.7). The all-layout rates in data/v2/cmds-rates-median.json (travel 9.4 / 3.2 / 1.5, chart in chapter 01) are higher for the others; the visible text says "about one" for ordinary players to cover both (0.6 to 1.5). Farlook: ratio of account means 4.7 (90% interval 2.5 to 7.4), pooled ratio 2.8 (so "three to five times"); all-layout medians 2.2 / 1.2 / 0.6 per 1,000 turns (v2). `<` or `>` used in 64.2% of ascender travel prompts (6,388 of 9,949), 62.6% near, 57.2% other.
@@ -803,18 +807,6 @@ Mechanics checked in 5.0 source:
 - m/M o/O d/D x/X a/A and z/Z are sorted by distance from the hero (getpos.c gather_locs, cmp_coord_distu); m skips remembered unseen monsters and warning glyphs (gather_locs_interesting GLOC_MONS).
 - Travel (cmd.c dotravel, dotravel_target): up to max(COLNO, ROWNO) = 80 moves per command, nopick set so nothing is picked up on the way, interrupted like a run; farlook (pager.c dolook) returns ECMD_OK, so it takes no time.
 -->
-
-The options you set do not separate players who win from those who do not. In the nethackrc files players publish there is no difference in autopickup, autoopen, autodig, pickup types, showing experience, highlighting the pet or the number pad. The one thing that shows up is a list of autopickup exceptions, which about a quarter of ascenders keep and few ordinary players do. What separates them is how often they use a few commands.
-
-**Travel.** An ascender opens the travel prompt about ten times in every thousand turns, once per hundred. Ordinary players do it about once. In about six of every ten travel prompts, ascenders and others alike, a key is `<` or `>`: the stairs are the usual destination, and ascenders simply go there with `_` `<` `.` instead of walking. The same trick works for `_` (altar), `{` and `^`, and pressing the symbol again jumps to the next one on the map.
-
-**Farlook.** Ascenders look at things three to five times as often as other players, and the look costs no time. Nine in ten looks are `;` followed by a few cursor moves, reading the line at the top of the screen, which names whatever is under the cursor after every key, then Escape. When ascenders use a hotkey, `m` (nearest monster) is two and a half times as common as `o` (nearest object), mostly late in the game when the screen is crowded.
-
-**Overview and naming.** Ascenders open `^O` a few times in a game and name things far more: seven in ten ascender accounts call a potion or monster something, against half of ordinary players, and the typical ascender does it ten times as often. See [Naming things](#naming).
-
-**Swapping.** A typical ascender uses `x` four times as often as an ordinary player. See [Weapons, skills and spells](#weapons-skills-and-spells) for fighting with two weapons.
-
-All of it is cheap to copy, and none of it needs a setting.
 
 ## Your character {#your-character}
 

@@ -391,7 +391,9 @@ out the <code>symset</code> line.</p>
 picking items up as soon as you walk onto them. In the nethackrc we
 provide, autopickup is customized to pick up useful, lightweight items
 when unburdened while avoiding dangerous pickups. Two special cases it
-avoids are scare monster scrolls and unidentified gray stones.</p>
+avoids are scare monster scrolls and unidentified gray stones. About a
+quarter of ascenders keep a list of autopickup exceptions like these,
+and few ordinary players do.</p>
 <p><strong>Scare monster scrolls.</strong> Laid on the ground, a scare
 monster scroll makes adjacent monsters (but not <code>@</code>) flee,
 and unlike <a href="#attacking-from-elbereth-erases-it">Elbereth</a> it
@@ -422,7 +424,13 @@ and <code>O</code> through objects, <code>d</code> and <code>D</code>
 through doors, <code>x</code> and <code>X</code> through unexplored
 spots, and <code>a</code> and <code>A</code> through anything notable.
 If something interrupts a trip, the cursor starts on the old
-destination.</p>
+destination. Pressing a symbol again jumps to the next one on the
+map.</p>
+<p>An ascender opens the travel prompt about once every hundred turns,
+an ordinary player about once every thousand. In six of ten prompts a
+key is <code>&lt;</code> or <code>&gt;</code>: the stairs are the usual
+destination, and <code>_</code> <code>&lt;</code> <code>.</code> beats
+walking there.</p>
 <div class="scene anim" id="scene-travel" role="img" aria-label="Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back." data-delays='[0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2, 0.4, 0.4, 1.0, 0.09, 0.09, 0.09, 0.09, 0.09, 1.2]'><pre class="frame">(For instructions type a &#x27;?&#x27;)  Move cursor to the desired destination:   
                                                                          
  ┌──────┐                                                                
@@ -1099,6 +1107,11 @@ any monster you do not recognize. It costs no time. The hotkeys are the
 same as travel, so <code>;o</code> looks at the nearest object and
 <code>;m</code> the nearest monster, telling you whether it is peaceful,
 tame or hostile.</p>
+<p>Ascenders look three to five times as often as other players. Nine in
+ten looks are <code>;</code> and a few cursor moves, reading the line at
+the top of the screen, then Escape. When they use a hotkey,
+<code>m</code> is two and a half times as common as <code>o</code>,
+mostly late in the game when the screen is crowded.</p>
 </section>
 <section id="overview" class="level3">
 <h3>Overview: <code>^O</code></h3>
@@ -1124,14 +1137,18 @@ the floor; the nethackrc’s autopickup lines key off these names. Name a
 <strong>particular object</strong> to mark it (the sack that holds your
 scare monster scroll), and a <strong>pet</strong> so you can find it in
 a crowd.</p>
+<p>Seven in ten ascender accounts name something, against half of
+ordinary players, and the typical ascender does it ten times as often.
+Ascenders open <code>^O</code> a few times a game.</p>
 </section>
 <section id="two-weapons" class="level3">
 <h3>Two weapons, <code>x</code> and <code>X</code></h3>
 <p>Press <code>x</code> to swap primary and alternate weapons at no cost
 to your turn; it is how strong players move between a melee weapon and a
-bow or a silver weapon. You can set the alternate based on what you
-think you will need next: a silver weapon if facing a werecreature, or a
-bow before you fire.</p>
+bow or a silver weapon. A typical ascender uses <code>x</code> four
+times as often as an ordinary player. You can set the alternate based on
+what you think you will need next: a silver weapon if facing a
+werecreature, or a bow before you fire.</p>
 <p><code>#twoweapon</code> (<code>X</code>) fights with both weapons at
 once, a specialty for some roles. Only seven can get good at it: Rogues
 and Samurai reach Expert, Knights, Tourists and Valkyries Skilled,
@@ -1151,11 +1168,7 @@ out as a volley of up to one extra missile at Skilled and two at Expert,
 plus bonuses for some roles and races (a Samurai with a yumi and ya, an
 elf with an elven bow and arrows). Wizards, Priests, Healers and
 Tourists get less. Fill the quiver before the fight, not during it.</p>
-</section>
-</section>
-<section id="commands-that-separate" class="level2">
-<h2>Commands that separate</h2>
-<!-- audit
+<!-- audit (merged from the retired chapter 'Commands that separate')
 2026-12-27 new chapter, after 01-nethackrc (which already explains travel, farlook, #overview, #name, x and X; this one says which habits separate and why, and does not repeat the how).
 Sources:
 - Travel and farlook rates: data/farlook-keys.md (tty ttyrecs only, keys inferred from cursor paths with the getpos rules; ascended 3,897 farlooks from 35 accounts, near 1,900 / 69, other 1,613 / 90; travel prompts 9,949 / 29 accounts, 3,607 / 35, 2,665 / 44). Travel prompts per 1,000 observed turns, account median: 10.0 ascended, 0.9 near, 0.6 other (pooled 11.2, 4.7, 2.7). The all-layout rates in data/v2/cmds-rates-median.json (travel 9.4 / 3.2 / 1.5, chart in chapter 01) are higher for the others; the visible text says "about one" for ordinary players to cover both (0.6 to 1.5). Farlook: ratio of account means 4.7 (90% interval 2.5 to 7.4), pooled ratio 2.8 (so "three to five times"); all-layout medians 2.2 / 1.2 / 0.6 per 1,000 turns (v2). `<` or `>` used in 64.2% of ascender travel prompts (6,388 of 9,949), 62.6% near, 57.2% other.
@@ -1168,40 +1181,7 @@ Mechanics checked in 5.0 source:
 - m/M o/O d/D x/X a/A and z/Z are sorted by distance from the hero (getpos.c gather_locs, cmp_coord_distu); m skips remembered unseen monsters and warning glyphs (gather_locs_interesting GLOC_MONS).
 - Travel (cmd.c dotravel, dotravel_target): up to max(COLNO, ROWNO) = 80 moves per command, nopick set so nothing is picked up on the way, interrupted like a run; farlook (pager.c dolook) returns ECMD_OK, so it takes no time.
 -->
-<p>The options you set do not separate players who win from those who do
-not. In the nethackrc files players publish there is no difference in
-autopickup, autoopen, autodig, pickup types, showing experience,
-highlighting the pet or the number pad. The one thing that shows up is a
-list of autopickup exceptions, which about a quarter of ascenders keep
-and few ordinary players do. What separates them is how often they use a
-few commands.</p>
-<p><strong>Travel.</strong> An ascender opens the travel prompt about
-ten times in every thousand turns, once per hundred. Ordinary players do
-it about once. In about six of every ten travel prompts, ascenders and
-others alike, a key is <code>&lt;</code> or <code>&gt;</code>: the
-stairs are the usual destination, and ascenders simply go there with
-<code>_</code> <code>&lt;</code> <code>.</code> instead of walking. The
-same trick works for <code>_</code> (altar), <code>{</code> and
-<code>^</code>, and pressing the symbol again jumps to the next one on
-the map.</p>
-<p><strong>Farlook.</strong> Ascenders look at things three to five
-times as often as other players, and the look costs no time. Nine in ten
-looks are <code>;</code> followed by a few cursor moves, reading the
-line at the top of the screen, which names whatever is under the cursor
-after every key, then Escape. When ascenders use a hotkey,
-<code>m</code> (nearest monster) is two and a half times as common as
-<code>o</code> (nearest object), mostly late in the game when the screen
-is crowded.</p>
-<p><strong>Overview and naming.</strong> Ascenders open <code>^O</code>
-a few times in a game and name things far more: seven in ten ascender
-accounts call a potion or monster something, against half of ordinary
-players, and the typical ascender does it ten times as often. See <a
-href="#naming">Naming things</a>.</p>
-<p><strong>Swapping.</strong> A typical ascender uses <code>x</code>
-four times as often as an ordinary player. See <a
-href="#weapons-skills-and-spells">Weapons, skills and spells</a> for
-fighting with two weapons.</p>
-<p>All of it is cheap to copy, and none of it needs a setting.</p>
+</section>
 </section>
 <section id="your-character" class="level2">
 <h2>Your character</h2>
