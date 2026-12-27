@@ -1,0 +1,5915 @@
+{
+ "note": "Curated message lookup data for tools/message_lookup_build.py. c = a string that occurs in the NetHack 5.0 C source for this message; src = first matches.",
+ "entries": [
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear a strange wind.",
+    "You hear convulsive ravings.",
+    "You hear snoring snakes."
+   ],
+   "meaning": "The Oracle is on this level.",
+   "next": "Her centre room has fountains and centaur statues. A minor consultation is cheap; a major one costs more and gives more experience.",
+   "c": "a strange wind.",
+   "src": [
+    "sounds.c:190"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear bubbling water.",
+    "You hear water falling on coins.",
+    "You hear the splashing of a naiad."
+   ],
+   "meaning": "There is a fountain on this level.",
+   "next": "Quaffing and dipping can bring water moccasins, nymphs or a water demon. Dip a long sword at experience level 5 for Excalibur.",
+   "c": "bubbling water.",
+   "src": [
+    "sounds.c:215"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a slow drip.",
+    "You hear a gurgling noise.",
+    "You hear dishes being washed!"
+   ],
+   "meaning": "There is a sink on this level.",
+   "next": "Kick it once for a ring; a second kick can bring a black pudding or a dish washer. Dropping rings in it names them.",
+   "c": "a slow drip.",
+   "src": [
+    "sounds.c:222"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear the tones of courtly conversation.",
+    "You hear a sceptre pounded in judgment.",
+    "Someone shouts \"Off with his head!\""
+   ],
+   "meaning": "A throne room is on this level, and its court is asleep.",
+   "next": "Do not go in at low level. Fight from a doorway; the ruler's chest is the prize.",
+   "c": "the tones of courtly conversation.",
+   "src": [
+    "sounds.c:36"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear mosquitoes!",
+    "You smell marsh gas!"
+   ],
+   "meaning": "A swamp is on this level.",
+   "next": "Pools there hold giant eels and piranhas. Keep a square from the water.",
+   "c": "hear mosquitoes!",
+   "src": [
+    "sounds.c:232"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear someone counting gold coins."
+   ],
+   "meaning": "A closed vault with gold in it is on this level.",
+   "next": "Dig in only if you can leave the same way. If a guard comes, give the name Croesus, or follow him out and drop the gold.",
+   "c": "someone counting gold coins.",
+   "src": [
+    "sounds.c:257"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear someone searching."
+   ],
+   "meaning": "The vault on this level is empty of gold.",
+   "next": "Skip it.",
+   "c": "someone searching.",
+   "src": [
+    "sounds.c:261"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the footsteps of a guard on patrol."
+   ],
+   "meaning": "A vault is on this level.",
+   "next": "Nothing more to learn from it.",
+   "c": "the footsteps of a guard on patrol.",
+   "src": [
+    "sounds.c:270"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear a low buzzing.",
+    "You hear an angry drone.",
+    "You hear bees in your bonnet!"
+   ],
+   "meaning": "A beehive is on this level.",
+   "next": "Killer bees are fast and poisonous. Poison resistance first; the royal jelly is the prize.",
+   "c": "You_hear(\"a low buzzing.\");",
+   "src": [
+    "dokick.c:1141",
+    "sounds.c:71"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You suddenly realize it is unnaturally quiet.",
+    "The hair on the back of your neck stands up.",
+    "The hair on your head seems to stand up."
+   ],
+   "meaning": "A graveyard is on this level.",
+   "next": "Zombies, mummies, ghosts, wraiths and vampires. Holy water, Elbereth and a good melee weapon; a wraith corpse is worth finding.",
+   "c": "it is unnaturally quiet.",
+   "src": [
+    "sounds.c:98"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear a sound reminiscent of an elephant stepping on a peanut.",
+    "You hear a sound reminiscent of a seal barking."
+   ],
+   "meaning": "A zoo is on this level, with its monsters asleep.",
+   "next": "They wake together if you make noise. Fight in the doorway or a corridor; each sleeper sits on gold.",
+   "c": "a sound reminiscent of an elephant stepping on a peanut.",
+   "src": [
+    "sounds.c:121"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear blades being honed.",
+    "You hear loud snoring.",
+    "You hear dice being thrown."
+   ],
+   "meaning": "Barracks are on this level.",
+   "next": "Soldiers in numbers. Avoid early; later fight them in a corridor.",
+   "c": "blades being honed.",
+   "src": [
+    "sounds.c:288"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear someone cursing shoplifters.",
+    "You hear the chime of a cash register."
+   ],
+   "meaning": "A shop with a shopkeeper is on this level.",
+   "next": "Sell, price-identify and buy. Leave a pick-axe outside the door.",
+   "c": "someone cursing shoplifters.",
+   "src": [
+    "sounds.c:322"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear someone praising <god>.",
+    "You hear someone beseeching <god>.",
+    "You hear an animal carcass being offered in sacrifice.",
+    "You hear a strident plea for donations."
+   ],
+   "meaning": "A temple with a priest is on this level.",
+   "next": "Donate 400 gold times your level (less than 600 times) for a point of protection. Check the altar.",
+   "c": "a strident plea for donations.",
+   "src": [
+    "sounds.c:149"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear crashing rock."
+   ],
+   "meaning": "A monster dug through rock on this level.",
+   "next": "A dwarf with a pick-axe or mattock, or an umber hulk. The pick-axe is worth the fight.",
+   "c": "You_hear(\"crashing rock.\");",
+   "src": [
+    "dig.c:1470"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a nearby zap.",
+    "You hear a distant zap.",
+    "You hear a zap and an explosion nearby."
+   ],
+   "meaning": "A monster zapped a wand out of your sight.",
+   "next": "It carries an attack, digging, teleport or similar wand. Do not stay in its line.",
+   "c": "zap.\", (mdistu",
+   "src": [
+    "muse.c:179"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a chugging sound."
+   ],
+   "meaning": "A monster drank a potion out of your sight.",
+   "next": "It may have healed or sped up.",
+   "c": "a chugging sound.",
+   "src": [
+    "muse.c:300"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a bugle playing reveille!"
+   ],
+   "meaning": "A soldier used a bugle and woke nearby soldiers.",
+   "next": "Fall back to a corridor or the stairs.",
+   "c": "a bugle playing reveille!",
+   "src": [
+    "muse.c:845"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a horn being played nearby.",
+    "You hear a horn being played in the distance."
+   ],
+   "meaning": "A monster is blowing a horn out of your sight.",
+   "next": "A frost, fire or tooled horn: expect a bolt or a scare.",
+   "c": "a horn being played",
+   "src": [
+    "muse.c:207"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a slurping sound."
+   ],
+   "meaning": "A gelatinous cube ate objects out of your sight.",
+   "next": "Items on its path are gone.",
+   "c": "You_hear(\"a slurping sound.\")",
+   "src": [
+    "mon.c:1627"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a crunching sound."
+   ],
+   "meaning": "A rust monster or similar monster ate metal out of your sight.",
+   "next": "Metal on its path is gone.",
+   "c": "a crunching sound.",
+   "src": [
+    "mon.c:1513"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear rumbling nearby.",
+    "You hear rumbling in the distance."
+   ],
+   "meaning": "A rolling boulder trap fired out of your sight.",
+   "next": "The boulder may come along its line.",
+   "c": "rumbling %s.",
+   "src": [
+    "trap.c:3328"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a rumbling stop abruptly."
+   ],
+   "meaning": "A rolling boulder hit something and stopped.",
+   "next": "Nothing to act on.",
+   "c": "a rumbling stop abruptly.",
+   "src": [
+    "trap.c:3474"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a scream, \"Thief!\""
+   ],
+   "meaning": "A shopkeeper out of sight saw a theft.",
+   "next": "If you left unpaid items, he is angry with you.",
+   "c": "a scream, \\\"Thief!\\\"",
+   "src": [
+    "dokick.c:1621",
+    "shk.c:3865"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a door open.",
+    "You hear a door crash open.",
+    "You hear a door unlock and open."
+   ],
+   "meaning": "A monster opened a door out of your sight.",
+   "next": "Something is on its way to you.",
+   "c": "You_hear(\"a door open.\");",
+   "src": [
+    "monmove.c:1589"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear some noises.",
+    "You hear some noises in the distance."
+   ],
+   "meaning": "Monsters are fighting each other out of sight (often your pet).",
+   "next": "If it is your pet, it may be in trouble.",
+   "c": "some noises",
+   "src": [
+    "mhitm.c:35"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a loud click!",
+    "You hear a soft click."
+   ],
+   "meaning": "A trap you already knew about wore out and vanished.",
+   "next": "Nothing to act on.",
+   "c": "a loud click!",
+   "src": [
+    "trap.c:1201"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You hear a deafening roar!"
+   ],
+   "meaning": "A magic trap: you are deaf for a while and monsters nearby wake up.",
+   "next": "Expect company.",
+   "c": "a deafening roar!",
+   "src": [
+    "trap.c:4340"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear angry shouting.",
+    "You hear the shrill sound of a guard's whistle."
+   ],
+   "meaning": "A vault guard is calling for you out of sight.",
+   "next": "Answer him or he turns hostile.",
+   "c": "angry shouting",
+   "src": [
+    "vault.c:875"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the shrill sound of guards' whistles."
+   ],
+   "meaning": "The Watch is angry with you.",
+   "next": "Leave town or be ready to fight them; they carry good weapons.",
+   "c": "the shrill sound of %s whistle",
+   "src": [
+    "mon.c:5754"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear someone muttering an incantation."
+   ],
+   "meaning": "A shopkeeper is repairing damage to his shop.",
+   "next": "Do not enter until he has finished.",
+   "c": "someone muttering an incantation.",
+   "src": [
+    "shk.c:4571"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the howling of the CwnAnnwn...",
+    "You hear the wailing of the Banshee..."
+   ],
+   "meaning": "Your hit points are low; you are a Wizard, Valkyrie or elf.",
+   "next": "Heal or pray now.",
+   "c": "the wailing of the Banshee...",
+   "src": [
+    "hack.c:4240"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a wolf howling at the moon.",
+    "You hear a jackal howling at the moon."
+   ],
+   "meaning": "A were creature changed to animal form out of your sight.",
+   "next": "In animal form its bite gives lycanthropy.",
+   "c": "howling at the moon.",
+   "src": [
+    "were.c:36"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a loud *SPLASH*!",
+    "You hear a loud *CRASH*!",
+    "You hear chains rattling and gears turning."
+   ],
+   "meaning": "A drawbridge moved or broke.",
+   "next": "There is a drawbridge here; the Castle has one.",
+   "c": "You_hear(\"chains rattling and gears turning.\")",
+   "src": [
+    "dbridge.c:795"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the rumble of distant thunder..."
+   ],
+   "meaning": "You killed your pet or a peaceful: luck and alignment fell.",
+   "next": "Do not pray until your alignment recovers.",
+   "c": "the rumble of distant thunder...",
+   "src": [
+    "mon.c:3708"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a faint chime..."
+   ],
+   "meaning": "You read the Book of the Dead on the invocation spot, and you do not carry the Bell of Opening.",
+   "next": "Bring the Bell and the Candelabrum.",
+   "c": "a faint chime...",
+   "src": [
+    "spell.c:257"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a peculiar feeling for a moment, then it passes."
+   ],
+   "meaning": "A potion had nothing to act on and used itself up.",
+   "next": "The type stays unknown. Try another of the same kind when it could show something.",
+   "c": "feeling for a moment, then it passes.",
+   "src": [
+    "mhitm.c:10",
+    "mon.c:3101",
+    "mon.c:3564"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a strange feeling for a moment, then it passes."
+   ],
+   "meaning": "A potion or scroll had nothing to act on and went unidentified.",
+   "next": "Try the next one when it would show something: damaged armor, items on the level, and so on.",
+   "c": "strange_feeling(struct obj",
+   "src": [
+    "potion.c:1461"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Ulch! This makes you feel mediocre!"
+   ],
+   "meaning": "A cursed potion of restore ability.",
+   "next": "Nothing restored. Bless it first next time.",
+   "c": "This makes you feel mediocre",
+   "src": [
+    "potion.c:650"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Wow! This makes you feel good!",
+    "Wow! This makes you feel better!",
+    "Wow! This makes you feel great!"
+   ],
+   "meaning": "Restore ability restored lost attributes. \"Great\" means a blessed one fixed every trouble.",
+   "next": "Restore ability is identified.",
+   "c": "Wow!  This makes you feel",
+   "src": [
+    "fountain.c:257",
+    "potion.c:658"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You perceive yourself..."
+   ],
+   "meaning": "Enlightenment: a list of your intrinsics follows.",
+   "next": "Read it for resistances you did not know about, and for Luck.",
+   "c": "\"perceive yourself...",
+   "src": [
+    "potion.c:708"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have an uneasy feeling..."
+   ],
+   "meaning": "A cursed potion of enlightenment.",
+   "next": "Identified; no other effect.",
+   "c": "\"have an uneasy feeling...\"",
+   "src": [
+    "potion.c:799"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You rise up, through the ceiling!"
+   ],
+   "meaning": "A cursed potion of gain level took you up one level.",
+   "next": "Walk back down. The potion is identified.",
+   "c": "\"rise up, through the %s!\"",
+   "src": [
+    "potion.c:1104"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have an uneasy feeling."
+   ],
+   "meaning": "A cursed potion of gain level and you could not rise.",
+   "next": "The potion is wasted; bless the next one.",
+   "c": "\"have an uneasy feeling.\"",
+   "src": [
+    "potion.c:1107"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This tastes like water."
+   ],
+   "meaning": "A potion of water: plain water, neither holy nor unholy.",
+   "next": "Drop it on a co-aligned altar and pray to make holy water.",
+   "c": "This tastes like %s.",
+   "src": [
+    "potion.c:720"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This burns like acid!"
+   ],
+   "meaning": "Holy water hurt you as an undead or demon, or unholy water hurt you as anything else with a good alignment.",
+   "next": "Do not drink holy water in that form.",
+   "c": "This burns like %s!",
+   "src": [
+    "potion.c:729",
+    "potion.c:758"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel full of awe."
+   ],
+   "meaning": "You drank holy water; it cured lycanthropy and a few other troubles.",
+   "next": "Better to dip things in it.",
+   "c": "You_feel(\"full of awe.\");",
+   "src": [
+    "potion.c:749"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel quite proud of yourself."
+   ],
+   "meaning": "Holy water cured your lycanthropy.",
+   "next": "Done.",
+   "c": "You_feel(\"quite proud of yourself.\");",
+   "src": [
+    "potion.c:741"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel full of dread."
+   ],
+   "meaning": "You drank unholy water.",
+   "next": "A mild effect for most roles; do not drink it.",
+   "c": "You_feel(\"full of dread.\");",
+   "src": [
+    "potion.c:762"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Ooph! This tastes like liquid fire!"
+   ],
+   "meaning": "Booze: you are confused for a while.",
+   "next": "Do not fight, read or dig until it passes.",
+   "c": "This tastes like %s%s!",
+   "src": [
+    "potion.c:774"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You pass out."
+   ],
+   "meaning": "A cursed potion of booze made you faint.",
+   "next": "Stay out of fights.",
+   "c": "You(\"pass out.\");",
+   "src": [
+    "potion.c:788"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Yecch! This tastes rotten."
+   ],
+   "meaning": "A cursed potion of fruit juice or see invisible.",
+   "next": "Harmless.",
+   "c": "Yecch!  This tastes %s.",
+   "src": [
+    "potion.c:848"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This tastes like 10% real <fruit> all-natural beverage."
+   ],
+   "meaning": "A potion of see invisible (or fruit juice if the fruit is real).",
+   "next": "Keep see invisible for ghosts and invisible monsters.",
+   "c": "This tastes like 10%% real %s%s all-natural beverage.",
+   "src": [
+    "potion.c:853"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "For some reason, you feel your presence is known."
+   ],
+   "meaning": "A cursed potion of invisibility woke the whole level up.",
+   "next": "Expect everything to come for you.",
+   "c": "For some reason, you feel your presence is known.",
+   "src": [
+    "potion.c:831"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Gee! All of a sudden, you can't see yourself.",
+    "Gee! All of a sudden, you can see right through yourself."
+   ],
+   "meaning": "A potion of invisibility.",
+   "next": "You are invisible for a while; shopkeepers will not let you in.",
+   "c": "Gee!  All of a sudden, you",
+   "src": [
+    "potion.c:475"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You can see through yourself, but you are visible!"
+   ],
+   "meaning": "A potion of invisibility taken while you can see invisible.",
+   "next": "Invisibility is identified.",
+   "c": "can see through yourself, but you are visible!",
+   "src": [
+    "potion.c:875"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You are motionlessly suspended.",
+    "You are frozen in place!"
+   ],
+   "meaning": "A potion of paralysis. You cannot act for many turns.",
+   "next": "If a monster is near you are in danger. Test unknown potions away from monsters.",
+   "c": "\"are frozen in place!\"",
+   "src": [
+    "mcastu.c:758",
+    "potion.c:889"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You stiffen momentarily."
+   ],
+   "meaning": "A potion of paralysis, but free action protected you.",
+   "next": "Keep that ring or boots.",
+   "c": "\"stiffen momentarily.\"",
+   "src": [
+    "potion.c:884",
+    "potion.c:2050"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You suddenly fall asleep!"
+   ],
+   "meaning": "A potion of sleeping. You are helpless for many turns.",
+   "next": "Test unknown potions away from monsters.",
+   "c": "\"suddenly fall asleep!\"",
+   "src": [
+    "potion.c:907"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You yawn."
+   ],
+   "meaning": "A potion of sleeping, and you have sleep resistance.",
+   "next": "You now know you resist sleep.",
+   "c": "\"yawn.\"",
+   "src": [
+    "potion.c:905",
+    "potion.c:2061",
+    "timeout.c:273"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel lonely."
+   ],
+   "meaning": "A cursed potion of monster detection: you sense monsters later, and none show right now.",
+   "next": "Watch the map as monsters arrive.",
+   "c": "You_feel(\"lonely.\");",
+   "src": [
+    "potion.c:944"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel threatened."
+   ],
+   "meaning": "A potion of monster detection found no monsters on the level.",
+   "next": "Nothing more.",
+   "c": "You feel threatened.",
+   "src": [
+    "detect.c:820"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Yecch! This stuff tastes like poison."
+   ],
+   "meaning": "A potion of sickness.",
+   "next": "Poison resistance cuts the damage and loss of Strength.",
+   "c": "This stuff tastes like poison.",
+   "src": [
+    "potion.c:966"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are shocked back to your senses!"
+   ],
+   "meaning": "A potion of sickness ended your hallucination.",
+   "next": "Nothing more.",
+   "c": "\"are shocked back to your senses!\"",
+   "src": [
+    "potion.c:1008"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Huh, What? Where am I?",
+    "What a trippy feeling!"
+   ],
+   "meaning": "A potion of confusion.",
+   "next": "Wait it out before reading or casting.",
+   "c": "Huh, What?  Where am I?",
+   "src": [
+    "potion.c:1021"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Ulch! That potion tasted foul!"
+   ],
+   "meaning": "A cursed potion of gain ability.",
+   "next": "Bless the next one.",
+   "c": "That potion tasted foul!",
+   "src": [
+    "potion.c:1033"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your quickness feels very natural."
+   ],
+   "meaning": "A potion of speed gave you intrinsic speed (Fast).",
+   "next": "Speed is identified and permanent.",
+   "c": "quickness feels very natural.",
+   "src": [
+    "potion.c:1067"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are suddenly moving much faster.",
+    "You are suddenly moving faster."
+   ],
+   "meaning": "Temporary speed from a potion of speed or a wand of speed monster.",
+   "next": "Use the time.",
+   "c": "\"are suddenly moving %sfaster.\"",
+   "src": [
+    "potion.c:2922"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your legs get new energy."
+   ],
+   "meaning": "Speed again while already very fast: an extension.",
+   "next": "Nothing more.",
+   "c": "get new energy.",
+   "src": [
+    "potion.c:2924"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You float up, out of the pit!"
+   ],
+   "meaning": "Levitation lifted you out of a pit.",
+   "next": "You cannot go downstairs or pick up objects until it ends.",
+   "c": "float up, out of the",
+   "src": [
+    "trap.c:3943"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hit your head on the ceiling."
+   ],
+   "meaning": "A cursed potion of levitation; you bumped your head.",
+   "next": "You float up.",
+   "c": "hit your %s on the %s",
+   "src": [
+    "potion.c:1202"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel better.",
+    "You feel much better.",
+    "You feel completely healed."
+   ],
+   "meaning": "A healing potion or spell worked, or a prayer fixed your low hit points.",
+   "next": "Healing potions are identified; they raise maximum hit points when you were already full.",
+   "c": "You_feel(\"completely healed.\");",
+   "src": [
+    "potion.c:1146"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Magical energies course through your body.",
+    "You feel lackluster."
+   ],
+   "meaning": "Gain energy, or a cursed one.",
+   "next": "Gain energy is identified.",
+   "c": "Magical energies course through your body.",
+   "src": [
+    "potion.c:1231"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Ahh, a refreshing drink.",
+    "This tastes like castor oil.",
+    "That was smooth!"
+   ],
+   "meaning": "A potion of fruit juice, booze when diluted, or oil; see the other messages.",
+   "next": "Not harmful.",
+   "c": "Ahh, a refreshing drink.",
+   "src": [
+    "potion.c:1266"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This burns!"
+   ],
+   "meaning": "A potion of acid, or a lit potion of oil.",
+   "next": "Acid cures stoning but costs hit points.",
+   "c": "This burns%s!",
+   "src": [
+    "potion.c:1305",
+    "potion.c:1698"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a momentary vision.",
+    "You feel somewhat dizzy.",
+    "You feel rather tired.",
+    "Your knees seem more flexible now."
+   ],
+   "meaning": "You breathed vapors from a potion that broke next to you.",
+   "next": "The type is not identified by vapors.",
+   "c": "\"have a momentary vision.\"",
+   "src": [
+    "potion.c:2025"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Some vapor passes harmlessly around you."
+   ],
+   "meaning": "A wet towel kept the vapors off.",
+   "next": "Nothing more.",
+   "c": "Some vapor passes harmlessly around you.",
+   "src": [
+    "potion.c:1948"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The mixture bubbles, then clears.",
+    "The mixture evaporates."
+   ],
+   "meaning": "You dipped one potion into another; they mixed.",
+   "next": "Mixing is unreliable.",
+   "c": "pline_The(\"mixture bubbles",
+   "src": [
+    "potion.c:2579"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This bottle turns out to be empty."
+   ],
+   "meaning": "A smoky potion had no djinni, or a bottle held nothing.",
+   "next": "Nothing more.",
+   "c": "This bottle turns out to be empty.",
+   "src": [
+    "potion.c:486"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "In a cloud of smoke, a djinni emerges!"
+   ],
+   "meaning": "A smoky potion held a djinni. Blessed gives a wish most of the time.",
+   "next": "If it is hostile, fight or run.",
+   "c": "In a cloud of smoke",
+   "src": [
+    "muse.c:112",
+    "potion.c:2826"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are frightened to death, and unable to move."
+   ],
+   "meaning": "A milky potion held a ghost; you are stuck for a few turns.",
+   "next": "Stay clear of fights.",
+   "c": "\"are frightened to death, and unable to move.\"",
+   "src": [
+    "potion.c:496",
+    "priest.c:532"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A cloud of darkness falls upon you."
+   ],
+   "meaning": "You went blind.",
+   "next": "Wait it out, apply a unicorn horn, or pray if it is serious.",
+   "c": "A cloud of darkness falls upon you.",
+   "src": [
+    "potion.c:305"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You can see again."
+   ],
+   "meaning": "Blindness ended.",
+   "next": "Nothing more.",
+   "c": "\"can see again.\"",
+   "src": [
+    "do_wear.c:1528",
+    "potion.c:282"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel much less nauseated now."
+   ],
+   "meaning": "Vomiting ended.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"much less nauseated now.\")",
+   "src": [
+    "potion.c:254"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Your <armor> glows silver for a moment.",
+    "Your <armor> violently glows silver for a moment."
+   ],
+   "meaning": "Enchant armor: one point added. \"Violently\" means no points were added, only its curse or blessing changed.",
+   "next": "The scroll is known only if you already knew the armor's enchantment. Above +3 each further scroll risks destroying it.",
+   "c": "(s * s > 1) ? \"while\" : \"moment\"",
+   "src": [
+    "read.c:1259"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <armor> glows silver for a while."
+   ],
+   "meaning": "Enchant armor: two or more points added (a blessed scroll, or luck).",
+   "next": "Above +3 the next scroll is a gamble; stop there.",
+   "c": "(s * s > 1) ? \"while\" : \"moment\"",
+   "src": [
+    "read.c:1259"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <armor> glows black for a moment.",
+    "Your <armor> glows black for a while."
+   ],
+   "meaning": "A cursed scroll of enchant armor lowered the enchantment.",
+   "next": "Keep unknown scrolls away from your best armor until their blessing is known.",
+   "c": "hcolor(scursed ? NH_BLACK : NH_SILVER)",
+   "src": [
+    "read.c:1258"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Your <armor> violently glows silver for a while, then evaporates."
+   ],
+   "meaning": "Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed. This happens by chance.",
+   "next": "Stop at +3 (or +5 for elven armor).",
+   "c": "violently %s%s%s for a while, then %s.",
+   "src": [
+    "read.c:1181"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <armor> suddenly vibrates unexpectedly."
+   ],
+   "meaning": "The armor is now past a safe enchantment: the next scroll may destroy it.",
+   "next": "Do not read another on this piece.",
+   "c": "suddenly vibrate",
+   "src": [
+    "read.c:1288",
+    "wield.c:1045"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your skin glows then fades.",
+    "Your skin feels warm for a moment."
+   ],
+   "meaning": "Enchant armor read with no armor on: the scroll is used up.",
+   "next": "Wear what you want enchanted first.",
+   "c": "Your skin glows then fades.",
+   "src": [
+    "read.c:1129"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <armor> is covered by a shimmering golden shield!",
+    "Your <armor> is covered by a mottled black glow!"
+   ],
+   "meaning": "A confused scroll of enchant armor: golden makes the piece rustproof, black took it away.",
+   "next": "Read it confused on purpose to proof good armor.",
+   "c": "\"mottled\" : \"shimmering\"",
+   "src": [
+    "read.c:1146",
+    "read.c:1650"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <armor> looks as good as new!"
+   ],
+   "meaning": "A confused scroll cured the rust or corrosion on that piece too.",
+   "next": "Nothing more.",
+   "c": "Yobjnam2(otmp, Blind ? \"feel\" : \"look\")",
+   "src": [
+    "read.c:1154"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> glows blue for a moment.",
+    "Your <weapon> glows blue for a while."
+   ],
+   "meaning": "Enchant weapon: one point (moment) or more (while).",
+   "next": "Stop at about +5; beyond that it can evaporate.",
+   "c": "amount == 0 ? \"violently glow\" : \"glow\"",
+   "src": [
+    "wield.c:1014"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Your <weapon> violently glows blue for a while, then evaporates."
+   ],
+   "meaning": "Enchant weapon on a weapon above +5: it was destroyed. This happens by chance.",
+   "next": "Stop at +5.",
+   "c": "\"violently glow\"",
+   "src": [
+    "wield.c:1003",
+    "wield.c:1014"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> glows black for a moment."
+   ],
+   "meaning": "A cursed scroll of enchant weapon lowered the weapon.",
+   "next": "Test scrolls on an expendable weapon.",
+   "c": "amount == 0 ? \"violently glow\" : \"glow\"",
+   "src": [
+    "wield.c:1014"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your hands twitch."
+   ],
+   "meaning": "Enchant weapon read with nothing wielded: the scroll is wasted.",
+   "next": "Wield the weapon first.",
+   "c": "\"twitch\" : \"itch\"",
+   "src": [
+    "wield.c:941"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> suddenly vibrates unexpectedly."
+   ],
+   "meaning": "The weapon is past +5: the next scroll may destroy it.",
+   "next": "Stop.",
+   "c": "\"suddenly vibrate\"",
+   "src": [
+    "read.c:1288",
+    "wield.c:1045"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> is covered by a shimmering golden shield!"
+   ],
+   "meaning": "A confused scroll of enchant weapon made it rustproof.",
+   "next": "Use it on the weapon you rely on.",
+   "c": "scursed ? NH_PURPLE : NH_GOLDEN",
+   "src": [
+    "read.c:1651"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel like someone is helping you."
+   ],
+   "meaning": "Remove curse. Worn and wielded items are uncursed; a blessed scroll frees the whole pack.",
+   "next": "Check your gear.",
+   "c": "like someone is helping you.",
+   "src": [
+    "read.c:1500"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The scroll disintegrates."
+   ],
+   "meaning": "A cursed scroll of remove curse did nothing.",
+   "next": "Nothing more.",
+   "c": "scroll disintegrates.",
+   "src": [
+    "read.c:1506"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have found a scroll of genocide!"
+   ],
+   "meaning": "A scroll of genocide. Blessed removes a whole class; uncursed removes one species.",
+   "next": "Common picks: L or ; (blessed), master mind flayers and liches (uncursed). A cursed one summons them at you.",
+   "c": "You(\"have found a scroll of genocide!\")",
+   "src": [
+    "read.c:1732"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Wiped out all <monsters>."
+   ],
+   "meaning": "Genocide done.",
+   "next": "Nothing more.",
+   "c": "Wiped out all %s.",
+   "src": [
+    "read.c:2751"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A thunderous voice booms..."
+   ],
+   "meaning": "The god dislikes the genocide you asked for.",
+   "next": "Do not genocide your own race or role.",
+   "c": "A thunderous voice booms",
+   "src": [
+    "read.c:2920"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Sent in <monsters>."
+   ],
+   "meaning": "A cursed scroll of genocide sent monsters at you.",
+   "next": "Pick a harmless one next time.",
+   "c": "Sent in %s%s.",
+   "src": [
+    "read.c:3011"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This is a charging scroll."
+   ],
+   "meaning": "A scroll of charging.",
+   "next": "Charge a wand once, and only wands not already recharged. Bless it first.",
+   "c": "This is a charging scroll.",
+   "src": [
+    "read.c:1816"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel charged up!",
+    "You feel discharged."
+   ],
+   "meaning": "A confused scroll of charging restored or took your magic energy.",
+   "next": "Do not read it confused for this.",
+   "c": "You_feel(\"charged up!\");",
+   "src": [
+    "read.c:1804"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a feeling of loss."
+   ],
+   "meaning": "A scroll of charging was read with nothing to charge.",
+   "next": "The scroll is gone.",
+   "c": "You(\"have a feeling of loss.\");",
+   "src": [
+    "read.c:1003"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Who was that Maud person anyway?",
+    "Thinking of Maud you forget everything else."
+   ],
+   "meaning": "Amnesia: you forgot your spells (a blessed scroll spares them) and some weapon skill.",
+   "next": "Relearn spells from books.",
+   "c": "Who was that Maud person anyway?",
+   "src": [
+    "read.c:1843"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your mind releases itself from mundane concerns."
+   ],
+   "meaning": "Amnesia while hallucinating.",
+   "next": "Same loss.",
+   "c": "releases itself from mundane concerns.",
+   "src": [
+    "read.c:1838"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Oh, look, what a pretty fire in your hands."
+   ],
+   "meaning": "A confused scroll of fire and you are fire resistant.",
+   "next": "You are fire resistant.",
+   "c": "Oh, look, what a pretty fire",
+   "src": [
+    "read.c:1877"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The scroll catches fire and you burn your hands."
+   ],
+   "meaning": "A confused scroll of fire without fire resistance.",
+   "next": "One hit point lost.",
+   "c": "scroll catches fire and you burn your",
+   "src": [
+    "read.c:1884"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The scroll erupts in a tower of flame!"
+   ],
+   "meaning": "A scroll of fire.",
+   "next": "Fire burns the scrolls and potions you carry; read it in a safe spot.",
+   "c": "scroll erupts in a tower of flame",
+   "src": [
+    "muse.c:1969",
+    "read.c:1908"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This is a scroll of fire!"
+   ],
+   "meaning": "A blessed scroll of fire: you chose the center.",
+   "next": "Aim it away from you.",
+   "c": "This is a scroll of fire!",
+   "src": [
+    "read.c:1895"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel guilty."
+   ],
+   "meaning": "Scroll of punishment read while confused or blessed: nothing attached, scroll identified.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"guilty.\");",
+   "src": [
+    "eat.c:1380",
+    "read.c:1984"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You are being punished for your misbehavior!"
+   ],
+   "meaning": "A scroll of punishment: a ball and chain are attached to you.",
+   "next": "Carry the ball. Remove it by reading remove curse, or being polymorphed, or a monster eats it away.",
+   "c": "You(\"are being punished for your misbehavior!\");",
+   "src": [
+    "read.c:3030"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your iron ball gets heavier."
+   ],
+   "meaning": "A cursed scroll of punishment made the ball heavier.",
+   "next": "Pick the ball up before moving.",
+   "c": "Your(\"iron ball gets heavier.\");",
+   "src": [
+    "read.c:3032"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have found a scroll of stinking cloud!"
+   ],
+   "meaning": "Stinking cloud: you choose where the poison cloud goes.",
+   "next": "Put it on monsters at a distance, not on yourself.",
+   "c": "You(\"have found a scroll of stinking cloud!\")",
+   "src": [
+    "read.c:1999"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This scroll seems to be blank.",
+    "You don't remember there being any magic words on this scroll."
+   ],
+   "meaning": "A blank scroll of paper.",
+   "next": "Write on it with a marker.",
+   "c": "This scroll seems to be blank.",
+   "src": [
+    "read.c:2010"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This is an identify scroll.",
+    "You identify this as an identify scroll."
+   ],
+   "meaning": "A scroll of identify.",
+   "next": "Choose the item you most need identified.",
+   "c": "This is an identify scroll.",
+   "src": [
+    "read.c:2077"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You're not carrying anything to be identified."
+   ],
+   "meaning": "An identify scroll with nothing left to identify.",
+   "next": "The scroll is used up.",
+   "c": "You're not carrying anything",
+   "src": [
+    "read.c:2096"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A map coalesces in your mind!"
+   ],
+   "meaning": "A scroll of magic mapping.",
+   "next": "Look for stairs and special rooms.",
+   "c": "A map coalesces in your mind!",
+   "src": [
+    "read.c:2142"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Unfortunately, you can't grasp the details."
+   ],
+   "meaning": "A cursed scroll of magic mapping: the map is scrambled.",
+   "next": "Nothing more.",
+   "c": "you can't grasp the details.",
+   "src": [
+    "read.c:2151"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your mind is filled with crazy lines!"
+   ],
+   "meaning": "You read magic mapping on a level that cannot be mapped: you are confused for a while.",
+   "next": "Wait before reading again.",
+   "c": "mind is filled with crazy lines!",
+   "src": [
+    "read.c:2113"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense a lack of food nearby.",
+    "You feel a lack of something.",
+    "Your nose twitches."
+   ],
+   "meaning": "Food detection found no food (or you read it confused or cursed).",
+   "next": "Nothing more.",
+   "c": "Your %s twitches%s.",
+   "src": [
+    "detect.c:525"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel materially poor.",
+    "You feel interested in <monster>'s financial situation."
+   ],
+   "meaning": "Gold detection found no gold on this level.",
+   "next": "Nothing more.",
+   "c": "You feel materially poor.",
+   "src": [
+    "detect.c:402"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel very greedy, and sense gold!"
+   ],
+   "meaning": "A cursed or confused gold detection scroll showed gold.",
+   "next": "Take the gold.",
+   "c": "very greedy, and sense gold!",
+   "src": [
+    "detect.c:468"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel entrapped.",
+    "You feel very greedy."
+   ],
+   "meaning": "A confused or cursed gold detection scroll showed traps (entrapped) instead.",
+   "next": "The map shows where the traps are.",
+   "c": "cursed_src ? \"very greedy\" : \"entrapped\"",
+   "src": [
+    "detect.c:998"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your toes stop itching."
+   ],
+   "meaning": "Trap detection found no traps.",
+   "next": "Nothing more.",
+   "c": "stop itching.",
+   "src": [
+    "detect.c:1081"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Tiny lights sparkle in the air momentarily.",
+    "Lights appear all around you!"
+   ],
+   "meaning": "A confused scroll of light: yellow or black lights appear (if they exist), tame but cancelled.",
+   "next": "Not dangerous.",
+   "c": "Lights appear all around you!",
+   "src": [
+    "read.c:1780"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The neighborhood is friendlier.",
+    "The neighborhood seems friendlier."
+   ],
+   "meaning": "A scroll of taming worked on some monsters.",
+   "next": "Check which monsters are peaceful or tame now.",
+   "c": "neighborhood %s %sfriendlier.",
+   "src": [
+    "read.c:1713"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Nothing interesting happens.",
+    "Nothing interesting seems to happen."
+   ],
+   "meaning": "A scroll of taming: nothing nearby to tame.",
+   "next": "Read it again when a monster is next to you.",
+   "c": "Nothing interesting %s.",
+   "src": [
+    "read.c:1710"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The ceiling rumbles above you!",
+    "Boulders fall around you!"
+   ],
+   "meaning": "A scroll of earth.",
+   "next": "Wear a hard hat. Use it to wall yourself in or to block a corridor.",
+   "c": "rumbles %s you!",
+   "src": [
+    "read.c:1937"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear rumbling."
+   ],
+   "meaning": "A scroll of earth read while swallowed.",
+   "next": "The scroll is identified.",
+   "c": "You_hear(\"rumbling.\");",
+   "src": [
+    "read.c:1934"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You feel a wrenching sensation."
+   ],
+   "meaning": "A teleport or level teleport trap failed because of magic resistance or no-teleport.",
+   "next": "The trap is still there. Take off the cloak or amulet that gives magic resistance to use it.",
+   "c": "You_feel(\"a wrenching sensation.\");",
+   "src": [
+    "sit.c:190",
+    "spell.c:138",
+    "teleport.c:1505"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "A mysterious force prevents you from teleporting!"
+   ],
+   "meaning": "Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).",
+   "next": "Walk, or use stairs.",
+   "c": "A mysterious force prevents you from teleporting!",
+   "src": [
+    "teleport.c:855"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel disoriented for a moment."
+   ],
+   "meaning": "A teleport failed: you carry the Amulet or are in the Wizard's Tower.",
+   "next": "Walk.",
+   "c": "You_feel(\"disoriented for a moment.\");",
+   "src": [
+    "teleport.c:866"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel very disoriented for a moment."
+   ],
+   "meaning": "A level teleport failed: you carry the Amulet, or are in Sokoban or the endgame.",
+   "next": "Use the stairs.",
+   "c": "very disoriented for a moment.",
+   "src": [
+    "artifact.c:1922",
+    "dog.c:839",
+    "muse.c:896"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel disoriented.",
+    "You feel even more disoriented."
+   ],
+   "meaning": "A level teleport left you confused (you do not have teleport control).",
+   "next": "Wait before reading or casting.",
+   "c": "\"%sdisoriented.\", Confusion",
+   "src": [
+    "teleport.c:1564"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You briefly feel centered."
+   ],
+   "meaning": "A level teleport that did not confuse you because you have teleport control.",
+   "next": "Nothing more.",
+   "c": "briefly feel %s",
+   "src": [
+    "teleport.c:1562"
+   ]
+  },
+  {
+   "tag": "scroll",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Where do you want to be teleported?"
+   ],
+   "meaning": "You have teleport control.",
+   "next": "Choose the spot with the cursor.",
+   "c": "Where do %s want to be teleported?",
+   "src": [
+    "teleport.c:882"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "The engraving on the floor vanishes!"
+   ],
+   "meaning": "You engraved with a wand of cancellation, make invisible or teleportation (on an existing engraving).",
+   "next": "Write something first, then engrave again with the wand: it tells those three from the rest. Confirm by zapping at an object.",
+   "c": "engraving on the %s vanishes!",
+   "src": [
+    "engrave.c:670",
+    "engrave.c:678"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "The bugs on the floor stop moving!"
+   ],
+   "meaning": "You engraved with a wand of sleep or death.",
+   "next": "Engrave-test wands in a place with no monsters; sleep and death look the same here. Zap at a distant monster to tell them apart.",
+   "c": "The bugs on the %s stop moving!",
+   "src": [
+    "engrave.c:654"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The bugs on the floor slow down!"
+   ],
+   "meaning": "You engraved with a wand of slow monster.",
+   "next": "Not identified by the engraving: name the wand type yourself.",
+   "c": "The bugs on the %s slow down!",
+   "src": [
+    "engrave.c:608"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The bugs on the floor speed up!"
+   ],
+   "meaning": "You engraved with a wand of speed monster.",
+   "next": "Zap yourself for permanent speed.",
+   "c": "The bugs on the %s speed up!",
+   "src": [
+    "engrave.c:614"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The floor is riddled by bullet holes!"
+   ],
+   "meaning": "You engraved with a wand of magic missile.",
+   "next": "Not identified by the engraving: name the wand type yourself.",
+   "c": "is riddled by bullet holes!",
+   "src": [
+    "engrave.c:646"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The wand unsuccessfully fights your attempt to write!"
+   ],
+   "meaning": "You engraved with a wand of striking.",
+   "next": "Not identified by the engraving: name the wand type yourself.",
+   "c": "The wand unsuccessfully fights your attempt to write!",
+   "src": [
+    "engrave.c:604"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "A few ice cubes drop from the wand."
+   ],
+   "meaning": "You engraved with a wand of cold.",
+   "next": "Not identified by the engraving: name the wand type yourself.",
+   "c": "A few ice cubes drop from the wand.",
+   "src": [
+    "engrave.c:661"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Flames fly from the wand.",
+    "This wand is a wand of fire!"
+   ],
+   "meaning": "You engraved with a wand of fire. It burns a permanent engraving.",
+   "next": "The wand is identified as fire. Fire is the way to a permanent Elbereth.",
+   "c": "Flames fly from the wand.",
+   "src": [
+    "engrave.c:716"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Lightning arcs from the wand.",
+    "You are blinded by the flash!"
+   ],
+   "meaning": "You engraved with a wand of lightning: you burn a permanent engraving and are blinded for some turns.",
+   "next": "The wand is identified as lightning. It blinds you for a while; fire is safer.",
+   "c": "Lightning arcs from the wand.",
+   "src": [
+    "engrave.c:727"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Gravel flies up from the floor.",
+    "This wand is a wand of digging!"
+   ],
+   "meaning": "You engraved with a wand of digging.",
+   "next": "The wand is identified as digging. It engraves permanently, with no risk to you.",
+   "c": "Gravel flies up from the floor.",
+   "src": [
+    "engrave.c:704"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Ice chips fly up from the ice surface!",
+    "Splinters fly up from the bridge.",
+    "Chips fly out from the headstone."
+   ],
+   "meaning": "A wand of digging engraving on ice, a drawbridge or a grave.",
+   "next": "Same wand.",
+   "c": "Ice chips fly up from the ice surface!",
+   "src": [
+    "engrave.c:700"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear drilling!",
+    "You feel tremors."
+   ],
+   "meaning": "You engraved with a wand of digging while blind.",
+   "next": "Same wand.",
+   "c": "You hear drilling!",
+   "src": [
+    "engrave.c:694"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel the wand heat up."
+   ],
+   "meaning": "You engraved blind with a wand of fire.",
+   "next": "Same wand.",
+   "c": "You feel the wand heat up.",
+   "src": [
+    "engrave.c:715"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear crackling!",
+    "Your hair stands up!"
+   ],
+   "meaning": "You engraved blind with a wand of lightning.",
+   "next": "Same wand.",
+   "c": "You hear crackling!",
+   "src": [
+    "engrave.c:731"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You can't engrave with such a large object!"
+   ],
+   "meaning": "The item you chose is too big or heavy to engrave with.",
+   "next": "Pick a wand, ring, gem or dagger.",
+   "c": "You_cant(\"engrave with such a large object!\")",
+   "src": [
+    "engrave.c:770"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You would only make a small smudge on the floor."
+   ],
+   "meaning": "You cannot engrave with this item.",
+   "next": "Use a hard gem, a wand, a weapon or your finger.",
+   "c": "You(\"would only make a small smudge on the %s.\",",
+   "src": [
+    "engrave.c:1021"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> gets dull."
+   ],
+   "meaning": "Engraving with an edged weapon blunts it (loses a point of enchantment per couple of letters).",
+   "next": "Use a dagger you do not care about, or fingers in dust.",
+   "c": "gets dull.",
+   "src": [
+    "engrave.c:1347",
+    "engrave.c:1355"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a sudden rush of air!"
+   ],
+   "meaning": "A wand of opening zapped at an engulfer released you.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"a sudden rush of air!\")",
+   "src": [
+    "zap.c:589"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You probe beneath the floor.",
+    "Your probe reveals nothing.",
+    "Probing reveals a secret door."
+   ],
+   "meaning": "A wand of probing shows the contents below you or finds a secret door.",
+   "next": "Use probing on your pets and on shopkeepers.",
+   "c": "You(\"probe beneath %s.\", surf)",
+   "src": [
+    "zap.c:3257"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Boing!"
+   ],
+   "meaning": "A wand of striking missed because of magic resistance (monster or you).",
+   "next": "Try a different attack.",
+   "c": "Boing!",
+   "src": [
+    "muse.c:1616",
+    "muse.c:1635",
+    "zap.c:200"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The missiles bounce!",
+    "The missiles bounce off!"
+   ],
+   "meaning": "Magic missile hit magic resistance.",
+   "next": "Not harmful.",
+   "c": "missiles bounce!",
+   "src": [
+    "zap.c:2795"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You irradiate yourself with pure energy! You die."
+   ],
+   "meaning": "You zapped yourself with a wand of death.",
+   "next": "Do not zap yourself with unknown wands.",
+   "c": "You irradiate yourself with pure energy!",
+   "src": [
+    "zap.c:2898"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel much better.",
+    "You feel better."
+   ],
+   "meaning": "A wand or spell of healing used on yourself.",
+   "next": "Healing is identified.",
+   "c": "You_feel(\"%sbetter.\", obj->otyp == SPE_EXTRA_HEALING ? \"much \" : \"\")",
+   "src": [
+    "zap.c:2913"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel rather itchy under your cloak."
+   ],
+   "meaning": "A wand of make invisible zapped at yourself but your cloak is on.",
+   "next": "You are not invisible: your mummy wrapping blocks it.",
+   "c": "You_feel(\"rather itchy under %s.\"",
+   "src": [
+    "potion.c:817",
+    "zap.c:2833"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel self-knowledgeable...",
+    "The feeling subsides."
+   ],
+   "meaning": "A wand of enlightenment or a magic fountain showed your attributes.",
+   "next": "Read the list for resistances and Luck.",
+   "c": "You_feel(\"self-knowledgeable...\");",
+   "src": [
+    "fountain.c:288",
+    "zap.c:2527"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The feeling subsides."
+   ],
+   "meaning": "The enlightenment display ended.",
+   "next": "Nothing more.",
+   "c": "feeling subsides.",
+   "src": [
+    "fountain.c:292",
+    "zap.c:2530"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel guilty about damaging such a historic statue."
+   ],
+   "meaning": "You broke a statue of a historic person (a hero statue in Delphi).",
+   "next": "Luck penalty: do not do it.",
+   "c": "You_feel(\"guilty about damaging such a historic statue.\");",
+   "src": [
+    "zap.c:5599"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The engraving now reads: \"...\""
+   ],
+   "meaning": "A wand of polymorph changed what was engraved here.",
+   "next": "Polymorph is identified by this.",
+   "c": "pline_The(\"engraving now reads: \\\"%s\\\".\", de->buf);",
+   "src": [
+    "engrave.c:1079"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The wand is too worn out to engrave."
+   ],
+   "meaning": "The wand is out of charges (zero, not cancelled).",
+   "next": "You can still wrest one last charge, rarely, by zapping it.",
+   "c": "pline_The(\"wand is too worn out to engrave.\");",
+   "src": [
+    "engrave.c:814"
+   ]
+  },
+  {
+   "tag": "engraving",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The wand glows violently, then turns to dust."
+   ],
+   "meaning": "You engraved with a cancelled wand. The wand is gone.",
+   "next": "Nothing more.",
+   "c": "glows violently, then",
+   "src": [
+    "engrave.c:1089"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You wrest one last charge from the worn-out wand."
+   ],
+   "meaning": "You zapped a wand with no charges left and got lucky (about 1 in 121).",
+   "next": "The wand turns to dust after this zap.",
+   "c": "wrest one last charge from the worn-out wand",
+   "src": [
+    "zap.c:2519"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The wand glows and fades."
+   ],
+   "meaning": "You zapped a directional wand and then cancelled the direction prompt: the charge is wasted.",
+   "next": "Always have the direction ready before you zap.",
+   "c": "glows and fades.",
+   "src": [
+    "zap.c:2655"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a crumbling sound."
+   ],
+   "meaning": "Digging or force bolt through a boulder, statue or door out of your sight.",
+   "next": "Nothing more.",
+   "c": "a crumbling sound.",
+   "src": [
+    "zap.c:2285",
+    "zap.c:2295"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You are surrounded by a shimmering light."
+   ],
+   "meaning": "The prayer will succeed: you are invulnerable while it lasts.",
+   "next": "Nothing to do; wait for it to finish.",
+   "c": "You(\"are surrounded by a shimmering light.\")",
+   "src": [
+    "pray.c:2268"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You feel that <god> is well-pleased.",
+    "You feel that <god> is pleased.",
+    "You feel that <god> is satisfied."
+   ],
+   "meaning": "The prayer worked. \"Well-pleased\" means high alignment, \"satisfied\" low.",
+   "next": "Note the turn; wait about 1,000 turns before praying again.",
+   "c": "(u.ualign.record >= DEVOUT)",
+   "src": [
+    "pray.c:1078"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You feel that <god> is displeased."
+   ],
+   "meaning": "The prayer was too early or your alignment or Luck was poor: you got a warning, not a blow.",
+   "next": "Do not pray again soon. Fix the trouble another way.",
+   "c": "Hallucination ? \"bummed\" : \"displeased\"",
+   "src": [
+    "pray.c:729"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "\"Thou hast strayed from the path.\"",
+    "\"Thou art arrogant, mortal.\"",
+    "\"Thou must relearn thy lessons!\""
+   ],
+   "meaning": "The god is angry: you lose a level and a point of Wisdom.",
+   "next": "Do not pray again until long after; fix alignment by killing hostile monsters.",
+   "c": "Thou must relearn thy lessons!",
+   "src": [
+    "pray.c:740"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "A black glow surrounds you."
+   ],
+   "meaning": "The angry god cursed items in your pack.",
+   "next": "Test and fix your pack: scroll of remove curse, holy water.",
+   "c": "glow surrounds you.",
+   "src": [
+    "pray.c:756"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "\"Thou durst call upon me?\"",
+    "\"Then die, mortal!\""
+   ],
+   "meaning": "The god sent a minion after you.",
+   "next": "Fight it or flee upstairs; it is strong.",
+   "c": "Then die, %s!",
+   "src": [
+    "pray.c:769"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "Suddenly, a bolt of lightning strikes you!"
+   ],
+   "meaning": "The god is furious: lightning, then a disintegration beam. You die unless resistant.",
+   "next": "Only reflection and shock resistance help. Avoid praying with negative Luck or alignment.",
+   "c": "Suddenly, a bolt of lightning strikes you!",
+   "src": [
+    "pray.c:627"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel like you are falling apart."
+   ],
+   "meaning": "You prayed in undead form and are not chaotic: you were rehumanized and hurt.",
+   "next": "Do not pray as an undead unless chaotic.",
+   "c": "You_feel(\"like you are falling apart.\");",
+   "src": [
+    "pray.c:2299"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Since you are in Gehennom, <god> can't help you."
+   ],
+   "meaning": "You cannot pray in Gehennom: no help comes, and the god may be angry.",
+   "next": "Fix troubles with items, not prayer.",
+   "c": "Since you are in Gehennom, %s can't help you.",
+   "src": [
+    "pray.c:2308"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear diabolical laughter all around you..."
+   ],
+   "meaning": "You prayed to Moloch or at a cross-aligned altar of the unaligned: monsters wake up.",
+   "next": "Do not pray at unaligned altars.",
+   "c": "diabolical laughter all around you...",
+   "src": [
+    "pray.c:2283"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The very idea of praying to a lawful god is repugnant to you."
+   ],
+   "meaning": "You are a demon and cannot pray to a god that is not yours.",
+   "next": "Nothing to do.",
+   "c": "very idea of praying to a %s god is repugnant",
+   "src": [
+    "pray.c:2134"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a hopeful feeling.",
+    "You have a hopeful feeling."
+   ],
+   "meaning": "Your sacrifice lowered the prayer timeout but not to zero.",
+   "next": "Keep sacrificing.",
+   "c": "You(\"have a hopeful feeling.\");",
+   "src": [
+    "pray.c:2076"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a feeling of reconciliation."
+   ],
+   "meaning": "Your sacrifice reduced the prayer timeout to zero.",
+   "next": "You can pray safely if in trouble.",
+   "c": "You(\"have a feeling of reconciliation.\");",
+   "src": [
+    "pray.c:2083"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You glimpse a four-leaf clover at your feet."
+   ],
+   "meaning": "Your sacrifice raised your Luck.",
+   "next": "Good; keep it up.",
+   "c": "glimpse a four-leaf clover at your %s.",
+   "src": [
+    "pray.c:2116"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a feeling of inadequacy."
+   ],
+   "meaning": "The god is angry; your sacrifice was too small to calm it.",
+   "next": "Keep sacrificing corpses; check with enlightenment.",
+   "c": "You(\"have a feeling of inadequacy.\");",
+   "src": [
+    "pray.c:2056"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<God> seems slightly mollified.",
+    "<God> seems mollified."
+   ],
+   "meaning": "Your sacrifice reduced the god's anger.",
+   "next": "Keep going until mollified.",
+   "c": "slightly mollified",
+   "src": [
+    "pray.c:2040"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel partially absolved."
+   ],
+   "meaning": "Your sacrifice raised alignment from a negative value.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"partially absolved.\");",
+   "src": [
+    "pray.c:2064"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel the power of <god> increase."
+   ],
+   "meaning": "You converted an altar to your own alignment.",
+   "next": "It is now yours; use it to bless water and identify BUC.",
+   "c": "You_feel(\"the power of %s increase.\", u_gname());",
+   "src": [
+    "pray.c:1665"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<God> rejects your sacrifice!",
+    "\"Suffer, infidel!\""
+   ],
+   "meaning": "You offered at a cross-aligned altar and could not convert it.",
+   "next": "Luck and alignment fall; the god is angry. Do not repeat.",
+   "c": "rejects your sacrifice!",
+   "src": [
+    "pray.c:1651"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a nearby thunderclap."
+   ],
+   "meaning": "You tried to sacrifice at an altar and the god is angry, or you sacrificed a fake corpse.",
+   "next": "Luck down. Do not repeat.",
+   "c": "You_hear(\"a nearby thunderclap.\")",
+   "src": [
+    "pray.c:1612"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You see an image of <artifact> and a voice says: \"Use my gift wisely!\"",
+    "Thou hast pleased me with thy progress, and thus I grant thee the gift of ..."
+   ],
+   "meaning": "The god gave you an artifact weapon, or an intrinsic (telepathy, speed, stealth, protection).",
+   "next": "Read the gift: a first sacrifice at a co-aligned altar may give an artifact.",
+   "c": "Thou hast pleased me with thy progress,",
+   "src": [
+    "pray.c:1315"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <weapon> softly glows amber.",
+    "Your <weapon> softly glows with a light blue aura."
+   ],
+   "meaning": "Your weapon was uncursed (amber) or blessed (light blue) by a prayer.",
+   "next": "Your god likes you.",
+   "c": "softly glow",
+   "src": [
+    "pray.c:363",
+    "pray.c:378",
+    "pray.c:379"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are surrounded by a golden glow."
+   ],
+   "meaning": "The god fixed your hit points and gave you extra maximum hit points.",
+   "next": "Nothing more.",
+   "c": "You(\"are surrounded by %s glow.\", an(hcolor(NH_GOLDEN)));",
+   "src": [
+    "pray.c:1248"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are surrounded by a light blue aura."
+   ],
+   "meaning": "The god uncursed your cursed items.",
+   "next": "Check the pack.",
+   "c": "hcolor(NH_LIGHT_BLUE)",
+   "src": [
+    "pray.c:1195",
+    "pray.c:1290",
+    "pray.c:1409"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your stomach feels content."
+   ],
+   "meaning": "The god fixed your hunger.",
+   "next": "Eat soon: you are at about 900.",
+   "c": "Your(\"%s feels content.\", body_part(STOMACH));",
+   "src": [
+    "pray.c:409"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel in good health again."
+   ],
+   "meaning": "The god restored your poisoned attributes.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"in good health again.\");",
+   "src": [
+    "pray.c:546"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Looks like you are back in Kansas."
+   ],
+   "meaning": "The god cured your hallucination.",
+   "next": "Nothing more.",
+   "c": "Looks like you are back in Kansas.",
+   "src": [
+    "pray.c:588"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel much slimmer.",
+    "Your amulet vanishes!",
+    "You can breathe again."
+   ],
+   "meaning": "The god fixed your weight, took your strangling amulet, or restored your breath.",
+   "next": "Nothing more.",
+   "c": "Your(\"amulet vanishes!\")",
+   "src": [
+    "pray.c:390",
+    "timeout.c:898"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your shape becomes uncertain.",
+    "Your surroundings change."
+   ],
+   "meaning": "The god ended your lycanthropy or polymorph, or moved you.",
+   "next": "Nothing more.",
+   "c": "Your(\"shape becomes uncertain.\")",
+   "src": [
+    "pray.c:499"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <item> are no longer slippery."
+   ],
+   "meaning": "The god fixed your slippery fingers.",
+   "next": "Nothing more.",
+   "c": "are no longer slippery.",
+   "src": [
+    "fountain.c:568",
+    "pray.c:357"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Thou shalt be my Envoy of Balance!",
+    "I crown thee... The Hand of Elbereth!",
+    "Thou art chosen to <do> for My Glory!"
+   ],
+   "meaning": "You were crowned: you got a crown artifact and a boost.",
+   "next": "Wear the gift.",
+   "c": "The Hand of Elbereth!",
+   "src": [
+    "pray.c:841"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel unworthy."
+   ],
+   "meaning": "The god offered a spell and you cannot learn it.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"unworthy.\");",
+   "src": [
+    "pray.c:988",
+    "sit.c:329"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a strong feeling that <god> is angry...",
+    "<God> accepts your allegiance."
+   ],
+   "meaning": "You converted to the god of the altar you sacrificed at, because your own god was angry with you.",
+   "next": "You change alignment; Luck drops by 3 and the prayer timeout rises. Only done once.",
+   "c": "You(\"have a strong feeling that %s is angry...\", u_gname());",
+   "src": [
+    "pray.c:1640"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel the air around you grow charged...",
+    "So, mortal! You dare desecrate my altar!"
+   ],
+   "meaning": "You offered on a cross-aligned high altar or broke an altar: the god strikes you with lightning and a disintegration beam.",
+   "next": "You usually die; only reflection and resistances help. Never do it.",
+   "c": "You_feel(\"the air around you grow charged...\");",
+   "src": [
+    "pray.c:1515"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense a conflict between <god> and <god>."
+   ],
+   "meaning": "You sacrificed on a cross-aligned altar to convert it. If it works, \"You feel the power of <god> increase\" and the altar changes.",
+   "next": "Priests and the temple's guardians turn hostile if it is a temple altar.",
+   "c": "You(\"sense a conflict between %s and %s.\", u_gname(), a_gname());",
+   "src": [
+    "pray.c:1660"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Unluckily, you feel the power of <god> decrease."
+   ],
+   "meaning": "Your attempt to convert an altar failed.",
+   "next": "Luck down by one.",
+   "c": "Unluckily, you feel the power of %s decrease.",
+   "src": [
+    "pray.c:1687"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "An endless stream of snakes pours forth!"
+   ],
+   "meaning": "Quaffing from or dipping in a fountain released water moccasins.",
+   "next": "Fight them in a corridor; they are poisonous.",
+   "c": "An endless stream of %s pours forth!",
+   "src": [
+    "fountain.c:45"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear hissing!"
+   ],
+   "meaning": "Water moccasins appeared but you cannot see them.",
+   "next": "Same snakes.",
+   "c": "hissing!",
+   "src": [
+    "fountain.c:49",
+    "uhitm.c:4226"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You unleash a water demon!",
+    "Grateful for his release, he grants you a wish!"
+   ],
+   "meaning": "A water demon came out of the fountain. Wishes come only on the first few dungeon levels, rarely.",
+   "next": "Usually you must flee or fight; it is strong.",
+   "c": "You(\"unleash %s!\", a_monnam(mtmp));",
+   "src": [
+    "fountain.c:72"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel the presence of evil."
+   ],
+   "meaning": "A water demon came out of a fountain you quaffed from or dipped into, and you cannot see it.",
+   "next": "Leave.",
+   "c": "You_feel(\"the presence of evil.\");",
+   "src": [
+    "fountain.c:74"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You attract a water nymph!",
+    "You hear a seductive voice."
+   ],
+   "meaning": "A water nymph came out of the fountain and will steal an item.",
+   "next": "Kill her at range, or leave the level.",
+   "c": "You(\"attract %s!\", a_monnam(mtmp));",
+   "src": [
+    "fountain.c:102"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The fountain bubbles furiously for a moment, then calms."
+   ],
+   "meaning": "The fountain gave a mild effect, or you used it up without result.",
+   "next": "Nothing more.",
+   "c": "fountain bubbles furiously for a moment, then calms.",
+   "src": [
+    "fountain.c:58",
+    "fountain.c:88"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You spot a gem in the sparkling waters!"
+   ],
+   "meaning": "The fountain gave you a gem.",
+   "next": "Pick it up; it is real.",
+   "c": "You(\"spot a gem in the sparkling waters!\");",
+   "src": [
+    "fountain.c:168"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A feeling of loss comes over you."
+   ],
+   "meaning": "You dipped something in a fountain and nothing was cursed.",
+   "next": "Nothing happened to the item.",
+   "c": "A feeling of loss comes over you.",
+   "src": [
+    "fountain.c:473"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water glows for a moment."
+   ],
+   "meaning": "A dipped item was uncursed by the fountain.",
+   "next": "Good: this works one time in about five.",
+   "c": "glows for a moment.",
+   "src": [
+    "fountain.c:470"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You lost some of your gold in the fountain!"
+   ],
+   "meaning": "Dipping or quaffing cost you some gold.",
+   "next": "Do not do it with a lot of gold.",
+   "c": "You(\"lost some of your gold in the fountain!\");",
+   "src": [
+    "fountain.c:524"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water is foul! You gag and vomit."
+   ],
+   "meaning": "Quaffing from a fountain: food loss and vomiting.",
+   "next": "Eat soon.",
+   "c": "The water is foul!  You gag and vomit.",
+   "src": [
+    "fountain.c:295"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water is contaminated!"
+   ],
+   "meaning": "Quaffing from a fountain: some poison damage.",
+   "next": "Poison resistance helps.",
+   "c": "water is contaminated!",
+   "src": [
+    "fountain.c:300"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This water's no good!"
+   ],
+   "meaning": "Quaffing from a fountain made you hungry and cursed some items.",
+   "next": "Check your items for new curses.",
+   "c": "This water's no good!",
+   "src": [
+    "fountain.c:321"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You see an image of someone stalking you. But it disappears."
+   ],
+   "meaning": "The fountain gave you see invisible, permanently.",
+   "next": "Good.",
+   "c": "You_see(\"an image of someone stalking you.\");",
+   "src": [
+    "fountain.c:345"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This water gives you bad breath!"
+   ],
+   "meaning": "The fountain scared all monsters on the level.",
+   "next": "They flee for a while.",
+   "c": "This %s gives you bad breath!",
+   "src": [
+    "fountain.c:371"
+   ]
+  },
+  {
+   "tag": "fountain",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The fountain dries up!",
+    "The flow reduces to a trickle."
+   ],
+   "meaning": "The fountain is used up.",
+   "next": "No more wishes there.",
+   "c": "fountain dries up!",
+   "src": [
+    "fountain.c:227"
+   ]
+  },
+  {
+   "tag": "throne",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are granted an insight!",
+    "Your mind turns into a pretzel!"
+   ],
+   "meaning": "You sat on a throne: knowledge, or confusion for a while.",
+   "next": "Nothing more.",
+   "c": "You(\"are granted an insight!\");",
+   "src": [
+    "sit.c:195"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You take a sip of very cold water.",
+    "You take a sip of very warm water.",
+    "You take a sip of scalding hot water."
+   ],
+   "meaning": "You drank from a sink. Cold and warm are harmless; hot burns and may disappear.",
+   "next": "The sink stays a sink.",
+   "c": "You(\"take a sip of very cold %s.\", hliquid(\"water\"));",
+   "src": [
+    "fountain.c:606"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You find a ring in the sink!"
+   ],
+   "meaning": "You kicked or used a sink and found a ring.",
+   "next": "A one-time prize; the ring's type is a surprise. Test with a sink.",
+   "c": "You(\"find a ring in the sink!\");",
+   "src": [
+    "fountain.c:653"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You undergo a freakish metamorphosis!"
+   ],
+   "meaning": "A sink drink polymorphed you.",
+   "next": "Check what you became.",
+   "c": "You(\"undergo a freakish metamorphosis!\");",
+   "src": [
+    "fountain.c:683"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You drop <ring> down the drain."
+   ],
+   "meaning": "You dropped a ring into a sink: the next message names its type.",
+   "next": "Messages follow: see below.",
+   "c": "You(\"drop %s down the drain.\", doname(obj));",
+   "src": [
+    "do.c:504"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You thought your <ring> got lost in the sink, but there it is!",
+    "The ring is regurgitated!"
+   ],
+   "meaning": "A ring of searching or slow digestion.",
+   "next": "Identified.",
+   "c": "You thought %s got lost in the sink",
+   "src": [
+    "do.c:508"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink quivers upward for a moment."
+   ],
+   "meaning": "Ring of levitation.",
+   "next": "Identified.",
+   "c": "The sink quivers upward for a moment.",
+   "src": [
+    "do.c:518"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You smell rotten <fruit>."
+   ],
+   "meaning": "Ring of poison resistance.",
+   "next": "Identified.",
+   "c": "You smell rotten %s.",
+   "src": [
+    "do.c:521"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Several flies buzz angrily around the sink."
+   ],
+   "meaning": "Ring of aggravate monster.",
+   "next": "Identified; do not wear it.",
+   "c": "buzz angrily around the sink.",
+   "src": [
+    "do.c:524"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Static electricity surrounds the sink."
+   ],
+   "meaning": "Ring of shock resistance.",
+   "next": "Identified.",
+   "c": "Static electricity surrounds the sink.",
+   "src": [
+    "do.c:528"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear loud noises coming from the drain."
+   ],
+   "meaning": "Ring of conflict.",
+   "next": "Identified; precious.",
+   "c": "loud noises coming from the drain.",
+   "src": [
+    "do.c:532"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water flow seems fixed."
+   ],
+   "meaning": "Ring of sustain ability.",
+   "next": "Identified.",
+   "c": "flow seems fixed.",
+   "src": [
+    "do.c:535"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water flow seems stronger now.",
+    "The water flow seems weaker now."
+   ],
+   "meaning": "Ring of gain strength (positive or negative).",
+   "next": "Identified plus or minus sign.",
+   "c": "flow seems %ser now.",
+   "src": [
+    "do.c:538",
+    "do.c:543"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water flow seems greater now.",
+    "The water flow seems less now."
+   ],
+   "meaning": "Ring of gain constitution (positive or negative).",
+   "next": "Identified plus or minus sign.",
+   "c": "flow seems %ser now.",
+   "src": [
+    "do.c:538",
+    "do.c:543"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water flow hits the drain.",
+    "The water flow misses the drain."
+   ],
+   "meaning": "Ring of increase accuracy (positive or negative).",
+   "next": "Identified plus or minus sign.",
+   "c": "flow %s the drain.",
+   "src": [
+    "do.c:548"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The water's force seems greater now.",
+    "The water's force seems smaller now."
+   ],
+   "meaning": "Ring of increase damage (positive or negative).",
+   "next": "Identified plus or minus sign.",
+   "c": "water's force seems %ser now.",
+   "src": [
+    "do.c:553"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Suddenly, <items> vanish from the sink!"
+   ],
+   "meaning": "Ring of hunger: the items on the sink square vanished.",
+   "next": "Identified.",
+   "c": "Suddenly, %s %s from the sink!",
+   "src": [
+    "do.c:563"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink vanishes.",
+    "The sink momentarily vanishes."
+   ],
+   "meaning": "Ring of teleportation.",
+   "next": "Identified.",
+   "c": "The sink %svanishes.",
+   "src": [
+    "do.c:579"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink looks as good as new."
+   ],
+   "meaning": "Ring of regeneration.",
+   "next": "Identified.",
+   "c": "The sink looks as good as new.",
+   "src": [
+    "do.c:599"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You don't see anything happen to the sink."
+   ],
+   "meaning": "Ring of invisibility.",
+   "next": "Identified.",
+   "c": "You don't see anything happen to the sink.",
+   "src": [
+    "do.c:602"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You see the ring slide right down the drain!"
+   ],
+   "meaning": "Ring of free action.",
+   "next": "Identified; it is lost.",
+   "c": "You_see(\"the ring slide right down the drain!\");",
+   "src": [
+    "do.c:605"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You see some air in the sink."
+   ],
+   "meaning": "Ring of see invisible.",
+   "next": "Identified.",
+   "c": "You_see(\"some %s in the sink.\"",
+   "src": [
+    "do.c:608"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The hot water faucet flashes brightly for a moment.",
+    "The cold water faucet flashes brightly for a moment."
+   ],
+   "meaning": "Ring of fire resistance (hot) or cold resistance (cold).",
+   "next": "Identified.",
+   "c": "faucet flashes brightly for a moment.",
+   "src": [
+    "do.c:615",
+    "do.c:619"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink glows silver for a moment.",
+    "The sink glows black for a moment."
+   ],
+   "meaning": "Ring of protection (silver is positive, black is negative).",
+   "next": "Identified; do not wear it if negative.",
+   "c": "The sink glows %s for a moment.",
+   "src": [
+    "do.c:626",
+    "do.c:630"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink glows white for a moment."
+   ],
+   "meaning": "Ring of warning.",
+   "next": "Identified.",
+   "c": "The sink glows %s for a moment.",
+   "src": [
+    "do.c:626",
+    "do.c:630"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink looks like it is being beamed aboard somewhere."
+   ],
+   "meaning": "Ring of teleport control.",
+   "next": "Identified.",
+   "c": "The sink looks like it is being beamed aboard somewhere.",
+   "src": [
+    "do.c:633"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the ring bouncing down the drainpipe."
+   ],
+   "meaning": "A ring that gave no sign: some other type; the ring is lost.",
+   "next": "Nothing more.",
+   "c": "You_hear(\"the ring bouncing down the drainpipe.\");",
+   "src": [
+    "do.c:647"
+   ]
+  },
+  {
+   "tag": "sink",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The sink backs up, leaving <ring>."
+   ],
+   "meaning": "The ring came back.",
+   "next": "Pick it up.",
+   "c": "The sink backs up, leaving %s.",
+   "src": [
+    "do.c:650"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "You are slowing down.",
+    "Your limbs are stiffening.",
+    "Your limbs have turned to stone.",
+    "You have turned to stone."
+   ],
+   "meaning": "Delayed stoning: you have about five turns.",
+   "next": "Eat a lizard corpse or an acidic corpse, drink acid, or pray if you can. Do it now.",
+   "c": "You are slowing down.",
+   "src": [
+    "timeout.c:129"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "You are turning a little green.",
+    "Your limbs are getting oozy.",
+    "Your skin begins to peel away.",
+    "You are turning into a green slime."
+   ],
+   "meaning": "Sliming (green slime): about ten turns.",
+   "next": "Burn it: wand of fire at yourself, scroll of fire, or fire trap; or pray (not in Gehennom).",
+   "c": "You are turning a little %s.",
+   "src": [
+    "timeout.c:381"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "You feel deathly sick."
+   ],
+   "meaning": "Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.",
+   "next": "Pray, or apply a unicorn horn, quaff extra healing, or eat a eucalyptus leaf.",
+   "c": "You_feel(\"deathly sick.\")",
+   "src": [
+    "potion.c:154"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "Your illness feels worse.",
+    "Your illness is severe.",
+    "You are at Death's door."
+   ],
+   "meaning": "A fatal illness is progressing.",
+   "next": "Cure it now: unicorn horn, holy water or prayer.",
+   "c": "Your illness feels worse.",
+   "src": [
+    "timeout.c:317"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "You are feeling mildly nauseated.",
+    "You feel slightly confused.",
+    "You can't seem to think straight.",
+    "You feel incredibly sick.",
+    "You are about to vomit."
+   ],
+   "meaning": "Vomiting countdown. You will vomit and lose a turn or two.",
+   "next": "It is a mild danger; avoid fights.",
+   "c": "are feeling mildly nauseated.",
+   "src": [
+    "timeout.c:189"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "You find it hard to breathe.",
+    "You're gasping for air.",
+    "You can no longer breathe.",
+    "You're turning blue.",
+    "You suffocate."
+   ],
+   "meaning": "You are strangling: an amulet of strangulation is on.",
+   "next": "Remove the amulet now; if it is cursed, pray.",
+   "c": "You find it hard to breathe.",
+   "src": [
+    "timeout.c:279"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "Your neck is becoming constricted.",
+    "Your blood is having trouble reaching your brain.",
+    "The pressure on your neck increases.",
+    "Your consciousness is fading."
+   ],
+   "meaning": "You are strangling: about six turns left.",
+   "next": "Remove the amulet now; pray if cursed.",
+   "c": "Your %s is becoming constricted.",
+   "src": [
+    "timeout.c:287"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "It constricts your throat!"
+   ],
+   "meaning": "You put on an amulet of strangulation.",
+   "next": "Take it off now. It kills in about six turns.",
+   "c": "It constricts your throat!",
+   "src": [
+    "do_wear.c:1044"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You float slightly lower.",
+    "You wobble unsteadily above the floor."
+   ],
+   "meaning": "Levitation is ending soon.",
+   "next": "Move off water or lava before it ends.",
+   "c": "You float slightly lower.",
+   "src": [
+    "timeout.c:348"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "You feel feverish."
+   ],
+   "meaning": "You caught lycanthropy from a were creature's bite.",
+   "next": "Pray, or eat a sprig of wolfsbane, or drink holy water, before it takes hold.",
+   "c": "You feel feverish.",
+   "src": [
+    "uhitm.c:4282"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a strange vibration under your <feet>.",
+    "You feel a strange vibration beneath you."
+   ],
+   "meaning": "You are standing on the Vibrating Square at the bottom of Gehennom.",
+   "next": "Stand here and ring the Bell with the Candelabrum lit and the Book at hand.",
+   "c": "You_feel(\"a strange vibration %s.\", buf);",
+   "src": [
+    "hack.c:3079"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You have a sad feeling for a moment, then it passes."
+   ],
+   "meaning": "Your pet died out of your sight.",
+   "next": "Check the level for danger; it was killed by something.",
+   "c": "You(\"have a sad feeling for a moment, then it passes.\");",
+   "src": [
+    "mon.c:3101",
+    "mon.c:3564"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You cannibal! You will regret this!"
+   ],
+   "meaning": "You ate your own race: aggravate monster for the rest of the game and a Luck penalty.",
+   "next": "Never eat your own race.",
+   "c": "You(\"cannibal!  You will regret this!\");",
+   "src": [
+    "eat.c:781"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel that eating the <dog> was a bad idea."
+   ],
+   "meaning": "You ate a domestic animal: permanent aggravate monster.",
+   "next": "Do not eat pets' kind.",
+   "c": "You_feel(\"that eating the %s was a bad idea.\",",
+   "src": [
+    "eat.c:822"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "Ulch - that <corpse> was tainted!"
+   ],
+   "meaning": "A tainted corpse: deadly food poisoning.",
+   "next": "Pray or unicorn horn at once.",
+   "c": "Ulch - that %s was tainted",
+   "src": [
+    "eat.c:1899"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "(It must have died too long ago to be safe to eat.)"
+   ],
+   "meaning": "The corpse was too old.",
+   "next": "Do not eat corpses older than about 30 turns unless you are safe.",
+   "c": "It must have died too long ago to be safe to eat.",
+   "src": [
+    "eat.c:1916"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Blecch! Rotten food!",
+    "Blecch! Awful food!"
+   ],
+   "meaning": "Old food: you may be confused, blinded or knocked out.",
+   "next": "Do not eat old food in a dangerous place.",
+   "c": "Blecch!  %s %s!",
+   "src": [
+    "eat.c:1815"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "You don't feel very well."
+   ],
+   "meaning": "You ate a green slime corpse: sliming has started.",
+   "next": "Burn it off at once. See the sliming entry.",
+   "c": "You(\"don't feel very well.\");",
+   "src": [
+    "eat.c:853",
+    "uhitm.c:3569"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel rather lightheaded."
+   ],
+   "meaning": "You ate bad food: you are confused for a while.",
+   "next": "Wait before reading.",
+   "c": "You_feel(\"rather %s.\", body_part(LIGHT_HEADED));",
+   "src": [
+    "eat.c:1821"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are beginning to feel hungry.",
+    "You feel hungry."
+   ],
+   "meaning": "Hungry status: about 150 or fewer nutrition.",
+   "next": "Eat soon. Hunger raises the chance of fainting only at Weak.",
+   "c": "are beginning to feel hungry",
+   "src": [
+    "eat.c:3476"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You are beginning to feel weak.",
+    "You feel weak."
+   ],
+   "meaning": "Weak: about 50 nutrition. Your prayer fixes this.",
+   "next": "Pray if prayer is safe; otherwise eat now.",
+   "c": "are beginning to feel",
+   "src": [
+    "eat.c:3476",
+    "eat.c:3495"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": true,
+   "msgs": [
+    "You faint from lack of food."
+   ],
+   "meaning": "Fainting: you are helpless for several turns.",
+   "next": "Eat or pray at once.",
+   "c": "You(\"faint from lack of food.\");",
+   "src": [
+    "eat.c:3422"
+   ]
+  },
+  {
+   "tag": "danger",
+   "urgent": true,
+   "top": false,
+   "msgs": [
+    "You choke over your food."
+   ],
+   "meaning": "You are choking on food: you die unless you vomit it up.",
+   "next": "Pray at once (praying fixes it).",
+   "c": "You(\"choke over your %s.\", foodword(food));",
+   "src": [
+    "eat.c:274"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a momentary chill."
+   ],
+   "meaning": "A corpse gave you permanent fire resistance.",
+   "next": "Keep eating that kind.",
+   "c": "feel a momentary chill.",
+   "src": [
+    "eat.c:1014"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel wide awake."
+   ],
+   "meaning": "A corpse gave you permanent sleep resistance.",
+   "next": "Good.",
+   "c": "You_feel(\"wide awake.\");",
+   "src": [
+    "eat.c:1021",
+    "eat.c:2366"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel full of hot air."
+   ],
+   "meaning": "A corpse gave you permanent cold resistance.",
+   "next": "Good.",
+   "c": "You_feel(\"full of hot air.\");",
+   "src": [
+    "eat.c:1028"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel very firm."
+   ],
+   "meaning": "A corpse gave you permanent disintegration resistance.",
+   "next": "Good.",
+   "c": "very firm.",
+   "src": [
+    "eat.c:1035",
+    "mon.c:1745"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your health currently feels amplified!"
+   ],
+   "meaning": "A corpse gave you permanent shock resistance.",
+   "next": "Good.",
+   "c": "Your(\"health currently feels amplified!\");",
+   "src": [
+    "eat.c:1045"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel healthy.",
+    "You feel especially healthy."
+   ],
+   "meaning": "A corpse gave you permanent poison resistance.",
+   "next": "Good.",
+   "c": "healthy.",
+   "src": [
+    "eat.c:1052",
+    "eat.c:2701",
+    "mon.c:1751"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel very jumpy."
+   ],
+   "meaning": "A corpse gave you teleportitis.",
+   "next": "Random teleports from now on. Tolerable on levels you do not care about.",
+   "c": "very jumpy.",
+   "src": [
+    "eat.c:1059"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel in control of yourself."
+   ],
+   "meaning": "A corpse gave you teleport control.",
+   "next": "Pair it with teleportitis.",
+   "c": "in control of yourself.",
+   "src": [
+    "eat.c:1067"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a strange mental acuity."
+   ],
+   "meaning": "A corpse gave you telepathy (blind only).",
+   "next": "Wear a blindfold to use it.",
+   "c": "a strange mental acuity.",
+   "src": [
+    "eat.c:1075"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel less concerned about being harmed by acid.",
+    "You feel less concerned about becoming petrified."
+   ],
+   "meaning": "A corpse gave you timed acid or stoning resistance.",
+   "next": "It runs out in a few turns.",
+   "c": "less concerned about being",
+   "src": [
+    "eat.c:1086"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a mild buzz."
+   ],
+   "meaning": "A newt corpse restored a bit of energy.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"a mild buzz.\");",
+   "src": [
+    "eat.c:1119"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You seem faster.",
+    "You seem slower."
+   ],
+   "meaning": "A quantum mechanic corpse toggled your intrinsic speed.",
+   "next": "If you were fast you are now slow; eat another to undo it.",
+   "c": "You(\"seem faster.\");",
+   "src": [
+    "eat.c:1234"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your velocity suddenly seems very uncertain!"
+   ],
+   "meaning": "You ate a quantum mechanic while fast; speed lost.",
+   "next": "Eat another.",
+   "c": "Your velocity suddenly seems very uncertain!",
+   "src": [
+    "eat.c:1228"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel momentarily different.",
+    "You feel a change coming over you."
+   ],
+   "meaning": "A polymorph trap or a changer corpse tried to change you; \"momentarily\" means you resisted.",
+   "next": "If you did change, check your armor.",
+   "c": "You_feel(\"momentarily different.\");",
+   "src": [
+    "eat.c:1249",
+    "trap.c:2488"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel hidden!"
+   ],
+   "meaning": "A stalker corpse made you permanently invisible and see-invisible.",
+   "next": "Shopkeepers will not let you in.",
+   "c": "You_feel(\"hidden!\");",
+   "src": [
+    "eat.c:1169"
+   ]
+  },
+  {
+   "tag": "corpse",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your body takes on a strange transparency...",
+    "<A monster>'s body takes on a strange transparency."
+   ],
+   "meaning": "You put on a ring of invisibility.",
+   "next": "Shopkeepers will not let you in.",
+   "c": "Your body takes on a %s transparency...",
+   "src": [
+    "artifact.c:2223",
+    "eat.c:2306"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel less jumpy.",
+    "You feel warmer.",
+    "You feel a little sick!",
+    "Your senses fail!",
+    "You feel cooler.",
+    "You feel paranoid.",
+    "You feel slower.",
+    "You feel clumsy.",
+    "You feel vulnerable."
+   ],
+   "meaning": "An intrinsic was lost from a curse: fire resistance (warmer), teleportitis (jumpy), poison resistance (sick), telepathy (senses fail), cold resistance (cooler), invisibility (paranoid), speed (slower), stealth (clumsy), protection (vulnerable).",
+   "next": "Re-eat the corpses to regain it.",
+   "c": "You_feel(\"warmer.\");",
+   "src": [
+    "sit.c:652"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A board beneath you squeaks loudly."
+   ],
+   "meaning": "A squeaky board: monsters nearby wake up.",
+   "next": "Expect company.",
+   "c": "A board beneath you %s%s%s.",
+   "src": [
+    "trap.c:1432"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A bear trap closes on your foot!"
+   ],
+   "meaning": "A bear trap holds you for several turns.",
+   "next": "You escape by trying to move; strength helps.",
+   "c": "bear trap closes on your %s!",
+   "src": [
+    "trap.c:1513"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "A cloud of gas puts you to sleep!"
+   ],
+   "meaning": "A sleeping gas trap. You are helpless.",
+   "next": "Do not walk unknown squares near hostile monsters.",
+   "c": "A cloud of gas puts you to sleep!",
+   "src": [
+    "trap.c:1574"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A gush of water hits you on the head!",
+    "A gush of water hits your left arm!",
+    "A gush of water hits your right arm!",
+    "A gush of water hits you!"
+   ],
+   "meaning": "A rust trap: your helmet, shield, weapon or armor may rust.",
+   "next": "Rustproofed gear is safe.",
+   "c": "A_gush_of_water_hits",
+   "src": [
+    "trap.c:80",
+    "trap.c:1612",
+    "trap.c:1616"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A tower of flame erupts from the floor!"
+   ],
+   "meaning": "A fire trap: burns armor, scrolls, potions and you.",
+   "next": "Fire resistance helps.",
+   "c": "tower_of_flame",
+   "src": [
+    "trap.c:79",
+    "trap.c:1748",
+    "trap.c:1752"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You smell smoke."
+   ],
+   "meaning": "Fire burned something out of your sight.",
+   "next": "A fire trap.",
+   "c": "You(\"smell smoke.\");",
+   "src": [
+    "trap.c:1810",
+    "trap.c:4570"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A trap door opens up under you!",
+    "There's a gaping hole under you!"
+   ],
+   "meaning": "A trap door or hole dropped you down one or more levels.",
+   "next": "Walk back up, or continue; it is free depth.",
+   "c": "A trap door opens up under you!",
+   "src": [
+    "trap.c:626"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are caught in a spider web!",
+    "You stumble into a spider web!"
+   ],
+   "meaning": "A web holds you for several turns.",
+   "next": "Keep trying to move; a strong character tears free. Fire burns it.",
+   "c": "You(\"%s %s spider web!\", verbbuf",
+   "src": [
+    "trap.c:2144"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are caught in a magical explosion!",
+    "Your body absorbs some of the magical energy!"
+   ],
+   "meaning": "A magic trap exploded and increased your maximum energy.",
+   "next": "Nothing more.",
+   "c": "You(\"are caught in a magical explosion!\")",
+   "src": [
+    "trap.c:2303"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You are momentarily blinded by a flash of light!"
+   ],
+   "meaning": "A magic trap: flash and roar; also monsters appear.",
+   "next": "Be ready to fight.",
+   "c": "You(\"are momentarily blinded by a flash of light!\")",
+   "src": [
+    "trap.c:4329"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "A lethargic aura surrounds your iron shoes."
+   ],
+   "meaning": "An anti-magic field drained your boots' enchantment.",
+   "next": "Keep spells and magic out of the area.",
+   "c": "A lethargic aura surrounds %s.",
+   "src": [
+    "trap.c:2337"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a change coming over you."
+   ],
+   "meaning": "A polymorph trap changed you into a new monster.",
+   "next": "Check your armor; it may break.",
+   "c": "You_feel(\"a change coming over you.\");",
+   "src": [
+    "sit.c:332",
+    "trap.c:2494"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "KAABLAMM!!! You triggered a land mine!"
+   ],
+   "meaning": "A land mine: damage and wounded legs.",
+   "next": "Rest until the legs heal.",
+   "c": "KAABLAMM!!!  You triggered %s land mine!",
+   "src": [
+    "trap.c:2573"
+   ]
+  },
+  {
+   "tag": "trap",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You trigger a rolling boulder trap!"
+   ],
+   "meaning": "A rolling boulder trap.",
+   "next": "Move out of the boulder's line.",
+   "c": "You trigger a rolling boulder trap!",
+   "src": [
+    "trap.c:2670"
+   ]
+  },
+  {
+   "tag": "door",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "This door is locked."
+   ],
+   "meaning": "You tried to open a locked door.",
+   "next": "Kick it open (#force with a weapon), unlock it with a key, or find another way.",
+   "c": "This door%s.",
+   "src": [
+    "lock.c:875"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<Shopkeeper>, <name>! Welcome to <name>'s <shop>!",
+    "Hello, <name>! Welcome again to <shop>!"
+   ],
+   "meaning": "You entered a shop.",
+   "next": "The shop type tells what to expect.",
+   "c": "Welcome%s to %s %s!",
+   "src": [
+    "shk.c:844"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Will you please leave your <pick-axe> outside?"
+   ],
+   "meaning": "You are carrying a pick-axe or mattock.",
+   "next": "Drop it outside the door; the shopkeeper will not let you in with it.",
+   "c": "Will you please leave your %s%s outside?",
+   "src": [
+    "shk.c:885"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<Shopkeeper> is combing through his inventory list."
+   ],
+   "meaning": "The shop is closed for inventory.",
+   "next": "Come back later.",
+   "c": "is combing through %s inventory list.",
+   "src": [
+    "shk.c:838"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<Shopkeeper> mutters imprecations against shoplifters."
+   ],
+   "meaning": "The shop is closed because of a theft.",
+   "next": "Do not buy there.",
+   "c": "mutters imprecations against shoplifters.",
+   "src": [
+    "shk.c:835"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Be careful, sir, or you might fall through the floor."
+   ],
+   "meaning": "You are digging a hole in the shop floor.",
+   "next": "Stop, or the shopkeeper grabs you or your pack when you fall.",
+   "c": "Be careful, %s, or you might fall through the floor.",
+   "src": [
+    "shk.c:5049"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<Shopkeeper>, do not damage the floor here!"
+   ],
+   "meaning": "You dig inside a shop.",
+   "next": "Stop.",
+   "c": "do not damage the floor here!",
+   "src": [
+    "shk.c:5052"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Thank you for shopping in <name>'s <shop>!"
+   ],
+   "meaning": "You paid your bill.",
+   "next": "Nothing more.",
+   "c": "Thank you for shopping in %s %s%s",
+   "src": [
+    "shk.c:2014"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You owe <name> N zorkmids."
+   ],
+   "meaning": "You have unpaid items; you cannot leave.",
+   "next": "Pay with p.",
+   "c": "You owe %s %ld %s",
+   "src": [
+    "shk.c:1958"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "<Name>! Please pay before leaving."
+   ],
+   "meaning": "You tried to leave with unpaid items.",
+   "next": "Pay with p, or drop the items.",
+   "c": "Please pay before leaving.",
+   "src": [
+    "shk.c:610"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": true,
+   "msgs": [
+    "You are a thief!",
+    "\"<name>, you are a thief!\""
+   ],
+   "meaning": "You stole from a shopkeeper: he is hostile.",
+   "next": "Run or pay; drop the items to calm him.",
+   "c": "you are a thief!",
+   "src": [
+    "dokick.c:1619",
+    "shk.c:3862"
+   ]
+  },
+  {
+   "tag": "shop",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You owe <name> N zorkmids for it!"
+   ],
+   "meaning": "You stole or damaged something.",
+   "next": "Pay at once with p.",
+   "c": "You owe <shk> N zorkmids for it!",
+   "src": [
+    "shk.c:3855"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a mumbled curse."
+   ],
+   "meaning": "A spellcaster you cannot see is trying to curse you: it is close and aimed at you.",
+   "next": "Find it before the real spells start; a mage or priest is near.",
+   "c": "Norep(\"You hear a mumbled curse.\")",
+   "src": [
+    "mcastu.c:83"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a whoosh!",
+    "You hear a loud whoosh!"
+   ],
+   "meaning": "Steam vented from a fumarole on a hot level (Gehennom, the Plane of Fire).",
+   "next": "Harmless noise; the vapor clouds it leaves can scald.",
+   "c": "Norep(\"You hear a %swhoosh!\"",
+   "src": [
+    "mkmaze.c:1513"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear nothing special."
+   ],
+   "meaning": "You listened with a stethoscope and heard no one behind the wall, door or floor.",
+   "next": "Nothing more.",
+   "c": "You(\"hear nothing special.\");",
+   "src": [
+    "apply.c:468"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a hollow sound. This must be a secret door!"
+   ],
+   "meaning": "A stethoscope tap found a secret door or passage.",
+   "next": "Search or kick there.",
+   "c": "hollow_str[] = \"a hollow sound.",
+   "src": [
+    "apply.c:311"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a monster behind the boulder.",
+    "Perhaps that's why you cannot move it."
+   ],
+   "meaning": "You cannot push the boulder because a monster stands behind it.",
+   "next": "Wait for it to move, or squeeze past.",
+   "c": "You_hear(\"a monster behind %s.\", the(xname(otmp)));",
+   "src": [
+    "hack.c:466"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a boulder fall.",
+    "You hear a boulder drop."
+   ],
+   "meaning": "A boulder fell into a hole, pit or water out of your sight.",
+   "next": "Nothing more.",
+   "c": "You_hear(\"a boulder %s.\", verb);",
+   "src": [
+    "do.c:251"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear <a note> squeak in the distance.",
+    "You hear <a note> squeak nearby."
+   ],
+   "meaning": "A monster stepped on a squeaky board out of your sight.",
+   "next": "A squeaky board is there; nothing more.",
+   "c": "You_hear(\"%s squeak %s.\", trapnote(trap, FALSE),",
+   "src": [
+    "trap.c:1468"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear groans and moans everywhere."
+   ],
+   "meaning": "You arrived in the Valley of the Dead.",
+   "next": "Temple of Moloch is on this level; the dead rise. Move fast; holy water helps.",
+   "c": "You_hear(\"groans and moans everywhere.\");",
+   "src": [
+    "do.c:1869"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear <a monster> reading a scroll of teleportation.",
+    "You hear <a monster> reading a scroll of create monster."
+   ],
+   "meaning": "A monster out of your sight is reading a scroll: it is about to teleport or to create monsters.",
+   "next": "The scroll type is identified for you.",
+   "c": "You_hear(\"%s %s.\",",
+   "src": [
+    "muse.c:281",
+    "read.c:1482"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear someone summoning something, and insects appear.",
+    "You hear someone summoning <a monster>."
+   ],
+   "meaning": "A spellcaster out of your sight summoned monsters near you.",
+   "next": "Fight at a chokepoint.",
+   "c": "You_hear(\"someone summoning something, and %s %s.\", arg,",
+   "src": [
+    "mcastu.c:696"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a rushing noise nearby.",
+    "You hear a splat nearby."
+   ],
+   "meaning": "Something engulfed or exploded at you: a vortex or similar monster close by.",
+   "next": "Look for the vortex.",
+   "c": "You_hear(\"a %s nearby.\",",
+   "src": [
+    "mhitu.c:866"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear several slurping sounds.",
+    "You hear a slurping sound."
+   ],
+   "meaning": "Gelatinous cubes (several) ate out of your sight.",
+   "next": "Floor items there are gone.",
+   "c": "You_hear(\"%s slurping sound%s.\",",
+   "src": [
+    "mon.c:1645"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a bit steadier now.",
+    "You feel less wobbly now."
+   ],
+   "meaning": "Stun ended.",
+   "next": "Nothing more.",
+   "c": "\"a bit steadier\"",
+   "src": [
+    "potion.c:117"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel less confused now."
+   ],
+   "meaning": "Confusion ended.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"less %s now.\"",
+   "src": [
+    "potion.c:98"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You stagger...",
+    "You wobble in the saddle."
+   ],
+   "meaning": "You are stunned: every move goes in a random direction.",
+   "next": "Stand still or search until it ends.",
+   "c": "stagger(gy.youmonst.data, \"stagger\")",
+   "src": [
+    "pickup.c:1992",
+    "pickup.c:2013",
+    "potion.c:124"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel slightly dizzy.",
+    "You feel dizzier."
+   ],
+   "meaning": "You went through a magic portal: you are stunned for a few turns.",
+   "next": "Wait before moving.",
+   "c": "You feel slightly dizzy.",
+   "src": [
+    "teleport.c:1483"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel yourself speed up.",
+    "You feel yourself slow down."
+   ],
+   "meaning": "You put on or took off speed boots (or a ring or cloak of speed).",
+   "next": "Nothing more.",
+   "c": "You_feel(\"yourself speed up%s.\",",
+   "src": [
+    "do_wear.c:224"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel more experienced."
+   ],
+   "meaning": "You gained an experience level from a potion or a spell.",
+   "next": "Check your hit points.",
+   "c": "You_feel(\"more experienced.\");",
+   "src": [
+    "exper.c:315"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel strong!",
+    "You feel agile!",
+    "You feel tough!",
+    "You feel smart!",
+    "You feel wise!",
+    "You feel charismatic!"
+   ],
+   "meaning": "An attribute rose from exercise or a potion. \"You must have been exercising\" follows.",
+   "next": "Nothing more; exercise adds up.",
+   "c": "You(\"%s %s.\",",
+   "src": [
+    "attrib.c:664",
+    "dig.c:1307",
+    "eat.c:3043"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel full of energy."
+   ],
+   "meaning": "Your magic energy is full again.",
+   "next": "Nothing more.",
+   "c": "You feel full of energy.",
+   "src": [
+    "allmain.c:617"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel more confident in your <weapon> skills.",
+    "You feel more confident in your skills.",
+    "You feel you could be more dangerous!"
+   ],
+   "meaning": "You can #enhance a skill now.",
+   "next": "Use #enhance: it costs slots, but spend them on your main skill first.",
+   "c": "You_feel(\"more confident in your %sskills.\",",
+   "src": [
+    "weapon.c:78"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel an unseen monster!"
+   ],
+   "meaning": "You found an invisible or hidden monster by touch (a search or an attack).",
+   "next": "It is marked with an I on the map.",
+   "c": "You_feel(\"an unseen monster!\");",
+   "src": [
+    "detect.c:2005"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense the presence of monsters."
+   ],
+   "meaning": "You sensed monsters by detection.",
+   "next": "Nothing more.",
+   "c": "You(\"sense the presence of monsters.\");",
+   "src": [
+    "detect.c:844"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel that monsters are aware of your presence."
+   ],
+   "meaning": "A monster cast an aggravate spell: the level is awake and coming.",
+   "next": "Retreat to a corridor or go upstairs.",
+   "c": "You_feel(\"that monsters are aware of your presence.\");",
+   "src": [
+    "mcastu.c:827"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel vaguely nervous.",
+    "You notice a black glow surrounding you."
+   ],
+   "meaning": "The Wizard of Yendor, killed earlier, is sending harassment: nervous means it did nothing this time; a black glow means your items were cursed.",
+   "next": "Expect more: summoned nasties, aggravation, or the Wizard rising again.",
+   "c": "You_feel(\"vaguely nervous.\");",
+   "src": [
+    "wizard.c:793"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a malignant aura surround you."
+   ],
+   "meaning": "Some of your items were cursed: a spell, or an angry god.",
+   "next": "Test the pack: curse rating drops.",
+   "c": "mal_aura[] = \"feel a malignant aura surround %s.\"",
+   "src": [
+    "sit.c:574"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel your life force draining away..."
+   ],
+   "meaning": "A touch of death or draining attack hit you and you resisted it, but lost maximum hit points.",
+   "next": "Heal.",
+   "c": "You_feel(\"your life force draining away...\");",
+   "src": [
+    "uhitm.c:3870"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel the amulet draining your energy away."
+   ],
+   "meaning": "You are casting a spell while carrying the Amulet of Yendor: extra energy is taken.",
+   "next": "Cast only what you must.",
+   "c": "You_feel(\"the amulet draining your energy away.\");",
+   "src": [
+    "spell.c:1291"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel sluggish.",
+    "You feel very lethargic.",
+    "You feel unbearably torpid!"
+   ],
+   "meaning": "An anti-magic field hurt you through your magic resistance.",
+   "next": "Stay out of the field.",
+   "c": "\"unbearably torpid!\"",
+   "src": [
+    "trap.c:2374"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel your magical energy drain away!",
+    "You feel your magical energy drain away."
+   ],
+   "meaning": "An anti-magic field took your magic energy: you do not have magic resistance.",
+   "next": "Stay out of the field; wear a magic resistance item.",
+   "c": "mesg = \"your magical energy drain away\";",
+   "src": [
+    "trap.c:5224"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel mildly hot.",
+    "You feel mildly warm.",
+    "You feel mildly chilly.",
+    "You feel a mild chill.",
+    "You feel a mild tingle."
+   ],
+   "meaning": "A fire, cold or shock attack hit you and your resistance absorbed it.",
+   "next": "Confirms you have that resistance.",
+   "c": "You_feel(\"mildly hot.\");",
+   "src": [
+    "mhitu.c:1521"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel momentarily weakened.",
+    "You feel momentarily disoriented.",
+    "You feel momentarily dizzy."
+   ],
+   "meaning": "A spell hit you: a reduced curse, confusion or stun from a spellcaster.",
+   "next": "The caster is near.",
+   "c": "You_feel(\"momentarily weakened.\");",
+   "src": [
+    "mcastu.c:471"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel very attracted to <monster>."
+   ],
+   "meaning": "A foocubus is seducing you: it will ask you to take off your armor, with good or bad results.",
+   "next": "Kill it first; a seduction can drain a level or give a benefit, by chance.",
+   "c": "You_feel(\"very attracted to %s.\", mon_nam(mon));",
+   "src": [
+    "mhitu.c:2008"
+   ]
+  },
+  {
+   "tag": "throne",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel somehow out of place...",
+    "You feel very comfortable here."
+   ],
+   "meaning": "You sat on a throne and nothing happened; \"comfortable\" if you are royalty or a crowned hero.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"somehow out of place...\");",
+   "src": [
+    "sit.c:214"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You smell <a monster>!",
+    "You notice a dog smell.",
+    "You smell a dragon!",
+    "You smell fish.",
+    "You smell rotting flesh.",
+    "You smell body odor.",
+    "You notice a bovine smell.",
+    "You smell mushrooms."
+   ],
+   "meaning": "A monster you cannot see just changed shape into that kind: the smell says what.",
+   "next": "Look for the new form (a shapeshifter such as a chameleon or doppelganger).",
+   "c": "You(\"smell a dragon!\");",
+   "src": [
+    "mon.c:5877"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense a faint wave of psychic energy.",
+    "A wave of psychic energy pours over you!"
+   ],
+   "meaning": "A mind flayer is on the level (faint) or is in range and sees you (pours).",
+   "next": "Telepathy makes the pulse hurt more; the flayer is dangerous: kill it from a distance or leave.",
+   "c": "You(\"sense a faint wave of psychic energy.\");",
+   "src": [
+    "monmove.c:590"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have a forbidding feeling...",
+    "You have a strange forbidding feeling..."
+   ],
+   "meaning": "You entered a temple whose priest is not your alignment (or the altar is not).",
+   "next": "Leave unless you want to fight the priest; you can still buy protection if peaceful.",
+   "c": "You(msg1, msg2);",
+   "src": [
+    "priest.c:490"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You experience a sense of peace.",
+    "You experience an unusual sense of peace."
+   ],
+   "meaning": "You entered a co-aligned temple.",
+   "next": "Protection is for sale here, and you can pray safely at this altar.",
+   "c": "experience %s sense of peace.",
+   "src": [
+    "priest.c:481"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You have an uncanny feeling...",
+    "Run away! Run away!"
+   ],
+   "meaning": "You entered a graveyard (morgue). Run away! at midnight.",
+   "next": "Dangerous undead inside.",
+   "c": "You(\"have an uncanny feeling...\");",
+   "src": [
+    "hack.c:3691"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You enter an opulent throne room!",
+    "You enter a giant beehive!",
+    "You enter a leprechaun hall!"
+   ],
+   "meaning": "You entered a special room.",
+   "next": "Look before you go further; most of these are sleeping.",
+   "c": "You(\"enter an opulent%s room!\",",
+   "src": [
+    "hack.c:3678"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You arrive at the Valley of the Dead..."
+   ],
+   "meaning": "You entered Gehennom.",
+   "next": "The Valley is the first level; the priest's temple is the only safe altar.",
+   "c": "You(\"arrive at the Valley of the Dead...\");",
+   "src": [
+    "do.c:1863"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The Candelabrum of Invocation glows with a strange light!",
+    "The Candelabrum of Invocation throbs palpably!",
+    "The candelabrum glows with a strange light!"
+   ],
+   "meaning": "The seven-candle Candelabrum is lit on the Vibrating Square.",
+   "next": "Ring the Bell, then read the Book.",
+   "c": "glows with a strange light",
+   "src": [
+    "hack.c:3083"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The Book of the Dead glows a strange dark red, but remains intact."
+   ],
+   "meaning": "Fire or an explosion hit the Book of the Dead: it cannot burn.",
+   "next": "Nothing more.",
+   "c": "glows a strange %s, but remains intact.",
+   "src": [
+    "trap.c:6899",
+    "zap.c:5832"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You produce a strange whistling sound.",
+    "Two creatures shift locations."
+   ],
+   "meaning": "A magic whistle: your pets teleport next to you.",
+   "next": "Nothing more.",
+   "c": "whistle_str[] = \"produce a %s whistling sound.\",",
+   "src": [
+    "apply.c:472"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You produce a high whistling sound.",
+    "You produce a shrill whistling sound."
+   ],
+   "meaning": "A tin whistle: it wakes nearby monsters; a cursed one calls the vault guard.",
+   "next": "Do not blow it near sleeping monsters.",
+   "c": "You(whistle_str, obj->cursed ? \"shrill\" : \"high\");",
+   "src": [
+    "apply.c:486"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <wand> glows briefly.",
+    "Your <wand> glows blue for a moment.",
+    "Your <wand> glows feebly blue for a moment."
+   ],
+   "meaning": "Charging added a charge (\"briefly\"), or the wand reached its limit (\"moment\"); \"feebly\" is a wand of wishing.",
+   "next": "A wand charged once is risky to charge again.",
+   "c": "p_glow1",
+   "src": [
+    "read.c:17",
+    "read.c:667",
+    "read.c:793"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your <item> glows with a light blue aura.",
+    "Your <items> glow with a light blue aura.",
+    "Your <item> glows amber.",
+    "Your <items> glow amber.",
+    "Your <item> glows with a black aura.",
+    "Your <item> glows brown."
+   ],
+   "meaning": "You dipped something in holy water (light blue: it is now blessed; amber: it was uncursed) or unholy water (black: now cursed; brown: lost its blessing).",
+   "next": "Holy water is worth saving.",
+   "c": "glowcolor = NH_LIGHT_BLUE;",
+   "src": [
+    "potion.c:1521"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The potions on the altar glow light blue for a moment.",
+    "The potion on the altar glows light blue for a moment."
+   ],
+   "meaning": "Your prayer on a co-aligned altar blessed the water on it.",
+   "next": "Holy water: for dipping.",
+   "c": "potion%s on the altar glow%s %s for a moment.",
+   "src": [
+    "pray.c:1405"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a rumbling noise."
+   ],
+   "meaning": "A thunderstorm is in progress on the Plane of Air: lightning arcs through the clouds.",
+   "next": "Stay out of the dark clouds: inside one you are stunned and deafened.",
+   "c": "You_hear(\"a rumbling noise.\");",
+   "src": [
+    "timeout.c:1891"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "What a strange feeling!",
+    "You notice that there is no gravity here."
+   ],
+   "meaning": "You arrived on the Plane of Air.",
+   "next": "Float; use the clouds to avoid the winds.",
+   "c": "You notice that there is no gravity here.",
+   "src": [
+    "air.lua:13"
+   ]
+  },
+  {
+   "tag": "potion",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You smell a peculiar odor..."
+   ],
+   "meaning": "A potion broke next to you and you breathe its fumes.",
+   "next": "The potion type is not identified.",
+   "c": "You(\"smell a peculiar odor...\");",
+   "src": [
+    "dothrow.c:2508"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel as if you need some help."
+   ],
+   "meaning": "A spellcaster cursed some of your items.",
+   "next": "Test the pack and uncurse what matters.",
+   "c": "You_feel(\"as if you need some help.\");",
+   "src": [
+    "mcastu.c:832"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel cured. What a relief!",
+    "You feel somewhat better."
+   ],
+   "meaning": "A fatal illness (food poisoning or disease) ended, or got part-way better.",
+   "next": "Nothing more.",
+   "c": "You_feel(\"cured.  What a relief!\");",
+   "src": [
+    "potion.c:172"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel that monsters have difficulty pinpointing your location.",
+    "You feel that monsters no longer have difficulty pinpointing your location."
+   ],
+   "meaning": "A cloak of displacement is now worn, or taken off.",
+   "next": "Displacement helps against melee.",
+   "c": "have difficulty pinpointing your location.",
+   "src": [
+    "do_wear.c:175"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel rather light headed."
+   ],
+   "meaning": "A rotten corpse or tin left you confused for a short while.",
+   "next": "Wait before reading or casting.",
+   "c": "You_feel(\"rather %s.\", body_part(LIGHT_HEADED));",
+   "src": [
+    "eat.c:1821"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel an unexpected draft."
+   ],
+   "meaning": "A door or wall was dug through out of your sight.",
+   "next": "A digger is at work: dwarf, umber hulk.",
+   "c": "You_feel(\"an unexpected draft.\");",
+   "src": [
+    "dig.c:1515"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "What a strange direction!"
+   ],
+   "meaning": "You typed a key that is not a direction when asked for one.",
+   "next": "Use the direction keys, < for up or > for down.",
+   "c": "pline(\"What a strange direction!\");",
+   "src": [
+    "cmd.c:4109"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel like you are being watched.",
+    "You have an eerie feeling...",
+    "A shiver runs down your spine."
+   ],
+   "meaning": "You are in a temple with no priest.",
+   "next": "A deserted temple: its altar can still be used.",
+   "c": "You_feel(\"like you are being watched.\");",
+   "src": [
+    "priest.c:509"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense something below your feet."
+   ],
+   "meaning": "A dwarf's earth sense: something buried is under you.",
+   "next": "Dig: pick-axe.",
+   "c": "You(\"sense something below your %s.\", makeplural(body_part(FOOT)));",
+   "src": [
+    "dungeon.c:1562"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The pipes vibrate noisily.",
+    "Klunk!"
+   ],
+   "meaning": "You kicked a sink: nothing came out.",
+   "next": "Kick again; a ring may come out.",
+   "c": "Klunk!  The pipes vibrate noisily.",
+   "src": [
+    "dokick.c:1204"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel shuddering vibrations."
+   ],
+   "meaning": "Some of the objects hit by polymorph or a similar effect could not survive it.",
+   "next": "Check what is left on the floor.",
+   "c": "You_feel(\"shuddering vibrations.\");",
+   "src": [
+    "zap.c:3425"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel aggravated at <monster>.",
+    "For some reason, <monster>'s presence is known to you."
+   ],
+   "meaning": "A monster drank a cursed potion of invisibility; you see where it is.",
+   "next": "The potion type is now known as cursed invisibility.",
+   "c": "You_feel(\"aggravated at %s.\", noit_mon_nam(mtmp));",
+   "src": [
+    "muse.c:2641"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You sense alarm, hostility, and excitement in the air!"
+   ],
+   "meaning": "You arrived on the Astral Plane.",
+   "next": "Three high temples and the way to the real altar.",
+   "c": "alarm, hostility, and excitement in the air!",
+   "src": [
+    "astral.lua:12"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You see a gas cloud dissipate.",
+    "You sense a gas cloud dissipate.",
+    "The gas cloud around you dissipates."
+   ],
+   "meaning": "A stinking cloud ended.",
+   "next": "Safe to cross now.",
+   "c": "gas cloud%s dissipate",
+   "src": [
+    "region.c:469"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel weak!",
+    "You feel stupid!",
+    "You feel foolish!",
+    "You feel clumsy!",
+    "You feel fragile!",
+    "You feel repulsive!"
+   ],
+   "meaning": "An attribute fell: strength, intelligence, wisdom, dexterity, constitution or charisma.",
+   "next": "Causes: lack of exercise, poison, drain, a curse. Restore ability or a unicorn horn fixes it.",
+   "c": "You_feel(\"%s!\", abil->losestr);",
+   "src": [
+    "attrib.c:1058"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel quick!",
+    "You feel stealthy!",
+    "You feel sensitive!",
+    "You feel perceptive!",
+    "You feel cool!",
+    "You feel warm!",
+    "You feel insulated!",
+    "You feel controlled!",
+    "You feel healthy!"
+   ],
+   "meaning": "You reached a level where your role or race gains an intrinsic: fast, stealth, warning, searching, fire, cold, shock resistance, teleport control, poison resistance.",
+   "next": "Nothing to do; check ^X.",
+   "c": "You_feel(\"%s!\", abil->gainstr);",
+   "src": [
+    "attrib.c:1052"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your arm tingles."
+   ],
+   "meaning": "A lightning ray whizzed past you while you are blind.",
+   "next": "A wand of lightning or a lightning breath: take cover.",
+   "c": "Your(\"%s tingles.\", body_part(ARM));",
+   "src": [
+    "zap.c:4986"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The altar glows white.",
+    "The altar glows black.",
+    "The altar glows gray."
+   ],
+   "meaning": "You converted the altar to your alignment.",
+   "next": "The altar is now yours; a temple's priest may turn hostile.",
+   "c": "altar glows %s.",
+   "src": [
+    "pray.c:1674"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel a malignant aura surround the magic-absorbing blade."
+   ],
+   "meaning": "Magicbane absorbed a curse that was aimed at your pack.",
+   "next": "Nothing more.",
+   "c": "feel a malignant aura surround %s.",
+   "src": [
+    "sit.c:574"
+   ]
+  },
+  {
+   "tag": "wand",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "The wall glows then fades.",
+    "The rock glows then fades."
+   ],
+   "meaning": "A digging effect hit rock that cannot be dug (Sokoban, the Wizard's Tower, Vlad's Tower, and other special walls).",
+   "next": "Find the door or stairs instead.",
+   "c": "The wall glows then fades.",
+   "src": [
+    "dig.c:1694"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear the rattle of battle gear being readied."
+   ],
+   "meaning": "A bugle or similar call woke soldiers out of your sight.",
+   "next": "Soldiers are coming for you: hold a corridor.",
+   "c": "the rattle of battle gear being readied.",
+   "src": [
+    "music.c:183"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You feel heavier."
+   ],
+   "meaning": "Levitation ended where there is no floor to land on (the Plane of Water).",
+   "next": "Nothing more.",
+   "c": "You_feel(\"heavier.\");",
+   "src": [
+    "trap.c:4117"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a masticating sound."
+   ],
+   "meaning": "A monster ate an object out of your sight.",
+   "next": "Nothing more; check later for the missing item.",
+   "c": "You_hear(\"a masticating sound.\");",
+   "src": [
+    "mon.c:1706"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a blast.",
+    "You hear an explosion in the distance!"
+   ],
+   "meaning": "Something exploded out of your sight: a gas spore, a land mine or an exploding monster.",
+   "next": "A gas spore near you means keep your distance and shoot it.",
+   "c": "You_hear(\"a blast.\");",
+   "src": [
+    "explode.c:446"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a loud crash!"
+   ],
+   "meaning": "A rolling boulder trap hit another boulder out of your sight.",
+   "next": "A boulder is now loose on this level.",
+   "c": "You_hear(\"a loud crash%s!\"",
+   "src": [
+    "trap.c:3522"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a low hum."
+   ],
+   "meaning": "A magic trap toggled your invisibility, if it did anything.",
+   "next": "Check whether you are invisible.",
+   "c": "You_hear(\"a low hum.\");",
+   "src": [
+    "trap.c:4361"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a clanging sound."
+   ],
+   "meaning": "A monster out of sight was hit by a boulder from a scroll of earth: its hard helmet saved it.",
+   "next": "Nothing more.",
+   "c": "You_hear(\"a clanging sound.\");",
+   "src": [
+    "read.c:2376"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a crackling sound."
+   ],
+   "meaning": "Ice formed over water out of your sight: a cold ray hit it.",
+   "next": "Someone is using cold; it may be a wand.",
+   "c": "You_hear(\"a crackling sound.\");",
+   "src": [
+    "zap.c:5291"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a shattering noise."
+   ],
+   "meaning": "An object fell into lava out of sight and shattered from the heat.",
+   "next": "Nothing more.",
+   "c": "You_hear(\"a shattering noise.\");",
+   "src": [
+    "do.c:350"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear a muffled shatter.",
+    "You hear a muffled cracking.",
+    "You hear a muffled crash.",
+    "You hear a muffled splat."
+   ],
+   "meaning": "Something fragile broke inside a container you kicked or threw: glass, an egg or a mirror.",
+   "next": "Open it: check which items are lost. A broken mirror costs Luck.",
+   "c": "You_hear(\"a muffled %s.\", result);",
+   "src": [
+    "dokick.c:456",
+    "dokick.c:1737"
+   ]
+  },
+  {
+   "tag": "level sound",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "You hear <a monster> crash through the floor.",
+    "You hear something crash through the floor."
+   ],
+   "meaning": "A monster dug a hole with a wand of digging to escape you.",
+   "next": "It went down a level; do not follow unprepared.",
+   "c": "crash through the %s.",
+   "src": [
+    "muse.c:964"
+   ]
+  }
+ ]
+}

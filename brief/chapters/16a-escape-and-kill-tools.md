@@ -34,7 +34,7 @@ Monsters that fail a check fight each other, and peaceful monsters and your pet 
 
 ### Charging
 
-Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge of a wand risks an explosion: none the first time, then about 1 in 340, 1 in 43, 1 in 13 and 1 in 5. The wand of wishing goes off on the second try, and a marker takes one recharge only: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Recharge when the wand is empty and use a blessed scroll: it leaves a wand of death with 4 to 8 charges. An uncursed scroll leaves 1 to 8, and charging a wand that still has charges wastes some.
+Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge of a wand risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
 
 ### Wand of death
 
@@ -54,4 +54,4 @@ About one ascender in five used one, half of them after turn 50,000. The rescues
 
 ### Polymorphing yourself
 
-Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points (one chance in 20 at Constitution 18, more below), and one in five makes you a "new man": experience level shifted by up to two, hit points re-rolled. A large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock; the mail turns back into scales. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points, and a large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock; the mail turns back into scales. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).

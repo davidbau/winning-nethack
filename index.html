@@ -3507,18 +3507,12 @@ blessed scroll at +5 adds one or two points. That makes +6 or +7, and
 they stop: at +6 or above, two reads in three destroy the weapon. Four
 in five hold a named artifact at the end.</p>
 <table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-</colgroup>
 <thead>
 <tr>
 <th>Role</th>
-<th>Usual weapon at the end</th>
-<th>Main skill at Expert</th>
-<th>Two weapons at the end (near-ascenders)</th>
+<th>Usual weapon</th>
+<th>Expert in</th>
+<th>Two weapons (others)</th>
 </tr>
 </thead>
 <tbody>
@@ -3530,7 +3524,7 @@ in five hold a named artifact at the end.</p>
 </tr>
 <tr>
 <td>Barbarian</td>
-<td>Cleaver, Grayswandir, Vorpal Blade</td>
+<td>Cleaver, Grayswandir</td>
 <td>axe 67%</td>
 <td>37% (21%)</td>
 </tr>
@@ -3554,7 +3548,7 @@ in five hold a named artifact at the end.</p>
 </tr>
 <tr>
 <td>Monk</td>
-<td>bare hands, or any artifact</td>
+<td>bare hands</td>
 <td>martial arts 89%</td>
 <td>cannot</td>
 </tr>
@@ -3584,8 +3578,8 @@ in five hold a named artifact at the end.</p>
 </tr>
 <tr>
 <td>Tourist</td>
-<td>Grayswandir, Vorpal Blade, Fire Brand</td>
-<td>dagger 38% (saber caps at Skilled)</td>
+<td>Grayswandir, Vorpal Blade</td>
+<td>dagger 38%</td>
 <td>80% (35%)</td>
 </tr>
 <tr>
@@ -3650,8 +3644,6 @@ not.</li>
 biggest, then Knights, Monks, Priests and Valkyries. A Valkyrie fails
 healing 13% against 31% for force bolt, so a fighter casts healing
 first.</li>
-<li><strong>A quarterstaff in hand</strong> helps, which suits
-Healers.</li>
 </ul>
 <p>Each successful cast trains the spell’s school by the spell’s level,
 so a level 3 spell trains three times as fast as force bolt. That is how
@@ -4951,16 +4943,11 @@ for sickness (lycanthropy is still cured).</p>
 - counted as the `sokocheat` conduct counter (insight.c:2219,
   topten.c:446) — affects the "Sokoban completion" achievement
 -->
-<p>Sokoban is a four-level boulder puzzle branch that goes <em>up</em>
-from its entrance. Each level has two possible layouts, chosen randomly.
-You push boulders onto pits to fill them and create a path to the next
-staircase. The penalty for cheating (squeezing past or stepping onto a
-boulder instead of pushing it, destroying boulders with a wand, force
-bolt, or pick-axe, or reading a scroll of earth in Sokoban) is a −1 Luck
-penalty per infraction, and it stacks. Digging walls doesn’t work in
-Sokoban: the rock is too hard. Flying and levitation don’t help either:
-<em>“Air currents pull you down…”</em> if you try to fly over an
-unfilled pit. Play fair.</p>
+<p>Sokoban is four levels of boulder puzzle, going up from its entrance.
+Each level has two layouts, chosen at random. Push boulders onto pits to
+fill them. Cheating costs a point of Luck each time (<a
+href="#sokoban-costs-luck">Luck</a>), and flying or levitating does not
+carry you over a pit.</p>
 <blockquote>
 <p><em>Solutions originally compiled by Boudewijn Waijers, with
 contributions by Jukka Lahtinen and others, for the steelypips.org
@@ -7672,14 +7659,12 @@ it costs an extra point of nutrition every other turn.</p>
 <h3>Charging</h3>
 <p>Ascenders read charging at a median of turn 30,000. The wand of death
 is the most common target after the magic marker, then the wand of
-wishing. Each recharge of a wand risks an explosion: none the first
-time, then about 1 in 340, 1 in 43, 1 in 13 and 1 in 5. The wand of
-wishing goes off on the second try, and a marker takes one recharge
-only: see <a href="#wishes-and-genocide">Wishes and genocide</a> and <a
-href="#the-marker">The marker</a>. Recharge when the wand is empty and
-use a blessed scroll: it leaves a wand of death with 4 to 8 charges. An
-uncursed scroll leaves 1 to 8, and charging a wand that still has
-charges wastes some.</p>
+wishing. Each recharge of a wand risks an explosion, from none the first
+time to about one in five by the fifth. A wand of wishing can be
+recharged once and a marker once: see <a
+href="#wishes-and-genocide">Wishes and genocide</a> and <a
+href="#the-marker">The marker</a>. Charge a wand when it is empty, with
+a blessed scroll: a wand of death comes back with 4 to 8 charges.</p>
 </section>
 <section id="wand-of-death" class="level3">
 <h3>Wand of death</h3>
@@ -7721,13 +7706,11 @@ corpse while satiated, drowning and lava. Genocide still kills you.</p>
 <h3>Polymorphing yourself</h3>
 <p>Both groups do it, 41% of ascenders and 49% of near-ascenders, and
 almost nobody has polymorph control, so the form is random. Each
-polymorph risks a system shock of up to 30 hit points (one chance in 20
-at Constitution 18, more below), and one in five makes you a “new man”:
-experience level shifted by up to two, hit points re-rolled. A large
-form bursts your body armor and cloak. Wear dragon scale mail and you
-become that dragon instead, with no shock; the mail turns back into
-scales. Magic resistance blocks polymorph traps: take it off to use one.
-For polymorphing objects, see <a
+polymorph risks a system shock of up to 30 hit points, and a large form
+bursts your body armor and cloak. Wear dragon scale mail and you become
+that dragon instead, with no shock; the mail turns back into scales.
+Magic resistance blocks polymorph traps: take it off to use one. For
+polymorphing objects, see <a
 href="#polypiling-and-the-other-pipelines">Polypiling and the other
 pipelines</a>.</p>
 </section>
@@ -8259,6 +8242,652 @@ Camps</td>
 </tr>
 </tbody>
 </table>
+</section>
+</section>
+<section id="what-that-message-means" class="level2">
+<h2>What that message means</h2>
+<!-- audit
+2026-12-27 sources and checks:
+- data/message-lookup.json holds the entries; tools/message_lookup_build.py checks each message needle against the NetHack 5.0 C source (src/*.c, dat/*.lua), records the file and line in the data file and in the comment inside brief/interactive/message-lookup.html, and refreshes the forty-message list below. Nothing about files or lines is shown to the reader.
+- Entries: 400, 40 of them in the list below; sounds from the level (sounds.c, hack.c, mkmaze.c), potions, scrolls, wands and engraving tests (potion.c, read.c, engrave.c, zap.c), prayer and altars (pray.c, priest.c), fountains, sinks, thrones, traps, doors, shops, corpses and delayed-death warnings (timeout.c, eat.c, trap.c, mhitu.c, shk.c, spell.c).
+- Companion passages used for candidates only; every message and meaning was read in the C source.
+- Validation: messages from 160 ascender and 60 near-ascender recording pieces (two random draws of pieces; first draw 55,673 and second draw 75,085 occurrences of notable messages). Notable: the "You hear / feel / smell / sense / notice" family, glow, vibrate and similar item-effect lines, in at least 3 pieces. First draw: 316 distinct notable messages; after adding entries for the frequent misses 99.3% of occurrences match well (top score 800 or more), 0.6% match weakly and 0.1% not at all (8 distinct messages, mostly monster-name variants). Second draw, checked after the entries were written and then used for a few more: 306 distinct, 99.1% match well, 0.3% not at all. Before the added entries the first draw matched well for 44.6% of occurrences.
+- Matching: case-insensitive; words are stemmed and a few synonyms are folded; a placeholder such as <armor> stands for one to six words; exact phrase first, then a message found inside the query or the query inside a message, then word overlap, then words in the meaning or the next step.
+- Not claimed: that every message in the game is here. Item names, monster names and numbers are matched as any words.
+-->
+<p>Type a sound, a glow or a feeling, or part of one, and the lookup
+gives the meaning and what to check next. Item names can be left out:
+<code>Your armor glows silver</code> finds every armor.</p>
+<!-- audit
+Built by tools/message_lookup_build.py from data/message-lookup.json: 400 entries.
+Every message string and meaning below was checked against the NetHack 5.0 C source (src/*.c and dat/*.lua); the
+file:line is the first place the quoted text occurs. Placeholders in angle brackets match any words.
+Matcher: case-insensitive phrase match first (the entry inside the query, the query inside an entry),
+then word overlap with light stemming and a few synonyms, then words in the meaning text.
+you-hear-a-strange-wind [level sound]: sounds.c:190
+you-hear-bubbling-water [level sound]: sounds.c:215
+you-hear-a-slow-drip [level sound]: sounds.c:222
+you-hear-the-tones-of-courtly-conversati [level sound]: sounds.c:36
+you-hear-mosquitoes [level sound]: sounds.c:232
+you-hear-someone-counting-gold-coins [level sound]: sounds.c:257
+you-hear-someone-searching [level sound]: sounds.c:261
+you-hear-the-footsteps-of-a-guard-on-pat [level sound]: sounds.c:270
+you-hear-a-low-buzzing [level sound]: dokick.c:1141, sounds.c:71
+you-suddenly-realize-it-is-unnaturally-q [level sound]: sounds.c:98
+you-hear-a-sound-reminiscent-of-an-eleph [level sound]: sounds.c:121
+you-hear-blades-being-honed [level sound]: sounds.c:288
+you-hear-someone-cursing-shoplifters [level sound]: sounds.c:322
+you-hear-someone-praising-god [level sound]: sounds.c:149
+you-hear-crashing-rock [level sound]: dig.c:1470
+you-hear-a-nearby-zap [level sound]: muse.c:179
+you-hear-a-chugging-sound [level sound]: muse.c:300
+you-hear-a-bugle-playing-reveille [level sound]: muse.c:845
+you-hear-a-horn-being-played-nearby [level sound]: muse.c:207
+you-hear-a-slurping-sound [level sound]: mon.c:1627
+you-hear-a-crunching-sound [level sound]: mon.c:1513
+you-hear-rumbling-nearby [level sound]: trap.c:3328
+you-hear-a-rumbling-stop-abruptly [level sound]: trap.c:3474
+you-hear-a-scream-thief [level sound]: dokick.c:1621, shk.c:3865
+you-hear-a-door-open [level sound]: monmove.c:1589
+you-hear-some-noises [level sound]: mhitm.c:35
+you-hear-a-loud-click [level sound]: trap.c:1201
+you-hear-a-deafening-roar [level sound]: trap.c:4340
+you-hear-angry-shouting [level sound]: vault.c:875
+you-hear-the-shrill-sound-of-guards-whis [level sound]: mon.c:5754
+you-hear-someone-muttering-an-incantatio [level sound]: shk.c:4571
+you-hear-the-howling-of-the-cwnannwn [level sound]: hack.c:4240
+you-hear-a-wolf-howling-at-the-moon [level sound]: were.c:36
+you-hear-a-loud-splash [level sound]: dbridge.c:795
+you-hear-the-rumble-of-distant-thunder [level sound]: mon.c:3708
+you-hear-a-faint-chime [level sound]: spell.c:257
+you-have-a-peculiar-feeling-for-a-moment [potion]: mhitm.c:10, mon.c:3101, mon.c:3564
+you-have-a-strange-feeling-for-a-moment- [potion]: potion.c:1461
+ulch-this-makes-you-feel-mediocre [potion]: potion.c:650
+wow-this-makes-you-feel-good [potion]: fountain.c:257, potion.c:658
+you-perceive-yourself [potion]: potion.c:708
+you-have-an-uneasy-feeling [potion]: potion.c:799
+you-rise-up-through-the-ceiling [potion]: potion.c:1104
+you-have-an-uneasy-feeling-2 [potion]: potion.c:1107
+this-tastes-like-water [potion]: potion.c:720
+this-burns-like-acid [potion]: potion.c:729, potion.c:758
+you-feel-full-of-awe [potion]: potion.c:749
+you-feel-quite-proud-of-yourself [potion]: potion.c:741
+you-feel-full-of-dread [potion]: potion.c:762
+ooph-this-tastes-like-liquid-fire [potion]: potion.c:774
+you-pass-out [potion]: potion.c:788
+yecch-this-tastes-rotten [potion]: potion.c:848
+this-tastes-like-10-real-fruit-all-natur [potion]: potion.c:853
+for-some-reason-you-feel-your-presence-i [potion]: potion.c:831
+gee-all-of-a-sudden-you-can-t-see-yourse [potion]: potion.c:475
+you-can-see-through-yourself-but-you-are [potion]: potion.c:875
+you-are-motionlessly-suspended [potion]: mcastu.c:758, potion.c:889
+you-stiffen-momentarily [potion]: potion.c:884, potion.c:2050
+you-suddenly-fall-asleep [potion]: potion.c:907
+you-yawn [potion]: potion.c:905, potion.c:2061, timeout.c:273
+you-feel-lonely [potion]: potion.c:944
+you-feel-threatened [potion]: detect.c:820
+yecch-this-stuff-tastes-like-poison [potion]: potion.c:966
+you-are-shocked-back-to-your-senses [potion]: potion.c:1008
+huh-what-where-am-i [potion]: potion.c:1021
+ulch-that-potion-tasted-foul [potion]: potion.c:1033
+your-quickness-feels-very-natural [potion]: potion.c:1067
+you-are-suddenly-moving-much-faster [potion]: potion.c:2922
+your-legs-get-new-energy [potion]: potion.c:2924
+you-float-up-out-of-the-pit [potion]: trap.c:3943
+you-hit-your-head-on-the-ceiling [potion]: potion.c:1202
+you-feel-better [potion]: potion.c:1146
+magical-energies-course-through-your-bod [potion]: potion.c:1231
+ahh-a-refreshing-drink [potion]: potion.c:1266
+this-burns [potion]: potion.c:1305, potion.c:1698
+you-have-a-momentary-vision [potion]: potion.c:2025
+some-vapor-passes-harmlessly-around-you [potion]: potion.c:1948
+the-mixture-bubbles-then-clears [potion]: potion.c:2579
+this-bottle-turns-out-to-be-empty [potion]: potion.c:486
+in-a-cloud-of-smoke-a-djinni-emerges [potion]: muse.c:112, potion.c:2826
+you-are-frightened-to-death-and-unable-t [potion]: potion.c:496, priest.c:532
+a-cloud-of-darkness-falls-upon-you [potion]: potion.c:305
+you-can-see-again [potion]: do_wear.c:1528, potion.c:282
+you-feel-much-less-nauseated-now [potion]: potion.c:254
+your-armor-glows-silver-for-a-moment [scroll]: read.c:1259
+your-armor-glows-silver-for-a-while [scroll]: read.c:1259
+your-armor-glows-black-for-a-moment [scroll]: read.c:1258
+your-armor-violently-glows-silver-for-a- [scroll]: read.c:1181
+your-armor-suddenly-vibrates-unexpectedl [scroll]: read.c:1288, wield.c:1045
+your-skin-glows-then-fades [scroll]: read.c:1129
+your-armor-is-covered-by-a-shimmering-go [scroll]: read.c:1146, read.c:1650
+your-armor-looks-as-good-as-new [scroll]: read.c:1154
+your-weapon-glows-blue-for-a-moment [scroll]: wield.c:1014
+your-weapon-violently-glows-blue-for-a-w [scroll]: wield.c:1003, wield.c:1014
+your-weapon-glows-black-for-a-moment [scroll]: wield.c:1014
+your-hands-twitch [scroll]: wield.c:941
+your-weapon-suddenly-vibrates-unexpected [scroll]: read.c:1288, wield.c:1045
+your-weapon-is-covered-by-a-shimmering-g [scroll]: read.c:1651
+you-feel-like-someone-is-helping-you [scroll]: read.c:1500
+the-scroll-disintegrates [scroll]: read.c:1506
+you-have-found-a-scroll-of-genocide [scroll]: read.c:1732
+wiped-out-all-monsters [scroll]: read.c:2751
+a-thunderous-voice-booms [scroll]: read.c:2920
+sent-in-monsters [scroll]: read.c:3011
+this-is-a-charging-scroll [scroll]: read.c:1816
+you-feel-charged-up [scroll]: read.c:1804
+you-have-a-feeling-of-loss [scroll]: read.c:1003
+who-was-that-maud-person-anyway [scroll]: read.c:1843
+your-mind-releases-itself-from-mundane-c [scroll]: read.c:1838
+oh-look-what-a-pretty-fire-in-your-hands [scroll]: read.c:1877
+the-scroll-catches-fire-and-you-burn-you [scroll]: read.c:1884
+the-scroll-erupts-in-a-tower-of-flame [scroll]: muse.c:1969, read.c:1908
+this-is-a-scroll-of-fire [scroll]: read.c:1895
+you-feel-guilty [scroll]: eat.c:1380, read.c:1984
+you-are-being-punished-for-your-misbehav [scroll]: read.c:3030
+your-iron-ball-gets-heavier [scroll]: read.c:3032
+you-have-found-a-scroll-of-stinking-clou [scroll]: read.c:1999
+this-scroll-seems-to-be-blank [scroll]: read.c:2010
+this-is-an-identify-scroll [scroll]: read.c:2077
+you-re-not-carrying-anything-to-be-ident [scroll]: read.c:2096
+a-map-coalesces-in-your-mind [scroll]: read.c:2142
+unfortunately-you-can-t-grasp-the-detail [scroll]: read.c:2151
+your-mind-is-filled-with-crazy-lines [scroll]: read.c:2113
+you-sense-a-lack-of-food-nearby [scroll]: detect.c:525
+you-feel-materially-poor [scroll]: detect.c:402
+you-feel-very-greedy-and-sense-gold [scroll]: detect.c:468
+you-feel-entrapped [scroll]: detect.c:998
+your-toes-stop-itching [scroll]: detect.c:1081
+tiny-lights-sparkle-in-the-air-momentari [scroll]: read.c:1780
+the-neighborhood-is-friendlier [scroll]: read.c:1713
+nothing-interesting-happens [scroll]: read.c:1710
+the-ceiling-rumbles-above-you [scroll]: read.c:1937
+you-hear-rumbling [scroll]: read.c:1934
+you-feel-a-wrenching-sensation [scroll]: sit.c:190, spell.c:138, teleport.c:1505
+a-mysterious-force-prevents-you-from-tel [scroll]: teleport.c:855
+you-feel-disoriented-for-a-moment [scroll]: teleport.c:866
+you-feel-very-disoriented-for-a-moment [scroll]: artifact.c:1922, dog.c:839, muse.c:896
+you-feel-disoriented [scroll]: teleport.c:1564
+you-briefly-feel-centered [scroll]: teleport.c:1562
+where-do-you-want-to-be-teleported [scroll]: teleport.c:882
+the-engraving-on-the-floor-vanishes [engraving]: engrave.c:670, engrave.c:678
+the-bugs-on-the-floor-stop-moving [engraving]: engrave.c:654
+the-bugs-on-the-floor-slow-down [engraving]: engrave.c:608
+the-bugs-on-the-floor-speed-up [engraving]: engrave.c:614
+the-floor-is-riddled-by-bullet-holes [engraving]: engrave.c:646
+the-wand-unsuccessfully-fights-your-atte [engraving]: engrave.c:604
+a-few-ice-cubes-drop-from-the-wand [engraving]: engrave.c:661
+flames-fly-from-the-wand [engraving]: engrave.c:716
+lightning-arcs-from-the-wand [engraving]: engrave.c:727
+gravel-flies-up-from-the-floor [engraving]: engrave.c:704
+ice-chips-fly-up-from-the-ice-surface [engraving]: engrave.c:700
+you-hear-drilling [engraving]: engrave.c:694
+you-feel-the-wand-heat-up [engraving]: engrave.c:715
+you-hear-crackling [engraving]: engrave.c:731
+you-can-t-engrave-with-such-a-large-obje [engraving]: engrave.c:770
+you-would-only-make-a-small-smudge-on-th [engraving]: engrave.c:1021
+your-weapon-gets-dull [engraving]: engrave.c:1347, engrave.c:1355
+you-feel-a-sudden-rush-of-air [wand]: zap.c:589
+you-probe-beneath-the-floor [wand]: zap.c:3257
+boing [wand]: muse.c:1616, muse.c:1635, zap.c:200
+the-missiles-bounce [wand]: zap.c:2795
+you-irradiate-yourself-with-pure-energy- [wand]: zap.c:2898
+you-feel-much-better [wand]: zap.c:2913
+you-feel-rather-itchy-under-your-cloak [wand]: potion.c:817, zap.c:2833
+you-feel-self-knowledgeable [wand]: fountain.c:288, zap.c:2527
+the-feeling-subsides [wand]: fountain.c:292, zap.c:2530
+you-feel-guilty-about-damaging-such-a-hi [wand]: zap.c:5599
+the-engraving-now-reads [engraving]: engrave.c:1079
+the-wand-is-too-worn-out-to-engrave [engraving]: engrave.c:814
+the-wand-glows-violently-then-turns-to-d [engraving]: engrave.c:1089
+you-wrest-one-last-charge-from-the-worn- [wand]: zap.c:2519
+the-wand-glows-and-fades [wand]: zap.c:2655
+you-hear-a-crumbling-sound [wand]: zap.c:2285, zap.c:2295
+you-are-surrounded-by-a-shimmering-light [prayer]: pray.c:2268
+you-feel-that-god-is-well-pleased [prayer]: pray.c:1078
+you-feel-that-god-is-displeased [prayer]: pray.c:729
+thou-hast-strayed-from-the-path [prayer]: pray.c:740
+a-black-glow-surrounds-you [prayer]: pray.c:756
+thou-durst-call-upon-me [prayer]: pray.c:769
+suddenly-a-bolt-of-lightning-strikes-you [prayer]: pray.c:627
+you-feel-like-you-are-falling-apart [prayer]: pray.c:2299
+since-you-are-in-gehennom-god-can-t-help [prayer]: pray.c:2308
+you-hear-diabolical-laughter-all-around- [prayer]: pray.c:2283
+the-very-idea-of-praying-to-a-lawful-god [prayer]: pray.c:2134
+you-feel-a-hopeful-feeling [prayer]: pray.c:2076
+you-have-a-feeling-of-reconciliation [prayer]: pray.c:2083
+you-glimpse-a-four-leaf-clover-at-your-f [prayer]: pray.c:2116
+you-have-a-feeling-of-inadequacy [prayer]: pray.c:2056
+god-seems-slightly-mollified [prayer]: pray.c:2040
+you-feel-partially-absolved [prayer]: pray.c:2064
+you-feel-the-power-of-god-increase [prayer]: pray.c:1665
+god-rejects-your-sacrifice [prayer]: pray.c:1651
+you-hear-a-nearby-thunderclap [prayer]: pray.c:1612
+you-see-an-image-of-artifact-and-a-voice [prayer]: pray.c:1315
+your-weapon-softly-glows-amber [prayer]: pray.c:363, pray.c:378, pray.c:379
+you-are-surrounded-by-a-golden-glow [prayer]: pray.c:1248
+you-are-surrounded-by-a-light-blue-aura [prayer]: pray.c:1195, pray.c:1290, pray.c:1409
+your-stomach-feels-content [prayer]: pray.c:409
+you-feel-in-good-health-again [prayer]: pray.c:546
+looks-like-you-are-back-in-kansas [prayer]: pray.c:588
+you-feel-much-slimmer [prayer]: pray.c:390, timeout.c:898
+your-shape-becomes-uncertain [prayer]: pray.c:499
+your-item-are-no-longer-slippery [prayer]: fountain.c:568, pray.c:357
+thou-shalt-be-my-envoy-of-balance [prayer]: pray.c:841
+you-feel-unworthy [prayer]: pray.c:988, sit.c:329
+you-have-a-strong-feeling-that-god-is-an [prayer]: pray.c:1640
+you-feel-the-air-around-you-grow-charged [prayer]: pray.c:1515
+you-sense-a-conflict-between-god-and-god [prayer]: pray.c:1660
+unluckily-you-feel-the-power-of-god-decr [prayer]: pray.c:1687
+an-endless-stream-of-snakes-pours-forth [fountain]: fountain.c:45
+you-hear-hissing [fountain]: fountain.c:49, uhitm.c:4226
+you-unleash-a-water-demon [fountain]: fountain.c:72
+you-feel-the-presence-of-evil [fountain]: fountain.c:74
+you-attract-a-water-nymph [fountain]: fountain.c:102
+the-fountain-bubbles-furiously-for-a-mom [fountain]: fountain.c:58, fountain.c:88
+you-spot-a-gem-in-the-sparkling-waters [fountain]: fountain.c:168
+a-feeling-of-loss-comes-over-you [fountain]: fountain.c:473
+the-water-glows-for-a-moment [fountain]: fountain.c:470
+you-lost-some-of-your-gold-in-the-founta [fountain]: fountain.c:524
+the-water-is-foul-you-gag-and-vomit [fountain]: fountain.c:295
+the-water-is-contaminated [fountain]: fountain.c:300
+this-water-s-no-good [fountain]: fountain.c:321
+you-see-an-image-of-someone-stalking-you [fountain]: fountain.c:345
+this-water-gives-you-bad-breath [fountain]: fountain.c:371
+the-fountain-dries-up [fountain]: fountain.c:227
+you-are-granted-an-insight [throne]: sit.c:195
+you-take-a-sip-of-very-cold-water [sink]: fountain.c:606
+you-find-a-ring-in-the-sink [sink]: fountain.c:653
+you-undergo-a-freakish-metamorphosis [sink]: fountain.c:683
+you-drop-ring-down-the-drain [sink]: do.c:504
+you-thought-your-ring-got-lost-in-the-si [sink]: do.c:508
+the-sink-quivers-upward-for-a-moment [sink]: do.c:518
+you-smell-rotten-fruit [sink]: do.c:521
+several-flies-buzz-angrily-around-the-si [sink]: do.c:524
+static-electricity-surrounds-the-sink [sink]: do.c:528
+you-hear-loud-noises-coming-from-the-dra [sink]: do.c:532
+the-water-flow-seems-fixed [sink]: do.c:535
+the-water-flow-seems-stronger-now [sink]: do.c:538, do.c:543
+the-water-flow-seems-greater-now [sink]: do.c:538, do.c:543
+the-water-flow-hits-the-drain [sink]: do.c:548
+the-water-s-force-seems-greater-now [sink]: do.c:553
+suddenly-items-vanish-from-the-sink [sink]: do.c:563
+the-sink-vanishes [sink]: do.c:579
+the-sink-looks-as-good-as-new [sink]: do.c:599
+you-don-t-see-anything-happen-to-the-sin [sink]: do.c:602
+you-see-the-ring-slide-right-down-the-dr [sink]: do.c:605
+you-see-some-air-in-the-sink [sink]: do.c:608
+the-hot-water-faucet-flashes-brightly-fo [sink]: do.c:615, do.c:619
+the-sink-glows-silver-for-a-moment [sink]: do.c:626, do.c:630
+the-sink-glows-white-for-a-moment [sink]: do.c:626, do.c:630
+the-sink-looks-like-it-is-being-beamed-a [sink]: do.c:633
+you-hear-the-ring-bouncing-down-the-drai [sink]: do.c:647
+the-sink-backs-up-leaving-ring [sink]: do.c:650
+you-are-slowing-down [danger]: timeout.c:129
+you-are-turning-a-little-green [danger]: timeout.c:381
+you-feel-deathly-sick [danger]: potion.c:154
+your-illness-feels-worse [danger]: timeout.c:317
+you-are-feeling-mildly-nauseated [danger]: timeout.c:189
+you-find-it-hard-to-breathe [danger]: timeout.c:279
+your-neck-is-becoming-constricted [danger]: timeout.c:287
+it-constricts-your-throat [danger]: do_wear.c:1044
+you-float-slightly-lower [danger]: timeout.c:348
+you-feel-feverish [danger]: uhitm.c:4282
+you-feel-a-strange-vibration-under-your- [status]: hack.c:3079
+you-have-a-sad-feeling-for-a-moment-then [danger]: mon.c:3101, mon.c:3564
+you-cannibal-you-will-regret-this [danger]: eat.c:781
+you-feel-that-eating-the-dog-was-a-bad-i [danger]: eat.c:822
+ulch-that-corpse-was-tainted [danger]: eat.c:1899
+it-must-have-died-too-long-ago-to-be-saf [danger]: eat.c:1916
+blecch-rotten-food [danger]: eat.c:1815
+you-don-t-feel-very-well [danger]: eat.c:853, uhitm.c:3569
+you-feel-rather-lightheaded [danger]: eat.c:1821
+you-are-beginning-to-feel-hungry [danger]: eat.c:3476
+you-are-beginning-to-feel-weak [danger]: eat.c:3476, eat.c:3495
+you-faint-from-lack-of-food [danger]: eat.c:3422
+you-choke-over-your-food [danger]: eat.c:274
+you-feel-a-momentary-chill [corpse]: eat.c:1014
+you-feel-wide-awake [corpse]: eat.c:1021, eat.c:2366
+you-feel-full-of-hot-air [corpse]: eat.c:1028
+you-feel-very-firm [corpse]: eat.c:1035, mon.c:1745
+your-health-currently-feels-amplified [corpse]: eat.c:1045
+you-feel-healthy [corpse]: eat.c:1052, eat.c:2701, mon.c:1751
+you-feel-very-jumpy [corpse]: eat.c:1059
+you-feel-in-control-of-yourself [corpse]: eat.c:1067
+you-feel-a-strange-mental-acuity [corpse]: eat.c:1075
+you-feel-less-concerned-about-being-harm [corpse]: eat.c:1086
+you-feel-a-mild-buzz [corpse]: eat.c:1119
+you-seem-faster [corpse]: eat.c:1234
+your-velocity-suddenly-seems-very-uncert [corpse]: eat.c:1228
+you-feel-momentarily-different [corpse]: eat.c:1249, trap.c:2488
+you-feel-hidden [corpse]: eat.c:1169
+your-body-takes-on-a-strange-transparenc [corpse]: artifact.c:2223, eat.c:2306
+you-feel-less-jumpy [status]: sit.c:652
+a-board-beneath-you-squeaks-loudly [trap]: trap.c:1432
+a-bear-trap-closes-on-your-foot [trap]: trap.c:1513
+a-cloud-of-gas-puts-you-to-sleep [trap]: trap.c:1574
+a-gush-of-water-hits-you-on-the-head [trap]: trap.c:80, trap.c:1612, trap.c:1616
+a-tower-of-flame-erupts-from-the-floor [trap]: trap.c:79, trap.c:1748, trap.c:1752
+you-smell-smoke [trap]: trap.c:1810, trap.c:4570
+a-trap-door-opens-up-under-you [trap]: trap.c:626
+you-are-caught-in-a-spider-web [trap]: trap.c:2144
+you-are-caught-in-a-magical-explosion [trap]: trap.c:2303
+you-are-momentarily-blinded-by-a-flash-o [trap]: trap.c:4329
+a-lethargic-aura-surrounds-your-iron-sho [trap]: trap.c:2337
+you-feel-a-change-coming-over-you [trap]: sit.c:332, trap.c:2494
+kaablamm-you-triggered-a-land-mine [trap]: trap.c:2573
+you-trigger-a-rolling-boulder-trap [trap]: trap.c:2670
+this-door-is-locked [door]: lock.c:875
+shopkeeper-name-welcome-to-name-s-shop [shop]: shk.c:844
+will-you-please-leave-your-pick-axe-outs [shop]: shk.c:885
+shopkeeper-is-combing-through-his-invent [shop]: shk.c:838
+shopkeeper-mutters-imprecations-against- [shop]: shk.c:835
+be-careful-sir-or-you-might-fall-through [shop]: shk.c:5049
+shopkeeper-do-not-damage-the-floor-here [shop]: shk.c:5052
+thank-you-for-shopping-in-name-s-shop [shop]: shk.c:2014
+you-owe-name-n-zorkmids [shop]: shk.c:1958
+name-please-pay-before-leaving [shop]: shk.c:610
+you-are-a-thief [shop]: dokick.c:1619, shk.c:3862
+you-owe-name-n-zorkmids-for-it [shop]: shk.c:3855
+you-hear-a-mumbled-curse [level sound]: mcastu.c:83
+you-hear-a-whoosh [level sound]: mkmaze.c:1513
+you-hear-nothing-special [level sound]: apply.c:468
+you-hear-a-hollow-sound-this-must-be-a-s [level sound]: apply.c:311
+you-hear-a-monster-behind-the-boulder [level sound]: hack.c:466
+you-hear-a-boulder-fall [level sound]: do.c:251
+you-hear-a-note-squeak-in-the-distance [level sound]: trap.c:1468
+you-hear-groans-and-moans-everywhere [level sound]: do.c:1869
+you-hear-a-monster-reading-a-scroll-of-t [level sound]: muse.c:281, read.c:1482
+you-hear-someone-summoning-something-and [level sound]: mcastu.c:696
+you-hear-a-rushing-noise-nearby [level sound]: mhitu.c:866
+you-hear-several-slurping-sounds [level sound]: mon.c:1645
+you-feel-a-bit-steadier-now [status]: potion.c:117
+you-feel-less-confused-now [status]: potion.c:98
+you-stagger [status]: pickup.c:1992, pickup.c:2013, potion.c:124
+you-feel-slightly-dizzy [status]: teleport.c:1483
+you-feel-yourself-speed-up [status]: do_wear.c:224
+you-feel-more-experienced [status]: exper.c:315
+you-feel-strong [status]: attrib.c:664, dig.c:1307, eat.c:3043
+you-feel-full-of-energy [status]: allmain.c:617
+you-feel-more-confident-in-your-weapon-s [status]: weapon.c:78
+you-feel-an-unseen-monster [status]: detect.c:2005
+you-sense-the-presence-of-monsters [status]: detect.c:844
+you-feel-that-monsters-are-aware-of-your [status]: mcastu.c:827
+you-feel-vaguely-nervous [status]: wizard.c:793
+you-feel-a-malignant-aura-surround-you [status]: sit.c:574
+you-feel-your-life-force-draining-away [status]: uhitm.c:3870
+you-feel-the-amulet-draining-your-energy [status]: spell.c:1291
+you-feel-sluggish [status]: trap.c:2374
+you-feel-your-magical-energy-drain-away [status]: trap.c:5224
+you-feel-mildly-hot [status]: mhitu.c:1521
+you-feel-momentarily-weakened [status]: mcastu.c:471
+you-feel-very-attracted-to-monster [status]: mhitu.c:2008
+you-feel-somehow-out-of-place [throne]: sit.c:214
+you-smell-a-monster [status]: mon.c:5877
+you-sense-a-faint-wave-of-psychic-energy [status]: monmove.c:590
+you-have-a-forbidding-feeling [status]: priest.c:490
+you-experience-a-sense-of-peace [status]: priest.c:481
+you-have-an-uncanny-feeling [status]: hack.c:3691
+you-enter-an-opulent-throne-room [status]: hack.c:3678
+you-arrive-at-the-valley-of-the-dead [status]: do.c:1863
+the-candelabrum-of-invocation-glows-with [status]: hack.c:3083
+the-book-of-the-dead-glows-a-strange-dar [status]: trap.c:6899, zap.c:5832
+you-produce-a-strange-whistling-sound [wand]: apply.c:472
+you-produce-a-high-whistling-sound [wand]: apply.c:486
+your-wand-glows-briefly [wand]: read.c:17, read.c:667, read.c:793
+your-item-glows-with-a-light-blue-aura [wand]: potion.c:1521
+the-potions-on-the-altar-glow-light-blue [prayer]: pray.c:1405
+you-hear-a-rumbling-noise [level sound]: timeout.c:1891
+what-a-strange-feeling [level sound]: air.lua:13
+you-smell-a-peculiar-odor [potion]: dothrow.c:2508
+you-feel-as-if-you-need-some-help [status]: mcastu.c:832
+you-feel-cured-what-a-relief [status]: potion.c:172
+you-feel-that-monsters-have-difficulty-p [status]: do_wear.c:175
+you-feel-rather-light-headed [status]: eat.c:1821
+you-feel-an-unexpected-draft [status]: dig.c:1515
+what-a-strange-direction [status]: cmd.c:4109
+you-feel-like-you-are-being-watched [status]: priest.c:509
+you-sense-something-below-your-feet [status]: dungeon.c:1562
+the-pipes-vibrate-noisily [status]: dokick.c:1204
+you-feel-shuddering-vibrations [status]: zap.c:3425
+you-feel-aggravated-at-monster [status]: muse.c:2641
+you-sense-alarm-hostility-and-excitement [level sound]: astral.lua:12
+you-see-a-gas-cloud-dissipate [level sound]: region.c:469
+you-feel-weak [status]: attrib.c:1058
+you-feel-quick [status]: attrib.c:1052
+your-arm-tingles [status]: zap.c:4986
+the-altar-glows-white [prayer]: pray.c:1674
+you-feel-a-malignant-aura-surround-the-m [status]: sit.c:574
+the-wall-glows-then-fades [wand]: dig.c:1694
+you-hear-the-rattle-of-battle-gear-being [level sound]: music.c:183
+you-feel-heavier [status]: trap.c:4117
+you-hear-a-masticating-sound [level sound]: mon.c:1706
+you-hear-a-blast [level sound]: explode.c:446
+you-hear-a-loud-crash [level sound]: trap.c:3522
+you-hear-a-low-hum [level sound]: trap.c:4361
+you-hear-a-clanging-sound [level sound]: read.c:2376
+you-hear-a-crackling-sound [level sound]: zap.c:5291
+you-hear-a-shattering-noise [level sound]: do.c:350
+you-hear-a-muffled-shatter [level sound]: dokick.c:456, dokick.c:1737
+you-hear-a-monster-crash-through-the-flo [level sound]: muse.c:964
+-->
+<style>
+.msglookup{margin:1.2em 0;font-size:16px}
+.msglookup input{width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border:1px solid #c4a882;background:#fffdf8;color:#1a1a1a;border-radius:3px}
+.msglookup input:focus{outline:2px solid #6b2c2c;outline-offset:1px}
+.msglookup .ml-ex{margin:8px 0 0;font-size:14px;color:#6b6358}
+.msglookup .ml-ex button,.msglookup .ml-more{font:inherit;font-size:14px;padding:2px 8px;margin:3px 6px 3px 0;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;cursor:pointer}
+.msglookup .ml-ex button:hover,.msglookup .ml-more:hover{background:#6b2c2c;color:#fff}
+.msglookup .ml-card{margin:10px 0;padding:8px 12px;border:1px solid #d9ccb4;border-left:4px solid #8a8478;background:#fffdf8;border-radius:3px}
+.msglookup .ml-card.ml-urgent{border-left-color:#6b2c2c}
+.msglookup .ml-top{margin-bottom:2px;font-size:13px}
+.msglookup .ml-tag{display:inline-block;padding:0 7px;border:1px solid #c4a882;border-radius:9px;background:#f5f0e8;color:#4a443a}
+.msglookup .ml-warn{display:inline-block;margin-left:6px;padding:0 7px;border-radius:9px;background:#6b2c2c;color:#fff}
+.msglookup .ml-msg{font-style:italic;color:#1a1a1a}
+.msglookup .ml-mean{margin-top:3px}
+.msglookup .ml-next{margin-top:3px;color:#4a443a}
+.msglookup .ml-none{margin:10px 0;color:#6b6358}
+@media print{.msglookup{display:none}}
+</style>
+<div class="msglookup" id="msglookup" hidden>
+<input type="search" placeholder="Type a message or a few words of it, such as: strange wind" aria-label="Message to look up" autocomplete="off">
+<div class="ml-ex">Try: <button type="button" data-q="strange wind">strange wind</button> <button type="button" data-q="strange vibration">strange vibration</button> <button type="button" data-q="sad feeling">sad feeling</button> <button type="button" data-q="fountain bubbles">fountain bubbles</button> <button type="button" data-q="glows silver">glows silver</button> <button type="button" data-q="wrenching sensation">wrenching sensation</button> <button type="button" data-q="door is locked">door is locked</button> <button type="button" data-q="counting money">counting money</button> <button type="button" data-q="smell smoke">smell smoke</button> <button type="button" data-q="you hear a chugging sound">you hear a chugging sound</button></div>
+<div class="ml-res" aria-live="polite"></div>
+</div>
+<script>
+/*MATCHER*/
+var STOP={the:1,a:1,an:1,of:1,in:1,on:1,at:1,to:1,you:1,your:1,is:1,are:1,it:1,and:1,for:1,with:1,be:1,as:1,that:1,this:1,some:1,from:1,by:1,out:1,up:1,its:1,into:1,i:1,my:1,me:1,was:1,were:1,just:1,then:1,there:1,here:1,msg:1};
+var SYN={money:['gold','coins','coin','cash'],gold:['coins','coin','money'],coins:['gold','money'],sound:['noise'],noise:['sound','noises'],noises:['noise','sound'],armour:['armor'],armor:['armour'],
+ weird:['strange'],odd:['strange'],unusual:['strange'],eerie:['strange'],strange:['odd','weird'],shines:['glows'],shining:['glows'],gleams:['glows'],glowing:['glows'],glow:['glows'],glows:['glow'],
+ vibrating:['vibration'],vibrate:['vibration'],vibrates:['vibration'],shake:['vibration','rumbling'],shakes:['vibration','rumbling'],tremor:['vibration','rumbling'],
+ wind:['breeze','wind'],breeze:['wind'],cursing:['curse','cursed'],cursed:['cursing','curse'],curse:['cursing','cursed'],
+ smoke:['smoke','fire','burn'],burning:['fire','burn'],flames:['flame','fire'],fire:['flames','flame'],locked:['locked','lock'],lock:['locked'],stuck:['locked','resists'],
+ wail:['wailing','howling'],howl:['howling'],howls:['howling'],scream:['scream','shrill'],sad:['sad'],pet:['pet','dog','kitten'],dog:['pet'],kitten:['pet'],cat:['pet'],
+ hungry:['hunger','hungry'],hunger:['hungry'],starving:['weak','faint'],dizzy:['dizzy','confused'],teleport:['teleportation','teleporting'],teleported:['teleportation'],
+ poison:['poisonous','poisoned'],slime:['slime','green'],stone:['stoning','stone'],stoned:['stone'],petrified:['stone'],money:['gold'],cash:['gold'],register:['register'],
+ shopkeeper:['shop','shopkeeper'],shopkeepers:['shop'],priest:['temple'],temple:['temple'],bees:['beehive','bees'],zoo:['zoo'],graveyard:['morgue','graveyard'],morgue:['graveyard']};
+function stem(w){if(w.length>5&&/ing$/.test(w))return w.slice(0,-3);if(w.length>4&&/ed$/.test(w))return w.slice(0,-2);if(w.length>4&&/es$/.test(w))return w.slice(0,-2);if(w.length>3&&/s$/.test(w)&&!/ss$/.test(w))return w.slice(0,-1);return w;}
+function norm(s){return s.toLowerCase().replace(/[\u2019\u2018]/g,"'").replace(/<[^>]*>/g,' \u0001 ').replace(/[^a-z0-9'\u0001]+/g,' ').replace(/\s+/g,' ').replace(/^ | $/g,'');}
+function words(s){return norm(s).split(' ').filter(function(w){return w;});}
+function content(ws){return ws.filter(function(w){return w!=='\u0001'&&!STOP[w]&&w.length>1;});}
+function prep(entries){
+  return entries.map(function(e){
+    var vs=e.msgs.map(function(m){var n=norm(m),ws=n.split(' ').filter(Boolean);
+      return {raw:m,n:n,ws:ws,cs:content(ws).map(stem)};});
+    var all=[];vs.forEach(function(v){all=all.concat(v.cs);});
+    var side=content(words(e.meaning+' '+e.tag+' '+e.next)).map(stem);
+    return {e:e,vs:vs,all:all,side:side};});
+}
+function expand(q){return q.map(function(w){var s=[stem(w)];(SYN[w]||[]).forEach(function(x){s.push(stem(x));});return s;});}
+/* Does the variant token list vt (from vi) line up with the query tokens qt (from qi)?  A placeholder stands for 1 to 4 words.
+   whole=true: every variant token must be used (the entry is inside the query); whole=false: every query token must be used
+   (the query is a piece of the entry).  Returns the number of literal words that matched, or -1. */
+function align(vt,qt,vi,qi,whole,pw){
+  if(whole){if(vi===vt.length)return 0;if(qi===qt.length)return -1;}
+  else{if(qi===qt.length)return (pw&&vi<vt.length)?-1:0;if(vi===vt.length)return -1;}
+  if(vt[vi]==='\u0001'){var best=-1;for(var k=1;k<=6;k++){
+      if(!whole&&qi+k>qt.length){if(vi+1===vt.length&&best<0)best=0;break;}
+      if(qi+k<=qt.length){var r=align(vt,qt,vi+1,qi+k,whole,true);if(r>best)best=r;}}
+    return best;}
+  if(qi<qt.length&&vt[vi]===qt[qi]){var r2=align(vt,qt,vi+1,qi+1,whole,false);return r2<0?-1:r2+1;}
+  return -1;
+}
+function anywhere(vt,qt,whole){
+  var need=Math.min(2,qt.length),i,j,r;
+  if(whole){for(j=0;j<qt.length;j++){r=align(vt,qt,0,j,true);if(r>=2)return true;}return false;}
+  for(i=0;i<vt.length;i++){r=align(vt,qt,i,0,false,false);if(r>=need)return true;}return false;
+}
+function score(p,qn,qw){
+  var qc=content(qw),best=0,bv=0,qs=expand(qc),i,v;
+  if(!qn)return null;
+  for(i=0;i<p.vs.length;i++){v=p.vs[i];var s=0;
+    if(v.n===qn)s=1000;
+    else if(v.ws.length>=3&&anywhere(v.ws,qw,true))s=950;
+    else if((qw.length>=2||qn.length>=4)&&anywhere(v.ws,qw,false))s=800+150*qw.length/v.ws.length;
+    if(!s&&qc.length){var hit=0;qs.forEach(function(alts){if(alts.some(function(a){return v.cs.indexOf(a)>=0;}))hit++;});
+      var cov=hit/qc.length,prec=v.cs.length?hit/v.cs.length:0;
+      if(hit&&(cov>=0.6||(qc.length<=2&&hit===qc.length)))s=300*cov+100*prec;}
+    if(s>best){best=s;bv=i;}}
+  if(best<=0&&qc.length){var h2=0;qs.forEach(function(alts){if(alts.some(function(a){return p.side.indexOf(a)>=0||p.all.indexOf(a)>=0;}))h2++;});
+    if(h2===qc.length&&(qc.length>=2||qc[0].length>=4))best=100+10*h2;}
+  if(best<=0)return null;
+  if(p.e.top)best+=3;
+  return {score:best,v:bv};
+}
+function search(P,q){
+  var qn=norm(q),qw=qn?qn.split(' ').filter(Boolean):[];var out=[];
+  P.forEach(function(p){var r=score(p,qn,qw);if(r)out.push({p:p,score:r.score,v:r.v});});
+  out.sort(function(a,b){return b.score-a.score;});
+  return out;
+}
+/*END*/
+(function(){
+  var D=[{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear a strange wind.","You hear convulsive ravings.","You hear snoring snakes."],"meaning":"The Oracle is on this level.","next":"Her centre room has fountains and centaur statues. A minor consultation is cheap; a major one costs more and gives more experience."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear bubbling water.","You hear water falling on coins.","You hear the splashing of a naiad."],"meaning":"There is a fountain on this level.","next":"Quaffing and dipping can bring water moccasins, nymphs or a water demon. Dip a long sword at experience level 5 for Excalibur."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a slow drip.","You hear a gurgling noise.","You hear dishes being washed!"],"meaning":"There is a sink on this level.","next":"Kick it once for a ring; a second kick can bring a black pudding or a dish washer. Dropping rings in it names them."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear the tones of courtly conversation.","You hear a sceptre pounded in judgment.","Someone shouts \"Off with his head!\""],"meaning":"A throne room is on this level, and its court is asleep.","next":"Do not go in at low level. Fight from a doorway; the ruler's chest is the prize."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear mosquitoes!","You smell marsh gas!"],"meaning":"A swamp is on this level.","next":"Pools there hold giant eels and piranhas. Keep a square from the water."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear someone counting gold coins."],"meaning":"A closed vault with gold in it is on this level.","next":"Dig in only if you can leave the same way. If a guard comes, give the name Croesus, or follow him out and drop the gold."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear someone searching."],"meaning":"The vault on this level is empty of gold.","next":"Skip it."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear the footsteps of a guard on patrol."],"meaning":"A vault is on this level.","next":"Nothing more to learn from it."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear a low buzzing.","You hear an angry drone.","You hear bees in your bonnet!"],"meaning":"A beehive is on this level.","next":"Killer bees are fast and poisonous. Poison resistance first; the royal jelly is the prize."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You suddenly realize it is unnaturally quiet.","The hair on the back of your neck stands up.","The hair on your head seems to stand up."],"meaning":"A graveyard is on this level.","next":"Zombies, mummies, ghosts, wraiths and vampires. Holy water, Elbereth and a good melee weapon; a wraith corpse is worth finding."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear a sound reminiscent of an elephant stepping on a peanut.","You hear a sound reminiscent of a seal barking."],"meaning":"A zoo is on this level, with its monsters asleep.","next":"They wake together if you make noise. Fight in the doorway or a corridor; each sleeper sits on gold."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear blades being honed.","You hear loud snoring.","You hear dice being thrown."],"meaning":"Barracks are on this level.","next":"Soldiers in numbers. Avoid early; later fight them in a corridor."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear someone cursing shoplifters.","You hear the chime of a cash register."],"meaning":"A shop with a shopkeeper is on this level.","next":"Sell, price-identify and buy. Leave a pick-axe outside the door."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear someone praising <god>.","You hear someone beseeching <god>.","You hear an animal carcass being offered in sacrifice.","You hear a strident plea for donations."],"meaning":"A temple with a priest is on this level.","next":"Donate 400 gold times your level (less than 600 times) for a point of protection. Check the altar."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear crashing rock."],"meaning":"A monster dug through rock on this level.","next":"A dwarf with a pick-axe or mattock, or an umber hulk. The pick-axe is worth the fight."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a nearby zap.","You hear a distant zap.","You hear a zap and an explosion nearby."],"meaning":"A monster zapped a wand out of your sight.","next":"It carries an attack, digging, teleport or similar wand. Do not stay in its line."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a chugging sound."],"meaning":"A monster drank a potion out of your sight.","next":"It may have healed or sped up."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a bugle playing reveille!"],"meaning":"A soldier used a bugle and woke nearby soldiers.","next":"Fall back to a corridor or the stairs."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a horn being played nearby.","You hear a horn being played in the distance."],"meaning":"A monster is blowing a horn out of your sight.","next":"A frost, fire or tooled horn: expect a bolt or a scare."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a slurping sound."],"meaning":"A gelatinous cube ate objects out of your sight.","next":"Items on its path are gone."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a crunching sound."],"meaning":"A rust monster or similar monster ate metal out of your sight.","next":"Metal on its path is gone."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear rumbling nearby.","You hear rumbling in the distance."],"meaning":"A rolling boulder trap fired out of your sight.","next":"The boulder may come along its line."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a rumbling stop abruptly."],"meaning":"A rolling boulder hit something and stopped.","next":"Nothing to act on."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a scream, \"Thief!\""],"meaning":"A shopkeeper out of sight saw a theft.","next":"If you left unpaid items, he is angry with you."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a door open.","You hear a door crash open.","You hear a door unlock and open."],"meaning":"A monster opened a door out of your sight.","next":"Something is on its way to you."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear some noises.","You hear some noises in the distance."],"meaning":"Monsters are fighting each other out of sight (often your pet).","next":"If it is your pet, it may be in trouble."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a loud click!","You hear a soft click."],"meaning":"A trap you already knew about wore out and vanished.","next":"Nothing to act on."},{"tag":"level sound","urgent":false,"top":true,"msgs":["You hear a deafening roar!"],"meaning":"A magic trap: you are deaf for a while and monsters nearby wake up.","next":"Expect company."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear angry shouting.","You hear the shrill sound of a guard's whistle."],"meaning":"A vault guard is calling for you out of sight.","next":"Answer him or he turns hostile."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear the shrill sound of guards' whistles."],"meaning":"The Watch is angry with you.","next":"Leave town or be ready to fight them; they carry good weapons."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear someone muttering an incantation."],"meaning":"A shopkeeper is repairing damage to his shop.","next":"Do not enter until he has finished."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear the howling of the CwnAnnwn...","You hear the wailing of the Banshee..."],"meaning":"Your hit points are low; you are a Wizard, Valkyrie or elf.","next":"Heal or pray now."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a wolf howling at the moon.","You hear a jackal howling at the moon."],"meaning":"A were creature changed to animal form out of your sight.","next":"In animal form its bite gives lycanthropy."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a loud *SPLASH*!","You hear a loud *CRASH*!","You hear chains rattling and gears turning."],"meaning":"A drawbridge moved or broke.","next":"There is a drawbridge here; the Castle has one."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear the rumble of distant thunder..."],"meaning":"You killed your pet or a peaceful: luck and alignment fell.","next":"Do not pray until your alignment recovers."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a faint chime..."],"meaning":"You read the Book of the Dead on the invocation spot, and you do not carry the Bell of Opening.","next":"Bring the Bell and the Candelabrum."},{"tag":"potion","urgent":false,"top":false,"msgs":["You have a peculiar feeling for a moment, then it passes."],"meaning":"A potion had nothing to act on and used itself up.","next":"The type stays unknown. Try another of the same kind when it could show something."},{"tag":"potion","urgent":false,"top":false,"msgs":["You have a strange feeling for a moment, then it passes."],"meaning":"A potion or scroll had nothing to act on and went unidentified.","next":"Try the next one when it would show something: damaged armor, items on the level, and so on."},{"tag":"potion","urgent":false,"top":false,"msgs":["Ulch! This makes you feel mediocre!"],"meaning":"A cursed potion of restore ability.","next":"Nothing restored. Bless it first next time."},{"tag":"potion","urgent":false,"top":false,"msgs":["Wow! This makes you feel good!","Wow! This makes you feel better!","Wow! This makes you feel great!"],"meaning":"Restore ability restored lost attributes. \"Great\" means a blessed one fixed every trouble.","next":"Restore ability is identified."},{"tag":"potion","urgent":false,"top":false,"msgs":["You perceive yourself..."],"meaning":"Enlightenment: a list of your intrinsics follows.","next":"Read it for resistances you did not know about, and for Luck."},{"tag":"potion","urgent":false,"top":false,"msgs":["You have an uneasy feeling..."],"meaning":"A cursed potion of enlightenment.","next":"Identified; no other effect."},{"tag":"potion","urgent":false,"top":false,"msgs":["You rise up, through the ceiling!"],"meaning":"A cursed potion of gain level took you up one level.","next":"Walk back down. The potion is identified."},{"tag":"potion","urgent":false,"top":false,"msgs":["You have an uneasy feeling."],"meaning":"A cursed potion of gain level and you could not rise.","next":"The potion is wasted; bless the next one."},{"tag":"potion","urgent":false,"top":false,"msgs":["This tastes like water."],"meaning":"A potion of water: plain water, neither holy nor unholy.","next":"Drop it on a co-aligned altar and pray to make holy water."},{"tag":"potion","urgent":false,"top":false,"msgs":["This burns like acid!"],"meaning":"Holy water hurt you as an undead or demon, or unholy water hurt you as anything else with a good alignment.","next":"Do not drink holy water in that form."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel full of awe."],"meaning":"You drank holy water; it cured lycanthropy and a few other troubles.","next":"Better to dip things in it."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel quite proud of yourself."],"meaning":"Holy water cured your lycanthropy.","next":"Done."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel full of dread."],"meaning":"You drank unholy water.","next":"A mild effect for most roles; do not drink it."},{"tag":"potion","urgent":false,"top":false,"msgs":["Ooph! This tastes like liquid fire!"],"meaning":"Booze: you are confused for a while.","next":"Do not fight, read or dig until it passes."},{"tag":"potion","urgent":false,"top":false,"msgs":["You pass out."],"meaning":"A cursed potion of booze made you faint.","next":"Stay out of fights."},{"tag":"potion","urgent":false,"top":false,"msgs":["Yecch! This tastes rotten."],"meaning":"A cursed potion of fruit juice or see invisible.","next":"Harmless."},{"tag":"potion","urgent":false,"top":false,"msgs":["This tastes like 10% real <fruit> all-natural beverage."],"meaning":"A potion of see invisible (or fruit juice if the fruit is real).","next":"Keep see invisible for ghosts and invisible monsters."},{"tag":"potion","urgent":false,"top":true,"msgs":["For some reason, you feel your presence is known."],"meaning":"A cursed potion of invisibility woke the whole level up.","next":"Expect everything to come for you."},{"tag":"potion","urgent":false,"top":false,"msgs":["Gee! All of a sudden, you can't see yourself.","Gee! All of a sudden, you can see right through yourself."],"meaning":"A potion of invisibility.","next":"You are invisible for a while; shopkeepers will not let you in."},{"tag":"potion","urgent":false,"top":false,"msgs":["You can see through yourself, but you are visible!"],"meaning":"A potion of invisibility taken while you can see invisible.","next":"Invisibility is identified."},{"tag":"potion","urgent":false,"top":true,"msgs":["You are motionlessly suspended.","You are frozen in place!"],"meaning":"A potion of paralysis. You cannot act for many turns.","next":"If a monster is near you are in danger. Test unknown potions away from monsters."},{"tag":"potion","urgent":false,"top":false,"msgs":["You stiffen momentarily."],"meaning":"A potion of paralysis, but free action protected you.","next":"Keep that ring or boots."},{"tag":"potion","urgent":false,"top":true,"msgs":["You suddenly fall asleep!"],"meaning":"A potion of sleeping. You are helpless for many turns.","next":"Test unknown potions away from monsters."},{"tag":"potion","urgent":false,"top":false,"msgs":["You yawn."],"meaning":"A potion of sleeping, and you have sleep resistance.","next":"You now know you resist sleep."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel lonely."],"meaning":"A cursed potion of monster detection: you sense monsters later, and none show right now.","next":"Watch the map as monsters arrive."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel threatened."],"meaning":"A potion of monster detection found no monsters on the level.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":false,"msgs":["Yecch! This stuff tastes like poison."],"meaning":"A potion of sickness.","next":"Poison resistance cuts the damage and loss of Strength."},{"tag":"potion","urgent":false,"top":false,"msgs":["You are shocked back to your senses!"],"meaning":"A potion of sickness ended your hallucination.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":false,"msgs":["Huh, What? Where am I?","What a trippy feeling!"],"meaning":"A potion of confusion.","next":"Wait it out before reading or casting."},{"tag":"potion","urgent":false,"top":false,"msgs":["Ulch! That potion tasted foul!"],"meaning":"A cursed potion of gain ability.","next":"Bless the next one."},{"tag":"potion","urgent":false,"top":false,"msgs":["Your quickness feels very natural."],"meaning":"A potion of speed gave you intrinsic speed (Fast).","next":"Speed is identified and permanent."},{"tag":"potion","urgent":false,"top":false,"msgs":["You are suddenly moving much faster.","You are suddenly moving faster."],"meaning":"Temporary speed from a potion of speed or a wand of speed monster.","next":"Use the time."},{"tag":"potion","urgent":false,"top":false,"msgs":["Your legs get new energy."],"meaning":"Speed again while already very fast: an extension.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":false,"msgs":["You float up, out of the pit!"],"meaning":"Levitation lifted you out of a pit.","next":"You cannot go downstairs or pick up objects until it ends."},{"tag":"potion","urgent":false,"top":false,"msgs":["You hit your head on the ceiling."],"meaning":"A cursed potion of levitation; you bumped your head.","next":"You float up."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel better.","You feel much better.","You feel completely healed."],"meaning":"A healing potion or spell worked, or a prayer fixed your low hit points.","next":"Healing potions are identified; they raise maximum hit points when you were already full."},{"tag":"potion","urgent":false,"top":false,"msgs":["Magical energies course through your body.","You feel lackluster."],"meaning":"Gain energy, or a cursed one.","next":"Gain energy is identified."},{"tag":"potion","urgent":false,"top":false,"msgs":["Ahh, a refreshing drink.","This tastes like castor oil.","That was smooth!"],"meaning":"A potion of fruit juice, booze when diluted, or oil; see the other messages.","next":"Not harmful."},{"tag":"potion","urgent":false,"top":false,"msgs":["This burns!"],"meaning":"A potion of acid, or a lit potion of oil.","next":"Acid cures stoning but costs hit points."},{"tag":"potion","urgent":false,"top":false,"msgs":["You have a momentary vision.","You feel somewhat dizzy.","You feel rather tired.","Your knees seem more flexible now."],"meaning":"You breathed vapors from a potion that broke next to you.","next":"The type is not identified by vapors."},{"tag":"potion","urgent":false,"top":false,"msgs":["Some vapor passes harmlessly around you."],"meaning":"A wet towel kept the vapors off.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":false,"msgs":["The mixture bubbles, then clears.","The mixture evaporates."],"meaning":"You dipped one potion into another; they mixed.","next":"Mixing is unreliable."},{"tag":"potion","urgent":false,"top":false,"msgs":["This bottle turns out to be empty."],"meaning":"A smoky potion had no djinni, or a bottle held nothing.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":true,"msgs":["In a cloud of smoke, a djinni emerges!"],"meaning":"A smoky potion held a djinni. Blessed gives a wish most of the time.","next":"If it is hostile, fight or run."},{"tag":"potion","urgent":false,"top":false,"msgs":["You are frightened to death, and unable to move."],"meaning":"A milky potion held a ghost; you are stuck for a few turns.","next":"Stay clear of fights."},{"tag":"potion","urgent":false,"top":false,"msgs":["A cloud of darkness falls upon you."],"meaning":"You went blind.","next":"Wait it out, apply a unicorn horn, or pray if it is serious."},{"tag":"potion","urgent":false,"top":false,"msgs":["You can see again."],"meaning":"Blindness ended.","next":"Nothing more."},{"tag":"potion","urgent":false,"top":false,"msgs":["You feel much less nauseated now."],"meaning":"Vomiting ended.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":true,"msgs":["Your <armor> glows silver for a moment.","Your <armor> violently glows silver for a moment."],"meaning":"Enchant armor: one point added. \"Violently\" means no points were added, only its curse or blessing changed.","next":"The scroll is known only if you already knew the armor's enchantment. Above +3 each further scroll risks destroying it."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <armor> glows silver for a while."],"meaning":"Enchant armor: two or more points added (a blessed scroll, or luck).","next":"Above +3 the next scroll is a gamble; stop there."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <armor> glows black for a moment.","Your <armor> glows black for a while."],"meaning":"A cursed scroll of enchant armor lowered the enchantment.","next":"Keep unknown scrolls away from your best armor until their blessing is known."},{"tag":"scroll","urgent":false,"top":true,"msgs":["Your <armor> violently glows silver for a while, then evaporates."],"meaning":"Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed. This happens by chance.","next":"Stop at +3 (or +5 for elven armor)."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <armor> suddenly vibrates unexpectedly."],"meaning":"The armor is now past a safe enchantment: the next scroll may destroy it.","next":"Do not read another on this piece."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your skin glows then fades.","Your skin feels warm for a moment."],"meaning":"Enchant armor read with no armor on: the scroll is used up.","next":"Wear what you want enchanted first."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <armor> is covered by a shimmering golden shield!","Your <armor> is covered by a mottled black glow!"],"meaning":"A confused scroll of enchant armor: golden makes the piece rustproof, black took it away.","next":"Read it confused on purpose to proof good armor."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <armor> looks as good as new!"],"meaning":"A confused scroll cured the rust or corrosion on that piece too.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <weapon> glows blue for a moment.","Your <weapon> glows blue for a while."],"meaning":"Enchant weapon: one point (moment) or more (while).","next":"Stop at about +5; beyond that it can evaporate."},{"tag":"scroll","urgent":false,"top":true,"msgs":["Your <weapon> violently glows blue for a while, then evaporates."],"meaning":"Enchant weapon on a weapon above +5: it was destroyed. This happens by chance.","next":"Stop at +5."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <weapon> glows black for a moment."],"meaning":"A cursed scroll of enchant weapon lowered the weapon.","next":"Test scrolls on an expendable weapon."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your hands twitch."],"meaning":"Enchant weapon read with nothing wielded: the scroll is wasted.","next":"Wield the weapon first."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <weapon> suddenly vibrates unexpectedly."],"meaning":"The weapon is past +5: the next scroll may destroy it.","next":"Stop."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your <weapon> is covered by a shimmering golden shield!"],"meaning":"A confused scroll of enchant weapon made it rustproof.","next":"Use it on the weapon you rely on."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel like someone is helping you."],"meaning":"Remove curse. Worn and wielded items are uncursed; a blessed scroll frees the whole pack.","next":"Check your gear."},{"tag":"scroll","urgent":false,"top":false,"msgs":["The scroll disintegrates."],"meaning":"A cursed scroll of remove curse did nothing.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You have found a scroll of genocide!"],"meaning":"A scroll of genocide. Blessed removes a whole class; uncursed removes one species.","next":"Common picks: L or ; (blessed), master mind flayers and liches (uncursed). A cursed one summons them at you."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Wiped out all <monsters>."],"meaning":"Genocide done.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["A thunderous voice booms..."],"meaning":"The god dislikes the genocide you asked for.","next":"Do not genocide your own race or role."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Sent in <monsters>."],"meaning":"A cursed scroll of genocide sent monsters at you.","next":"Pick a harmless one next time."},{"tag":"scroll","urgent":false,"top":false,"msgs":["This is a charging scroll."],"meaning":"A scroll of charging.","next":"Charge a wand once, and only wands not already recharged. Bless it first."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel charged up!","You feel discharged."],"meaning":"A confused scroll of charging restored or took your magic energy.","next":"Do not read it confused for this."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You have a feeling of loss."],"meaning":"A scroll of charging was read with nothing to charge.","next":"The scroll is gone."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Who was that Maud person anyway?","Thinking of Maud you forget everything else."],"meaning":"Amnesia: you forgot your spells (a blessed scroll spares them) and some weapon skill.","next":"Relearn spells from books."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your mind releases itself from mundane concerns."],"meaning":"Amnesia while hallucinating.","next":"Same loss."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Oh, look, what a pretty fire in your hands."],"meaning":"A confused scroll of fire and you are fire resistant.","next":"You are fire resistant."},{"tag":"scroll","urgent":false,"top":false,"msgs":["The scroll catches fire and you burn your hands."],"meaning":"A confused scroll of fire without fire resistance.","next":"One hit point lost."},{"tag":"scroll","urgent":false,"top":false,"msgs":["The scroll erupts in a tower of flame!"],"meaning":"A scroll of fire.","next":"Fire burns the scrolls and potions you carry; read it in a safe spot."},{"tag":"scroll","urgent":false,"top":false,"msgs":["This is a scroll of fire!"],"meaning":"A blessed scroll of fire: you chose the center.","next":"Aim it away from you."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel guilty."],"meaning":"Scroll of punishment read while confused or blessed: nothing attached, scroll identified.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":true,"msgs":["You are being punished for your misbehavior!"],"meaning":"A scroll of punishment: a ball and chain are attached to you.","next":"Carry the ball. Remove it by reading remove curse, or being polymorphed, or a monster eats it away."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your iron ball gets heavier."],"meaning":"A cursed scroll of punishment made the ball heavier.","next":"Pick the ball up before moving."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You have found a scroll of stinking cloud!"],"meaning":"Stinking cloud: you choose where the poison cloud goes.","next":"Put it on monsters at a distance, not on yourself."},{"tag":"scroll","urgent":false,"top":false,"msgs":["This scroll seems to be blank.","You don't remember there being any magic words on this scroll."],"meaning":"A blank scroll of paper.","next":"Write on it with a marker."},{"tag":"scroll","urgent":false,"top":false,"msgs":["This is an identify scroll.","You identify this as an identify scroll."],"meaning":"A scroll of identify.","next":"Choose the item you most need identified."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You're not carrying anything to be identified."],"meaning":"An identify scroll with nothing left to identify.","next":"The scroll is used up."},{"tag":"scroll","urgent":false,"top":false,"msgs":["A map coalesces in your mind!"],"meaning":"A scroll of magic mapping.","next":"Look for stairs and special rooms."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Unfortunately, you can't grasp the details."],"meaning":"A cursed scroll of magic mapping: the map is scrambled.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your mind is filled with crazy lines!"],"meaning":"You read magic mapping on a level that cannot be mapped: you are confused for a while.","next":"Wait before reading again."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You sense a lack of food nearby.","You feel a lack of something.","Your nose twitches."],"meaning":"Food detection found no food (or you read it confused or cursed).","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel materially poor.","You feel interested in <monster>'s financial situation."],"meaning":"Gold detection found no gold on this level.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel very greedy, and sense gold!"],"meaning":"A cursed or confused gold detection scroll showed gold.","next":"Take the gold."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel entrapped.","You feel very greedy."],"meaning":"A confused or cursed gold detection scroll showed traps (entrapped) instead.","next":"The map shows where the traps are."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Your toes stop itching."],"meaning":"Trap detection found no traps.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Tiny lights sparkle in the air momentarily.","Lights appear all around you!"],"meaning":"A confused scroll of light: yellow or black lights appear (if they exist), tame but cancelled.","next":"Not dangerous."},{"tag":"scroll","urgent":false,"top":false,"msgs":["The neighborhood is friendlier.","The neighborhood seems friendlier."],"meaning":"A scroll of taming worked on some monsters.","next":"Check which monsters are peaceful or tame now."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Nothing interesting happens.","Nothing interesting seems to happen."],"meaning":"A scroll of taming: nothing nearby to tame.","next":"Read it again when a monster is next to you."},{"tag":"scroll","urgent":false,"top":false,"msgs":["The ceiling rumbles above you!","Boulders fall around you!"],"meaning":"A scroll of earth.","next":"Wear a hard hat. Use it to wall yourself in or to block a corridor."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You hear rumbling."],"meaning":"A scroll of earth read while swallowed.","next":"The scroll is identified."},{"tag":"scroll","urgent":false,"top":true,"msgs":["You feel a wrenching sensation."],"meaning":"A teleport or level teleport trap failed because of magic resistance or no-teleport.","next":"The trap is still there. Take off the cloak or amulet that gives magic resistance to use it."},{"tag":"scroll","urgent":false,"top":true,"msgs":["A mysterious force prevents you from teleporting!"],"meaning":"Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).","next":"Walk, or use stairs."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel disoriented for a moment."],"meaning":"A teleport failed: you carry the Amulet or are in the Wizard's Tower.","next":"Walk."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel very disoriented for a moment."],"meaning":"A level teleport failed: you carry the Amulet, or are in Sokoban or the endgame.","next":"Use the stairs."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You feel disoriented.","You feel even more disoriented."],"meaning":"A level teleport left you confused (you do not have teleport control).","next":"Wait before reading or casting."},{"tag":"scroll","urgent":false,"top":false,"msgs":["You briefly feel centered."],"meaning":"A level teleport that did not confuse you because you have teleport control.","next":"Nothing more."},{"tag":"scroll","urgent":false,"top":false,"msgs":["Where do you want to be teleported?"],"meaning":"You have teleport control.","next":"Choose the spot with the cursor."},{"tag":"engraving","urgent":false,"top":true,"msgs":["The engraving on the floor vanishes!"],"meaning":"You engraved with a wand of cancellation, make invisible or teleportation (on an existing engraving).","next":"Write something first, then engrave again with the wand: it tells those three from the rest. Confirm by zapping at an object."},{"tag":"engraving","urgent":false,"top":true,"msgs":["The bugs on the floor stop moving!"],"meaning":"You engraved with a wand of sleep or death.","next":"Engrave-test wands in a place with no monsters; sleep and death look the same here. Zap at a distant monster to tell them apart."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The bugs on the floor slow down!"],"meaning":"You engraved with a wand of slow monster.","next":"Not identified by the engraving: name the wand type yourself."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The bugs on the floor speed up!"],"meaning":"You engraved with a wand of speed monster.","next":"Zap yourself for permanent speed."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The floor is riddled by bullet holes!"],"meaning":"You engraved with a wand of magic missile.","next":"Not identified by the engraving: name the wand type yourself."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The wand unsuccessfully fights your attempt to write!"],"meaning":"You engraved with a wand of striking.","next":"Not identified by the engraving: name the wand type yourself."},{"tag":"engraving","urgent":false,"top":true,"msgs":["A few ice cubes drop from the wand."],"meaning":"You engraved with a wand of cold.","next":"Not identified by the engraving: name the wand type yourself."},{"tag":"engraving","urgent":false,"top":true,"msgs":["Flames fly from the wand.","This wand is a wand of fire!"],"meaning":"You engraved with a wand of fire. It burns a permanent engraving.","next":"The wand is identified as fire. Fire is the way to a permanent Elbereth."},{"tag":"engraving","urgent":false,"top":true,"msgs":["Lightning arcs from the wand.","You are blinded by the flash!"],"meaning":"You engraved with a wand of lightning: you burn a permanent engraving and are blinded for some turns.","next":"The wand is identified as lightning. It blinds you for a while; fire is safer."},{"tag":"engraving","urgent":false,"top":false,"msgs":["Gravel flies up from the floor.","This wand is a wand of digging!"],"meaning":"You engraved with a wand of digging.","next":"The wand is identified as digging. It engraves permanently, with no risk to you."},{"tag":"engraving","urgent":false,"top":false,"msgs":["Ice chips fly up from the ice surface!","Splinters fly up from the bridge.","Chips fly out from the headstone."],"meaning":"A wand of digging engraving on ice, a drawbridge or a grave.","next":"Same wand."},{"tag":"engraving","urgent":false,"top":false,"msgs":["You hear drilling!","You feel tremors."],"meaning":"You engraved with a wand of digging while blind.","next":"Same wand."},{"tag":"engraving","urgent":false,"top":false,"msgs":["You feel the wand heat up."],"meaning":"You engraved blind with a wand of fire.","next":"Same wand."},{"tag":"engraving","urgent":false,"top":false,"msgs":["You hear crackling!","Your hair stands up!"],"meaning":"You engraved blind with a wand of lightning.","next":"Same wand."},{"tag":"engraving","urgent":false,"top":false,"msgs":["You can't engrave with such a large object!"],"meaning":"The item you chose is too big or heavy to engrave with.","next":"Pick a wand, ring, gem or dagger."},{"tag":"engraving","urgent":false,"top":false,"msgs":["You would only make a small smudge on the floor."],"meaning":"You cannot engrave with this item.","next":"Use a hard gem, a wand, a weapon or your finger."},{"tag":"engraving","urgent":false,"top":false,"msgs":["Your <weapon> gets dull."],"meaning":"Engraving with an edged weapon blunts it (loses a point of enchantment per couple of letters).","next":"Use a dagger you do not care about, or fingers in dust."},{"tag":"wand","urgent":false,"top":false,"msgs":["You feel a sudden rush of air!"],"meaning":"A wand of opening zapped at an engulfer released you.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["You probe beneath the floor.","Your probe reveals nothing.","Probing reveals a secret door."],"meaning":"A wand of probing shows the contents below you or finds a secret door.","next":"Use probing on your pets and on shopkeepers."},{"tag":"wand","urgent":false,"top":false,"msgs":["Boing!"],"meaning":"A wand of striking missed because of magic resistance (monster or you).","next":"Try a different attack."},{"tag":"wand","urgent":false,"top":false,"msgs":["The missiles bounce!","The missiles bounce off!"],"meaning":"Magic missile hit magic resistance.","next":"Not harmful."},{"tag":"wand","urgent":false,"top":false,"msgs":["You irradiate yourself with pure energy! You die."],"meaning":"You zapped yourself with a wand of death.","next":"Do not zap yourself with unknown wands."},{"tag":"wand","urgent":false,"top":false,"msgs":["You feel much better.","You feel better."],"meaning":"A wand or spell of healing used on yourself.","next":"Healing is identified."},{"tag":"wand","urgent":false,"top":false,"msgs":["You feel rather itchy under your cloak."],"meaning":"A wand of make invisible zapped at yourself but your cloak is on.","next":"You are not invisible: your mummy wrapping blocks it."},{"tag":"wand","urgent":false,"top":false,"msgs":["You feel self-knowledgeable...","The feeling subsides."],"meaning":"A wand of enlightenment or a magic fountain showed your attributes.","next":"Read the list for resistances and Luck."},{"tag":"wand","urgent":false,"top":false,"msgs":["The feeling subsides."],"meaning":"The enlightenment display ended.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["You feel guilty about damaging such a historic statue."],"meaning":"You broke a statue of a historic person (a hero statue in Delphi).","next":"Luck penalty: do not do it."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The engraving now reads: \"...\""],"meaning":"A wand of polymorph changed what was engraved here.","next":"Polymorph is identified by this."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The wand is too worn out to engrave."],"meaning":"The wand is out of charges (zero, not cancelled).","next":"You can still wrest one last charge, rarely, by zapping it."},{"tag":"engraving","urgent":false,"top":false,"msgs":["The wand glows violently, then turns to dust."],"meaning":"You engraved with a cancelled wand. The wand is gone.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["You wrest one last charge from the worn-out wand."],"meaning":"You zapped a wand with no charges left and got lucky (about 1 in 121).","next":"The wand turns to dust after this zap."},{"tag":"wand","urgent":false,"top":false,"msgs":["The wand glows and fades."],"meaning":"You zapped a directional wand and then cancelled the direction prompt: the charge is wasted.","next":"Always have the direction ready before you zap."},{"tag":"wand","urgent":false,"top":false,"msgs":["You hear a crumbling sound."],"meaning":"Digging or force bolt through a boulder, statue or door out of your sight.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":true,"msgs":["You are surrounded by a shimmering light."],"meaning":"The prayer will succeed: you are invulnerable while it lasts.","next":"Nothing to do; wait for it to finish."},{"tag":"prayer","urgent":false,"top":true,"msgs":["You feel that <god> is well-pleased.","You feel that <god> is pleased.","You feel that <god> is satisfied."],"meaning":"The prayer worked. \"Well-pleased\" means high alignment, \"satisfied\" low.","next":"Note the turn; wait about 1,000 turns before praying again."},{"tag":"prayer","urgent":false,"top":true,"msgs":["You feel that <god> is displeased."],"meaning":"The prayer was too early or your alignment or Luck was poor: you got a warning, not a blow.","next":"Do not pray again soon. Fix the trouble another way."},{"tag":"prayer","urgent":false,"top":false,"msgs":["\"Thou hast strayed from the path.\"","\"Thou art arrogant, mortal.\"","\"Thou must relearn thy lessons!\""],"meaning":"The god is angry: you lose a level and a point of Wisdom.","next":"Do not pray again until long after; fix alignment by killing hostile monsters."},{"tag":"prayer","urgent":false,"top":true,"msgs":["A black glow surrounds you."],"meaning":"The angry god cursed items in your pack.","next":"Test and fix your pack: scroll of remove curse, holy water."},{"tag":"prayer","urgent":false,"top":false,"msgs":["\"Thou durst call upon me?\"","\"Then die, mortal!\""],"meaning":"The god sent a minion after you.","next":"Fight it or flee upstairs; it is strong."},{"tag":"prayer","urgent":false,"top":true,"msgs":["Suddenly, a bolt of lightning strikes you!"],"meaning":"The god is furious: lightning, then a disintegration beam. You die unless resistant.","next":"Only reflection and shock resistance help. Avoid praying with negative Luck or alignment."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel like you are falling apart."],"meaning":"You prayed in undead form and are not chaotic: you were rehumanized and hurt.","next":"Do not pray as an undead unless chaotic."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Since you are in Gehennom, <god> can't help you."],"meaning":"You cannot pray in Gehennom: no help comes, and the god may be angry.","next":"Fix troubles with items, not prayer."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You hear diabolical laughter all around you..."],"meaning":"You prayed to Moloch or at a cross-aligned altar of the unaligned: monsters wake up.","next":"Do not pray at unaligned altars."},{"tag":"prayer","urgent":false,"top":false,"msgs":["The very idea of praying to a lawful god is repugnant to you."],"meaning":"You are a demon and cannot pray to a god that is not yours.","next":"Nothing to do."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel a hopeful feeling.","You have a hopeful feeling."],"meaning":"Your sacrifice lowered the prayer timeout but not to zero.","next":"Keep sacrificing."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You have a feeling of reconciliation."],"meaning":"Your sacrifice reduced the prayer timeout to zero.","next":"You can pray safely if in trouble."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You glimpse a four-leaf clover at your feet."],"meaning":"Your sacrifice raised your Luck.","next":"Good; keep it up."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You have a feeling of inadequacy."],"meaning":"The god is angry; your sacrifice was too small to calm it.","next":"Keep sacrificing corpses; check with enlightenment."},{"tag":"prayer","urgent":false,"top":false,"msgs":["<God> seems slightly mollified.","<God> seems mollified."],"meaning":"Your sacrifice reduced the god's anger.","next":"Keep going until mollified."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel partially absolved."],"meaning":"Your sacrifice raised alignment from a negative value.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel the power of <god> increase."],"meaning":"You converted an altar to your own alignment.","next":"It is now yours; use it to bless water and identify BUC."},{"tag":"prayer","urgent":false,"top":false,"msgs":["<God> rejects your sacrifice!","\"Suffer, infidel!\""],"meaning":"You offered at a cross-aligned altar and could not convert it.","next":"Luck and alignment fall; the god is angry. Do not repeat."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You hear a nearby thunderclap."],"meaning":"You tried to sacrifice at an altar and the god is angry, or you sacrificed a fake corpse.","next":"Luck down. Do not repeat."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You see an image of <artifact> and a voice says: \"Use my gift wisely!\"","Thou hast pleased me with thy progress, and thus I grant thee the gift of ..."],"meaning":"The god gave you an artifact weapon, or an intrinsic (telepathy, speed, stealth, protection).","next":"Read the gift: a first sacrifice at a co-aligned altar may give an artifact."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Your <weapon> softly glows amber.","Your <weapon> softly glows with a light blue aura."],"meaning":"Your weapon was uncursed (amber) or blessed (light blue) by a prayer.","next":"Your god likes you."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You are surrounded by a golden glow."],"meaning":"The god fixed your hit points and gave you extra maximum hit points.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You are surrounded by a light blue aura."],"meaning":"The god uncursed your cursed items.","next":"Check the pack."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Your stomach feels content."],"meaning":"The god fixed your hunger.","next":"Eat soon: you are at about 900."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel in good health again."],"meaning":"The god restored your poisoned attributes.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Looks like you are back in Kansas."],"meaning":"The god cured your hallucination.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel much slimmer.","Your amulet vanishes!","You can breathe again."],"meaning":"The god fixed your weight, took your strangling amulet, or restored your breath.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Your shape becomes uncertain.","Your surroundings change."],"meaning":"The god ended your lycanthropy or polymorph, or moved you.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Your <item> are no longer slippery."],"meaning":"The god fixed your slippery fingers.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Thou shalt be my Envoy of Balance!","I crown thee... The Hand of Elbereth!","Thou art chosen to <do> for My Glory!"],"meaning":"You were crowned: you got a crown artifact and a boost.","next":"Wear the gift."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel unworthy."],"meaning":"The god offered a spell and you cannot learn it.","next":"Nothing more."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You have a strong feeling that <god> is angry...","<God> accepts your allegiance."],"meaning":"You converted to the god of the altar you sacrificed at, because your own god was angry with you.","next":"You change alignment; Luck drops by 3 and the prayer timeout rises. Only done once."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You feel the air around you grow charged...","So, mortal! You dare desecrate my altar!"],"meaning":"You offered on a cross-aligned high altar or broke an altar: the god strikes you with lightning and a disintegration beam.","next":"You usually die; only reflection and resistances help. Never do it."},{"tag":"prayer","urgent":false,"top":false,"msgs":["You sense a conflict between <god> and <god>."],"meaning":"You sacrificed on a cross-aligned altar to convert it. If it works, \"You feel the power of <god> increase\" and the altar changes.","next":"Priests and the temple's guardians turn hostile if it is a temple altar."},{"tag":"prayer","urgent":false,"top":false,"msgs":["Unluckily, you feel the power of <god> decrease."],"meaning":"Your attempt to convert an altar failed.","next":"Luck down by one."},{"tag":"fountain","urgent":false,"top":false,"msgs":["An endless stream of snakes pours forth!"],"meaning":"Quaffing from or dipping in a fountain released water moccasins.","next":"Fight them in a corridor; they are poisonous."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You hear hissing!"],"meaning":"Water moccasins appeared but you cannot see them.","next":"Same snakes."},{"tag":"fountain","urgent":false,"top":true,"msgs":["You unleash a water demon!","Grateful for his release, he grants you a wish!"],"meaning":"A water demon came out of the fountain. Wishes come only on the first few dungeon levels, rarely.","next":"Usually you must flee or fight; it is strong."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You feel the presence of evil."],"meaning":"A water demon came out of a fountain you quaffed from or dipped into, and you cannot see it.","next":"Leave."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You attract a water nymph!","You hear a seductive voice."],"meaning":"A water nymph came out of the fountain and will steal an item.","next":"Kill her at range, or leave the level."},{"tag":"fountain","urgent":false,"top":false,"msgs":["The fountain bubbles furiously for a moment, then calms."],"meaning":"The fountain gave a mild effect, or you used it up without result.","next":"Nothing more."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You spot a gem in the sparkling waters!"],"meaning":"The fountain gave you a gem.","next":"Pick it up; it is real."},{"tag":"fountain","urgent":false,"top":false,"msgs":["A feeling of loss comes over you."],"meaning":"You dipped something in a fountain and nothing was cursed.","next":"Nothing happened to the item."},{"tag":"fountain","urgent":false,"top":false,"msgs":["The water glows for a moment."],"meaning":"A dipped item was uncursed by the fountain.","next":"Good: this works one time in about five."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You lost some of your gold in the fountain!"],"meaning":"Dipping or quaffing cost you some gold.","next":"Do not do it with a lot of gold."},{"tag":"fountain","urgent":false,"top":false,"msgs":["The water is foul! You gag and vomit."],"meaning":"Quaffing from a fountain: food loss and vomiting.","next":"Eat soon."},{"tag":"fountain","urgent":false,"top":false,"msgs":["The water is contaminated!"],"meaning":"Quaffing from a fountain: some poison damage.","next":"Poison resistance helps."},{"tag":"fountain","urgent":false,"top":false,"msgs":["This water's no good!"],"meaning":"Quaffing from a fountain made you hungry and cursed some items.","next":"Check your items for new curses."},{"tag":"fountain","urgent":false,"top":false,"msgs":["You see an image of someone stalking you. But it disappears."],"meaning":"The fountain gave you see invisible, permanently.","next":"Good."},{"tag":"fountain","urgent":false,"top":false,"msgs":["This water gives you bad breath!"],"meaning":"The fountain scared all monsters on the level.","next":"They flee for a while."},{"tag":"fountain","urgent":false,"top":false,"msgs":["The fountain dries up!","The flow reduces to a trickle."],"meaning":"The fountain is used up.","next":"No more wishes there."},{"tag":"throne","urgent":false,"top":false,"msgs":["You are granted an insight!","Your mind turns into a pretzel!"],"meaning":"You sat on a throne: knowledge, or confusion for a while.","next":"Nothing more."},{"tag":"sink","urgent":false,"top":false,"msgs":["You take a sip of very cold water.","You take a sip of very warm water.","You take a sip of scalding hot water."],"meaning":"You drank from a sink. Cold and warm are harmless; hot burns and may disappear.","next":"The sink stays a sink."},{"tag":"sink","urgent":false,"top":false,"msgs":["You find a ring in the sink!"],"meaning":"You kicked or used a sink and found a ring.","next":"A one-time prize; the ring's type is a surprise. Test with a sink."},{"tag":"sink","urgent":false,"top":false,"msgs":["You undergo a freakish metamorphosis!"],"meaning":"A sink drink polymorphed you.","next":"Check what you became."},{"tag":"sink","urgent":false,"top":false,"msgs":["You drop <ring> down the drain."],"meaning":"You dropped a ring into a sink: the next message names its type.","next":"Messages follow: see below."},{"tag":"sink","urgent":false,"top":false,"msgs":["You thought your <ring> got lost in the sink, but there it is!","The ring is regurgitated!"],"meaning":"A ring of searching or slow digestion.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink quivers upward for a moment."],"meaning":"Ring of levitation.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["You smell rotten <fruit>."],"meaning":"Ring of poison resistance.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["Several flies buzz angrily around the sink."],"meaning":"Ring of aggravate monster.","next":"Identified; do not wear it."},{"tag":"sink","urgent":false,"top":false,"msgs":["Static electricity surrounds the sink."],"meaning":"Ring of shock resistance.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["You hear loud noises coming from the drain."],"meaning":"Ring of conflict.","next":"Identified; precious."},{"tag":"sink","urgent":false,"top":false,"msgs":["The water flow seems fixed."],"meaning":"Ring of sustain ability.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The water flow seems stronger now.","The water flow seems weaker now."],"meaning":"Ring of gain strength (positive or negative).","next":"Identified plus or minus sign."},{"tag":"sink","urgent":false,"top":false,"msgs":["The water flow seems greater now.","The water flow seems less now."],"meaning":"Ring of gain constitution (positive or negative).","next":"Identified plus or minus sign."},{"tag":"sink","urgent":false,"top":false,"msgs":["The water flow hits the drain.","The water flow misses the drain."],"meaning":"Ring of increase accuracy (positive or negative).","next":"Identified plus or minus sign."},{"tag":"sink","urgent":false,"top":false,"msgs":["The water's force seems greater now.","The water's force seems smaller now."],"meaning":"Ring of increase damage (positive or negative).","next":"Identified plus or minus sign."},{"tag":"sink","urgent":false,"top":false,"msgs":["Suddenly, <items> vanish from the sink!"],"meaning":"Ring of hunger: the items on the sink square vanished.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink vanishes.","The sink momentarily vanishes."],"meaning":"Ring of teleportation.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink looks as good as new."],"meaning":"Ring of regeneration.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["You don't see anything happen to the sink."],"meaning":"Ring of invisibility.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["You see the ring slide right down the drain!"],"meaning":"Ring of free action.","next":"Identified; it is lost."},{"tag":"sink","urgent":false,"top":false,"msgs":["You see some air in the sink."],"meaning":"Ring of see invisible.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The hot water faucet flashes brightly for a moment.","The cold water faucet flashes brightly for a moment."],"meaning":"Ring of fire resistance (hot) or cold resistance (cold).","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink glows silver for a moment.","The sink glows black for a moment."],"meaning":"Ring of protection (silver is positive, black is negative).","next":"Identified; do not wear it if negative."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink glows white for a moment."],"meaning":"Ring of warning.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink looks like it is being beamed aboard somewhere."],"meaning":"Ring of teleport control.","next":"Identified."},{"tag":"sink","urgent":false,"top":false,"msgs":["You hear the ring bouncing down the drainpipe."],"meaning":"A ring that gave no sign: some other type; the ring is lost.","next":"Nothing more."},{"tag":"sink","urgent":false,"top":false,"msgs":["The sink backs up, leaving <ring>."],"meaning":"The ring came back.","next":"Pick it up."},{"tag":"danger","urgent":true,"top":true,"msgs":["You are slowing down.","Your limbs are stiffening.","Your limbs have turned to stone.","You have turned to stone."],"meaning":"Delayed stoning: you have about five turns.","next":"Eat a lizard corpse or an acidic corpse, drink acid, or pray if you can. Do it now."},{"tag":"danger","urgent":true,"top":true,"msgs":["You are turning a little green.","Your limbs are getting oozy.","Your skin begins to peel away.","You are turning into a green slime."],"meaning":"Sliming (green slime): about ten turns.","next":"Burn it: wand of fire at yourself, scroll of fire, or fire trap; or pray (not in Gehennom)."},{"tag":"danger","urgent":true,"top":true,"msgs":["You feel deathly sick."],"meaning":"Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.","next":"Pray, or apply a unicorn horn, quaff extra healing, or eat a eucalyptus leaf."},{"tag":"danger","urgent":true,"top":false,"msgs":["Your illness feels worse.","Your illness is severe.","You are at Death's door."],"meaning":"A fatal illness is progressing.","next":"Cure it now: unicorn horn, holy water or prayer."},{"tag":"danger","urgent":true,"top":false,"msgs":["You are feeling mildly nauseated.","You feel slightly confused.","You can't seem to think straight.","You feel incredibly sick.","You are about to vomit."],"meaning":"Vomiting countdown. You will vomit and lose a turn or two.","next":"It is a mild danger; avoid fights."},{"tag":"danger","urgent":true,"top":false,"msgs":["You find it hard to breathe.","You're gasping for air.","You can no longer breathe.","You're turning blue.","You suffocate."],"meaning":"You are strangling: an amulet of strangulation is on.","next":"Remove the amulet now; if it is cursed, pray."},{"tag":"danger","urgent":true,"top":true,"msgs":["Your neck is becoming constricted.","Your blood is having trouble reaching your brain.","The pressure on your neck increases.","Your consciousness is fading."],"meaning":"You are strangling: about six turns left.","next":"Remove the amulet now; pray if cursed."},{"tag":"danger","urgent":true,"top":false,"msgs":["It constricts your throat!"],"meaning":"You put on an amulet of strangulation.","next":"Take it off now. It kills in about six turns."},{"tag":"danger","urgent":false,"top":false,"msgs":["You float slightly lower.","You wobble unsteadily above the floor."],"meaning":"Levitation is ending soon.","next":"Move off water or lava before it ends."},{"tag":"danger","urgent":true,"top":true,"msgs":["You feel feverish."],"meaning":"You caught lycanthropy from a were creature's bite.","next":"Pray, or eat a sprig of wolfsbane, or drink holy water, before it takes hold."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel a strange vibration under your <feet>.","You feel a strange vibration beneath you."],"meaning":"You are standing on the Vibrating Square at the bottom of Gehennom.","next":"Stand here and ring the Bell with the Candelabrum lit and the Book at hand."},{"tag":"danger","urgent":false,"top":true,"msgs":["You have a sad feeling for a moment, then it passes."],"meaning":"Your pet died out of your sight.","next":"Check the level for danger; it was killed by something."},{"tag":"danger","urgent":false,"top":false,"msgs":["You cannibal! You will regret this!"],"meaning":"You ate your own race: aggravate monster for the rest of the game and a Luck penalty.","next":"Never eat your own race."},{"tag":"danger","urgent":false,"top":false,"msgs":["You feel that eating the <dog> was a bad idea."],"meaning":"You ate a domestic animal: permanent aggravate monster.","next":"Do not eat pets' kind."},{"tag":"danger","urgent":true,"top":false,"msgs":["Ulch - that <corpse> was tainted!"],"meaning":"A tainted corpse: deadly food poisoning.","next":"Pray or unicorn horn at once."},{"tag":"danger","urgent":false,"top":false,"msgs":["(It must have died too long ago to be safe to eat.)"],"meaning":"The corpse was too old.","next":"Do not eat corpses older than about 30 turns unless you are safe."},{"tag":"danger","urgent":false,"top":false,"msgs":["Blecch! Rotten food!","Blecch! Awful food!"],"meaning":"Old food: you may be confused, blinded or knocked out.","next":"Do not eat old food in a dangerous place."},{"tag":"danger","urgent":true,"top":false,"msgs":["You don't feel very well."],"meaning":"You ate a green slime corpse: sliming has started.","next":"Burn it off at once. See the sliming entry."},{"tag":"danger","urgent":false,"top":false,"msgs":["You feel rather lightheaded."],"meaning":"You ate bad food: you are confused for a while.","next":"Wait before reading."},{"tag":"danger","urgent":false,"top":false,"msgs":["You are beginning to feel hungry.","You feel hungry."],"meaning":"Hungry status: about 150 or fewer nutrition.","next":"Eat soon. Hunger raises the chance of fainting only at Weak."},{"tag":"danger","urgent":false,"top":true,"msgs":["You are beginning to feel weak.","You feel weak."],"meaning":"Weak: about 50 nutrition. Your prayer fixes this.","next":"Pray if prayer is safe; otherwise eat now."},{"tag":"danger","urgent":true,"top":true,"msgs":["You faint from lack of food."],"meaning":"Fainting: you are helpless for several turns.","next":"Eat or pray at once."},{"tag":"danger","urgent":true,"top":false,"msgs":["You choke over your food."],"meaning":"You are choking on food: you die unless you vomit it up.","next":"Pray at once (praying fixes it)."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel a momentary chill."],"meaning":"A corpse gave you permanent fire resistance.","next":"Keep eating that kind."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel wide awake."],"meaning":"A corpse gave you permanent sleep resistance.","next":"Good."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel full of hot air."],"meaning":"A corpse gave you permanent cold resistance.","next":"Good."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel very firm."],"meaning":"A corpse gave you permanent disintegration resistance.","next":"Good."},{"tag":"corpse","urgent":false,"top":false,"msgs":["Your health currently feels amplified!"],"meaning":"A corpse gave you permanent shock resistance.","next":"Good."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel healthy.","You feel especially healthy."],"meaning":"A corpse gave you permanent poison resistance.","next":"Good."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel very jumpy."],"meaning":"A corpse gave you teleportitis.","next":"Random teleports from now on. Tolerable on levels you do not care about."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel in control of yourself."],"meaning":"A corpse gave you teleport control.","next":"Pair it with teleportitis."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel a strange mental acuity."],"meaning":"A corpse gave you telepathy (blind only).","next":"Wear a blindfold to use it."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel less concerned about being harmed by acid.","You feel less concerned about becoming petrified."],"meaning":"A corpse gave you timed acid or stoning resistance.","next":"It runs out in a few turns."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel a mild buzz."],"meaning":"A newt corpse restored a bit of energy.","next":"Nothing more."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You seem faster.","You seem slower."],"meaning":"A quantum mechanic corpse toggled your intrinsic speed.","next":"If you were fast you are now slow; eat another to undo it."},{"tag":"corpse","urgent":false,"top":false,"msgs":["Your velocity suddenly seems very uncertain!"],"meaning":"You ate a quantum mechanic while fast; speed lost.","next":"Eat another."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel momentarily different.","You feel a change coming over you."],"meaning":"A polymorph trap or a changer corpse tried to change you; \"momentarily\" means you resisted.","next":"If you did change, check your armor."},{"tag":"corpse","urgent":false,"top":false,"msgs":["You feel hidden!"],"meaning":"A stalker corpse made you permanently invisible and see-invisible.","next":"Shopkeepers will not let you in."},{"tag":"corpse","urgent":false,"top":false,"msgs":["Your body takes on a strange transparency...","<A monster>'s body takes on a strange transparency."],"meaning":"You put on a ring of invisibility.","next":"Shopkeepers will not let you in."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel less jumpy.","You feel warmer.","You feel a little sick!","Your senses fail!","You feel cooler.","You feel paranoid.","You feel slower.","You feel clumsy.","You feel vulnerable."],"meaning":"An intrinsic was lost from a curse: fire resistance (warmer), teleportitis (jumpy), poison resistance (sick), telepathy (senses fail), cold resistance (cooler), invisibility (paranoid), speed (slower), stealth (clumsy), protection (vulnerable).","next":"Re-eat the corpses to regain it."},{"tag":"trap","urgent":false,"top":false,"msgs":["A board beneath you squeaks loudly."],"meaning":"A squeaky board: monsters nearby wake up.","next":"Expect company."},{"tag":"trap","urgent":false,"top":false,"msgs":["A bear trap closes on your foot!"],"meaning":"A bear trap holds you for several turns.","next":"You escape by trying to move; strength helps."},{"tag":"trap","urgent":false,"top":true,"msgs":["A cloud of gas puts you to sleep!"],"meaning":"A sleeping gas trap. You are helpless.","next":"Do not walk unknown squares near hostile monsters."},{"tag":"trap","urgent":false,"top":false,"msgs":["A gush of water hits you on the head!","A gush of water hits your left arm!","A gush of water hits your right arm!","A gush of water hits you!"],"meaning":"A rust trap: your helmet, shield, weapon or armor may rust.","next":"Rustproofed gear is safe."},{"tag":"trap","urgent":false,"top":false,"msgs":["A tower of flame erupts from the floor!"],"meaning":"A fire trap: burns armor, scrolls, potions and you.","next":"Fire resistance helps."},{"tag":"trap","urgent":false,"top":false,"msgs":["You smell smoke."],"meaning":"Fire burned something out of your sight.","next":"A fire trap."},{"tag":"trap","urgent":false,"top":false,"msgs":["A trap door opens up under you!","There's a gaping hole under you!"],"meaning":"A trap door or hole dropped you down one or more levels.","next":"Walk back up, or continue; it is free depth."},{"tag":"trap","urgent":false,"top":false,"msgs":["You are caught in a spider web!","You stumble into a spider web!"],"meaning":"A web holds you for several turns.","next":"Keep trying to move; a strong character tears free. Fire burns it."},{"tag":"trap","urgent":false,"top":false,"msgs":["You are caught in a magical explosion!","Your body absorbs some of the magical energy!"],"meaning":"A magic trap exploded and increased your maximum energy.","next":"Nothing more."},{"tag":"trap","urgent":false,"top":false,"msgs":["You are momentarily blinded by a flash of light!"],"meaning":"A magic trap: flash and roar; also monsters appear.","next":"Be ready to fight."},{"tag":"trap","urgent":false,"top":false,"msgs":["A lethargic aura surrounds your iron shoes."],"meaning":"An anti-magic field drained your boots' enchantment.","next":"Keep spells and magic out of the area."},{"tag":"trap","urgent":false,"top":false,"msgs":["You feel a change coming over you."],"meaning":"A polymorph trap changed you into a new monster.","next":"Check your armor; it may break."},{"tag":"trap","urgent":false,"top":true,"msgs":["KAABLAMM!!! You triggered a land mine!"],"meaning":"A land mine: damage and wounded legs.","next":"Rest until the legs heal."},{"tag":"trap","urgent":false,"top":false,"msgs":["You trigger a rolling boulder trap!"],"meaning":"A rolling boulder trap.","next":"Move out of the boulder's line."},{"tag":"door","urgent":false,"top":false,"msgs":["This door is locked."],"meaning":"You tried to open a locked door.","next":"Kick it open (#force with a weapon), unlock it with a key, or find another way."},{"tag":"shop","urgent":false,"top":false,"msgs":["<Shopkeeper>, <name>! Welcome to <name>'s <shop>!","Hello, <name>! Welcome again to <shop>!"],"meaning":"You entered a shop.","next":"The shop type tells what to expect."},{"tag":"shop","urgent":false,"top":false,"msgs":["Will you please leave your <pick-axe> outside?"],"meaning":"You are carrying a pick-axe or mattock.","next":"Drop it outside the door; the shopkeeper will not let you in with it."},{"tag":"shop","urgent":false,"top":false,"msgs":["<Shopkeeper> is combing through his inventory list."],"meaning":"The shop is closed for inventory.","next":"Come back later."},{"tag":"shop","urgent":false,"top":false,"msgs":["<Shopkeeper> mutters imprecations against shoplifters."],"meaning":"The shop is closed because of a theft.","next":"Do not buy there."},{"tag":"shop","urgent":false,"top":false,"msgs":["Be careful, sir, or you might fall through the floor."],"meaning":"You are digging a hole in the shop floor.","next":"Stop, or the shopkeeper grabs you or your pack when you fall."},{"tag":"shop","urgent":false,"top":false,"msgs":["<Shopkeeper>, do not damage the floor here!"],"meaning":"You dig inside a shop.","next":"Stop."},{"tag":"shop","urgent":false,"top":false,"msgs":["Thank you for shopping in <name>'s <shop>!"],"meaning":"You paid your bill.","next":"Nothing more."},{"tag":"shop","urgent":false,"top":false,"msgs":["You owe <name> N zorkmids."],"meaning":"You have unpaid items; you cannot leave.","next":"Pay with p."},{"tag":"shop","urgent":false,"top":false,"msgs":["<Name>! Please pay before leaving."],"meaning":"You tried to leave with unpaid items.","next":"Pay with p, or drop the items."},{"tag":"shop","urgent":false,"top":true,"msgs":["You are a thief!","\"<name>, you are a thief!\""],"meaning":"You stole from a shopkeeper: he is hostile.","next":"Run or pay; drop the items to calm him."},{"tag":"shop","urgent":false,"top":false,"msgs":["You owe <name> N zorkmids for it!"],"meaning":"You stole or damaged something.","next":"Pay at once with p."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a mumbled curse."],"meaning":"A spellcaster you cannot see is trying to curse you: it is close and aimed at you.","next":"Find it before the real spells start; a mage or priest is near."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a whoosh!","You hear a loud whoosh!"],"meaning":"Steam vented from a fumarole on a hot level (Gehennom, the Plane of Fire).","next":"Harmless noise; the vapor clouds it leaves can scald."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear nothing special."],"meaning":"You listened with a stethoscope and heard no one behind the wall, door or floor.","next":"Nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a hollow sound. This must be a secret door!"],"meaning":"A stethoscope tap found a secret door or passage.","next":"Search or kick there."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a monster behind the boulder.","Perhaps that's why you cannot move it."],"meaning":"You cannot push the boulder because a monster stands behind it.","next":"Wait for it to move, or squeeze past."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a boulder fall.","You hear a boulder drop."],"meaning":"A boulder fell into a hole, pit or water out of your sight.","next":"Nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear <a note> squeak in the distance.","You hear <a note> squeak nearby."],"meaning":"A monster stepped on a squeaky board out of your sight.","next":"A squeaky board is there; nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear groans and moans everywhere."],"meaning":"You arrived in the Valley of the Dead.","next":"Temple of Moloch is on this level; the dead rise. Move fast; holy water helps."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear <a monster> reading a scroll of teleportation.","You hear <a monster> reading a scroll of create monster."],"meaning":"A monster out of your sight is reading a scroll: it is about to teleport or to create monsters.","next":"The scroll type is identified for you."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear someone summoning something, and insects appear.","You hear someone summoning <a monster>."],"meaning":"A spellcaster out of your sight summoned monsters near you.","next":"Fight at a chokepoint."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a rushing noise nearby.","You hear a splat nearby."],"meaning":"Something engulfed or exploded at you: a vortex or similar monster close by.","next":"Look for the vortex."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear several slurping sounds.","You hear a slurping sound."],"meaning":"Gelatinous cubes (several) ate out of your sight.","next":"Floor items there are gone."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel a bit steadier now.","You feel less wobbly now."],"meaning":"Stun ended.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel less confused now."],"meaning":"Confusion ended.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You stagger...","You wobble in the saddle."],"meaning":"You are stunned: every move goes in a random direction.","next":"Stand still or search until it ends."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel slightly dizzy.","You feel dizzier."],"meaning":"You went through a magic portal: you are stunned for a few turns.","next":"Wait before moving."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel yourself speed up.","You feel yourself slow down."],"meaning":"You put on or took off speed boots (or a ring or cloak of speed).","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel more experienced."],"meaning":"You gained an experience level from a potion or a spell.","next":"Check your hit points."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel strong!","You feel agile!","You feel tough!","You feel smart!","You feel wise!","You feel charismatic!"],"meaning":"An attribute rose from exercise or a potion. \"You must have been exercising\" follows.","next":"Nothing more; exercise adds up."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel full of energy."],"meaning":"Your magic energy is full again.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel more confident in your <weapon> skills.","You feel more confident in your skills.","You feel you could be more dangerous!"],"meaning":"You can #enhance a skill now.","next":"Use #enhance: it costs slots, but spend them on your main skill first."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel an unseen monster!"],"meaning":"You found an invisible or hidden monster by touch (a search or an attack).","next":"It is marked with an I on the map."},{"tag":"status","urgent":false,"top":false,"msgs":["You sense the presence of monsters."],"meaning":"You sensed monsters by detection.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel that monsters are aware of your presence."],"meaning":"A monster cast an aggravate spell: the level is awake and coming.","next":"Retreat to a corridor or go upstairs."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel vaguely nervous.","You notice a black glow surrounding you."],"meaning":"The Wizard of Yendor, killed earlier, is sending harassment: nervous means it did nothing this time; a black glow means your items were cursed.","next":"Expect more: summoned nasties, aggravation, or the Wizard rising again."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel a malignant aura surround you."],"meaning":"Some of your items were cursed: a spell, or an angry god.","next":"Test the pack: curse rating drops."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel your life force draining away..."],"meaning":"A touch of death or draining attack hit you and you resisted it, but lost maximum hit points.","next":"Heal."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel the amulet draining your energy away."],"meaning":"You are casting a spell while carrying the Amulet of Yendor: extra energy is taken.","next":"Cast only what you must."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel sluggish.","You feel very lethargic.","You feel unbearably torpid!"],"meaning":"An anti-magic field hurt you through your magic resistance.","next":"Stay out of the field."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel your magical energy drain away!","You feel your magical energy drain away."],"meaning":"An anti-magic field took your magic energy: you do not have magic resistance.","next":"Stay out of the field; wear a magic resistance item."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel mildly hot.","You feel mildly warm.","You feel mildly chilly.","You feel a mild chill.","You feel a mild tingle."],"meaning":"A fire, cold or shock attack hit you and your resistance absorbed it.","next":"Confirms you have that resistance."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel momentarily weakened.","You feel momentarily disoriented.","You feel momentarily dizzy."],"meaning":"A spell hit you: a reduced curse, confusion or stun from a spellcaster.","next":"The caster is near."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel very attracted to <monster>."],"meaning":"A foocubus is seducing you: it will ask you to take off your armor, with good or bad results.","next":"Kill it first; a seduction can drain a level or give a benefit, by chance."},{"tag":"throne","urgent":false,"top":false,"msgs":["You feel somehow out of place...","You feel very comfortable here."],"meaning":"You sat on a throne and nothing happened; \"comfortable\" if you are royalty or a crowned hero.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You smell <a monster>!","You notice a dog smell.","You smell a dragon!","You smell fish.","You smell rotting flesh.","You smell body odor.","You notice a bovine smell.","You smell mushrooms."],"meaning":"A monster you cannot see just changed shape into that kind: the smell says what.","next":"Look for the new form (a shapeshifter such as a chameleon or doppelganger)."},{"tag":"status","urgent":false,"top":false,"msgs":["You sense a faint wave of psychic energy.","A wave of psychic energy pours over you!"],"meaning":"A mind flayer is on the level (faint) or is in range and sees you (pours).","next":"Telepathy makes the pulse hurt more; the flayer is dangerous: kill it from a distance or leave."},{"tag":"status","urgent":false,"top":false,"msgs":["You have a forbidding feeling...","You have a strange forbidding feeling..."],"meaning":"You entered a temple whose priest is not your alignment (or the altar is not).","next":"Leave unless you want to fight the priest; you can still buy protection if peaceful."},{"tag":"status","urgent":false,"top":false,"msgs":["You experience a sense of peace.","You experience an unusual sense of peace."],"meaning":"You entered a co-aligned temple.","next":"Protection is for sale here, and you can pray safely at this altar."},{"tag":"status","urgent":false,"top":false,"msgs":["You have an uncanny feeling...","Run away! Run away!"],"meaning":"You entered a graveyard (morgue). Run away! at midnight.","next":"Dangerous undead inside."},{"tag":"status","urgent":false,"top":false,"msgs":["You enter an opulent throne room!","You enter a giant beehive!","You enter a leprechaun hall!"],"meaning":"You entered a special room.","next":"Look before you go further; most of these are sleeping."},{"tag":"status","urgent":false,"top":false,"msgs":["You arrive at the Valley of the Dead..."],"meaning":"You entered Gehennom.","next":"The Valley is the first level; the priest's temple is the only safe altar."},{"tag":"status","urgent":false,"top":false,"msgs":["The Candelabrum of Invocation glows with a strange light!","The Candelabrum of Invocation throbs palpably!","The candelabrum glows with a strange light!"],"meaning":"The seven-candle Candelabrum is lit on the Vibrating Square.","next":"Ring the Bell, then read the Book."},{"tag":"status","urgent":false,"top":false,"msgs":["The Book of the Dead glows a strange dark red, but remains intact."],"meaning":"Fire or an explosion hit the Book of the Dead: it cannot burn.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["You produce a strange whistling sound.","Two creatures shift locations."],"meaning":"A magic whistle: your pets teleport next to you.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["You produce a high whistling sound.","You produce a shrill whistling sound."],"meaning":"A tin whistle: it wakes nearby monsters; a cursed one calls the vault guard.","next":"Do not blow it near sleeping monsters."},{"tag":"wand","urgent":false,"top":false,"msgs":["Your <wand> glows briefly.","Your <wand> glows blue for a moment.","Your <wand> glows feebly blue for a moment."],"meaning":"Charging added a charge (\"briefly\"), or the wand reached its limit (\"moment\"); \"feebly\" is a wand of wishing.","next":"A wand charged once is risky to charge again."},{"tag":"wand","urgent":false,"top":false,"msgs":["Your <item> glows with a light blue aura.","Your <items> glow with a light blue aura.","Your <item> glows amber.","Your <items> glow amber.","Your <item> glows with a black aura.","Your <item> glows brown."],"meaning":"You dipped something in holy water (light blue: it is now blessed; amber: it was uncursed) or unholy water (black: now cursed; brown: lost its blessing).","next":"Holy water is worth saving."},{"tag":"prayer","urgent":false,"top":false,"msgs":["The potions on the altar glow light blue for a moment.","The potion on the altar glows light blue for a moment."],"meaning":"Your prayer on a co-aligned altar blessed the water on it.","next":"Holy water: for dipping."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a rumbling noise."],"meaning":"A thunderstorm is in progress on the Plane of Air: lightning arcs through the clouds.","next":"Stay out of the dark clouds: inside one you are stunned and deafened."},{"tag":"level sound","urgent":false,"top":false,"msgs":["What a strange feeling!","You notice that there is no gravity here."],"meaning":"You arrived on the Plane of Air.","next":"Float; use the clouds to avoid the winds."},{"tag":"potion","urgent":false,"top":false,"msgs":["You smell a peculiar odor..."],"meaning":"A potion broke next to you and you breathe its fumes.","next":"The potion type is not identified."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel as if you need some help."],"meaning":"A spellcaster cursed some of your items.","next":"Test the pack and uncurse what matters."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel cured. What a relief!","You feel somewhat better."],"meaning":"A fatal illness (food poisoning or disease) ended, or got part-way better.","next":"Nothing more."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel that monsters have difficulty pinpointing your location.","You feel that monsters no longer have difficulty pinpointing your location."],"meaning":"A cloak of displacement is now worn, or taken off.","next":"Displacement helps against melee."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel rather light headed."],"meaning":"A rotten corpse or tin left you confused for a short while.","next":"Wait before reading or casting."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel an unexpected draft."],"meaning":"A door or wall was dug through out of your sight.","next":"A digger is at work: dwarf, umber hulk."},{"tag":"status","urgent":false,"top":false,"msgs":["What a strange direction!"],"meaning":"You typed a key that is not a direction when asked for one.","next":"Use the direction keys, < for up or > for down."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel like you are being watched.","You have an eerie feeling...","A shiver runs down your spine."],"meaning":"You are in a temple with no priest.","next":"A deserted temple: its altar can still be used."},{"tag":"status","urgent":false,"top":false,"msgs":["You sense something below your feet."],"meaning":"A dwarf's earth sense: something buried is under you.","next":"Dig: pick-axe."},{"tag":"status","urgent":false,"top":false,"msgs":["The pipes vibrate noisily.","Klunk!"],"meaning":"You kicked a sink: nothing came out.","next":"Kick again; a ring may come out."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel shuddering vibrations."],"meaning":"Some of the objects hit by polymorph or a similar effect could not survive it.","next":"Check what is left on the floor."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel aggravated at <monster>.","For some reason, <monster>'s presence is known to you."],"meaning":"A monster drank a cursed potion of invisibility; you see where it is.","next":"The potion type is now known as cursed invisibility."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You sense alarm, hostility, and excitement in the air!"],"meaning":"You arrived on the Astral Plane.","next":"Three high temples and the way to the real altar."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You see a gas cloud dissipate.","You sense a gas cloud dissipate.","The gas cloud around you dissipates."],"meaning":"A stinking cloud ended.","next":"Safe to cross now."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel weak!","You feel stupid!","You feel foolish!","You feel clumsy!","You feel fragile!","You feel repulsive!"],"meaning":"An attribute fell: strength, intelligence, wisdom, dexterity, constitution or charisma.","next":"Causes: lack of exercise, poison, drain, a curse. Restore ability or a unicorn horn fixes it."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel quick!","You feel stealthy!","You feel sensitive!","You feel perceptive!","You feel cool!","You feel warm!","You feel insulated!","You feel controlled!","You feel healthy!"],"meaning":"You reached a level where your role or race gains an intrinsic: fast, stealth, warning, searching, fire, cold, shock resistance, teleport control, poison resistance.","next":"Nothing to do; check ^X."},{"tag":"status","urgent":false,"top":false,"msgs":["Your arm tingles."],"meaning":"A lightning ray whizzed past you while you are blind.","next":"A wand of lightning or a lightning breath: take cover."},{"tag":"prayer","urgent":false,"top":false,"msgs":["The altar glows white.","The altar glows black.","The altar glows gray."],"meaning":"You converted the altar to your alignment.","next":"The altar is now yours; a temple's priest may turn hostile."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel a malignant aura surround the magic-absorbing blade."],"meaning":"Magicbane absorbed a curse that was aimed at your pack.","next":"Nothing more."},{"tag":"wand","urgent":false,"top":false,"msgs":["The wall glows then fades.","The rock glows then fades."],"meaning":"A digging effect hit rock that cannot be dug (Sokoban, the Wizard's Tower, Vlad's Tower, and other special walls).","next":"Find the door or stairs instead."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear the rattle of battle gear being readied."],"meaning":"A bugle or similar call woke soldiers out of your sight.","next":"Soldiers are coming for you: hold a corridor."},{"tag":"status","urgent":false,"top":false,"msgs":["You feel heavier."],"meaning":"Levitation ended where there is no floor to land on (the Plane of Water).","next":"Nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a masticating sound."],"meaning":"A monster ate an object out of your sight.","next":"Nothing more; check later for the missing item."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a blast.","You hear an explosion in the distance!"],"meaning":"Something exploded out of your sight: a gas spore, a land mine or an exploding monster.","next":"A gas spore near you means keep your distance and shoot it."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a loud crash!"],"meaning":"A rolling boulder trap hit another boulder out of your sight.","next":"A boulder is now loose on this level."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a low hum."],"meaning":"A magic trap toggled your invisibility, if it did anything.","next":"Check whether you are invisible."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a clanging sound."],"meaning":"A monster out of sight was hit by a boulder from a scroll of earth: its hard helmet saved it.","next":"Nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a crackling sound."],"meaning":"Ice formed over water out of your sight: a cold ray hit it.","next":"Someone is using cold; it may be a wand."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a shattering noise."],"meaning":"An object fell into lava out of sight and shattered from the heat.","next":"Nothing more."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear a muffled shatter.","You hear a muffled cracking.","You hear a muffled crash.","You hear a muffled splat."],"meaning":"Something fragile broke inside a container you kicked or threw: glass, an egg or a mirror.","next":"Open it: check which items are lost. A broken mirror costs Luck."},{"tag":"level sound","urgent":false,"top":false,"msgs":["You hear <a monster> crash through the floor.","You hear something crash through the floor."],"meaning":"A monster dug a hole with a wand of digging to escape you.","next":"It went down a level; do not follow unprepared."}], TAGLABEL={"danger": "Danger", "level sound": "Level sound", "prayer": "Prayer", "engraving": "Engraving a wand", "wand": "Wand", "potion": "Potion", "scroll": "Scroll", "fountain": "Fountain", "sink": "Sink", "throne": "Throne", "trap": "Trap", "corpse": "Corpse or item", "shop": "Shop", "door": "Door", "status": "Status"};
+  var root=document.getElementById('msglookup');
+  var P=prep(D);
+  var box=root.querySelector('input'),res=root.querySelector('.ml-res'),ex=root.querySelector('.ml-ex');
+  var LIMIT=5, shown=LIMIT;
+  function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function card(r,q){
+    var p=r.p,e=p.e,c=h('div','ml-card'+(e.urgent?' ml-urgent':''));
+    var top=h('div','ml-top');top.appendChild(h('span','ml-tag',TAGLABEL[e.tag]||e.tag));
+    if(e.urgent)top.appendChild(h('span','ml-warn','time matters'));
+    c.appendChild(top);
+    var order=[r.v].concat(p.vs.map(function(_,i){return i;}).filter(function(i){return i!==r.v;}));
+    var m=h('div','ml-msg');
+    order.slice(0,4).forEach(function(i){m.appendChild(h('div','',p.vs[i].raw));});
+    c.appendChild(m);
+    c.appendChild(h('div','ml-mean',e.meaning));
+    var n=h('div','ml-next');n.appendChild(h('b','','Next: '));n.appendChild(document.createTextNode(e.next));c.appendChild(n);
+    return c;}
+  function render(){
+    var q=box.value.trim();res.innerHTML='';
+    if(!q){ex.style.display='';return;}
+    ex.style.display='none';
+    var r=search(P,q);
+    if(!r.length){res.appendChild(h('div','ml-none','No match. Try two or three of the message\u2019s own words, such as \u201cstrange\u201d, \u201cvibration\u201d or \u201cglows\u201d, without names or numbers.'));return;}
+    r.slice(0,shown).forEach(function(x){res.appendChild(card(x,q));});
+    if(r.length>shown){var b=h('button','ml-more','Show '+Math.min(5,r.length-shown)+' more of '+(r.length-shown));b.type='button';b.onclick=function(){shown+=5;render();};res.appendChild(b);}
+  }
+  box.addEventListener('input',function(){shown=LIMIT;render();});
+  root.querySelectorAll('.ml-ex button').forEach(function(b){b.onclick=function(){box.value=b.getAttribute('data-q');shown=LIMIT;render();box.focus();};});
+  root.hidden=false;
+})();
+</script>
+<section id="the-forty-that-matter-most" class="level3">
+<h3>The forty that matter most</h3>
+<p>Without the lookup, this is the list to know. The first group starts
+a countdown.</p>
+<!-- top40:start -->
+<p><strong>Warnings that run on a clock</strong></p>
+<ul>
+<li><em>You are slowing down.</em> Delayed stoning: you have about five
+turns.</li>
+<li><em>You are turning a little green.</em> Sliming (green slime):
+about ten turns.</li>
+<li><em>You feel deathly sick.</em> Food poisoning from a bad corpse or
+a tainted item: you die in 10 to 20 turns.</li>
+<li><em>Your neck is becoming constricted.</em> You are strangling:
+about six turns left.</li>
+<li><em>You feel feverish.</em> You caught lycanthropy from a were
+creature’s bite.</li>
+<li><em>You have a sad feeling for a moment, then it passes.</em> Your
+pet died out of your sight.</li>
+<li><em>You are beginning to feel weak.</em> Weak: about 50
+nutrition.</li>
+<li><em>You faint from lack of food.</em> Fainting: you are helpless for
+several turns.</li>
+</ul>
+<p><strong>Sounds of the level</strong></p>
+<ul>
+<li><em>You hear a strange wind.</em> The Oracle is on this level.</li>
+<li><em>You hear bubbling water.</em> There is a fountain on this
+level.</li>
+<li><em>You hear the tones of courtly conversation.</em> A throne room
+is on this level, and its court is asleep.</li>
+<li><em>You hear someone counting gold coins.</em> A closed vault with
+gold in it is on this level.</li>
+<li><em>You hear a low buzzing.</em> A beehive is on this level.</li>
+<li><em>You suddenly realize it is unnaturally quiet.</em> A graveyard
+is on this level.</li>
+<li><em>You hear a sound reminiscent of an elephant stepping on a
+peanut.</em> A zoo is on this level, with its monsters asleep.</li>
+<li><em>You hear a deafening roar!</em> A magic trap: you are deaf for a
+while and monsters nearby wake up.</li>
+</ul>
+<p><strong>Prayer and altars</strong></p>
+<ul>
+<li><em>You are surrounded by a shimmering light.</em> The prayer will
+succeed: you are invulnerable while it lasts.</li>
+<li><em>You feel that <god> is well-pleased.</em> The prayer
+worked.</li>
+<li><em>You feel that <god> is displeased.</em> The prayer was too early
+or your alignment or Luck was poor: you got a warning, not a blow.</li>
+<li><em>A black glow surrounds you.</em> The angry god cursed items in
+your pack.</li>
+<li><em>Suddenly, a bolt of lightning strikes you!</em> The god is
+furious: lightning, then a disintegration beam.</li>
+</ul>
+<p><strong>Wands, potions and scrolls</strong></p>
+<ul>
+<li><em>For some reason, you feel your presence is known.</em> A cursed
+potion of invisibility woke the whole level up.</li>
+<li><em>You are motionlessly suspended.</em> A potion of paralysis.</li>
+<li><em>You suddenly fall asleep!</em> A potion of sleeping.</li>
+<li><em>In a cloud of smoke, a djinni emerges!</em> A smoky potion held
+a djinni.</li>
+<li><em>Your <armor> glows silver for a moment.</em> Enchant armor: one
+point added.</li>
+<li><em>Your <armor> violently glows silver for a while, then
+evaporates.</em> Enchant armor on armor above +3 (above +5 for elven
+armor): the armor was destroyed.</li>
+<li><em>Your <weapon> violently glows blue for a while, then
+evaporates.</em> Enchant weapon on a weapon above +5: it was
+destroyed.</li>
+<li><em>You are being punished for your misbehavior!</em> A scroll of
+punishment: a ball and chain are attached to you.</li>
+<li><em>You feel a wrenching sensation.</em> A teleport or level
+teleport trap failed because of magic resistance or no-teleport.</li>
+<li><em>A mysterious force prevents you from teleporting!</em>
+Teleportation is not allowed on this level (Sokoban, the Wizard’s Tower,
+Vlad’s Tower, the Castle and so on).</li>
+<li><em>The engraving on the floor vanishes!</em> You engraved with a
+wand of cancellation, make invisible or teleportation (on an existing
+engraving).</li>
+<li><em>The bugs on the floor stop moving!</em> You engraved with a wand
+of sleep or death.</li>
+<li><em>A few ice cubes drop from the wand.</em> You engraved with a
+wand of cold.</li>
+<li><em>Flames fly from the wand.</em> You engraved with a wand of
+fire.</li>
+<li><em>Lightning arcs from the wand.</em> You engraved with a wand of
+lightning: you burn a permanent engraving and are blinded for some
+turns.</li>
+</ul>
+<p><strong>Everything else</strong></p>
+<ul>
+<li><em>You unleash a water demon!</em> A water demon came out of the
+fountain.</li>
+<li><em>A cloud of gas puts you to sleep!</em> A sleeping gas trap.</li>
+<li><em>KAABLAMM!!! You triggered a land mine!</em> A land mine: damage
+and wounded legs.</li>
+<li><em>You are a thief!</em> You stole from a shopkeeper: he is
+hostile. <!-- top40:end --></li>
+</ul>
 </section>
 </section>
 </main>

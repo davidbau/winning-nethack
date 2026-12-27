@@ -15,19 +15,19 @@ Ascenders do not train skills better than near-ascenders: nine in ten of both re
 
 Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-ascenders do. A weapon is safe to read at +5 or lower, and a blessed scroll at +5 adds one or two points. That makes +6 or +7, and they stop: at +6 or above, two reads in three destroy the weapon. Four in five hold a named artifact at the end.
 
-| Role | Usual weapon at the end | Main skill at Expert | Two weapons at the end (near-ascenders) |
+| Role | Usual weapon | Expert in | Two weapons (others) |
 |---|---|---|---|
 | Archeologist | Grayswandir | saber 68% | 68% (22%) |
-| Barbarian | Cleaver, Grayswandir, Vorpal Blade | axe 67% | 37% (21%) |
+| Barbarian | Cleaver, Grayswandir | axe 67% | 37% (21%) |
 | Caveman | Sceptre of Might | mace 94% | cannot |
 | Healer | Staff of Aesculapius | quarterstaff 86% | cannot |
 | Knight | Excalibur | long sword 82% | 86% (34%) |
-| Monk | bare hands, or any artifact | martial arts 89% | cannot |
+| Monk | bare hands | martial arts 89% | cannot |
 | Priest | Demonbane, Stormbringer | mace 78% | cannot |
 | Ranger | Longbow of Diana | bow 79% | cannot |
 | Rogue | Stormbringer | dagger 100% | 78% (55%) |
 | Samurai | Snickersnee, Excalibur | long sword 100% | 69% (40%) |
-| Tourist | Grayswandir, Vorpal Blade, Fire Brand | dagger 38% (saber caps at Skilled) | 80% (35%) |
+| Tourist | Grayswandir, Vorpal Blade | dagger 38% | 80% (35%) |
 | Valkyrie | Mjollnir, Excalibur | hammer 50% | 54% (19%) |
 | Wizard | Magicbane | dagger 89% | cannot |
 
@@ -51,7 +51,6 @@ Ascenders know twice as many spells as near-ascenders (median 21 against 9). The
 - **Shields**: anything bigger than a small shield divides your chance by four. A Wizard with Intelligence 18 fails force bolt 0% bare, 40% in chain mail and 74% behind a large shield.
 - **Gloves, helmet, boots**: metal ones add 6, 4 and 2. Gauntlets of power count; a helm of brilliance is glass and does not.
 - **Healing spells** get a role bonus: Healers have the biggest, then Knights, Monks, Priests and Valkyries. A Valkyrie fails healing 13% against 31% for force bolt, so a fighter casts healing first.
-- **A quarterstaff in hand** helps, which suits Healers.
 
 Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. That is how 88% of ascender Wizards reach Expert in attack spells.
 

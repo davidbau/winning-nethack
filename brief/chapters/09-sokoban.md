@@ -37,16 +37,7 @@
   topten.c:446) — affects the "Sokoban completion" achievement
 -->
 
-Sokoban is a four-level boulder puzzle branch that goes *up* from
-its entrance. Each level has two possible layouts, chosen randomly.
-You push boulders onto pits to fill them and create a path to the
-next staircase. The penalty for cheating (squeezing past or
-stepping onto a boulder instead of pushing it, destroying boulders
-with a wand, force bolt, or pick-axe, or reading a scroll of earth in Sokoban) is a −1 Luck
-penalty per infraction, and it stacks. Digging walls doesn't work
-in Sokoban: the rock is too hard. Flying and levitation don't
-help either: *"Air currents pull you down…"* if you try to fly
-over an unfilled pit. Play fair.
+Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#sokoban-costs-luck)), and flying or levitating does not carry you over a pit.
 
 > *Solutions originally compiled by Boudewijn Waijers, with
 > contributions by Jukka Lahtinen and others, for the steelypips.org
