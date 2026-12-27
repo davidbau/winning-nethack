@@ -135,7 +135,7 @@
    "next": "Killer bees are fast and poisonous. Poison resistance first; the royal jelly is the prize.",
    "c": "You_hear(\"a low buzzing.\");",
    "src": [
-    "dokick.c:1141",
+    "dokick.c:1144",
     "sounds.c:71"
    ]
   },
@@ -229,7 +229,7 @@
    "next": "A dwarf with a pick-axe or mattock, or an umber hulk. The pick-axe is worth the fight.",
    "c": "You_hear(\"crashing rock.\");",
    "src": [
-    "dig.c:1470"
+    "dig.c:1471"
    ]
   },
   {
@@ -245,7 +245,7 @@
    "next": "It carries an attack, digging, teleport or similar wand. Do not stay in its line.",
    "c": "zap.\", (mdistu",
    "src": [
-    "muse.c:179"
+    "muse.c:180"
    ]
   },
   {
@@ -259,7 +259,7 @@
    "next": "It may have healed or sped up.",
    "c": "a chugging sound.",
    "src": [
-    "muse.c:300"
+    "muse.c:301"
    ]
   },
   {
@@ -273,7 +273,7 @@
    "next": "Fall back to a corridor or the stairs.",
    "c": "a bugle playing reveille!",
    "src": [
-    "muse.c:845"
+    "muse.c:870"
    ]
   },
   {
@@ -288,7 +288,7 @@
    "next": "A frost, fire or tooled horn: expect a bolt or a scare.",
    "c": "a horn being played",
    "src": [
-    "muse.c:207"
+    "muse.c:208"
    ]
   },
   {
@@ -302,7 +302,7 @@
    "next": "Items on its path are gone.",
    "c": "You_hear(\"a slurping sound.\")",
    "src": [
-    "mon.c:1627"
+    "mon.c:1639"
    ]
   },
   {
@@ -316,7 +316,7 @@
    "next": "Metal on its path is gone.",
    "c": "a crunching sound.",
    "src": [
-    "mon.c:1513"
+    "mon.c:1522"
    ]
   },
   {
@@ -331,7 +331,7 @@
    "next": "The boulder may come along its line.",
    "c": "rumbling %s.",
    "src": [
-    "trap.c:3328"
+    "trap.c:3348"
    ]
   },
   {
@@ -345,7 +345,7 @@
    "next": "Nothing to act on.",
    "c": "a rumbling stop abruptly.",
    "src": [
-    "trap.c:3474"
+    "trap.c:3495"
    ]
   },
   {
@@ -359,8 +359,8 @@
    "next": "If you left unpaid items, he is angry with you.",
    "c": "a scream, \\\"Thief!\\\"",
    "src": [
-    "dokick.c:1621",
-    "shk.c:3865"
+    "dokick.c:1627",
+    "shk.c:3912"
    ]
   },
   {
@@ -376,7 +376,7 @@
    "next": "Something is on its way to you.",
    "c": "You_hear(\"a door open.\");",
    "src": [
-    "monmove.c:1589"
+    "monmove.c:1590"
    ]
   },
   {
@@ -406,7 +406,7 @@
    "next": "Nothing to act on.",
    "c": "a loud click!",
    "src": [
-    "trap.c:1201"
+    "trap.c:1204"
    ]
   },
   {
@@ -420,7 +420,7 @@
    "next": "Expect company.",
    "c": "a deafening roar!",
    "src": [
-    "trap.c:4340"
+    "trap.c:4361"
    ]
   },
   {
@@ -435,7 +435,7 @@
    "next": "Answer him or he turns hostile.",
    "c": "angry shouting",
    "src": [
-    "vault.c:875"
+    "vault.c:879"
    ]
   },
   {
@@ -449,7 +449,7 @@
    "next": "Leave town or be ready to fight them; they carry good weapons.",
    "c": "the shrill sound of %s whistle",
    "src": [
-    "mon.c:5754"
+    "mon.c:5844"
    ]
   },
   {
@@ -463,7 +463,7 @@
    "next": "Do not enter until he has finished.",
    "c": "someone muttering an incantation.",
    "src": [
-    "shk.c:4571"
+    "shk.c:4618"
    ]
   },
   {
@@ -478,7 +478,7 @@
    "next": "Heal or pray now.",
    "c": "the wailing of the Banshee...",
    "src": [
-    "hack.c:4240"
+    "hack.c:4268"
    ]
   },
   {
@@ -509,7 +509,7 @@
    "next": "There is a drawbridge here; the Castle has one.",
    "c": "You_hear(\"chains rattling and gears turning.\")",
    "src": [
-    "dbridge.c:795"
+    "dbridge.c:807"
    ]
   },
   {
@@ -523,7 +523,7 @@
    "next": "Do not pray until your alignment recovers.",
    "c": "the rumble of distant thunder...",
    "src": [
-    "mon.c:3708"
+    "mon.c:3726"
    ]
   },
   {
@@ -537,7 +537,7 @@
    "next": "Bring the Bell and the Candelabrum.",
    "c": "a faint chime...",
    "src": [
-    "spell.c:257"
+    "spell.c:258"
    ]
   },
   {
@@ -552,8 +552,8 @@
    "c": "feeling for a moment, then it passes.",
    "src": [
     "mhitm.c:10",
-    "mon.c:3101",
-    "mon.c:3564"
+    "mon.c:3116",
+    "mon.c:3582"
    ]
   },
   {
@@ -567,7 +567,7 @@
    "next": "Try the next one when it would show something: damaged armor, items on the level, and so on.",
    "c": "strange_feeling(struct obj",
    "src": [
-    "potion.c:1461"
+    "potion.c:1472"
    ]
   },
   {
@@ -581,7 +581,7 @@
    "next": "Nothing restored. Bless it first next time.",
    "c": "This makes you feel mediocre",
    "src": [
-    "potion.c:650"
+    "potion.c:657"
    ]
   },
   {
@@ -598,7 +598,7 @@
    "c": "Wow!  This makes you feel",
    "src": [
     "fountain.c:257",
-    "potion.c:658"
+    "potion.c:665"
    ]
   },
   {
@@ -612,7 +612,7 @@
    "next": "Read it for resistances you did not know about, and for Luck.",
    "c": "\"perceive yourself...",
    "src": [
-    "potion.c:708"
+    "potion.c:715"
    ]
   },
   {
@@ -626,7 +626,7 @@
    "next": "Identified; no other effect.",
    "c": "\"have an uneasy feeling...\"",
    "src": [
-    "potion.c:799"
+    "potion.c:808"
    ]
   },
   {
@@ -640,7 +640,7 @@
    "next": "Walk back down. The potion is identified.",
    "c": "\"rise up, through the %s!\"",
    "src": [
-    "potion.c:1104"
+    "potion.c:1113"
    ]
   },
   {
@@ -654,7 +654,7 @@
    "next": "The potion is wasted; bless the next one.",
    "c": "\"have an uneasy feeling.\"",
    "src": [
-    "potion.c:1107"
+    "potion.c:1116"
    ]
   },
   {
@@ -668,7 +668,7 @@
    "next": "Drop it on a co-aligned altar and pray to make holy water.",
    "c": "This tastes like %s.",
    "src": [
-    "potion.c:720"
+    "potion.c:727"
    ]
   },
   {
@@ -682,8 +682,8 @@
    "next": "Do not drink holy water in that form.",
    "c": "This burns like %s!",
    "src": [
-    "potion.c:729",
-    "potion.c:758"
+    "potion.c:736",
+    "potion.c:766"
    ]
   },
   {
@@ -697,7 +697,7 @@
    "next": "Better to dip things in it.",
    "c": "You_feel(\"full of awe.\");",
    "src": [
-    "potion.c:749"
+    "potion.c:757"
    ]
   },
   {
@@ -711,7 +711,7 @@
    "next": "Done.",
    "c": "You_feel(\"quite proud of yourself.\");",
    "src": [
-    "potion.c:741"
+    "potion.c:749"
    ]
   },
   {
@@ -725,7 +725,7 @@
    "next": "A mild effect for most roles; do not drink it.",
    "c": "You_feel(\"full of dread.\");",
    "src": [
-    "potion.c:762"
+    "potion.c:771"
    ]
   },
   {
@@ -739,7 +739,7 @@
    "next": "Do not fight, read or dig until it passes.",
    "c": "This tastes like %s%s!",
    "src": [
-    "potion.c:774"
+    "potion.c:783"
    ]
   },
   {
@@ -753,7 +753,7 @@
    "next": "Stay out of fights.",
    "c": "You(\"pass out.\");",
    "src": [
-    "potion.c:788"
+    "potion.c:797"
    ]
   },
   {
@@ -767,7 +767,7 @@
    "next": "Harmless.",
    "c": "Yecch!  This tastes %s.",
    "src": [
-    "potion.c:848"
+    "potion.c:857"
    ]
   },
   {
@@ -781,7 +781,7 @@
    "next": "Keep see invisible for ghosts and invisible monsters.",
    "c": "This tastes like 10%% real %s%s all-natural beverage.",
    "src": [
-    "potion.c:853"
+    "potion.c:862"
    ]
   },
   {
@@ -795,7 +795,7 @@
    "next": "Expect everything to come for you.",
    "c": "For some reason, you feel your presence is known.",
    "src": [
-    "potion.c:831"
+    "potion.c:840"
    ]
   },
   {
@@ -810,7 +810,7 @@
    "next": "You are invisible for a while; shopkeepers will not let you in.",
    "c": "Gee!  All of a sudden, you",
    "src": [
-    "potion.c:475"
+    "potion.c:482"
    ]
   },
   {
@@ -824,7 +824,7 @@
    "next": "Invisibility is identified.",
    "c": "can see through yourself, but you are visible!",
    "src": [
-    "potion.c:875"
+    "potion.c:884"
    ]
   },
   {
@@ -839,8 +839,8 @@
    "next": "If a monster is near you are in danger. Test unknown potions away from monsters.",
    "c": "\"are frozen in place!\"",
    "src": [
-    "mcastu.c:758",
-    "potion.c:889"
+    "mcastu.c:766",
+    "potion.c:898"
    ]
   },
   {
@@ -854,8 +854,8 @@
    "next": "Keep that ring or boots.",
    "c": "\"stiffen momentarily.\"",
    "src": [
-    "potion.c:884",
-    "potion.c:2050"
+    "potion.c:893",
+    "potion.c:2062"
    ]
   },
   {
@@ -869,7 +869,7 @@
    "next": "Test unknown potions away from monsters.",
    "c": "\"suddenly fall asleep!\"",
    "src": [
-    "potion.c:907"
+    "potion.c:916"
    ]
   },
   {
@@ -883,8 +883,8 @@
    "next": "You now know you resist sleep.",
    "c": "\"yawn.\"",
    "src": [
-    "potion.c:905",
-    "potion.c:2061",
+    "potion.c:914",
+    "potion.c:2073",
     "timeout.c:273"
    ]
   },
@@ -899,7 +899,7 @@
    "next": "Watch the map as monsters arrive.",
    "c": "You_feel(\"lonely.\");",
    "src": [
-    "potion.c:944"
+    "potion.c:953"
    ]
   },
   {
@@ -927,7 +927,7 @@
    "next": "Poison resistance cuts the damage and loss of Strength.",
    "c": "This stuff tastes like poison.",
    "src": [
-    "potion.c:966"
+    "potion.c:975"
    ]
   },
   {
@@ -941,7 +941,7 @@
    "next": "Nothing more.",
    "c": "\"are shocked back to your senses!\"",
    "src": [
-    "potion.c:1008"
+    "potion.c:1017"
    ]
   },
   {
@@ -956,7 +956,7 @@
    "next": "Wait it out before reading or casting.",
    "c": "Huh, What?  Where am I?",
    "src": [
-    "potion.c:1021"
+    "potion.c:1030"
    ]
   },
   {
@@ -970,7 +970,7 @@
    "next": "Bless the next one.",
    "c": "That potion tasted foul!",
    "src": [
-    "potion.c:1033"
+    "potion.c:1042"
    ]
   },
   {
@@ -984,7 +984,7 @@
    "next": "Speed is identified and permanent.",
    "c": "quickness feels very natural.",
    "src": [
-    "potion.c:1067"
+    "potion.c:1076"
    ]
   },
   {
@@ -999,7 +999,7 @@
    "next": "Use the time.",
    "c": "\"are suddenly moving %sfaster.\"",
    "src": [
-    "potion.c:2922"
+    "potion.c:2939"
    ]
   },
   {
@@ -1013,7 +1013,7 @@
    "next": "Nothing more.",
    "c": "get new energy.",
    "src": [
-    "potion.c:2924"
+    "potion.c:2941"
    ]
   },
   {
@@ -1027,7 +1027,7 @@
    "next": "You cannot go downstairs or pick up objects until it ends.",
    "c": "float up, out of the",
    "src": [
-    "trap.c:3943"
+    "trap.c:3964"
    ]
   },
   {
@@ -1041,7 +1041,7 @@
    "next": "You float up.",
    "c": "hit your %s on the %s",
    "src": [
-    "potion.c:1202"
+    "potion.c:1211"
    ]
   },
   {
@@ -1057,7 +1057,7 @@
    "next": "Healing potions are identified; they raise maximum hit points when you were already full.",
    "c": "You_feel(\"completely healed.\");",
    "src": [
-    "potion.c:1146"
+    "potion.c:1155"
    ]
   },
   {
@@ -1072,7 +1072,7 @@
    "next": "Gain energy is identified.",
    "c": "Magical energies course through your body.",
    "src": [
-    "potion.c:1231"
+    "potion.c:1241"
    ]
   },
   {
@@ -1088,7 +1088,7 @@
    "next": "Not harmful.",
    "c": "Ahh, a refreshing drink.",
    "src": [
-    "potion.c:1266"
+    "potion.c:1276"
    ]
   },
   {
@@ -1102,8 +1102,8 @@
    "next": "Acid cures stoning but costs hit points.",
    "c": "This burns%s!",
    "src": [
-    "potion.c:1305",
-    "potion.c:1698"
+    "potion.c:1315",
+    "potion.c:1709"
    ]
   },
   {
@@ -1120,7 +1120,7 @@
    "next": "The type is not identified by vapors.",
    "c": "\"have a momentary vision.\"",
    "src": [
-    "potion.c:2025"
+    "potion.c:2037"
    ]
   },
   {
@@ -1134,7 +1134,7 @@
    "next": "Nothing more.",
    "c": "Some vapor passes harmlessly around you.",
    "src": [
-    "potion.c:1948"
+    "potion.c:1960"
    ]
   },
   {
@@ -1149,7 +1149,7 @@
    "next": "Mixing is unreliable.",
    "c": "pline_The(\"mixture bubbles",
    "src": [
-    "potion.c:2579"
+    "potion.c:2596"
    ]
   },
   {
@@ -1163,7 +1163,7 @@
    "next": "Nothing more.",
    "c": "This bottle turns out to be empty.",
    "src": [
-    "potion.c:486"
+    "potion.c:493"
    ]
   },
   {
@@ -1177,8 +1177,8 @@
    "next": "If it is hostile, fight or run.",
    "c": "In a cloud of smoke",
    "src": [
-    "muse.c:112",
-    "potion.c:2826"
+    "muse.c:113",
+    "potion.c:2843"
    ]
   },
   {
@@ -1192,8 +1192,8 @@
    "next": "Stay clear of fights.",
    "c": "\"are frightened to death, and unable to move.\"",
    "src": [
-    "potion.c:496",
-    "priest.c:532"
+    "potion.c:503",
+    "priest.c:534"
    ]
   },
   {
@@ -1251,7 +1251,7 @@
    "next": "The scroll is known only if you already knew the armor's enchantment. Above +3 each further scroll risks destroying it.",
    "c": "(s * s > 1) ? \"while\" : \"moment\"",
    "src": [
-    "read.c:1259"
+    "read.c:1263"
    ]
   },
   {
@@ -1265,7 +1265,7 @@
    "next": "Above +3 the next scroll is a gamble; stop there.",
    "c": "(s * s > 1) ? \"while\" : \"moment\"",
    "src": [
-    "read.c:1259"
+    "read.c:1263"
    ]
   },
   {
@@ -1280,7 +1280,7 @@
    "next": "Keep unknown scrolls away from your best armor until their blessing is known.",
    "c": "hcolor(scursed ? NH_BLACK : NH_SILVER)",
    "src": [
-    "read.c:1258"
+    "read.c:1262"
    ]
   },
   {
@@ -1294,7 +1294,7 @@
    "next": "Stop at +3 (or +5 for elven armor).",
    "c": "violently %s%s%s for a while, then %s.",
    "src": [
-    "read.c:1181"
+    "read.c:1185"
    ]
   },
   {
@@ -1308,8 +1308,8 @@
    "next": "Do not read another on this piece.",
    "c": "suddenly vibrate",
    "src": [
-    "read.c:1288",
-    "wield.c:1045"
+    "read.c:1292",
+    "wield.c:1050"
    ]
   },
   {
@@ -1324,7 +1324,7 @@
    "next": "Wear what you want enchanted first.",
    "c": "Your skin glows then fades.",
    "src": [
-    "read.c:1129"
+    "read.c:1133"
    ]
   },
   {
@@ -1339,8 +1339,8 @@
    "next": "Read it confused on purpose to proof good armor.",
    "c": "\"mottled\" : \"shimmering\"",
    "src": [
-    "read.c:1146",
-    "read.c:1650"
+    "read.c:1150",
+    "read.c:1654"
    ]
   },
   {
@@ -1354,7 +1354,7 @@
    "next": "Nothing more.",
    "c": "Yobjnam2(otmp, Blind ? \"feel\" : \"look\")",
    "src": [
-    "read.c:1154"
+    "read.c:1158"
    ]
   },
   {
@@ -1369,7 +1369,7 @@
    "next": "Stop at about +5; beyond that it can evaporate.",
    "c": "amount == 0 ? \"violently glow\" : \"glow\"",
    "src": [
-    "wield.c:1014"
+    "wield.c:1019"
    ]
   },
   {
@@ -1383,8 +1383,8 @@
    "next": "Stop at +5.",
    "c": "\"violently glow\"",
    "src": [
-    "wield.c:1003",
-    "wield.c:1014"
+    "wield.c:1008",
+    "wield.c:1019"
    ]
   },
   {
@@ -1398,7 +1398,7 @@
    "next": "Test scrolls on an expendable weapon.",
    "c": "amount == 0 ? \"violently glow\" : \"glow\"",
    "src": [
-    "wield.c:1014"
+    "wield.c:1019"
    ]
   },
   {
@@ -1412,7 +1412,7 @@
    "next": "Wield the weapon first.",
    "c": "\"twitch\" : \"itch\"",
    "src": [
-    "wield.c:941"
+    "wield.c:946"
    ]
   },
   {
@@ -1426,8 +1426,8 @@
    "next": "Stop.",
    "c": "\"suddenly vibrate\"",
    "src": [
-    "read.c:1288",
-    "wield.c:1045"
+    "read.c:1292",
+    "wield.c:1050"
    ]
   },
   {
@@ -1441,7 +1441,7 @@
    "next": "Use it on the weapon you rely on.",
    "c": "scursed ? NH_PURPLE : NH_GOLDEN",
    "src": [
-    "read.c:1651"
+    "read.c:1655"
    ]
   },
   {
@@ -1455,7 +1455,7 @@
    "next": "Check your gear.",
    "c": "like someone is helping you.",
    "src": [
-    "read.c:1500"
+    "read.c:1504"
    ]
   },
   {
@@ -1469,7 +1469,7 @@
    "next": "Nothing more.",
    "c": "scroll disintegrates.",
    "src": [
-    "read.c:1506"
+    "read.c:1510"
    ]
   },
   {
@@ -1483,7 +1483,7 @@
    "next": "Common picks: L or ; (blessed), master mind flayers and liches (uncursed). A cursed one summons them at you.",
    "c": "You(\"have found a scroll of genocide!\")",
    "src": [
-    "read.c:1732"
+    "read.c:1736"
    ]
   },
   {
@@ -1497,7 +1497,7 @@
    "next": "Nothing more.",
    "c": "Wiped out all %s.",
    "src": [
-    "read.c:2751"
+    "read.c:2757"
    ]
   },
   {
@@ -1511,7 +1511,7 @@
    "next": "Do not genocide your own race or role.",
    "c": "A thunderous voice booms",
    "src": [
-    "read.c:2920"
+    "read.c:2926"
    ]
   },
   {
@@ -1525,7 +1525,7 @@
    "next": "Pick a harmless one next time.",
    "c": "Sent in %s%s.",
    "src": [
-    "read.c:3011"
+    "read.c:3017"
    ]
   },
   {
@@ -1539,7 +1539,7 @@
    "next": "Charge a wand once, and only wands not already recharged. Bless it first.",
    "c": "This is a charging scroll.",
    "src": [
-    "read.c:1816"
+    "read.c:1820"
    ]
   },
   {
@@ -1554,7 +1554,7 @@
    "next": "Do not read it confused for this.",
    "c": "You_feel(\"charged up!\");",
    "src": [
-    "read.c:1804"
+    "read.c:1808"
    ]
   },
   {
@@ -1568,7 +1568,7 @@
    "next": "The scroll is gone.",
    "c": "You(\"have a feeling of loss.\");",
    "src": [
-    "read.c:1003"
+    "read.c:1007"
    ]
   },
   {
@@ -1583,7 +1583,7 @@
    "next": "Relearn spells from books.",
    "c": "Who was that Maud person anyway?",
    "src": [
-    "read.c:1843"
+    "read.c:1847"
    ]
   },
   {
@@ -1597,7 +1597,7 @@
    "next": "Same loss.",
    "c": "releases itself from mundane concerns.",
    "src": [
-    "read.c:1838"
+    "read.c:1842"
    ]
   },
   {
@@ -1611,7 +1611,7 @@
    "next": "You are fire resistant.",
    "c": "Oh, look, what a pretty fire",
    "src": [
-    "read.c:1877"
+    "read.c:1881"
    ]
   },
   {
@@ -1625,7 +1625,7 @@
    "next": "One hit point lost.",
    "c": "scroll catches fire and you burn your",
    "src": [
-    "read.c:1884"
+    "read.c:1888"
    ]
   },
   {
@@ -1639,8 +1639,8 @@
    "next": "Fire burns the scrolls and potions you carry; read it in a safe spot.",
    "c": "scroll erupts in a tower of flame",
    "src": [
-    "muse.c:1969",
-    "read.c:1908"
+    "muse.c:1994",
+    "read.c:1912"
    ]
   },
   {
@@ -1654,7 +1654,7 @@
    "next": "Aim it away from you.",
    "c": "This is a scroll of fire!",
    "src": [
-    "read.c:1895"
+    "read.c:1899"
    ]
   },
   {
@@ -1668,8 +1668,8 @@
    "next": "Nothing more.",
    "c": "You_feel(\"guilty.\");",
    "src": [
-    "eat.c:1380",
-    "read.c:1984"
+    "eat.c:1385",
+    "read.c:1988"
    ]
   },
   {
@@ -1683,7 +1683,7 @@
    "next": "Carry the ball. Remove it by reading remove curse, or being polymorphed, or a monster eats it away.",
    "c": "You(\"are being punished for your misbehavior!\");",
    "src": [
-    "read.c:3030"
+    "read.c:3036"
    ]
   },
   {
@@ -1697,7 +1697,7 @@
    "next": "Pick the ball up before moving.",
    "c": "Your(\"iron ball gets heavier.\");",
    "src": [
-    "read.c:3032"
+    "read.c:3038"
    ]
   },
   {
@@ -1711,7 +1711,7 @@
    "next": "Put it on monsters at a distance, not on yourself.",
    "c": "You(\"have found a scroll of stinking cloud!\")",
    "src": [
-    "read.c:1999"
+    "read.c:2003"
    ]
   },
   {
@@ -1726,7 +1726,7 @@
    "next": "Write on it with a marker.",
    "c": "This scroll seems to be blank.",
    "src": [
-    "read.c:2010"
+    "read.c:2014"
    ]
   },
   {
@@ -1741,7 +1741,7 @@
    "next": "Choose the item you most need identified.",
    "c": "This is an identify scroll.",
    "src": [
-    "read.c:2077"
+    "read.c:2081"
    ]
   },
   {
@@ -1755,7 +1755,7 @@
    "next": "The scroll is used up.",
    "c": "You're not carrying anything",
    "src": [
-    "read.c:2096"
+    "read.c:2100"
    ]
   },
   {
@@ -1769,7 +1769,7 @@
    "next": "Look for stairs and special rooms.",
    "c": "A map coalesces in your mind!",
    "src": [
-    "read.c:2142"
+    "read.c:2146"
    ]
   },
   {
@@ -1783,7 +1783,7 @@
    "next": "Nothing more.",
    "c": "you can't grasp the details.",
    "src": [
-    "read.c:2151"
+    "read.c:2155"
    ]
   },
   {
@@ -1797,7 +1797,7 @@
    "next": "Wait before reading again.",
    "c": "mind is filled with crazy lines!",
    "src": [
-    "read.c:2113"
+    "read.c:2117"
    ]
   },
   {
@@ -1886,7 +1886,7 @@
    "next": "Not dangerous.",
    "c": "Lights appear all around you!",
    "src": [
-    "read.c:1780"
+    "read.c:1784"
    ]
   },
   {
@@ -1901,7 +1901,7 @@
    "next": "Check which monsters are peaceful or tame now.",
    "c": "neighborhood %s %sfriendlier.",
    "src": [
-    "read.c:1713"
+    "read.c:1717"
    ]
   },
   {
@@ -1916,7 +1916,7 @@
    "next": "Read it again when a monster is next to you.",
    "c": "Nothing interesting %s.",
    "src": [
-    "read.c:1710"
+    "read.c:1714"
    ]
   },
   {
@@ -1931,7 +1931,7 @@
    "next": "Wear a hard hat. Use it to wall yourself in or to block a corridor.",
    "c": "rumbles %s you!",
    "src": [
-    "read.c:1937"
+    "read.c:1941"
    ]
   },
   {
@@ -1945,7 +1945,7 @@
    "next": "The scroll is identified.",
    "c": "You_hear(\"rumbling.\");",
    "src": [
-    "read.c:1934"
+    "read.c:1938"
    ]
   },
   {
@@ -1961,7 +1961,7 @@
    "src": [
     "sit.c:190",
     "spell.c:138",
-    "teleport.c:1505"
+    "teleport.c:1515"
    ]
   },
   {
@@ -2004,8 +2004,8 @@
    "c": "very disoriented for a moment.",
    "src": [
     "artifact.c:1922",
-    "dog.c:839",
-    "muse.c:896"
+    "dog.c:848",
+    "muse.c:921"
    ]
   },
   {
@@ -2020,7 +2020,7 @@
    "next": "Wait before reading or casting.",
    "c": "\"%sdisoriented.\", Confusion",
    "src": [
-    "teleport.c:1564"
+    "teleport.c:1574"
    ]
   },
   {
@@ -2034,7 +2034,7 @@
    "next": "Nothing more.",
    "c": "briefly feel %s",
    "src": [
-    "teleport.c:1562"
+    "teleport.c:1572"
    ]
   },
   {
@@ -2062,8 +2062,8 @@
    "next": "Write something first, then engrave again with the wand: it tells those three from the rest. Confirm by zapping at an object.",
    "c": "engraving on the %s vanishes!",
    "src": [
-    "engrave.c:670",
-    "engrave.c:678"
+    "engrave.c:672",
+    "engrave.c:682"
    ]
   },
   {
@@ -2077,7 +2077,7 @@
    "next": "Engrave-test wands in a place with no monsters; sleep and death look the same here. Zap at a distant monster to tell them apart.",
    "c": "The bugs on the %s stop moving!",
    "src": [
-    "engrave.c:654"
+    "engrave.c:656"
    ]
   },
   {
@@ -2091,7 +2091,7 @@
    "next": "Not identified by the engraving: name the wand type yourself.",
    "c": "The bugs on the %s slow down!",
    "src": [
-    "engrave.c:608"
+    "engrave.c:610"
    ]
   },
   {
@@ -2105,7 +2105,7 @@
    "next": "Zap yourself for permanent speed.",
    "c": "The bugs on the %s speed up!",
    "src": [
-    "engrave.c:614"
+    "engrave.c:616"
    ]
   },
   {
@@ -2119,7 +2119,7 @@
    "next": "Not identified by the engraving: name the wand type yourself.",
    "c": "is riddled by bullet holes!",
    "src": [
-    "engrave.c:646"
+    "engrave.c:648"
    ]
   },
   {
@@ -2133,7 +2133,7 @@
    "next": "Not identified by the engraving: name the wand type yourself.",
    "c": "The wand unsuccessfully fights your attempt to write!",
    "src": [
-    "engrave.c:604"
+    "engrave.c:606"
    ]
   },
   {
@@ -2147,7 +2147,7 @@
    "next": "Not identified by the engraving: name the wand type yourself.",
    "c": "A few ice cubes drop from the wand.",
    "src": [
-    "engrave.c:661"
+    "engrave.c:663"
    ]
   },
   {
@@ -2162,7 +2162,7 @@
    "next": "The wand is identified as fire. Fire is the way to a permanent Elbereth.",
    "c": "Flames fly from the wand.",
    "src": [
-    "engrave.c:716"
+    "engrave.c:722"
    ]
   },
   {
@@ -2177,7 +2177,7 @@
    "next": "The wand is identified as lightning. It blinds you for a while; fire is safer.",
    "c": "Lightning arcs from the wand.",
    "src": [
-    "engrave.c:727"
+    "engrave.c:733"
    ]
   },
   {
@@ -2192,7 +2192,7 @@
    "next": "The wand is identified as digging. It engraves permanently, with no risk to you.",
    "c": "Gravel flies up from the floor.",
    "src": [
-    "engrave.c:704"
+    "engrave.c:710"
    ]
   },
   {
@@ -2208,7 +2208,7 @@
    "next": "Same wand.",
    "c": "Ice chips fly up from the ice surface!",
    "src": [
-    "engrave.c:700"
+    "engrave.c:706"
    ]
   },
   {
@@ -2223,7 +2223,7 @@
    "next": "Same wand.",
    "c": "You hear drilling!",
    "src": [
-    "engrave.c:694"
+    "engrave.c:700"
    ]
   },
   {
@@ -2237,7 +2237,7 @@
    "next": "Same wand.",
    "c": "You feel the wand heat up.",
    "src": [
-    "engrave.c:715"
+    "engrave.c:721"
    ]
   },
   {
@@ -2252,7 +2252,7 @@
    "next": "Same wand.",
    "c": "You hear crackling!",
    "src": [
-    "engrave.c:731"
+    "engrave.c:737"
    ]
   },
   {
@@ -2266,7 +2266,7 @@
    "next": "Pick a wand, ring, gem or dagger.",
    "c": "You_cant(\"engrave with such a large object!\")",
    "src": [
-    "engrave.c:770"
+    "engrave.c:776"
    ]
   },
   {
@@ -2280,7 +2280,7 @@
    "next": "Use a hard gem, a wand, a weapon or your finger.",
    "c": "You(\"would only make a small smudge on the %s.\",",
    "src": [
-    "engrave.c:1021"
+    "engrave.c:1028"
    ]
   },
   {
@@ -2294,8 +2294,8 @@
    "next": "Use a dagger you do not care about, or fingers in dust.",
    "c": "gets dull.",
    "src": [
-    "engrave.c:1347",
-    "engrave.c:1355"
+    "engrave.c:1372",
+    "engrave.c:1380"
    ]
   },
   {
@@ -2309,7 +2309,7 @@
    "next": "Nothing more.",
    "c": "You_feel(\"a sudden rush of air!\")",
    "src": [
-    "zap.c:589"
+    "zap.c:597"
    ]
   },
   {
@@ -2325,7 +2325,7 @@
    "next": "Use probing on your pets and on shopkeepers.",
    "c": "You(\"probe beneath %s.\", surf)",
    "src": [
-    "zap.c:3257"
+    "zap.c:3291"
    ]
   },
   {
@@ -2339,9 +2339,9 @@
    "next": "Try a different attack.",
    "c": "Boing!",
    "src": [
-    "muse.c:1616",
-    "muse.c:1635",
-    "zap.c:200"
+    "muse.c:1641",
+    "muse.c:1660",
+    "zap.c:204"
    ]
   },
   {
@@ -2356,7 +2356,7 @@
    "next": "Not harmful.",
    "c": "missiles bounce!",
    "src": [
-    "zap.c:2795"
+    "zap.c:2825"
    ]
   },
   {
@@ -2370,7 +2370,7 @@
    "next": "Do not zap yourself with unknown wands.",
    "c": "You irradiate yourself with pure energy!",
    "src": [
-    "zap.c:2898"
+    "zap.c:2928"
    ]
   },
   {
@@ -2385,7 +2385,7 @@
    "next": "Healing is identified.",
    "c": "You_feel(\"%sbetter.\", obj->otyp == SPE_EXTRA_HEALING ? \"much \" : \"\")",
    "src": [
-    "zap.c:2913"
+    "zap.c:2943"
    ]
   },
   {
@@ -2399,8 +2399,8 @@
    "next": "You are not invisible: your mummy wrapping blocks it.",
    "c": "You_feel(\"rather itchy under %s.\"",
    "src": [
-    "potion.c:817",
-    "zap.c:2833"
+    "potion.c:826",
+    "zap.c:2863"
    ]
   },
   {
@@ -2416,7 +2416,7 @@
    "c": "You_feel(\"self-knowledgeable...\");",
    "src": [
     "fountain.c:288",
-    "zap.c:2527"
+    "zap.c:2549"
    ]
   },
   {
@@ -2431,7 +2431,7 @@
    "c": "feeling subsides.",
    "src": [
     "fountain.c:292",
-    "zap.c:2530"
+    "zap.c:2552"
    ]
   },
   {
@@ -2445,7 +2445,7 @@
    "next": "Luck penalty: do not do it.",
    "c": "You_feel(\"guilty about damaging such a historic statue.\");",
    "src": [
-    "zap.c:5599"
+    "zap.c:5649"
    ]
   },
   {
@@ -2459,7 +2459,7 @@
    "next": "Polymorph is identified by this.",
    "c": "pline_The(\"engraving now reads: \\\"%s\\\".\", de->buf);",
    "src": [
-    "engrave.c:1079"
+    "engrave.c:1102"
    ]
   },
   {
@@ -2473,7 +2473,7 @@
    "next": "You can still wrest one last charge, rarely, by zapping it.",
    "c": "pline_The(\"wand is too worn out to engrave.\");",
    "src": [
-    "engrave.c:814"
+    "engrave.c:820"
    ]
   },
   {
@@ -2487,7 +2487,7 @@
    "next": "Nothing more.",
    "c": "glows violently, then",
    "src": [
-    "engrave.c:1089"
+    "engrave.c:1112"
    ]
   },
   {
@@ -2501,7 +2501,7 @@
    "next": "The wand turns to dust after this zap.",
    "c": "wrest one last charge from the worn-out wand",
    "src": [
-    "zap.c:2519"
+    "zap.c:2541"
    ]
   },
   {
@@ -2515,7 +2515,7 @@
    "next": "Always have the direction ready before you zap.",
    "c": "glows and fades.",
    "src": [
-    "zap.c:2655"
+    "zap.c:2678"
    ]
   },
   {
@@ -2529,8 +2529,8 @@
    "next": "Nothing more.",
    "c": "a crumbling sound.",
    "src": [
-    "zap.c:2285",
-    "zap.c:2295"
+    "zap.c:2307",
+    "zap.c:2317"
    ]
   },
   {
@@ -2715,7 +2715,7 @@
     "You have a feeling of reconciliation."
    ],
    "meaning": "Your sacrifice reduced the prayer timeout to zero.",
-   "next": "You can pray safely if in trouble.",
+   "next": "The wait is over. Check Luck, alignment, divine anger and your location before praying.",
    "c": "You(\"have a feeling of reconciliation.\");",
    "src": [
     "pray.c:2083"
@@ -2939,7 +2939,7 @@
    "c": "Your(\"amulet vanishes!\")",
    "src": [
     "pray.c:390",
-    "timeout.c:898"
+    "timeout.c:896"
    ]
   },
   {
@@ -3087,7 +3087,7 @@
    "c": "hissing!",
    "src": [
     "fountain.c:49",
-    "uhitm.c:4226"
+    "uhitm.c:4243"
    ]
   },
   {
@@ -3360,7 +3360,7 @@
    "next": "Messages follow: see below.",
    "c": "You(\"drop %s down the drain.\", doname(obj));",
    "src": [
-    "do.c:504"
+    "do.c:505"
    ]
   },
   {
@@ -3375,7 +3375,7 @@
    "next": "Identified.",
    "c": "You thought %s got lost in the sink",
    "src": [
-    "do.c:508"
+    "do.c:509"
    ]
   },
   {
@@ -3389,7 +3389,7 @@
    "next": "Identified.",
    "c": "The sink quivers upward for a moment.",
    "src": [
-    "do.c:518"
+    "do.c:519"
    ]
   },
   {
@@ -3403,7 +3403,7 @@
    "next": "Identified.",
    "c": "You smell rotten %s.",
    "src": [
-    "do.c:521"
+    "do.c:522"
    ]
   },
   {
@@ -3417,7 +3417,7 @@
    "next": "Identified; do not wear it.",
    "c": "buzz angrily around the sink.",
    "src": [
-    "do.c:524"
+    "do.c:525"
    ]
   },
   {
@@ -3431,7 +3431,7 @@
    "next": "Identified.",
    "c": "Static electricity surrounds the sink.",
    "src": [
-    "do.c:528"
+    "do.c:529"
    ]
   },
   {
@@ -3445,7 +3445,7 @@
    "next": "Identified; precious.",
    "c": "loud noises coming from the drain.",
    "src": [
-    "do.c:532"
+    "do.c:533"
    ]
   },
   {
@@ -3459,7 +3459,7 @@
    "next": "Identified.",
    "c": "flow seems fixed.",
    "src": [
-    "do.c:535"
+    "do.c:536"
    ]
   },
   {
@@ -3474,8 +3474,8 @@
    "next": "Identified plus or minus sign.",
    "c": "flow seems %ser now.",
    "src": [
-    "do.c:538",
-    "do.c:543"
+    "do.c:539",
+    "do.c:544"
    ]
   },
   {
@@ -3490,8 +3490,8 @@
    "next": "Identified plus or minus sign.",
    "c": "flow seems %ser now.",
    "src": [
-    "do.c:538",
-    "do.c:543"
+    "do.c:539",
+    "do.c:544"
    ]
   },
   {
@@ -3506,7 +3506,7 @@
    "next": "Identified plus or minus sign.",
    "c": "flow %s the drain.",
    "src": [
-    "do.c:548"
+    "do.c:549"
    ]
   },
   {
@@ -3521,7 +3521,7 @@
    "next": "Identified plus or minus sign.",
    "c": "water's force seems %ser now.",
    "src": [
-    "do.c:553"
+    "do.c:554"
    ]
   },
   {
@@ -3535,7 +3535,7 @@
    "next": "Identified.",
    "c": "Suddenly, %s %s from the sink!",
    "src": [
-    "do.c:563"
+    "do.c:564"
    ]
   },
   {
@@ -3550,7 +3550,7 @@
    "next": "Identified.",
    "c": "The sink %svanishes.",
    "src": [
-    "do.c:579"
+    "do.c:580"
    ]
   },
   {
@@ -3564,7 +3564,7 @@
    "next": "Identified.",
    "c": "The sink looks as good as new.",
    "src": [
-    "do.c:599"
+    "do.c:600"
    ]
   },
   {
@@ -3578,7 +3578,7 @@
    "next": "Identified.",
    "c": "You don't see anything happen to the sink.",
    "src": [
-    "do.c:602"
+    "do.c:603"
    ]
   },
   {
@@ -3592,7 +3592,7 @@
    "next": "Identified; it is lost.",
    "c": "You_see(\"the ring slide right down the drain!\");",
    "src": [
-    "do.c:605"
+    "do.c:606"
    ]
   },
   {
@@ -3606,7 +3606,7 @@
    "next": "Identified.",
    "c": "You_see(\"some %s in the sink.\"",
    "src": [
-    "do.c:608"
+    "do.c:609"
    ]
   },
   {
@@ -3621,8 +3621,8 @@
    "next": "Identified.",
    "c": "faucet flashes brightly for a moment.",
    "src": [
-    "do.c:615",
-    "do.c:619"
+    "do.c:616",
+    "do.c:620"
    ]
   },
   {
@@ -3637,8 +3637,8 @@
    "next": "Identified; do not wear it if negative.",
    "c": "The sink glows %s for a moment.",
    "src": [
-    "do.c:626",
-    "do.c:630"
+    "do.c:627",
+    "do.c:631"
    ]
   },
   {
@@ -3652,8 +3652,8 @@
    "next": "Identified.",
    "c": "The sink glows %s for a moment.",
    "src": [
-    "do.c:626",
-    "do.c:630"
+    "do.c:627",
+    "do.c:631"
    ]
   },
   {
@@ -3667,7 +3667,7 @@
    "next": "Identified.",
    "c": "The sink looks like it is being beamed aboard somewhere.",
    "src": [
-    "do.c:633"
+    "do.c:634"
    ]
   },
   {
@@ -3681,7 +3681,7 @@
    "next": "Nothing more.",
    "c": "You_hear(\"the ring bouncing down the drainpipe.\");",
    "src": [
-    "do.c:647"
+    "do.c:648"
    ]
   },
   {
@@ -3695,7 +3695,7 @@
    "next": "Pick it up.",
    "c": "The sink backs up, leaving %s.",
    "src": [
-    "do.c:650"
+    "do.c:651"
    ]
   },
   {
@@ -3855,7 +3855,7 @@
    "next": "Pray, or eat a sprig of wolfsbane, or drink holy water, before it takes hold.",
    "c": "You feel feverish.",
    "src": [
-    "uhitm.c:4282"
+    "uhitm.c:4299"
    ]
   },
   {
@@ -3870,7 +3870,7 @@
    "next": "Stand here and ring the Bell with the Candelabrum lit and the Book at hand.",
    "c": "You_feel(\"a strange vibration %s.\", buf);",
    "src": [
-    "hack.c:3079"
+    "hack.c:3082"
    ]
   },
   {
@@ -3884,8 +3884,8 @@
    "next": "Check the level for danger; it was killed by something.",
    "c": "You(\"have a sad feeling for a moment, then it passes.\");",
    "src": [
-    "mon.c:3101",
-    "mon.c:3564"
+    "mon.c:3116",
+    "mon.c:3582"
    ]
   },
   {
@@ -3899,7 +3899,7 @@
    "next": "Never eat your own race.",
    "c": "You(\"cannibal!  You will regret this!\");",
    "src": [
-    "eat.c:781"
+    "eat.c:786"
    ]
   },
   {
@@ -3913,7 +3913,7 @@
    "next": "Do not eat pets' kind.",
    "c": "You_feel(\"that eating the %s was a bad idea.\",",
    "src": [
-    "eat.c:822"
+    "eat.c:827"
    ]
   },
   {
@@ -3927,7 +3927,7 @@
    "next": "Pray or unicorn horn at once.",
    "c": "Ulch - that %s was tainted",
    "src": [
-    "eat.c:1899"
+    "eat.c:1907"
    ]
   },
   {
@@ -3941,7 +3941,7 @@
    "next": "Do not eat corpses older than about 30 turns unless you are safe.",
    "c": "It must have died too long ago to be safe to eat.",
    "src": [
-    "eat.c:1916"
+    "eat.c:1924"
    ]
   },
   {
@@ -3956,7 +3956,7 @@
    "next": "Do not eat old food in a dangerous place.",
    "c": "Blecch!  %s %s!",
    "src": [
-    "eat.c:1815"
+    "eat.c:1820"
    ]
   },
   {
@@ -3970,8 +3970,8 @@
    "next": "Burn it off at once. See the sliming entry.",
    "c": "You(\"don't feel very well.\");",
    "src": [
-    "eat.c:853",
-    "uhitm.c:3569"
+    "eat.c:858",
+    "uhitm.c:3585"
    ]
   },
   {
@@ -3985,7 +3985,7 @@
    "next": "Wait before reading.",
    "c": "You_feel(\"rather %s.\", body_part(LIGHT_HEADED));",
    "src": [
-    "eat.c:1821"
+    "eat.c:1826"
    ]
   },
   {
@@ -4000,7 +4000,7 @@
    "next": "Eat soon. Hunger raises the chance of fainting only at Weak.",
    "c": "are beginning to feel hungry",
    "src": [
-    "eat.c:3476"
+    "eat.c:3488"
    ]
   },
   {
@@ -4015,8 +4015,8 @@
    "next": "Pray if prayer is safe; otherwise eat now.",
    "c": "are beginning to feel",
    "src": [
-    "eat.c:3476",
-    "eat.c:3495"
+    "eat.c:3488",
+    "eat.c:3507"
    ]
   },
   {
@@ -4030,7 +4030,7 @@
    "next": "Eat or pray at once.",
    "c": "You(\"faint from lack of food.\");",
    "src": [
-    "eat.c:3422"
+    "eat.c:3434"
    ]
   },
   {
@@ -4058,7 +4058,7 @@
    "next": "Keep eating that kind.",
    "c": "feel a momentary chill.",
    "src": [
-    "eat.c:1014"
+    "eat.c:1019"
    ]
   },
   {
@@ -4072,8 +4072,8 @@
    "next": "Good.",
    "c": "You_feel(\"wide awake.\");",
    "src": [
-    "eat.c:1021",
-    "eat.c:2366"
+    "eat.c:1026",
+    "eat.c:2378"
    ]
   },
   {
@@ -4087,7 +4087,7 @@
    "next": "Good.",
    "c": "You_feel(\"full of hot air.\");",
    "src": [
-    "eat.c:1028"
+    "eat.c:1033"
    ]
   },
   {
@@ -4101,8 +4101,8 @@
    "next": "Good.",
    "c": "very firm.",
    "src": [
-    "eat.c:1035",
-    "mon.c:1745"
+    "eat.c:1040",
+    "mon.c:1760"
    ]
   },
   {
@@ -4116,7 +4116,7 @@
    "next": "Good.",
    "c": "Your(\"health currently feels amplified!\");",
    "src": [
-    "eat.c:1045"
+    "eat.c:1050"
    ]
   },
   {
@@ -4131,9 +4131,9 @@
    "next": "Good.",
    "c": "healthy.",
    "src": [
-    "eat.c:1052",
-    "eat.c:2701",
-    "mon.c:1751"
+    "eat.c:1057",
+    "eat.c:2713",
+    "mon.c:1766"
    ]
   },
   {
@@ -4147,7 +4147,7 @@
    "next": "Random teleports from now on. Tolerable on levels you do not care about.",
    "c": "very jumpy.",
    "src": [
-    "eat.c:1059"
+    "eat.c:1064"
    ]
   },
   {
@@ -4161,7 +4161,7 @@
    "next": "Pair it with teleportitis.",
    "c": "in control of yourself.",
    "src": [
-    "eat.c:1067"
+    "eat.c:1072"
    ]
   },
   {
@@ -4175,7 +4175,7 @@
    "next": "Wear a blindfold to use it.",
    "c": "a strange mental acuity.",
    "src": [
-    "eat.c:1075"
+    "eat.c:1080"
    ]
   },
   {
@@ -4190,7 +4190,7 @@
    "next": "It runs out in a few turns.",
    "c": "less concerned about being",
    "src": [
-    "eat.c:1086"
+    "eat.c:1091"
    ]
   },
   {
@@ -4204,7 +4204,7 @@
    "next": "Nothing more.",
    "c": "You_feel(\"a mild buzz.\");",
    "src": [
-    "eat.c:1119"
+    "eat.c:1124"
    ]
   },
   {
@@ -4219,7 +4219,7 @@
    "next": "If you were fast you are now slow; eat another to undo it.",
    "c": "You(\"seem faster.\");",
    "src": [
-    "eat.c:1234"
+    "eat.c:1239"
    ]
   },
   {
@@ -4233,7 +4233,7 @@
    "next": "Eat another.",
    "c": "Your velocity suddenly seems very uncertain!",
    "src": [
-    "eat.c:1228"
+    "eat.c:1233"
    ]
   },
   {
@@ -4248,8 +4248,8 @@
    "next": "If you did change, check your armor.",
    "c": "You_feel(\"momentarily different.\");",
    "src": [
-    "eat.c:1249",
-    "trap.c:2488"
+    "eat.c:1254",
+    "trap.c:2503"
    ]
   },
   {
@@ -4263,7 +4263,7 @@
    "next": "Shopkeepers will not let you in.",
    "c": "You_feel(\"hidden!\");",
    "src": [
-    "eat.c:1169"
+    "eat.c:1174"
    ]
   },
   {
@@ -4279,7 +4279,7 @@
    "c": "Your body takes on a %s transparency...",
    "src": [
     "artifact.c:2223",
-    "eat.c:2306"
+    "eat.c:2318"
    ]
   },
   {
@@ -4315,7 +4315,7 @@
    "next": "Expect company.",
    "c": "A board beneath you %s%s%s.",
    "src": [
-    "trap.c:1432"
+    "trap.c:1437"
    ]
   },
   {
@@ -4329,7 +4329,7 @@
    "next": "You escape by trying to move; strength helps.",
    "c": "bear trap closes on your %s!",
    "src": [
-    "trap.c:1513"
+    "trap.c:1518"
    ]
   },
   {
@@ -4343,7 +4343,7 @@
    "next": "Do not walk unknown squares near hostile monsters.",
    "c": "A cloud of gas puts you to sleep!",
    "src": [
-    "trap.c:1574"
+    "trap.c:1579"
    ]
   },
   {
@@ -4361,8 +4361,8 @@
    "c": "A_gush_of_water_hits",
    "src": [
     "trap.c:80",
-    "trap.c:1612",
-    "trap.c:1616"
+    "trap.c:1617",
+    "trap.c:1621"
    ]
   },
   {
@@ -4377,8 +4377,8 @@
    "c": "tower_of_flame",
    "src": [
     "trap.c:79",
-    "trap.c:1748",
-    "trap.c:1752"
+    "trap.c:1753",
+    "trap.c:1757"
    ]
   },
   {
@@ -4392,8 +4392,8 @@
    "next": "A fire trap.",
    "c": "You(\"smell smoke.\");",
    "src": [
-    "trap.c:1810",
-    "trap.c:4570"
+    "trap.c:1815",
+    "trap.c:4591"
    ]
   },
   {
@@ -4423,7 +4423,7 @@
    "next": "Keep trying to move; a strong character tears free. Fire burns it.",
    "c": "You(\"%s %s spider web!\", verbbuf",
    "src": [
-    "trap.c:2144"
+    "trap.c:2151"
    ]
   },
   {
@@ -4438,7 +4438,7 @@
    "next": "Nothing more.",
    "c": "You(\"are caught in a magical explosion!\")",
    "src": [
-    "trap.c:2303"
+    "trap.c:2310"
    ]
   },
   {
@@ -4452,7 +4452,7 @@
    "next": "Be ready to fight.",
    "c": "You(\"are momentarily blinded by a flash of light!\")",
    "src": [
-    "trap.c:4329"
+    "trap.c:4350"
    ]
   },
   {
@@ -4466,7 +4466,7 @@
    "next": "Keep spells and magic out of the area.",
    "c": "A lethargic aura surrounds %s.",
    "src": [
-    "trap.c:2337"
+    "trap.c:2352"
    ]
   },
   {
@@ -4481,7 +4481,7 @@
    "c": "You_feel(\"a change coming over you.\");",
    "src": [
     "sit.c:332",
-    "trap.c:2494"
+    "trap.c:2509"
    ]
   },
   {
@@ -4495,7 +4495,7 @@
    "next": "Rest until the legs heal.",
    "c": "KAABLAMM!!!  You triggered %s land mine!",
    "src": [
-    "trap.c:2573"
+    "trap.c:2588"
    ]
   },
   {
@@ -4509,7 +4509,7 @@
    "next": "Move out of the boulder's line.",
    "c": "You trigger a rolling boulder trap!",
    "src": [
-    "trap.c:2670"
+    "trap.c:2690"
    ]
   },
   {
@@ -4523,7 +4523,7 @@
    "next": "Kick it open (#force with a weapon), unlock it with a key, or find another way.",
    "c": "This door%s.",
    "src": [
-    "lock.c:875"
+    "lock.c:895"
    ]
   },
   {
@@ -4538,7 +4538,7 @@
    "next": "The shop type tells what to expect.",
    "c": "Welcome%s to %s %s!",
    "src": [
-    "shk.c:844"
+    "shk.c:854"
    ]
   },
   {
@@ -4552,7 +4552,7 @@
    "next": "Drop it outside the door; the shopkeeper will not let you in with it.",
    "c": "Will you please leave your %s%s outside?",
    "src": [
-    "shk.c:885"
+    "shk.c:895"
    ]
   },
   {
@@ -4566,7 +4566,7 @@
    "next": "Come back later.",
    "c": "is combing through %s inventory list.",
    "src": [
-    "shk.c:838"
+    "shk.c:848"
    ]
   },
   {
@@ -4580,7 +4580,7 @@
    "next": "Do not buy there.",
    "c": "mutters imprecations against shoplifters.",
    "src": [
-    "shk.c:835"
+    "shk.c:845"
    ]
   },
   {
@@ -4594,7 +4594,7 @@
    "next": "Stop, or the shopkeeper grabs you or your pack when you fall.",
    "c": "Be careful, %s, or you might fall through the floor.",
    "src": [
-    "shk.c:5049"
+    "shk.c:5096"
    ]
   },
   {
@@ -4608,7 +4608,7 @@
    "next": "Stop.",
    "c": "do not damage the floor here!",
    "src": [
-    "shk.c:5052"
+    "shk.c:5099"
    ]
   },
   {
@@ -4622,7 +4622,7 @@
    "next": "Nothing more.",
    "c": "Thank you for shopping in %s %s%s",
    "src": [
-    "shk.c:2014"
+    "shk.c:2047"
    ]
   },
   {
@@ -4636,7 +4636,7 @@
    "next": "Pay with p.",
    "c": "You owe %s %ld %s",
    "src": [
-    "shk.c:1958"
+    "shk.c:1991"
    ]
   },
   {
@@ -4650,7 +4650,7 @@
    "next": "Pay with p, or drop the items.",
    "c": "Please pay before leaving.",
    "src": [
-    "shk.c:610"
+    "shk.c:620"
    ]
   },
   {
@@ -4665,8 +4665,8 @@
    "next": "Run or pay; drop the items to calm him.",
    "c": "you are a thief!",
    "src": [
-    "dokick.c:1619",
-    "shk.c:3862"
+    "dokick.c:1625",
+    "shk.c:3909"
    ]
   },
   {
@@ -4680,7 +4680,7 @@
    "next": "Pay at once with p.",
    "c": "You owe <shk> N zorkmids for it!",
    "src": [
-    "shk.c:3855"
+    "shk.c:3902"
    ]
   },
   {
@@ -4723,7 +4723,7 @@
    "next": "Nothing more.",
    "c": "You(\"hear nothing special.\");",
    "src": [
-    "apply.c:468"
+    "apply.c:471"
    ]
   },
   {
@@ -4767,7 +4767,7 @@
    "next": "Nothing more.",
    "c": "You_hear(\"a boulder %s.\", verb);",
    "src": [
-    "do.c:251"
+    "do.c:252"
    ]
   },
   {
@@ -4782,7 +4782,7 @@
    "next": "A squeaky board is there; nothing more.",
    "c": "You_hear(\"%s squeak %s.\", trapnote(trap, FALSE),",
    "src": [
-    "trap.c:1468"
+    "trap.c:1473"
    ]
   },
   {
@@ -4796,7 +4796,7 @@
    "next": "Temple of Moloch is on this level; the dead rise. Move fast; holy water helps.",
    "c": "You_hear(\"groans and moans everywhere.\");",
    "src": [
-    "do.c:1869"
+    "do.c:1888"
    ]
   },
   {
@@ -4811,8 +4811,8 @@
    "next": "The scroll type is identified for you.",
    "c": "You_hear(\"%s %s.\",",
    "src": [
-    "muse.c:281",
-    "read.c:1482"
+    "muse.c:282",
+    "read.c:1486"
    ]
   },
   {
@@ -4827,7 +4827,7 @@
    "next": "Fight at a chokepoint.",
    "c": "You_hear(\"someone summoning something, and %s %s.\", arg,",
    "src": [
-    "mcastu.c:696"
+    "mcastu.c:704"
    ]
   },
   {
@@ -4857,7 +4857,7 @@
    "next": "Floor items there are gone.",
    "c": "You_hear(\"%s slurping sound%s.\",",
    "src": [
-    "mon.c:1645"
+    "mon.c:1660"
    ]
   },
   {
@@ -4901,8 +4901,8 @@
    "next": "Stand still or search until it ends.",
    "c": "stagger(gy.youmonst.data, \"stagger\")",
    "src": [
-    "pickup.c:1992",
-    "pickup.c:2013",
+    "pickup.c:2015",
+    "pickup.c:2036",
     "potion.c:124"
    ]
   },
@@ -4918,7 +4918,7 @@
    "next": "Wait before moving.",
    "c": "You feel slightly dizzy.",
    "src": [
-    "teleport.c:1483"
+    "teleport.c:1493"
    ]
   },
   {
@@ -4967,8 +4967,8 @@
    "c": "You(\"%s %s.\",",
    "src": [
     "attrib.c:664",
-    "dig.c:1307",
-    "eat.c:3043"
+    "dig.c:1308",
+    "eat.c:3055"
    ]
   },
   {
@@ -4982,7 +4982,7 @@
    "next": "Nothing more.",
    "c": "You feel full of energy.",
    "src": [
-    "allmain.c:617"
+    "allmain.c:639"
    ]
   },
   {
@@ -5012,7 +5012,7 @@
    "next": "It is marked with an I on the map.",
    "c": "You_feel(\"an unseen monster!\");",
    "src": [
-    "detect.c:2005"
+    "detect.c:2011"
    ]
   },
   {
@@ -5040,7 +5040,7 @@
    "next": "Retreat to a corridor or go upstairs.",
    "c": "You_feel(\"that monsters are aware of your presence.\");",
    "src": [
-    "mcastu.c:827"
+    "mcastu.c:835"
    ]
   },
   {
@@ -5083,7 +5083,7 @@
    "next": "Heal.",
    "c": "You_feel(\"your life force draining away...\");",
    "src": [
-    "uhitm.c:3870"
+    "uhitm.c:3887"
    ]
   },
   {
@@ -5097,7 +5097,7 @@
    "next": "Cast only what you must.",
    "c": "You_feel(\"the amulet draining your energy away.\");",
    "src": [
-    "spell.c:1291"
+    "spell.c:1305"
    ]
   },
   {
@@ -5113,7 +5113,7 @@
    "next": "Stay out of the field.",
    "c": "\"unbearably torpid!\"",
    "src": [
-    "trap.c:2374"
+    "trap.c:2389"
    ]
   },
   {
@@ -5128,7 +5128,7 @@
    "next": "Stay out of the field; wear a magic resistance item.",
    "c": "mesg = \"your magical energy drain away\";",
    "src": [
-    "trap.c:5224"
+    "trap.c:5245"
    ]
   },
   {
@@ -5146,7 +5146,7 @@
    "next": "Confirms you have that resistance.",
    "c": "You_feel(\"mildly hot.\");",
    "src": [
-    "mhitu.c:1521"
+    "mhitu.c:1524"
    ]
   },
   {
@@ -5162,7 +5162,7 @@
    "next": "The caster is near.",
    "c": "You_feel(\"momentarily weakened.\");",
    "src": [
-    "mcastu.c:471"
+    "mcastu.c:479"
    ]
   },
   {
@@ -5176,7 +5176,7 @@
    "next": "Kill it first; a seduction can drain a level or give a benefit, by chance.",
    "c": "You_feel(\"very attracted to %s.\", mon_nam(mon));",
    "src": [
-    "mhitu.c:2008"
+    "mhitu.c:2014"
    ]
   },
   {
@@ -5212,7 +5212,7 @@
    "next": "Look for the new form (a shapeshifter such as a chameleon or doppelganger).",
    "c": "You(\"smell a dragon!\");",
    "src": [
-    "mon.c:5877"
+    "mon.c:5967"
    ]
   },
   {
@@ -5227,7 +5227,7 @@
    "next": "Telepathy makes the pulse hurt more; the flayer is dangerous: kill it from a distance or leave.",
    "c": "You(\"sense a faint wave of psychic energy.\");",
    "src": [
-    "monmove.c:590"
+    "monmove.c:591"
    ]
   },
   {
@@ -5242,7 +5242,7 @@
    "next": "Leave unless you want to fight the priest; you can still buy protection if peaceful.",
    "c": "You(msg1, msg2);",
    "src": [
-    "priest.c:490"
+    "priest.c:492"
    ]
   },
   {
@@ -5254,10 +5254,10 @@
     "You experience an unusual sense of peace."
    ],
    "meaning": "You entered a co-aligned temple.",
-   "next": "Protection is for sale here, and you can pray safely at this altar.",
+   "next": "You can buy protection here. Check your prayer timeout before praying.",
    "c": "experience %s sense of peace.",
    "src": [
-    "priest.c:481"
+    "priest.c:483"
    ]
   },
   {
@@ -5272,7 +5272,7 @@
    "next": "Dangerous undead inside.",
    "c": "You(\"have an uncanny feeling...\");",
    "src": [
-    "hack.c:3691"
+    "hack.c:3719"
    ]
   },
   {
@@ -5288,7 +5288,7 @@
    "next": "Look before you go further; most of these are sleeping.",
    "c": "You(\"enter an opulent%s room!\",",
    "src": [
-    "hack.c:3678"
+    "hack.c:3706"
    ]
   },
   {
@@ -5302,7 +5302,7 @@
    "next": "The Valley is the first level; the priest's temple is the only safe altar.",
    "c": "You(\"arrive at the Valley of the Dead...\");",
    "src": [
-    "do.c:1863"
+    "do.c:1882"
    ]
   },
   {
@@ -5318,7 +5318,7 @@
    "next": "Ring the Bell, then read the Book.",
    "c": "glows with a strange light",
    "src": [
-    "hack.c:3083"
+    "hack.c:3086"
    ]
   },
   {
@@ -5332,8 +5332,8 @@
    "next": "Nothing more.",
    "c": "glows a strange %s, but remains intact.",
    "src": [
-    "trap.c:6899",
-    "zap.c:5832"
+    "trap.c:6936",
+    "zap.c:5882"
    ]
   },
   {
@@ -5348,7 +5348,7 @@
    "next": "Nothing more.",
    "c": "whistle_str[] = \"produce a %s whistling sound.\",",
    "src": [
-    "apply.c:472"
+    "apply.c:475"
    ]
   },
   {
@@ -5363,7 +5363,7 @@
    "next": "Do not blow it near sleeping monsters.",
    "c": "You(whistle_str, obj->cursed ? \"shrill\" : \"high\");",
    "src": [
-    "apply.c:486"
+    "apply.c:489"
    ]
   },
   {
@@ -5380,8 +5380,8 @@
    "c": "p_glow1",
    "src": [
     "read.c:17",
-    "read.c:667",
-    "read.c:793"
+    "read.c:668",
+    "read.c:794"
    ]
   },
   {
@@ -5400,7 +5400,7 @@
    "next": "Holy water is worth saving.",
    "c": "glowcolor = NH_LIGHT_BLUE;",
    "src": [
-    "potion.c:1521"
+    "potion.c:1532"
    ]
   },
   {
@@ -5429,7 +5429,7 @@
    "next": "Stay out of the dark clouds: inside one you are stunned and deafened.",
    "c": "You_hear(\"a rumbling noise.\");",
    "src": [
-    "timeout.c:1891"
+    "timeout.c:1889"
    ]
   },
   {
@@ -5458,7 +5458,7 @@
    "next": "The potion type is not identified.",
    "c": "You(\"smell a peculiar odor...\");",
    "src": [
-    "dothrow.c:2508"
+    "dothrow.c:2603"
    ]
   },
   {
@@ -5472,7 +5472,7 @@
    "next": "Test the pack and uncurse what matters.",
    "c": "You_feel(\"as if you need some help.\");",
    "src": [
-    "mcastu.c:832"
+    "mcastu.c:840"
    ]
   },
   {
@@ -5516,7 +5516,7 @@
    "next": "Wait before reading or casting.",
    "c": "You_feel(\"rather %s.\", body_part(LIGHT_HEADED));",
    "src": [
-    "eat.c:1821"
+    "eat.c:1826"
    ]
   },
   {
@@ -5530,7 +5530,7 @@
    "next": "A digger is at work: dwarf, umber hulk.",
    "c": "You_feel(\"an unexpected draft.\");",
    "src": [
-    "dig.c:1515"
+    "dig.c:1516"
    ]
   },
   {
@@ -5544,7 +5544,7 @@
    "next": "Use the direction keys, < for up or > for down.",
    "c": "pline(\"What a strange direction!\");",
    "src": [
-    "cmd.c:4109"
+    "cmd.c:4126"
    ]
   },
   {
@@ -5560,7 +5560,7 @@
    "next": "A deserted temple: its altar can still be used.",
    "c": "You_feel(\"like you are being watched.\");",
    "src": [
-    "priest.c:509"
+    "priest.c:511"
    ]
   },
   {
@@ -5574,7 +5574,7 @@
    "next": "Dig: pick-axe.",
    "c": "You(\"sense something below your %s.\", makeplural(body_part(FOOT)));",
    "src": [
-    "dungeon.c:1562"
+    "dungeon.c:1598"
    ]
   },
   {
@@ -5589,7 +5589,7 @@
    "next": "Kick again; a ring may come out.",
    "c": "Klunk!  The pipes vibrate noisily.",
    "src": [
-    "dokick.c:1204"
+    "dokick.c:1207"
    ]
   },
   {
@@ -5603,7 +5603,7 @@
    "next": "Check what is left on the floor.",
    "c": "You_feel(\"shuddering vibrations.\");",
    "src": [
-    "zap.c:3425"
+    "zap.c:3459"
    ]
   },
   {
@@ -5618,7 +5618,7 @@
    "next": "The potion type is now known as cursed invisibility.",
    "c": "You_feel(\"aggravated at %s.\", noit_mon_nam(mtmp));",
    "src": [
-    "muse.c:2641"
+    "muse.c:2666"
    ]
   },
   {
@@ -5703,7 +5703,7 @@
    "next": "A wand of lightning or a lightning breath: take cover.",
    "c": "Your(\"%s tingles.\", body_part(ARM));",
    "src": [
-    "zap.c:4986"
+    "zap.c:5036"
    ]
   },
   {
@@ -5748,7 +5748,7 @@
    "next": "Find the door or stairs instead.",
    "c": "The wall glows then fades.",
    "src": [
-    "dig.c:1694"
+    "dig.c:1695"
    ]
   },
   {
@@ -5776,7 +5776,7 @@
    "next": "Nothing more.",
    "c": "You_feel(\"heavier.\");",
    "src": [
-    "trap.c:4117"
+    "trap.c:4138"
    ]
   },
   {
@@ -5790,7 +5790,7 @@
    "next": "Nothing more; check later for the missing item.",
    "c": "You_hear(\"a masticating sound.\");",
    "src": [
-    "mon.c:1706"
+    "mon.c:1721"
    ]
   },
   {
@@ -5805,7 +5805,7 @@
    "next": "A gas spore near you means keep your distance and shoot it.",
    "c": "You_hear(\"a blast.\");",
    "src": [
-    "explode.c:446"
+    "explode.c:462"
    ]
   },
   {
@@ -5819,7 +5819,7 @@
    "next": "A boulder is now loose on this level.",
    "c": "You_hear(\"a loud crash%s!\"",
    "src": [
-    "trap.c:3522"
+    "trap.c:3543"
    ]
   },
   {
@@ -5833,7 +5833,7 @@
    "next": "Check whether you are invisible.",
    "c": "You_hear(\"a low hum.\");",
    "src": [
-    "trap.c:4361"
+    "trap.c:4382"
    ]
   },
   {
@@ -5847,7 +5847,7 @@
    "next": "Nothing more.",
    "c": "You_hear(\"a clanging sound.\");",
    "src": [
-    "read.c:2376"
+    "read.c:2381"
    ]
   },
   {
@@ -5861,7 +5861,7 @@
    "next": "Someone is using cold; it may be a wand.",
    "c": "You_hear(\"a crackling sound.\");",
    "src": [
-    "zap.c:5291"
+    "zap.c:5341"
    ]
   },
   {
@@ -5875,7 +5875,7 @@
    "next": "Nothing more.",
    "c": "You_hear(\"a shattering noise.\");",
    "src": [
-    "do.c:350"
+    "do.c:351"
    ]
   },
   {
@@ -5893,7 +5893,7 @@
    "c": "You_hear(\"a muffled %s.\", result);",
    "src": [
     "dokick.c:456",
-    "dokick.c:1737"
+    "dokick.c:1743"
    ]
   },
   {
@@ -5908,7 +5908,64 @@
    "next": "It went down a level; do not follow unprepared.",
    "c": "crash through the %s.",
    "src": [
-    "muse.c:964"
+    "muse.c:989"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Thou hast been rewarded for thy devotion."
+   ],
+   "meaning": "You received protection.",
+   "next": "Check your AC. The next payment may buy less.",
+   "c": "Thou hast been rewarded for thy devotion.",
+   "src": [
+    "priest.c:704"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Thou art indeed a pious individual."
+   ],
+   "meaning": "You bought temporary clairvoyance.",
+   "next": "To buy protection, pay the higher quote.",
+   "c": "Thou art indeed a pious individual.",
+   "src": [
+    "priest.c:675"
+   ]
+  },
+  {
+   "tag": "prayer",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Thy selfless generosity is deeply appreciated."
+   ],
+   "meaning": "The donation does not guarantee more protection.",
+   "next": "Check your AC before donating again.",
+   "c": "Thy selfless generosity is deeply appreciated.",
+   "src": [
+    "priest.c:706",
+    "priest.c:710"
+   ]
+  },
+  {
+   "tag": "status",
+   "urgent": false,
+   "top": false,
+   "msgs": [
+    "Your knowledge of this spell is growing faint."
+   ],
+   "meaning": "The spell has at most 1,000 turns left.",
+   "next": "Reread the book. Casting the spell will not renew it.",
+   "c": "knowledge of this spell is growing faint.",
+   "src": [
+    "spell.c:1280"
    ]
   }
  ]

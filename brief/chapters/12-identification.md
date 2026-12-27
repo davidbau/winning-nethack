@@ -18,7 +18,7 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 ### Gray stones: kick first
 
-A loadstone is always cursed, weighs 500 and cannot be dropped. Kick every gray stone once before you pick it up, toward open floor: a loadstone prints "Thump!" and does not move, while a luckstone, a touchstone or a flint flies. At Mines' End one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
+Stand where a kick will send the gray stone across open floor. A loadstone usually stays put with a “Thump!” If it doesn’t move, leave it. A cursed loadstone weighs 500 and you can’t drop it. In [Mimic of the Mines](#the-mines-and-minetown), one stone is a loadstone and four apparent stones are mimics.
 
 ### Read prices before you read scrolls
 
@@ -78,3 +78,4 @@ For rings, a sink names many types and costs you the ring ([Fountains and sinks]
 
 Ascenders use the call and name command and farlook at floor objects more than other players: about twice as often as near-ascenders at the floor objects, and three times as often as ordinary players. It is cheap. Name a type once you know it, so the next one is free: call the type by its effect or price, and use #name on a single item for a note on that item.
 
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

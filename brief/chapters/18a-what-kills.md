@@ -21,13 +21,11 @@ Mechanics checked in 5.0 source (counters):
 - Death's touch and magic resistance: see chapter 20 audit.
 -->
 
-Most games end early, and most in the Mines. Of every hundred games that last 1,000 turns, 22 end on Dlvl 1 to 4, 35 in the Mines, 6 in Sokoban and 22 on Dlvl 5 to 9. Of the games that go into the Mines, 46 in a hundred end there. Only seven in a hundred end on Dlvl 10 or deeper, the depths that ascenders and near-ascenders reach.
+Of every hundred heroes who enter the Mines, 46 die there. Among all games lasting at least 1,000 turns, 35% end in a Mines death.
 
 {{figure:killers-stage}}
 
-Ordinary games die at turn 1,700 to 3,000 with 30 to 45 maximum hit points. A near-ascender who dies below Medusa does so around turn 27,500 at experience level 13, in Gehennom at level 17 and on the planes at 22. Ascenders finish at level 24.
-
-The leading killers, and what the ascenders do about them:
+The dangers change as you descend. A hero dying below Medusa typically has 13 experience levels. One dying on the planes has 22.
 
 **Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite can put you to sleep unless you resist sleep.
 

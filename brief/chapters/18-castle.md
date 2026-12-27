@@ -20,7 +20,7 @@ LEFT OUT as unverified: how ascenders enter the Castle (no detector); which towe
 
 *Near-ascenders who died on the way to the Castle most often met a minotaur, then the drawbridge, a giant eel or a soldier.*
 
-The Castle is a mistake waiting for anyone who arrives without a plan for the drawbridge. Destroy the bridge while you stand on it or in front of the portcullis and you die. Bring a way to open it, or a way to fly over.
+Stand clear of the drawbridge and its portcullis before you start shooting. A single stray force bolt can bring the bridge down on you.
 
 ### What the Castle does to you
 
@@ -30,7 +30,7 @@ Destroying the bridge kills you at once if you stand in the portcullis square. O
 
 Two giant eels lie beside the bridge, two at the far end, and a shark sits in each corner. A giant eel grabs you on one hit in ten and drowns you on the next; levitation does not stop it. Stay off the squares beside the water.
 
-The tune is five notes from A to G. Play a guess on a flute, horn or bugle near the bridge. The game tells you how many tumblers click (right note, right place) and how many gears turn (right note, wrong place). It is the Mastermind game and takes a handful of tries. Prayer can also teach it: a successful prayer with nothing wrong and Luck of 2 or more can give a hint, and the next such prayer plays the tune.
+Play five notes from A to G on a flute, horn or bugle near the drawbridge. **A gear means the right note in the right place. A tumbler means the right note in the wrong place.** If the tune were ABCDE, a guess of ACBFG would give you one gear and two tumblers. Write down each guess and the reply.
 
 Inside, the entry hall holds eight soldiers and a lieutenant, the throne room is behind it, four dragons guard the storerooms and more soldiers hold the towers. The wand is in a locked chest in one of the four corner towers, with a potion of gain level. The only ways to a tower are the long halls along the north and south walls, which open from the throne room by a locked door in the middle of each. The chest's square also has a burned Elbereth and a cursed scroll of scare monster: standing on it works, picking it up turns it to dust.
 
@@ -38,9 +38,14 @@ Five trap doors lie in a hall at the east end of the castle, behind a locked doo
 
 Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs also fill the maze levels between Medusa and the Castle.
 
+Before taking the trap doors down, check your escape kit. Which spells will you still remember on the way back? If you rely on [remove curse](#spells), this is a good time to revisit your books.
+
 ### What the numbers say
 
 Strong players do not linger. Most spend under a hundred turns on the level, and every exit seen was by a trap door or hole. Soldiers are the most common kill there.
 
 Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collapsing or exploding), a giant eel or a lieutenant. On the maze levels above it, minotaurs again lead, then the drawbridge, a cockatrice, a giant eel, an Olog-hai and a mind flayer.
 
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->

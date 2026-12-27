@@ -13,6 +13,11 @@ $header-includes$
 $endfor$
 </head>
 <body>
+<nav class="quick-nav" aria-label="Book tools" hidden>
+  <button type="button" aria-controls="sidebar-toc" aria-expanded="false">Contents</button>
+  <button type="button" aria-controls="sidebar-search" aria-expanded="false">Search</button>
+  <a href="#what-that-message-means">Messages</a>
+</nav>
 <nav id="sidebar-toc" aria-label="Table of contents">
   <div class="sidebar-title">Contents</div>
   <ul id="sidebar-toc-list"></ul>
@@ -20,14 +25,14 @@ $endfor$
 <aside id="sidebar-search" aria-label="Search">
   <div class="sidebar-title">Search</div>
   <div class="search-wrapper">
-    <input type="text" id="search-input" placeholder="Search the guide...">
+    <input type="text" id="search-input" aria-label="Search the book" placeholder="Search the guide...">
     <button type="button" id="search-clear" aria-label="Clear search" hidden>×</button>
   </div>
   <div id="search-results"></div>
   <div id="search-index"></div>
 </aside>
 <main id="guide-content">
-<a class="page-fold" href="#nethack-briefing"
+<a class="page-fold" href="#guide-content"
    aria-label="New: updated for NetHack 5.0.1">
   <span class="page-fold-text"><span class="fold-new">New!</span><br>Updated for 5.0.1</span>
 </a>
@@ -132,6 +137,40 @@ $body$
     }
   }, { passive: true });
   updateActiveSection();
+
+  const quickNav = document.querySelector('.quick-nav');
+  const narrow = window.matchMedia('(max-width: 1199px)');
+  let currentButton;
+  function closePanel(returnFocus) {
+    if (!currentButton) return;
+    const button = currentButton;
+    currentButton = null;
+    button.setAttribute('aria-expanded', 'false');
+    document.getElementById(button.getAttribute('aria-controls')).classList.remove('quick-open');
+    if (returnFocus) button.focus();
+  }
+  quickNav.hidden = false;
+  quickNav.querySelectorAll('button').forEach(button => {
+    button.addEventListener('click', () => {
+      const toggleOff = button === currentButton;
+      closePanel(false);
+      if (toggleOff) return;
+      currentButton = button;
+      button.setAttribute('aria-expanded', 'true');
+      const panel = document.getElementById(button.getAttribute('aria-controls'));
+      panel.classList.add('quick-open');
+      const first = panel.querySelector('input, a.active, a');
+      if (first) first.focus({preventScroll:true});
+    });
+  });
+  document.addEventListener('click', event => {
+    if (!currentButton || event.target.closest('.quick-nav button')) return;
+    if (event.target.closest('a') || !event.target.closest('.quick-open')) closePanel(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closePanel(true);
+  });
+  narrow.addEventListener('change', () => closePanel(false));
 
   // --- Search ---
   var searchInput = document.getElementById('search-input');
@@ -616,44 +655,32 @@ $body$
     return safe.replace(re, '<b>$$1</b>');
   }
 
-  // --- Humorous index (shown when search is empty) ---
+  // Shortcuts for a player in the middle of a game.
   var indexEntries = [
-    ['Amorous demon, expensive evening with', 'seduction'],
-    ['Amulet of Yendor, retrieving', 'the-ascension-run'],
-    ['Ascension, how to not die during', 'the-ascension-run'],
-    ['Boulders, pushing (see: Sokoban)', 'sokoban-solutions'],
-    ['BUC, avoiding curses by checking', 'blessed-uncursed-cursed-buc'],
-    ['Castle, storming the', 'the-castle'],
-    ['Cockatrice corpse, wielding', 'petrification-stoning'],
-    ['Death, causes of (see: everything)', 'things-that-will-kill-you'],
-    ['Disenchanter, mourning your former +5', 'enchantment-drain'],
-    ['Displacer beast, taming', 'the-displacer-beast'],
-    ['Drowning, preventable', 'drowning'],
-    ['Elbereth, writing frantically', 'engravings'],
-    ['Floating eye, do not hit', 'eyes-and-spheres-e'],
-    ['Food, running out of', 'how-hunger-works'],
-    ['Gehennom, why is it so hot', 'gehennom'],
-    ['Gods, angering', 'altars-and-alignment'],
-    ['Identify, never enough scrolls of', 'the-scroll-rack'],
-    ['Luck, secretly ruining yours', 'gaining-and-losing-luck'],
-    ['Lurker above, looking up too late', 'engulfment'],
-    ['Mines, gnomish', 'the-gnomish-mines'],
-    ['Pet, accidentally killing your', 'keeping-your-pet-alive'],
-    ['Prayer, when to', 'prayer'],
-    ['Shopkeeper, angering', 'shopping-and-shopkeeper-pricing'],
-    ['Sokoban, solving without cheating', 'sokoban-solutions'],
-    ['Stoning, avoiding', 'petrification-stoning'],
-    ['Tourists, playing as', 'choosing-your-expedition'],
-    ['Unicorn horn, no longer a cure-all', 'what-changed-since-last-time'],
-    ['Vlad&rsquo;s throne, fourth sit&rsquo;s the charm', 'vlads-tower'],
-    ['Wand, identifying by engraving', 'identification-by-engraving'],
-    ['Wand of wishing, found with one charge', 'the-castle'],
-    ['Wishes, optimal use of', 'what-to-wish-for'],
-    ['YASD, inevitability of', 'your-first-descent'],
+    ['Altar, how soon can I pray?', 'making-it'],
+    ['Armor, which piece first?', 'dragon-scale-mail-is-the-body-armor'],
+    ['Bribes, how much loose gold?', 'bribing-a-demon-prince'],
+    ['Castle, opening the drawbridge', 'castle'],
+    ['Curses, testing with a pet', 'use-the-pet-to-test-for-curses'],
+    ['Genocide, danger to dwarves', 'wishes-and-genocide'],
+    ['Gray stones, before picking one up', 'gray-stones-kick-first'],
+    ['Healing, drinking at full HP', 'healing-at-camp'],
+    ['Holy water, which way to dip?', 'making-it'],
+    ['Luck, checking yours', 'knowing-your-luck'],
+    ['Marker, enough ink?', 'the-marker'],
+    ['Messages, what just happened?', 'what-that-message-means'],
+    ['Portals, finding on the planes', 'finding-the-portals'],
+    ['Protection, the two prices', 'protection-from-the-priest'],
+    ['Saber, what to wield with it', 'two-weapons-1'],
+    ['Sokoban, solving the puzzles', 'sokoban-solutions'],
+    ['Spells, remembering them', 'spells'],
+    ['Stoning, what to eat', 'cures'],
+    ['Wishing, the last charge', 'the-castle-wand-and-the-amulet']
   ];
 
   var indexHtml = '<div class="humorous-index"><div class="index-title">Index of Useful Knowledge</div>';
   indexEntries.forEach(function(entry) {
+    if (!document.getElementById(entry[1])) return;
     indexHtml += '<a class="index-entry" href="#' + entry[1] + '">' + entry[0] + '</a>';
   });
   indexHtml += '</div>';

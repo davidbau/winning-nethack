@@ -17,21 +17,21 @@ Left out: why near-ascenders camp more in the Mines (a few accounts); reasons fo
 
 *Ascenders spend their long stays mostly on Sokoban puzzle work, then altar work, and a third of them in the Mines.*
 
-Ascenders stay put only when something is being made: Sokoban puzzle work and altar work are most of their long stays. Almost none of them camp to rest or search. Camp where you are producing something, and leave when it stops.
+Leave your books and spare supplies near a coaligned altar. Come back with blank paper, potions to bless and equipment to sort. You’ll have something to do between offerings.
 
 ### Where the stays are
 
 Sokoban is about half of ascender long stays and the Mines a third. In Sokoban the stay is the puzzle itself: see [Sokoban](#sokoban). In the Mines it is the temple, the altar work below.
 
-### An altar camp is a timeout drain, then a gift roll
+### When will the next offering count? {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
-A long altar stay is a run of fresh kills carried to the altar. Most runs are short (median 2 offerings, a quarter reach 4 or more); the longest recorded was 41. By the end, 277 of 312 ascenders had an artifact gift, a mean of 2.2.
+The median run of offerings is just two. The longest we saw was 41. You needn’t wait for a gift every time you visit.
 
-Bring corpses fresh. Only a corpse up to 50 turns old counts (an acid blob corpse always does), and it is worth the monster's difficulty plus one, less if it is partly eaten. Each offering at a co-aligned altar cuts your prayer timeout by about 12 turns per point (about 20 if you are chaotic). "A hopeful feeling" means the timeout is still above zero; "a feeling of reconciliation" means it just reached zero. Both also repair bad Luck: hopeful adds a point if Luck is negative, reconciliation sets negative Luck to zero. That is the quick way to undo a Sokoban slip. Do this only at an altar of your own alignment: see [Altars](#altars) for what the others do.
+Bring fresh kills to a coaligned altar. Most corpses count for 50 turns. Acid blobs keep. A stronger monster is worth more, and taking a bite first lowers the value. Watch for [the two messages that tell you how soon you can pray](#making-it). A hopeful feeling also repairs one point of negative Luck. Reconciliation clears the whole deficit.
 
-Once the timeout is zero, the next offering can bring a gift, but only if you are above level 2 and your Luck is not negative, and the chance is one in (6 + 2 x the gifts you already have x the artifacts in existence). The first is one in six and the odds fall from there. In 5.0 each artifact also has a minimum sacrifice value: the game will not pick one that needs more than the corpse is worth (unless it is your role's own). Bring fresh, difficult corpses for the gift roll, because a cheap corpse can spend the roll on nothing. A gift sets the timeout to a random number near 300 plus 50 per artifact in existence. If there is no gift, Luck rises, never past the value of the corpse.
+When the timer clears, offer your best fresh kill. From XL 3 with nonnegative Luck, your first gift roll has one chance in six. A weak corpse can waste it. Most artifacts have a minimum sacrifice value. Each gift starts another wait and makes the next gift harder to get.
 
-A successful prayer resets the timeout to a random number around 350, and making holy water on the altar ([Holy water](#holy-water)) needs one successful prayer, so the water and the gift share a timeout. Plan them together. There is no way to read the timeout directly; the offering messages are how you find out.
+If you’re hoping for an artifact and can spare the water, keep offering. Praying for water now starts the wait all over again.
 
 ### Elbereth is for pausing
 
@@ -39,3 +39,4 @@ Ascenders engrave Elbereth to work, not to heal: reading, writing or casting whi
 
 It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
 
+<!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->

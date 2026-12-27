@@ -19,33 +19,37 @@ Helm and shirt +5: the scroll rules do explain it (see the second-pass note), bu
 
 *Ascenders finish with most pieces at +4, near-ascenders with most below it.*
 
-Four out of five pieces an ascender wears at the end are at +4 or more, against two in five for near-ascenders. Even near-ascenders who got to Dlvl 40 or deeper average only +3.3. The tip: strip to the one piece you are enchanting, read a blessed scroll at +3, and stop at +4.
+You’re wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
 
-### Dragon scale mail is the body armor
+### The case for the shirt {#dragon-scale-mail-is-the-body-armor}
 
-Body armor ends as wished dragon scale mail more than anything else: 163 of 367 end-of-game body armors. Before that, mithril is the usual stopgap, and ten recorded swaps went from mithril to silver dragon scale mail, none the other way.
+A Tourist enchanted a Hawaiian shirt around turn 4,000. More than 40,000 turns later the hero ascended in a blessed +4 Hawaiian shirt.
 
-The rest of the set is bought, found and wished. At the end 75% of ascenders wear speed boots (51% of near-ascenders) and 99% have magic resistance (73%). Ascenders wield a weapon at +5 or more 95% of the time, near-ascenders 59%.
+The suit has competition. The shirt gets a slot of its own. Wear a T-shirt or Hawaiian shirt under your suit and start enchanting pieces you expect to keep. Of 54 times we saw a winner improve a suit with a scroll, 53 went to dragon scale mail. The odd one out was cursed banded mail. The scroll also freed the wearer to take it off.
 
-One surprise: ascenders wear a shield in only a third of games. At the end 38% of ascenders fight with two weapons, against 17%, and a shield rules that out.
+A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
 
-### Everyone strips; ascenders read more
+{{field:armor}}
 
-The habit is the same in both groups: take everything off but the piece you want, and read a blessed scroll. What separates them is how many scrolls they read: ascenders read more, though I cannot say how many more, since a few players supply much of what can be counted. [The marker](#the-marker) is one way to get that many.
+Check the ranking by games. One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
-The game picks the piece for you. A scroll goes to your cloak. With no cloak, it goes to the suit, and without that the shirt. Then each of helm, gloves, boots and shield has a one in four chance of taking over. To enchant what you actually want, take off everything else.
+### Getting the scroll onto the right piece {#everyone-strips-ascenders-read-more}
+
+Find a safe place to undress. Before taking off your gloves, check for a cockatrice corpse in hand. Before removing your cloak, consider what’s giving you magic resistance.
+
+The scroll starts with the cloak, falls back to the suit, then the shirt. Helm, gloves, boots and shield each get a chance to take over. For a sure result, wear only the piece you want. Put your defenses back on before you leave.
 
 ### Where the +4 comes from
 
-A scroll is safe at +3 or less. Above +3 the piece evaporates unless a roll of one in its enchantment comes up: three times in four at +4. Elven armor and a Wizard's cornuthaum get +5 before that starts.
+**At +3, read a blessed scroll. At +4, stop.** Reading again at +4 destroys the piece three times in four. Elven armor and a Wizard’s cornuthaum are safe to enchant starting as high as +5.
 
-What the scroll adds depends on the armor and on the scroll. Plain armor at +3 gains one point with an uncursed scroll and one or two with a blessed one. Magical armor (a cloak of magic resistance, speed boots, dragon scale mail) at +3 gains a point from a blessed scroll every time, but from an uncursed one only one time in three. That is a second reason to read blessed. So you read at +3 to reach +4, and that is where ascenders stop: most of their suits, cloaks, gloves and boots sit at exactly +4.
+Why bless it? At +3 a pair of speed boots has only one chance in three of gaining a point from an uncursed scroll. A blessed scroll takes it to +4 every time. That’s true of most magical armor, including dragon scale mail.
 
-Helms and shirts often go past it: a third are at +5 or more. Plain armor gets a bonus from the scroll, so a blessed scroll at +2 can add up to three points and a plain helm can reach +5 in one read.
+Plain armor gets a bonus. A blessed scroll can take a +2 shirt straight to +5. That’s how you get past +4 without risking the shirt.
 
-Weapons are looser. A weapon is safe to read at +5 or lower, so it can reach +6; at +6 or above two scrolls in three destroy it. Ascenders end at +6 on average. Artifacts and wished weapons start higher.
+For [weapons](#the-weapon) the last safe starting point is +5.
 
-Dragon scales are worth a scroll: wear them, take off the cloak, read any non-cursed scroll, and they merge into mail (a blessed scroll adds a point).
+Wear dragon scales alone and read a non-cursed scroll of enchant armor to turn them into mail. A blessed scroll adds a point too.
 
 A confused read proofs the piece instead of enchanting it (a cursed scroll strips proofing instead). Do it to the iron you will wear for the rest of the game, before you start enchanting.
 
@@ -55,3 +59,4 @@ About 2 to 3% of untested pieces found on the floor and worn turned out cursed. 
 
 Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 
+<!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->

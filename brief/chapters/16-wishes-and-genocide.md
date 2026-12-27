@@ -31,7 +31,7 @@ The first wish is most often dragon scale mail: 42% of ascenders' first wishes n
 
 ### How to ask
 
-Ask for "blessed fixed greased +2" plus the item. Anything above +2 is a gamble: the wish comes out +0 with probability 1 in 5 for +2, 2 in 5 for +3, 3 in 5 for +4 and 4 in 5 for +5, and never anything between, so +2 is the safe request. Check your Luck before you wish. At negative Luck a blessed or uncursed request comes out cursed, and zapping the wand fails: at Luck -1 one zap in five, at -3 three in five, at -5 or worse every one, and the charge is gone. Every wish also raises your prayer timeout by 50 to 149 turns.
+Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one time in five. Each point above +2 adds another chance in five of getting zero. Check [Luck](#knowing-your-luck) first. At negative Luck the item can come out cursed and the wand can waste a charge. Every wish also adds 50 to 149 turns to your prayer timeout.
 
 ### Where wishes come from
 
@@ -43,7 +43,9 @@ Most ascenders get their first wish before the Castle: about two thirds before M
 
 The Castle wand has one charge. A scroll of charging adds one more, so a wand charged before its first zap ends up with two. A second charging always blows it up and a cursed scroll strips it, so you recharge once. Once the wand is at zero each zap has a 1 in 121 chance of wresting a last charge, and the wand turns to dust when it does: stop zapping at zero. See [The Castle](#castle) for where it is.
 
-### Genocide: liches, then sea monsters, then h
+### Genocide {#genocide-liches-then-sea-monsters-then-h}
+
+**Dwarves, never genocide the class `h`.** It includes you. To get rid of mind flayers, read an uncursed scroll while clearheaded and name one species. Whatever you play, check your race and role before choosing a class.
 
 Nearly nine in ten ascenders genocide at least once, a median of four times, and the first is usually about when Medusa dies. It is the liches (class L) in two thirds of first genocides. Over a whole game the classes ascenders pick are:
 
@@ -52,7 +54,8 @@ Nearly nine in ten ascenders genocide at least once, a median of four times, and
 - Mind flayers, by class h or by name, 58%.
 - Rust monsters and disenchanters (class R), 47%.
 
-The reasons are in the game. Master liches and arch-liches are made only in Gehennom, and one blessed scroll naming L removes all four kinds. The class `;` holds the giant eels, electric eels and krakens that drown players at Medusa's island and the Castle moat and that crowd the Plane of Water: eight giant eels, eight electric eels, nine krakens and four sharks are placed there at the start. The reason for h is the mind flayers.
+A blessed scroll naming `L` removes all four kinds of lich. The class `;` includes the giant eels, electric eels and krakens waiting at Medusa’s island, in the Castle moat and on the Plane of Water.
 
 A blessed scroll genocides a class, an uncursed one a single species, and a cursed one makes the monsters instead. Read an uncursed scroll while confused and it genocides you. Type the class as its symbol: five wrong answers use the scroll up.
 
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

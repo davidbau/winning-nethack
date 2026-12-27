@@ -1,4 +1,4 @@
-## Polypiling and the other pipelines {#polypiling-and-the-other-pipelines}
+## Potions and polypiling {#polypiling-and-the-other-pipelines}
 
 <!-- audit
 2026-12-26 second pass (zap.c obj_shudders, do_osshock, create_polymon, bhito; uhitm.c mhitm_ad_heal; exper.c): shudder odds per zap: wands 1/3, cursed 1/3, blessed 1/12, otherwise 1/8, and for a stack of more than 4 the odds are halved by integer division (cursed 3/2 = 1, so a cursed stack of 5+ is always destroyed; uncursed 1/4, blessed 1/6). Golems: each object destroyed has a 1 in (Luck + 45) chance to set the pile's golem material (do_osshock); after the zap create_polymon makes a golem of that material from what is left, unless only one object remains (iron golem for iron, metal, mithril; stone or clay for copper, silver, gems, minerals; flesh for food; wood, leather, rope, gold, glass, paper, straw otherwise; bone gives a skeleton) and polyuse eats matching pile objects. Nurse: no wielded weapon or weptool, no armor at all; each hit heals rnd(7) and cures sickness; one hit in 7 adds a point of maximum HP while maximum HP is below 5*XL + d(2*XL,10), and then one in 13 she leaves; one hit in 33 she teleports away and flees. A non-weapon item in hand (not a weapon or weptool) does not stop it. Trolls: revive 1/37 per turn for 50 turns (about 74% if not eaten, tinned or iced); exper.c halves the experience for revived or cloned monsters beyond the 20th kill of the kind, then further. Wand of polymorph at the Castle: the 26-pickup count is a pickup list for the whole level (late1-summary.md), not use, so it is dropped. The outline's '203 of 383 carry a wand of polymorph at the end' is in no data file; the dumplog end-state table (data/rolegroups-summary.md section 6, 318 and 358 dumplogs) gives 49% (38-59) of ascenders and 46% (40-50) of near-ascenders carrying one, no difference, and that replaces it. Holy water paragraph shortened to a link: early-water advice is mechanical (blesses scrolls, uncurses armor); near-ascenders make theirs earlier (4,600 against 6,800) and the depth-matched batches ratio is 2.8 (0.3 to 8.9). Pipeline dates (dilution median 36,189 / XL 15, wraith 46,243) are dropped: ascender recordings are mostly late-game pieces, so they date the recordings. The 'loose reading' polypile timing (16,100) is dropped from text and figure: about half its hits were real. Ratio note: the 7.2 for marker-writing runs counts games with a run of four or more writes in short gaps; the marker chapter's 3.2 is writes per turn at matched depth; different measures. Elbereth: 32 against 62 games; ascender recordings are few and one ascender account supplies most of the screen-counted engravings (data/elb2-summary.md), so the 0.5 rests on few players, and near-ascenders are in more trouble by design.
@@ -19,22 +19,43 @@ Left out: wand of polymorph at the end; polymorph traps (they do not polymorph o
 
 {{figure:pipelines}}
 
-*About half of ascenders polymorph piles of items with a wand on purpose; the other pipelines are used about as often by strong players and weak ones, except the marker, which ascenders use more.*
+*About half the winners we could follow closely deliberately polymorphed piles of objects.*
 
-About half of ascenders deliberately polymorph piles of items with a wand, and they do it late: the first pile zap is at about turn 20,000, at around experience level 13. They do it big (a typical pile is 20 or more stacks) and they repeat it, about three pile zaps in a game that has any. Apply the same idea: collect the rings, amulets, wands and spellbooks you cannot use, pile them, and zap.
+Before you dump the contents of your chest on the floor, sort out the things you can turn into something better without a wand.
+
+### How much healing should you drink? {#healing-at-camp}
+
+Remember the hero with 297 hit points? First came a blessed potion of extra healing. The status line went to 302/302. Two blessed full healings took it to 310/310, then 318/318. The other three went into the bag.
+
+**When the healing would take you past your maximum, the maximum itself can rise.** Extra healing buys two points uncursed, five blessed. Full healing buys four or eight. Keep a rescue bottle handy. If you’re in trouble, drink it now.
+
+{{field:potion}}
+
+### Before you dilute a potion
+
+Check for a partner first. These are the two mixes we saw most often in winning games.
+
+| Dip this | Into this | On success |
+|---|---|---|
+| healing | speed | extra healing |
+| extra healing | gain energy | full healing |
+
+**Mixing can explode.** Check both potions first. A cursed stack dipped into another kind will explode even with the right recipe. For these mixes the usual risk with uncursed ingredients is one in ten. Work at full health and set aside your emergency supply. Large stacks can split. Bless the result afterward.
+
+Save gain ability for a [holy water dip](#holy-water). Uncursed, it can raise one attribute. Blessed, it tries all six. If you need plain water, spare fruit juice and invisibility are common choices for dilution.
 
 ### How a polypile works
 
 Drop what you want to change on the floor, stand on it, and zap a wand of polymorph downward. Down hits the pile at your feet. Zapping yourself polymorphs you: do not, unless you mean to.
 
-Every object is rolled on its own. One in twenty resists and stays as it is; artifacts resist 19 times in 20. Wands, spellbooks and potions of polymorph, the Amulet and the invocation items cannot be changed at all. The rest turn into a random object of the same class: a weapon into a weapon, a ring into a ring. Blessed or cursed status and quantity carry over, and so do the charges on a wand and the enchantment on weapons and armor. The new object tries to be magical if the old one was and mundane if it was not. Wands never turn into wishing or polymorph.
+A ring can become another ring, a wand another wand. You can’t get a wand of wishing or polymorph this way. Blessing and curse carry over, but a stack can shrink to one. Most ordinary items have a one in twenty chance of resisting the change.
 
-Some objects are destroyed instead, on every zap. The odds are one in eight if uncursed, one in twelve if blessed, one in three if cursed, and one in three for any wand. A stack of more than four doubles the chance, so a cursed stack of five or more is always lost. You get one message, "You feel shuddering vibrations," and no count of what went. So:
+“You feel shuddering vibrations” means something was destroyed. The risk per stack is one in twelve blessed, one in eight uncursed and one in three cursed. Wands start at one in three whatever their blessing. A stack of five or more is even riskier.
 
-- uncurse the pile first: a cursed item is lost one zap in three instead of one in eight
+- uncurse the pile first
 - keep stacks to four or fewer
 - put in nothing you could not stand to lose, and no artifacts
-- expect to zap more than once: a pile of wands loses a third of them each time
+- check the results between zaps
 
 Do not polypile in Sokoban: polymorphing a boulder costs Luck.
 
@@ -42,16 +63,18 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 {{scene:polypile}}
 
-### Marker, blank paper, Elbereth
+### What to keep {#marker-blank-paper-elbereth}
 
-Ascenders write with the marker far more than others do, and they make more blank scrolls to write on. See [The marker](#the-marker).
+Just before the five-bottle decision, our hero dropped hallucination and paralysis on neighboring squares, zapped, then picked up gain energy and blessed it. We can’t follow an individual bottle through the zap. We can see which one was worth a dose of holy water.
 
-Diluting potions, altar sacrifice, protection purchases, wraith corpses, troll revival are used about as much by both groups, so there is no sign that doing more of them helps.
+Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
-### Holy water, wraiths, trolls and nurses
+### Three ways to grow stronger {#holy-water-wraiths-trolls-and-nurses}
 
-Make holy water early: it blesses scrolls and uncurses armor. The recipe and the prayer it needs are in [Holy water](#holy-water).
+**Wraiths.** Eat the corpse for an experience level.
 
-A wraith corpse raises you a level when eaten. Trolls come back: a troll corpse revives about three times in four unless it is eaten, tinned or iced, so one troll can be killed several times for the experience, though past the twentieth kill the reward is cut in half repeatedly.
+**Trolls.** Leave a troll corpse alone and three times out of four it’ll get up again. You can earn experience killing the same troll several times.
 
-Nurse dancing is the third. With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
+**Nurse dancing.** With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
+
+<!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->

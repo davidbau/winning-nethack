@@ -1,0 +1,213 @@
+details.wn {
+  --ink: #672728;
+  --sea: #23665d;
+  --muted: #655b50;
+  --paper: #f6f1e7;
+  --rule: #c4a882;
+  display: block;
+  margin: 1.05em 0;
+  border-block: 1px solid var(--rule);
+  color: #27211b;
+  font:
+    15px/1.33 Georgia,
+    serif;
+  scroll-margin-top: 3rem;
+  font-variant-numeric: tabular-nums;
+}
+.wn * {
+  box-sizing: border-box;
+}
+.wn summary {
+  cursor: pointer;
+  list-style: none;
+  display: block;
+  padding: 10px 2px;
+}
+.wn summary::-webkit-details-marker {
+  display: none;
+}
+.wn summary:hover,
+.wn .row:hover {
+  background: #f9f5eb;
+}
+.wn .title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4em;
+  color: var(--ink);
+  font:
+    bold 17px/1.25 Georgia,
+    serif;
+  margin-bottom: 5px;
+}
+.wn .title small {
+  white-space: nowrap;
+  font: 600 12px system-ui;
+}
+.wn .title small:before {
+  content: "+  Explore";
+}
+.wn[open] .title small:before {
+  content: "−  Close";
+}
+.wn .row {
+  display: grid;
+  grid-template-columns: minmax(0, 41%) 1fr minmax(3.5em, auto);
+  align-items: center;
+  gap: 10px;
+  min-height: 24px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.wn .row b {
+  text-align: right;
+  color: var(--ink);
+  font: 600 13px system-ui;
+  font-variant-numeric: tabular-nums;
+}
+.wn .track {
+  display: block;
+  position: relative;
+  height: 7px;
+  background: #ebe5d9;
+  border-radius: 1px;
+}
+.wn .track i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--sea);
+}
+.wn .track em {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 3px;
+  background: var(--ink);
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 1px #fffff8;
+}
+.wn .key,
+.wn .foot,
+.wn .small {
+  display: block;
+  margin: 4px 0 0;
+  color: var(--muted);
+  font: 12px/1.42 system-ui;
+}
+.wn .controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.wn .controls label {
+  font: 13px system-ui;
+}
+.wn select,
+.wn input,
+.wn button {
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  background: #fffcf6;
+  color: var(--ink);
+  padding: 5px 7px;
+  min-height: 34px;
+  font:
+    14px Georgia,
+    serif;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.wn input {
+  cursor: text;
+  width: 9rem;
+  background: white;
+}
+.wn button:hover {
+  background: #f1e6d6;
+}
+.wn :focus-visible {
+  outline: 3px solid #217366;
+  outline-offset: 2px;
+}
+.wn .panel {
+  padding: 10px 2px 12px;
+  border-top: 1px dotted var(--rule);
+}
+.wn .rows {
+  margin: 5px 0 8px;
+}
+.wn .rows .row {
+  padding: 4px 0;
+  border-bottom: 1px solid #efe9dc;
+  min-height: 34px;
+}
+.wn .rows .row .small {
+  font-size: 11.5px;
+  margin: 0;
+}
+.wn .note {
+  margin-top: 9px;
+  background: var(--paper);
+  padding: 8px 12px;
+  border-left: 3px solid var(--sea);
+  font-size: 15px;
+}
+.wn .foot {
+  margin-top: 9px;
+}
+.wn .pager {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.wn .pager button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.wn [hidden] {
+  display: none !important;
+}
+@media (max-width: 490px) {
+  .wn .row {
+    font-size: 14px;
+    gap: 6px;
+    grid-template-columns: minmax(0, 47%) 1fr auto;
+  }
+  .wn .title {
+    font-size: 16px;
+  }
+  .wn .row b {
+    min-width: 2.5em;
+  }
+  .wn .controls > * {
+    flex: 1 1 40%;
+  }
+  .wn select,
+  .wn input {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+@media print {
+  .wn .panel,
+  .wn .title small {
+    display: none !important;
+  }
+  .wn summary {
+    break-inside: avoid;
+  }
+  .wn .track {
+    print-color-adjust: exact;
+  }
+}
+
+.wn:not(.live) summary {
+  cursor: default;
+}
+.wn:not(.live) .title small {
+  display: none;
+}

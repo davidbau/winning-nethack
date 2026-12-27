@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Build script for "A Traveler's Companion to the Mazes of Menace"
-# Converts briefing.md → index.html → briefing.pdf
+# Converts briefing.md → index-previous.html → briefing.pdf
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -27,9 +27,9 @@ pandoc briefing.md \
   --template=template.html \
   --section-divs \
   --syntax-highlighting=none \
-  --output=index.html
+  --output=index-previous.html
 
-echo "    → index.html"
+echo "    → index-previous.html"
 
 if [ -x "$WEASYPRINT" ]; then
   echo "=== Building PDF ==="

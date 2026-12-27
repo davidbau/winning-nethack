@@ -22,19 +22,21 @@ Left out: price of markers at shops (not checked); wishing for a marker's starti
 
 *Ascenders write about four times as much as near-ascenders at the same depth, and the first scroll comes near turn 12,000.*
 
-Most ascenders end the game carrying a magic marker (about 83%), and most of the ascenders we could watch closely used it. Treat the marker as a mid-game tool that the best players use heavily. At the same depth ascenders write nearly four times as often as near-ascenders. Wish for one as your second wish.
+I’d spend a second wish on a marker. Start saving blank paper before you find one.
 
 ### When it starts, and when it matters
 
-The first scroll comes around turn 12,200, at about Dlvl 5 and experience level 9. Near-ascenders start no later. The difference is that ascenders keep writing: runs of four or more scrolls in a short stretch turn up several times as often in their games.
+Near-ascenders start writing just as early. Winners keep going. Look for a run of four or more scrolls in quick succession and you’re much more likely to find it in a winning game.
 
-So the marker is a mid-game habit that continues late. It is the commonest request for the second, third and fourth wish (17%, 26% and 30% of them), after dragon scale mail. Sixty-two percent of ascenders wished for one at least once. See [Wishes and genocide](#wishes-and-genocide).
+A marker is the most popular [second, third and fourth wish](#wishes-and-genocide).
 
 ### Enchant armor, charging and genocide
 
-Ascenders write enchant armor, charging, genocide, identify and magic mapping: enchantment, charges, a genocide. See [Armor and enchantment](#armor-and-enchantment) for what the armor scrolls do. Near-ascenders mostly write identify and spellbooks.
+Charging turns up in the most winning games. [Enchant armor](#armor-and-enchantment) gets the most requests. A marker takes one recharge. You may be wearing seven pieces of armor.
 
-Blank scrolls have to come from somewhere, and ascenders blank them in water more often too.
+{{field:ink}}
+
+Save some ink for [gold detection on the planes](#finding-the-portals). It’s one of the cheapest scrolls you can write.
 
 ### Ink runs out: write the expensive one first
 
@@ -42,15 +44,15 @@ A marker starts with 30 to 99 charges. A scroll costs between half its base pric
 
 | scroll | ink |
 |---|---|
-| magic mapping | 4 to 7 |
+| magic mapping, gold detection | 4 to 7 |
 | identify | 7 to 13 |
 | enchant armor, enchant weapon, remove curse, charging | 8 to 15 |
 | scare monster, teleportation | 10 to 19 |
 | genocide | 15 to 29 |
 
-An average marker holds about 64 charges: five or six enchant armor, or about three genocides. You need at least half the base cost to try. If the roll comes out above what is left, the marker dries up and the scroll is lost. So write the expensive one first, while you have the ink.
+Your marker has 12 charges. You can start enchant armor, but a roll of 13, 14 or 15 will cost you the paper and the last of the ink. The low number lets you start. The high number guarantees enough ink to finish.
 
-A recharge scroll helps once. A marker takes one recharge in its life: a second does nothing. Uncursed adds 10 to 20 (or sets it to 50 if that is more), blessed 15 to 30 (or sets it to 50 or 75), so recharge when the marker is nearly empty and nothing is wasted.
+**Keep 15 charges in reserve** if you’ll have to write your own scroll of charging. Use blessed paper with an uncursed marker. Read the scroll on the marker itself. It takes one recharge in its lifetime, so check the first number in the identified marker’s `(0:12)`. A 1 there means you’ve used your chance.
 
 {{scene:marker-write}}
 
@@ -58,10 +60,12 @@ A recharge scroll helps once. A marker takes one recharge in its life: a second 
 
 You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Never write by a guess.
 
-New scrolls inherit blessing. A blessed blank scroll in an uncursed marker comes out blessed. That is worth a minute at an altar or a splash of holy water before you write genocide: a blessed one removes a whole class, an uncursed one a single kind.
+An uncursed marker keeps the blessing on a blank scroll. Think twice before using blessed paper for [genocide](#wishes-and-genocide). Do you want to wipe out a whole class or just one species?
 
 ### Making blank paper
 
-Dip scrolls in a fountain. Each dip blanks the whole stack you dip, and it always works on scrolls (except mail and paper that is already blank). After a dip that damages something, half the time nothing else happens. The other half you roll for a fountain event (a curse on the dipped item, a water nymph, a swarm of snakes, a water demon, each one chance in thirty), and then the fountain dries up one time in three. In total about one dip in six dries it up. In Minetown the Watch warns you the first time a dip would dry it up. After that warning the next dip that gets past the first half-chance dries it for certain, and the Watch turns hostile.
+To make blank paper, dip expendable scrolls in water. One dip blanks the stack. Keep your useful scrolls dry and check the [fountain risks](#holy-water) first.
 
-Dip stacks, not single scrolls. Dip the junk first: identified scrolls you have no use for, the second copy of anything you have already read. Dilute potions the same way; a second dip turns a potion into plain water, which is where [holy water](#holy-water) starts.
+Blank a stack in one dip. Bless it in one more.
+
+<!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->

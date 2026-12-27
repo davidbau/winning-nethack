@@ -33,7 +33,7 @@ A prayer here angers your god unless your alignment record is above zero and a L
 
 Fire traps cost maximum hit points unless you resist fire; with resistance the damage is a point or two and the maximum stays. Ascenders were burned by lava far less often than near-ascenders.
 
-Demons call for help. An ordinary demon summons a demon lord 1 time in 20, or another ordinary demon 1 time in 6. A lord summons a prince 1 time in 50 or a lord 1 in 20. A prince or the Wizard summons a prince 1 time in 20 or a lord 1 in 4. Teleporting fails on a Gehennom level while a demon lord or prince is on it, and the Valley does not allow teleporting at all. Minotaurs fill the mazes here as they did above.
+Demons summon help. While a demon lord or prince is on the level you can’t count on teleportation. In the Valley it never works. [Set aside a bribe](#bribing-a-demon-prince) before you meet Asmodeus.
 
 You can dig down on every Gehennom level except the Valley, the Wizard's and Vlad's tower levels, the level with the vibrating square, and the Sanctum. Bring a pick-axe or a wand of digging for the mazes, and a way over lava.
 
@@ -53,3 +53,4 @@ Deaths here spread over the whole descent: some above the Valley, many on the fi
 
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

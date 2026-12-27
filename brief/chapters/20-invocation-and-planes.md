@@ -20,29 +20,57 @@ TODO-data: which escape items still work while carrying the Amulet beyond the tw
 
 *Most games that reached the Astral Plane ascended; of those that did not, the recorded killer is most often one of the Riders.*
 
-The Amulet comes about 355 turns after the invocation, at a median of turn 53,200. Do not ring the Bell until you are standing on the vibrating square: it has three charges and each ring spends one.
+Save a charge in the Bell of Opening. The place to ring it is the last floor of Gehennom before the Sanctum, on one particular square.
 
-### What the game does to you
+### Find the vibrating square {#what-the-game-does-to-you-1}
 
-The end is a set of fixed tasks done in order: gather the Candelabrum and the Book, go to the vibrating square, perform the invocation, take the Amulet, climb out through the Dungeons, and run the planes.
+Walk the passages, covering the squares you missed on the first trip. When the game stops you with “You feel a strange vibration under your feet,” mark that square. Flying or levitating, you’ll feel it “beneath you.”
 
-The invocation works only at the vibrating square. Stand on it, off the stairs. Have the Bell, the lit Candelabrum with seven candles, and the Book, all in your pack and none of them cursed. Ring the Bell and read the Book within four turns. An uncharged Bell makes no sound at the vibrating square and needs a scroll of charging. If anything is missing you hear "A chill runs down your spine". If everything is present but not primed, "something is amiss" and the dead rise around you; a third of the time a master lich or nalfeshnee comes with them. Lighting the Candelabrum anywhere but the vibrating square halves its remaining burn time at once. The [Gehennom](#gehennom) chapter says where the candles are.
+Stand on that square with the Bell, the Candelabrum and the Book of the Dead out of their bags. Check that none is cursed.
+
+1. Light the Candelabrum with all seven candles attached. Lighting it elsewhere halves its remaining burn time.
+2. Ring the Bell of Opening. An empty Bell needs charging.
+3. Read the Book within four turns of ringing.
+
+“A chill runs down your spine” means you’re missing something. If “something is amiss,” check the light and the Bell before trying again. Be ready to fight the dead.
 
 A cursed Book gives only scrambled runes. It is cursed about 3% of the time, so check before you carry it down.
 
 When the invocation succeeds the way down opens to the Sanctum, the temple of Moloch. The high priest there carries the Amulet: kill him and take it. The first time you pick it up it gives a wish. After the invocation the Wizard's interference begins again, within 2 to 12 turns for the first one, then every 50 to 249.
 
-The climb is back through every level. In Gehennom, climbing stairs with the Amulet fails about one time in four at first: a mysterious force keeps you on the level or sends you down, and the chance falls each time it happens. Level teleport fails with the Amulet and ordinary teleport fails one time in three. The Amulet is also the way into the endgame: you can enter the Plane of Earth only with it, and from the first level of the Dungeons the up stairs lead there.
+Climb back to the first level of the Dungeons of Doom. The Amulet blocks level teleport and sometimes defeats ordinary teleport. In Gehennom a mysterious force may put you back on the same level or lower. Keep climbing. Take the upstairs on level one with the Amulet to reach Earth.
 
-Each plane ends at a magic portal to the next. Earth: you land in a cavern in the lower right of a rock level, and the portal is somewhere else on it; the rock is diggable, the floor is not. Air: no gravity and storm winds, and you land in the lower left. Fire: lava lakes and fire traps, so you need fire resistance. Water: you land in an air bubble in the left third, the portal is in a bubble in the right third, and water lies between; you need a way to cross, and the sea monsters of [Wishes and genocide](#wishes-and-genocide) are in it. No teleporting on any of them.
+### Finding the portals
 
-On the Astral Plane there are three temples, each with a high altar, and the alignments are shuffled each game. Offering the Amulet anywhere but an Astral high altar does nothing. On a high altar of another god the game ends with you escaping, not ascending; on Moloch's altar in the Sanctum it kills you. Only the high altar of your own alignment ascends. Hostile Angels and priests stand in the temples, and the three Riders, Pestilence, Death and Famine, are on the plane. Each Rider has two touches a turn.
+Each elemental plane has a magic portal to the next. A portal counts as a trap. A **cursed scroll of gold detection** reveals traps disguised as gold. An uncursed one read while confused detects traps too. Bring several scrolls and note the locations before dismissing the map. You can’t teleport on these planes.
 
-Each touch of Death that hits: 12 times in 20 it drains some of your maximum hit points, 5 in 20 it does nothing, and 3 in 20 it is the touch of death, which without magic resistance does 58 to 98 damage and drains 29 to 49 from your maximum. With magic resistance that 3 in 20 becomes one of the smaller drains. You die only if the damage kills you or the drain reaches your maximum. Pestilence's touches carry disease and Famine's make you hungry.
+- **Earth.** Dig through the rock from the lower right. You can’t dig down.
+- **Air.** Expect the wind to push you off course.
+- **Fire.** Check fire resistance before crossing the lava fields.
+- **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
-### What the numbers say
+### The last 120 turns {#what-the-numbers-say-2}
 
-The median ascender reaches the Astral Plane about 2,100 turns after taking the Amulet. Most of that is the climb back up through the Dungeons. The four planes before it are quick: roughly 70, 80, 40 and 90 turns for Earth, Air, Fire and Water. The median ascender ascends about 120 turns after reaching Astral.
+The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
-Only about one game in six that reached Astral did not ascend. The recorded killers there are the Riders first, evenly split among Death, Pestilence and Famine, then priests and Angels. Some players ended the game by escaping in celestial disgrace, at the wrong altar.
+Death can drain maximum HP even through magic resistance. Pestilence makes you sick and Famine makes you hungry. Bring a cure and food you can reach.
 
+### One last look
+
+A Tourist reached Astral on turn 51,273. On turn 51,321 she survived a killing blow from Famine. Eight turns later she killed Famine. Forty-six turns after that, she ascended.
+
+Among the last messages of her game, one line matters more than the blows.
+
+> There is a high altar to The Lady (neutral) here.
+
+She was neutral. Which altar is yours? The three alignments change places every game. Get next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
+
+**Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
+
+One in six heroes who reached Astral still missed ascension. Some escaped in celestial disgrace. Check before you offer. Stand on your altar, type `#offer` and choose the Amulet of Yendor.
+
+> An invisible choir sings, and you are bathed in radiance...
+
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->

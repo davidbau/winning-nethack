@@ -26,11 +26,11 @@ Ordinary games come from 244 accounts, in recordings. The sizes differ because e
 
 ### What a recording piece is
 
-A recording is not a game. It is a stretch of one, starting and stopping anywhere. Only 8 ascensions and 18 near-ascender games were recorded whole, and 128 and 201 begin at turn 1. Ascender recordings come mostly from the late game: 807,000 observed turns fall in the first 10,000 turns and 208,000 between 20,000 and 30,000. So a "first time" taken from every piece is later than the truth. Where a chapter says games recorded from the start, it uses only pieces that begin by turn 300.
+Recordings can start and stop anywhere. In the main recording set, only eight wins and 18 near-ascensions are complete. When we say “recorded from the start,” the first piece began by turn 300. The first action we saw could still be the player’s second.
 
 ### Lower bound
 
-Events are found by reading screen messages, and a message missed is an event missed. Counts from recordings are therefore at least that many: "at least 63%" means 63% were seen, and the true share is higher. A share out of 32 well-recorded games, ones with half their turns on tape, is a better lower bound than a share of all games.
+If 63% of players were seen doing something, others may have done it off camera. The clearest comparisons use games with at least half the turns recorded. Effects inferred from messages can also be misidentified.
 
 ### Depth-matched ratio
 
@@ -38,20 +38,32 @@ A player who is deeper does different things, so a raw rate says little. The rat
 
 ### Interval
 
-An account-resampled interval repeats the comparison many times, each time drawing whole accounts with replacement, so one heavy player cannot pass for many. If the interval includes 1, the difference may be noise; if it excludes 1, it is firm enough to mention. Most intervals here are 90%.
+We resample whole accounts so one prolific player can’t stand in for many. Most intervals cover 90% of these estimates. If a ratio’s interval includes 1, the data are compatible with equal rates.
 
 ### Medians only, and one more caution
 
-Many figures show a median and no spread, because the recordings were too few for one. Where a row has an n, check it: a middle half from 9 games is a range, not a rule. Medians are used because a few very long or very short games pull a mean; a mean is labelled as one.
+One long game can pull up the average. A median is the middle observation. Treat the middle half of nine games as a rough guide.
 
 ### Which cohort each chapter uses
 
 | Chapter | Cohort |
 |---|---|
-| The shape of a winning game | dumplogs and their dated events; recordings for the first-time rows |
+| The path to winning | dumplogs and their dated events; recordings for the first-time rows |
 | The nethackrc | recordings (45, 104 and 170 accounts), rc files, dumplog end states |
-| The opening | server records for early deaths, recordings for pace and habits, ordinary games |
-| Shops, Fountains, Vaults, Holy water, The marker, Identification, Camps | recordings (334 and 460 games) |
+| Character, pet, prayer and dungeon | server records for early deaths, recordings for pace and habits, ordinary games |
+| Shops, Fountains, Vaults, Holy water, The marker, Identification, Camps | recordings, with the smaller samples below for the expandable charts |
+| Equipment, spells and potions at the end | inventories and spell lists from 383 wins and 571 deep losses |
+| Expandable charts of recorded actions | available pieces of 277 winning games |
 | Altars, The Mines and Minetown, Armor | recordings and dumplogs |
 | Sokoban, Polypiling | server records (335 and 607) with recordings |
 | The Quest, Wishes, Medusa, The Castle, Gehennom, The invocation | dumplogs and dated events (383 and 571), recordings for detail |
+
+<!-- 2026-12-27 revision: See data/field-notes.md for chart definitions and limitations. -->
+
+### Inside the expandable charts
+
+Try switching the [marker](#wn-ink) from events to games. A player can ask for enchant armor six times in one game. That’s six requests, one game and one account. A request can fail. A stack blessed all at once counts as one dip.
+
+The [spell chart](#wn-spell) separates the spells in the final list from the ones we saw learned, reread or used. A casting prompt followed by a recognizable effect is evidence of use. Silent spells and misses are easy to overlook. More late games were visible than middle games, so compare the kinds of spells within a window rather than totals across windows.
+
+For armor we can tell whether the hero finished in the same *type* of armor. We can’t tell whether it was the very same shirt.

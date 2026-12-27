@@ -4,6 +4,8 @@
 2026-12-26 chapter reduced to the companion's Sokoban solutions (mazesofmenace/spoilers/companion.md; credit in the blockquote). The earlier ascender analysis, figure and prose are saved in brief/old/09-sokoban-analysis.md: there was little contrast between ascenders and others. Flip buttons and coordinate hover: template.html sokobanFlip, style.css.
 -->
 
+If you win the bag of holding, **check what you’re putting in it.** Another bag of holding, a charged bag of tricks or a charged wand of cancellation can blow it up. Keep unidentified wands out.
+
 ### Sokoban Solutions
 
 <!-- audit
@@ -705,3 +707,4 @@ to the treasure zoo.
 
 ---
 
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

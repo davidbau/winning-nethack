@@ -16,10 +16,12 @@
 -->
 <!-- TODO-data: IQR and n for the shop, Elbereth, artifact and gift medians; share of ascenders who make an altar offering (first-offering counts only games recorded from the start); Dlvl and XL at each milestone (only XL at the Quest gate is in the data). -->
 
-The first thing to understand is that most games end in death, and quickly. Of the games that last past turn 100, half are over by turn 1,800 and four in five by turn 5,000. Fewer than 3% survive to the lategame, and 1.3% ascend. A typical ascension can run to 70,000 moves.
+Of games that last past turn 100, half are over by turn 1,800. Half the winners play more than 56,000 turns. What do they do with all that time?
 
 {{figure:timeline-strip}}
 
-*Top: the share of games still being played at each turn, for games that last past turn 100. Bottom: the median turn of each milestone for the 383 ascensions; the bar is the middle half and the dot area is the share of ascenders who do it.*
+*Above, the share of games still going. Below, when winners reached each milestone. The filled part of a circle shows how many did it. A bar spans the middle half of the recorded times.*
 
-Each milestone on the chart is a point to master on the way to winning NetHack. Click one to go to the section on it.
+Click a milestone to jump to it. You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
+
+<!-- 2026-12-27 revision: Median 56,381 turns from the 383 winners in data/late2-timeline.json. Pies use fill, not area. -->

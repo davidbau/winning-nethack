@@ -30,7 +30,7 @@ At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, 
 
 ### Corpses
 
-Fresh is safe: a corpse under 30 turns old is always fine. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or holy water cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
@@ -46,3 +46,5 @@ A unicorn horn is the one cure everybody has: 99% of ascenders end with one, pic
 A lizard corpse (around turn 7,400) cures stoning once it has started (from a cockatrice's hissing, say). It never rots. Six in ten ascenders still carry one at the end.
 
 A stethoscope (around turn 11,000; Healers start with one) shows a monster's hit points and armor class and your own status, and the first use each turn is free.
+
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

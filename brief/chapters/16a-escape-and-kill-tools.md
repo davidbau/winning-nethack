@@ -40,7 +40,7 @@ It kills any living monster that does not resist magic; undead, demons and golem
 
 ### Bribing a demon prince
 
-Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one.
+Asmodeus, Baalzebub, Dispater and Geryon will bargain. Put away Excalibur or Demonbane before you meet them. Bag most of your gold but leave some loose. The price depends on the gold outside your bags, and a demand of zero starts a fight. Pay the full price and the demon vanishes. Orcus, Juiblex, Yeenoghu and Demogorgon fight.
 
 ### Life saving
 
@@ -49,3 +49,5 @@ The amulet works only when worn. Of the near-ascenders who died with one in thei
 ### Polymorphing yourself
 
 Both groups do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+
+<!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->

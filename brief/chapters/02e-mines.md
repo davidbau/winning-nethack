@@ -60,9 +60,13 @@ Dipping in a fountain in town draws the watch. A dip dries a fountain 1 time in 
 
 ### Protection from the priest
 
-About 87% of ascenders end the game with protection, and the first purchase comes late, around turn 17,600 (middle half 11,900 to 21,300). Most end with 9 points, at 300 to 500 gold per level reached, one point each time. Keep your gold in a bag and take out only what you will spend: gold in a bag is not counted.
+A priestess offers two prices, 2,024 or 4,048. The hero pays 4,048. “Thou hast been rewarded for thy devotion.” Next time the hero can only afford the lower price. “Thou art indeed a pious individual.” Then comes a blessing.
 
-Chat to a temple priest. He quotes two numbers; pay at least the second and less than three times the first (type the second). The first purchase gives 2 to 4 points of armor class, the best value you will get. Offering 0 or Escape, or an offer below the first number when you could pay twice it, raises that priest's later quotes by 40 gold per level. Any peaceful temple priest sells it, whatever his god. Money comes mostly from floor gold, kill drops, vaults and Fort Ludios. See [Shops](#shops).
+Which payment improved AC? Only the first. The second bought temporary clairvoyance.
+
+**Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” doesn’t promise a gain.
+
+Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
 
 ### Mines' End
 
@@ -72,4 +76,6 @@ Three layouts; the luckstone is in a different place in each:
 - Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
 - Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
 
-A gray stone you cannot lift is a loadstone: kick it first, and never pick up a gray stone you have not tested.
+[Kick a gray stone](#gray-stones-kick-first) across open floor before you risk picking it up.
+
+<!-- 2026-12-27 revision: data/protbuy-spotcheck.txt lines 12–22 and priest.c 632–712. Two actual transactions at XL 11. -->

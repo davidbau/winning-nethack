@@ -21,34 +21,38 @@ LEFT OUT as unverified: the share of holy water that ascenders find ready-made (
 
 *Holy water first shows up in ascenders' games around turn 6,300 at Dlvl 5, near the time of the first altar offering. They spend it on potions and scrolls, and 98% carry some at the end.*
 
-Almost every ascender ends the game with holy water, and most of them are seen making it. It costs one safe prayer and a handful of junk potions, and it blesses and uncurses most of what you own.
+Your first bottle is the expensive one. Once you have it, you can make a dozen more without another prayer.
 
 ### When and how much
 
-Ascenders make their first holy water around turn 6,300, on Dlvl 5, at XL 7. Batches are few and small: each costs a prayer, so repeated altar blessing is uncommon. They then spend it for the rest of the game. Targets: potions a third, other scrolls 14%, weapons 12%, rings and amulets 11%, tools 5%, then enchant scrolls, remove curse, stones and gems, wands and containers.
+How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-Before reading enchant armor, ascenders nearly always know the stack is blessed (90% of reads where the state was known). Most of that blessing was done in bulk well before the read, not just before it.
+Half the observed batches of blank paper held six to sixteen scrolls. For enchant armor the median was two. If you need a particular scroll today, bless it now. If you’re stocking up for [a marker](#the-marker), bless the blanks together.
+
+{{field:water}}
 
 ### Making it
 
-Plain water comes from diluting potions twice. Holy water comes from an altar prayer or from dipping plain water into holy water.
+**Dilute twice.** Dip a stack of spare potions into a pool or fountain, then dip the diluted stack again. You get plain water. Twelve identical potions take two dips. Twelve different kinds can take twenty-four. Acid is destroyed. Save healing and speed if you plan to [mix potions](#healing-at-camp). Avoid the Minetown fountains.
 
-**Dilute twice.** Dip any potion into a fountain (or a pool) and it dilutes. Dip it again and it becomes plain water, with no curse or blessing left. A dip works on the whole stack at once, and only identical potions form a stack: twelve potions of one kind are a stack and take two dips; twelve different potions are twelve stacks and about twenty-four dips. Dilute the biggest stacks first. Potions of acid are destroyed instead, any scroll or spellbook you dip fades to blank (which is how the [marker](#the-marker) gets its paper) and iron items rust. Dip the potions and nothing else, and not in Minetown (see [the Mines and Minetown](#the-mines-and-minetown)).
+At a fountain, answer no to “Dip it into the fountain?” to choose a potion instead. Dipping into the fountain can dry it up or bring out a demon, nymph or snakes. See [Fountains and sinks](#fountains-and-sinks).
 
-At a fountain the first prompt is "Dip it into the fountain?" Answer no to pick a potion to dip into, or prefix the dip command with m to skip the prompt. A dip also rolls a fountain effect: about one dip in twenty summons a water demon, nymph or snakes, and a dip dries the fountain between one time in six and one in three. A fountain therefore lasts several dips, and each stack takes two. See [Fountains and sinks](#fountains-and-sinks).
+**Bless it at an altar.** Check the alignment with `;`. Drop the plain water on your god’s altar, stand on it and [pray when it’s safe](#the-first-prayer-works-earlier-than-you-think). “The potions on the altar glow light blue.” Pick them up.
 
-**Bless it at an altar.** Drop the water on a co-aligned altar, stand on the altar and pray. If the prayer is safe, every potion of water on the square turns holy and you get the usual benefits of a good prayer. A prayer that is not safe does not do it, and has its usual costs. The altar only blesses water: other potions on it are left alone. The batch can be any size. What limits you is the prayer itself, which resets the timeout to a few hundred turns.
+If you’ve been sacrificing, “You have a hopeful feeling” means the wait got shorter. **Keep offering.** “You have a feeling of reconciliation” clears the timer. Your standing with your god and your [Luck](#knowing-your-luck) still matter.
 
 On a cross-aligned altar the water goes the other way. It turns unholy, and if the prayer would have been safe anywhere else, the god is displeased by the attempt: Luck drops by 3, your prayer timeout goes up and the god is angered. Farlook the altar before you carry the potions in.
 
-**Multiply it.** One holy water dipped into a stack of plain water blesses the whole stack and is the only potion used up. A Priest starts with 4 holy waters, enough to bless stacks of water without an altar.
+**Multiply it.** With `#dip`, choose the stack of plain water first. Dip it into one holy water. You spend that bottle to bless the stack. A Priest starts with four holy waters.
 
 {{scene:holy-water-altar}}
 
 ### Using it
 
-Dip into holy water and a cursed item becomes uncursed (an amber glow), and an uncursed one becomes blessed (a light blue aura). A cursed item takes two dips to bless. The whole stack changes, so one dip blesses all your daggers or a stack of identical scrolls. It uses one holy water, whatever the stack size.
+One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
 
 Do not dip into water whose state you do not know. If it is uncursed water, your scroll fades, your potion dilutes and your sword rusts, with no luck save. Drop the potion on any altar first: an amber flash is holy, black is unholy, and "lands on the altar" means plain water you would be dipping into.
 
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
+
+<!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
