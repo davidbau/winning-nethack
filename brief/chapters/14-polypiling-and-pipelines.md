@@ -25,9 +25,15 @@ Before you dump the contents of your chest on the floor, sort out the things you
 
 ### How much healing should you drink? {#healing-at-camp}
 
-Remember the hero with 297 hit points? First came a blessed potion of extra healing. The status line went to 302/302. Two blessed full healings took it to 310/310, then 318/318. The other three went into the bag.
+By the time nowis got back to the Castle, she was a level 29 Tourist carrying the Amulet of Yendor under the name “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
 
-**When the healing would take you past your maximum, the maximum itself can rise.** Extra healing buys two points uncursed, five blessed. Full healing buys four or eight. Keep a rescue bottle handy. If you’re in trouble, drink it now.
+A blessed potion of full healing can restore up to 400 HP. Drink it at full health and you get eight more points to live on. Wait until you’re hurt and you can get both.
+
+On the Astral Plane, fighting Death and Famine, she watched her maximum fall from 366 to 231. At 48/231, one drink gave her back 183 lost points, eight new ones and her sight. Three turns later she was down to 55. She drank again, killed Famine and drank a third time.
+
+At The Lady’s high altar she tried once more. “You don't have anything to drink.” She offered the Amulet to The Lady and ascended, 1,424 turns after packing those potions. Two blessed full healings were still in her bag.
+
+**When the healing would take you past your maximum, the maximum itself can rise.** Extra healing buys two points uncursed, five blessed. Full healing buys four or eight. Keep a rescue bottle **outside the bag**. If you’re in trouble, drink it now.
 
 {{field:potion}}
 
