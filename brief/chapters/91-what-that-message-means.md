@@ -27,36 +27,24 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *Your neck is becoming constricted.* You are strangling: about six turns left.
 - *You feel feverish.* You caught lycanthropy from a were creature's bite.
 - *You have a sad feeling for a moment, then it passes.* Your pet died out of your sight.
-- *You are beginning to feel weak.* Weak: about 50 nutrition.
-- *You faint from lack of food.* Fainting: you are helpless for several turns.
 
 **Sounds of the level**
 
 - *You hear a strange wind.* The Oracle is on this level.
 - *You hear bubbling water.* There is a fountain on this level.
-- *You hear the tones of courtly conversation.* A throne room is on this level, and its court is asleep.
 - *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
 - *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
-- *You hear a sound reminiscent of an elephant stepping on a peanut.* A zoo is on this level, with its monsters asleep.
 
 **Prayer and altars**
 
 - *You are surrounded by a shimmering light.* The prayer will succeed: you are invulnerable while it lasts.
-- *You feel that <god> is well-pleased.* The prayer worked.
 - *You feel that <god> is displeased.* The prayer was too early or your alignment or Luck was poor: you got a warning, not a blow.
-- *A black glow surrounds you.* The angry god cursed items in your pack.
-- *Suddenly, a bolt of lightning strikes you!* The god is furious: lightning, then a disintegration beam.
 
 **Wands, potions and scrolls**
 
-- *For some reason, you feel your presence is known.* A cursed potion of invisibility woke the whole level up.
 - *Your <armor> glows silver for a moment.* Enchant armor: one point added.
 - *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-- *You are being punished for your misbehavior!* A scroll of punishment: a ball and chain are attached to you.
-- *A mysterious force prevents you from teleporting!* Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).
 
 **Everything else**
 
-- *A cloud of gas puts you to sleep!* A sleeping gas trap.
-- *KAABLAMM!!! You triggered a land mine!* A land mine: damage and wounded legs.
 <!-- top-list-hand-edited:end -->

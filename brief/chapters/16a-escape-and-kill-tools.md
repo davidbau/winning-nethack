@@ -24,9 +24,7 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 ### Wand of teleportation
 
-Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. 
-
-Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
+Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. Sokoban and other no-teleport levels block it.
 
 ### Ring of conflict
 
@@ -34,24 +32,20 @@ Monsters fight each other, and peaceful monsters and your pet turn on you as wel
 
 ### Charging
 
-Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
+Ascenders read charging at a median of turn 30,000, mostly on the wand of death, the marker and the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth; wishing and the marker take one recharge only ([Wishes and genocide](#wishes-and-genocide), [The marker](#the-marker)). Charge an empty wand with a blessed scroll.
 
 ### Wand of death
 
-Ascenders have it by turn 34,000 and nine in ten carry one at the end. It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces, so stand where it cannot come back: magic resistance or reflection saves you if it does.
+It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces, so stand where it cannot come back, or wear magic resistance or reflection.
 
 ### Bribing a demon prince
 
-Only Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. When one is next to you he demands a share of the gold you carry, from 21% to 100% in Gehennom and half that if you are chaotic. Pay and he vanishes for good, with no fight. Refuse and he turns hostile.
-
-Gold in a bag does not count, so put it away first: the less you carry, the less he asks. 43% of ascenders bribed one, around turn 39,500; half the bribes were 149 zorkmids or less.
+Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom, half that if you are chaotic. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one, half for 149 zorkmids or less.
 
 ### Life saving
 
-The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. When it triggers you lose a point of Constitution and come back with about 50 plus five times your Constitution in hit points.
-
-One ascender in five used one, half of them after turn 50,000, mostly against deep monsters and the Riders on the Astral Plane.
+The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. One ascender in five used one, half of them after turn 50,000.
 
 ### Polymorphing yourself
 
-Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points, and a large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Both groups do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).

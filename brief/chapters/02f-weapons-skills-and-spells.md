@@ -31,24 +31,18 @@ Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-
 | Valkyrie | Mjollnir, Excalibur | hammer 50% | 54% (19%) |
 | Wizard | Magicbane | dagger 89% | cannot |
 
-Expert in the main weapon separates Rogues (100% against 65% of near-ascenders) and Samurai (100% against 79%), not Knights or Priests.
-
 ### Two weapons
 
 Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
-Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
-
-### Skills
-
-You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap.
+Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7. Hits train only two-weapon combat, so advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
 
 ### Spells
 
-Ascenders know twice as many spells as near-ascenders (median 21 against 9). The surprise is the non-casters: nine in ten Knights end with a spell they can cast (44% of near-ascender Knights), and one in four Valkyries and Samurai (one in twenty near-ascenders). What decides it is armor:
+Ascenders know twice as many spells as near-ascenders (median 21 against 9). Even fighters end with spells they can cast: nine in ten Knights, one in four Valkyries and Samurai. What decides it is armor:
 
-- **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
+- **Metal body armor** adds your role's penalty: a Valkyrie with Wisdom 18 fails force bolt 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
 - **Shields** bigger than a small shield divide your chance by four.
-- **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
+- **Healing spells** get a role bonus, so a fighter casts healing first.
 
-At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders. See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail.
+At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%). See [Armor and enchantment](#armor-and-enchantment).

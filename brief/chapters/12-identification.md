@@ -34,7 +34,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 
 Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100. A conical hat at 1 is a dunce cap; at 80 or 107 it is a cornuthaum. Every amulet costs 150, so price tells you nothing there.
 
-Gems are the exception: worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that for unidentified goods, every time, so a low offer may be the shopkeeper, not the item.
+Worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
 ::: print-only
 Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a third more.
@@ -72,19 +72,11 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 ### The engrave test
 
-Engrave with each unknown wand, with a dust engraving already on the floor to read the results. Each test spends a charge, and lightning blinds you for up to 50 turns. Messages sort the wands into the groups you need:
-
-- digging, fire and lightning name themselves
-- "bugs slow down" or "speed up": slow monster or speed monster; "bugs stop moving": sleep or death
-- "bullet holes": magic missile; "ice cubes": cold
-- "engraving vanishes": cancellation, make invisible or teleportation; the engraving changing: polymorph
-- no message: opening, locking, probing, undead turning, nothing
-
-Light, create monster and enlightenment work as if zapped, and a wand of wishing would give you a wish. Without an existing engraving you lose the vanishing and polymorph tests, so write one first.
+Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves; "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing. Light, create monster and enlightenment work as if zapped.
 
 ### Rings: use a sink if there is one
 
-A ring dropped down a sink names many ring types by what the sink does, and costs you the ring (see [Fountains and sinks](#fountains-and-sinks)). Without a sink there is no cheap test: price narrows it, and an identify scroll settles it.
+A ring dropped down a sink names many ring types by what the sink does, and costs you the ring ([Fountains and sinks](#fountains-and-sinks)). Without a sink, price narrows it and an identify scroll settles it.
 
 ### Looking and naming
 

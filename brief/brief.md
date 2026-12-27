@@ -3207,27 +3207,21 @@ Nine in ten ascenders (92%) end with their weapon at +6 or +7; half of the near-
 | Valkyrie | Mjollnir, Excalibur | hammer 50% | 54% (19%) |
 | Wizard | Magicbane | dagger 89% | cannot |
 
-Expert in the main weapon separates Rogues (100% against 65% of near-ascenders) and Samurai (100% against 79%), not Knights or Priests.
-
 ### Two weapons
 
 Of the seven roles that can, two in three ascenders end the game fighting with two weapons, against fewer than three in ten near-ascenders. Seven in ten hold a silver saber in the second hand, for the extra d20 against demons, undead and werecreatures. The second weapon cannot be an artifact, so the artifact goes in the main hand.
 
-Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7 however well she fights with two. And while you fight with two, hits train only two-weapon combat, not the sword: advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
-
-### Skills
-
-You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap.
+Each weapon's to-hit uses the lower of your two-weapon skill and that weapon's own skill, so a Valkyrie's saber (capped at Basic) hits at minus 7. Hits train only two-weapon combat, so advance the main weapon first. Commands: [Two weapons, x and X](#two-weapons).
 
 ### Spells
 
-Ascenders know twice as many spells as near-ascenders (median 21 against 9). The surprise is the non-casters: nine in ten Knights end with a spell they can cast (44% of near-ascender Knights), and one in four Valkyries and Samurai (one in twenty near-ascenders). What decides it is armor:
+Ascenders know twice as many spells as near-ascenders (median 21 against 9). Even fighters end with spells they can cast: nine in ten Knights, one in four Valkyries and Samurai. What decides it is armor:
 
-- **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
+- **Metal body armor** adds your role's penalty: a Valkyrie with Wisdom 18 fails force bolt 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
 - **Shields** bigger than a small shield divide your chance by four.
-- **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
+- **Healing spells** get a role bonus, so a fighter casts healing first.
 
-At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders. See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail.
+At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%). See [Armor and enchantment](#armor-and-enchantment).
 
 ## Shops
 
@@ -5726,7 +5720,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 
 Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100. A conical hat at 1 is a dunce cap; at 80 or 107 it is a cornuthaum. Every amulet costs 150, so price tells you nothing there.
 
-Gems are the exception: worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that for unidentified goods, every time, so a low offer may be the shopkeeper, not the item.
+Worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
 ::: print-only
 Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a third more.
@@ -5764,19 +5758,11 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 ### The engrave test
 
-Engrave with each unknown wand, with a dust engraving already on the floor to read the results. Each test spends a charge, and lightning blinds you for up to 50 turns. Messages sort the wands into the groups you need:
-
-- digging, fire and lightning name themselves
-- "bugs slow down" or "speed up": slow monster or speed monster; "bugs stop moving": sleep or death
-- "bullet holes": magic missile; "ice cubes": cold
-- "engraving vanishes": cancellation, make invisible or teleportation; the engraving changing: polymorph
-- no message: opening, locking, probing, undead turning, nothing
-
-Light, create monster and enlightenment work as if zapped, and a wand of wishing would give you a wish. Without an existing engraving you lose the vanishing and polymorph tests, so write one first.
+Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves; "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing. Light, create monster and enlightenment work as if zapped.
 
 ### Rings: use a sink if there is one
 
-A ring dropped down a sink names many ring types by what the sink does, and costs you the ring (see [Fountains and sinks](#fountains-and-sinks)). Without a sink there is no cheap test: price narrows it, and an identify scroll settles it.
+A ring dropped down a sink names many ring types by what the sink does, and costs you the ring ([Fountains and sinks](#fountains-and-sinks)). Without a sink, price narrows it and an identify scroll settles it.
 
 ### Looking and naming
 
@@ -6607,9 +6593,7 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 ### Wand of teleportation
 
-Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. 
-
-Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
+Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. Sokoban and other no-teleport levels block it.
 
 ### Ring of conflict
 
@@ -6617,27 +6601,23 @@ Monsters fight each other, and peaceful monsters and your pet turn on you as wel
 
 ### Charging
 
-Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
+Ascenders read charging at a median of turn 30,000, mostly on the wand of death, the marker and the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth; wishing and the marker take one recharge only ([Wishes and genocide](#wishes-and-genocide), [The marker](#the-marker)). Charge an empty wand with a blessed scroll.
 
 ### Wand of death
 
-Ascenders have it by turn 34,000 and nine in ten carry one at the end. It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces, so stand where it cannot come back: magic resistance or reflection saves you if it does.
+It kills any living monster that does not resist magic; undead, demons and golems shrug it off. The ray bounces, so stand where it cannot come back, or wear magic resistance or reflection.
 
 ### Bribing a demon prince
 
-Only Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. When one is next to you he demands a share of the gold you carry, from 21% to 100% in Gehennom and half that if you are chaotic. Pay and he vanishes for good, with no fight. Refuse and he turns hostile.
-
-Gold in a bag does not count, so put it away first: the less you carry, the less he asks. 43% of ascenders bribed one, around turn 39,500; half the bribes were 149 zorkmids or less.
+Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. He demands a share of the gold you carry, from 21% to 100% in Gehennom, half that if you are chaotic. Pay and he vanishes for good; refuse and he turns hostile. Gold in a bag does not count, so put it away first. 43% of ascenders bribed one, half for 149 zorkmids or less.
 
 ### Life saving
 
-The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. When it triggers you lose a point of Constitution and come back with about 50 plus five times your Constitution in hit points.
-
-One ascender in five used one, half of them after turn 50,000, mostly against deep monsters and the Riders on the Astral Plane.
+The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. One ascender in five used one, half of them after turn 50,000.
 
 ### Polymorphing yourself
 
-Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points, and a large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Both groups do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
 
 ## Medusa {#medusa}
 
@@ -7501,36 +7481,24 @@ Without the lookup, this is the list to know. The first group starts a countdown
 - *Your neck is becoming constricted.* You are strangling: about six turns left.
 - *You feel feverish.* You caught lycanthropy from a were creature's bite.
 - *You have a sad feeling for a moment, then it passes.* Your pet died out of your sight.
-- *You are beginning to feel weak.* Weak: about 50 nutrition.
-- *You faint from lack of food.* Fainting: you are helpless for several turns.
 
 **Sounds of the level**
 
 - *You hear a strange wind.* The Oracle is on this level.
 - *You hear bubbling water.* There is a fountain on this level.
-- *You hear the tones of courtly conversation.* A throne room is on this level, and its court is asleep.
 - *You hear someone counting gold coins.* A closed vault with gold in it is on this level.
 - *You suddenly realize it is unnaturally quiet.* A graveyard is on this level.
-- *You hear a sound reminiscent of an elephant stepping on a peanut.* A zoo is on this level, with its monsters asleep.
 
 **Prayer and altars**
 
 - *You are surrounded by a shimmering light.* The prayer will succeed: you are invulnerable while it lasts.
-- *You feel that <god> is well-pleased.* The prayer worked.
 - *You feel that <god> is displeased.* The prayer was too early or your alignment or Luck was poor: you got a warning, not a blow.
-- *A black glow surrounds you.* The angry god cursed items in your pack.
-- *Suddenly, a bolt of lightning strikes you!* The god is furious: lightning, then a disintegration beam.
 
 **Wands, potions and scrolls**
 
-- *For some reason, you feel your presence is known.* A cursed potion of invisibility woke the whole level up.
 - *Your <armor> glows silver for a moment.* Enchant armor: one point added.
 - *Your <armor> violently glows silver for a while, then evaporates.* Enchant armor on armor above +3 (above +5 for elven armor): the armor was destroyed.
-- *You are being punished for your misbehavior!* A scroll of punishment: a ball and chain are attached to you.
-- *A mysterious force prevents you from teleporting!* Teleportation is not allowed on this level (Sokoban, the Wizard's Tower, Vlad's Tower, the Castle and so on).
 
 **Everything else**
 
-- *A cloud of gas puts you to sleep!* A sleeping gas trap.
-- *KAABLAMM!!! You triggered a land mine!* A land mine: damage and wounded legs.
 <!-- top-list-hand-edited:end -->
