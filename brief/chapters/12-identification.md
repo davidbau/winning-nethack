@@ -18,17 +18,13 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 ### Gray stones: kick first, and not at a wall
 
-Most players pick up a gray stone without testing it, ascenders included. Kick first.
-
-A loadstone is always created cursed, and a cursed loadstone cannot be dropped. It weighs 500, so for almost everyone a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a luckstone kicked at a wall or a closed door also says "Thump!". A pet is a second test: it avoids a cursed stone, and every loadstone is cursed.
-
-The price tells these apart too. An unidentified luckstone is quoted at 60 (or 80 on one stone in four), a touchstone at 45 (or 60), a loadstone or a flint at 1 (Charisma 11 to 15). A shopkeeper buys gray stones at half base.
+A loadstone is always cursed, and a cursed loadstone cannot be dropped. It weighs 500, so a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a stone kicked at a wall also says "Thump!". A pet avoids a cursed stone, which is a second test. In a shop, a luckstone is quoted at 60 (or 80), a touchstone at 45 (or 60), a loadstone or a flint at 1.
 
 At Mines' End in the Mimic of the Mines, one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
 
 ### Read prices before you read scrolls
 
-Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. For one object in four the shopkeeper adds a third, and that is fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap, or a shirt showing with no armor or cloak over it adds a third more. Charisma then scales the lot: double at 5 or less, half above 18.
+Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that fit and the types behind each. At Charisma 11 to 15 a plain quote is the base price. One object in four costs a third more, fixed by the object: two scrolls with the same label, quoted at 20 and 27, are the same type. A Tourist below level 15, a dunce cap, or a shirt showing adds a third more. Charisma scales the lot: double at 5 or less, half above 18.
 
 {{html:price-id}}
 
