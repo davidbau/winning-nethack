@@ -35,7 +35,7 @@ units = []; games = {}
 for k, files in rawf.items():
     d = meta.get(k)
     if not d: continue
-    kind = 'ascended' if d['kind'] in ('asc', 'ascended') else 'near'
+    kind = 'ascended' if d['kind'] in ('asc', 'ascended') else 'ordinary' if d['kind'] == 'ordinary' else 'near'   # 'ordinary': ordinary_fs_run.sh
     ts = []; xls = []; inter = collections.defaultdict(list)   # (loc,kind,x,y) -> list of (t, type, text)
     exc = []; sinkkick = []
     for f in files:

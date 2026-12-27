@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import json,random,statistics as S,collections,re,sys
+import json,random,statistics as S,collections,re,sys,os
+KINDS=tuple(os.environ.get('FIRSTS_KINDS','ascended,near').split(','))   # ordinary_firsts.sh sets ordinary
 G=json.load(open(sys.argv[1]))
 def cover(g):
     iv=sorted((a,b) for a,b in g['pieces'] if a is not None and b is not None)
@@ -60,7 +61,7 @@ def boot(vals_by_acc,fn,B=400):
     res.sort(); return (res[int(.05*len(res))],res[int(.95*len(res))]) if res else None
 random.seed(1)
 R={}; COV={}
-for kind in ('ascended','near'):
+for kind in KINDS:
     gs=[g for g in G if g['kind']==kind]
     for name in ('hw_made','hw_upper','marker','polyhard','polypile'):
         rows=[]
@@ -86,7 +87,7 @@ for kind in ('ascended','near'):
         res['rows']=rows
         R[(kind,name)]=res
 # fraction of games with event among fully-covered (>=0.7 cov) games
-for kind in ('ascended','near'):
+for kind in KINDS:
     gs=[g for g in G if g['kind']==kind]
     for name in ('hw_made','marker','polypile','polyhard'):
         full=[g for g in gs if cover(g)[0]>=0.5]

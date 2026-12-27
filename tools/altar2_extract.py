@@ -32,7 +32,7 @@ def kind_of(r):
         return 'ascended'
     if 'defeated_medusa' in a or 'entered_gehennom' in a or int(r['maxlvl']) >= 20:
         return 'near'
-    return None
+    return 'ordinary' if os.environ.get('ALTAR2_ORDINARY') else None   # ordinary_altars.sh: the raw directory holds only the ordinary pieces
 
 
 CONSUME = re.compile(r'Your sacrifice (?:is consumed in an? |disappears)')

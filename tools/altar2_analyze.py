@@ -5,6 +5,7 @@ Input: offers.jsonl / visits.jsonl from altar2_extract.py; dumplogs (dungeon ove
 import os, sys, json, re, collections, random, statistics as st
 
 D2, DL, OUT = sys.argv[1:4]
+KINDS = tuple(os.environ.get('ALTAR2_KINDS', 'ascended,near').split(','))   # ordinary_altars.sh sets ordinary
 random.seed(7)
 offers = [json.loads(l) for l in open(os.path.join(D2, 'offers.jsonl'))]
 visits = [json.loads(l) for l in open(os.path.join(D2, 'visits.jsonl'))]
@@ -212,7 +213,7 @@ def med(x): return st.median(x) if x else None
 
 S = {}
 # ---------------------------------------------------------------- A: resolution rates
-for k in ('ascended', 'near'):
+for k in KINDS:
     O = [o for o in offers if o['kind'] == k]
     S[f'A_resolution_{k}'] = dict(offers=len(O), games=len({G(o) for o in O}),
                                   branch=dict(collections.Counter(o['branch'] for o in O)),
@@ -226,11 +227,11 @@ def altar_summary(k, thr):
     T = [a for a in table if a['kind'] == k and a['n'] >= thr]
     c = collections.Counter(a['cls'] for a in T)
     return dict(altars=len(T), games=len({(a['game'], a['start']) for a in T}), cls=dict(c))
-for k in ('ascended', 'near'):
+for k in KINDS:
     for thr in (4, 7, 10):
         S[f'B_altars_ge{thr}_{k}'] = altar_summary(k, thr)
 # per class detail for >=4
-for k in ('ascended', 'near'):
+for k in KINDS:
     det = {}
     for cl in sorted({a['cls'] for a in table}):
         T = [a for a in table if a['kind'] == k and a['n'] >= 4 and a['cls'] == cl]
@@ -243,7 +244,7 @@ for k in ('ascended', 'near'):
                        median_dwell=med([a['dwell'] for a in T if a['dwell']]), temple=sum(1 for a in T if a['temple']))
     S[f'B_class_detail_ge4_{k}'] = det
 # games with >=4 at one altar
-for k in ('ascended', 'near'):
+for k in KINDS:
     gs = {(o['game'], o['start']) for o in offers if o['kind'] == k}
     g4 = {(a['game'], a['start']) for a in table if a['kind'] == k and a['n'] >= 4}
     g10 = {(a['game'], a['start']) for a in table if a['kind'] == k and a['n'] >= 10}
@@ -257,7 +258,7 @@ def vis_class(v):
     pseudo = dict(game=v['game'], start=v['start'], loc=loc, d=d)
     b, why = branch_of(pseudo)
     return b
-seen_altar = {'ascended': collections.defaultdict(set), 'near': collections.defaultdict(set)}
+seen_altar = {k: collections.defaultdict(set) for k in KINDS}
 for v in visits:
     if v['nrec'] < 5: continue
     has = v['looks'] or any(kk in TEMPLE_KINDS for _, kk in v['temple']) or any('Izchak' in s for _, s in v['shops'])
@@ -267,7 +268,7 @@ for v in visits:
     if b in ('Mines', 'Main', 'Gehennom'):
         seen_altar[v['kind']][b].add(g)
     elif b: seen_altar[v['kind']][b].add(g)
-for k in ('ascended', 'near'):
+for k in KINDS:
     for b in ('Mines', 'Main'):
         gs = seen_altar[k][b]
         cl = ('Minetown temple', 'Mines altar') if b == 'Mines' else ('Main temple', 'Main altar')
@@ -296,7 +297,7 @@ for a in sorted(attempts, key=lambda a: (a['game'], a['start'], a['t'])):
     if key in seenk: continue
     seenk.add(key); A2.append(a)
 attempts = A2
-for k in ('ascended', 'near'):
+for k in KINDS:
     A = [a for a in attempts if a['kind'] == k]
     gs = collections.defaultdict(list)
     for a in A: gs[(a['game'], a['start'])].append(a)
@@ -341,7 +342,7 @@ kinds = {}
 for o in offers: kinds[G(o)] = (o['kind'], o['game'], o['role'], o['align0'])
 for v in visits: kinds.setdefault((v['game'], v['start']), (v['kind'], v['game'], v['role'], v['align0']))
 dens = {}
-for k in ('ascended', 'near'):
+for k in KINDS:
     allg = {g for g, z in kinds.items() if z[0] == k}
     cs = {g for g in (cross_seen['look'] | cross_seen['forbidding'] | cross_seen['attempt']) if kinds.get(g, [None])[0] == k}
     at = {(a['game'], a['start']) for a in attempts if a['kind'] == k}

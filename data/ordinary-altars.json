@@ -1,0 +1,84 @@
+{
+ "strong_source": "data/v2/group1/altar2-analysis.json (tools/altar2_extract.py and altar2_analyze.py on rawN dd)",
+ "ordinary_source": "tools/altar2_extract.py and altar2_analyze.py on the ordinary pieces, no dumplogs",
+ "strong": {
+  "altars": 188,
+  "games": 147,
+  "median_offerings": 9.0,
+  "median_dlvl": 7.0,
+  "altars_on_dlvl_1": 10,
+  "altars_on_dlvl_5_or_deeper": 136,
+  "altars_ge10_offerings": 88,
+  "accounts": 73
+ },
+ "ordinary": {
+  "altars": 121,
+  "games": 108,
+  "median_offerings": 7,
+  "median_dlvl": 3,
+  "altars_on_dlvl_1": 36,
+  "altars_on_dlvl_5_or_deeper": 42,
+  "altars_ge10_offerings": 41,
+  "accounts": 61
+ },
+ "conversion_ordinary": {
+  "games_cross_aligned_altar_seen": 260,
+  "games_attempt": 104,
+  "games_success": 84,
+  "accounts": 131,
+  "share_attempt": [
+   40.0,
+   33.2,
+   46.1
+  ],
+  "share_success": [
+   32.3,
+   25.7,
+   38.2
+  ],
+  "tries": 191,
+  "tries_that_worked_share": 50.8,
+  "expected_by_xl": 0.5013813322657114,
+  "median_xl_of_tries": 4.0
+ },
+ "conversion_strong": {
+  "games_cross_aligned_altar_seen": 379,
+  "games_attempt": 109,
+  "games_success": 91,
+  "share_attempt": [
+   28.8,
+   24.3,
+   32.8
+  ],
+  "share_success": [
+   24.0,
+   19.9,
+   27.9
+  ],
+  "tries": 192,
+  "tries_that_worked": 120,
+  "expected_by_xl_ascended": 0.5802781812862888,
+  "expected_by_xl_near": 0.592747785376299,
+  "median_xl_of_tries": {
+   "ascended": 8,
+   "near": 8.0
+  }
+ },
+ "offering_games": {
+  "ordinary": {
+   "games_with_offering": 212,
+   "games_ge4_one_altar": 108,
+   "games_ge10": 37
+  },
+  "ascended": {
+   "games_with_offering": 117,
+   "games_ge4_one_altar": 63,
+   "games_ge10": 37
+  },
+  "near": {
+   "games_with_offering": 154,
+   "games_ge4_one_altar": 84,
+   "games_ge10": 39
+  }
+ }
+}

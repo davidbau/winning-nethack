@@ -31,7 +31,7 @@ for gk, fs in sorted(games.items()):
     r = xlog.get(gk)
     if not r: continue
     a = r.get('achieveX', '')
-    kind = 'ascended' if r['death'] == 'ascended' else ('near' if ('defeated_medusa' in a or 'entered_gehennom' in a or int(r['maxlvl']) >= 20) else None)
+    kind = 'ascended' if r['death'] == 'ascended' else ('near' if ('defeated_medusa' in a or 'entered_gehennom' in a or int(r['maxlvl']) >= 20) else ('ordinary' if os.environ.get('FIRSTS_ORDINARY') else None))   # FIRSTS_ORDINARY: ordinary_firsts.sh
     if not kind: continue
     g = dict(kind=kind, account=gk[0], start=gk[1], role=r['role'], turns=int(r['turns']), pieces=[], ev={})
     def rec(name, e, extra=None):

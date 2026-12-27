@@ -1,0 +1,1268 @@
+{
+ "ordinary": {
+  "dlvl": {
+   "1": {
+    "obs": 440775,
+    "buy_items": 1,
+    "buy_gold": 80,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 578,
+    "games_buy": 1,
+    "games_sell": 0,
+    "accounts": 202,
+    "buy_items_per1k": 0.002,
+    "buy_items_ci": [
+     0.0,
+     0.007
+    ],
+    "buy_gold_per1k": 0.181,
+    "buy_gold_ci": [
+     0.0,
+     0.548
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "2": {
+    "obs": 457751,
+    "buy_items": 465,
+    "buy_gold": 34768,
+    "sell_items": 782,
+    "sell_gold": 31775,
+    "games_observed": 565,
+    "games_buy": 134,
+    "games_sell": 134,
+    "accounts": 204,
+    "buy_items_per1k": 1.016,
+    "buy_items_ci": [
+     0.787,
+     1.284
+    ],
+    "buy_gold_per1k": 75.954,
+    "buy_gold_ci": [
+     55.252,
+     102.007
+    ],
+    "sell_items_per1k": 1.708,
+    "sell_items_ci": [
+     1.333,
+     2.141
+    ],
+    "sell_gold_per1k": 69.415,
+    "sell_gold_ci": [
+     53.42,
+     89.228
+    ]
+   },
+   "3": {
+    "obs": 542804,
+    "buy_items": 330,
+    "buy_gold": 23750,
+    "sell_items": 658,
+    "sell_gold": 29577,
+    "games_observed": 558,
+    "games_buy": 107,
+    "games_sell": 112,
+    "accounts": 202,
+    "buy_items_per1k": 0.608,
+    "buy_items_ci": [
+     0.47,
+     0.76
+    ],
+    "buy_gold_per1k": 43.754,
+    "buy_gold_ci": [
+     29.517,
+     61.369
+    ],
+    "sell_items_per1k": 1.212,
+    "sell_items_ci": [
+     0.859,
+     1.643
+    ],
+    "sell_gold_per1k": 54.489,
+    "sell_gold_ci": [
+     36.525,
+     75.871
+    ]
+   },
+   "4": {
+    "obs": 504080,
+    "buy_items": 226,
+    "buy_gold": 16080,
+    "sell_items": 307,
+    "sell_gold": 13707,
+    "games_observed": 519,
+    "games_buy": 70,
+    "games_sell": 58,
+    "accounts": 196,
+    "buy_items_per1k": 0.448,
+    "buy_items_ci": [
+     0.325,
+     0.591
+    ],
+    "buy_gold_per1k": 31.9,
+    "buy_gold_ci": [
+     20.561,
+     46.932
+    ],
+    "sell_items_per1k": 0.609,
+    "sell_items_ci": [
+     0.384,
+     0.887
+    ],
+    "sell_gold_per1k": 27.192,
+    "sell_gold_ci": [
+     16.119,
+     39.979
+    ]
+   },
+   "5": {
+    "obs": 409811,
+    "buy_items": 207,
+    "buy_gold": 14450,
+    "sell_items": 404,
+    "sell_gold": 17972,
+    "games_observed": 482,
+    "games_buy": 75,
+    "games_sell": 54,
+    "accounts": 188,
+    "buy_items_per1k": 0.505,
+    "buy_items_ci": [
+     0.398,
+     0.617
+    ],
+    "buy_gold_per1k": 35.26,
+    "buy_gold_ci": [
+     25.818,
+     46.308
+    ],
+    "sell_items_per1k": 0.986,
+    "sell_items_ci": [
+     0.646,
+     1.379
+    ],
+    "sell_gold_per1k": 43.854,
+    "sell_gold_ci": [
+     24.365,
+     66.903
+    ]
+   },
+   "6": {
+    "obs": 356480,
+    "buy_items": 240,
+    "buy_gold": 16460,
+    "sell_items": 503,
+    "sell_gold": 15058,
+    "games_observed": 411,
+    "games_buy": 78,
+    "games_sell": 63,
+    "accounts": 178,
+    "buy_items_per1k": 0.673,
+    "buy_items_ci": [
+     0.543,
+     0.821
+    ],
+    "buy_gold_per1k": 46.174,
+    "buy_gold_ci": [
+     35.3,
+     58.624
+    ],
+    "sell_items_per1k": 1.411,
+    "sell_items_ci": [
+     0.876,
+     2.071
+    ],
+    "sell_gold_per1k": 42.241,
+    "sell_gold_ci": [
+     28.4,
+     57.623
+    ]
+   },
+   "7": {
+    "obs": 218956,
+    "buy_items": 181,
+    "buy_gold": 13181,
+    "sell_items": 370,
+    "sell_gold": 14253,
+    "games_observed": 338,
+    "games_buy": 58,
+    "games_sell": 45,
+    "accounts": 160,
+    "buy_items_per1k": 0.827,
+    "buy_items_ci": [
+     0.648,
+     1.005
+    ],
+    "buy_gold_per1k": 60.199,
+    "buy_gold_ci": [
+     43.356,
+     79.646
+    ],
+    "sell_items_per1k": 1.69,
+    "sell_items_ci": [
+     1.008,
+     2.409
+    ],
+    "sell_gold_per1k": 65.095,
+    "sell_gold_ci": [
+     37.073,
+     99.554
+    ]
+   },
+   "8": {
+    "obs": 135341,
+    "buy_items": 122,
+    "buy_gold": 8757,
+    "sell_items": 97,
+    "sell_gold": 4415,
+    "games_observed": 233,
+    "games_buy": 32,
+    "games_sell": 15,
+    "accounts": 124,
+    "buy_items_per1k": 0.901,
+    "buy_items_ci": [
+     0.563,
+     1.443
+    ],
+    "buy_gold_per1k": 64.703,
+    "buy_gold_ci": [
+     27.709,
+     125.699
+    ],
+    "sell_items_per1k": 0.717,
+    "sell_items_ci": [
+     0.317,
+     1.18
+    ],
+    "sell_gold_per1k": 32.621,
+    "sell_gold_ci": [
+     12.96,
+     59.647
+    ]
+   },
+   "9": {
+    "obs": 67787,
+    "buy_items": 11,
+    "buy_gold": 1128,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 159,
+    "games_buy": 4,
+    "games_sell": 0,
+    "accounts": 87,
+    "buy_items_per1k": 0.162,
+    "buy_items_ci": [
+     0.037,
+     0.296
+    ],
+    "buy_gold_per1k": 16.64,
+    "buy_gold_ci": [
+     1.646,
+     33.84
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "10": {
+    "obs": 51726,
+    "buy_items": 15,
+    "buy_gold": 1040,
+    "sell_items": 3,
+    "sell_gold": 100,
+    "games_observed": 123,
+    "games_buy": 4,
+    "games_sell": 2,
+    "accounts": 70,
+    "buy_items_per1k": 0.29,
+    "buy_items_ci": [
+     0.057,
+     0.593
+    ],
+    "buy_gold_per1k": 20.106,
+    "buy_gold_ci": [
+     1.041,
+     48.967
+    ],
+    "sell_items_per1k": 0.058,
+    "sell_items_ci": [
+     0.0,
+     0.145
+    ],
+    "sell_gold_per1k": 1.933,
+    "sell_gold_ci": [
+     0.0,
+     5.119
+    ]
+   },
+   "11": {
+    "obs": 52100,
+    "buy_items": 4,
+    "buy_gold": 207,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 77,
+    "games_buy": 2,
+    "games_sell": 0,
+    "accounts": 46,
+    "buy_items_per1k": 0.077,
+    "buy_items_ci": [
+     0.0,
+     0.199
+    ],
+    "buy_gold_per1k": 3.973,
+    "buy_gold_ci": [
+     0.0,
+     11.929
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "12": {
+    "obs": 25459,
+    "buy_items": 5,
+    "buy_gold": 818,
+    "sell_items": 2,
+    "sell_gold": 100,
+    "games_observed": 51,
+    "games_buy": 2,
+    "games_sell": 1,
+    "accounts": 33,
+    "buy_items_per1k": 0.196,
+    "buy_items_ci": [
+     0.0,
+     0.434
+    ],
+    "buy_gold_per1k": 32.13,
+    "buy_gold_ci": [
+     0.0,
+     74.302
+    ],
+    "sell_items_per1k": 0.079,
+    "sell_items_ci": [
+     0.0,
+     0.251
+    ],
+    "sell_gold_per1k": 3.928,
+    "sell_gold_ci": [
+     0.0,
+     12.915
+    ]
+   },
+   "13": {
+    "obs": 13678,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "sell_items": 4,
+    "sell_gold": 48,
+    "games_observed": 25,
+    "games_buy": 0,
+    "games_sell": 1,
+    "accounts": 16,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.292,
+    "sell_items_ci": [
+     0.0,
+     0.775
+    ],
+    "sell_gold_per1k": 3.509,
+    "sell_gold_ci": [
+     0.0,
+     9.108
+    ]
+   },
+   "14": {
+    "obs": 5375,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 14,
+    "games_buy": 0,
+    "games_sell": 0,
+    "accounts": 11,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "15": {
+    "obs": 4105,
+    "buy_items": 0,
+    "buy_gold": 0,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 9,
+    "games_buy": 0,
+    "games_sell": 0,
+    "accounts": 9,
+    "buy_items_per1k": 0.0,
+    "buy_items_ci": [
+     0.0,
+     0.0
+    ],
+    "buy_gold_per1k": 0.0,
+    "buy_gold_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "bands": {
+   "2-4": {
+    "obs": 1504635,
+    "buy_items": 1021,
+    "buy_gold": 74598,
+    "sell_items": 1747,
+    "sell_gold": 75059,
+    "games_observed": 589,
+    "games_buy": 249,
+    "games_sell": 247,
+    "accounts": 212,
+    "buy_items_per1k": 0.679,
+    "buy_items_ci": [
+     0.546,
+     0.824
+    ],
+    "buy_gold_per1k": 49.579,
+    "buy_gold_ci": [
+     38.069,
+     63.214
+    ],
+    "sell_items_per1k": 1.161,
+    "sell_items_ci": [
+     0.919,
+     1.409
+    ],
+    "sell_gold_per1k": 49.885,
+    "sell_gold_ci": [
+     38.185,
+     62.41
+    ]
+   },
+   "5-9": {
+    "obs": 1188375,
+    "buy_items": 761,
+    "buy_gold": 53976,
+    "sell_items": 1374,
+    "sell_gold": 51698,
+    "games_observed": 507,
+    "games_buy": 213,
+    "games_sell": 164,
+    "accounts": 201,
+    "buy_items_per1k": 0.64,
+    "buy_items_ci": [
+     0.553,
+     0.738
+    ],
+    "buy_gold_per1k": 45.42,
+    "buy_gold_ci": [
+     37.076,
+     55.31
+    ],
+    "sell_items_per1k": 1.156,
+    "sell_items_ci": [
+     0.832,
+     1.545
+    ],
+    "sell_gold_per1k": 43.503,
+    "sell_gold_ci": [
+     31.038,
+     56.779
+    ]
+   },
+   "10-14": {
+    "obs": 148338,
+    "buy_items": 24,
+    "buy_gold": 2065,
+    "sell_items": 9,
+    "sell_gold": 248,
+    "games_observed": 130,
+    "games_buy": 8,
+    "games_sell": 3,
+    "accounts": 75,
+    "buy_items_per1k": 0.162,
+    "buy_items_ci": [
+     0.063,
+     0.289
+    ],
+    "buy_gold_per1k": 13.921,
+    "buy_gold_ci": [
+     3.823,
+     27.668
+    ],
+    "sell_items_per1k": 0.061,
+    "sell_items_ci": [
+     0.006,
+     0.138
+    ],
+    "sell_gold_per1k": 1.672,
+    "sell_gold_ci": [
+     0.154,
+     4.365
+    ]
+   },
+   "2-14": {
+    "obs": 2841348,
+    "buy_items": 1806,
+    "buy_gold": 130639,
+    "sell_items": 3130,
+    "sell_gold": 127005,
+    "games_observed": 628,
+    "games_buy": 356,
+    "games_sell": 327,
+    "accounts": 230,
+    "buy_items_per1k": 0.636,
+    "buy_items_ci": [
+     0.54,
+     0.739
+    ],
+    "buy_gold_per1k": 45.978,
+    "buy_gold_ci": [
+     37.875,
+     53.756
+    ],
+    "sell_items_per1k": 1.102,
+    "sell_items_ci": [
+     0.849,
+     1.385
+    ],
+    "sell_gold_per1k": 44.699,
+    "sell_gold_ci": [
+     34.674,
+     56.24
+    ]
+   },
+   "all": {
+    "obs": 3290026,
+    "buy_items": 1808,
+    "buy_gold": 131079,
+    "sell_items": 3132,
+    "sell_gold": 127163,
+    "games_observed": 655,
+    "games_buy": 356,
+    "games_sell": 327,
+    "accounts": 233,
+    "buy_items_per1k": 0.55,
+    "buy_items_ci": [
+     0.47,
+     0.641
+    ],
+    "buy_gold_per1k": 39.841,
+    "buy_gold_ci": [
+     33.013,
+     47.708
+    ],
+    "sell_items_per1k": 0.952,
+    "sell_items_ci": [
+     0.739,
+     1.213
+    ],
+    "sell_gold_per1k": 38.651,
+    "sell_gold_ci": [
+     29.877,
+     48.521
+    ]
+   }
+  },
+  "checks": {
+   "games": 656,
+   "accounts": 233,
+   "games_with_windows": 11,
+   "credit_add_events": 429,
+   "games_with_credit_add": 38
+  }
+ },
+ "strong": {
+  "dlvl": {
+   "1": {
+    "obs": 238615,
+    "buy_items": 4,
+    "buy_gold": 134,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 492,
+    "games_buy": 2,
+    "games_sell": 0,
+    "accounts": 191,
+    "buy_items_per1k": 0.017,
+    "buy_items_ci": [
+     0.0,
+     0.04
+    ],
+    "buy_gold_per1k": 0.562,
+    "buy_gold_ci": [
+     0.0,
+     1.42
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "2": {
+    "obs": 261902,
+    "buy_items": 351,
+    "buy_gold": 28272,
+    "sell_items": 456,
+    "sell_gold": 37137,
+    "games_observed": 479,
+    "games_buy": 82,
+    "games_sell": 78,
+    "accounts": 188,
+    "buy_items_per1k": 1.34,
+    "buy_items_ci": [
+     0.897,
+     1.697
+    ],
+    "buy_gold_per1k": 107.949,
+    "buy_gold_ci": [
+     67.271,
+     147.291
+    ],
+    "sell_items_per1k": 1.741,
+    "sell_items_ci": [
+     1.246,
+     2.406
+    ],
+    "sell_gold_per1k": 141.797,
+    "sell_gold_ci": [
+     77.133,
+     205.512
+    ]
+   },
+   "3": {
+    "obs": 342583,
+    "buy_items": 335,
+    "buy_gold": 30307,
+    "sell_items": 402,
+    "sell_gold": 26645,
+    "games_observed": 477,
+    "games_buy": 86,
+    "games_sell": 70,
+    "accounts": 189,
+    "buy_items_per1k": 0.978,
+    "buy_items_ci": [
+     0.729,
+     1.229
+    ],
+    "buy_gold_per1k": 88.466,
+    "buy_gold_ci": [
+     59.744,
+     115.411
+    ],
+    "sell_items_per1k": 1.173,
+    "sell_items_ci": [
+     0.752,
+     1.748
+    ],
+    "sell_gold_per1k": 77.777,
+    "sell_gold_ci": [
+     46.127,
+     120.249
+    ]
+   },
+   "4": {
+    "obs": 369455,
+    "buy_items": 350,
+    "buy_gold": 28344,
+    "sell_items": 162,
+    "sell_gold": 17011,
+    "games_observed": 470,
+    "games_buy": 57,
+    "games_sell": 38,
+    "accounts": 188,
+    "buy_items_per1k": 0.947,
+    "buy_items_ci": [
+     0.518,
+     1.592
+    ],
+    "buy_gold_per1k": 76.718,
+    "buy_gold_ci": [
+     42.122,
+     124.615
+    ],
+    "sell_items_per1k": 0.438,
+    "sell_items_ci": [
+     0.258,
+     0.688
+    ],
+    "sell_gold_per1k": 46.043,
+    "sell_gold_ci": [
+     17.92,
+     75.228
+    ]
+   },
+   "5": {
+    "obs": 396461,
+    "buy_items": 394,
+    "buy_gold": 26976,
+    "sell_items": 296,
+    "sell_gold": 18405,
+    "games_observed": 456,
+    "games_buy": 57,
+    "games_sell": 49,
+    "accounts": 179,
+    "buy_items_per1k": 0.994,
+    "buy_items_ci": [
+     0.683,
+     1.436
+    ],
+    "buy_gold_per1k": 68.042,
+    "buy_gold_ci": [
+     45.925,
+     95.433
+    ],
+    "sell_items_per1k": 0.747,
+    "sell_items_ci": [
+     0.456,
+     1.132
+    ],
+    "sell_gold_per1k": 46.423,
+    "sell_gold_ci": [
+     26.297,
+     65.619
+    ]
+   },
+   "6": {
+    "obs": 376530,
+    "buy_items": 504,
+    "buy_gold": 49424,
+    "sell_items": 462,
+    "sell_gold": 47656,
+    "games_observed": 436,
+    "games_buy": 78,
+    "games_sell": 62,
+    "accounts": 176,
+    "buy_items_per1k": 1.339,
+    "buy_items_ci": [
+     0.973,
+     1.74
+    ],
+    "buy_gold_per1k": 131.262,
+    "buy_gold_ci": [
+     88.035,
+     180.269
+    ],
+    "sell_items_per1k": 1.227,
+    "sell_items_ci": [
+     0.805,
+     1.846
+    ],
+    "sell_gold_per1k": 126.566,
+    "sell_gold_ci": [
+     73.054,
+     181.554
+    ]
+   },
+   "7": {
+    "obs": 312017,
+    "buy_items": 453,
+    "buy_gold": 34994,
+    "sell_items": 505,
+    "sell_gold": 33545,
+    "games_observed": 404,
+    "games_buy": 71,
+    "games_sell": 51,
+    "accounts": 169,
+    "buy_items_per1k": 1.452,
+    "buy_items_ci": [
+     0.943,
+     2.003
+    ],
+    "buy_gold_per1k": 112.154,
+    "buy_gold_ci": [
+     79.319,
+     155.923
+    ],
+    "sell_items_per1k": 1.619,
+    "sell_items_ci": [
+     1.071,
+     2.331
+    ],
+    "sell_gold_per1k": 107.51,
+    "sell_gold_ci": [
+     68.02,
+     155.048
+    ]
+   },
+   "8": {
+    "obs": 214711,
+    "buy_items": 196,
+    "buy_gold": 14765,
+    "sell_items": 161,
+    "sell_gold": 13115,
+    "games_observed": 367,
+    "games_buy": 41,
+    "games_sell": 20,
+    "accounts": 160,
+    "buy_items_per1k": 0.913,
+    "buy_items_ci": [
+     0.661,
+     1.262
+    ],
+    "buy_gold_per1k": 68.767,
+    "buy_gold_ci": [
+     45.995,
+     98.412
+    ],
+    "sell_items_per1k": 0.75,
+    "sell_items_ci": [
+     0.35,
+     1.311
+    ],
+    "sell_gold_per1k": 61.082,
+    "sell_gold_ci": [
+     25.101,
+     112.115
+    ]
+   },
+   "9": {
+    "obs": 147524,
+    "buy_items": 42,
+    "buy_gold": 6085,
+    "sell_items": 3,
+    "sell_gold": 2010,
+    "games_observed": 343,
+    "games_buy": 10,
+    "games_sell": 2,
+    "accounts": 151,
+    "buy_items_per1k": 0.285,
+    "buy_items_ci": [
+     0.122,
+     0.475
+    ],
+    "buy_gold_per1k": 41.248,
+    "buy_gold_ci": [
+     14.47,
+     75.672
+    ],
+    "sell_items_per1k": 0.02,
+    "sell_items_ci": [
+     0.0,
+     0.05
+    ],
+    "sell_gold_per1k": 13.625,
+    "sell_gold_ci": [
+     0.0,
+     44.854
+    ]
+   },
+   "10": {
+    "obs": 120738,
+    "buy_items": 111,
+    "buy_gold": 11535,
+    "sell_items": 14,
+    "sell_gold": 4863,
+    "games_observed": 322,
+    "games_buy": 11,
+    "games_sell": 5,
+    "accounts": 142,
+    "buy_items_per1k": 0.919,
+    "buy_items_ci": [
+     0.234,
+     1.971
+    ],
+    "buy_gold_per1k": 95.537,
+    "buy_gold_ci": [
+     34.382,
+     180.923
+    ],
+    "sell_items_per1k": 0.116,
+    "sell_items_ci": [
+     0.033,
+     0.209
+    ],
+    "sell_gold_per1k": 40.277,
+    "sell_gold_ci": [
+     4.173,
+     78.487
+    ]
+   },
+   "11": {
+    "obs": 103164,
+    "buy_items": 63,
+    "buy_gold": 3091,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 295,
+    "games_buy": 5,
+    "games_sell": 0,
+    "accounts": 136,
+    "buy_items_per1k": 0.611,
+    "buy_items_ci": [
+     0.073,
+     1.321
+    ],
+    "buy_gold_per1k": 29.962,
+    "buy_gold_ci": [
+     3.654,
+     71.025
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "12": {
+    "obs": 92250,
+    "buy_items": 15,
+    "buy_gold": 1226,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 276,
+    "games_buy": 6,
+    "games_sell": 0,
+    "accounts": 132,
+    "buy_items_per1k": 0.163,
+    "buy_items_ci": [
+     0.064,
+     0.301
+    ],
+    "buy_gold_per1k": 13.29,
+    "buy_gold_ci": [
+     3.01,
+     27.82
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "13": {
+    "obs": 64522,
+    "buy_items": 35,
+    "buy_gold": 3650,
+    "sell_items": 6,
+    "sell_gold": 162,
+    "games_observed": 252,
+    "games_buy": 7,
+    "games_sell": 4,
+    "accounts": 132,
+    "buy_items_per1k": 0.542,
+    "buy_items_ci": [
+     0.196,
+     0.963
+    ],
+    "buy_gold_per1k": 56.57,
+    "buy_gold_ci": [
+     19.392,
+     100.506
+    ],
+    "sell_items_per1k": 0.093,
+    "sell_items_ci": [
+     0.018,
+     0.188
+    ],
+    "sell_gold_per1k": 2.511,
+    "sell_gold_ci": [
+     0.049,
+     7.378
+    ]
+   },
+   "14": {
+    "obs": 51679,
+    "buy_items": 26,
+    "buy_gold": 3310,
+    "sell_items": 3,
+    "sell_gold": 189,
+    "games_observed": 239,
+    "games_buy": 6,
+    "games_sell": 1,
+    "accounts": 130,
+    "buy_items_per1k": 0.503,
+    "buy_items_ci": [
+     0.133,
+     0.946
+    ],
+    "buy_gold_per1k": 64.049,
+    "buy_gold_ci": [
+     18.304,
+     119.644
+    ],
+    "sell_items_per1k": 0.058,
+    "sell_items_ci": [
+     0.0,
+     0.168
+    ],
+    "sell_gold_per1k": 3.657,
+    "sell_gold_ci": [
+     0.0,
+     10.962
+    ]
+   },
+   "15": {
+    "obs": 45380,
+    "buy_items": 6,
+    "buy_gold": 285,
+    "sell_items": 0,
+    "sell_gold": 0,
+    "games_observed": 239,
+    "games_buy": 3,
+    "games_sell": 0,
+    "accounts": 131,
+    "buy_items_per1k": 0.132,
+    "buy_items_ci": [
+     0.02,
+     0.298
+    ],
+    "buy_gold_per1k": 6.28,
+    "buy_gold_ci": [
+     0.0,
+     15.994
+    ],
+    "sell_items_per1k": 0.0,
+    "sell_items_ci": [
+     0.0,
+     0.0
+    ],
+    "sell_gold_per1k": 0.0,
+    "sell_gold_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "bands": {
+   "2-4": {
+    "obs": 973940,
+    "buy_items": 1036,
+    "buy_gold": 86923,
+    "sell_items": 1020,
+    "sell_gold": 80793,
+    "games_observed": 504,
+    "games_buy": 174,
+    "games_sell": 153,
+    "accounts": 198,
+    "buy_items_per1k": 1.064,
+    "buy_items_ci": [
+     0.762,
+     1.386
+    ],
+    "buy_gold_per1k": 89.249,
+    "buy_gold_ci": [
+     61.453,
+     115.149
+    ],
+    "sell_items_per1k": 1.047,
+    "sell_items_ci": [
+     0.758,
+     1.406
+    ],
+    "sell_gold_per1k": 82.955,
+    "sell_gold_ci": [
+     53.503,
+     112.399
+    ]
+   },
+   "5-9": {
+    "obs": 1447243,
+    "buy_items": 1589,
+    "buy_gold": 132244,
+    "sell_items": 1427,
+    "sell_gold": 114731,
+    "games_observed": 482,
+    "games_buy": 190,
+    "games_sell": 151,
+    "accounts": 190,
+    "buy_items_per1k": 1.098,
+    "buy_items_ci": [
+     0.892,
+     1.321
+    ],
+    "buy_gold_per1k": 91.377,
+    "buy_gold_ci": [
+     72.604,
+     110.077
+    ],
+    "sell_items_per1k": 0.986,
+    "sell_items_ci": [
+     0.751,
+     1.332
+    ],
+    "sell_gold_per1k": 79.276,
+    "sell_gold_ci": [
+     56.438,
+     103.488
+    ]
+   },
+   "10-14": {
+    "obs": 432353,
+    "buy_items": 250,
+    "buy_gold": 22812,
+    "sell_items": 23,
+    "sell_gold": 5214,
+    "games_observed": 343,
+    "games_buy": 29,
+    "games_sell": 10,
+    "accounts": 155,
+    "buy_items_per1k": 0.578,
+    "buy_items_ci": [
+     0.271,
+     1.003
+    ],
+    "buy_gold_per1k": 52.762,
+    "buy_gold_ci": [
+     30.079,
+     80.665
+    ],
+    "sell_items_per1k": 0.053,
+    "sell_items_ci": [
+     0.027,
+     0.086
+    ],
+    "sell_gold_per1k": 12.06,
+    "sell_gold_ci": [
+     1.843,
+     22.502
+    ]
+   },
+   "2-14": {
+    "obs": 2853536,
+    "buy_items": 2875,
+    "buy_gold": 241979,
+    "sell_items": 2470,
+    "sell_gold": 200738,
+    "games_observed": 553,
+    "games_buy": 259,
+    "games_sell": 234,
+    "accounts": 217,
+    "buy_items_per1k": 1.008,
+    "buy_items_ci": [
+     0.811,
+     1.22
+    ],
+    "buy_gold_per1k": 84.8,
+    "buy_gold_ci": [
+     66.874,
+     104.008
+    ],
+    "sell_items_per1k": 0.866,
+    "sell_items_ci": [
+     0.663,
+     1.13
+    ],
+    "sell_gold_per1k": 70.347,
+    "sell_gold_ci": [
+     47.975,
+     90.713
+    ]
+   },
+   "all": {
+    "obs": 4310771,
+    "buy_items": 3032,
+    "buy_gold": 257225,
+    "sell_items": 2481,
+    "sell_gold": 207485,
+    "games_observed": 694,
+    "games_buy": 265,
+    "games_sell": 235,
+    "accounts": 259,
+    "buy_items_per1k": 0.703,
+    "buy_items_ci": [
+     0.562,
+     0.867
+    ],
+    "buy_gold_per1k": 59.67,
+    "buy_gold_ci": [
+     46.105,
+     72.737
+    ],
+    "sell_items_per1k": 0.576,
+    "sell_items_ci": [
+     0.443,
+     0.743
+    ],
+    "sell_gold_per1k": 48.132,
+    "sell_gold_ci": [
+     32.898,
+     63.884
+    ]
+   }
+  },
+  "checks": {
+   "games": 708,
+   "accounts": 260,
+   "games_with_windows": 50,
+   "credit_add_events": 730,
+   "games_with_credit_add": 43
+  }
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "ordinary": {
+  "kinds": [
+   "ordinary"
+  ],
+  "walked": {
+   "k": 1302,
+   "n": 2805,
+   "pct": 46.4,
+   "lo": 43.9,
+   "hi": 48.8,
+   "games": 199
+  },
+  "used": {
+   "k": 266,
+   "n": 2805,
+   "pct": 9.5,
+   "lo": 7.2,
+   "hi": 12.0,
+   "games": 199
+  },
+  "dipped": {
+   "k": 198,
+   "n": 2805,
+   "pct": 7.1,
+   "lo": 5.2,
+   "hi": 9.0,
+   "games": 199
+  },
+  "quaffed": {
+   "k": 67,
+   "n": 2805,
+   "pct": 2.4,
+   "lo": 1.3,
+   "hi": 3.8,
+   "games": 199
+  },
+  "sink_used": {
+   "k": 21,
+   "n": 358,
+   "pct": 5.9,
+   "lo": 3.5,
+   "hi": 8.7,
+   "games": 118
+  },
+  "by_dlvl": {
+   "1-4": {
+    "walked": {
+     "k": 574,
+     "n": 1255,
+     "pct": 45.7,
+     "lo": 42.6,
+     "hi": 48.9,
+     "games": 177
+    },
+    "used": {
+     "k": 137,
+     "n": 1255,
+     "pct": 10.9,
+     "lo": 8.2,
+     "hi": 14.2,
+     "games": 177
+    },
+    "dipped": {
+     "k": 89,
+     "n": 1255,
+     "pct": 7.1,
+     "lo": 5.2,
+     "hi": 9.4,
+     "games": 177
+    }
+   },
+   "5-9": {
+    "walked": {
+     "k": 685,
+     "n": 1449,
+     "pct": 47.3,
+     "lo": 43.7,
+     "hi": 50.4,
+     "games": 159
+    },
+    "used": {
+     "k": 120,
+     "n": 1449,
+     "pct": 8.3,
+     "lo": 5.9,
+     "hi": 10.8,
+     "games": 159
+    },
+    "dipped": {
+     "k": 105,
+     "n": 1449,
+     "pct": 7.2,
+     "lo": 4.8,
+     "hi": 9.8,
+     "games": 159
+    }
+   },
+   "10+": {
+    "walked": {
+     "k": 43,
+     "n": 101,
+     "pct": 42.6,
+     "lo": 33.7,
+     "hi": 50.8,
+     "games": 38
+    },
+    "used": {
+     "k": 9,
+     "n": 101,
+     "pct": 8.9,
+     "lo": 4.8,
+     "hi": 12.9,
+     "games": 38
+    },
+    "dipped": {
+     "k": 4,
+     "n": 101,
+     "pct": 4.0,
+     "lo": 1.3,
+     "hi": 7.2,
+     "games": 38
+    }
+   }
+  },
+  "fountain_cells_accounts": 199,
+  "per_game_used": {
+   "k": 119,
+   "n": 527
+  },
+  "per_game_walked": {
+   "k": 434,
+   "n": 527
+  },
+  "dip_classes": {
+   "potion": 275,
+   "long sword": 34,
+   "other": 19,
+   "armor": 26,
+   "scroll": 23,
+   "other weapon": 10,
+   "ring or amulet": 3,
+   "spellbook": 4
+  }
+ },
+ "strong": {
+  "kinds": [
+   "ascended",
+   "near"
+  ],
+  "walked": {
+   "k": 1752,
+   "n": 4358,
+   "pct": 40.2,
+   "lo": 36.3,
+   "hi": 43.8,
+   "games": 219
+  },
+  "used": {
+   "k": 591,
+   "n": 4358,
+   "pct": 13.6,
+   "lo": 10.4,
+   "hi": 16.5,
+   "games": 219
+  },
+  "dipped": {
+   "k": 520,
+   "n": 4358,
+   "pct": 11.9,
+   "lo": 8.9,
+   "hi": 14.8,
+   "games": 219
+  },
+  "quaffed": {
+   "k": 70,
+   "n": 4358,
+   "pct": 1.6,
+   "lo": 1.0,
+   "hi": 2.4,
+   "games": 219
+  },
+  "sink_used": {
+   "k": 36,
+   "n": 588,
+   "pct": 6.1,
+   "lo": 3.7,
+   "hi": 8.8,
+   "games": 154
+  },
+  "by_dlvl": {
+   "1-4": {
+    "walked": {
+     "k": 458,
+     "n": 984,
+     "pct": 46.5,
+     "lo": 41.8,
+     "hi": 51.3,
+     "games": 156
+    },
+    "used": {
+     "k": 167,
+     "n": 984,
+     "pct": 17.0,
+     "lo": 12.8,
+     "hi": 21.8,
+     "games": 156
+    },
+    "dipped": {
+     "k": 138,
+     "n": 984,
+     "pct": 14.0,
+     "lo": 9.6,
+     "hi": 18.7,
+     "games": 156
+    }
+   },
+   "5-9": {
+    "walked": {
+     "k": 782,
+     "n": 1705,
+     "pct": 45.9,
+     "lo": 40.8,
+     "hi": 50.3,
+     "games": 158
+    },
+    "used": {
+     "k": 266,
+     "n": 1705,
+     "pct": 15.6,
+     "lo": 11.7,
+     "hi": 19.5,
+     "games": 158
+    },
+    "dipped": {
+     "k": 241,
+     "n": 1705,
+     "pct": 14.1,
+     "lo": 10.4,
+     "hi": 17.5,
+     "games": 158
+    }
+   },
+   "10+": {
+    "walked": {
+     "k": 512,
+     "n": 1669,
+     "pct": 30.7,
+     "lo": 26.8,
+     "hi": 34.5,
+     "games": 159
+    },
+    "used": {
+     "k": 158,
+     "n": 1669,
+     "pct": 9.5,
+     "lo": 6.6,
+     "hi": 12.8,
+     "games": 159
+    },
+    "dipped": {
+     "k": 141,
+     "n": 1669,
+     "pct": 8.4,
+     "lo": 5.6,
+     "hi": 11.5,
+     "games": 159
+    }
+   }
+  },
+  "fountain_cells_accounts": 219,
+  "per_game_used": {
+   "k": 169,
+   "n": 550
+  },
+  "per_game_walked": {
+   "k": 426,
+   "n": 550
+  },
+  "dip_classes": {
+   "ring or amulet": 14,
+   "potion": 802,
+   "scroll": 111,
+   "other": 24,
+   "long sword": 105,
+   "armor": 24,
+   "other weapon": 10,
+   "spellbook": 8
+  }
+ },
+ "ascended": {
+  "kinds": [
+   "ascended"
+  ],
+  "walked": {
+   "k": 791,
+   "n": 2022,
+   "pct": 39.1,
+   "lo": 32.0,
+   "hi": 44.6,
+   "games": 95
+  },
+  "used": {
+   "k": 288,
+   "n": 2022,
+   "pct": 14.2,
+   "lo": 9.5,
+   "hi": 18.9,
+   "games": 95
+  },
+  "dipped": {
+   "k": 277,
+   "n": 2022,
+   "pct": 13.7,
+   "lo": 9.3,
+   "hi": 18.2,
+   "games": 95
+  },
+  "quaffed": {
+   "k": 14,
+   "n": 2022,
+   "pct": 0.7,
+   "lo": 0.3,
+   "hi": 1.3,
+   "games": 95
+  },
+  "sink_used": {
+   "k": 14,
+   "n": 295,
+   "pct": 4.7,
+   "lo": 2.1,
+   "hi": 7.7,
+   "games": 70
+  },
+  "by_dlvl": {
+   "1-4": {
+    "walked": {
+     "k": 197,
+     "n": 432,
+     "pct": 45.6,
+     "lo": 37.5,
+     "hi": 52.3,
+     "games": 78
+    },
+    "used": {
+     "k": 81,
+     "n": 432,
+     "pct": 18.8,
+     "lo": 13.2,
+     "hi": 23.5,
+     "games": 78
+    },
+    "dipped": {
+     "k": 76,
+     "n": 432,
+     "pct": 17.6,
+     "lo": 11.6,
+     "hi": 23.0,
+     "games": 78
+    }
+   },
+   "5-9": {
+    "walked": {
+     "k": 348,
+     "n": 756,
+     "pct": 46.0,
+     "lo": 38.3,
+     "hi": 51.9,
+     "games": 72
+    },
+    "used": {
+     "k": 121,
+     "n": 756,
+     "pct": 16.0,
+     "lo": 10.8,
+     "hi": 20.4,
+     "games": 72
+    },
+    "dipped": {
+     "k": 118,
+     "n": 756,
+     "pct": 15.6,
+     "lo": 10.0,
+     "hi": 20.1,
+     "games": 72
+    }
+   },
+   "10+": {
+    "walked": {
+     "k": 246,
+     "n": 834,
+     "pct": 29.5,
+     "lo": 22.2,
+     "hi": 36.1,
+     "games": 63
+    },
+    "used": {
+     "k": 86,
+     "n": 834,
+     "pct": 10.3,
+     "lo": 5.0,
+     "hi": 16.4,
+     "games": 63
+    },
+    "dipped": {
+     "k": 83,
+     "n": 834,
+     "pct": 10.0,
+     "lo": 4.7,
+     "hi": 16.2,
+     "games": 63
+    }
+   }
+  },
+  "fountain_cells_accounts": 95,
+  "per_game_used": {
+   "k": 64,
+   "n": 230
+  },
+  "per_game_walked": {
+   "k": 175,
+   "n": 230
+  },
+  "dip_classes": {
+   "scroll": 69,
+   "potion": 445,
+   "other": 14,
+   "ring or amulet": 12,
+   "long sword": 37,
+   "other weapon": 8,
+   "spellbook": 5,
+   "armor": 7
+  }
+ },
+ "near": {
+  "kinds": [
+   "near"
+  ],
+  "walked": {
+   "k": 961,
+   "n": 2336,
+   "pct": 41.1,
+   "lo": 37.1,
+   "hi": 45.0,
+   "games": 162
+  },
+  "used": {
+   "k": 303,
+   "n": 2336,
+   "pct": 13.0,
+   "lo": 9.3,
+   "hi": 16.6,
+   "games": 162
+  },
+  "dipped": {
+   "k": 243,
+   "n": 2336,
+   "pct": 10.4,
+   "lo": 6.8,
+   "hi": 13.8,
+   "games": 162
+  },
+  "quaffed": {
+   "k": 56,
+   "n": 2336,
+   "pct": 2.4,
+   "lo": 1.3,
+   "hi": 3.6,
+   "games": 162
+  },
+  "sink_used": {
+   "k": 22,
+   "n": 293,
+   "pct": 7.5,
+   "lo": 3.5,
+   "hi": 11.7,
+   "games": 103
+  },
+  "by_dlvl": {
+   "1-4": {
+    "walked": {
+     "k": 261,
+     "n": 552,
+     "pct": 47.3,
+     "lo": 41.5,
+     "hi": 53.9,
+     "games": 102
+    },
+    "used": {
+     "k": 86,
+     "n": 552,
+     "pct": 15.6,
+     "lo": 9.2,
+     "hi": 22.7,
+     "games": 102
+    },
+    "dipped": {
+     "k": 62,
+     "n": 552,
+     "pct": 11.2,
+     "lo": 5.2,
+     "hi": 18.6,
+     "games": 102
+    }
+   },
+   "5-9": {
+    "walked": {
+     "k": 434,
+     "n": 949,
+     "pct": 45.7,
+     "lo": 39.8,
+     "hi": 51.3,
+     "games": 110
+    },
+    "used": {
+     "k": 145,
+     "n": 949,
+     "pct": 15.3,
+     "lo": 10.4,
+     "hi": 21.0,
+     "games": 110
+    },
+    "dipped": {
+     "k": 123,
+     "n": 949,
+     "pct": 13.0,
+     "lo": 8.0,
+     "hi": 18.2,
+     "games": 110
+    }
+   },
+   "10+": {
+    "walked": {
+     "k": 266,
+     "n": 835,
+     "pct": 31.9,
+     "lo": 27.5,
+     "hi": 36.0,
+     "games": 118
+    },
+    "used": {
+     "k": 72,
+     "n": 835,
+     "pct": 8.6,
+     "lo": 6.2,
+     "hi": 11.3,
+     "games": 118
+    },
+    "dipped": {
+     "k": 58,
+     "n": 835,
+     "pct": 6.9,
+     "lo": 4.4,
+     "hi": 9.2,
+     "games": 118
+    }
+   }
+  },
+  "fountain_cells_accounts": 162,
+  "per_game_used": {
+   "k": 105,
+   "n": 320
+  },
+  "per_game_walked": {
+   "k": 251,
+   "n": 320
+  },
+  "dip_classes": {
+   "ring or amulet": 2,
+   "potion": 357,
+   "scroll": 42,
+   "long sword": 68,
+   "armor": 17,
+   "other": 10,
+   "other weapon": 2,
+   "spellbook": 3
+  }
+ }
+}
