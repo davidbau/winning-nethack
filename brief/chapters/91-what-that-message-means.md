@@ -14,13 +14,11 @@ Type a sound, a glow or a feeling, or part of one, and the lookup gives the mean
 
 {{html:message-lookup}}
 
-### The ones that matter most
+### Messages that start a countdown
 
-Without the lookup, this is the list to know. The first group starts a countdown.
+Without the lookup, these four are the ones to know.
 
 <!-- top-list-hand-edited:start -->
-**Warnings that run on a clock**
-
 - *You are slowing down.* Delayed stoning: you have about five turns.
 - *You are turning a little green.* Sliming (green slime): about ten turns.
 - *You feel deathly sick.* Food poisoning from a bad corpse or a tainted item: you die in 10 to 20 turns.
