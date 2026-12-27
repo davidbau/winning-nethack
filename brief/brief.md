@@ -7492,7 +7492,7 @@ function search(P,q){
 
 Without the lookup, this is the list to know. The first group starts a countdown.
 
-<!-- top40:start -->
+<!-- top-list-hand-edited:start -->
 **Warnings that run on a clock**
 
 - *You are slowing down.* Delayed stoning: you have about five turns.
@@ -7533,4 +7533,4 @@ Without the lookup, this is the list to know. The first group starts a countdown
 
 - *A cloud of gas puts you to sleep!* A sleeping gas trap.
 - *KAABLAMM!!! You triggered a land mine!* A land mine: damage and wounded legs.
-<!-- top40:end -->
+<!-- top-list-hand-edited:end -->
