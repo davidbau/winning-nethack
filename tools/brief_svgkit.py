@@ -103,14 +103,19 @@ def figure(name, t, sub, panels, key_items, note=None, label=None, outdir='brief
 # ---- dumbbell: ascender (filled dot) and near-ascender (diamond) intervals per row ----
 DW = 760
 
-def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, single=None):
+def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, single=None, names=None):
     """rows: [(label, (pct, lo, hi, n), (pct, lo, hi, n))], percentages. Two lines per row.
-    single: the label of one pooled group; rows are then [(label, (pct, lo, hi, n), None)], one line per row."""
+    single: the label of one pooled group; rows are then [(label, (pct, lo, hi, n), None)], one line per row.
+    names: (first, second) group names for a comparison that is not ascenders against near-ascenders, e.g.
+    ('strong players', 'ordinary players'); the second group is then drawn as the tan square used for ordinary games."""
     sx = lambda v: label_w + (x1 - label_w) * v / hi
     rh, ty = (24, 4) if single else (34, 13)
     b = title(DW, t, sub)
-    b += f'<circle cx="{label_w}" cy="62" r="5" fill="{ACCENT}"/>' + text(label_w + 10, 66, single or 'ascenders', 12.5)
-    if not single:
+    col2 = OTHER if names else NEAR
+    b += f'<circle cx="{label_w}" cy="62" r="5" fill="{ACCENT}"/>' + text(label_w + 10, 66, single or (names[0] if names else 'ascenders'), 12.5)
+    if names:
+        b += f'<rect x="{label_w + 150}" y="58" width="8" height="8" fill="{OTHER}"/>' + text(label_w + 164, 66, names[1], 12.5)
+    elif not single:
         b += f'<path d="M{label_w + 130} 56 l6 6 l-6 6 l-6 -6z" fill="none" stroke="{NEAR}" stroke-width="1.8"/>' + text(label_w + 142, 66, 'near-ascenders', 12.5)
     gtop, gbot = 88, 90 + rh * len(rows)
     for v in range(0, int(hi) + 1, step):
@@ -119,13 +124,15 @@ def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, singl
     for i, (lab, a, n) in enumerate(rows):
         y = 100 + rh * i
         b += text(label_w - 10, y + ty, lab, 13.5, anchor='end')
-        for k, (ser, yy, col) in enumerate(((a, y, ACCENT), (n, y + 15, NEAR))):
+        for k, (ser, yy, col) in enumerate(((a, y, ACCENT), (n, y + 15, col2))):
             if ser is None:
                 continue
             p, lo, hh, nn = ser
             b += f'<line x1="{sx(lo):.1f}" y1="{yy}" x2="{sx(hh):.1f}" y2="{yy}" stroke="{col}" stroke-width="2" opacity=".55"/>'
             if k == 0:
                 b += f'<circle cx="{sx(p):.1f}" cy="{yy}" r="4.6" fill="{ACCENT}"/>'
+            elif names:
+                b += f'<rect x="{sx(p) - 4:.1f}" y="{yy - 4}" width="8" height="8" fill="{OTHER}" stroke="#fffff8" stroke-width="1"/>'
             else:
                 x = sx(p)
                 b += f'<path d="M{x:.1f} {yy - 5} l5 5 l-5 5 l-5 -5z" fill="#fff" stroke="{NEAR}" stroke-width="1.8"/>'

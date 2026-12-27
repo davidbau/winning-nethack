@@ -10,7 +10,7 @@ from brief_pool import pool_kn, pool_pct, POOLED
 ROOT = os.path.dirname(HERE)
 d = json.load(open(os.path.join(ROOT, 'data/v2/group1/altar2-analysis.json')))
 W = 760; b = title(W, 'Altars: where the heavy offering happens, and who converts one',
-                   'Ascenders and near-ascenders pooled (strong players). Recordings are partial: every count is a floor.')
+                   'Strong players are ascenders and near-ascenders pooled. Recordings are partial: every count is a floor.')
 # ---- panel A
 b += panel_label(24, 70, 'A. Altars with 4 or more offerings, one dot each')
 x0, x1 = 120, 730; ymax_dlvl = 25
@@ -46,26 +46,38 @@ b += f'<polygon points="656,64 662,70 656,76 650,70" fill="{ACCENT}" stroke="{AC
 b += text(x1, 86, 'Dot area grows with the number of offerings.', 11, MUTED, 'end', style='font-style="italic"')
 b += text(x1, 464, f'Quest altars with 4+ offerings (no Dlvl) not shown: {quest}.', 11, MUTED, 'end', style='font-style="italic"')
 # ---- panel B
-b += panel_label(24, 496, 'B. Of games that met a cross-aligned altar, the share that ...')
+# ordinary players (data/ordinary-altars.json, tools/ordinary_run.sh): same extractor and analysis, no dumplogs, so their altars are not classed.  Drawn only in panel B:
+# in panel A their 121 heavy altars (36 on Dlvl 1) would need a second strip of the same height.
+OA = json.load(open(os.path.join(ROOT, 'data/ordinary-altars.json')))
+oh, sh_ = OA['ordinary'], OA['strong']
+b += text(24, 482, f"Ordinary players, not drawn: {oh['altars']} altars with 4 or more offerings in {oh['games']} games ({oh['altars_on_dlvl_1']} of them on Dlvl 1), median {oh['median_offerings']:.0f} offerings, median Dlvl {oh['median_dlvl']:.0f}.", 12, MUTED)
+b += text(24, 497, f"Strong players, drawn: {sh_['altars']} altars in {sh_['games']} games, median {sh_['median_offerings']:.0f} offerings, median Dlvl {sh_['median_dlvl']:.0f}.", 12, MUTED)
+oy = 40
+b += panel_label(24, 496 + oy, 'B. Of games that met a cross-aligned altar, the share that ...')
+b += dot(430, 490 + oy, 'asc', 5) + text(439, 494 + oy, 'strong players', 12.5, INK) + dot(560, 490 + oy, 'other', 5) + text(569, 494 + oy, 'ordinary players', 12.5, INK)
 C = d['summary']['C_denominators']
 x0b, x1b = 190, 640
-ax, sxb = axis(b, x0b, x1b, 640, 0, 40, [0, 10, 20, 30, 40], fmt=lambda v: f'{v}%', grid_to=510)
+ax, sxb = axis(b, x0b, x1b, 676 + oy, 0, 50, [0, 10, 20, 30, 40, 50], fmt=lambda v: f'{v}%', grid_to=548 + oy)
 b += ax
-yy = 520
+yy = 520 + oy
 Ck = [C['ascended'], C['near']]
 nseen = sum(c['games_cross_aligned_altar_seen'] for c in Ck)
-for lab, key, lo_hi, gk in (('tried to convert it', 'share_attempt', 'share_attempt_90', 'games_attempt'), ('converted it', 'share_success', 'share_success_90', 'games_success')):
-    b += text(180, yy + 34, lab, 13.5, INK, 'end')
+oc = OA['conversion_ordinary']
+for lab, key, lo_hi, gk, okey in (('tried to convert it', 'share_attempt', 'share_attempt_90', 'games_attempt', 'share_attempt'), ('converted it', 'share_success', 'share_success_90', 'games_success', 'share_success')):
+    b += text(180, yy + 44, lab, 13.5, INK, 'end')
     # panel B pooled: tried 25% against 33% and converted 20% against 28%, with overlapping 90% intervals
     pc, plo, phi, _ = pool_pct([(100 * c[key], 100 * c[lo_hi][0], 100 * c[lo_hi][1], c['games_cross_aligned_altar_seen']) for c in Ck])
-    y = yy + 30
+    y = yy + 34
     b += interval_row(sxb, y, pc, plo, phi, 'asc')
     b += text(x1b + 12, y + 4, f"{pc:.0f}%  ({sum(c[gk] for c in Ck)} of {nseen} games)", 12, MUTED)
-    yy += 56
+    ov = oc[okey]; y2 = yy + 54
+    b += interval_row(sxb, y2, ov[0], ov[1], ov[2], 'other')
+    b += text(x1b + 12, y2 + 4, f"{ov[0]:.0f}%  ({oc['games_attempt' if gk == 'games_attempt' else 'games_success']} of {oc['games_cross_aligned_altar_seen']} games)", 12, MUTED)
+    yy += 70
 ks = sum(c['attempt_success_n'] for c in Ck); kw = sum(round(c['attempt_success_rate'] * c['attempt_success_n']) for c in Ck)
 ex = (d['summary']['C_success_vs_expected_ascended']['expected_by_xl'] * Ck[0]['attempt_success_n'] + d['summary']['C_success_vs_expected_near']['expected_by_xl'] * Ck[1]['attempt_success_n']) / ks
-b += text(24, 678, f"Tries that worked, against what the formula expects at their levels: strong players {int(100*kw/ks + .5)}% ({ks} tries; expected {100*ex:.0f}%).", 12.5, INK)
-b += text(24, 696, 'Bars show 90% intervals, resampled by account and combined across the two groups. Games counted: all recorded games that show a cross-aligned altar.', 11, MUTED, style='font-style="italic"')
-H = 708
-open(os.path.join(ROOT, 'brief/figures/altars-heavy.svg'), 'w').write(svg(W, H, b, 'Altars with four or more offerings by dungeon level, and the share of strong players\' games that convert a cross-aligned altar'))
+b += text(24, 712 + oy, f"Tries that worked, against what the formula expects at their levels: strong players {int(100*kw/ks + .5)}% ({ks} tries; expected {100*ex:.0f}%), ordinary players {oc['tries_that_worked_share']:.0f}% ({oc['tries']} tries; expected {100*oc['expected_by_xl']:.0f}%).", 12.5, INK)
+b += text(24, 730 + oy, 'Bars show 90% intervals, resampled by account; the strong players\' bars combine the two groups. Games counted: all recorded games that show a cross-aligned altar.', 11, MUTED, style='font-style="italic"')
+H = 744 + oy
+open(os.path.join(ROOT, 'brief/figures/altars-heavy.svg'), 'w').write(svg(W, H, b, 'Altars with four or more offerings by dungeon level, and the share of strong and ordinary players\' games that convert a cross-aligned altar'))
 print('ok', cnt, quest)

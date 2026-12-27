@@ -1,20 +1,16 @@
-"""Lead figure for the vaults chapter. Data: data/v2/optional-summary.md Part A (vault levels where a vault sound was heard,
-'pursued' = heist or an opening made in the wall; n = decidable levels)."""
-import os, sys
+"""Lead figure for the vaults chapter. Data: data/ordinary-vaults.json (tools/ordinary_vault.py: vault levels where a vault sound was
+heard, 'pursued' = gold taken or an opening made in the wall within 6,000 turns of the first sound; n = decidable levels).
+Strong players (ascenders and near-ascenders pooled) and ordinary players are read with the same detector.  The earlier version of this
+figure used the gold ledger for the strong players' heists (data/v2/optional-summary.md Part A); the raw detector agrees on 1,211 of 1,225
+levels (tools/ordinary_vault.py, data/ordinary-summary.md) and gives 30.2% against 30.3% for all levels."""
+import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from brief_svgkit import dumbbell
-from brief_pool import pool_pct, POOLED
 ROOT = os.path.dirname(HERE)
-rows = [
- ('Dlvl 1-4',   (22.4, 15, 33, 134),  (23.1, 16, 31, 173)),
- ('Dlvl 5-9',   (32.5, 18, 41, 80),   (39.8, 30, 49, 98)),
- ('Dlvl 10-14', (29.4, 18, 45, 34),  (46.3, 29, 62, 41)),
- ('Dlvl 15-19', (26.3, 0, 59, 19),   (32.6, 22, 46, 46)),
- ('Dlvl 20+',   (23.5, 8, 50, 17),   (47.4, 33, 61, 38)),
- ('all levels', (26.4, 21, 34, 284), (33.1, 27, 39, 396)),
-]
-# ascenders and near-ascenders pooled: the intervals overlap on every depth band (all levels 26.4 against 33.1, 7 points)
-prow = [(lab, pool_pct([a, n]), None) for lab, a, n in rows]
-s = dumbbell(prow, 'What happened after a vault sound?', 'Share with gold taken or a wall opened after the sound. Bars show 90% intervals. n counts levels.',
-             hi=75, note='Levels with too little observation after the first sound are left out. Partial recordings: lower bounds.', single=POOLED)
+V = json.load(open(os.path.join(ROOT, 'data/ordinary-vaults.json')))
+cell = lambda g, k: (lambda c: (c['pct'], c['lo'], c['hi'], c['n']))(V[g][k])
+rows = [(lab, cell('strong', k), cell('ordinary', k)) for lab, k in (('Dlvl 1-4', '1-4'), ('Dlvl 5-9', '5-9'), ('Dlvl 10 and deeper', '10+'), ('all levels', 'all levels'))]
+s = dumbbell(rows, 'What happened after a vault sound?', 'Share with gold taken or a wall opened after the sound. Bars show 90% intervals. n counts levels.',
+             hi=60, note='Strong players: ascenders and near-ascenders pooled. Partial recordings: lower bounds.',
+             names=('strong players', 'ordinary players'))
 open(os.path.join(ROOT, 'brief/figures/vaults-robbed.svg'), 'w').write(s)
