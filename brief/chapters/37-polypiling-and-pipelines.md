@@ -75,7 +75,7 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 ### What to keep {#marker-blank-paper-elbereth}
 
-Just before sorting out her healing potions, nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
+Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 

@@ -5,7 +5,7 @@
 
 You’re back at the Castle with the Amulet of Yendor and 297 hit points out of 297. You’ve just blessed five potions of full healing. How many would you drink?
 
-The Tourist nowis [drank two](#healing-at-camp) and packed the other three. Those two bottles and a blessed potion of extra healing raised her maximum to 318 HP. An hour later, on the Astral Plane, she needed that reserve. Blind and down to 48 HP, she drank one bottle and could see again, back at full health. Three turns later she was down to 55. Two more bottles and 32 turns later, she ascended.
+The Tourist Nowis [drank two](#healing-at-camp) and packed the other three. Those two bottles and a blessed potion of extra healing raised her maximum to 318 HP. An hour later, on the Astral Plane, she needed that reserve. Blind and down to 48 HP, she drank one bottle and could see again, back at full health. Three turns later she was down to 55. Two more bottles and 32 turns later, she ascended.
 
 ## The path to winning {#timeline}
 
@@ -7900,7 +7900,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
 
 ### What to keep {#marker-blank-paper-elbereth}
 
-Just before sorting out her healing potions, nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
+Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
