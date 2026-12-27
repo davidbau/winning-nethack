@@ -3,12 +3,12 @@
 usage: pace_relations.py 'SCAN_GLOB' XLOG OUT.json   (scan from tools/v3_pace_scan.py; games from pace_curves.build_games)
 Observation = one game at one 500-turn checkpoint: (turn, XL, maxHP, AC, deepest Dlvl so far).
 For the x value k, an account's value is the median of its games' observations with x == k; the point is the median across
-accounts (with the quartiles across accounts), drawn only where MIN_ACC accounts have one.  Turn is x directly (checkpoints).
+accounts (with the quartiles across accounts), kept where MIN_ACC accounts have one.  Turn is x directly (checkpoints).
 Groups: ascended (chained pieces, reaches turn 30,000), average (ordinary games from the start), long (ordinary games of 5,000+ turns)."""
 import collections, json, statistics, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pace_curves as pc
-MIN_ACC = 10
+MIN_ACC = 5      # the chart draws points with 5 to 9 accounts dashed, 10 or more solid
 VARS = collections.OrderedDict([('turn', None), ('xl', 0), ('hp', 3), ('ac', 4), ('dlvl', 5)])
 def main(scan_glob, xlogf, out):
     G, *_ = pc.build_games(scan_glob, xlogf)

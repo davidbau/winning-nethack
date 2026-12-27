@@ -8,7 +8,7 @@
   var W=640,H=436,L=64,R=24,T=34,B=58,PW=W-L-R,PH=H-T-B,INK='#1a1a1a',MUT='#6b6358',RULE='#d9ccb4';
   var GROUPS=[{id:'ascended',label:'Ascenders',col:'#6b2c2c'},{id:'average',label:'Average play',col:'#8a8478'},{id:'long',label:'Games of 5,000+ turns',col:'#3f7a5a'}];
   var VARS={turn:{label:'Turn'},xl:{label:'Experience level',short:'XL'},dlvl:{label:'Deepest level reached',short:'Deepest level'},hp:{label:'Maximum hit points',short:'Max HP'},ac:{label:'Armor class (lower is better)',short:'AC',inv:true}};
-  var XS=['turn','xl','dlvl'], YS=['dlvl','ac','hp','xl','turn'];
+  var XS=['turn','xl','dlvl'], YS=['dlvl','ac','hp','xl'],SOLID=10;
   var st={x:'turn',y:'dlvl',on:{ascended:true,average:true,long:false},smooth:true,band:true};
   function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
   function mkBtns(opts,get,set){var d=document.createElement('span'),bs={};d.style.cssText='display:inline-flex;vertical-align:middle;';
@@ -59,11 +59,15 @@
     for(var u=xa.lo;u<=xa.hi+1e-9;u+=xa.step){g.appendChild(el('text',{x:sx(u),y:T+PH+20,'text-anchor':'middle','font-size':14,fill:MUT,'font-family':'inherit'},fmt(u,st.x)));}
     g.appendChild(el('text',{x:L+PW/2,y:H-10,'text-anchor':'middle','font-size':16,fill:INK,'font-family':'inherit'},VARS[st.x].label));
     g.appendChild(el('text',{x:4,y:T-18,'text-anchor':'start','font-size':16,fill:INK,'font-family':'inherit'},VARS[st.y].label));
+    function P(p,i){return sx(p[0]).toFixed(1)+','+sy(p[i]).toFixed(1);}
     series.forEach(function(s){
-      if(st.band){var top=s.pts.map(function(p){return sx(p[0]).toFixed(1)+','+sy(p[3]).toFixed(1);}),bot=s.pts.map(function(p){return sx(p[0]).toFixed(1)+','+sy(p[2]).toFixed(1);}).reverse();
+      var sol=s.pts.filter(function(p){return p[4]>=SOLID;});
+      if(st.band&&sol.length>1){var top=sol.map(function(p){return P(p,3);}),bot=sol.map(function(p){return P(p,2);}).reverse();
         g.appendChild(el('polygon',{points:top.concat(bot).join(' '),fill:s.g.col,opacity:.15}));}
-      g.appendChild(el('polyline',{points:s.pts.map(function(p){return sx(p[0]).toFixed(1)+','+sy(p[1]).toFixed(1);}).join(' '),fill:'none',stroke:s.g.col,'stroke-width':2.8,'stroke-linejoin':'round'}));
-      if(!st.smooth||st.x!='turn')s.pts.forEach(function(p){g.appendChild(el('circle',{cx:sx(p[0]),cy:sy(p[1]),r:3.2,fill:s.g.col}));});
+      for(var i=1;i<s.pts.length;i++){var a=s.pts[i-1],b=s.pts[i],thin=a[4]<SOLID||b[4]<SOLID;
+        var ln=el('polyline',{points:P(a,1)+' '+P(b,1),fill:'none',stroke:s.g.col,'stroke-width':2.8,'stroke-linecap':'round'});
+        if(thin)ln.setAttribute('stroke-dasharray','2 6');g.appendChild(ln);}
+      if(st.x!='turn')s.pts.forEach(function(p){g.appendChild(el('circle',{cx:sx(p[0]),cy:sy(p[1]),r:3.2,fill:s.g.col}));});
     });
   }
   render();
