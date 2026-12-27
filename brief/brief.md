@@ -1029,7 +1029,7 @@ Which is the best role to play? The most popular roles are Wizard, one of the ha
 
 What separates winning players from average players? In many ways they are the same: both gain dungeon levels and experience levels at about the same pace, reaching around level 10 by around 15,000 turns. But while average players stop improving their armor class at around 0, near XL 7, winning players start improving it earlier and keep going, gaining about 2 points of AC for every experience level. A key part of getting deep in the game is to reach AC -10 and beyond.
 
-To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they put scrolls of enchant armor into the pieces they keep, pay temple priests for protection, and wear dragon scale mail, which a quarter of them have by XL 8, often the first object that they wish for.
+To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they bless scrolls of enchant armor with holy water and read them one piece at a time, pay temple priests for protection, and wear dragon scale mail, which a quarter of them have by XL 8, often the first object that they wish for.
 
 ## Your pet {#your-pet}
 
@@ -3217,20 +3217,18 @@ Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weap
 
 ### Skills
 
-You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert; spell schools cost less. "You are now most skilled" means you have reached your role's cap. The first skill reaches its cap around turn 6,000.
+You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap. The first skill reaches its cap around turn 6,000.
 
 ### Spells
 
 Ascenders know twice as many spells as near-ascenders (median 21 against 9). The surprise is the non-casters: nine in ten Knights end with a spell they can cast (44% of near-ascender Knights), and one in four Valkyries and Samurai (one in twenty near-ascenders). What decides it is armor:
 
-- **Metal body armor**: it adds your role's penalty (9 for Knights and Valkyries, 10 for Wizards, 20 for Monks) on top of a base of 1 to 14. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
-- **Shields**: anything bigger than a small shield divides your chance by four. A Wizard with Intelligence 18 fails force bolt 0% bare, 40% in chain mail and 74% behind a large shield.
-- **Gloves, helmet, boots**: metal ones add 6, 4 and 2. Gauntlets of power count; a helm of brilliance is glass and does not.
-- **Healing spells** get a role bonus: Healers have the biggest, then Knights, Monks, Priests and Valkyries. A Valkyrie fails healing 13% against 31% for force bolt, so a fighter casts healing first.
+- **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
+- **Shields** bigger than a small shield divide your chance by four.
+- **Metal gloves, helmet and boots** add 6, 4 and 2. A helm of brilliance is glass and adds nothing.
+- **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
 
-Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. That is how 88% of ascender Wizards reach Expert in attack spells.
-
-At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%), identify (39%) and extra healing (39%). They have haste self at 21% against 9% of near-ascenders, and protection at 26% against 13%.
+Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders.
 
 See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail and enchanting.
 
@@ -4022,53 +4020,45 @@ C source (nethack-c/upstream/src), read for this chapter:
 2026-12-27 first version; written for readers.
 -->
 
-Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and one in three broke Sokoban's rules, against nearly half.
+Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and two in three kept every Sokoban rule, against just over half.
 
 ```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" role="img" aria-label="Share of ascenders and near-ascenders with a blessed luckstone, Luck 10 or more at the end, and Sokoban rules kept" style="display:block;margin:1.2em auto;max-width:700px;width:100%;height:auto;font-family:'EB Garamond','Garamond','Georgia',serif;"><rect x="250" y="14" width="11" height="11" fill="#6b2c2c" rx="2"/><text x="267.0" y="24.0" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >ascenders</text><rect x="370" y="14" width="11" height="11" fill="#8a8478" rx="2"/><text x="387.0" y="24.0" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >near-ascenders</text><line x1="250.0" x2="250.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="250.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="340.0" x2="340.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="340.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >25%</text><line x1="430.0" x2="430.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="430.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >50%</text><line x1="520.0" x2="520.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="520.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >75%</text><line x1="610.0" x2="610.0" y1="38" y2="242" stroke="#c4a882" stroke-width="1"/><text x="610.0" y="258.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" >100%</text><text x="238.0" y="70.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Blessed luckstone carried</text><rect x="250" y="44" width="323.3" height="22" fill="#6b2c2c" rx="2"/><text x="579.3" y="59.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >90%</text><rect x="250" y="70" width="240.8" height="22" fill="#8a8478" rx="2"/><text x="496.8" y="85.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >67%</text><text x="238.0" y="140.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Luck 10 or more at the end</text><rect x="250" y="114" width="288.6" height="22" fill="#6b2c2c" rx="2"/><text x="544.6" y="129.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >80%</text><rect x="250" y="140" width="182.8" height="22" fill="#8a8478" rx="2"/><text x="438.8" y="155.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >51%</text><text x="238.0" y="210.0" font-size="14.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Sokoban's rules kept</text><rect x="250" y="184" width="240.6" height="22" fill="#6b2c2c" rx="2"/><text x="496.6" y="199.8" font-size="13.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >67%</text><rect x="250" y="210" width="192.2" height="22" fill="#8a8478" rx="2"/><text x="448.2" y="225.8" font-size="13.5" fill="#6b6358" text-anchor="start" font-weight="400" >53%</text></svg>
 ```
 
-Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman); they are counted above.
+Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman), and they are counted above.
 
 ### The luckstone {#the-luckstone}
 
-The luckstone at the bottom of the Mines comes uncursed, never blessed. Ascenders take it around turn 13,800, and 88% of them get it. Then they bless it with [holy water](#holy-water). The state of the stone decides what it does:
+The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one. Without a stone, Luck moves one point toward zero every 600 turns.
 
-- Blessed: good Luck never wears off, bad Luck still does.
-- Uncursed: neither wears off.
-- Cursed: bad Luck never wears off, good Luck does.
-
-Without a stone, Luck moves one point toward zero every 600 turns (every 300 with the Amulet of Yendor or an angry god). An uncursed stone is the trap: any penalty you take stays with you for good. Of the ascenders, 9% end with an uncursed stone, against 22% of near-ascenders.
-
-The stone works only in the main pack. In a bag it does nothing, and two stones are no better than one, because a cursed stone cancels a blessed one. A carried stone that is not cursed also adds 3 to your Luck, for a ceiling of 13. Luck helps in fights too: one point of to-hit for every three points of Luck, up to 5.
+The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
 ### What changes Luck {#what-changes-luck}
 
-Luck is an integer from -10 to 10 before the stone's 3. Prayer needs it to be 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)); a prayer made too soon costs 3 more.
+Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)).
 
 Up:
 
-- Sacrificing at a co-aligned altar, by up to the value of the kill ([Altars](#altars)).
-- Throwing an identified valuable gem to a co-aligned unicorn: +5 each. A gem you have not identified gives +1; glass gives nothing. To a cross-aligned unicorn the gift is a coin toss. Ascenders seldom do it.
-- A full moon, +1 at the start of the game, and Luck settles toward +1 rather than 0 until the stone holds it.
+- Sacrificing at a co-aligned altar ([Altars](#altars)).
+- Throwing an identified valuable gem to a co-aligned unicorn: +5. Ascenders seldom do it.
+- A full moon: +1 at the start of the game.
 
 Down:
 
 - Killing a unicorn of your own alignment: -5.
-- Killing a peaceful: -1, about half the time. A peaceful human, if you are lawful or neutral: -2 and you lose telepathy ("You murderer!"). Killing your own pet: -1 and a large alignment loss.
-- Breaking a mirror, by any means: -2.
-- Eating your own race, unless you are an orc or a Caveman: -2 to -5 ("You cannibal!").
-- Friday the 13th: -1 at the start. A new moon changes no Luck but a cockatrice's hiss always starts stoning, so keep a lizard corpse to eat.
+- Killing a peaceful: -1, and -2 for a peaceful human if you are lawful or neutral, which also costs you telepathy ("You murderer!").
+- Breaking a mirror: -2.
+- Eating your own race, unless you are an orc or a Caveman: -2 to -5.
+- Friday the 13th: -1 at the start.
 
 ### Sokoban costs Luck {#sokoban-costs-luck}
 
-Every breach of the rules in Sokoban costs 1 Luck, and they add up. Squeezing past a boulder you could not push (possible only with almost nothing in your pack, or in some polymorph forms) counts, and so does stepping onto one. Breaking a boulder with force bolt or a wand of striking, polymorphing it, or reading a scroll of earth there counts too. About two in three ascenders who entered kept every rule; just over half of the near-ascenders did. With no stone or a blessed one the points wear off in 600 turns each, so a few errors cost little. With an uncursed stone in the pack they never do.
+Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one. With no stone or a blessed one the points wear off in 600 turns each, so a slip costs little. With an uncursed stone they never do.
 
 ### Knowing your Luck {#knowing-your-luck}
 
-Nothing in the ordinary game shows it. The `^X` screen lists only the moon. A potion or wand of enlightenment says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), "unlucky" if it is negative, and whether the stone is holding your Luck; the end-of-game disclosure says the same. The start-of-game messages tell you the moon and the day: "You are lucky! Full moon tonight" and "Watch out! Bad things can happen on Friday the 13th."
-
-Do not test with a prayer. Bless the stone, avoid the penalties above, and sacrifice if you think you are in the red.
+Only enlightenment shows it: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon. Do not test with a prayer. Bless the stone and avoid the penalties above.
 
 ## Food, corpses and cures
 
@@ -6622,15 +6612,15 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 Both groups find one around turn 15,000; more ascenders keep it. Zapped at yourself it moves you to a random square on the level, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Engraving with it makes the engraving vanish, which is how you name it.
 
-Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. A priest in his temple resists. You cannot teleport yourself on a no-teleport level such as Sokoban.
+Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13. You cannot teleport yourself on a no-teleport level such as Sokoban.
 
 ### Ring of conflict
 
-Monsters that fail a check fight each other, and peaceful monsters and your pet turn on you as well. A monster resists when a d20 roll beats your Charisma minus its level plus your level, at most 19. So wear it among many weak monsters, with high Charisma, and take it off after: it costs an extra point of nutrition every other turn.
+Monsters that fail a check fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, with high Charisma, and take it off after: it costs extra nutrition.
 
 ### Charging
 
-Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge of a wand risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
+Ascenders read charging at a median of turn 30,000. The wand of death is the most common target after the magic marker, then the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth. A wand of wishing can be recharged once and a marker once: see [Wishes and genocide](#wishes-and-genocide) and [The marker](#the-marker). Charge a wand when it is empty, with a blessed scroll: a wand of death comes back with 4 to 8 charges.
 
 ### Wand of death
 
@@ -6638,19 +6628,19 @@ Ascenders have it by turn 34,000 and nine in ten carry one at the end. It kills 
 
 ### Bribing a demon prince
 
-Only Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. The four start peaceful and invisible, whatever your alignment, unless you wield Excalibur or Demonbane. When one is next to you he demands a share of the gold you carry: in Gehennom, a fraction from 21% to 100% of it, half that if you are chaotic. Offer the demand and he vanishes for good, with no fight and no corpse. Offering all your gold always works. Offering a little less works too, with a chance that rises with Charisma. Refuse and he turns hostile.
+Only Asmodeus, Baalzebub, Dispater and Geryon take a bribe; Orcus, Juiblex, Yeenoghu and Demogorgon fight. When one is next to you he demands a share of the gold you carry, from 21% to 100% in Gehennom and half that if you are chaotic. Pay and he vanishes for good, with no fight. Refuse and he turns hostile.
 
-Gold in a bag does not count, so put it away first: the less you carry, the less he asks. 43% of ascenders bribed one, usually Asmodeus and Baalzebub, around turn 39,500; half the bribes were 149 zorkmids or less.
+Gold in a bag does not count, so put it away first: the less you carry, the less he asks. 43% of ascenders bribed one, around turn 39,500; half the bribes were 149 zorkmids or less.
 
 ### Life saving
 
-The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. When it triggers, the amulet crumbles, you lose a point of Constitution and come back with about 50 plus five times your Constitution in hit points (up to your maximum).
+The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. When it triggers you lose a point of Constitution and come back with about 50 plus five times your Constitution in hit points.
 
-About one ascender in five used one, half of them after turn 50,000. The rescues were mostly from deep monsters and the Riders on the Astral Plane, then cockatrice touches, with a few from choking on a wraith corpse while satiated, drowning and lava. Genocide still kills you.
+One ascender in five used one, half of them after turn 50,000, mostly against deep monsters and the Riders on the Astral Plane.
 
 ### Polymorphing yourself
 
-Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points, and a large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock; the mail turns back into scales. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Both groups do it, 41% of ascenders and 49% of near-ascenders, and almost nobody has polymorph control, so the form is random. Each polymorph risks a system shock of up to 30 hit points, and a large form bursts your body armor and cloak. Wear dragon scale mail and you become that dragon instead, with no shock. Magic resistance blocks polymorph traps: take it off to use one. For polymorphing objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
 
 ## Medusa {#medusa}
 

@@ -41,19 +41,17 @@ Two rules are easy to miss. Each weapon's to-hit uses the lower of your two-weap
 
 ### Skills
 
-You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert; spell schools cost less. "You are now most skilled" means you have reached your role's cap. The first skill reaches its cap around turn 6,000.
+You get one skill slot per experience level. Weapons cost one slot to go from Unskilled to Basic, two to Skilled and three to Expert. "You are now most skilled" means you have reached your role's cap. The first skill reaches its cap around turn 6,000.
 
 ### Spells
 
 Ascenders know twice as many spells as near-ascenders (median 21 against 9). The surprise is the non-casters: nine in ten Knights end with a spell they can cast (44% of near-ascender Knights), and one in four Valkyries and Samurai (one in twenty near-ascenders). What decides it is armor:
 
-- **Metal body armor**: it adds your role's penalty (9 for Knights and Valkyries, 10 for Wizards, 20 for Monks) on top of a base of 1 to 14. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
-- **Shields**: anything bigger than a small shield divides your chance by four. A Wizard with Intelligence 18 fails force bolt 0% bare, 40% in chain mail and 74% behind a large shield.
-- **Gloves, helmet, boots**: metal ones add 6, 4 and 2. Gauntlets of power count; a helm of brilliance is glass and does not.
-- **Healing spells** get a role bonus: Healers have the biggest, then Knights, Monks, Priests and Valkyries. A Valkyrie fails healing 13% against 31% for force bolt, so a fighter casts healing first.
+- **Metal body armor** adds your role's penalty. A Valkyrie with Wisdom 18 casting force bolt fails 31% bare and 100% in chain mail. Dragon scale mail is not metal. Mithril is.
+- **Shields** bigger than a small shield divide your chance by four.
+- **Metal gloves, helmet and boots** add 6, 4 and 2. A helm of brilliance is glass and adds nothing.
+- **Healing spells** get a role bonus, so a fighter casts healing first: a Valkyrie fails healing 13% against 31% for force bolt.
 
-Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. That is how 88% of ascender Wizards reach Expert in attack spells.
-
-At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%), identify (39%) and extra healing (39%). They have haste self at 21% against 9% of near-ascenders, and protection at 26% against 13%.
+Each successful cast trains the spell's school by the spell's level, so a level 3 spell trains three times as fast as force bolt. At the end, ascenders can cast magic missile (46%), force bolt (41%), remove curse (40%) and identify (39%), and haste self at 21% against 9% of near-ascenders.
 
 See [Armor and enchantment](#armor-and-enchantment) for dragon scale mail and enchanting.

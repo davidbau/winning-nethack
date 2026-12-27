@@ -20,48 +20,40 @@ C source (nethack-c/upstream/src), read for this chapter:
 2026-12-27 first version; written for readers.
 -->
 
-Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and one in three broke Sokoban's rules, against nearly half.
+Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and two in three kept every Sokoban rule, against just over half.
 
 {{figure:luck}}
 
-Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman); they are counted above.
+Valkyries, Samurai and Archeologists get the same effect from their quest artifacts (the Orb of Fate, the Tsurugi of Muramasa, the Heart of Ahriman), and they are counted above.
 
 ### The luckstone {#the-luckstone}
 
-The luckstone at the bottom of the Mines comes uncursed, never blessed. Ascenders take it around turn 13,800, and 88% of them get it. Then they bless it with [holy water](#holy-water). The state of the stone decides what it does:
+The luckstone at the bottom of the Mines comes uncursed. Ascenders take it around turn 13,800 (88% get it) and bless it with [holy water](#holy-water). A blessed stone keeps good Luck from wearing off, and bad Luck still wears off. An uncursed stone freezes both, so any penalty you take stays for good: 9% of ascenders end with an uncursed stone, against 22% of near-ascenders. A cursed stone does the opposite of a blessed one. Without a stone, Luck moves one point toward zero every 600 turns.
 
-- Blessed: good Luck never wears off, bad Luck still does.
-- Uncursed: neither wears off.
-- Cursed: bad Luck never wears off, good Luck does.
-
-Without a stone, Luck moves one point toward zero every 600 turns (every 300 with the Amulet of Yendor or an angry god). An uncursed stone is the trap: any penalty you take stays with you for good. Of the ascenders, 9% end with an uncursed stone, against 22% of near-ascenders.
-
-The stone works only in the main pack. In a bag it does nothing, and two stones are no better than one, because a cursed stone cancels a blessed one. A carried stone that is not cursed also adds 3 to your Luck, for a ceiling of 13. Luck helps in fights too: one point of to-hit for every three points of Luck, up to 5.
+The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
 ### What changes Luck {#what-changes-luck}
 
-Luck is an integer from -10 to 10 before the stone's 3. Prayer needs it to be 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)); a prayer made too soon costs 3 more.
+Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)).
 
 Up:
 
-- Sacrificing at a co-aligned altar, by up to the value of the kill ([Altars](#altars)).
-- Throwing an identified valuable gem to a co-aligned unicorn: +5 each. A gem you have not identified gives +1; glass gives nothing. To a cross-aligned unicorn the gift is a coin toss. Ascenders seldom do it.
-- A full moon, +1 at the start of the game, and Luck settles toward +1 rather than 0 until the stone holds it.
+- Sacrificing at a co-aligned altar ([Altars](#altars)).
+- Throwing an identified valuable gem to a co-aligned unicorn: +5. Ascenders seldom do it.
+- A full moon: +1 at the start of the game.
 
 Down:
 
 - Killing a unicorn of your own alignment: -5.
-- Killing a peaceful: -1, about half the time. A peaceful human, if you are lawful or neutral: -2 and you lose telepathy ("You murderer!"). Killing your own pet: -1 and a large alignment loss.
-- Breaking a mirror, by any means: -2.
-- Eating your own race, unless you are an orc or a Caveman: -2 to -5 ("You cannibal!").
-- Friday the 13th: -1 at the start. A new moon changes no Luck but a cockatrice's hiss always starts stoning, so keep a lizard corpse to eat.
+- Killing a peaceful: -1, and -2 for a peaceful human if you are lawful or neutral, which also costs you telepathy ("You murderer!").
+- Breaking a mirror: -2.
+- Eating your own race, unless you are an orc or a Caveman: -2 to -5.
+- Friday the 13th: -1 at the start.
 
 ### Sokoban costs Luck {#sokoban-costs-luck}
 
-Every breach of the rules in Sokoban costs 1 Luck, and they add up. Squeezing past a boulder you could not push (possible only with almost nothing in your pack, or in some polymorph forms) counts, and so does stepping onto one. Breaking a boulder with force bolt or a wand of striking, polymorphing it, or reading a scroll of earth there counts too. About two in three ascenders who entered kept every rule; just over half of the near-ascenders did. With no stone or a blessed one the points wear off in 600 turns each, so a few errors cost little. With an uncursed stone in the pack they never do.
+Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one. With no stone or a blessed one the points wear off in 600 turns each, so a slip costs little. With an uncursed stone they never do.
 
 ### Knowing your Luck {#knowing-your-luck}
 
-Nothing in the ordinary game shows it. The `^X` screen lists only the moon. A potion or wand of enlightenment says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), "unlucky" if it is negative, and whether the stone is holding your Luck; the end-of-game disclosure says the same. The start-of-game messages tell you the moon and the day: "You are lucky! Full moon tonight" and "Watch out! Bad things can happen on Friday the 13th."
-
-Do not test with a prayer. Bless the stone, avoid the penalties above, and sacrifice if you think you are in the red.
+Only enlightenment shows it: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon. Do not test with a prayer. Bless the stone and avoid the penalties above.
