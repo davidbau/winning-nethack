@@ -5485,7 +5485,7 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 A loadstone is always cursed, and a cursed loadstone cannot be dropped. It weighs 500, so a kick moves it nowhere and prints "Thump!". A luckstone, a touchstone or a flint weighs 10 and flies. So kick every gray stone once before you pick it up, toward open floor: a stone kicked at a wall also says "Thump!". A pet avoids a cursed stone, which is a second test. In a shop, a luckstone is quoted at 60 (or 80), a touchstone at 45 (or 60), a loadstone or a flint at 1.
 
-At Mines' End in the Mimic of the Mines, one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
+At Mines' End, one gray stone is a loadstone and four are mimics ([The Mines and Minetown](#the-mines-and-minetown)).
 
 ### Read prices before you read scrolls
 
@@ -5714,7 +5714,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 </div>
 ```
 
-Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100. A conical hat at 1 is a dunce cap; at 80 or 107 it is a cornuthaum. Every amulet costs 150, so price tells you nothing there.
+Some quotes settle the type at once. At Charisma 11 to 15, a scroll at 20 or 27 is identify, the commonest scroll in the game. A clear potion at 5 or 7 is plain water; holy or unholy water costs 100.
 
 Worthless glass is quoted as a real gem, and any unidentified gem draws an offer of 3 to 8. Selling pays half the base price, a third in the Tourist and dunce cap cases, whatever your Charisma. One shopkeeper in four pays only three quarters of that, so a low offer may be the shopkeeper, not the item.
 
@@ -5756,9 +5756,7 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves; "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing. Light, create monster and enlightenment work as if zapped.
 
-### Rings: use a sink if there is one
-
-A ring dropped down a sink names many ring types by what the sink does, and costs you the ring ([Fountains and sinks](#fountains-and-sinks)). Without a sink, price narrows it and an identify scroll settles it.
+For rings, a sink names many types and costs you the ring ([Fountains and sinks](#fountains-and-sinks)); without one, price narrows it and an identify scroll settles it.
 
 ### Looking and naming
 
