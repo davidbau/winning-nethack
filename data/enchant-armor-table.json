@@ -1,0 +1,862 @@
+[
+{
+"name": "elven leather helm",
+"desc": "leather hat",
+"slot": "helm",
+"ac": 1,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": true
+},
+{
+"name": "orcish helm",
+"desc": "iron skull cap",
+"slot": "helm",
+"ac": 1,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "dwarvish iron helm",
+"desc": "hard hat",
+"slot": "helm",
+"ac": 2,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "fedora",
+"desc": null,
+"slot": "helm",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "cornuthaum",
+"desc": "conical hat",
+"slot": "helm",
+"ac": 0,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": true
+},
+{
+"name": "dunce cap",
+"desc": "conical hat",
+"slot": "helm",
+"ac": 0,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "dented pot",
+"desc": null,
+"slot": "helm",
+"ac": 1,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "helm of brilliance",
+"desc": "crystal helmet",
+"slot": "helm",
+"ac": 1,
+"magic": 1,
+"metal": "GLASS",
+"damageable": true,
+"elven": false
+},
+{
+"name": "helmet",
+"desc": "plumed helmet",
+"slot": "helm",
+"ac": 1,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "helm of caution",
+"desc": "etched helmet",
+"slot": "helm",
+"ac": 1,
+"magic": 1,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "helm of opposite alignment",
+"desc": "crested helmet",
+"slot": "helm",
+"ac": 1,
+"magic": 1,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "helm of telepathy",
+"desc": "visored helmet",
+"slot": "helm",
+"ac": 1,
+"magic": 1,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "gray dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "gold dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "silver dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "shimmering dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "red dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "white dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "orange dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "black dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "blue dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "green dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "yellow dragon scale mail",
+"desc": null,
+"slot": "body",
+"ac": 9,
+"magic": 1,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "gray dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "gold dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "silver dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "shimmering dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "red dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "white dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "orange dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "black dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "blue dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "green dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "yellow dragon scales",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "DRAGON_HIDE",
+"damageable": false,
+"elven": false
+},
+{
+"name": "plate mail",
+"desc": null,
+"slot": "body",
+"ac": 7,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "crystal plate mail",
+"desc": null,
+"slot": "body",
+"ac": 7,
+"magic": 0,
+"metal": "GLASS",
+"damageable": true,
+"elven": false
+},
+{
+"name": "bronze plate mail",
+"desc": null,
+"slot": "body",
+"ac": 6,
+"magic": 0,
+"metal": "COPPER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "splint mail",
+"desc": null,
+"slot": "body",
+"ac": 6,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "banded mail",
+"desc": null,
+"slot": "body",
+"ac": 6,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "dwarvish mithril-coat",
+"desc": null,
+"slot": "body",
+"ac": 6,
+"magic": 0,
+"metal": "MITHRIL",
+"damageable": false,
+"elven": false
+},
+{
+"name": "elven mithril-coat",
+"desc": null,
+"slot": "body",
+"ac": 5,
+"magic": 0,
+"metal": "MITHRIL",
+"damageable": false,
+"elven": true
+},
+{
+"name": "chain mail",
+"desc": null,
+"slot": "body",
+"ac": 5,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "orcish chain mail",
+"desc": "crude chain mail",
+"slot": "body",
+"ac": 4,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "scale mail",
+"desc": null,
+"slot": "body",
+"ac": 4,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "studded leather armor",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "ring mail",
+"desc": null,
+"slot": "body",
+"ac": 3,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "orcish ring mail",
+"desc": "crude ring mail",
+"slot": "body",
+"ac": 2,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "leather armor",
+"desc": null,
+"slot": "body",
+"ac": 2,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "leather jacket",
+"desc": null,
+"slot": "body",
+"ac": 1,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "Hawaiian shirt",
+"desc": null,
+"slot": "shirt",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "T-shirt",
+"desc": null,
+"slot": "shirt",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "mummy wrapping",
+"desc": null,
+"slot": "cloak",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "elven cloak",
+"desc": "faded pall",
+"slot": "cloak",
+"ac": 1,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": true
+},
+{
+"name": "orcish cloak",
+"desc": "coarse mantelet",
+"slot": "cloak",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "dwarvish cloak",
+"desc": "hooded cloak",
+"slot": "cloak",
+"ac": 0,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "oilskin cloak",
+"desc": "slippery cloak",
+"slot": "cloak",
+"ac": 1,
+"magic": 0,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "robe",
+"desc": null,
+"slot": "cloak",
+"ac": 2,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "alchemy smock",
+"desc": "apron",
+"slot": "cloak",
+"ac": 1,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "leather cloak",
+"desc": null,
+"slot": "cloak",
+"ac": 1,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "cloak of protection",
+"desc": "tattered cape",
+"slot": "cloak",
+"ac": 3,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "cloak of invisibility",
+"desc": "opera cloak",
+"slot": "cloak",
+"ac": 1,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "cloak of magic resistance",
+"desc": "ornamental cope",
+"slot": "cloak",
+"ac": 1,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "cloak of displacement",
+"desc": "piece of cloth",
+"slot": "cloak",
+"ac": 1,
+"magic": 1,
+"metal": "CLOTH",
+"damageable": true,
+"elven": false
+},
+{
+"name": "small shield",
+"desc": "wooden shield",
+"slot": "shield",
+"ac": 1,
+"magic": 0,
+"metal": "WOOD",
+"damageable": true,
+"elven": false
+},
+{
+"name": "shield of drain resistance",
+"desc": "wooden shield",
+"slot": "shield",
+"ac": 1,
+"magic": 1,
+"metal": "WOOD",
+"damageable": true,
+"elven": false
+},
+{
+"name": "shield of shock resistance",
+"desc": "wooden shield",
+"slot": "shield",
+"ac": 1,
+"magic": 1,
+"metal": "WOOD",
+"damageable": true,
+"elven": false
+},
+{
+"name": "elven shield",
+"desc": "blue and green shield",
+"slot": "shield",
+"ac": 2,
+"magic": 0,
+"metal": "WOOD",
+"damageable": true,
+"elven": true
+},
+{
+"name": "Uruk-hai shield",
+"desc": "white-handed shield",
+"slot": "shield",
+"ac": 1,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "orcish shield",
+"desc": "red-eyed shield",
+"slot": "shield",
+"ac": 1,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "large shield",
+"desc": null,
+"slot": "shield",
+"ac": 2,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "dwarvish roundshield",
+"desc": "large round shield",
+"slot": "shield",
+"ac": 2,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "shield of reflection",
+"desc": "polished silver shield",
+"slot": "shield",
+"ac": 2,
+"magic": 1,
+"metal": "SILVER",
+"damageable": false,
+"elven": false
+},
+{
+"name": "leather gloves",
+"desc": "old gloves",
+"slot": "gloves",
+"ac": 1,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "gauntlets of fumbling",
+"desc": "padded gloves",
+"slot": "gloves",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "gauntlets of power",
+"desc": "riding gloves",
+"slot": "gloves",
+"ac": 1,
+"magic": 1,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "gauntlets of dexterity",
+"desc": "fencing gloves",
+"slot": "gloves",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "low boots",
+"desc": "walking shoes",
+"slot": "boots",
+"ac": 1,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "iron shoes",
+"desc": "hard shoes",
+"slot": "boots",
+"ac": 2,
+"magic": 0,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "high boots",
+"desc": "jackboots",
+"slot": "boots",
+"ac": 2,
+"magic": 0,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "speed boots",
+"desc": "combat boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "water walking boots",
+"desc": "jungle boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "jumping boots",
+"desc": "hiking boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "elven boots",
+"desc": "mud boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": true
+},
+{
+"name": "kicking boots",
+"desc": "buckled boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "IRON",
+"damageable": true,
+"elven": false
+},
+{
+"name": "fumble boots",
+"desc": "riding boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+},
+{
+"name": "levitation boots",
+"desc": "snow boots",
+"slot": "boots",
+"ac": 1,
+"magic": 1,
+"metal": "LEATHER",
+"damageable": true,
+"elven": false
+}
+]
