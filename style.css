@@ -1404,3 +1404,5 @@ td.pi-price { color: var(--color-accent); font-weight: 500; }
 
 /* Part titles in the text */
 main section.level1 > h1 { font-size: 2rem; margin: 2.2em 0 0.4em; padding-top: 0.6em; border-top: 2px solid #c4a882; }
+
+#sidebar-toc-list li.toc-collapsed, .quick-open li.toc-collapsed { display: none; }

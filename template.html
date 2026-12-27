@@ -64,6 +64,7 @@ $body$
   var tocList = document.getElementById('sidebar-toc-list');
   var headings = document.querySelectorAll('main h1:not(.book-title h1), main h2, main h3');
   var tocItems = [];
+  var curPart = null, curChap = null;
 
   headings.forEach(function(h) {
     // Print-only sections (Index of Useful Knowledge, etc.) are
@@ -76,6 +77,10 @@ $body$
 
     var li = document.createElement('li');
     li.className = h.tagName === 'H1' ? 'toc-book' : h.tagName === 'H2' ? 'toc-part' : 'toc-chapter';
+    var level = h.tagName === 'H1' ? 1 : h.tagName === 'H2' ? 2 : 3;
+    if (level === 1) { curPart = li; curChap = null; }
+    else if (level === 2) { curChap = li; }
+    li._level = level; li._part = curPart; li._chap = level === 2 ? li : curChap;
     var a = document.createElement('a');
     a.href = '#' + id;
     var icon = sectionIcons[id];
@@ -112,6 +117,17 @@ $body$
       }
     }
     if (!best || best.tocItem === currentActive) return;
+
+    // Collapse the tree: show the book parts, the chapters of the active part,
+    // and the sections of the active chapter. Front-matter chapters (no part) always show.
+    var activePart = best.tocItem._level === 1 ? best.tocItem : best.tocItem._part;
+    var activeChap = best.tocItem._level === 1 ? null : best.tocItem._chap;
+    tocItems.forEach(function(item) {
+      var li = item.el, show = true;
+      if (li._level === 2) show = !li._part || li._part === activePart;
+      else if (li._level === 3) show = li._chap === activeChap;
+      li.classList.toggle('toc-collapsed', !show);
+    });
 
     if (currentActive) currentActive.classList.remove('active');
     best.tocItem.classList.add('active');
