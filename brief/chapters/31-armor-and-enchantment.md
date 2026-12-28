@@ -33,6 +33,16 @@ A +4 helm of brilliance gives you four points of Intelligence **and** four of Wi
 
 One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
+<!-- 2026-12-28 armor that ends up enchanted: tools/brief_fig_armor_enchanted.py reads data/armor-worn-lines.txt (end-of-game worn lines from 1,001 dumplogs, 408 of the 410 ascensions on the server list on 2026-12-28 plus near-ascenders) and data/armor-ledger.json (worn pieces seen in recordings); 1,137 games, data/armor-enchanted.json. Per game and armor type: worn = in the end inventory or a kept piece in the ledger; enchanted = +2 or better at the end or at last sight, or seen rising in one wearing. A +1 test would count found armor (about one piece in ten is generated enchanted). Types with 4+ games and 25%+ enchanted are drawn. Shuffled appearances (padded gloves, fencing gloves, combat boots, hiking, snow, mud, buckled and riding boots, plumed, etched, crested and visored helmets, old and riding gloves) are dropped; fixed unidentified names are merged (leather hat to elven leather helm, hard shoes to iron shoes, jackboots to high boots, iron skull cap to orcish helm, hard hat to dwarvish iron helm, walking shoes to low boots). The ledger lumps both mithril coats, so mithril comes from dumplogs only. Games with a ledger and no dumplog, and dumplog games with no ledger, each contribute what they have. Below the line (4+ games): kicking boots 24%, helmet 22%, leather armor 22%, dwarvish mithril-coat 15%, iron shoes 10%. Dented pot (6 games) is a real helm. -->
+
+### Armor that ends up enchanted
+
+{{figure:armor-enchanted}}
+
+*Of the games in which strong players wore each piece, the share in which it ended at +2 or better. Nothing else reached a quarter.*
+
+Players enchant the armor they plan to keep. Shirts, dragon scale mail, a helm of brilliance, gauntlets of dexterity and power, speed boots and a cloak of magic resistance end up enchanted in four games out of five or more. Mithril is the opposite: elven mithril is enchanted about one game in four, dwarvish mithril about one in seven, and iron shoes one in ten.
+
 {{field:armor}}
 
 ### Getting the scroll onto the right piece {#everyone-strips-ascenders-read-more}
