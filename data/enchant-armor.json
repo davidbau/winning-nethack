@@ -1,12 +1,12 @@
 {
  "cohort": {
   "ascended": {
-   "games": 281,
-   "accounts": 104,
-   "covered_turns": 2031940,
-   "games_frac80": 12,
-   "games_from_start": 121,
-   "mean_cov_frac": 0.128
+   "games": 289,
+   "accounts": 106,
+   "covered_turns": 2347730,
+   "games_frac80": 17,
+   "games_from_start": 126,
+   "mean_cov_frac": 0.145
   },
   "near": {
    "games": 265,
@@ -29,126 +29,126 @@
   "ascended": {
    "reads": {
     "0-3000": {
-     "events": 18,
-     "covered_turns": 285459,
-     "per10k_pooled": 0.631,
+     "events": 19,
+     "covered_turns": 300454,
+     "per10k_pooled": 0.632,
      "per10k_acct": 0.546,
      "ci90": [
-      0.057,
-      1.371
+      0.065,
+      1.318
      ],
-     "n_games": 121,
-     "n_accounts": 50
+     "n_games": 126,
+     "n_accounts": 51
     },
     "3000-10000": {
-     "events": 28,
-     "covered_turns": 400772,
-     "per10k_pooled": 0.699,
-     "per10k_acct": 0.623,
+     "events": 31,
+     "covered_turns": 435772,
+     "per10k_pooled": 0.711,
+     "per10k_acct": 0.647,
      "ci90": [
-      0.205,
-      1.187
+      0.274,
+      1.179
      ],
-     "n_games": 76,
-     "n_accounts": 33
+     "n_games": 81,
+     "n_accounts": 35
     },
     "10000-30000": {
-     "events": 160,
-     "covered_turns": 514182,
-     "per10k_pooled": 3.112,
-     "per10k_acct": 7.042,
+     "events": 187,
+     "covered_turns": 624898,
+     "per10k_pooled": 2.992,
+     "per10k_acct": 6.448,
      "ci90": [
-      1.066,
-      17.578
+      1.386,
+      15.584
      ],
-     "n_games": 46,
-     "n_accounts": 22
+     "n_games": 52,
+     "n_accounts": 26
     },
     "30000-10000000": {
-     "events": 557,
-     "covered_turns": 821538,
-     "per10k_pooled": 6.78,
-     "per10k_acct": 6.853,
+     "events": 654,
+     "covered_turns": 976617,
+     "per10k_pooled": 6.697,
+     "per10k_acct": 6.569,
      "ci90": [
-      4.113,
-      10.453
+      4.143,
+      9.766
      ],
-     "n_games": 162,
-     "n_accounts": 58
+     "n_games": 170,
+     "n_accounts": 61
     },
     "0-10000000": {
-     "events": 763,
-     "covered_turns": 2026251,
-     "per10k_pooled": 3.766,
-     "per10k_acct": 5.079,
+     "events": 891,
+     "covered_turns": 2342041,
+     "per10k_pooled": 3.804,
+     "per10k_acct": 4.908,
      "ci90": [
-      2.831,
-      8.473
+      2.767,
+      8.146
      ],
-     "n_games": 271,
-     "n_accounts": 87
+     "n_games": 279,
+     "n_accounts": 89
     }
    },
    "confused": {
     "0-3000": {
      "events": 0,
-     "covered_turns": 285459,
+     "covered_turns": 300454,
      "per10k_pooled": 0.0,
      "per10k_acct": 0.0,
      "ci90": [
       0.0,
       0.0
      ],
-     "n_games": 121,
-     "n_accounts": 50
+     "n_games": 126,
+     "n_accounts": 51
     },
     "3000-10000": {
      "events": 0,
-     "covered_turns": 400772,
+     "covered_turns": 435772,
      "per10k_pooled": 0.0,
      "per10k_acct": 0.0,
      "ci90": [
       0.0,
       0.0
      ],
-     "n_games": 76,
-     "n_accounts": 33
+     "n_games": 81,
+     "n_accounts": 35
     },
     "10000-30000": {
-     "events": 28,
-     "covered_turns": 514182,
-     "per10k_pooled": 0.545,
-     "per10k_acct": 1.406,
+     "events": 36,
+     "covered_turns": 624898,
+     "per10k_pooled": 0.576,
+     "per10k_acct": 1.232,
      "ci90": [
-      0.113,
-      3.793
+      0.126,
+      3.232
      ],
-     "n_games": 46,
-     "n_accounts": 22
+     "n_games": 52,
+     "n_accounts": 26
     },
     "30000-10000000": {
-     "events": 50,
-     "covered_turns": 821538,
-     "per10k_pooled": 0.609,
-     "per10k_acct": 0.246,
+     "events": 55,
+     "covered_turns": 976617,
+     "per10k_pooled": 0.563,
+     "per10k_acct": 0.218,
      "ci90": [
-      0.128,
-      0.383
+      0.137,
+      0.311
      ],
-     "n_games": 162,
-     "n_accounts": 58
+     "n_games": 170,
+     "n_accounts": 61
     },
     "0-10000000": {
-     "events": 78,
-     "covered_turns": 2026251,
-     "per10k_pooled": 0.385,
-     "per10k_acct": 0.376,
+     "events": 91,
+     "covered_turns": 2342041,
+     "per10k_pooled": 0.389,
+     "per10k_acct": 0.344,
      "ci90": [
       0.089,
-      0.847
+      0.803
      ],
-     "n_games": 271,
-     "n_accounts": 87
+     "n_games": 279,
+     "n_accounts": 89
     }
    },
    "games_with_read": {
@@ -158,8 +158,8 @@
      1,
      1
     ],
-    "n": 12,
-    "n_accounts": 9
+    "n": 17,
+    "n_accounts": 12
    }
   },
   "near": {
@@ -437,69 +437,69 @@
  },
  "gain": {
   "ascended": {
-   "reads": 763,
+   "reads": 891,
    "evaporated": 5,
    "cursed_scroll_glow": 3,
-   "moment": 428,
-   "while": 328,
-   "violently_zero": 2,
-   "while_gain_known": 201,
-   "mean_gain_known": 1.553,
-   "mean_gain_acct": 1.5281113759714362,
-   "share_gain_ge2": 0.319,
+   "moment": 483,
+   "while": 400,
+   "violently_zero": 3,
+   "while_gain_known": 257,
+   "mean_gain_known": 1.588,
+   "mean_gain_acct": 1.5518816396994515,
+   "share_gain_ge2": 0.346,
    "gain_hist": [
     [
      0,
-     2
+     3
     ],
     [
      1,
-     428
+     483
     ],
     [
      2,
-     108
+     143
     ],
     [
      3,
-     55
+     67
     ],
     [
      4,
-     19
+     25
     ],
     [
      5,
-     19
+     22
     ]
    ],
    "by_spe_before": {
     "0": {
-     "reads": 100,
+     "reads": 126,
      "evap": 0,
-     "mean_gain_verified": 2.18,
-     "verified": 66
+     "mean_gain_verified": 2.17,
+     "verified": 86
     },
     "1": {
-     "reads": 48,
+     "reads": 58,
      "evap": 0,
-     "mean_gain_verified": 1.62,
-     "verified": 34
+     "mean_gain_verified": 1.67,
+     "verified": 42
     },
     "2": {
-     "reads": 69,
+     "reads": 89,
      "evap": 0,
-     "mean_gain_verified": 1.41,
-     "verified": 51
+     "mean_gain_verified": 1.44,
+     "verified": 70
     },
     "3": {
-     "reads": 89,
+     "reads": 114,
      "evap": 1,
-     "mean_gain_verified": 1.08,
-     "verified": 73
+     "mean_gain_verified": 1.07,
+     "verified": 95
     },
     "4+": {
-     "reads": 57,
+     "reads": 72,
      "evap": 1,
      "mean_gain_verified": 1.4,
      "verified": 5
@@ -511,24 +511,24 @@
      "verified": 2
     }
    },
-   "spe_known": 429,
-   "share_at_risk_ge4": 0.184,
+   "spe_known": 531,
+   "share_at_risk_ge4": 0.185,
    "risk_strict": {
-    "reads": 35,
+    "reads": 45,
     "evaporated": 1,
-    "accounts": 10,
+    "accounts": 12,
     "items": {
      "cloak of magic resistance": 17,
      "robe": 6,
+     "shield of reflection": 4,
+     "T-shirt": 4,
      "shield of shock resistance": 3,
-     "silver dragon scales": 2,
-     "helm of brilliance": 2,
-     "cloak of protection": 2
+     "silver dragon scales": 2
     }
    },
-   "risk_reads_ge4": 79,
+   "risk_reads_ge4": 98,
    "risk_evap_ge4": 1,
-   "safe_0to3": 348,
+   "safe_0to3": 431,
    "spe_before_hist": [
     [
      -1,
@@ -536,35 +536,35 @@
     ],
     [
      0,
-     111
+     139
     ],
     [
      1,
-     56
+     66
     ],
     [
      2,
-     80
+     100
     ],
     [
      3,
-     101
+     126
     ],
     [
      4,
-     49
+     56
     ],
     [
      5,
-     17
+     25
     ],
     [
      6,
-     6
+     7
     ],
     [
      7,
-     4
+     6
     ],
     [
      8,
@@ -572,6 +572,10 @@
     ],
     [
      9,
+     1
+    ],
+    [
+     12,
      1
     ]
    ],
@@ -584,25 +588,25 @@
      "expected_all_blessed": 2.5
     },
     "0": {
-     "reads": 64,
-     "accounts": 19,
-     "observed": 2.19,
-     "expected_all_uncursed": 1.69,
-     "expected_all_blessed": 2.19
+     "reads": 84,
+     "accounts": 23,
+     "observed": 2.18,
+     "expected_all_uncursed": 1.68,
+     "expected_all_blessed": 2.18
     },
     "1-2": {
-     "reads": 84,
-     "accounts": 24,
-     "observed": 1.5,
-     "expected_all_uncursed": 1.17,
-     "expected_all_blessed": 1.67
+     "reads": 111,
+     "accounts": 26,
+     "observed": 1.53,
+     "expected_all_uncursed": 1.14,
+     "expected_all_blessed": 1.64
     },
     "3": {
-     "reads": 72,
-     "accounts": 23,
-     "observed": 1.08,
-     "expected_all_uncursed": 0.48,
-     "expected_all_blessed": 1.11
+     "reads": 94,
+     "accounts": 25,
+     "observed": 1.07,
+     "expected_all_uncursed": 0.46,
+     "expected_all_blessed": 1.1
     }
    }
   },
@@ -907,29 +911,29 @@
  },
  "blessed": {
   "ascended": {
-   "reads": 760,
+   "reads": 888,
    "evidence_classes": {
-    "cert": 83,
-    "null": 114,
-    "dip": 296,
-    "row": 222,
-    "altar": 45
+    "cert": 119,
+    "null": 116,
+    "dip": 329,
+    "row": 270,
+    "altar": 54
    },
-   "certain_blessed_share": 0.109,
-   "any_evidence_blessed_share": 0.85,
-   "em_share": 0.927,
-   "em_n": 226,
-   "em_informative": 226,
+   "certain_blessed_share": 0.134,
+   "any_evidence_blessed_share": 0.869,
+   "em_share": 0.951,
+   "em_n": 295,
+   "em_informative": 295,
    "em_ci90": [
-    0.838,
+    0.917,
     1.0
    ],
-   "em_low_0to2": 0.82,
-   "em_low_n": 148,
-   "em_low_informative": 148,
+   "em_low_0to2": 0.883,
+   "em_low_n": 195,
+   "em_low_informative": 195,
    "at_spe3": {
-    "reads": 73,
-    "gain_ge1": 71,
+    "reads": 95,
+    "gain_ge1": 93,
     "gain_0": 2
    }
   },
@@ -990,34 +994,36 @@
  },
  "confused": {
   "ascended": {
-   "conf_reads": 78,
-   "golden": 78,
+   "conf_reads": 91,
+   "golden": 91,
    "mottled_black": 0,
    "share_of_reads": 0.093,
-   "games_with_conf": 25,
+   "games_with_conf": 30,
    "by_slot": {
-    "gloves": 11,
+    "gloves": 13,
     "shield": 9,
-    "cloak": 24,
-    "boots": 24,
-    "helm": 10
+    "cloak": 28,
+    "boots": 26,
+    "helm": 13,
+    "shirt": 1,
+    "body": 1
    },
-   "T_median": 40324.5,
-   "dlvl_median": 10.0,
-   "xl_median": 15.5,
-   "good_as_new": 47,
+   "T_median": 40319,
+   "dlvl_median": 10,
+   "xl_median": 15,
+   "good_as_new": 52,
    "skin_nothing_worn": 1,
-   "purple_destroy_armor_confused": 130,
+   "purple_destroy_armor_confused": 159,
    "purple_by_slot": {
-    "boots": 37,
-    "gloves": 22,
+    "boots": 45,
+    "gloves": 28,
     "shirt": 7,
-    "cloak": 24,
-    "helm": 33,
-    "shield": 5,
+    "cloak": 33,
+    "helm": 34,
+    "shield": 10,
     "body": 2
    },
-   "games_with_purple": 27,
+   "games_with_purple": 30,
    "warm_blind": 0
   },
   "near": {
@@ -1073,88 +1079,88 @@
  },
  "slots": {
   "ascended": {
-   "reads": 763,
+   "reads": 891,
    "by_slot": {
-    "body": 75,
-    "cloak": 172,
-    "shirt": 51,
-    "helm": 175,
-    "gloves": 128,
-    "boots": 120,
-    "shield": 42
+    "body": 86,
+    "cloak": 194,
+    "shirt": 70,
+    "helm": 189,
+    "gloves": 150,
+    "boots": 145,
+    "shield": 57
    },
    "share_acct": {
-    "body": 0.0824,
-    "cloak": 0.2524,
-    "shirt": 0.0902,
-    "helm": 0.1897,
-    "gloves": 0.1826,
-    "boots": 0.177,
-    "shield": 0.0256
+    "body": 0.0861,
+    "cloak": 0.2508,
+    "shirt": 0.0964,
+    "helm": 0.1682,
+    "gloves": 0.1798,
+    "boots": 0.1759,
+    "shield": 0.0428
    },
-   "n_accounts": 38,
-   "worn_known_reads": 254,
+   "n_accounts": 41,
+   "worn_known_reads": 342,
    "worn_n_hist": [
     [
      1,
-     82
+     104
     ],
     [
      2,
-     82
+     115
     ],
     [
      3,
-     50
+     73
     ],
     [
      4,
-     25
+     31
     ],
     [
      5,
-     10
+     11
     ],
     [
      6,
-     5
+     8
     ]
    ],
    "observed_by_slot_known": {
-    "shield": 23,
-    "body": 29,
-    "gloves": 43,
-    "shirt": 32,
-    "boots": 31,
-    "cloak": 63,
-    "helm": 33
+    "shield": 37,
+    "body": 40,
+    "gloves": 52,
+    "shirt": 47,
+    "boots": 43,
+    "cloak": 83,
+    "helm": 40
    },
    "expected_if_random_by_slot_known": {
-    "body": 63.8,
-    "shield": 7.5,
-    "gloves": 14.3,
-    "cloak": 77.5,
-    "boots": 12.4,
-    "helm": 8.5,
-    "shirt": 20.0
+    "body": 100.9,
+    "shield": 12.0,
+    "gloves": 15.7,
+    "cloak": 98.7,
+    "boots": 19.3,
+    "helm": 11.2,
+    "shirt": 25.2
    },
    "T_median_by_slot": {
-    "body": 59655,
-    "cloak": 46152.0,
-    "shirt": 46102,
-    "helm": 45443,
-    "gloves": 43556.5,
-    "boots": 45170.0,
-    "shield": 64675.5
+    "body": 49306.0,
+    "cloak": 46124.5,
+    "shirt": 41624.5,
+    "helm": 44311,
+    "gloves": 43766.5,
+    "boots": 46613,
+    "shield": 57596
    },
    "xl_median_by_slot": {
-    "body": 20,
+    "body": 20.0,
     "cloak": 18.0,
-    "shirt": 17,
+    "shirt": 17.0,
     "helm": 16,
     "gloves": 17.0,
-    "boots": 17.0,
-    "shield": 19.0
+    "boots": 17,
+    "shield": 19
    },
    "spe_before_first_ge1": {
     "body": null,
@@ -1167,50 +1173,50 @@
    },
    "blessed_evidence_by_slot": {
     "shield": [
-     42,
-     42
+     57,
+     57
     ],
     "body": [
-     68,
-     72
+     79,
+     83
     ],
     "gloves": [
-     106,
-     128
+     128,
+     150
     ],
     "shirt": [
-     41,
-     51
+     60,
+     70
     ],
     "boots": [
-     107,
-     120
+     131,
+     145
     ],
     "cloak": [
-     141,
-     172
+     162,
+     194
     ],
     "helm": [
-     141,
-     175
+     155,
+     189
     ]
    },
    "mean_gain_by_slot_magic": {
     "body/magic": [
-     1.27,
-     66
+     1.29,
+     77
     ],
     "boots/magic": [
-     1.45,
-     91
+     1.53,
+     108
     ],
     "boots/plain": [
      1.64,
      14
     ],
     "cloak/magic": [
-     1.87,
-     126
+     1.84,
+     146
     ],
     "cloak/plain": [
      1,
@@ -1218,31 +1224,31 @@
     ],
     "gloves/magic": [
      1.35,
-     95
+     113
     ],
     "gloves/plain": [
-     1.52,
-     21
+     1.57,
+     23
     ],
     "helm/magic": [
-     1.3,
-     97
+     1.35,
+     107
     ],
     "helm/plain": [
-     1.81,
-     48
+     1.88,
+     50
     ],
     "shield/magic": [
-     1.43,
-     23
+     1.47,
+     38
     ],
     "shield/plain": [
      1.67,
      3
     ],
     "shirt/plain": [
-     2.14,
-     42
+     2.22,
+     59
     ]
    }
   },
@@ -1591,222 +1597,228 @@
  },
  "order": {
   "ascended": {
-   "games_with_reads": 72,
+   "games_with_reads": 79,
    "all": {
-    "games": 72,
-    "accounts": 38,
+    "games": 79,
+    "accounts": 41,
     "first": {
-     "shield": 3,
-     "cloak": 19,
-     "boots": 12,
-     "shirt": 6,
-     "helm": 18,
+     "shield": 4,
+     "cloak": 20,
+     "boots": 13,
+     "shirt": 7,
+     "helm": 19,
      "gloves": 6,
-     "body": 8
+     "body": 10
     },
     "second": {
-     "body": 5,
-     "gloves": 10,
-     "cloak": 13,
-     "boots": 10,
+     "body": 6,
+     "gloves": 11,
+     "cloak": 14,
+     "boots": 12,
      "helm": 18,
-     "shirt": 6
+     "shirt": 7,
+     "shield": 1
     },
     "third": {
      "gloves": 8,
-     "shield": 2,
-     "cloak": 15,
-     "helm": 15,
-     "body": 6,
-     "shirt": 4,
+     "shield": 3,
+     "cloak": 18,
+     "helm": 16,
+     "body": 7,
+     "shirt": 5,
      "boots": 7
     },
     "first_blessed_class_read": {
-     "shield": 3,
-     "cloak": 14,
-     "boots": 10,
-     "shirt": 5,
-     "helm": 16,
+     "shield": 4,
+     "cloak": 15,
+     "boots": 11,
+     "shirt": 6,
+     "helm": 17,
      "gloves": 8,
-     "body": 9
+     "body": 11
     },
     "mean_rank_of_first_read": {
-     "shield": 3.2,
-     "body": 2.89,
-     "gloves": 2.68,
-     "shirt": 3.12,
-     "boots": 2.38,
-     "cloak": 2.26,
-     "helm": 2.22
+     "shield": 3.25,
+     "body": 2.88,
+     "gloves": 2.77,
+     "shirt": 3.32,
+     "boots": 2.5,
+     "cloak": 2.37,
+     "helm": 2.47
     },
     "n_rank": {
-     "shield": 10,
-     "body": 28,
-     "gloves": 34,
-     "shirt": 25,
-     "boots": 34,
-     "cloak": 43,
-     "helm": 37
+     "shield": 12,
+     "body": 33,
+     "gloves": 40,
+     "shirt": 31,
+     "boots": 40,
+     "cloak": 49,
+     "helm": 43
     },
     "transitions": {
-     "helm>helm": 107,
-     "cloak>cloak": 86,
-     "gloves>gloves": 59,
-     "boots>boots": 56,
-     "body>body": 34,
-     "shield>shield": 27,
-     "helm>gloves": 23,
-     "boots>cloak": 22,
-     "shirt>shirt": 21,
-     "cloak>gloves": 17,
-     "gloves>boots": 14,
-     "gloves>helm": 13,
-     "gloves>cloak": 13,
-     "boots>helm": 13,
-     "cloak>boots": 13
+     "helm>helm": 112,
+     "cloak>cloak": 96,
+     "gloves>gloves": 66,
+     "boots>boots": 64,
+     "shield>shield": 40,
+     "body>body": 36,
+     "shirt>shirt": 29,
+     "helm>gloves": 25,
+     "boots>cloak": 23,
+     "cloak>gloves": 22,
+     "gloves>boots": 22,
+     "gloves>cloak": 19,
+     "boots>helm": 14,
+     "cloak>boots": 14,
+     "boots>body": 13
     }
    },
    "from_start": {
-    "games": 33,
-    "accounts": 18,
+    "games": 38,
+    "accounts": 21,
     "first": {
      "shield": 1,
-     "cloak": 11,
-     "helm": 11,
-     "boots": 4,
-     "body": 2,
-     "shirt": 3,
+     "cloak": 12,
+     "helm": 12,
+     "boots": 5,
+     "body": 3,
+     "shirt": 4,
      "gloves": 1
     },
     "second": {
-     "body": 1,
-     "cloak": 7,
-     "boots": 4,
+     "body": 2,
+     "cloak": 8,
+     "boots": 5,
      "helm": 10,
-     "shirt": 4,
-     "gloves": 1
+     "shirt": 5,
+     "gloves": 2
     },
     "third": {
      "gloves": 3,
      "shield": 1,
-     "cloak": 9,
-     "helm": 7,
-     "body": 1,
+     "cloak": 12,
+     "helm": 8,
+     "body": 2,
      "boots": 2,
      "shirt": 2
     },
     "first_blessed_class_read": {
      "shield": 1,
-     "cloak": 6,
-     "helm": 10,
-     "boots": 3,
-     "body": 2,
-     "shirt": 2,
+     "cloak": 7,
+     "helm": 11,
+     "boots": 4,
+     "body": 3,
+     "shirt": 3,
      "gloves": 2
     },
     "mean_rank_of_first_read": {
-     "shield": 3,
-     "body": 3.31,
+     "shield": 3.6,
+     "body": 3.29,
      "gloves": 3.21,
-     "shirt": 3.54,
-     "boots": 2.67,
-     "cloak": 2.27,
-     "helm": 2.32
+     "shirt": 3.78,
+     "boots": 2.85,
+     "cloak": 2.37,
+     "helm": 2.56
     },
     "n_rank": {
-     "shield": 4,
-     "body": 13,
-     "gloves": 14,
-     "shirt": 13,
-     "boots": 15,
-     "cloak": 22,
-     "helm": 22
+     "shield": 5,
+     "body": 17,
+     "gloves": 19,
+     "shirt": 18,
+     "boots": 20,
+     "cloak": 27,
+     "helm": 27
     },
     "transitions": {
-     "helm>helm": 31,
-     "cloak>cloak": 26,
-     "gloves>gloves": 16,
-     "shirt>shirt": 15,
-     "boots>boots": 14,
-     "helm>gloves": 11,
+     "helm>helm": 36,
+     "cloak>cloak": 34,
+     "shirt>shirt": 22,
+     "boots>boots": 22,
+     "gloves>gloves": 22,
+     "helm>gloves": 13,
+     "body>body": 9,
+     "cloak>gloves": 9,
+     "boots>body": 8,
+     "body>cloak": 8,
      "gloves>helm": 8,
+     "cloak>boots": 8,
+     "gloves>boots": 8,
      "helm>cloak": 7,
-     "body>body": 7,
-     "cloak>boots": 7,
-     "body>cloak": 6,
-     "boots>helm": 6,
-     "gloves>shirt": 5,
-     "boots>body": 5,
-     "cloak>helm": 5
+     "boots>helm": 7
     }
    },
    "from_start_cov50": {
-    "games": 16,
-    "accounts": 9,
+    "games": 21,
+    "accounts": 12,
     "first": {
      "shield": 1,
-     "cloak": 6,
-     "boots": 2,
-     "helm": 6,
-     "gloves": 1
+     "cloak": 7,
+     "boots": 3,
+     "helm": 7,
+     "gloves": 1,
+     "shirt": 1,
+     "body": 1
     },
     "second": {
-     "body": 1,
-     "cloak": 5,
-     "boots": 3,
+     "body": 2,
+     "cloak": 6,
+     "boots": 4,
      "helm": 5,
-     "shirt": 2
+     "shirt": 3,
+     "gloves": 1
     },
     "third": {
      "gloves": 3,
      "shield": 1,
-     "cloak": 5,
-     "helm": 3,
-     "body": 1,
+     "cloak": 8,
+     "helm": 4,
+     "body": 2,
      "boots": 1,
      "shirt": 1
     },
     "first_blessed_class_read": {
      "shield": 1,
-     "cloak": 4,
-     "helm": 7,
-     "boots": 3,
-     "gloves": 1
+     "cloak": 5,
+     "helm": 8,
+     "boots": 4,
+     "gloves": 1,
+     "shirt": 1,
+     "body": 1
     },
     "mean_rank_of_first_read": {
-     "shield": 3,
-     "body": 3.73,
-     "gloves": 3.55,
-     "shirt": 4.3,
-     "boots": 3,
-     "cloak": 2.73,
-     "helm": 2.79
+     "shield": 3.6,
+     "body": 3.6,
+     "gloves": 3.44,
+     "shirt": 4.33,
+     "boots": 3.12,
+     "cloak": 2.75,
+     "helm": 3
     },
     "n_rank": {
-     "shield": 4,
-     "body": 11,
-     "gloves": 11,
-     "shirt": 10,
-     "boots": 12,
-     "cloak": 15,
-     "helm": 14
+     "shield": 5,
+     "body": 15,
+     "gloves": 16,
+     "shirt": 15,
+     "boots": 17,
+     "cloak": 20,
+     "helm": 19
     },
     "transitions": {
-     "cloak>cloak": 18,
-     "shirt>shirt": 12,
-     "boots>boots": 12,
-     "helm>helm": 11,
-     "gloves>gloves": 8,
-     "body>body": 7,
-     "cloak>boots": 7,
-     "body>cloak": 6,
-     "helm>cloak": 6,
-     "gloves>shirt": 5,
-     "boots>body": 5,
-     "helm>gloves": 5,
-     "boots>helm": 5,
-     "cloak>helm": 4,
-     "shield>shield": 4
+     "cloak>cloak": 26,
+     "boots>boots": 20,
+     "shirt>shirt": 19,
+     "helm>helm": 16,
+     "gloves>gloves": 14,
+     "body>body": 9,
+     "boots>body": 8,
+     "body>cloak": 8,
+     "cloak>gloves": 8,
+     "cloak>boots": 8,
+     "gloves>boots": 8,
+     "helm>gloves": 7,
+     "boots>gloves": 7,
+     "gloves>cloak": 7,
+     "helm>cloak": 6
     }
    },
    "examples_from_start": [
@@ -2500,9 +2512,9 @@
    ],
    "sessions": {
     "shield": {
-     "sessions": 16,
-     "accounts": 8,
-     "reads_per_session_mean": 2.62,
+     "sessions": 18,
+     "accounts": 9,
+     "reads_per_session_mean": 3.17,
      "reads_per_session_hist": [
       [
        1,
@@ -2510,7 +2522,7 @@
       ],
       [
        2,
-       3
+       4
       ],
       [
        5,
@@ -2518,22 +2530,22 @@
       ],
       [
        6,
-       2
+       3
       ]
      ]
     },
     "body": {
-     "sessions": 42,
-     "accounts": 16,
-     "reads_per_session_mean": 1.79,
+     "sessions": 51,
+     "accounts": 19,
+     "reads_per_session_mean": 1.69,
      "reads_per_session_hist": [
       [
        1,
-       27
+       34
       ],
       [
        2,
-       6
+       8
       ],
       [
        3,
@@ -2554,21 +2566,21 @@
      ]
     },
     "gloves": {
-     "sessions": 73,
-     "accounts": 21,
-     "reads_per_session_mean": 1.75,
+     "sessions": 88,
+     "accounts": 24,
+     "reads_per_session_mean": 1.7,
      "reads_per_session_hist": [
       [
        1,
-       45
+       55
       ],
       [
        2,
-       15
+       18
       ],
       [
        3,
-       7
+       9
       ],
       [
        4,
@@ -2585,17 +2597,17 @@
      ]
     },
     "shirt": {
-     "sessions": 31,
-     "accounts": 15,
-     "reads_per_session_mean": 1.65,
+     "sessions": 42,
+     "accounts": 18,
+     "reads_per_session_mean": 1.67,
      "reads_per_session_hist": [
       [
        1,
-       17
+       22
       ],
       [
        2,
-       10
+       15
       ],
       [
        3,
@@ -2603,26 +2615,26 @@
       ],
       [
        4,
-       2
+       3
       ]
      ]
     },
     "boots": {
-     "sessions": 66,
-     "accounts": 21,
-     "reads_per_session_mean": 1.82,
+     "sessions": 84,
+     "accounts": 24,
+     "reads_per_session_mean": 1.73,
      "reads_per_session_hist": [
       [
        1,
-       43
+       57
       ],
       [
        2,
-       11
+       12
       ],
       [
        3,
-       6
+       9
       ],
       [
        4,
@@ -2639,13 +2651,13 @@
      ]
     },
     "cloak": {
-     "sessions": 94,
-     "accounts": 23,
-     "reads_per_session_mean": 1.83,
+     "sessions": 111,
+     "accounts": 26,
+     "reads_per_session_mean": 1.75,
      "reads_per_session_hist": [
       [
        1,
-       60
+       75
       ],
       [
        2,
@@ -2653,11 +2665,11 @@
       ],
       [
        3,
-       7
+       8
       ],
       [
        4,
-       2
+       3
       ],
       [
        5,
@@ -2670,21 +2682,21 @@
      ]
     },
     "helm": {
-     "sessions": 72,
-     "accounts": 20,
-     "reads_per_session_mean": 2.43,
+     "sessions": 81,
+     "accounts": 22,
+     "reads_per_session_mean": 2.33,
      "reads_per_session_hist": [
       [
        1,
-       42
+       47
       ],
       [
        2,
-       16
+       19
       ],
       [
        3,
-       7
+       8
       ],
       [
        4,
@@ -2699,109 +2711,109 @@
    },
    "pairwise_first_read": {
     "shield<shirt": {
-     "games": 5,
-     "accounts": 5,
-     "a_first_share": 0.8
+     "games": 6,
+     "accounts": 6,
+     "a_first_share": 0.67
     },
     "body<shield": {
-     "games": 5,
-     "accounts": 4,
-     "a_first_share": 0.4
-    },
-    "body<gloves": {
-     "games": 18,
-     "accounts": 11,
-     "a_first_share": 0.61
-    },
-    "body<shirt": {
-     "games": 13,
-     "accounts": 7,
-     "a_first_share": 0.62
-    },
-    "body<boots": {
-     "games": 20,
-     "accounts": 10,
-     "a_first_share": 0.25
-    },
-    "body<cloak": {
-     "games": 22,
-     "accounts": 12,
-     "a_first_share": 0.45
-    },
-    "body<helm": {
-     "games": 19,
-     "accounts": 10,
-     "a_first_share": 0.42
-    },
-    "gloves<shield": {
-     "games": 7,
+     "games": 6,
      "accounts": 5,
-     "a_first_share": 0.71
-    },
-    "gloves<shirt": {
-     "games": 18,
-     "accounts": 10,
      "a_first_share": 0.5
     },
-    "gloves<helm": {
-     "games": 17,
-     "accounts": 10,
-     "a_first_share": 0.24
-    },
-    "boots<shield": {
-     "games": 8,
-     "accounts": 6,
-     "a_first_share": 0.62
-    },
-    "boots<gloves": {
-     "games": 19,
-     "accounts": 10,
-     "a_first_share": 0.53
-    },
-    "boots<shirt": {
-     "games": 17,
-     "accounts": 10,
+    "body<gloves": {
+     "games": 23,
+     "accounts": 14,
      "a_first_share": 0.65
     },
-    "boots<cloak": {
+    "body<shirt": {
+     "games": 18,
+     "accounts": 10,
+     "a_first_share": 0.67
+    },
+    "body<boots": {
+     "games": 25,
+     "accounts": 13,
+     "a_first_share": 0.28
+    },
+    "body<cloak": {
+     "games": 27,
+     "accounts": 15,
+     "a_first_share": 0.48
+    },
+    "body<helm": {
+     "games": 24,
+     "accounts": 13,
+     "a_first_share": 0.46
+    },
+    "gloves<shield": {
+     "games": 8,
+     "accounts": 6,
+     "a_first_share": 0.75
+    },
+    "gloves<shirt": {
      "games": 24,
      "accounts": 13,
      "a_first_share": 0.54
     },
-    "boots<helm": {
+    "gloves<helm": {
+     "games": 23,
+     "accounts": 13,
+     "a_first_share": 0.3
+    },
+    "boots<shield": {
+     "games": 9,
+     "accounts": 7,
+     "a_first_share": 0.67
+    },
+    "boots<gloves": {
      "games": 25,
-     "accounts": 15,
+     "accounts": 13,
+     "a_first_share": 0.52
+    },
+    "boots<shirt": {
+     "games": 23,
+     "accounts": 13,
+     "a_first_share": 0.7
+    },
+    "boots<cloak": {
+     "games": 30,
+     "accounts": 16,
+     "a_first_share": 0.5
+    },
+    "boots<helm": {
+     "games": 31,
+     "accounts": 18,
      "a_first_share": 0.48
     },
     "cloak<shield": {
-     "games": 7,
-     "accounts": 6,
-     "a_first_share": 0.71
+     "games": 8,
+     "accounts": 7,
+     "a_first_share": 0.75
     },
     "cloak<gloves": {
-     "games": 23,
-     "accounts": 16,
-     "a_first_share": 0.52
+     "games": 29,
+     "accounts": 19,
+     "a_first_share": 0.48
     },
     "cloak<shirt": {
-     "games": 16,
-     "accounts": 9,
-     "a_first_share": 0.69
+     "games": 22,
+     "accounts": 12,
+     "a_first_share": 0.68
     },
     "cloak<helm": {
-     "games": 25,
-     "accounts": 13,
-     "a_first_share": 0.5
+     "games": 31,
+     "accounts": 16,
+     "a_first_share": 0.53
     },
     "helm<shield": {
-     "games": 7,
-     "accounts": 6,
-     "a_first_share": 0.57
+     "games": 8,
+     "accounts": 7,
+     "a_first_share": 0.5
     },
     "helm<shirt": {
-     "games": 16,
-     "accounts": 10,
-     "a_first_share": 0.62
+     "games": 22,
+     "accounts": 14,
+     "a_first_share": 0.55
     }
    }
   },
@@ -4238,10 +4250,10 @@
  },
  "strip": {
   "ascended": {
-   "reads": 763,
-   "with_takeoff_60_before": 749,
-   "with_wear_150_after": 738,
-   "both": 734,
+   "reads": 891,
+   "with_takeoff_60_before": 877,
+   "with_wear_150_after": 862,
+   "both": 858,
    "n_takeoffs_hist": [
     [
      0,
@@ -4249,43 +4261,43 @@
     ],
     [
      1,
-     31
+     39
     ],
     [
      2,
-     34
+     42
     ],
     [
      3,
-     54
+     59
     ],
     [
      4,
-     80
+     101
     ],
     [
      5,
-     270
+     319
     ],
     [
      6,
-     215
+     251
     ],
     [
      7,
-     65
+     66
     ]
    ],
-   "single_piece_worn_of_known": 82,
-   "known": 254,
+   "single_piece_worn_of_known": 104,
+   "known": 342,
    "target_is_default_cloak_when_cloak_worn": null,
-   "cloak_worn_known": 94,
-   "cloak_worn_target_cloak": 63,
-   "cloak_worn_target_nocloak_expected_random": 77.5,
-   "body_or_shirt_reads": 126,
-   "body_or_shirt_with_cloak_off_before": 123,
-   "shirt_reads": 51,
-   "shirt_with_body_and_cloak_off_before": 25
+   "cloak_worn_known": 120,
+   "cloak_worn_target_cloak": 83,
+   "cloak_worn_target_nocloak_expected_random": 98.7,
+   "body_or_shirt_reads": 156,
+   "body_or_shirt_with_cloak_off_before": 152,
+   "shirt_reads": 70,
+   "shirt_with_body_and_cloak_off_before": 33
   },
   "near": {
    "reads": 250,
@@ -4383,116 +4395,116 @@
  "dips": {
   "ascended": {
    "dip_events_ea": {
-    "events": 125,
-    "covered_turns": 2026251,
-    "per10k_pooled": 0.617,
-    "per10k_acct": 1.331,
+    "events": 155,
+    "covered_turns": 2342041,
+    "per10k_pooled": 0.662,
+    "per10k_acct": 1.307,
     "ci90": [
-     0.408,
-     2.744
+     0.377,
+     2.658
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "scrolls_dipped_ea": {
-    "events": 347,
-    "covered_turns": 2026251,
-    "per10k_pooled": 1.713,
-    "per10k_acct": 3.874,
+    "events": 449,
+    "covered_turns": 2342041,
+    "per10k_pooled": 1.917,
+    "per10k_acct": 3.811,
     "ci90": [
-     1.116,
-     9.178
+     1.102,
+     8.775
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "dip_events_blank_paper": {
-    "events": 82,
-    "covered_turns": 2026251,
-    "per10k_pooled": 0.405,
-    "per10k_acct": 0.385,
+    "events": 90,
+    "covered_turns": 2342041,
+    "per10k_pooled": 0.384,
+    "per10k_acct": 0.347,
     "ci90": [
-     0.091,
-     0.845
+     0.078,
+     0.78
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "dip_events_any": {
-    "events": 3367,
-    "covered_turns": 2026251,
-    "per10k_pooled": 16.617,
-    "per10k_acct": 23.814,
+    "events": 3992,
+    "covered_turns": 2342041,
+    "per10k_pooled": 17.045,
+    "per10k_acct": 23.58,
     "ci90": [
-     16.788,
-     32.99
+     17.331,
+     32.292
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "write_prompts_ea": {
-    "events": 410,
-    "covered_turns": 2026251,
-    "per10k_pooled": 2.023,
-    "per10k_acct": 2.783,
+    "events": 441,
+    "covered_turns": 2342041,
+    "per10k_pooled": 1.883,
+    "per10k_acct": 2.651,
     "ci90": [
-     1.096,
-     5.099
+     0.989,
+     5.176
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "amber_dips_ea": {
     "events": 0,
-    "covered_turns": 2026251,
+    "covered_turns": 2342041,
     "per10k_pooled": 0.0,
     "per10k_acct": 0.0,
     "ci90": [
      0.0,
      0.0
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
    "games_with_dip_ea": {
-    "share_acct": 0.1286,
-    "share_pooled": 0.1779,
+    "share_acct": 0.1464,
+    "share_pooled": 0.1972,
     "ci90": [
-     0.0836,
-     0.1708
+     0.1008,
+     0.1886
     ],
-    "n": 281,
-    "n_accounts": 104
+    "n": 289,
+    "n_accounts": 106
    },
    "games_with_write_ea": {
-    "share_acct": 0.1487,
-    "share_pooled": 0.153,
+    "share_acct": 0.1622,
+    "share_pooled": 0.1661,
     "ci90": [
-     0.097,
-     0.1962
+     0.1048,
+     0.2095
     ],
-    "n": 281,
-    "n_accounts": 104
+    "n": 289,
+    "n_accounts": 106
    },
    "games_with_dip_ea_cov80": {
-    "share_acct": 0.9444,
-    "share_pooled": 0.9444,
+    "share_acct": 0.9615,
+    "share_pooled": 0.9583,
     "ci90": [
-     0.8333,
+     0.8846,
      1
     ],
-    "n": 18,
-    "n_accounts": 9
+    "n": 24,
+    "n_accounts": 13
    },
    "games_with_dip_ea_late_cov": {
-    "share_acct": 0.4654,
-    "share_pooled": 0.54,
+    "share_acct": 0.5367,
+    "share_pooled": 0.5965,
     "ci90": [
-     0.3385,
-     0.6192
+     0.4033,
+     0.6867
     ],
-    "n": 50,
-    "n_accounts": 26
+    "n": 57,
+    "n_accounts": 30
    }
   },
   "near": {
@@ -4727,112 +4739,112 @@
  "writes": {},
  "end": {
   "asc": {
-   "games": 318,
-   "accounts": 109,
-   "pieces": 1929,
+   "games": 341,
+   "accounts": 116,
+   "pieces": 2071,
    "proof_all_pieces": {
-    "share_acct": 0.6281,
-    "share_pooled": 0.6568,
+    "share_acct": 0.6268,
+    "share_pooled": 0.6538,
     "ci90": [
-     0.5928,
-     0.6627
+     0.59,
+     0.6562
     ],
-    "n": 1929,
-    "n_accounts": 109
+    "n": 2071,
+    "n_accounts": 116
    },
    "proof_damageable": {
-    "share_acct": 0.7172,
-    "share_pooled": 0.7543,
+    "share_acct": 0.7144,
+    "share_pooled": 0.7507,
     "ci90": [
-     0.6781,
-     0.7512
+     0.6763,
+     0.743
     ],
-    "n": 1567,
-    "n_accounts": 109
+    "n": 1681,
+    "n_accounts": 116
    },
    "proof_non_damageable": {
-    "share_acct": 0.2558,
-    "share_pooled": 0.2348,
+    "share_acct": 0.2576,
+    "share_pooled": 0.2359,
     "ci90": [
-     0.2071,
-     0.3292
+     0.1997,
+     0.3148
     ],
-    "n": 362,
-    "n_accounts": 108
+    "n": 390,
+    "n_accounts": 115
    },
    "greased_all": {
-    "share_acct": 0.2146,
-    "share_pooled": 0.2416,
+    "share_acct": 0.2149,
+    "share_pooled": 0.2429,
     "ci90": [
-     0.1783,
-     0.2502
+     0.1785,
+     0.2553
     ],
-    "n": 1929,
-    "n_accounts": 109
+    "n": 2071,
+    "n_accounts": 116
    },
    "greased_damageable": {
     "share_acct": 0.2039,
-    "share_pooled": 0.2342,
+    "share_pooled": 0.235,
     "ci90": [
-     0.1685,
-     0.2406
+     0.17,
+     0.2427
     ],
-    "n": 1567,
-    "n_accounts": 109
+    "n": 1681,
+    "n_accounts": 116
    },
    "blessed_all": {
-    "share_acct": 0.7407,
-    "share_pooled": 0.7631,
+    "share_acct": 0.7431,
+    "share_pooled": 0.762,
     "ci90": [
-     0.7117,
-     0.7766
+     0.7133,
+     0.7801
     ],
-    "n": 1929,
-    "n_accounts": 109
+    "n": 2071,
+    "n_accounts": 116
    },
    "cursed_all": {
-    "share_acct": 0.0337,
-    "share_pooled": 0.0285,
+    "share_acct": 0.0322,
+    "share_pooled": 0.0275,
     "ci90": [
-     0.0239,
-     0.0447
+     0.0217,
+     0.0431
     ],
-    "n": 1929,
-    "n_accounts": 109
+    "n": 2071,
+    "n_accounts": 116
    },
    "eroded_damageable": {
-    "share_acct": 0.0618,
-    "share_pooled": 0.0459,
+    "share_acct": 0.0613,
+    "share_pooled": 0.0464,
     "ci90": [
      0.0449,
-     0.0815
+     0.0771
     ],
-    "n": 1567,
-    "n_accounts": 109
+    "n": 1681,
+    "n_accounts": 116
    },
    "proof_or_grease_damageable": {
-    "share_acct": 0.759,
-    "share_pooled": 0.7837,
+    "share_acct": 0.7577,
+    "share_pooled": 0.7835,
     "ci90": [
-     0.7262,
-     0.7917
+     0.7234,
+     0.7839
     ],
-    "n": 1567,
-    "n_accounts": 109
+    "n": 1681,
+    "n_accounts": 116
    },
    "by_slot": {
     "body": {
-     "games_worn": 305,
-     "pieces": 305,
+     "games_worn": 327,
+     "pieces": 327,
      "damageable": 0,
      "proof_dmg": 0,
-     "proof_all": 85,
+     "proof_all": 92,
      "greased_dmg": 0,
-     "greased_all": 91,
-     "blessed": 239,
+     "greased_all": 99,
+     "blessed": 254,
      "proof_dmg_share_acct": null,
-     "greased_share_acct": 0.2734,
-     "blessed_share_acct": 0.749,
+     "greased_share_acct": 0.2775,
+     "blessed_share_acct": 0.7414,
      "mean_ench": 3.82,
      "ench_hist": [
       [
@@ -4849,11 +4861,11 @@
       ],
       [
        3,
-       23
+       27
       ],
       [
        4,
-       267
+       285
       ],
       [
        5,
@@ -4862,18 +4874,18 @@
      ]
     },
     "cloak": {
-     "games_worn": 315,
-     "pieces": 315,
-     "damageable": 315,
-     "proof_dmg": 282,
-     "proof_all": 282,
-     "greased_dmg": 87,
-     "greased_all": 87,
-     "blessed": 250,
-     "proof_dmg_share_acct": 0.8555,
-     "greased_share_acct": 0.2379,
-     "blessed_share_acct": 0.7569,
-     "mean_ench": 3.71,
+     "games_worn": 338,
+     "pieces": 338,
+     "damageable": 338,
+     "proof_dmg": 302,
+     "proof_all": 302,
+     "greased_dmg": 96,
+     "greased_all": 96,
+     "blessed": 269,
+     "proof_dmg_share_acct": 0.853,
+     "greased_share_acct": 0.244,
+     "blessed_share_acct": 0.7664,
+     "mean_ench": 3.72,
      "ench_hist": [
       [
        0,
@@ -4889,11 +4901,11 @@
       ],
       [
        3,
-       39
+       43
       ],
       [
        4,
-       246
+       265
       ],
       [
        5,
@@ -4910,18 +4922,18 @@
      ]
     },
     "shirt": {
-     "games_worn": 285,
-     "pieces": 285,
-     "damageable": 285,
-     "proof_dmg": 77,
-     "proof_all": 77,
-     "greased_dmg": 38,
-     "greased_all": 38,
-     "blessed": 200,
-     "proof_dmg_share_acct": 0.2911,
-     "greased_share_acct": 0.1021,
-     "blessed_share_acct": 0.7251,
-     "mean_ench": 4.29,
+     "games_worn": 307,
+     "pieces": 307,
+     "damageable": 307,
+     "proof_dmg": 79,
+     "proof_all": 79,
+     "greased_dmg": 39,
+     "greased_all": 39,
+     "blessed": 215,
+     "proof_dmg_share_acct": 0.2718,
+     "greased_share_acct": 0.095,
+     "blessed_share_acct": 0.7233,
+     "mean_ench": 4.3,
      "ench_hist": [
       [
        0,
@@ -4937,15 +4949,15 @@
       ],
       [
        3,
-       9
+       11
       ],
       [
        4,
-       164
+       174
       ],
       [
        5,
-       101
+       111
       ],
       [
        6,
@@ -4954,18 +4966,18 @@
      ]
     },
     "helm": {
-     "games_worn": 282,
-     "pieces": 282,
-     "damageable": 282,
-     "proof_dmg": 222,
-     "proof_all": 222,
-     "greased_dmg": 114,
-     "greased_all": 114,
-     "blessed": 194,
-     "proof_dmg_share_acct": 0.7029,
-     "greased_share_acct": 0.3754,
-     "blessed_share_acct": 0.6838,
-     "mean_ench": 4.33,
+     "games_worn": 302,
+     "pieces": 302,
+     "damageable": 302,
+     "proof_dmg": 236,
+     "proof_all": 236,
+     "greased_dmg": 123,
+     "greased_all": 123,
+     "blessed": 210,
+     "proof_dmg_share_acct": 0.7123,
+     "greased_share_acct": 0.3819,
+     "blessed_share_acct": 0.6977,
+     "mean_ench": 4.35,
      "ench_hist": [
       [
        -2,
@@ -4977,7 +4989,7 @@
       ],
       [
        0,
-       11
+       12
       ],
       [
        1,
@@ -4989,43 +5001,43 @@
       ],
       [
        3,
-       21
+       22
       ],
       [
        4,
-       149
+       160
       ],
       [
        5,
-       10
+       12
       ],
       [
        6,
-       39
+       40
       ],
       [
        7,
-       25
+       27
       ],
       [
        8,
-       12
+       14
       ]
      ]
     },
     "gloves": {
-     "games_worn": 312,
-     "pieces": 312,
-     "damageable": 312,
-     "proof_dmg": 268,
-     "proof_all": 268,
-     "greased_dmg": 50,
-     "greased_all": 50,
-     "blessed": 247,
-     "proof_dmg_share_acct": 0.7934,
-     "greased_share_acct": 0.1337,
-     "blessed_share_acct": 0.746,
-     "mean_ench": 3.79,
+     "games_worn": 334,
+     "pieces": 334,
+     "damageable": 334,
+     "proof_dmg": 287,
+     "proof_all": 287,
+     "greased_dmg": 54,
+     "greased_all": 54,
+     "blessed": 266,
+     "proof_dmg_share_acct": 0.8,
+     "greased_share_acct": 0.1367,
+     "blessed_share_acct": 0.7509,
+     "mean_ench": 3.8,
      "ench_hist": [
       [
        0,
@@ -5041,11 +5053,11 @@
       ],
       [
        3,
-       30
+       32
       ],
       [
        4,
-       250
+       270
       ],
       [
        5,
@@ -5054,22 +5066,22 @@
      ]
     },
     "boots": {
-     "games_worn": 316,
-     "pieces": 316,
-     "damageable": 316,
-     "proof_dmg": 287,
-     "proof_all": 287,
-     "greased_dmg": 65,
-     "greased_all": 65,
-     "blessed": 252,
+     "games_worn": 339,
+     "pieces": 339,
+     "damageable": 339,
+     "proof_dmg": 308,
+     "proof_all": 308,
+     "greased_dmg": 69,
+     "greased_all": 69,
+     "blessed": 268,
      "proof_dmg_share_acct": 0.8733,
-     "greased_share_acct": 0.1949,
-     "blessed_share_acct": 0.7926,
+     "greased_share_acct": 0.1838,
+     "blessed_share_acct": 0.7837,
      "mean_ench": 3.71,
      "ench_hist": [
       [
        0,
-       6
+       7
       ],
       [
        1,
@@ -5077,15 +5089,15 @@
       ],
       [
        2,
-       12
+       14
       ],
       [
        3,
-       33
+       34
       ],
       [
        4,
-       257
+       276
       ],
       [
        5,
@@ -5098,18 +5110,18 @@
      ]
     },
     "shield": {
-     "games_worn": 107,
-     "pieces": 107,
-     "damageable": 57,
-     "proof_dmg": 46,
-     "proof_all": 46,
-     "greased_dmg": 13,
-     "greased_all": 20,
-     "blessed": 88,
-     "proof_dmg_share_acct": 0.8028,
-     "greased_share_acct": 0.1827,
-     "blessed_share_acct": 0.7894,
-     "mean_ench": 3.73,
+     "games_worn": 116,
+     "pieces": 116,
+     "damageable": 61,
+     "proof_dmg": 50,
+     "proof_all": 50,
+     "greased_dmg": 14,
+     "greased_all": 22,
+     "blessed": 94,
+     "proof_dmg_share_acct": 0.8144,
+     "greased_share_acct": 0.1735,
+     "blessed_share_acct": 0.788,
+     "mean_ench": 3.74,
      "ench_hist": [
       [
        0,
@@ -5121,7 +5133,7 @@
       ],
       [
        2,
-       4
+       5
       ],
       [
        3,
@@ -5129,11 +5141,11 @@
       ],
       [
        4,
-       76
+       83
       ],
       [
        5,
-       7
+       8
       ],
       [
        6,
@@ -5143,48 +5155,48 @@
     }
    },
    "games_any_proof_dmg": {
-    "share_acct": 0.974,
-    "share_pooled": 0.9811,
+    "share_acct": 0.9756,
+    "share_pooled": 0.9824,
     "ci90": [
-     0.9541,
-     0.9908
+     0.9526,
+     0.9914
     ],
-    "n": 318,
-    "n_accounts": 109
+    "n": 341,
+    "n_accounts": 116
    },
    "games_any_grease": {
-    "share_acct": 0.5631,
-    "share_pooled": 0.5943,
+    "share_acct": 0.5852,
+    "share_pooled": 0.607,
     "ci90": [
-     0.4938,
-     0.6307
+     0.5196,
+     0.6603
     ],
-    "n": 318,
-    "n_accounts": 109
+    "n": 341,
+    "n_accounts": 116
    },
    "games_all_dmg_proof": {
-    "share_acct": 0.2574,
-    "share_pooled": 0.2484,
+    "share_acct": 0.2382,
+    "share_pooled": 0.2317,
     "ci90": [
-     0.2009,
-     0.3164
+     0.1757,
+     0.3016
     ],
-    "n": 318,
-    "n_accounts": 109
+    "n": 341,
+    "n_accounts": 116
    },
    "games_cloak_greased": {
-    "share_acct": 0.2379,
-    "share_pooled": 0.2762,
+    "share_acct": 0.244,
+    "share_pooled": 0.284,
     "ci90": [
-     0.1869,
-     0.2929
+     0.1979,
+     0.3079
     ],
-    "n": 315,
-    "n_accounts": 109
+    "n": 338,
+    "n_accounts": 116
    },
    "final_ench_by_magic": {
     "magic": {
-     "pieces": 1382,
+     "pieces": 1481,
      "hist": [
       [
        -2,
@@ -5196,7 +5208,7 @@
       ],
       [
        0,
-       27
+       29
       ],
       [
        1,
@@ -5204,15 +5216,15 @@
       ],
       [
        2,
-       37
+       39
       ],
       [
        3,
-       137
+       149
       ],
       [
        4,
-       1130
+       1213
       ],
       [
        5,
@@ -5227,11 +5239,11 @@
        5
       ]
      ],
-     "share_ge5": 0.019,
-     "share_eq4": 0.818
+     "share_ge5": 0.018,
+     "share_eq4": 0.819
     },
     "plain": {
-     "pieces": 433,
+     "pieces": 466,
      "hist": [
       [
        0,
@@ -5247,31 +5259,31 @@
       ],
       [
        3,
-       18
+       20
       ],
       [
        4,
-       203
+       217
       ],
       [
        5,
-       118
+       130
       ],
       [
        6,
-       40
+       41
       ],
       [
        7,
-       22
+       24
       ],
       [
        8,
-       12
+       14
       ]
      ],
-     "share_ge5": 0.443,
-     "share_eq4": 0.469
+     "share_ge5": 0.448,
+     "share_eq4": 0.466
     }
    }
   },
@@ -5816,39 +5828,39 @@
  "origin": {
   "ascended": {
    "transformations": {
-    "grease/gained/grease_applied": 58,
-    "grease/gained/unexplained": 11,
-    "grease/gained/wish_nearby": 6,
-    "grease/lost/grease_applied": 4,
-    "grease/lost/unexplained": 58,
-    "proof/gained/confused_destroy_armor": 34,
-    "proof/gained/confused_enchant_armor": 35,
-    "proof/gained/unexplained": 18,
+    "grease/gained/grease_applied": 67,
+    "grease/gained/unexplained": 23,
+    "grease/gained/wish_nearby": 7,
+    "grease/lost/grease_applied": 6,
+    "grease/lost/unexplained": 68,
+    "proof/gained/confused_destroy_armor": 38,
+    "proof/gained/confused_enchant_armor": 43,
+    "proof/gained/unexplained": 20,
     "proof/lost/unexplained": 9
    },
    "arrivals_with_mark": {
-    "other/-/greased": 59,
-    "other/proof/-": 157,
-    "other/proof/greased": 19,
-    "wish/-/greased": 36,
+    "other/-/greased": 80,
+    "other/proof/-": 192,
+    "other/proof/greased": 21,
+    "wish/-/greased": 44,
     "wish/proof/-": 2,
-    "wish/proof/greased": 3
+    "wish/proof/greased": 5
    },
    "cause_T_median": {
-    "grease/T": 50758.0,
-    "proof/T": 43290
+    "grease/T": 48863.0,
+    "proof/T": 43014
    },
    "cause_D_median": {
-    "grease/D": 22.5,
+    "grease/D": 24.0,
     "proof/D": 10
    },
    "cause_XL_median": {
-    "grease/XL": 18.0,
+    "grease/XL": 20.0,
     "proof/XL": 17
    },
    "games_with_transformation": {
-    "proof": 37,
-    "grease": 30
+    "proof": 42,
+    "grease": 35
    }
   },
   "near": {
@@ -5918,68 +5930,69 @@
  },
  "grease": {
   "ascended": {
-   "applications_armor": 230,
-   "applications_other": 407,
+   "applications_armor": 270,
+   "applications_other": 455,
    "by_slot": {
-    "cloak": 84,
+    "cloak": 102,
     "gloves": 17,
-    "helm": 75,
+    "helm": 93,
     "shield": 9,
     "boots": 25,
     "body": 13,
-    "shirt": 7
+    "shirt": 7,
+    "amulet": 4
    },
-   "games_with_armor_grease": 48,
-   "games_with_any_grease": 55,
+   "games_with_armor_grease": 52,
+   "games_with_any_grease": 60,
    "rate_armor_per10k": {
-    "events": 230,
-    "covered_turns": 2026251,
-    "per10k_pooled": 1.135,
-    "per10k_acct": 1.397,
+    "events": 270,
+    "covered_turns": 2342041,
+    "per10k_pooled": 1.153,
+    "per10k_acct": 1.155,
     "ci90": [
-     0.686,
-     2.386
+     0.651,
+     1.893
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
-   "T_median": 51321.0,
-   "dlvl_median": 10.0,
+   "T_median": 50305.0,
+   "dlvl_median": 11.0,
    "xl_median": 16,
-   "slip_events": 152,
-   "games_with_slip": 44,
+   "slip_events": 167,
+   "games_with_slip": 48,
    "slip_by_item": {
     "cloak of": 26,
+    "cloak of protection": 24,
     "robe": 23,
-    "cloak of protection": 22,
+    "cloak of magic resistance": 23,
     "cloak of magic": 15,
     "helm of": 14,
-    "cloak of magic resistance": 11,
     "elven cloak": 11,
     "cloak of displacement": 4
    },
    "slip_rate_per10k": {
-    "events": 151,
-    "covered_turns": 2026251,
-    "per10k_pooled": 0.745,
-    "per10k_acct": 1.359,
+    "events": 166,
+    "covered_turns": 2342041,
+    "per10k_pooled": 0.709,
+    "per10k_acct": 1.202,
     "ci90": [
-     0.759,
-     2.023
+     0.719,
+     1.776
     ],
-    "n_games": 271,
-    "n_accounts": 87
+    "n_games": 279,
+    "n_accounts": 89
    },
-   "grease_off_events": 160,
+   "grease_off_events": 176,
    "other_examples": {
-    "wand of death": 19,
-    "bag of holding": 17,
+    "wand of death": 21,
+    "bag of holding": 20,
+    "Amulet of Yendor named real": 17,
     "wand of teleportation": 16,
     "can of grease": 16,
-    "ring of increase damage": 14,
-    "skeleton key": 12,
-    "Mitre of Holiness": 11,
-    "unicorn horn": 11
+    "unicorn horn": 15,
+    "lizard corpse": 15,
+    "towel": 14
    }
   },
   "near": {
@@ -6115,178 +6128,178 @@
   "ascended": {
    "0-10k": {
     "body": {
-     "n_games": 70,
-     "mean_acct": 0.43,
-     "share_ge3": 0.07,
-     "share_ge4": 0.06
+     "n_games": 74,
+     "mean_acct": 0.47,
+     "share_ge3": 0.08,
+     "share_ge4": 0.07
     },
     "cloak": {
-     "n_games": 64,
-     "mean_acct": 0.2,
+     "n_games": 68,
+     "mean_acct": 0.19,
      "share_ge3": 0.06,
      "share_ge4": 0.03
     },
     "shirt": {
-     "n_games": 13,
+     "n_games": 15,
      "mean_acct": 0,
      "share_ge3": 0,
      "share_ge4": 0
     },
     "helm": {
-     "n_games": 61,
-     "mean_acct": 0.15,
-     "share_ge3": 0.07,
-     "share_ge4": 0.03
+     "n_games": 64,
+     "mean_acct": 0.22,
+     "share_ge3": 0.08,
+     "share_ge4": 0.05
     },
     "gloves": {
-     "n_games": 32,
+     "n_games": 33,
      "mean_acct": 0.43,
      "share_ge3": 0.03,
      "share_ge4": 0.03
     },
     "boots": {
-     "n_games": 62,
+     "n_games": 66,
      "mean_acct": 0.19,
-     "share_ge3": 0.03,
+     "share_ge3": 0.05,
      "share_ge4": 0.02
     },
     "shield": {
-     "n_games": 35,
-     "mean_acct": 0.93,
-     "share_ge3": 0.29,
+     "n_games": 37,
+     "mean_acct": 0.92,
+     "share_ge3": 0.27,
      "share_ge4": 0
     }
    },
    "10-30k": {
     "body": {
-     "n_games": 29,
-     "mean_acct": 1.7,
-     "share_ge3": 0.28,
-     "share_ge4": 0.17
+     "n_games": 35,
+     "mean_acct": 1.85,
+     "share_ge3": 0.29,
+     "share_ge4": 0.2
     },
     "cloak": {
-     "n_games": 28,
-     "mean_acct": 1.39,
-     "share_ge3": 0.29,
+     "n_games": 34,
+     "mean_acct": 1.3,
+     "share_ge3": 0.26,
      "share_ge4": 0.21
     },
     "shirt": {
-     "n_games": 7,
-     "mean_acct": 2.08,
-     "share_ge3": 0.57,
-     "share_ge4": 0.57
+     "n_games": 10,
+     "mean_acct": 2.39,
+     "share_ge3": 0.6,
+     "share_ge4": 0.6
     },
     "helm": {
-     "n_games": 27,
-     "mean_acct": 2.0,
-     "share_ge3": 0.3,
-     "share_ge4": 0.22
+     "n_games": 33,
+     "mean_acct": 2.25,
+     "share_ge3": 0.33,
+     "share_ge4": 0.27
     },
     "gloves": {
-     "n_games": 26,
-     "mean_acct": 1.08,
-     "share_ge3": 0.23,
-     "share_ge4": 0.08
+     "n_games": 32,
+     "mean_acct": 1.06,
+     "share_ge3": 0.22,
+     "share_ge4": 0.09
     },
     "boots": {
-     "n_games": 33,
-     "mean_acct": 0.94,
-     "share_ge3": 0.15,
-     "share_ge4": 0.09
+     "n_games": 39,
+     "mean_acct": 1.25,
+     "share_ge3": 0.18,
+     "share_ge4": 0.13
     },
     "shield": {
-     "n_games": 23,
-     "mean_acct": 1.21,
-     "share_ge3": 0.17,
-     "share_ge4": 0.09
+     "n_games": 27,
+     "mean_acct": 1.35,
+     "share_ge3": 0.22,
+     "share_ge4": 0.15
     }
    },
    "30-50k": {
     "body": {
-     "n_games": 39,
-     "mean_acct": 3.53,
-     "share_ge3": 0.87,
-     "share_ge4": 0.74
+     "n_games": 46,
+     "mean_acct": 3.62,
+     "share_ge3": 0.89,
+     "share_ge4": 0.76
     },
     "cloak": {
-     "n_games": 44,
-     "mean_acct": 2.86,
-     "share_ge3": 0.7,
-     "share_ge4": 0.59
+     "n_games": 50,
+     "mean_acct": 2.93,
+     "share_ge3": 0.72,
+     "share_ge4": 0.62
     },
     "shirt": {
-     "n_games": 29,
-     "mean_acct": 4.05,
-     "share_ge3": 0.93,
-     "share_ge4": 0.93
+     "n_games": 34,
+     "mean_acct": 4.09,
+     "share_ge3": 0.94,
+     "share_ge4": 0.91
     },
     "helm": {
-     "n_games": 37,
-     "mean_acct": 3.94,
-     "share_ge3": 0.81,
-     "share_ge4": 0.73
+     "n_games": 42,
+     "mean_acct": 4.0,
+     "share_ge3": 0.83,
+     "share_ge4": 0.76
     },
     "gloves": {
-     "n_games": 43,
-     "mean_acct": 3.15,
-     "share_ge3": 0.74,
-     "share_ge4": 0.65
+     "n_games": 50,
+     "mean_acct": 3.14,
+     "share_ge3": 0.76,
+     "share_ge4": 0.68
     },
     "boots": {
-     "n_games": 43,
-     "mean_acct": 2.8,
-     "share_ge3": 0.72,
-     "share_ge4": 0.53
+     "n_games": 49,
+     "mean_acct": 2.81,
+     "share_ge3": 0.71,
+     "share_ge4": 0.55
     },
     "shield": {
-     "n_games": 12,
-     "mean_acct": 3.25,
+     "n_games": 16,
+     "mean_acct": 3.21,
      "share_ge3": 0.75,
-     "share_ge4": 0.58
+     "share_ge4": 0.62
     }
    },
    "50k+": {
     "body": {
-     "n_games": 67,
-     "mean_acct": 3.77,
-     "share_ge3": 0.94,
+     "n_games": 72,
+     "mean_acct": 3.76,
+     "share_ge3": 0.93,
      "share_ge4": 0.85
     },
     "cloak": {
-     "n_games": 69,
-     "mean_acct": 3.53,
-     "share_ge3": 0.91,
+     "n_games": 74,
+     "mean_acct": 3.54,
+     "share_ge3": 0.92,
      "share_ge4": 0.77
     },
     "shirt": {
-     "n_games": 61,
-     "mean_acct": 4.33,
+     "n_games": 66,
+     "mean_acct": 4.29,
      "share_ge3": 0.98,
-     "share_ge4": 0.95
+     "share_ge4": 0.94
     },
     "helm": {
-     "n_games": 64,
-     "mean_acct": 4.42,
+     "n_games": 68,
+     "mean_acct": 4.43,
      "share_ge3": 0.88,
-     "share_ge4": 0.8
+     "share_ge4": 0.81
     },
     "gloves": {
-     "n_games": 68,
-     "mean_acct": 3.66,
-     "share_ge3": 0.93,
+     "n_games": 73,
+     "mean_acct": 3.65,
+     "share_ge3": 0.92,
      "share_ge4": 0.84
     },
     "boots": {
-     "n_games": 70,
+     "n_games": 75,
      "mean_acct": 3.46,
-     "share_ge3": 0.86,
+     "share_ge3": 0.85,
      "share_ge4": 0.8
     },
     "shield": {
-     "n_games": 25,
-     "mean_acct": 3.6,
-     "share_ge3": 0.84,
-     "share_ge4": 0.8
+     "n_games": 28,
+     "mean_acct": 3.52,
+     "share_ge3": 0.82,
+     "share_ge4": 0.79
     }
    }
   },
@@ -6649,37 +6662,37 @@
  },
  "visible_end": {
   "ascended": {
-   "games_with_rows": 184,
-   "pieces": 828,
+   "games_with_rows": 191,
+   "pieces": 876,
    "proof_dmg": {
-    "share_acct": 0.4797,
-    "share_pooled": 0.5163,
+    "share_acct": 0.4818,
+    "share_pooled": 0.5189,
     "ci90": [
-     0.4104,
-     0.5525
+     0.4131,
+     0.556
     ],
-    "n": 676,
-    "n_accounts": 77
+    "n": 713,
+    "n_accounts": 78
    },
    "greased_all": {
-    "share_acct": 0.1663,
-    "share_pooled": 0.2065,
+    "share_acct": 0.1702,
+    "share_pooled": 0.21,
     "ci90": [
-     0.1243,
-     0.213
+     0.127,
+     0.2206
     ],
-    "n": 828,
-    "n_accounts": 80
+    "n": 876,
+    "n_accounts": 81
    },
    "greased_dmg": {
-    "share_acct": 0.164,
-    "share_pooled": 0.1864,
+    "share_acct": 0.1686,
+    "share_pooled": 0.1907,
     "ci90": [
-     0.1204,
-     0.2114
+     0.1254,
+     0.2168
     ],
-    "n": 676,
-    "n_accounts": 77
+    "n": 713,
+    "n_accounts": 78
    }
   },
   "near": {

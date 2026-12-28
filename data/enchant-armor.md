@@ -6,7 +6,7 @@ Built from message scans of NAO recordings (`tools/enchant_armor_*.py`), checked
 
 | group | games | accounts | covered turns | games with 80%+ of turns recorded | games recorded from the start |
 |---|---|---|---|---|---|
-| ascenders | 281 | 104 | 2,031,940 | 12 | 121 |
+| ascenders | 289 | 106 | 2,347,730 | 17 | 126 |
 | near-ascenders | 265 | 155 | 973,064 | 9 | 98 |
 | ordinary play | 3669 | 659 | 8,541,257 | 2070 | 3161 |
 
@@ -28,11 +28,11 @@ The recordings are fragments. Ascenders: on average 13% of each game is recorded
 
 | turn window | ascenders | near | ordinary |
 |---|---|---|---|
-| 0-3000 | 0.631 / 0.546 (121 games) | 0.507 / 0.509 (99 games) | 0.483 / 0.533 (3316 games) |
-| 3000-10000 | 0.699 / 0.623 (76 games) | 1.516 / 3.011 (63 games) | 0.361 / 0.43 (1112 games) |
-| 10000-30000 | 3.112 / 7.042 (46 games) | 4.304 / 6.615 (66 games) | 0.349 / 0.557 (183 games) |
-| 30000-end | 6.78 / 6.853 (162 games) | 3.798 / 2.533 (118 games) | 0.498 / 0.446 (6 games) |
-| 0-end | 3.766 / 5.079 (271 games) | 2.558 / 2.821 (257 games) | 0.438 / 0.509 (3572 games) |
+| 0-3000 | 0.632 / 0.546 (126 games) | 0.507 / 0.509 (99 games) | 0.483 / 0.533 (3316 games) |
+| 3000-10000 | 0.711 / 0.647 (81 games) | 1.516 / 3.011 (63 games) | 0.361 / 0.43 (1112 games) |
+| 10000-30000 | 2.992 / 6.448 (52 games) | 4.304 / 6.615 (66 games) | 0.349 / 0.557 (183 games) |
+| 30000-end | 6.697 / 6.569 (170 games) | 3.798 / 2.533 (118 games) | 0.498 / 0.446 (6 games) |
+| 0-end | 3.804 / 4.908 (279 games) | 2.558 / 2.821 (257 games) | 0.438 / 0.509 (3572 games) |
 
 Ascenders read about 0.6 per 10k turns early (like ordinary play) and about 7 per 10k after turn 30,000: ten times the ordinary rate.
 
@@ -42,9 +42,9 @@ Reads whose enchantment before is confirmed by the next inventory text. Expected
 
 | enchantment before | group | reads (accounts) | observed mean gain | all uncursed | all blessed |
 |---|---|---|---|---|---|
-| 0 | ascenders | 64 (19) | 2.19 | 1.69 | 2.19 |
-| 1-2 | ascenders | 84 (24) | 1.5 | 1.17 | 1.67 |
-| 3 | ascenders | 72 (23) | 1.08 | 0.48 | 1.11 |
+| 0 | ascenders | 84 (23) | 2.18 | 1.68 | 2.18 |
+| 1-2 | ascenders | 111 (26) | 1.53 | 1.14 | 1.64 |
+| 3 | ascenders | 94 (25) | 1.07 | 0.46 | 1.1 |
 | 0 | near-ascenders | 7 (6) | 1.71 | 1.64 | 2.14 |
 | <=-1 | ordinary play | 8 (8) | 2 | 1.94 | 2.44 |
 | 0 | ordinary play | 145 (91) | 1.9 | 1.82 | 2.32 |
@@ -55,27 +55,27 @@ Reads whose enchantment before is confirmed by the next inventory text. Expected
 
 | group | reads | certain (gain beyond what uncursed can give) | any evidence (certain, holy-water dip, inventory row, altar flash) | maximum-likelihood share blessed (n confirmed reads) | same, enchantment +0 to +2 |
 |---|---|---|---|---|---|
-| ascenders | 760 | 11% | 85% | 93% (84% to 100%) (226) | 82% (148) |
+| ascenders | 888 | 13% | 87% | 95% (92% to 100%) (295) | 88% (195) |
 | near-ascenders | 246 | 6% | 62% | 100% (32% to 100%) (13) | 90% (10) |
 | ordinary play | 355 | 5% | 12% | 20% (13% to 27%) (258) | 23% (225) |
 
-Near-ascender numbers rest on 13 confirmed reads: too few. At +3, 71 of 73 ascender reads gained 1 or more (a blessed scroll always does on magic armor); ordinary play 20 of 25.
+Near-ascender numbers rest on 13 confirmed reads: too few. At +3, 93 of 95 ascender reads gained 1 or more (a blessed scroll always does on magic armor); ordinary play 20 of 25.
 
 ### Blessing the scrolls first
 
 | group | holy-water dips of enchant armor scrolls per 10k turns | games with one (all games) | games with one, 10k+ recorded turns | marker write prompts for enchant armor per 10k |
 |---|---|---|---|---|
-| ascenders | 0.617 (1.713 scrolls) | 12.9% | 47% | 2.023 |
+| ascenders | 0.662 (1.917 scrolls) | 14.6% | 54% | 1.883 |
 | near-ascenders | 0.416 (1.133 scrolls) | 5.4% | 16% | 1.227 |
 | ordinary play | 0.014 (0.026 scrolls) | 0.5% | 3% | 0.001 |
 
-Ascenders also dip blank paper (0.405 per 10k turns) before writing. No amber (unholy) dips of these scrolls were seen. Many ascender scrolls are written with a magic marker, and a dip of the blank paper blesses what is written.
+Ascenders also dip blank paper (0.384 per 10k turns) before writing. No amber (unholy) dips of these scrolls were seen. Many ascender scrolls are written with a magic marker, and a dip of the blank paper blesses what is written.
 
 ### Safe or risky
 
 | group | reads with enchantment known | at +0..+3 | at +4 or more (strict: not chained, not elven) | evaporations seen |
 |---|---|---|---|---|
-| ascenders | 429 | 348 | 35 (1 evaporated) | 5 |
+| ascenders | 531 | 431 | 45 (1 evaporated) | 5 |
 | near-ascenders | 79 | 68 | 6 (0 evaporated) | 3 |
 | ordinary play | 337 | 316 | 10 (4 evaporated) | 5 |
 
@@ -85,7 +85,7 @@ Most reads are on pieces at +0 to +3. Ascender reads recorded as starting at +4 
 
 | group | golden-shield reads (enchant armor) | purple glows (confused destroy armor) | share of all armor-scroll reads | games with either | median turn / Dlvl / XL of golden reads |
 |---|---|---|---|---|---|
-| ascenders | 78 | 130 | 21% | 52 | 40324.5 / 10.0 / 15.5 |
+| ascenders | 91 | 159 | 22% | 60 | 40319 / 10 / 15 |
 | near-ascenders | 45 | 31 | 23% | 9 | 24259 / 28.0 / 15 |
 | ordinary play | 8 | 2 | 3% | 8 | 4265.0 / 5.5 / 6.5 |
 
@@ -95,31 +95,31 @@ Most reads are on pieces at +0 to +3. Ascender reads recorded as starting at +4 
 
 | slot | ascender reads | share of reads (account-weighted) | sessions (reads per session) | blessed-evidence reads | near reads | ordinary reads |
 |---|---|---|---|---|---|---|
-| cloak | 172 | 25% | 94 (1.83) | 141 of 172 | 47 | 146 |
-| body | 75 | 8% | 42 (1.79) | 68 of 72 | 32 | 76 |
-| shirt | 51 | 9% | 31 (1.65) | 41 of 51 | 31 | 8 |
-| helm | 175 | 19% | 72 (2.43) | 141 of 175 | 46 | 38 |
-| gloves | 128 | 18% | 73 (1.75) | 106 of 128 | 42 | 41 |
-| boots | 120 | 18% | 66 (1.82) | 107 of 120 | 41 | 36 |
-| shield | 42 | 3% | 16 (2.62) | 42 of 42 | 11 | 32 |
+| cloak | 194 | 25% | 111 (1.75) | 162 of 194 | 47 | 146 |
+| body | 86 | 9% | 51 (1.69) | 79 of 83 | 32 | 76 |
+| shirt | 70 | 10% | 42 (1.67) | 60 of 70 | 31 | 8 |
+| helm | 189 | 17% | 81 (2.33) | 155 of 189 | 46 | 38 |
+| gloves | 150 | 18% | 88 (1.7) | 128 of 150 | 42 | 41 |
+| boots | 145 | 18% | 84 (1.73) | 131 of 145 | 41 | 36 |
+| shield | 57 | 4% | 18 (3.17) | 57 of 57 | 11 | 32 |
 
-Only 38 ascender accounts contribute reads with a slot. A session is consecutive reads of one slot within 80 turns.
+Only 41 ascender accounts contribute reads with a slot. A session is consecutive reads of one slot within 80 turns.
 
 ### First read, second read (games with any ascender read seen; from-start games in brackets)
 
-- first read: all {"shield": 3, "cloak": 19, "boots": 12, "shirt": 6, "helm": 18, "gloves": 6, "body": 8} [from start {"shield": 1, "cloak": 11, "helm": 11, "boots": 4, "body": 2, "shirt": 3, "gloves": 1}]
-- second read: all {"body": 5, "gloves": 10, "cloak": 13, "boots": 10, "helm": 18, "shirt": 6} [from start {"body": 1, "cloak": 7, "boots": 4, "helm": 10, "shirt": 4, "gloves": 1}]
-- first read with blessed evidence: all {"shield": 3, "cloak": 14, "boots": 10, "shirt": 5, "helm": 16, "gloves": 8, "body": 9} [from start {"shield": 1, "cloak": 6, "helm": 10, "boots": 3, "body": 2, "shirt": 2, "gloves": 2}]
-- games: 72 (38 accounts); from start: 33 (18 accounts); ordinary first read: {"cloak": 104, "body": 62, "shield": 22, "boots": 23, "gloves": 30, "helm": 27, "shirt": 4}
+- first read: all {"shield": 4, "cloak": 20, "boots": 13, "shirt": 7, "helm": 19, "gloves": 6, "body": 10} [from start {"shield": 1, "cloak": 12, "helm": 12, "boots": 5, "body": 3, "shirt": 4, "gloves": 1}]
+- second read: all {"body": 6, "gloves": 11, "cloak": 14, "boots": 12, "helm": 18, "shirt": 7, "shield": 1} [from start {"body": 2, "cloak": 8, "boots": 5, "helm": 10, "shirt": 5, "gloves": 2}]
+- first read with blessed evidence: all {"shield": 4, "cloak": 15, "boots": 11, "shirt": 6, "helm": 17, "gloves": 8, "body": 11} [from start {"shield": 1, "cloak": 7, "helm": 11, "boots": 4, "body": 3, "shirt": 3, "gloves": 2}]
+- games: 79 (41 accounts); from start: 38 (21 accounts); ordinary first read: {"cloak": 104, "body": 62, "shield": 22, "boots": 23, "gloves": 30, "helm": 27, "shirt": 4}
 
 ### Enchantment of the worn piece by slot over time (ascenders; mean enchantment, share at +4 or more; games)
 
 | window | cloak | body | shirt | helm | gloves | boots | shield |
 |---|---|---|---|---|---|---|---|
-| 0-10k | 0.2, 3% (64) | 0.43, 6% (70) | 0, 0% (13) | 0.15, 3% (61) | 0.43, 3% (32) | 0.19, 2% (62) | 0.93, 0% (35) |
-| 10-30k | 1.39, 21% (28) | 1.7, 17% (29) | 2.08, 57% (7) | 2.0, 22% (27) | 1.08, 8% (26) | 0.94, 9% (33) | 1.21, 9% (23) |
-| 30-50k | 2.86, 59% (44) | 3.53, 74% (39) | 4.05, 93% (29) | 3.94, 73% (37) | 3.15, 65% (43) | 2.8, 53% (43) | 3.25, 58% (12) |
-| 50k+ | 3.53, 77% (69) | 3.77, 85% (67) | 4.33, 95% (61) | 4.42, 80% (64) | 3.66, 84% (68) | 3.46, 80% (70) | 3.6, 80% (25) |
+| 0-10k | 0.19, 3% (68) | 0.47, 7% (74) | 0, 0% (15) | 0.22, 5% (64) | 0.43, 3% (33) | 0.19, 2% (66) | 0.92, 0% (37) |
+| 10-30k | 1.3, 21% (34) | 1.85, 20% (35) | 2.39, 60% (10) | 2.25, 27% (33) | 1.06, 9% (32) | 1.25, 13% (39) | 1.35, 15% (27) |
+| 30-50k | 2.93, 62% (50) | 3.62, 76% (46) | 4.09, 91% (34) | 4.0, 76% (42) | 3.14, 68% (50) | 2.81, 55% (49) | 3.21, 62% (16) |
+| 50k+ | 3.54, 77% (74) | 3.76, 85% (72) | 4.29, 94% (66) | 4.43, 81% (68) | 3.65, 84% (73) | 3.46, 80% (75) | 3.52, 79% (28) |
 
 This is the most robust evidence on order, because it needs inventory rows, not whole games: helm and shirt reach +4 first, then body armor and gloves, cloak and boots last. Pairwise first-read comparisons inside games (data/enchant-armor.json, order.pairwise_first_read) agree only loosely (helm before gloves 76%, boots before body 75%), from 5 to 25 games per pair.
 
@@ -127,13 +127,13 @@ This is the most robust evidence on order, because it needs inventory rows, not 
 
 | group | reads | take-off in 60 turns before | 4+ different slots taken off | put-on in 150 turns after | reads with only the target worn (of reads with a known worn set) |
 |---|---|---|---|---|---|
-| ascenders | 763 | 98% | 83% | 97% | 82 of 254 |
+| ascenders | 891 | 98% | 83% | 97% | 104 of 342 |
 | near-ascenders | 250 | 88% | 73% | 85% | 10 of 26 |
 | ordinary play | 377 | 28% | 5% | 25% | 145 of 356 |
 
-Ascenders strip: 98% of reads follow a take-off, 72% follow take-offs of five or more slots, and 123 of 126 body or shirt reads follow a cloak take-off. Ordinary players mostly read dressed: 273 of 377 have no take-off, and the cloak gets 144 of 208 reads when worn (random expectation 158.7).
+Ascenders strip: 98% of reads follow a take-off, 72% follow take-offs of five or more slots, and 152 of 156 body or shirt reads follow a cloak take-off. Ordinary players mostly read dressed: 273 of 377 have no take-off, and the cloak gets 144 of 208 reads when worn (random expectation 158.7).
 
-Reasons seen in the numbers: plain (non-magic) pieces gain more per scroll (shirt 2.14, plain helm 1.81, against magic helm 1.3, magic boots 1.45, magic gloves 1.35, DSM body 1.27 mean gain), so scrolls go first where they pay most; body armor and shirt need the cloak (and body armor) removed; the +3 to +4 step on magic pieces needs a blessed scroll.
+Reasons seen in the numbers: plain (non-magic) pieces gain more per scroll (shirt 2.22, plain helm 1.88, against magic helm 1.35, magic boots 1.53, magic gloves 1.35, DSM body 1.29 mean gain), so scrolls go first where they pay most; body armor and shirt need the cloak (and body armor) removed; the +3 to +4 step on magic pieces needs a blessed scroll.
 
 ## 3. Erodeproofing
 
@@ -142,63 +142,63 @@ Reasons seen in the numbers: plain (non-magic) pieces gain more per scroll (shir
 | measure | ascenders | near-ascenders |
 |---|---|---|
 | proofed, all worn pieces | 63% (59% to 66%) | 35% (32% to 39%) |
-| proofed, damageable pieces | 72% (68% to 75%) | 39% (35% to 43%) |
-| proofed, non-damageable (DSM, mithril, silver) | 26% (21% to 33%) | 20% (16% to 25%) |
+| proofed, damageable pieces | 71% (68% to 74%) | 39% (35% to 43%) |
+| proofed, non-damageable (DSM, mithril, silver) | 26% (20% to 31%) | 20% (16% to 25%) |
 | eroded (rusty etc.), damageable | 6% (4% to 8%) | 24% (21% to 27%) |
-| games with at least one proofed damageable piece | 97% (95% to 99%) | 61% (56% to 65%) |
-| games with every damageable piece proofed | 26% (20% to 32%) | 12% (9% to 16%) |
+| games with at least one proofed damageable piece | 98% (95% to 99%) | 61% (56% to 65%) |
+| games with every damageable piece proofed | 24% (18% to 30%) | 12% (9% to 16%) |
 | worn pieces blessed | 74% (71% to 78%) | 56% (53% to 60%) |
 
-Ascenders: 318 games, 109 accounts, 1929 pieces; near-ascenders: 358 games, 196 accounts, 1845 pieces. From recordings (what is shown on screen, ordinary play included): ordinary proofed damageable pieces 7%, ascenders 48%, near 13%. Ordinary figures understate (the flag shows only once learned).
+Ascenders: 341 games, 116 accounts, 2071 pieces; near-ascenders: 358 games, 196 accounts, 1845 pieces. From recordings (what is shown on screen, ordinary play included): ordinary proofed damageable pieces 7%, ascenders 48%, near 13%. Ordinary figures understate (the flag shows only once learned).
 
 | slot | ascender proofed (damageable) | near proofed | ascender blessed | ascender mean enchantment |
 |---|---|---|---|---|
-| cloak | 86% (315) | 48% (314) | 76% | 3.71 |
-| body | - (0) | 5% (10) | 75% | 3.82 |
-| shirt | 29% (285) | 25% (149) | 73% | 4.29 |
-| helm | 70% (282) | 37% (312) | 68% | 4.33 |
-| gloves | 79% (312) | 42% (316) | 75% | 3.79 |
-| boots | 87% (316) | 51% (308) | 79% | 3.71 |
-| shield | 80% (57) | 19% (70) | 79% | 3.73 |
+| cloak | 85% (338) | 48% (314) | 77% | 3.72 |
+| body | - (0) | 5% (10) | 74% | 3.82 |
+| shirt | 27% (307) | 25% (149) | 72% | 4.3 |
+| helm | 71% (302) | 37% (312) | 70% | 4.35 |
+| gloves | 80% (334) | 42% (316) | 75% | 3.8 |
+| boots | 87% (339) | 51% (308) | 78% | 3.71 |
+| shield | 81% (61) | 19% (70) | 79% | 3.74 |
 
-Final enchantment: ascenders' magic pieces end at +4 in 82% of cases (+5 or more 2%); plain pieces +4 in 47% and +5 or more in 44%. Near-ascenders: magic 40% at +4, plain 15% at +5 or more.
+Final enchantment: ascenders' magic pieces end at +4 in 82% of cases (+5 or more 2%); plain pieces +4 in 47% and +5 or more in 45%. Near-ascenders: magic 40% at +4, plain 15% at +5 or more.
 
 ### How it was obtained (transformations seen: a piece shown unmarked, later marked, inside 3,000 turns)
 
-- ascenders: {"proof/gained/confused_destroy_armor": 34, "proof/gained/confused_enchant_armor": 35, "proof/gained/unexplained": 18, "proof/lost/unexplained": 9}; median turn of the cause 43290
+- ascenders: {"proof/gained/confused_destroy_armor": 38, "proof/gained/confused_enchant_armor": 43, "proof/gained/unexplained": 20, "proof/lost/unexplained": 9}; median turn of the cause 43014
 - near-ascenders: {"proof/gained/confused_destroy_armor": 5, "proof/gained/confused_enchant_armor": 5, "proof/lost/confused_enchant_armor": 2, "proof/lost/unexplained": 1}; median turn of the cause 24231.0
 - ordinary play: {"proof/gained/confused_enchant_armor": 4, "proof/gained/unexplained": 2}; median turn of the cause 4115.0
 
-Ascenders: proofing came from a confused enchant armor read (golden shield) and a confused destroy armor read (purple glow) in about equal parts, at median turn about 43,000, Dlvl 10, XL 17. Wishes were not seen as a source of proofing (arrivals of marked armor within 12 turns of a wish prompt: {"other/-/greased": 59, "other/proof/-": 157, "other/proof/greased": 19, "wish/-/greased": 36, "wish/proof/-": 2, "wish/proof/greased": 3}). Purple glows were never followed by a loss of proofing, so those scrolls were cursed.
+Ascenders: proofing came from a confused enchant armor read (golden shield) and a confused destroy armor read (purple glow) in about equal parts, at median turn about 43,000, Dlvl 10, XL 17. Wishes were not seen as a source of proofing (arrivals of marked armor within 12 turns of a wish prompt: {"other/-/greased": 80, "other/proof/-": 192, "other/proof/greased": 21, "wish/-/greased": 44, "wish/proof/-": 2, "wish/proof/greased": 5}). Purple glows were never followed by a loss of proofing, so those scrolls were cursed.
 
 ## 4. Grease
 
 | measure | ascenders | near-ascenders |
 |---|---|---|
-| greased, all worn pieces (dumplog) | 21% (18% to 25%) | 16% (13% to 18%) |
-| games with at least one greased piece | 56% (49% to 63%) | 44% (39% to 49%) |
-| games with greased cloak (of those wearing one) | 24% (19% to 29%) | 18% (14% to 23%) |
+| greased, all worn pieces (dumplog) | 21% (18% to 26%) | 16% (13% to 18%) |
+| games with at least one greased piece | 59% (52% to 66%) | 44% (39% to 49%) |
+| games with greased cloak (of those wearing one) | 24% (20% to 31%) | 18% (14% to 23%) |
 | greased pieces seen on screen (ordinary 0.7%) | 17% | 8% |
 
 | slot | ascender greased | near greased |
 |---|---|---|
 | cloak | 24% | 18% |
-| body | 27% | 27% |
+| body | 28% | 27% |
 | shirt | 10% | 6% |
 | helm | 38% | 25% |
-| gloves | 13% | 8% |
-| boots | 19% | 9% |
-| shield | 18% | 10% |
+| gloves | 14% | 8% |
+| boots | 18% | 9% |
+| shield | 17% | 10% |
 
 ### Applying grease and whether it works (recorded turns)
 
 | group | grease applications on armor | games | by slot | median turn / Dlvl / XL | "slips off / cannot hold onto" messages | games | grease wears off |
 |---|---|---|---|---|---|---|---|
-| ascenders | 230 | 48 | {"cloak": 84, "gloves": 17, "helm": 75, "shield": 9, "boots": 25, "body": 13, "shirt": 7} | 51321.0 / 10.0 / 16 | 152 | 44 | 160 |
+| ascenders | 270 | 52 | {"cloak": 102, "gloves": 17, "helm": 93, "shield": 9, "boots": 25, "body": 13, "shirt": 7, "amulet": 4} | 50305.0 / 11.0 / 16 | 167 | 48 | 176 |
 | near-ascenders | 99 | 18 | {"helm": 38, "cloak": 51, "boots": 4, "shield": 3, "gloves": 2, "body": 1} | 42642 / 23 / 15 | 50 | 18 | 62 |
 | ordinary play | 90 | 38 | {"cloak": 34, "helm": 24, "boots": 11, "gloves": 10, "body": 8, "shield": 3} | 3609.5 / 5.0 / 7.0 | 16 | 11 | 15 |
 
-Helm and cloak are the pieces greased most (the cloak against hugs and wraps, the helm against mind flayers); the protection fired 152 times in 44 ascender games. Grease comes from applying a can of grease (230 ascender applications), wishes (36 armor arrivals within 12 turns of a wish prompt) or found/other.
+Helm and cloak are the pieces greased most (the cloak against hugs and wraps, the helm against mind flayers); the protection fired 167 times in 48 ascender games. Grease comes from applying a can of grease (270 ascender applications), wishes (44 armor arrivals within 12 turns of a wish prompt) or found/other.
 
 ## Caveats
 
