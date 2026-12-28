@@ -46,7 +46,8 @@ def low_episode_features(args):
         tl = low[0][0]
         f = {'sp': sp, 'xl': e['xl'], 'd': e['d'], 'killed': bool(e['kill']), 'killed_by_hero': bool(killed_by_hero),
              'died': e['end'] == 'hero_died', 'hits': e['hits'], 'misses': e['misses'], 'mon_atk': e['mon_atk'],
-             'pet_strikes': e['pet_strikes'], 'first_act': ca.ACTGROUP.get(low[0][3], low[0][3])}
+             'pet_strikes': e['pet_strikes'], 'first_act': ca.ACTGROUP.get(low[0][3], low[0][3]),
+             'hpfrac': round(low[0][1] / low[0][2], 3), 'low_t': tl}
         hits_before = 0; flee = False; elb_t = None; heal_act = False
         after = collections.Counter()
         for r in msgs:
