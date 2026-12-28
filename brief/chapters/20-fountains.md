@@ -20,15 +20,15 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 
 {{figure:fountains-use}}
 
-*Strong and ordinary players step onto fountains equally often. Strong players dip into about twice as many, and almost nobody drinks from one.*
+*Strong players dip into about twice as many fountains as ordinary players, and almost nobody drinks from one.*
 
-**Dip, don’t drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players walk up to as many fountains and use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
+**Dip, don’t drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
 
 Bring spare potions to make water, spare scrolls to make blank paper and, if you’re lawful, a long sword to try for Excalibur.
 
 {{figure:fountains-dipped}}
 
-*More than seven in ten dips are of potions, for strong and ordinary players alike.*
+*More than seven in ten dips are of potions.*
 
 In two out of five potion dips the bottle is already diluted. Why dip it again?
 
@@ -56,4 +56,4 @@ Dipping rusts an ordinary long sword a little each time, but Excalibur comes bac
 
 A sink looks like a fountain but is white, and it is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
-A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, about one in five of the rest is buried at the sink (you can dig it up), and about three times in four it is gone for good. Do it with a ring you can spare.
+A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, about one in five of the rest is buried at the sink (you can dig it up), and about three times in four it is gone for good.
