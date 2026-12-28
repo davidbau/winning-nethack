@@ -6554,7 +6554,7 @@ Every turn on a level with a vault there is a one in two hundred chance of a vau
 
 **Get out before turn 30.** The clock starts when you step inside and resets when you step out. Dig your way in, scoop up the four piles and leave by the same hole.
 
-If the guard catches you, he asks your name. Say “Croesus” and he’ll apologize and leave. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile.
+If the guard catches you, he asks your name. Say “Croesus” only if you have your own way out, such as a pick-axe or a wand of digging. He apologizes and leaves, and you keep the gold, but he leaves you stuck in the vault. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile. If you have no way out, give your real name. The guard tells you to drop the gold and follow him, and he digs a corridor out for you.
 
 ```{=html}
 <div class="scene anim " id="scene-vault-guard" role="img" aria-label="Animation of a vault guard arriving." data-delays='[0.72, 0.39, 0.4, 0.35, 0.35, 0.35, 0.49, 0.81, 1.2, 1.2]' data-key="9"><pre class="frame">What do you want to write in the dust here? <span class="cur" style="color:#c8c8c8"> </span>                                   
