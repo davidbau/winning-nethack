@@ -1,70 +1,70 @@
 {
- "games": 1137,
+ "games": 1139,
  "with_dumplog": 971,
- "with_ledger": 654,
+ "with_ledger": 663,
  "types": [
   {
    "type": "T-shirt",
    "slot": "shirt",
-   "games": 169,
-   "enchanted": 163,
-   "pct": 96.4
+   "games": 170,
+   "enchanted": 164,
+   "pct": 96.5
   },
   {
    "type": "silver dragon scale mail",
    "slot": "body",
-   "games": 415,
-   "enchanted": 391,
+   "games": 417,
+   "enchanted": 393,
    "pct": 94.2
   },
   {
    "type": "helm of brilliance",
    "slot": "helm",
-   "games": 301,
-   "enchanted": 282,
-   "pct": 93.7
+   "games": 304,
+   "enchanted": 285,
+   "pct": 93.8
   },
   {
    "type": "Hawaiian shirt",
    "slot": "shirt",
-   "games": 483,
-   "enchanted": 441,
+   "games": 484,
+   "enchanted": 442,
    "pct": 91.3
   },
   {
    "type": "gray dragon scale mail",
    "slot": "body",
-   "games": 275,
-   "enchanted": 248,
-   "pct": 90.2
+   "games": 277,
+   "enchanted": 250,
+   "pct": 90.3
   },
   {
    "type": "gauntlets of dexterity",
    "slot": "gloves",
-   "games": 303,
-   "enchanted": 269,
+   "games": 304,
+   "enchanted": 270,
    "pct": 88.8
   },
   {
    "type": "speed boots",
    "slot": "boots",
-   "games": 666,
-   "enchanted": 557,
-   "pct": 83.6
+   "games": 668,
+   "enchanted": 559,
+   "pct": 83.7
   },
   {
    "type": "cloak of magic resistance",
    "slot": "cloak",
-   "games": 479,
-   "enchanted": 386,
-   "pct": 80.6
+   "games": 482,
+   "enchanted": 388,
+   "pct": 80.5
   },
   {
    "type": "gauntlets of power",
    "slot": "gloves",
-   "games": 456,
-   "enchanted": 363,
-   "pct": 79.6
+   "games": 459,
+   "enchanted": 365,
+   "pct": 79.5
   },
   {
    "type": "other dragon scale mail",
@@ -97,16 +97,16 @@
   {
    "type": "small shield",
    "slot": "shield",
-   "games": 157,
-   "enchanted": 112,
-   "pct": 71.3
+   "games": 159,
+   "enchanted": 113,
+   "pct": 71.1
   },
   {
    "type": "cloak of protection",
    "slot": "cloak",
-   "games": 199,
+   "games": 200,
    "enchanted": 139,
-   "pct": 69.8
+   "pct": 69.5
   },
   {
    "type": "helm of telepathy",
@@ -118,16 +118,9 @@
   {
    "type": "robe",
    "slot": "cloak",
-   "games": 227,
-   "enchanted": 156,
-   "pct": 68.7
-  },
-  {
-   "type": "shield of drain resistance",
-   "slot": "shield",
-   "games": 55,
-   "enchanted": 37,
-   "pct": 67.3
+   "games": 228,
+   "enchanted": 157,
+   "pct": 68.9
   },
   {
    "type": "dented pot",
@@ -135,6 +128,13 @@
    "games": 6,
    "enchanted": 4,
    "pct": 66.7
+  },
+  {
+   "type": "shield of drain resistance",
+   "slot": "shield",
+   "games": 56,
+   "enchanted": 37,
+   "pct": 66.1
   },
   {
    "type": "shield of reflection",
@@ -146,16 +146,16 @@
   {
    "type": "jumping boots",
    "slot": "boots",
-   "games": 98,
+   "games": 99,
    "enchanted": 59,
-   "pct": 60.2
+   "pct": 59.6
   },
   {
    "type": "elven shield",
    "slot": "shield",
-   "games": 21,
+   "games": 22,
    "enchanted": 12,
-   "pct": 57.1
+   "pct": 54.5
   },
   {
    "type": "helm of caution",
@@ -167,9 +167,9 @@
   {
    "type": "leather gloves",
    "slot": "gloves",
-   "games": 279,
+   "games": 283,
    "enchanted": 140,
-   "pct": 50.2
+   "pct": 49.5
   },
   {
    "type": "water walking boots",
@@ -181,9 +181,9 @@
   {
    "type": "cloak of displacement",
    "slot": "cloak",
-   "games": 94,
+   "games": 95,
    "enchanted": 43,
-   "pct": 45.7
+   "pct": 45.3
   },
   {
    "type": "banded mail",
@@ -202,23 +202,23 @@
   {
    "type": "dwarvish iron helm",
    "slot": "helm",
-   "games": 170,
+   "games": 174,
    "enchanted": 52,
-   "pct": 30.6
-  },
-  {
-   "type": "cloak of invisibility",
-   "slot": "cloak",
-   "games": 24,
-   "enchanted": 7,
-   "pct": 29.2
+   "pct": 29.9
   },
   {
    "type": "orcish helm",
    "slot": "helm",
-   "games": 115,
-   "enchanted": 31,
-   "pct": 27.0
+   "games": 117,
+   "enchanted": 33,
+   "pct": 28.2
+  },
+  {
+   "type": "cloak of invisibility",
+   "slot": "cloak",
+   "games": 25,
+   "enchanted": 7,
+   "pct": 28.0
   },
   {
    "type": "mummy wrapping",
@@ -249,6 +249,13 @@
    "pct": 23.1
   },
   {
+   "type": "elven boots",
+   "slot": "boots",
+   "games": 53,
+   "enchanted": 12,
+   "pct": 22.6
+  },
+  {
    "type": "helmet",
    "slot": "helm",
    "games": 50,
@@ -258,16 +265,9 @@
   {
    "type": "leather armor",
    "slot": "body",
-   "games": 37,
+   "games": 39,
    "enchanted": 8,
-   "pct": 21.6
-  },
-  {
-   "type": "elven boots",
-   "slot": "boots",
-   "games": 52,
-   "enchanted": 11,
-   "pct": 21.2
+   "pct": 20.5
   },
   {
    "type": "splint mail",
@@ -300,9 +300,9 @@
   {
    "type": "low boots",
    "slot": "boots",
-   "games": 16,
+   "games": 18,
    "enchanted": 3,
-   "pct": 18.8
+   "pct": 16.7
   },
   {
    "type": "dwarvish mithril-coat",
@@ -321,16 +321,16 @@
   {
    "type": "dwarvish cloak",
    "slot": "cloak",
-   "games": 47,
+   "games": 48,
    "enchanted": 6,
-   "pct": 12.8
+   "pct": 12.5
   },
   {
    "type": "iron shoes",
    "slot": "boots",
-   "games": 99,
-   "enchanted": 10,
-   "pct": 10.1
+   "games": 101,
+   "enchanted": 11,
+   "pct": 10.9
   },
   {
    "type": "fedora",
@@ -347,25 +347,25 @@
    "pct": 7.4
   },
   {
-   "type": "wooden shield",
-   "slot": "shield",
-   "games": 20,
-   "enchanted": 1,
-   "pct": 5.0
-  },
-  {
    "type": "studded leather armor",
    "slot": "body",
-   "games": 20,
+   "games": 21,
    "enchanted": 1,
-   "pct": 5.0
+   "pct": 4.8
+  },
+  {
+   "type": "wooden shield",
+   "slot": "shield",
+   "games": 21,
+   "enchanted": 1,
+   "pct": 4.8
   },
   {
    "type": "ring mail",
    "slot": "body",
-   "games": 22,
+   "games": 23,
    "enchanted": 1,
-   "pct": 4.5
+   "pct": 4.3
   },
   {
    "type": "leather jacket",
