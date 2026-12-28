@@ -52,11 +52,12 @@ def run(pieces, letters, jobs=20):
         got = pool.map(rows_for, [(p['path'], letters) for p in pieces], chunksize=4)
     out = {}
     groups = sorted({p['group'] for p in pieces})
-    for g in groups:
+    roles = sorted({p['role'] for p in pieces if p.get('role')})
+    for g, role in [(g, None) for g in groups] + [(g, r) for g in groups for r in roles]:
         for st in STAGES:
             dec_rows, low_rows, dis_rows = [], [], []
             for p, (dec, low, dis) in zip(pieces, got):
-                if p['group'] != g: continue
+                if p['group'] != g or (role and p.get('role') != role): continue
                 dec_rows.append((p['account'], [a for s, a in dec if st in s]))
                 low_rows.append((p['account'], [(a, o) for s, a, o in low if st in s]))
                 dis_rows.append((p['account'], [h for s, h in dis if st in s]))
@@ -78,7 +79,8 @@ def run(pieces, letters, jobs=20):
                 cell['disengage_hp_median'] = [round(v, 3) for v in rawn.account_bootstrap(
                     dis_rows, lambda ps: statistics.median([h for p in ps for h in p]), **B)]
                 cell['disengage_at_or_below_third'] = [round(v, 3) for v in rawn.account_bootstrap(dis_rows, share(lambda h: h <= 1 / 3), **B)]
-            out[g + ' | ' + st] = cell
+            if role and not (nd or nl or nh): continue
+            out[g + (' | ' + role if role else '') + ' | ' + st] = cell
     return out
 
 
@@ -90,10 +92,14 @@ def main():
         f = os.path.join(scandir, p['id'] + '.jsonl')
         if os.path.exists(f): pieces.append(dict(p, path=f))
     if len(sys.argv) > 3:
+        # a ybc panel's scan dir; roles from the panel's games.jsonl beside it (each game its own account)
         yd = sys.argv[3]
+        gj = os.path.join(os.path.dirname(os.path.abspath(yd)), 'games.jsonl')
+        role_of = {str(g['seed']): g['role'][:3].capitalize() for g in map(json.loads, open(gj))} if os.path.exists(gj) else {}
         for f in sorted(os.listdir(yd)):
             if f.endswith('.jsonl'):
-                pieces.append({'id': f, 'group': 'ybc', 'role': 'Val', 'account': f, 'path': os.path.join(yd, f)})
+                pieces.append({'id': f, 'group': 'ybc', 'role': role_of.get(f.split('.')[0], 'Val'), 'account': f,
+                               'path': os.path.join(yd, f)})
     res = run(pieces, letters)
     json.dump(res, open(outp, 'w'), indent=1)
     for k, v in res.items():
