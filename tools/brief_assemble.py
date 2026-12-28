@@ -26,8 +26,20 @@ paper = {
     'takauji': [(3, 'Ashikaga Takauji picks up'), (5, 'You kill Ashikaga Takauji!')],
 }
 
+def pad_frames(h):
+    """Pad every line of every frame in one scene to the widest line in that scene,
+    so the animation keeps one width (frames cropped to 78, 79 or 80 columns otherwise jitter)."""
+    pat = re.compile(r'(<pre class="frame[^"]*">)(.*?)(</pre>)', re.S)
+    def width(line):
+        return len(html.unescape(re.sub(r'<[^>]+>', '', line)))
+    wide = max((width(l) for m in pat.finditer(h) for l in m[2].split('\n')), default=0)
+    def fix(m):
+        lines = [l + ' ' * (wide - width(l)) for l in m[2].split('\n')]
+        return m[1] + '\n'.join(lines) + m[3]
+    return pat.sub(fix, h)
+
 def clip(name, print_clip=True):
-    h = open(f'brief/scenes/{name}.html').read().strip()
+    h = pad_frames(open(f'brief/scenes/{name}.html').read().strip())
     h = re.sub(r'<div class="ctl">.*?</div>', '', h, flags=re.S)
     h = re.sub(r'<script>.*?</script>', '', h, flags=re.S)
     if not print_clip:
