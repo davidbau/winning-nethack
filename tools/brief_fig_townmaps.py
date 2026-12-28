@@ -25,6 +25,8 @@ MON = {  # id: (glyph, color, bold)
     'dwarf': ('h', RED, 0), 'hobbit': ('h', GREEN, 0), 'goblin': ('o', GRAY, 0), 'kobold': ('k', RED, 0),
     'dog': ('d', WHITE, 0), 'monkey': ('Y', GRAY, 0), 'orc-captain': ('o', MAG, 0), 'Uruk-hai': ('o', BBLUE, 0),
     'Mordor orc': ('o', BLUE, 0), 'orc shaman': ('o', BBLUE, 1), 'hill orc': ('o', YELLOW, 0),
+    'soldier': ('@', GRAY, 0), 'sergeant': ('@', RED, 0), 'lieutenant': ('@', GREEN, 0), 'stone giant': ('H', GRAY, 0),
+    'giant eel': (';', CYAN, 0), 'Croesus': ('@', MAG, 1), 'D': ('D', RED, 1),
     'G': ('G', BROWN, 0), 'h': ('h', RED, 0), 'n': ('n', BLUE, 0), 'o': ('o', YELLOW, 0), 'k': ('k', RED, 0),
 }
 SHOP_ITEMS = {'general store': '[)(%?!=+/', 'tool shop': '(', 'candle shop': '(', 'food shop': '%',
@@ -70,6 +72,10 @@ def build_map(L, w, h, ox=0, oy=0):
                 g.put(X, Y, '#', CYAN, 0, 'bars')
             elif ch == 'T':
                 g.put(X, Y, '#', GREEN, 0, 'tree')
+            elif ch == '#':
+                g.put(X, Y, '#', GRAY, 0, 'corr')
+            elif ch == '\\':
+                g.put(X, Y, '\\', YELLOW, 1, 'throne')
             elif ch == '{':
                 g.put(X, Y, '{', BLUE, 1, 'fountain')
             elif ch == '}':
@@ -101,7 +107,7 @@ def render(g, pad_w, pad_h):
             t = html.escape(glyph)
             style = 'color:%s%s' % (col, ';font-weight:700' if bold else '')
             out.append('<span style="%s">%s</span>' % (style, t) if col != GRAY or bold else t)
-        lines.append(''.join(out).rstrip())
+        lines.append(''.join(out))
     return '\n'.join(lines)
 
 def add_monster(g, name, x, y):
@@ -306,7 +312,7 @@ def make_ends():
     return out
 
 def widget(wid, label, items, note):
-    W = max(g.w for _, g in items)
+    W = max(80, max(g.w for _, g in items))
     H = max(g.h for _, g in items)
     btns = ''.join('<button type="button" data-i="%d"%s>%s</button>' % (i, ' class="on"' if i == 0 else '', html.escape(t))
                    for i, (t, _) in enumerate(items))
@@ -337,6 +343,62 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
 </script>
 """
 
+def make_ludios():
+    L = lua(f'{DAT}/knox.lua')
+    rows = L['map'].split('\n')
+    rows = [r for r in rows if r != '']
+    g = build_map(L, 0, 0)
+    # secret doors are drawn as doors on this map, and open doors as the open-door glyph
+    for y, r in enumerate(rows):
+        for x, ch in enumerate(r):
+            if ch == 'S':
+                g.c[y][x] = ('+', YELLOW, 1, 'door')
+    for d in L['doors']:
+        if d['state'] == 'open':
+            x, y = d['x'], d['y']
+            horiz = g.kind(x - 1, y) == 'wall' and g.kind(x + 1, y) == 'wall'
+            g.put(x, y, '|' if horiz else '-', BROWN, 0, 'door')
+    wallify(g)
+    # doors that were drawn with + keep their colour; walls got their line glyphs
+    rnd = random.Random(7)
+    for yy in range(8, 12):                       # the treasury: gold on every square, a third trapped
+        for xx in range(21, 36):
+            r = rnd.random()
+            if r < 1 / 3:
+                if rnd.random() < 1 / 3:
+                    g.put(xx, yy, '^', BBLUE, 1, 'trap')      # spiked pit
+                else:
+                    g.put(xx, yy, '^', RED, 1, 'trap')        # land mine
+            else:
+                g.put(xx, yy, '$', YELLOW, 1, 'gold')
+    for o in L['objects']:
+        if o.get('x') is not None:
+            col = {'diamond': WHITE, 'emerald': GREEN, 'ruby': RED, 'amethyst': MAG}.get(o['id'], GRAY)
+            g.put(o['x'], o['y'], '*', col, 1, 'gem')
+    g.put(8, 16, '^', MAG, 1, 'portal')
+    for yy in range(10, 14):                      # the treasure zoo: sleeping monsters on gold
+        for xx in range(3, 8):
+            if g.kind(xx, yy) == 'floor':
+                g.put(xx, yy, '$', YELLOW, 1, 'gold')
+    for (xx, yy), nm in zip([(4, 10), (6, 11), (3, 12), (5, 12), (7, 13), (4, 13), (6, 10)],
+                            ['o', 'h', 'd', 'k', 'Z', 'G', 'o']):
+        g.put(xx, yy, nm, {'o': YELLOW, 'h': RED, 'd': BROWN, 'k': RED, 'Z': GRAY, 'G': BROWN}[nm], 0, 'mon')
+    rb = random.Random(11)                        # the barracks: soldiers, some sergeants
+    for yy in range(3, 5):
+        for xx in range(62, 72):
+            if g.kind(xx, yy) == 'floor' and rb.random() < 0.7:
+                add_monster(g, 'sergeant' if rb.random() < 0.15 else 'soldier', xx, yy)
+    for m in L['monsters']:
+        if m.get('x') is None:
+            continue
+        nm = m['id']
+        if nm == 'D':
+            col = [RED, GREEN, WHITE, BBLUE][len([1 for q in g.c for c in q if c and c[0] == 'D']) % 4]
+            g.put(m['x'], m['y'], 'D', col, 1, 'mon')
+        else:
+            add_monster(g, nm, m['x'], m['y'])
+    return g
+
 def main():
     towns = make_towns()
     ends = make_ends()
@@ -347,6 +409,12 @@ def main():
                 'one of three spots in the third. The Catacombs fill the gaps with a maze of narrow passages, which is not drawn.')
     open(os.path.join(here, 'town-maps.html'), 'w').write(CSS + widget('tmaps-town', 'Minetown maps', towns, town_note) + JS)
     open(os.path.join(here, 'end-maps.html'), 'w').write(widget('tmaps-end', 'Mines’ End maps', ends, end_note))
-    print('wrote town-maps.html and end-maps.html')
+    lg = make_ludios()
+    note = ('<span style="color:#e0554f">^</span> land mine, <span style="color:#5c5cff">^</span> spiked pit (gold lies under every treasury square), '
+            '<span style="color:#c46fd8">^</span> magic portal, <span style="color:#f2e04a">+</span> secret door, <span style="color:#f2e04a">\\</span> throne, '
+            '<span style="color:#4fc0c0">;</span> giant eels in the moat, D dragons, @ soldiers. The sleeping zoo at left and the barracks at upper right are typical, not exact.')
+    open(os.path.join(here, 'ludios-map.html'), 'w').write(
+        '<div class="scene ludios-map" role="img" aria-label="Map of Fort Ludios with its moat, treasury, throne room, barracks, dragons and treasury traps"><pre class="frame">%s</pre></div>\n<p class="tm-note">%s</p>' % (render(lg, max(80, lg.w), lg.h), note))
+    print('wrote town-maps.html, end-maps.html and ludios-map.html')
 
 main()
