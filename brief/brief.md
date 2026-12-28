@@ -8751,6 +8751,10 @@ One in six heroes who reached Astral still missed ascension. Take one last look.
 
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
 
+# Appendices {#part-appendix}
+
+How the numbers were counted, and what the game’s messages mean.
+
 ## How to read the numbers {#how-to-read-the-numbers}
 
 <!-- audit

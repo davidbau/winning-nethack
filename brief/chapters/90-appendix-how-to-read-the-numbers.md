@@ -1,3 +1,7 @@
+# Appendices {#part-appendix}
+
+How the numbers were counted, and what the game’s messages mean.
+
 ## How to read the numbers {#how-to-read-the-numbers}
 
 <!-- audit

@@ -9890,6 +9890,10 @@ last look. When you’re sure, stand on your altar, type
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
 </section>
 </section>
+</section>
+<section id="part-appendix" class="level1">
+<h1>Appendices</h1>
+<p>How the numbers were counted, and what the game’s messages mean.</p>
 <section id="how-to-read-the-numbers" class="level2">
 <h2>How to read the numbers</h2>
 <!-- audit
@@ -11872,6 +11876,26 @@ save you.</li>
     document.querySelectorAll('.scene.anim').forEach(function(sc){if(!sc.closest('.scenegroup'))single(sc);});
   });
 })();
+</script>
+<script>
+// Printed contents page: parts and chapters with page numbers (filled in by tools/make_pdf.py).
+(function() {
+  var pages = window.PRINT_PAGES || {};
+  var nav = document.createElement('nav'); nav.id = 'print-toc';
+  var html = '<h2 class="print-toc-title">Contents</h2>';
+  document.querySelectorAll('main h1:not(.book-title h1):not(.intro-part), main h2').forEach(function(h) {
+    var sec = h.closest('section'); var id = sec && sec.id; if (!id || h.closest('.print-only')) return;
+    var part = h.tagName === 'H1';
+    html += '<div class="ptoc ' + (part ? 'ptoc-part' : 'ptoc-chap') + '"><span>' + h.textContent + '</span><i></i><b>' + (pages[id] || '') + '</b></div>';
+  });
+  nav.innerHTML = html;
+  var t = document.querySelector('header.book-title');
+  if (t) t.after(nav);
+})();
+// Printing: open every expandable chart so its content is on paper.
+window.addEventListener('beforeprint', function() {
+  document.querySelectorAll('details').forEach(function(d) { d.open = true; });
+});
 </script>
 </body>
 </html>
