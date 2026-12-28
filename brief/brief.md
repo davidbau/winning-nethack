@@ -7,6 +7,8 @@ You’re back at the Castle with the Amulet of Yendor and 297 hit points out of 
 
 More than 51,000 turns into her game, Nowis the Tourist faced exactly that choice. She [drank two](#healing-at-camp), raising her maximum to 318 HP, and packed the other three for future emergencies. An hour later, on the Astral Plane, that decision paid off. Blind and down to 48 HP, she drank one bottle and could see again, back at full health. Three turns later she was down to 55 again. Two more bottles and 32 turns later, she ascended.
 
+# Winning NetHack {#part-intro .intro-part}
+
 ## The path to winning {#timeline}
 
 <!-- audit
@@ -33,9 +35,11 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 
 *Above, the share of games still going. Below, when winners reached each milestone. The filled part of a circle shows how many did it. A bar spans the middle half of the recorded times.*
 
-The book follows that line in three parts. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
+This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
 
-Click a milestone to jump to it. You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
+You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
+
+But before starting a game, let’s begin by covering basic options and commands used by the strongest players.
 
 <!-- 2026-12-27 revision: Median 56,381 turns from the 383 winners in data/late2-timeline.json. Pies use fill, not area. -->
 
@@ -939,7 +943,7 @@ The two most popular roles sit near opposite ends of the difficulty scale. Valky
 </script>
 ```
 
-*Click a column heading to sort, or a role to split it by race. Among games that reached turn 100.*
+*Among games that reached turn 100.*
 
 ### Pacing character growth
 
@@ -8794,7 +8798,7 @@ One long game can pull up the average. A median is the middle observation. Treat
 
 Switch the [marker chart](#wn-ink) from Events to Games and the winner changes. Players asked for enchant armor 286 times in 48 wins. They asked for charging only 203 times, but in 62 wins. A request can fail. Switch to Accounts to count each player just once, even if they won twenty times.
 
-Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. Open the chart to see what those 107 held in the main hand. Grayswandir leads with 28.
+Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. In the main hand, Grayswandir leads with 28.
 
 The [spell chart](#wn-spell) separates the spells in the final list from the ones winners learned, reread or cast.
 

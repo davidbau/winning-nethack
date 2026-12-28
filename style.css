@@ -694,7 +694,7 @@ body { position: relative; }
 
   /* Part headings in TOC sidebar */
   #sidebar-toc-list li.toc-part {
-    margin-top: 0.8em;
+    margin-top: 0.4em;
   }
 
   #sidebar-toc-list li.toc-part a {
@@ -702,7 +702,7 @@ body { position: relative; }
     font-size: 12px;
     letter-spacing: 0.02em;
     color: var(--color-accent);
-    padding: 0.25em 0.5em;
+    padding: 0.12em 0.5em;
   }
 
   /* Chapter headings */
@@ -1406,3 +1406,6 @@ td.pi-price { color: var(--color-accent); font-weight: 500; }
 main section.level1 > h1 { font-size: 2rem; margin: 2.2em 0 0.4em; padding-top: 0.6em; border-top: 2px solid #c4a882; }
 
 #sidebar-toc-list li.toc-collapsed, .quick-open li.toc-collapsed { display: none; }
+
+/* The intro part appears in the contents but takes no room on the page. */
+main h1.intro-part { height: 0; margin: 0; padding: 0; border: 0; overflow: hidden; font-size: 0; line-height: 0; }

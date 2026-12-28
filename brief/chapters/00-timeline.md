@@ -1,3 +1,5 @@
+# Winning NetHack {#part-intro .intro-part}
+
 ## The path to winning {#timeline}
 
 <!-- audit
@@ -22,8 +24,10 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 
 *Above, the share of games still going. Below, when winners reached each milestone. The filled part of a circle shows how many did it. A bar spans the middle half of the recorded times.*
 
-The book follows that line in three parts. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
+This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
 
-Click a milestone to jump to it. You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
+You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
+
+But before starting a game, let’s begin by covering basic options and commands used by the strongest players.
 
 <!-- 2026-12-27 revision: Median 56,381 turns from the 383 winners in data/late2-timeline.json. Pies use fill, not area. -->

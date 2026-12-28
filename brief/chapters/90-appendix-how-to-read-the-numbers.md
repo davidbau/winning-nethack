@@ -54,6 +54,6 @@ One long game can pull up the average. A median is the middle observation. Treat
 
 Switch the [marker chart](#wn-ink) from Events to Games and the winner changes. Players asked for enchant armor 286 times in 48 wins. They asked for charging only 203 times, but in 62 wins. A request can fail. Switch to Accounts to count each player just once, even if they won twenty times.
 
-Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. Open the chart to see what those 107 held in the main hand. Grayswandir leads with 28.
+Read the [silver saber chart](#wn-saber) from the top down. Of 147 heroes who finished wielding two weapons, 107 had a silver saber in the off hand. In the main hand, Grayswandir leads with 28.
 
 The [spell chart](#wn-spell) separates the spells in the final list from the ones winners learned, reread or cast.

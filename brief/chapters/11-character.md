@@ -21,7 +21,7 @@ The two most popular roles sit near opposite ends of the difficulty scale. Valky
 
 {{html:role-stats}}
 
-*Click a column heading to sort, or a role to split it by race. Among games that reached turn 100.*
+*Among games that reached turn 100.*
 
 ### Pacing character growth
 
