@@ -9,7 +9,8 @@ import combat_lib as cl
 import combat_analyze as ca
 
 SRC = [('yellow light', r'blinded by a blast of light'), ('raven', r'raven blinds you'),
-       ('cream pie', r'creamed|Yecch'), ('camera', r'blinded by the flash'),
+       ('cream pie', r'creamed|Yecch'), ('camera', r'blinded by the flash'), ('magic trap flash', r'momentarily blinded by a flash of light'),
+       ('engulfed', r"You can't see in here"),
        ('potion or vapour', r'suddenly gets dark|Everything suddenly goes dark'),
        ('venom', r'^You are blinded by .*venom'), ('cloud of darkness', r'cloud of darkness falls')]
 END = re.compile(r'You can see again|vision quickly clears|You can see\.$')
