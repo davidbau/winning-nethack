@@ -3231,8 +3231,6 @@ At Minetown, do you press on for the luckstone or turn back for Sokoban?
 
 More than half of ascenders go back into the Mines after they have entered Sokoban. Practically all of them reach the bottom of the Mines at some point; almost nine in ten take the luckstone.
 
-[The Mines and Minetown](#the-mines-and-minetown)
-
 ## The Mines and Minetown
 
 <!-- audit
