@@ -128,7 +128,7 @@
   "d_prompt": 1.0,
   "d_walk": 0.09,
   "d_end": 1.2,
-  "caption": "Travel: press underscore, then > or < to put the cursor on the stairs, then the period key, and the hero walks there. It does it twice, in opposite directions.",
+  "caption": "To travel to the downstairs, type _ then > then a period. The hero gets there in 17 turns.",
   "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back."
  },
  {
@@ -140,10 +140,10 @@
   "mode": "anim",
   "key": "What type of scroll do you want to write",
   "before": 1,
-  "after": 8,
-  "max": 12,
-  "caption": "Writing a scroll with a magic marker on a blank scroll.",
-  "alt": "Animation of writing a scroll with a magic marker."
+  "after": 13,
+  "max": 18,
+  "caption": "The hero writes magic mapping on a blank scroll, then reads it. The map fills in.",
+  "alt": "Writing and reading a scroll of magic mapping."
  },
  {
   "id": "vault-guard",
@@ -162,16 +162,16 @@
  {
   "id": "elbereth",
   "chapter": "02-opening",
-  "piece": "Drastanta-1795484323.ttyrec",
-  "t_lo": 1862,
-  "t_hi": 1880,
+  "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
+  "t_lo": 3090,
+  "t_hi": 3094,
   "mode": "anim",
-  "key": "dust here\\? ?Elb",
-  "before": 2,
-  "after": 6,
+  "key": "The kobold turns to flee",
+  "before": 8,
+  "after": 0,
   "max": 10,
-  "caption": "Engraving Elbereth in the dust: the prompt, the typed word, then the monsters nearby.",
-  "alt": "Animation of engraving Elbereth in the dust."
+  "caption": "The hero writes Elbereth in the dust. The kobold turns to flee.",
+  "alt": "The hero engraves Elbereth and the kobold flees."
  },
  {
   "id": "medusa-reflection",

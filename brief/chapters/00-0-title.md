@@ -1,6 +1,6 @@
 <header class="book-title">
 <h1>Winning NetHack</h1>
-<p class="subtitle">How to bring the Amulet of Yendor to your god</p>
+<p class="subtitle">How to Get the Amulet and Live</p>
 </header>
 
 You are back at the Castle with the Amulet of Yendor and 297 hit points out of 297. You’ve just blessed five potions of full healing. How many would you drink?

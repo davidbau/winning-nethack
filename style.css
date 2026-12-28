@@ -5,8 +5,7 @@
 
 /* --- Font faces -------------------------------------------- */
 /* EB Garamond is loaded from Google Fonts via <link> in the HTML.
-   The LaTeX/PDF build uses fontspec with local .ttf files directly,
-   so no @font-face declarations are needed here. */
+   The A5 print layout uses the bundled faces for stable pagination. */
 
 /* --- Fonts & Variables -------------------------------------- */
 
@@ -1413,7 +1412,27 @@ main h1.intro-part { position: absolute !important; width: 1px; height: 1px; mar
 #print-toc { display: none; }
 /* --- Print: A5 book layout for this guide (parts are h1, chapters h2, sections h3) --- */
 @media print {
-  .book-title h1 { margin-top: 1.6in; font-size: 26pt; }
+  @font-face { font-family: "Book Garamond"; src: url("fonts/EBGaramond.ttf"); }
+  @font-face { font-family: "Book Garamond"; font-weight: bold; src: url("fonts/EBGaramond-Bold.ttf"); }
+  @font-face { font-family: "Book Garamond"; font-style: italic; src: url("fonts/EBGaramond-Italic.ttf"); }
+  @font-face { font-family: "Book Garamond"; font-weight: bold; font-style: italic; src: url("fonts/EBGaramond-BoldItalic.ttf"); }
+  :root { --font-body: "Book Garamond", "EB Garamond", serif; }
+
+  /* The first sheet has no top margin. Center the title and subtitle
+     together, slightly above the physical midpoint. */
+  header.book-title {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 188mm; margin: 0; break-after: page;
+  }
+  header.book-title h1 { line-height: 1.1; }
+  header.book-title .subtitle { line-height: 1.25; }
+  #timeline { display: flex; flex-direction: column; }
+  #timeline > .timeline-plate {
+    order: 1; break-before: page; break-inside: avoid;
+    text-align: center; font-size: 9pt; line-height: 1.25;
+  }
+  #timeline .timeline-plate svg { max-height: 156mm; margin: 0 auto 3mm !important; }
+  #timeline .timeline-plate p { margin: 0 auto; max-width: 100mm; }
   main section.level1 > h1:not(.intro-part) {
     page-break-before: always; page-break-after: auto;
     margin-top: 2.4in; margin-bottom: 0.4in; font-size: 24pt; text-align: center;
@@ -1435,7 +1454,7 @@ main h1.intro-part { position: absolute !important; width: 1px; height: 1px; mar
 }
 
 @media print {
-  header.book-title { page-break-after: always; }
+
   #print-toc { display: block; page-break-after: always; }
   #print-toc .print-toc-title { page-break-before: auto; margin-top: 0; font-size: 16pt; }
   .ptoc { display: flex; align-items: baseline; font-size: 9pt; line-height: 1.3; }
