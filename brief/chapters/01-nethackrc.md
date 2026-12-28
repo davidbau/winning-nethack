@@ -38,7 +38,7 @@ The file has a lot of common judgments, but of course you may want to change the
 
 ### Picking up items
 
-Press `@` to toggle autopickup. With good nethackrc settings, this will scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders’ files list items to pick up or leave behind automatically, compared with 6% of ordinary players’ files.
+Press `@` to toggle autopickup. With good nethackrc settings, this will scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders have options that pick up or leave behind items automatically, compared with 6% of ordinary players.
 
 **Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
 
