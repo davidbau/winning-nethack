@@ -1,0 +1,2867 @@
+{
+ "Val": {
+  "ybc": {
+   "pieces": 256,
+   "turns": 1496402,
+   "fights": 31378,
+   "deaths": 143,
+   "deaths_per_1k_turns": 0.1,
+   "fights_per_1k_turns": 20.97,
+   "1_stairs": {
+    "fights_by_stairs": 155,
+    "per_fight": 0.005,
+    "per_1k_turns": 0.1,
+    "up": 103,
+    "down": 52,
+    "outcome": {
+     "stayed away or no return seen": 106,
+     "came back within 100": 39,
+     "died within 100 turns": 10
+    },
+    "low_hp_fights": 602,
+    "low_hp_fights_by_stairs": 20
+   },
+   "2_ranged": {
+    "ranged_before_contact": 5134,
+    "per_fight": 0.164,
+    "any_ranged": 8285,
+    "any_ranged_per_fight": 0.264,
+    "any_melee_per_fight": 0.445,
+    "ranged_actions_per_1k_turns": 8.27
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 0.77,
+    "wielded_at_death": {
+     "dwarvish spear": 51,
+     "spear": 43,
+     "Mjollnir": 13,
+     "none": 12,
+     "elven dagger": 7,
+     "pick-axe": 5,
+     "dagger": 5,
+     "orcish dagger": 4
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 2005,
+    "hero_strikes": 29755,
+    "pet_share": 0.063,
+    "fights_with_pet_strikes": 0.024,
+    "by_class": {
+     "a": {
+      "pet": 284,
+      "hero": 1531,
+      "fights": 2315,
+      "pet_share": 0.156
+     },
+     ":": {
+      "pet": 60,
+      "hero": 1441,
+      "fights": 1992,
+      "pet_share": 0.04
+     },
+     "d": {
+      "pet": 61,
+      "hero": 1608,
+      "fights": 1985,
+      "pet_share": 0.037
+     },
+     "?": {
+      "pet": 167,
+      "hero": 2817,
+      "fights": 1905,
+      "pet_share": 0.056
+     },
+     "o": {
+      "pet": 83,
+      "hero": 1418,
+      "fights": 1878,
+      "pet_share": 0.055
+     },
+     "G": {
+      "pet": 19,
+      "hero": 510,
+      "fights": 1369,
+      "pet_share": 0.036
+     },
+     "Z": {
+      "pet": 55,
+      "hero": 1298,
+      "fights": 1349,
+      "pet_share": 0.041
+     },
+     "i": {
+      "pet": 81,
+      "hero": 914,
+      "fights": 1228,
+      "pet_share": 0.081
+     },
+     "e": {
+      "pet": 44,
+      "hero": 1150,
+      "fights": 1145,
+      "pet_share": 0.037
+     },
+     "F": {
+      "pet": 25,
+      "hero": 554,
+      "fights": 1102,
+      "pet_share": 0.043
+     },
+     "q": {
+      "pet": 87,
+      "hero": 972,
+      "fights": 1066,
+      "pet_share": 0.082
+     },
+     "r": {
+      "pet": 64,
+      "hero": 468,
+      "fights": 1061,
+      "pet_share": 0.12
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 832,
+     "per_fight": 0.027,
+     "per_1k_turns": 0.8
+    },
+    "scroll/book": {
+     "fights": 148,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.1
+    },
+    "potion": {
+     "fights": 139,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.1
+    },
+    "tool": {
+     "fights": 149,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.12
+    },
+    "spell": {
+     "fights": 0,
+     "per_fight": 0.0,
+     "per_1k_turns": 0.0
+    },
+    "prayer": {
+     "fights": 240,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.16
+    },
+    "Elbereth": {
+     "fights": 1658,
+     "per_fight": 0.053,
+     "per_1k_turns": 1.55
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 397,
+     "died": 100,
+     "death_rate": 0.252
+    },
+    "ranged": {
+     "fights": 9,
+     "died": 3,
+     "death_rate": 0.333
+    },
+    "melee only or nothing seen": {
+     "fights": 128,
+     "died": 79,
+     "death_rate": 0.617
+    },
+    "stairs": {
+     "fights": 20,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "stepped away": {
+     "fights": 48,
+     "died": 9,
+     "death_rate": 0.188
+    }
+   },
+   "death_classes": {
+    "several monsters, escape tried, no pet strikes": 45,
+    "one monster, no escape tried, no pet strikes": 34,
+    "no fight open (starved, trap, ray from out of sight...)": 26,
+    "one monster, escape tried, no pet strikes": 20,
+    "several monsters, no escape tried, no pet strikes": 15,
+    "several monsters, escape tried, pet fighting": 3
+   }
+  },
+  "people": {
+   "pieces": 242,
+   "turns": 321043,
+   "fights": 8318,
+   "deaths": 17,
+   "deaths_per_1k_turns": 0.05,
+   "fights_per_1k_turns": 25.91,
+   "1_stairs": {
+    "fights_by_stairs": 31,
+    "per_fight": 0.004,
+    "per_1k_turns": 0.1,
+    "up": 25,
+    "down": 6,
+    "outcome": {
+     "stayed away or no return seen": 23,
+     "came back within 100": 8
+    },
+    "low_hp_fights": 186,
+    "low_hp_fights_by_stairs": 11
+   },
+   "2_ranged": {
+    "ranged_before_contact": 316,
+    "per_fight": 0.038,
+    "any_ranged": 669,
+    "any_ranged_per_fight": 0.08,
+    "any_melee_per_fight": 0.462,
+    "ranged_actions_per_1k_turns": 4.24
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.28,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 13,
+     "3 +0 daggers": 1,
+     "an uncursed whistle": 1,
+     "a battle-axe": 1,
+     "an uncursed octagonal amulet": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 1050,
+    "hero_strikes": 7365,
+    "pet_share": 0.125,
+    "fights_with_pet_strikes": 0.044,
+    "by_class": {
+     "G": {
+      "pet": 55,
+      "hero": 301,
+      "fights": 1213,
+      "pet_share": 0.154
+     },
+     "o": {
+      "pet": 39,
+      "hero": 308,
+      "fights": 509,
+      "pet_share": 0.112
+     },
+     "a": {
+      "pet": 62,
+      "hero": 381,
+      "fights": 483,
+      "pet_share": 0.14
+     },
+     "d": {
+      "pet": 34,
+      "hero": 418,
+      "fights": 482,
+      "pet_share": 0.075
+     },
+     ":": {
+      "pet": 50,
+      "hero": 327,
+      "fights": 435,
+      "pet_share": 0.133
+     },
+     "?": {
+      "pet": 31,
+      "hero": 626,
+      "fights": 400,
+      "pet_share": 0.047
+     },
+     "Z": {
+      "pet": 34,
+      "hero": 288,
+      "fights": 309,
+      "pet_share": 0.106
+     },
+     "h": {
+      "pet": 41,
+      "hero": 242,
+      "fights": 304,
+      "pet_share": 0.145
+     },
+     "F": {
+      "pet": 16,
+      "hero": 115,
+      "fights": 245,
+      "pet_share": 0.122
+     },
+     "r": {
+      "pet": 112,
+      "hero": 105,
+      "fights": 243,
+      "pet_share": 0.516
+     },
+     "i": {
+      "pet": 36,
+      "hero": 200,
+      "fights": 242,
+      "pet_share": 0.153
+     },
+     "q": {
+      "pet": 46,
+      "hero": 200,
+      "fights": 238,
+      "pet_share": 0.187
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 233,
+     "per_fight": 0.028,
+     "per_1k_turns": 0.99
+    },
+    "scroll/book": {
+     "fights": 35,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.14
+    },
+    "potion": {
+     "fights": 35,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.13
+    },
+    "tool": {
+     "fights": 191,
+     "per_fight": 0.023,
+     "per_1k_turns": 0.82
+    },
+    "spell": {
+     "fights": 4,
+     "per_fight": 0.0,
+     "per_1k_turns": 0.02
+    },
+    "prayer": {
+     "fights": 36,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.12
+    },
+    "Elbereth": {
+     "fights": 24,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.09
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 64,
+     "died": 14,
+     "death_rate": 0.219
+    },
+    "stairs": {
+     "fights": 11,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "melee only or nothing seen": {
+     "fights": 86,
+     "died": 7,
+     "death_rate": 0.081
+    },
+    "stepped away": {
+     "fights": 22,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "ranged": {
+     "fights": 3,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 6,
+    "several monsters, escape tried, no pet strikes": 4,
+    "one monster, no escape tried, no pet strikes": 3,
+    "no fight open (starved, trap, ray from out of sight...)": 2,
+    "several monsters, no escape tried, no pet strikes": 2
+   }
+  },
+  "people near+ordinary": {
+   "pieces": 168,
+   "turns": 231546,
+   "fights": 6359,
+   "deaths": 17,
+   "deaths_per_1k_turns": 0.07,
+   "fights_per_1k_turns": 27.46,
+   "1_stairs": {
+    "fights_by_stairs": 24,
+    "per_fight": 0.004,
+    "per_1k_turns": 0.1,
+    "up": 22,
+    "down": 2,
+    "outcome": {
+     "stayed away or no return seen": 16,
+     "came back within 100": 8
+    },
+    "low_hp_fights": 159,
+    "low_hp_fights_by_stairs": 8
+   },
+   "2_ranged": {
+    "ranged_before_contact": 248,
+    "per_fight": 0.039,
+    "any_ranged": 528,
+    "any_ranged_per_fight": 0.083,
+    "any_melee_per_fight": 0.454,
+    "ranged_actions_per_1k_turns": 4.69
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.48,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 13,
+     "3 +0 daggers": 1,
+     "an uncursed whistle": 1,
+     "a battle-axe": 1,
+     "an uncursed octagonal amulet": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 850,
+    "hero_strikes": 5418,
+    "pet_share": 0.136,
+    "fights_with_pet_strikes": 0.046,
+    "by_class": {
+     "G": {
+      "pet": 37,
+      "hero": 251,
+      "fights": 1062,
+      "pet_share": 0.128
+     },
+     "o": {
+      "pet": 32,
+      "hero": 244,
+      "fights": 401,
+      "pet_share": 0.116
+     },
+     "a": {
+      "pet": 51,
+      "hero": 300,
+      "fights": 370,
+      "pet_share": 0.145
+     },
+     "d": {
+      "pet": 16,
+      "hero": 295,
+      "fights": 370,
+      "pet_share": 0.051
+     },
+     ":": {
+      "pet": 43,
+      "hero": 261,
+      "fights": 333,
+      "pet_share": 0.141
+     },
+     "?": {
+      "pet": 31,
+      "hero": 437,
+      "fights": 274,
+      "pet_share": 0.066
+     },
+     "h": {
+      "pet": 28,
+      "hero": 158,
+      "fights": 244,
+      "pet_share": 0.151
+     },
+     "Z": {
+      "pet": 33,
+      "hero": 231,
+      "fights": 237,
+      "pet_share": 0.125
+     },
+     "F": {
+      "pet": 11,
+      "hero": 102,
+      "fights": 200,
+      "pet_share": 0.097
+     },
+     "r": {
+      "pet": 98,
+      "hero": 91,
+      "fights": 199,
+      "pet_share": 0.519
+     },
+     "i": {
+      "pet": 36,
+      "hero": 147,
+      "fights": 177,
+      "pet_share": 0.197
+     },
+     "q": {
+      "pet": 36,
+      "hero": 138,
+      "fights": 160,
+      "pet_share": 0.207
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 196,
+     "per_fight": 0.031,
+     "per_1k_turns": 1.11
+    },
+    "scroll/book": {
+     "fights": 16,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.08
+    },
+    "potion": {
+     "fights": 31,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.16
+    },
+    "tool": {
+     "fights": 104,
+     "per_fight": 0.016,
+     "per_1k_turns": 0.6
+    },
+    "spell": {
+     "fights": 4,
+     "per_fight": 0.001,
+     "per_1k_turns": 0.02
+    },
+    "prayer": {
+     "fights": 30,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.13
+    },
+    "Elbereth": {
+     "fights": 19,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.1
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 53,
+     "died": 14,
+     "death_rate": 0.264
+    },
+    "stairs": {
+     "fights": 8,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "stepped away": {
+     "fights": 18,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "melee only or nothing seen": {
+     "fights": 78,
+     "died": 7,
+     "death_rate": 0.09
+    },
+    "ranged": {
+     "fights": 2,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 6,
+    "several monsters, escape tried, no pet strikes": 4,
+    "one monster, no escape tried, no pet strikes": 3,
+    "no fight open (starved, trap, ray from out of sight...)": 2,
+    "several monsters, no escape tried, no pet strikes": 2
+   }
+  }
+ },
+ "Wiz": {
+  "ybc": {
+   "pieces": 96,
+   "turns": 182285,
+   "fights": 3635,
+   "deaths": 59,
+   "deaths_per_1k_turns": 0.32,
+   "fights_per_1k_turns": 19.94,
+   "1_stairs": {
+    "fights_by_stairs": 53,
+    "per_fight": 0.015,
+    "per_1k_turns": 0.29,
+    "up": 47,
+    "down": 6,
+    "outcome": {
+     "stayed away or no return seen": 43,
+     "came back within 100": 8,
+     "died within 100 turns": 2
+    },
+    "low_hp_fights": 186,
+    "low_hp_fights_by_stairs": 4
+   },
+   "2_ranged": {
+    "ranged_before_contact": 2303,
+    "per_fight": 0.634,
+    "any_ranged": 2626,
+    "any_ranged_per_fight": 0.722,
+    "any_melee_per_fight": 0.225,
+    "ranged_actions_per_1k_turns": 27.56
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 0.37,
+    "wielded_at_death": {
+     "quarterstaff": 53,
+     "none": 2,
+     "pick-axe": 2,
+     "flail": 1,
+     "dagger": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 344,
+    "hero_strikes": 4412,
+    "pet_share": 0.072,
+    "fights_with_pet_strikes": 0.031,
+    "by_class": {
+     "a": {
+      "pet": 121,
+      "hero": 297,
+      "fights": 301,
+      "pet_share": 0.289
+     },
+     ":": {
+      "pet": 19,
+      "hero": 343,
+      "fights": 274,
+      "pet_share": 0.052
+     },
+     "G": {
+      "pet": 11,
+      "hero": 242,
+      "fights": 247,
+      "pet_share": 0.043
+     },
+     "d": {
+      "pet": 19,
+      "hero": 255,
+      "fights": 245,
+      "pet_share": 0.069
+     },
+     "Z": {
+      "pet": 10,
+      "hero": 266,
+      "fights": 203,
+      "pet_share": 0.036
+     },
+     "h": {
+      "pet": 7,
+      "hero": 205,
+      "fights": 172,
+      "pet_share": 0.033
+     },
+     "F": {
+      "pet": 10,
+      "hero": 171,
+      "fights": 165,
+      "pet_share": 0.055
+     },
+     "?": {
+      "pet": 16,
+      "hero": 265,
+      "fights": 159,
+      "pet_share": 0.057
+     },
+     "o": {
+      "pet": 11,
+      "hero": 157,
+      "fights": 141,
+      "pet_share": 0.065
+     },
+     "S": {
+      "pet": 5,
+      "hero": 114,
+      "fights": 128,
+      "pet_share": 0.042
+     },
+     "r": {
+      "pet": 5,
+      "hero": 128,
+      "fights": 124,
+      "pet_share": 0.038
+     },
+     "q": {
+      "pet": 17,
+      "hero": 141,
+      "fights": 117,
+      "pet_share": 0.108
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 129,
+     "per_fight": 0.035,
+     "per_1k_turns": 1.2
+    },
+    "scroll/book": {
+     "fights": 15,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.08
+    },
+    "potion": {
+     "fights": 28,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.16
+    },
+    "tool": {
+     "fights": 2,
+     "per_fight": 0.001,
+     "per_1k_turns": 0.01
+    },
+    "spell": {
+     "fights": 2349,
+     "per_fight": 0.646,
+     "per_1k_turns": 21.8
+    },
+    "prayer": {
+     "fights": 65,
+     "per_fight": 0.018,
+     "per_1k_turns": 0.36
+    },
+    "Elbereth": {
+     "fights": 505,
+     "per_fight": 0.139,
+     "per_1k_turns": 4.39
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 141,
+     "died": 55,
+     "death_rate": 0.39
+    },
+    "stepped away": {
+     "fights": 11,
+     "died": 2,
+     "death_rate": 0.182
+    },
+    "melee only or nothing seen": {
+     "fights": 29,
+     "died": 20,
+     "death_rate": 0.69
+    },
+    "stairs": {
+     "fights": 4,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "ranged": {
+     "fights": 1,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 19,
+    "several monsters, escape tried, no pet strikes": 17,
+    "one monster, no escape tried, no pet strikes": 8,
+    "no fight open (starved, trap, ray from out of sight...)": 6,
+    "several monsters, no escape tried, no pet strikes": 6,
+    "several monsters, escape tried, pet fighting": 2,
+    "one monster, no escape tried, pet fighting": 1
+   }
+  },
+  "people": {
+   "pieces": 366,
+   "turns": 384085,
+   "fights": 10500,
+   "deaths": 30,
+   "deaths_per_1k_turns": 0.08,
+   "fights_per_1k_turns": 27.34,
+   "1_stairs": {
+    "fights_by_stairs": 61,
+    "per_fight": 0.006,
+    "per_1k_turns": 0.16,
+    "up": 42,
+    "down": 19,
+    "outcome": {
+     "came back within 100": 22,
+     "stayed away or no return seen": 39
+    },
+    "low_hp_fights": 312,
+    "low_hp_fights_by_stairs": 14
+   },
+   "2_ranged": {
+    "ranged_before_contact": 2374,
+    "per_fight": 0.226,
+    "any_ranged": 4363,
+    "any_ranged_per_fight": 0.416,
+    "any_melee_per_fight": 0.349,
+    "ranged_actions_per_1k_turns": 19.29
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 1.96,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 12,
+     "a blessed +1 quarterstaff": 11,
+     "2 elven daggers": 1,
+     "an uncursed dwarvish mattock": 1,
+     "a blessed +2 quarterstaff": 1,
+     "a ring": 1,
+     "a blessed fireproof +1 quarterstaff": 1,
+     "a blessed +1 quarterstaff named poison": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 1771,
+    "hero_strikes": 10195,
+    "pet_share": 0.148,
+    "fights_with_pet_strikes": 0.053,
+    "by_class": {
+     "G": {
+      "pet": 120,
+      "hero": 955,
+      "fights": 1745,
+      "pet_share": 0.112
+     },
+     "h": {
+      "pet": 144,
+      "hero": 746,
+      "fights": 761,
+      "pet_share": 0.162
+     },
+     "d": {
+      "pet": 48,
+      "hero": 388,
+      "fights": 608,
+      "pet_share": 0.11
+     },
+     "a": {
+      "pet": 137,
+      "hero": 494,
+      "fights": 596,
+      "pet_share": 0.217
+     },
+     ":": {
+      "pet": 80,
+      "hero": 623,
+      "fights": 580,
+      "pet_share": 0.114
+     },
+     "o": {
+      "pet": 34,
+      "hero": 536,
+      "fights": 554,
+      "pet_share": 0.06
+     },
+     "?": {
+      "pet": 60,
+      "hero": 468,
+      "fights": 367,
+      "pet_share": 0.114
+     },
+     "F": {
+      "pet": 43,
+      "hero": 226,
+      "fights": 326,
+      "pet_share": 0.16
+     },
+     "r": {
+      "pet": 111,
+      "hero": 222,
+      "fights": 319,
+      "pet_share": 0.333
+     },
+     "Z": {
+      "pet": 32,
+      "hero": 294,
+      "fights": 302,
+      "pet_share": 0.098
+     },
+     "q": {
+      "pet": 62,
+      "hero": 334,
+      "fights": 300,
+      "pet_share": 0.157
+     },
+     "S": {
+      "pet": 60,
+      "hero": 180,
+      "fights": 261,
+      "pet_share": 0.25
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 308,
+     "per_fight": 0.029,
+     "per_1k_turns": 1.05
+    },
+    "scroll/book": {
+     "fights": 44,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.14
+    },
+    "potion": {
+     "fights": 88,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.25
+    },
+    "tool": {
+     "fights": 277,
+     "per_fight": 0.026,
+     "per_1k_turns": 0.85
+    },
+    "spell": {
+     "fights": 3980,
+     "per_fight": 0.379,
+     "per_1k_turns": 16.5
+    },
+    "prayer": {
+     "fights": 39,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.1
+    },
+    "Elbereth": {
+     "fights": 69,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.24
+    }
+   },
+   "low_hp_fights": {
+    "melee only or nothing seen": {
+     "fights": 56,
+     "died": 8,
+     "death_rate": 0.143
+    },
+    "stepped away": {
+     "fights": 13,
+     "died": 1,
+     "death_rate": 0.077
+    },
+    "escape item, prayer or Elbereth": {
+     "fights": 227,
+     "died": 20,
+     "death_rate": 0.088
+    },
+    "stairs": {
+     "fights": 14,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "ranged": {
+     "fights": 2,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "several monsters, escape tried, no pet strikes": 10,
+    "one monster, escape tried, no pet strikes": 8,
+    "no fight open (starved, trap, ray from out of sight...)": 6,
+    "one monster, no escape tried, no pet strikes": 5,
+    "several monsters, no escape tried, no pet strikes": 1
+   }
+  },
+  "people near+ordinary": {
+   "pieces": 271,
+   "turns": 314716,
+   "fights": 8257,
+   "deaths": 30,
+   "deaths_per_1k_turns": 0.1,
+   "fights_per_1k_turns": 26.24,
+   "1_stairs": {
+    "fights_by_stairs": 57,
+    "per_fight": 0.007,
+    "per_1k_turns": 0.18,
+    "up": 39,
+    "down": 18,
+    "outcome": {
+     "came back within 100": 20,
+     "stayed away or no return seen": 37
+    },
+    "low_hp_fights": 293,
+    "low_hp_fights_by_stairs": 13
+   },
+   "2_ranged": {
+    "ranged_before_contact": 2147,
+    "per_fight": 0.26,
+    "any_ranged": 3569,
+    "any_ranged_per_fight": 0.432,
+    "any_melee_per_fight": 0.351,
+    "ranged_actions_per_1k_turns": 19.66
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 1.99,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 12,
+     "a blessed +1 quarterstaff": 11,
+     "2 elven daggers": 1,
+     "an uncursed dwarvish mattock": 1,
+     "a blessed +2 quarterstaff": 1,
+     "a ring": 1,
+     "a blessed fireproof +1 quarterstaff": 1,
+     "a blessed +1 quarterstaff named poison": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 1460,
+    "hero_strikes": 8692,
+    "pet_share": 0.144,
+    "fights_with_pet_strikes": 0.053,
+    "by_class": {
+     "G": {
+      "pet": 95,
+      "hero": 870,
+      "fights": 1468,
+      "pet_share": 0.098
+     },
+     "h": {
+      "pet": 107,
+      "hero": 637,
+      "fights": 631,
+      "pet_share": 0.144
+     },
+     ":": {
+      "pet": 71,
+      "hero": 542,
+      "fights": 474,
+      "pet_share": 0.116
+     },
+     "o": {
+      "pet": 25,
+      "hero": 482,
+      "fights": 466,
+      "pet_share": 0.049
+     },
+     "d": {
+      "pet": 40,
+      "hero": 334,
+      "fights": 463,
+      "pet_share": 0.107
+     },
+     "a": {
+      "pet": 106,
+      "hero": 408,
+      "fights": 457,
+      "pet_share": 0.206
+     },
+     "?": {
+      "pet": 51,
+      "hero": 391,
+      "fights": 273,
+      "pet_share": 0.115
+     },
+     "r": {
+      "pet": 87,
+      "hero": 197,
+      "fights": 262,
+      "pet_share": 0.306
+     },
+     "F": {
+      "pet": 34,
+      "hero": 198,
+      "fights": 252,
+      "pet_share": 0.147
+     },
+     "Z": {
+      "pet": 30,
+      "hero": 250,
+      "fights": 240,
+      "pet_share": 0.107
+     },
+     "q": {
+      "pet": 48,
+      "hero": 286,
+      "fights": 227,
+      "pet_share": 0.144
+     },
+     "i": {
+      "pet": 62,
+      "hero": 275,
+      "fights": 208,
+      "pet_share": 0.184
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 279,
+     "per_fight": 0.034,
+     "per_1k_turns": 1.16
+    },
+    "scroll/book": {
+     "fights": 40,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.14
+    },
+    "potion": {
+     "fights": 77,
+     "per_fight": 0.009,
+     "per_1k_turns": 0.27
+    },
+    "tool": {
+     "fights": 199,
+     "per_fight": 0.024,
+     "per_1k_turns": 0.72
+    },
+    "spell": {
+     "fights": 3220,
+     "per_fight": 0.39,
+     "per_1k_turns": 16.57
+    },
+    "prayer": {
+     "fights": 37,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.12
+    },
+    "Elbereth": {
+     "fights": 69,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.29
+    }
+   },
+   "low_hp_fights": {
+    "melee only or nothing seen": {
+     "fights": 48,
+     "died": 8,
+     "death_rate": 0.167
+    },
+    "stepped away": {
+     "fights": 12,
+     "died": 1,
+     "death_rate": 0.083
+    },
+    "escape item, prayer or Elbereth": {
+     "fights": 218,
+     "died": 20,
+     "death_rate": 0.092
+    },
+    "stairs": {
+     "fights": 13,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "ranged": {
+     "fights": 2,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "several monsters, escape tried, no pet strikes": 10,
+    "one monster, escape tried, no pet strikes": 8,
+    "no fight open (starved, trap, ray from out of sight...)": 6,
+    "one monster, no escape tried, no pet strikes": 5,
+    "several monsters, no escape tried, no pet strikes": 1
+   }
+  }
+ },
+ "Arc": {
+  "ybc": {
+   "pieces": 96,
+   "turns": 123801,
+   "fights": 2920,
+   "deaths": 49,
+   "deaths_per_1k_turns": 0.4,
+   "fights_per_1k_turns": 23.59,
+   "1_stairs": {
+    "fights_by_stairs": 91,
+    "per_fight": 0.031,
+    "per_1k_turns": 0.74,
+    "up": 73,
+    "down": 18,
+    "outcome": {
+     "came back within 100": 26,
+     "died within 100 turns": 12,
+     "stayed away or no return seen": 53
+    },
+    "low_hp_fights": 187,
+    "low_hp_fights_by_stairs": 6
+   },
+   "2_ranged": {
+    "ranged_before_contact": 299,
+    "per_fight": 0.102,
+    "any_ranged": 383,
+    "any_ranged_per_fight": 0.131,
+    "any_melee_per_fight": 0.57,
+    "ranged_actions_per_1k_turns": 5.31
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 0.92,
+    "wielded_at_death": {
+     "pick-axe": 36,
+     "bullwhip": 10,
+     "none": 3
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 482,
+    "hero_strikes": 3495,
+    "pet_share": 0.121,
+    "fights_with_pet_strikes": 0.055,
+    "by_class": {
+     ":": {
+      "pet": 13,
+      "hero": 203,
+      "fights": 213,
+      "pet_share": 0.06
+     },
+     "d": {
+      "pet": 8,
+      "hero": 167,
+      "fights": 201,
+      "pet_share": 0.046
+     },
+     "o": {
+      "pet": 22,
+      "hero": 203,
+      "fights": 195,
+      "pet_share": 0.098
+     },
+     "Z": {
+      "pet": 14,
+      "hero": 289,
+      "fights": 189,
+      "pet_share": 0.046
+     },
+     "?": {
+      "pet": 44,
+      "hero": 265,
+      "fights": 175,
+      "pet_share": 0.142
+     },
+     "q": {
+      "pet": 19,
+      "hero": 194,
+      "fights": 174,
+      "pet_share": 0.089
+     },
+     "i": {
+      "pet": 45,
+      "hero": 166,
+      "fights": 150,
+      "pet_share": 0.213
+     },
+     "a": {
+      "pet": 32,
+      "hero": 180,
+      "fights": 145,
+      "pet_share": 0.151
+     },
+     "r": {
+      "pet": 25,
+      "hero": 97,
+      "fights": 134,
+      "pet_share": 0.205
+     },
+     "B": {
+      "pet": 8,
+      "hero": 88,
+      "fights": 104,
+      "pet_share": 0.083
+     },
+     "e": {
+      "pet": 3,
+      "hero": 117,
+      "fights": 100,
+      "pet_share": 0.025
+     },
+     "'": {
+      "pet": 19,
+      "hero": 208,
+      "fights": 94,
+      "pet_share": 0.084
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 37,
+     "per_fight": 0.013,
+     "per_1k_turns": 0.32
+    },
+    "scroll/book": {
+     "fights": 12,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.1
+    },
+    "potion": {
+     "fights": 3,
+     "per_fight": 0.001,
+     "per_1k_turns": 0.02
+    },
+    "tool": {
+     "fights": 20,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.19
+    },
+    "spell": {
+     "fights": 0,
+     "per_fight": 0.0,
+     "per_1k_turns": 0.0
+    },
+    "prayer": {
+     "fights": 59,
+     "per_fight": 0.02,
+     "per_1k_turns": 0.48
+    },
+    "Elbereth": {
+     "fights": 669,
+     "per_fight": 0.229,
+     "per_1k_turns": 7.96
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 132,
+     "died": 21,
+     "death_rate": 0.159
+    },
+    "stepped away": {
+     "fights": 9,
+     "died": 3,
+     "death_rate": 0.333
+    },
+    "melee only or nothing seen": {
+     "fights": 40,
+     "died": 23,
+     "death_rate": 0.575
+    },
+    "stairs": {
+     "fights": 6,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "no fight open (starved, trap, ray from out of sight...)": 13,
+    "one monster, no escape tried, no pet strikes": 10,
+    "one monster, escape tried, no pet strikes": 10,
+    "several monsters, no escape tried, no pet strikes": 7,
+    "several monsters, escape tried, no pet strikes": 7,
+    "several monsters, no escape tried, pet fighting": 1,
+    "one monster, escape tried, pet fighting": 1
+   }
+  },
+  "people": {
+   "pieces": 119,
+   "turns": 204402,
+   "fights": 4330,
+   "deaths": 23,
+   "deaths_per_1k_turns": 0.11,
+   "fights_per_1k_turns": 21.18,
+   "1_stairs": {
+    "fights_by_stairs": 11,
+    "per_fight": 0.003,
+    "per_1k_turns": 0.05,
+    "up": 10,
+    "down": 1,
+    "outcome": {
+     "stayed away or no return seen": 8,
+     "came back within 100": 3
+    },
+    "low_hp_fights": 232,
+    "low_hp_fights_by_stairs": 1
+   },
+   "2_ranged": {
+    "ranged_before_contact": 110,
+    "per_fight": 0.025,
+    "any_ranged": 273,
+    "any_ranged_per_fight": 0.063,
+    "any_melee_per_fight": 0.519,
+    "ranged_actions_per_1k_turns": 2.8
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.58,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 16,
+     "an uncursed sack containing 1 item": 1,
+     "a scroll of create monster": 1,
+     "a blindfold": 1,
+     "an uncursed dwarvish mattock": 1,
+     "3 uncursed daggers": 1,
+     "an uncursed broad pick": 1,
+     "a wand of speed monster": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 1476,
+    "hero_strikes": 4631,
+    "pet_share": 0.242,
+    "fights_with_pet_strikes": 0.106,
+    "by_class": {
+     "G": {
+      "pet": 27,
+      "hero": 115,
+      "fights": 359,
+      "pet_share": 0.19
+     },
+     ":": {
+      "pet": 82,
+      "hero": 250,
+      "fights": 296,
+      "pet_share": 0.247
+     },
+     "d": {
+      "pet": 122,
+      "hero": 246,
+      "fights": 292,
+      "pet_share": 0.332
+     },
+     "a": {
+      "pet": 155,
+      "hero": 243,
+      "fights": 281,
+      "pet_share": 0.389
+     },
+     "o": {
+      "pet": 66,
+      "hero": 250,
+      "fights": 265,
+      "pet_share": 0.209
+     },
+     "Z": {
+      "pet": 67,
+      "hero": 249,
+      "fights": 211,
+      "pet_share": 0.212
+     },
+     "?": {
+      "pet": 92,
+      "hero": 313,
+      "fights": 208,
+      "pet_share": 0.227
+     },
+     "r": {
+      "pet": 111,
+      "hero": 122,
+      "fights": 178,
+      "pet_share": 0.476
+     },
+     "i": {
+      "pet": 107,
+      "hero": 105,
+      "fights": 145,
+      "pet_share": 0.505
+     },
+     "F": {
+      "pet": 25,
+      "hero": 102,
+      "fights": 138,
+      "pet_share": 0.197
+     },
+     "S": {
+      "pet": 24,
+      "hero": 83,
+      "fights": 138,
+      "pet_share": 0.224
+     },
+     "q": {
+      "pet": 66,
+      "hero": 163,
+      "fights": 135,
+      "pet_share": 0.288
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 136,
+     "per_fight": 0.031,
+     "per_1k_turns": 0.92
+    },
+    "scroll/book": {
+     "fights": 25,
+     "per_fight": 0.006,
+     "per_1k_turns": 0.16
+    },
+    "potion": {
+     "fights": 32,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.19
+    },
+    "tool": {
+     "fights": 251,
+     "per_fight": 0.058,
+     "per_1k_turns": 2.04
+    },
+    "spell": {
+     "fights": 7,
+     "per_fight": 0.002,
+     "per_1k_turns": 0.06
+    },
+    "prayer": {
+     "fights": 34,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.17
+    },
+    "Elbereth": {
+     "fights": 56,
+     "per_fight": 0.013,
+     "per_1k_turns": 0.54
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 83,
+     "died": 10,
+     "death_rate": 0.12
+    },
+    "stepped away": {
+     "fights": 27,
+     "died": 2,
+     "death_rate": 0.074
+    },
+    "melee only or nothing seen": {
+     "fights": 107,
+     "died": 12,
+     "death_rate": 0.112
+    },
+    "ranged": {
+     "fights": 14,
+     "died": 1,
+     "death_rate": 0.071
+    },
+    "stairs": {
+     "fights": 1,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 7,
+    "one monster, no escape tried, no pet strikes": 7,
+    "several monsters, no escape tried, no pet strikes": 6,
+    "several monsters, escape tried, no pet strikes": 2,
+    "no fight open (starved, trap, ray from out of sight...)": 1
+   }
+  },
+  "people near+ordinary": {
+   "pieces": 96,
+   "turns": 181840,
+   "fights": 3735,
+   "deaths": 23,
+   "deaths_per_1k_turns": 0.13,
+   "fights_per_1k_turns": 20.54,
+   "1_stairs": {
+    "fights_by_stairs": 10,
+    "per_fight": 0.003,
+    "per_1k_turns": 0.05,
+    "up": 9,
+    "down": 1,
+    "outcome": {
+     "stayed away or no return seen": 7,
+     "came back within 100": 3
+    },
+    "low_hp_fights": 230,
+    "low_hp_fights_by_stairs": 1
+   },
+   "2_ranged": {
+    "ranged_before_contact": 103,
+    "per_fight": 0.028,
+    "any_ranged": 262,
+    "any_ranged_per_fight": 0.07,
+    "any_melee_per_fight": 0.516,
+    "ranged_actions_per_1k_turns": 2.79
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.39,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 16,
+     "an uncursed sack containing 1 item": 1,
+     "a scroll of create monster": 1,
+     "a blindfold": 1,
+     "an uncursed dwarvish mattock": 1,
+     "3 uncursed daggers": 1,
+     "an uncursed broad pick": 1,
+     "a wand of speed monster": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 1173,
+    "hero_strikes": 4052,
+    "pet_share": 0.224,
+    "fights_with_pet_strikes": 0.1,
+    "by_class": {
+     "G": {
+      "pet": 22,
+      "hero": 85,
+      "fights": 281,
+      "pet_share": 0.206
+     },
+     "d": {
+      "pet": 111,
+      "hero": 232,
+      "fights": 276,
+      "pet_share": 0.324
+     },
+     ":": {
+      "pet": 63,
+      "hero": 213,
+      "fights": 258,
+      "pet_share": 0.228
+     },
+     "a": {
+      "pet": 120,
+      "hero": 212,
+      "fights": 240,
+      "pet_share": 0.361
+     },
+     "o": {
+      "pet": 18,
+      "hero": 202,
+      "fights": 209,
+      "pet_share": 0.082
+     },
+     "Z": {
+      "pet": 62,
+      "hero": 233,
+      "fights": 185,
+      "pet_share": 0.21
+     },
+     "?": {
+      "pet": 63,
+      "hero": 243,
+      "fights": 161,
+      "pet_share": 0.206
+     },
+     "r": {
+      "pet": 65,
+      "hero": 113,
+      "fights": 156,
+      "pet_share": 0.365
+     },
+     "i": {
+      "pet": 94,
+      "hero": 102,
+      "fights": 136,
+      "pet_share": 0.48
+     },
+     "S": {
+      "pet": 19,
+      "hero": 78,
+      "fights": 129,
+      "pet_share": 0.196
+     },
+     "F": {
+      "pet": 24,
+      "hero": 92,
+      "fights": 125,
+      "pet_share": 0.207
+     },
+     "q": {
+      "pet": 58,
+      "hero": 153,
+      "fights": 124,
+      "pet_share": 0.275
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 130,
+     "per_fight": 0.035,
+     "per_1k_turns": 0.98
+    },
+    "scroll/book": {
+     "fights": 20,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.12
+    },
+    "potion": {
+     "fights": 27,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.16
+    },
+    "tool": {
+     "fights": 192,
+     "per_fight": 0.051,
+     "per_1k_turns": 1.71
+    },
+    "spell": {
+     "fights": 7,
+     "per_fight": 0.002,
+     "per_1k_turns": 0.07
+    },
+    "prayer": {
+     "fights": 33,
+     "per_fight": 0.009,
+     "per_1k_turns": 0.18
+    },
+    "Elbereth": {
+     "fights": 50,
+     "per_fight": 0.013,
+     "per_1k_turns": 0.57
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 82,
+     "died": 10,
+     "death_rate": 0.122
+    },
+    "melee only or nothing seen": {
+     "fights": 107,
+     "died": 12,
+     "death_rate": 0.112
+    },
+    "stepped away": {
+     "fights": 26,
+     "died": 2,
+     "death_rate": 0.077
+    },
+    "ranged": {
+     "fights": 14,
+     "died": 1,
+     "death_rate": 0.071
+    },
+    "stairs": {
+     "fights": 1,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 7,
+    "one monster, no escape tried, no pet strikes": 7,
+    "several monsters, no escape tried, no pet strikes": 6,
+    "several monsters, escape tried, no pet strikes": 2,
+    "no fight open (starved, trap, ray from out of sight...)": 1
+   }
+  }
+ },
+ "Mon": {
+  "ybc": {
+   "pieces": 96,
+   "turns": 607252,
+   "fights": 10842,
+   "deaths": 64,
+   "deaths_per_1k_turns": 0.11,
+   "fights_per_1k_turns": 17.85,
+   "1_stairs": {
+    "fights_by_stairs": 96,
+    "per_fight": 0.009,
+    "per_1k_turns": 0.16,
+    "up": 69,
+    "down": 27,
+    "outcome": {
+     "came back within 100": 22,
+     "stayed away or no return seen": 70,
+     "died within 100 turns": 4
+    },
+    "low_hp_fights": 210,
+    "low_hp_fights_by_stairs": 4
+   },
+   "2_ranged": {
+    "ranged_before_contact": 378,
+    "per_fight": 0.035,
+    "any_ranged": 692,
+    "any_ranged_per_fight": 0.064,
+    "any_melee_per_fight": 0.507,
+    "ranged_actions_per_1k_turns": 1.65
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 0.6,
+    "wielded_at_death": {
+     "none": 63,
+     "pick-axe": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 622,
+    "hero_strikes": 8815,
+    "pet_share": 0.066,
+    "fights_with_pet_strikes": 0.022,
+    "by_class": {
+     "a": {
+      "pet": 131,
+      "hero": 503,
+      "fights": 816,
+      "pet_share": 0.207
+     },
+     "G": {
+      "pet": 14,
+      "hero": 134,
+      "fights": 741,
+      "pet_share": 0.095
+     },
+     "d": {
+      "pet": 31,
+      "hero": 510,
+      "fights": 740,
+      "pet_share": 0.057
+     },
+     ":": {
+      "pet": 19,
+      "hero": 436,
+      "fights": 727,
+      "pet_share": 0.042
+     },
+     "o": {
+      "pet": 28,
+      "hero": 417,
+      "fights": 617,
+      "pet_share": 0.063
+     },
+     "Z": {
+      "pet": 41,
+      "hero": 472,
+      "fights": 508,
+      "pet_share": 0.08
+     },
+     "?": {
+      "pet": 26,
+      "hero": 611,
+      "fights": 481,
+      "pet_share": 0.041
+     },
+     "q": {
+      "pet": 6,
+      "hero": 352,
+      "fights": 462,
+      "pet_share": 0.017
+     },
+     "i": {
+      "pet": 38,
+      "hero": 267,
+      "fights": 411,
+      "pet_share": 0.125
+     },
+     "r": {
+      "pet": 14,
+      "hero": 163,
+      "fights": 380,
+      "pet_share": 0.079
+     },
+     "F": {
+      "pet": 3,
+      "hero": 153,
+      "fights": 362,
+      "pet_share": 0.019
+     },
+     "u": {
+      "pet": 17,
+      "hero": 86,
+      "fights": 336,
+      "pet_share": 0.165
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 209,
+     "per_fight": 0.019,
+     "per_1k_turns": 0.41
+    },
+    "scroll/book": {
+     "fights": 29,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.05
+    },
+    "potion": {
+     "fights": 186,
+     "per_fight": 0.017,
+     "per_1k_turns": 0.33
+    },
+    "tool": {
+     "fights": 62,
+     "per_fight": 0.006,
+     "per_1k_turns": 0.13
+    },
+    "spell": {
+     "fights": 0,
+     "per_fight": 0.0,
+     "per_1k_turns": 0.0
+    },
+    "prayer": {
+     "fights": 86,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.14
+    },
+    "Elbereth": {
+     "fights": 974,
+     "per_fight": 0.09,
+     "per_1k_turns": 2.17
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 133,
+     "died": 27,
+     "death_rate": 0.203
+    },
+    "stepped away": {
+     "fights": 22,
+     "died": 6,
+     "death_rate": 0.273
+    },
+    "melee only or nothing seen": {
+     "fights": 51,
+     "died": 22,
+     "death_rate": 0.431
+    },
+    "stairs": {
+     "fights": 4,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, no escape tried, no pet strikes": 21,
+    "one monster, escape tried, no pet strikes": 15,
+    "no fight open (starved, trap, ray from out of sight...)": 15,
+    "several monsters, escape tried, no pet strikes": 7,
+    "several monsters, no escape tried, no pet strikes": 6
+   }
+  },
+  "people": {
+   "pieces": 55,
+   "turns": 85005,
+   "fights": 2090,
+   "deaths": 5,
+   "deaths_per_1k_turns": 0.06,
+   "fights_per_1k_turns": 24.59,
+   "1_stairs": {
+    "fights_by_stairs": 9,
+    "per_fight": 0.004,
+    "per_1k_turns": 0.11,
+    "up": 6,
+    "down": 3,
+    "outcome": {
+     "stayed away or no return seen": 6,
+     "came back within 100": 3
+    },
+    "low_hp_fights": 33,
+    "low_hp_fights_by_stairs": 1
+   },
+   "2_ranged": {
+    "ranged_before_contact": 28,
+    "per_fight": 0.013,
+    "any_ranged": 101,
+    "any_ranged_per_fight": 0.048,
+    "any_melee_per_fight": 0.519,
+    "ranged_actions_per_1k_turns": 2.61
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 4.08,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 3,
+     "a cursed pair of lenses": 1,
+     "an uncursed dwarvish mattock named p3242": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 132,
+    "hero_strikes": 2208,
+    "pet_share": 0.056,
+    "fights_with_pet_strikes": 0.031,
+    "by_class": {
+     "G": {
+      "pet": 5,
+      "hero": 78,
+      "fights": 412,
+      "pet_share": 0.06
+     },
+     "o": {
+      "pet": 2,
+      "hero": 111,
+      "fights": 132,
+      "pet_share": 0.018
+     },
+     ":": {
+      "pet": 15,
+      "hero": 137,
+      "fights": 127,
+      "pet_share": 0.099
+     },
+     "h": {
+      "pet": 9,
+      "hero": 133,
+      "fights": 124,
+      "pet_share": 0.063
+     },
+     "a": {
+      "pet": 3,
+      "hero": 85,
+      "fights": 108,
+      "pet_share": 0.034
+     },
+     "d": {
+      "pet": 2,
+      "hero": 73,
+      "fights": 104,
+      "pet_share": 0.027
+     },
+     "Z": {
+      "pet": 4,
+      "hero": 91,
+      "fights": 78,
+      "pet_share": 0.042
+     },
+     "m": {
+      "pet": 1,
+      "hero": 200,
+      "fights": 70,
+      "pet_share": 0.005
+     },
+     "F": {
+      "pet": 2,
+      "hero": 19,
+      "fights": 57,
+      "pet_share": 0.095
+     },
+     "i": {
+      "pet": 11,
+      "hero": 62,
+      "fights": 55,
+      "pet_share": 0.151
+     },
+     "Y": {
+      "pet": 5,
+      "hero": 95,
+      "fights": 55,
+      "pet_share": 0.05
+     },
+     "q": {
+      "pet": 5,
+      "hero": 73,
+      "fights": 52,
+      "pet_share": 0.064
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 48,
+     "per_fight": 0.023,
+     "per_1k_turns": 0.76
+    },
+    "scroll/book": {
+     "fights": 7,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.08
+    },
+    "potion": {
+     "fights": 11,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.18
+    },
+    "tool": {
+     "fights": 38,
+     "per_fight": 0.018,
+     "per_1k_turns": 0.52
+    },
+    "spell": {
+     "fights": 27,
+     "per_fight": 0.013,
+     "per_1k_turns": 0.55
+    },
+    "prayer": {
+     "fights": 2,
+     "per_fight": 0.001,
+     "per_1k_turns": 0.02
+    },
+    "Elbereth": {
+     "fights": 32,
+     "per_fight": 0.015,
+     "per_1k_turns": 0.55
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 10,
+     "died": 1,
+     "death_rate": 0.1
+    },
+    "melee only or nothing seen": {
+     "fights": 20,
+     "died": 1,
+     "death_rate": 0.05
+    },
+    "stepped away": {
+     "fights": 2,
+     "died": 1,
+     "death_rate": 0.5
+    },
+    "stairs": {
+     "fights": 1,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, no escape tried, no pet strikes": 2,
+    "several monsters, no escape tried, no pet strikes": 2,
+    "one monster, escape tried, no pet strikes": 1
+   }
+  },
+  "people near+ordinary": {
+   "pieces": 39,
+   "turns": 69017,
+   "fights": 1770,
+   "deaths": 5,
+   "deaths_per_1k_turns": 0.07,
+   "fights_per_1k_turns": 25.65,
+   "1_stairs": {
+    "fights_by_stairs": 6,
+    "per_fight": 0.003,
+    "per_1k_turns": 0.09,
+    "up": 3,
+    "down": 3,
+    "outcome": {
+     "stayed away or no return seen": 4,
+     "came back within 100": 2
+    },
+    "low_hp_fights": 33,
+    "low_hp_fights_by_stairs": 1
+   },
+   "2_ranged": {
+    "ranged_before_contact": 23,
+    "per_fight": 0.013,
+    "any_ranged": 79,
+    "any_ranged_per_fight": 0.045,
+    "any_melee_per_fight": 0.519,
+    "ranged_actions_per_1k_turns": 2.8
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 4.78,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 3,
+     "a cursed pair of lenses": 1,
+     "an uncursed dwarvish mattock named p3242": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 106,
+    "hero_strikes": 1928,
+    "pet_share": 0.052,
+    "fights_with_pet_strikes": 0.027,
+    "by_class": {
+     "G": {
+      "pet": 5,
+      "hero": 67,
+      "fights": 366,
+      "pet_share": 0.069
+     },
+     "h": {
+      "pet": 9,
+      "hero": 129,
+      "fights": 119,
+      "pet_share": 0.065
+     },
+     ":": {
+      "pet": 15,
+      "hero": 125,
+      "fights": 110,
+      "pet_share": 0.107
+     },
+     "o": {
+      "pet": 1,
+      "hero": 93,
+      "fights": 105,
+      "pet_share": 0.011
+     },
+     "a": {
+      "pet": 2,
+      "hero": 75,
+      "fights": 97,
+      "pet_share": 0.026
+     },
+     "d": {
+      "pet": 0,
+      "hero": 61,
+      "fights": 85,
+      "pet_share": 0.0
+     },
+     "Z": {
+      "pet": 0,
+      "hero": 79,
+      "fights": 62,
+      "pet_share": 0.0
+     },
+     "m": {
+      "pet": 0,
+      "hero": 164,
+      "fights": 54,
+      "pet_share": 0.0
+     },
+     "i": {
+      "pet": 9,
+      "hero": 58,
+      "fights": 48,
+      "pet_share": 0.134
+     },
+     "q": {
+      "pet": 5,
+      "hero": 65,
+      "fights": 46,
+      "pet_share": 0.071
+     },
+     "S": {
+      "pet": 1,
+      "hero": 29,
+      "fights": 46,
+      "pet_share": 0.033
+     },
+     "Y": {
+      "pet": 2,
+      "hero": 84,
+      "fights": 45,
+      "pet_share": 0.023
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 30,
+     "per_fight": 0.017,
+     "per_1k_turns": 0.64
+    },
+    "scroll/book": {
+     "fights": 6,
+     "per_fight": 0.003,
+     "per_1k_turns": 0.09
+    },
+    "potion": {
+     "fights": 9,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.19
+    },
+    "tool": {
+     "fights": 17,
+     "per_fight": 0.01,
+     "per_1k_turns": 0.29
+    },
+    "spell": {
+     "fights": 24,
+     "per_fight": 0.014,
+     "per_1k_turns": 0.62
+    },
+    "prayer": {
+     "fights": 2,
+     "per_fight": 0.001,
+     "per_1k_turns": 0.03
+    },
+    "Elbereth": {
+     "fights": 32,
+     "per_fight": 0.018,
+     "per_1k_turns": 0.68
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 10,
+     "died": 1,
+     "death_rate": 0.1
+    },
+    "melee only or nothing seen": {
+     "fights": 20,
+     "died": 1,
+     "death_rate": 0.05
+    },
+    "stepped away": {
+     "fights": 2,
+     "died": 1,
+     "death_rate": 0.5
+    },
+    "stairs": {
+     "fights": 1,
+     "died": 0,
+     "death_rate": 0.0
+    }
+   },
+   "death_classes": {
+    "one monster, no escape tried, no pet strikes": 2,
+    "several monsters, no escape tried, no pet strikes": 2,
+    "one monster, escape tried, no pet strikes": 1
+   }
+  }
+ },
+ "all": {
+  "ybc": {
+   "pieces": 544,
+   "turns": 2409740,
+   "fights": 48775,
+   "deaths": 315,
+   "deaths_per_1k_turns": 0.13,
+   "fights_per_1k_turns": 20.24,
+   "1_stairs": {
+    "fights_by_stairs": 395,
+    "per_fight": 0.008,
+    "per_1k_turns": 0.16,
+    "up": 292,
+    "down": 103,
+    "outcome": {
+     "stayed away or no return seen": 272,
+     "came back within 100": 95,
+     "died within 100 turns": 28
+    },
+    "low_hp_fights": 1185,
+    "low_hp_fights_by_stairs": 34
+   },
+   "2_ranged": {
+    "ranged_before_contact": 8114,
+    "per_fight": 0.166,
+    "any_ranged": 11986,
+    "any_ranged_per_fight": 0.246,
+    "any_melee_per_fight": 0.45,
+    "ranged_actions_per_1k_turns": 7.91
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 0.71,
+    "wielded_at_death": {
+     "none": 80,
+     "quarterstaff": 53,
+     "dwarvish spear": 51,
+     "pick-axe": 44,
+     "spear": 43,
+     "Mjollnir": 13,
+     "bullwhip": 10,
+     "elven dagger": 7
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 3453,
+    "hero_strikes": 46477,
+    "pet_share": 0.069,
+    "fights_with_pet_strikes": 0.026,
+    "by_class": {
+     "a": {
+      "pet": 568,
+      "hero": 2511,
+      "fights": 3577,
+      "pet_share": 0.184
+     },
+     ":": {
+      "pet": 111,
+      "hero": 2423,
+      "fights": 3206,
+      "pet_share": 0.044
+     },
+     "d": {
+      "pet": 119,
+      "hero": 2540,
+      "fights": 3171,
+      "pet_share": 0.045
+     },
+     "o": {
+      "pet": 144,
+      "hero": 2195,
+      "fights": 2831,
+      "pet_share": 0.062
+     },
+     "?": {
+      "pet": 253,
+      "hero": 3958,
+      "fights": 2720,
+      "pet_share": 0.06
+     },
+     "G": {
+      "pet": 44,
+      "hero": 936,
+      "fights": 2449,
+      "pet_share": 0.045
+     },
+     "Z": {
+      "pet": 120,
+      "hero": 2325,
+      "fights": 2249,
+      "pet_share": 0.049
+     },
+     "i": {
+      "pet": 167,
+      "hero": 1452,
+      "fights": 1883,
+      "pet_share": 0.103
+     },
+     "q": {
+      "pet": 129,
+      "hero": 1659,
+      "fights": 1819,
+      "pet_share": 0.072
+     },
+     "F": {
+      "pet": 50,
+      "hero": 953,
+      "fights": 1720,
+      "pet_share": 0.05
+     },
+     "r": {
+      "pet": 108,
+      "hero": 856,
+      "fights": 1699,
+      "pet_share": 0.112
+     },
+     "e": {
+      "pet": 63,
+      "hero": 1580,
+      "fights": 1501,
+      "pet_share": 0.038
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 1207,
+     "per_fight": 0.025,
+     "per_1k_turns": 0.71
+    },
+    "scroll/book": {
+     "fights": 204,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.09
+    },
+    "potion": {
+     "fights": 356,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.16
+    },
+    "tool": {
+     "fights": 233,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.12
+    },
+    "spell": {
+     "fights": 2349,
+     "per_fight": 0.048,
+     "per_1k_turns": 1.65
+    },
+    "prayer": {
+     "fights": 450,
+     "per_fight": 0.009,
+     "per_1k_turns": 0.19
+    },
+    "Elbereth": {
+     "fights": 3806,
+     "per_fight": 0.078,
+     "per_1k_turns": 2.25
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 803,
+     "died": 203,
+     "death_rate": 0.253
+    },
+    "ranged": {
+     "fights": 10,
+     "died": 3,
+     "death_rate": 0.3
+    },
+    "melee only or nothing seen": {
+     "fights": 248,
+     "died": 144,
+     "death_rate": 0.581
+    },
+    "stairs": {
+     "fights": 34,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "stepped away": {
+     "fights": 90,
+     "died": 20,
+     "death_rate": 0.222
+    }
+   },
+   "death_classes": {
+    "several monsters, escape tried, no pet strikes": 76,
+    "one monster, no escape tried, no pet strikes": 73,
+    "one monster, escape tried, no pet strikes": 64,
+    "no fight open (starved, trap, ray from out of sight...)": 60,
+    "several monsters, no escape tried, no pet strikes": 34,
+    "several monsters, escape tried, pet fighting": 5,
+    "one monster, no escape tried, pet fighting": 1,
+    "several monsters, no escape tried, pet fighting": 1,
+    "one monster, escape tried, pet fighting": 1
+   }
+  },
+  "people": {
+   "pieces": 782,
+   "turns": 994535,
+   "fights": 25238,
+   "deaths": 75,
+   "deaths_per_1k_turns": 0.08,
+   "fights_per_1k_turns": 25.38,
+   "1_stairs": {
+    "fights_by_stairs": 112,
+    "per_fight": 0.004,
+    "per_1k_turns": 0.11,
+    "up": 83,
+    "down": 29,
+    "outcome": {
+     "stayed away or no return seen": 76,
+     "came back within 100": 36
+    },
+    "low_hp_fights": 763,
+    "low_hp_fights_by_stairs": 27
+   },
+   "2_ranged": {
+    "ranged_before_contact": 2828,
+    "per_fight": 0.112,
+    "any_ranged": 5406,
+    "any_ranged_per_fight": 0.214,
+    "any_melee_per_fight": 0.429,
+    "ranged_actions_per_1k_turns": 9.61
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.37,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 44,
+     "a blessed +1 quarterstaff": 11,
+     "an uncursed dwarvish mattock": 2,
+     "an uncursed sack containing 1 item": 1,
+     "a scroll of create monster": 1,
+     "3 +0 daggers": 1,
+     "a blindfold": 1,
+     "2 elven daggers": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 4429,
+    "hero_strikes": 24399,
+    "pet_share": 0.154,
+    "fights_with_pet_strikes": 0.057,
+    "by_class": {
+     "G": {
+      "pet": 207,
+      "hero": 1449,
+      "fights": 3729,
+      "pet_share": 0.125
+     },
+     "d": {
+      "pet": 206,
+      "hero": 1125,
+      "fights": 1486,
+      "pet_share": 0.155
+     },
+     "a": {
+      "pet": 357,
+      "hero": 1203,
+      "fights": 1468,
+      "pet_share": 0.229
+     },
+     "o": {
+      "pet": 141,
+      "hero": 1205,
+      "fights": 1460,
+      "pet_share": 0.105
+     },
+     ":": {
+      "pet": 227,
+      "hero": 1337,
+      "fights": 1438,
+      "pet_share": 0.145
+     },
+     "h": {
+      "pet": 263,
+      "hero": 1218,
+      "fights": 1314,
+      "pet_share": 0.178
+     },
+     "?": {
+      "pet": 186,
+      "hero": 1443,
+      "fights": 1001,
+      "pet_share": 0.114
+     },
+     "Z": {
+      "pet": 137,
+      "hero": 922,
+      "fights": 900,
+      "pet_share": 0.129
+     },
+     "r": {
+      "pet": 347,
+      "hero": 467,
+      "fights": 779,
+      "pet_share": 0.426
+     },
+     "F": {
+      "pet": 86,
+      "hero": 462,
+      "fights": 766,
+      "pet_share": 0.157
+     },
+     "q": {
+      "pet": 179,
+      "hero": 770,
+      "fights": 725,
+      "pet_share": 0.189
+     },
+     "i": {
+      "pet": 220,
+      "hero": 667,
+      "fights": 686,
+      "pet_share": 0.248
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 725,
+     "per_fight": 0.029,
+     "per_1k_turns": 0.98
+    },
+    "scroll/book": {
+     "fights": 111,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.14
+    },
+    "potion": {
+     "fights": 166,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.19
+    },
+    "tool": {
+     "fights": 757,
+     "per_fight": 0.03,
+     "per_1k_turns": 1.06
+    },
+    "spell": {
+     "fights": 4018,
+     "per_fight": 0.159,
+     "per_1k_turns": 6.44
+    },
+    "prayer": {
+     "fights": 111,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.11
+    },
+    "Elbereth": {
+     "fights": 181,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.28
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 384,
+     "died": 45,
+     "death_rate": 0.117
+    },
+    "stairs": {
+     "fights": 27,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "melee only or nothing seen": {
+     "fights": 269,
+     "died": 28,
+     "death_rate": 0.104
+    },
+    "stepped away": {
+     "fights": 64,
+     "died": 4,
+     "death_rate": 0.062
+    },
+    "ranged": {
+     "fights": 19,
+     "died": 1,
+     "death_rate": 0.053
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 22,
+    "one monster, no escape tried, no pet strikes": 17,
+    "several monsters, escape tried, no pet strikes": 16,
+    "several monsters, no escape tried, no pet strikes": 11,
+    "no fight open (starved, trap, ray from out of sight...)": 9
+   }
+  },
+  "people near+ordinary": {
+   "pieces": 574,
+   "turns": 797119,
+   "fights": 20121,
+   "deaths": 75,
+   "deaths_per_1k_turns": 0.09,
+   "fights_per_1k_turns": 25.24,
+   "1_stairs": {
+    "fights_by_stairs": 97,
+    "per_fight": 0.005,
+    "per_1k_turns": 0.12,
+    "up": 73,
+    "down": 24,
+    "outcome": {
+     "stayed away or no return seen": 64,
+     "came back within 100": 33
+    },
+    "low_hp_fights": 715,
+    "low_hp_fights_by_stairs": 23
+   },
+   "2_ranged": {
+    "ranged_before_contact": 2521,
+    "per_fight": 0.125,
+    "any_ranged": 4438,
+    "any_ranged_per_fight": 0.221,
+    "any_melee_per_fight": 0.429,
+    "ranged_actions_per_1k_turns": 10.0
+   },
+   "3_weapons": {
+    "w_and_x_per_1k_turns": 2.47,
+    "wielded_at_death": {
+     "(starting weapon, never re-wielded on sc": 44,
+     "a blessed +1 quarterstaff": 11,
+     "an uncursed dwarvish mattock": 2,
+     "an uncursed sack containing 1 item": 1,
+     "a scroll of create monster": 1,
+     "3 +0 daggers": 1,
+     "a blindfold": 1,
+     "2 elven daggers": 1
+    }
+   },
+   "4_pet": {
+    "pet_strikes": 3589,
+    "hero_strikes": 20090,
+    "pet_share": 0.152,
+    "fights_with_pet_strikes": 0.057,
+    "by_class": {
+     "G": {
+      "pet": 159,
+      "hero": 1273,
+      "fights": 3177,
+      "pet_share": 0.111
+     },
+     "d": {
+      "pet": 167,
+      "hero": 922,
+      "fights": 1194,
+      "pet_share": 0.153
+     },
+     "o": {
+      "pet": 76,
+      "hero": 1021,
+      "fights": 1181,
+      "pet_share": 0.069
+     },
+     ":": {
+      "pet": 192,
+      "hero": 1141,
+      "fights": 1175,
+      "pet_share": 0.144
+     },
+     "a": {
+      "pet": 279,
+      "hero": 995,
+      "fights": 1164,
+      "pet_share": 0.219
+     },
+     "h": {
+      "pet": 213,
+      "hero": 1011,
+      "fights": 1100,
+      "pet_share": 0.174
+     },
+     "?": {
+      "pet": 145,
+      "hero": 1103,
+      "fights": 729,
+      "pet_share": 0.116
+     },
+     "Z": {
+      "pet": 125,
+      "hero": 793,
+      "fights": 724,
+      "pet_share": 0.136
+     },
+     "r": {
+      "pet": 263,
+      "hero": 419,
+      "fights": 650,
+      "pet_share": 0.386
+     },
+     "F": {
+      "pet": 71,
+      "hero": 407,
+      "fights": 621,
+      "pet_share": 0.149
+     },
+     "i": {
+      "pet": 201,
+      "hero": 582,
+      "fights": 569,
+      "pet_share": 0.257
+     },
+     "q": {
+      "pet": 147,
+      "hero": 642,
+      "fights": 557,
+      "pet_share": 0.186
+     }
+    }
+   },
+   "5_items": {
+    "wand": {
+     "fights": 635,
+     "per_fight": 0.032,
+     "per_1k_turns": 1.06
+    },
+    "scroll/book": {
+     "fights": 82,
+     "per_fight": 0.004,
+     "per_1k_turns": 0.12
+    },
+    "potion": {
+     "fights": 144,
+     "per_fight": 0.007,
+     "per_1k_turns": 0.2
+    },
+    "tool": {
+     "fights": 512,
+     "per_fight": 0.025,
+     "per_1k_turns": 0.87
+    },
+    "spell": {
+     "fights": 3255,
+     "per_fight": 0.162,
+     "per_1k_turns": 6.62
+    },
+    "prayer": {
+     "fights": 102,
+     "per_fight": 0.005,
+     "per_1k_turns": 0.13
+    },
+    "Elbereth": {
+     "fights": 170,
+     "per_fight": 0.008,
+     "per_1k_turns": 0.33
+    }
+   },
+   "low_hp_fights": {
+    "escape item, prayer or Elbereth": {
+     "fights": 363,
+     "died": 45,
+     "death_rate": 0.124
+    },
+    "stairs": {
+     "fights": 23,
+     "died": 0,
+     "death_rate": 0.0
+    },
+    "melee only or nothing seen": {
+     "fights": 253,
+     "died": 28,
+     "death_rate": 0.111
+    },
+    "stepped away": {
+     "fights": 58,
+     "died": 4,
+     "death_rate": 0.069
+    },
+    "ranged": {
+     "fights": 18,
+     "died": 1,
+     "death_rate": 0.056
+    }
+   },
+   "death_classes": {
+    "one monster, escape tried, no pet strikes": 22,
+    "one monster, no escape tried, no pet strikes": 17,
+    "several monsters, escape tried, no pet strikes": 16,
+    "several monsters, no escape tried, no pet strikes": 11,
+    "no fight open (starved, trap, ray from out of sight...)": 9
+   }
+  }
+ }
+}
