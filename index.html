@@ -10922,6 +10922,10 @@ save you.</li>
       a.textContent = h.textContent;
     }
     a.setAttribute('data-target', id);
+    if (id === 'part-intro') {
+      // The intro part has no visible heading: its entry goes to the top of the book.
+      a.addEventListener('click', function(e) { e.preventDefault(); window.scrollTo(0, 0); });
+    }
     li.appendChild(a);
     tocList.appendChild(li);
     tocItems.push({ el: li, id: id, heading: h });
