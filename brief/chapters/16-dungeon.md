@@ -9,7 +9,7 @@
 2026-12-26 new chapter.
 -->
 
-You do not walk down the dungeon one level at a time. The Dungeons of Doom is a trunk of 25 to 29 levels with side branches, and strong players leave the trunk and return to it several times before Medusa.
+The Dungeons of Doom is a trunk of 25 to 29 levels with side branches, and strong players leave the trunk and return to it several times before Medusa.
 
 {{figure:dungeon-map}}
 
