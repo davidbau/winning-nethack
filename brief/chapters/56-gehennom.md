@@ -23,7 +23,7 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 *Of the games that entered Gehennom, about two in three performed the invocation; the rest all died or quit along the descent, spread over many levels.*
 
-**Don’t pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
+**Do not pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
 ### Fourteen thousand turns from the Valley to the invocation {#what-gehennom-does-to-you}
 

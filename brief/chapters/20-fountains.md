@@ -22,7 +22,7 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 
 *Strong and ordinary players step onto fountains equally often. Strong players dip into about twice as many, and almost nobody drinks from one.*
 
-**Dip, don’t drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players walk up to as many fountains and use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
+**Dip, do not drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players walk up to as many fountains and use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
 
 Bring spare potions to make water, spare scrolls to make blank paper and, if you’re lawful, a long sword to try for Excalibur.
 

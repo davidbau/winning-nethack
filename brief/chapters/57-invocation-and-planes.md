@@ -77,7 +77,7 @@ Brudee still had to find the right altar.
 
 The Lady was her goddess. Brudee offered the Amulet and ascended.
 
-Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
+Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still do not know whose it is.
 
 **Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
 

@@ -89,7 +89,7 @@ The file is plain text, so change any line you disagree with. When two autopicku
 
 Press `@` to toggle autopickup. Our settings let you scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders’ files list items to pick up or leave behind automatically, compared with 6% of ordinary players’ files.
 
-**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you don’t drop it by mistake.
+**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
 
 **Gray stones.** Kick one toward open floor with `^D` before you pick it up. Hear “Thump!”? Leave it alone. A loadstone usually stays put, though a hard kick on ice can move one. A cursed loadstone weighs 500 and you can’t drop it.
 
@@ -2826,7 +2826,7 @@ At turn 120, with 4 HP left, can you pray? What if you’re just Hungry?
 
 **At 4 HP, the timer lets you pray. If you’re just Hungry, it’s too soon.** You start with a hidden prayer timeout of 300. Each turn knocks off one. Serious trouble lets you pray with 200 left, minor trouble with 100 left. So Weak qualifies around turn 100, Hungry around turn 200 and a healthy hero around turn 300.
 
-**Don’t spend a prayer on Hungry alone.** Away from an altar, at zero Luck, you can pray on time and still go hungry. Weak counts as serious trouble, so the very same prayer can feed you. Eat if you can.
+**Do not spend a prayer on Hungry alone.** Away from an altar, at zero Luck, you can pray on time and still go hungry. Weak counts as serious trouble, so the very same prayer can feed you. Eat if you can.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 pray.c in_trouble checks WEAK before HUNGRY. can_pray sets the timer cutoffs (200 major, 100 minor). In pleased, off an altar at Luck 0 the action roll is 1 or 2. Neither fixes a minor trouble. Low alignment can reduce it further. This concerns relief, separate from whether prayer is premature.
@@ -2840,7 +2840,7 @@ Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 w
 
 ### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
 
-Press `E`, write **Elbereth** with your fingers, then check the floor with `:`. About one dust inscription in four comes out wrong. Even a perfect *Elbereth* won’t work if you’ve added it to an old message. Give it a square of its own.
+Press `E`, write **Elbereth** with your fingers, then check the floor with `:`. About one dust inscription in four comes out wrong. Even a perfect *Elbereth* will not work if you’ve added it to an old message. Give it a square of its own.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 cmd.c commands E and colon. engrave.c doengrave rolls 1/25 per non-space character in dust even unimpaired. Eight letters give a 27.9% chance of at least one reroll, slightly less of a wrong spelling since a replacement can match. monmove.c onscary calls sengr_at with strict matching. engrave.c compares the entire completed engraving ignoring case.
@@ -3152,7 +3152,7 @@ At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, 
 
 ### Eat corpses within 30 turns {#corpses}
 
-Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness will not save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
@@ -3286,9 +3286,9 @@ A priestess offers two prices, 2,024 or 4,048. The hero pays 4,048. “Thou hast
 
 Which payment improved AC? Only the first. The second bought temporary clairvoyance.
 
-**Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” doesn’t promise a gain.
+**Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” does not promise a gain.
 
-Don’t round up to 6,072. At three times the lower quote you’ve passed the price of protection and the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
+Do not round up to 6,072. At three times the lower quote you’ve passed the price of protection and the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusive to 3X exclusive reach the protection loop. Use the displayed X, which includes the loose-gold multiplier. do_wear.c find_ac subtracts u.ublessed. Outside Gehennom, pray.c prayer_done type 0 calls gods_upset then angrygods, which zeros u.ublessed before rolling punishment. A prayer that merely fails to fix a minor trouble is different.
@@ -5839,7 +5839,7 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 
 *Strong and ordinary players step onto fountains equally often. Strong players dip into about twice as many, and almost nobody drinks from one.*
 
-**Dip, don’t drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players walk up to as many fountains and use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
+**Dip, do not drink.** For every 140 fountains strong players see, they use about twenty and drink from two. Ordinary players walk up to as many fountains and use fewer: at the same depth, strong players dip into 14 in 100 and ordinary players 7 in 100.
 
 Bring spare potions to make water, spare scrolls to make blank paper and, if you’re lawful, a long sword to try for Excalibur.
 
@@ -6550,7 +6550,7 @@ Helm and shirt +5: the scroll rules do explain it (see the second-pass note), bu
 
 *Ascenders finish with most pieces at +4, near-ascenders with most below it.*
 
-You’re wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
+You are wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
 
 ### The case for the shirt {#dragon-scale-mail-is-the-body-armor}
 
@@ -6656,7 +6656,7 @@ Winners finish with a median of 21 spells on the list, near-ascenders nine. Try 
 
 One Ranger learned healing around turn 3,000 and detect monsters around 10,000. At turn 28,585 the Ranger learned identify, then went back over those first two books. Magic missile came nearly 12,000 turns later.
 
-Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it doesn’t renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip.
+Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it does not renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip.
 
 **Apply the book** (`a`) to check the print without using up a reading. A fresh book gives you four readings if you learn the spell once and refresh it three times. “Extremely faded” can mean you have one left or none. Try it at camp while you can still fetch a spare.
 
@@ -6731,7 +6731,7 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 ### Gray stones: kick first
 
-Stand where a kick will send the gray stone across open floor. A loadstone usually stays put with a “Thump!” If it doesn’t move, leave it. A cursed loadstone weighs 500 and you can’t drop it. In [Mimic of the Mines](#the-mines-and-minetown), one stone is a loadstone and four apparent stones are mimics.
+Stand where a kick will send the gray stone across open floor. A loadstone usually stays put with a “Thump!” If it does not move, leave it. A cursed loadstone weighs 500 and you can’t drop it. In [Mimic of the Mines](#the-mines-and-minetown), one stone is a loadstone and four apparent stones are mimics.
 
 ### Read prices before you read scrolls
 
@@ -8036,7 +8036,7 @@ In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mi
 
 ### When will the next offering count? {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
-The median run of offerings is just two. The longest was 41. You needn’t wait for a gift every time you visit.
+The median run of offerings is just two. The longest was 41. You need not wait for a gift every time you visit.
 
 Bring fresh kills to a coaligned altar. Most corpses count for 50 turns. Acid blobs keep. A stronger monster is worth more, and taking a bite first lowers the value. Watch for [the two messages that tell you how soon you can pray](#making-it). A hopeful feeling also repairs one point of negative Luck. Reconciliation clears the whole deficit.
 
@@ -8620,7 +8620,7 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 *Of the games that entered Gehennom, about two in three performed the invocation; the rest all died or quit along the descent, spread over many levels.*
 
-**Don’t pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
+**Do not pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
 ### Fourteen thousand turns from the Valley to the invocation {#what-gehennom-does-to-you}
 
@@ -8731,7 +8731,7 @@ Brudee still had to find the right altar.
 
 The Lady was her goddess. Brudee offered the Amulet and ascended.
 
-Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still don’t know whose it is.
+Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still do not know whose it is.
 
 **Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
 
@@ -9359,10 +9359,10 @@ function search(P,q){
 If you see one of these, act on the first warning. [Check prayer safety](#prayer-and-elbereth) before relying on your god.
 
 <!-- top-list-hand-edited:start -->
-- *You are slowing down.* You’re turning to stone. Eat a lizard corpse now. If you have none, try an acidic corpse, a potion of acid or a safe prayer.
-- *You are turning a little green.* You’re turning into green slime. Burn it off now. With fire resistance, zap a wand of fire at yourself. Without resistance the blast can kill you. A safe prayer can also cure sliming outside Gehennom.
+- *You are slowing down.* You are turning to stone. Eat a lizard corpse now. If you have none, try an acidic corpse, a potion of acid or a safe prayer.
+- *You are turning a little green.* You are turning into green slime. Burn it off now. With fire resistance, zap a wand of fire at yourself. Without resistance the blast can kill you. A safe prayer can also cure sliming outside Gehennom.
 - *You feel deathly sick.* You have a fatal illness or food poisoning. Drink a non-cursed potion of extra healing or full healing, or apply a non-cursed unicorn horn. If you’re still sick, try again immediately.
-- *Your neck is becoming constricted.* You’re strangling. Remove the amulet now. If it’s cursed, read a non-cursed scroll of remove curse while clearheaded, then take it off. A safe prayer can also save you.
+- *Your neck is becoming constricted.* You are strangling. Remove the amulet now. If it’s cursed, read a non-cursed scroll of remove curse while clearheaded, then take it off. A safe prayer can also save you.
 
 <!-- top-list-hand-edited:end -->
 

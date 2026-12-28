@@ -19,7 +19,7 @@ Helm and shirt +5: the scroll rules do explain it (see the second-pass note), bu
 
 *Ascenders finish with most pieces at +4, near-ascenders with most below it.*
 
-You’re wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
+You are wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
 
 ### The case for the shirt {#dragon-scale-mail-is-the-body-armor}
 

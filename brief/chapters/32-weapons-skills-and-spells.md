@@ -54,7 +54,7 @@ Winners finish with a median of 21 spells on the list, near-ascenders nine. Try 
 
 One Ranger learned healing around turn 3,000 and detect monsters around 10,000. At turn 28,585 the Ranger learned identify, then went back over those first two books. Magic missile came nearly 12,000 turns later.
 
-Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it doesn’t renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip.
+Keep books you’ll want again in your [camp](#camps-and-long-stays). A spell lasts about 20,000 turns. Casting it does not renew it. “Your knowledge of this spell is growing faint” means you have at most 1,000 turns left. Reread before a long trip.
 
 **Apply the book** (`a`) to check the print without using up a reading. A fresh book gives you four readings if you learn the spell once and refresh it three times. “Extremely faded” can mean you have one left or none. Try it at camp while you can still fetch a spare.
 

@@ -31,7 +31,7 @@ At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, 
 
 ### Eat corpses within 30 turns {#corpses}
 
-Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness will not save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 

@@ -18,7 +18,7 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 
 ### Gray stones: kick first
 
-Stand where a kick will send the gray stone across open floor. A loadstone usually stays put with a “Thump!” If it doesn’t move, leave it. A cursed loadstone weighs 500 and you can’t drop it. In [Mimic of the Mines](#the-mines-and-minetown), one stone is a loadstone and four apparent stones are mimics.
+Stand where a kick will send the gray stone across open floor. A loadstone usually stays put with a “Thump!” If it does not move, leave it. A cursed loadstone weighs 500 and you can’t drop it. In [Mimic of the Mines](#the-mines-and-minetown), one stone is a loadstone and four apparent stones are mimics.
 
 ### Read prices before you read scrolls
 

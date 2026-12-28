@@ -40,7 +40,7 @@ The file is plain text, so change any line you disagree with. When two autopicku
 
 Press `@` to toggle autopickup. Our settings let you scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders’ files list items to pick up or leave behind automatically, compared with 6% of ordinary players’ files.
 
-**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you don’t drop it by mistake.
+**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
 
 **Gray stones.** Kick one toward open floor with `^D` before you pick it up. Hear “Thump!”? Leave it alone. A loadstone usually stays put, though a hard kick on ice can move one. A cursed loadstone weighs 500 and you can’t drop it.
 
