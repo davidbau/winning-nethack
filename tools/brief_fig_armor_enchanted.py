@@ -80,8 +80,8 @@ def main():
         return (p, lo, hi, r[2])
     cap = lambda s: s[0].upper() + s[1:]
     svg = dumbbell([(cap(r[0]), cell(r), None) for r in keep], 'Armor that ends up enchanted',
-                   'Share of games wearing the armor in which it reached +2 or better. Bars show 95% intervals. n counts games.',
-                   hi=100, step=25, single='strong players',
+                   'Share of games wearing the armor in which it reached +2 or better. Bars show 95% intervals.',
+                   hi=100, step=25, single='strong players', show_n=False,
                    note='Strong players: ascenders and near-ascenders. Armor worn in at least 15 games and enchanted in at least a quarter of them.')
     open(os.path.join(ROOT, 'brief/figures/armor-enchanted.svg'), 'w').write(svg)
     print(len(games), 'games;', len(rows), 'types;', len(keep), 'drawn')

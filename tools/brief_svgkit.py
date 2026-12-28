@@ -103,7 +103,7 @@ def figure(name, t, sub, panels, key_items, note=None, label=None, outdir='brief
 # ---- dumbbell: ascender (filled dot) and near-ascender (diamond) intervals per row ----
 DW = 760
 
-def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, single=None, names=None):
+def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, single=None, names=None, show_n=True):
     """rows: [(label, (pct, lo, hi, n), (pct, lo, hi, n))], percentages. Two lines per row.
     single: the label of one pooled group; rows are then [(label, (pct, lo, hi, n), None)], one line per row.
     names: (first, second) group names for a comparison that is not ascenders against near-ascenders, e.g.
@@ -136,7 +136,8 @@ def dumbbell(rows, t, sub, hi=75, note=None, label_w=190, x1=630, step=10, singl
             else:
                 x = sx(p)
                 b += f'<path d="M{x:.1f} {yy - 5} l5 5 l-5 5 l-5 -5z" fill="#fff" stroke="{NEAR}" stroke-width="1.8"/>'
-            b += text(DW - 8, yy + 4, f'n={nn}', 11.5, col, 'end')
+            if show_n:
+                b += text(DW - 8, yy + 4, f'n={nn}', 11.5, col, 'end')
     ny = gbot + 34
     if note:
         b += text(label_w, ny, note, 12, MUTED, style='font-style="italic"')
