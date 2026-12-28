@@ -4,13 +4,37 @@
 start (ledger first_T <= FIRST_T_MAX) and pieces first seen worn before turn TMAX, so a test before the
 recording began cannot hide.  A "stuck" message ("You can't.  ... cursed") is put on the slot of the cursed piece
 worn at that turn, when there is one.
-usage: armorbuy_buc_slot.py EVDIR SLOTS.json OUT.json [TMAX=10000] [FIRST_T_MAX=10]"""
+
+Test routes, checked in this order before the piece was worn:
+- altar: an altar flash or "no flash" message naming the piece's stem, from 800 turns before its pickup;
+- pet carry: a pet picked up an item of the same stem within 500 turns before the pickup;
+- pet step: a pet's glyph (drawn highlighted, so hilite_pet games only) stood on the square where the hero later
+  picked the piece up, within 500 turns before the pickup, with no "moves only reluctantly" that turn or the next.
+  This needs the combat scans (SCANDIR, tools/combat_scan.py output named NAME-START*.jsonl); stepping onto a
+  cursed item's square is what draws the reluctance message, so a step without one shows the item not cursed.
+  The piece may not yet have been on that square at the time of the step, so this counts an upper bound.
+  Only games with hilite_pet on (the event extract's hl) count pet steps; elsewhere a pet is not told apart.
+usage: armorbuy_buc_slot.py EVDIR SLOTS.json OUT.json [TMAX=10000] [FIRST_T_MAX=10] [SCANDIR]"""
 import sys, os, json, glob, re, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import armorbuy_lib as L
 EVDIR, SLOTS, OUT = sys.argv[1:4]
 TMAX = int(sys.argv[4]) if len(sys.argv) > 4 else 10000
 FIRST = int(sys.argv[5]) if len(sys.argv) > 5 else 10
+SCANDIR = sys.argv[6] if len(sys.argv) > 6 else None
+
+
+def pet_squares(name, start):
+    """(d, x, y) -> sorted turns a highlighted pet glyph stood there, from the game's combat scan pieces."""
+    out = collections.defaultdict(list)
+    for f in glob.glob(os.path.join(SCANDIR, '%s-%s*.jsonl' % (name, start))):
+        for line in open(f):
+            r = json.loads(line)
+            if r['k'] != 'P' or r.get('h') is None: continue
+            for m in r['mon']:
+                if 'u' in m[2] or 'r' in m[2]:
+                    out[(r['d'], r['h'][0] + m[3], r['h'][1] + m[4])].append(r['t'])
+    return out
 NOVERBOSE = {'Jamiro', 'rsa', 'recuerdo', 'Hamfist'}
 
 
@@ -43,6 +67,9 @@ for G in json.load(open(SLOTS)):
     games[k] += 1
     picks = [e for e in E if e['ev'] == 'pick' and not e.get('worn')]
     cursed_spans = []
+    pets_at = pet_squares(*g) if SCANDIR else {}
+    reluct = {e['t'] for e in E if e['ev'] == 'reluct'}
+    if SCANDIR: games[k + ' with hilite_pet' if ev[g].get('hl') else k + ' without hilite_pet'] += 1
     for slot, sts in G['slots'].items():
         for s in sts:
             if s['left_cens'] or s['t_first'] >= TMAX: continue
@@ -55,8 +82,12 @@ for G in json.load(open(SLOTS)):
             p = pk[-1]; st = L.stem(p['item']); tp = p['t']
             alt = any(e['ev'] in ('flash', 'altarok') and L.stem(e['item']) == st and tp - 800 <= e['t'] <= tf for e in E)
             pet = any(e['ev'] == 'petpick' and L.stem(e['item']) == st and tp - 500 <= e['t'] <= tp + 3 for e in E)
-            label = 'tested' if (alt or pet) else 'shop try-on' if p.get('unpaid') else 'untested'
+            step = SCANDIR and ev[g].get('hl') and p.get('hero') and any(tp - 500 <= t <= tp and t not in reluct and t + 1 not in reluct
+                                                     for t in pets_at.get((p['d'], p['hero'][0], p['hero'][1]), ()))
+            label = ('altar' if alt else 'pet carry' if pet else 'pet step' if step
+                     else 'shop try-on' if p.get('unpaid') else 'untested')
             T[key + (label,)]['n'] += 1; T[key + (label,)][b] += 1
+            if SCANDIR: T[key + (label,)]['in_hilite_pet_games'] += bool(ev[g].get('hl'))
     for e in E:
         if e['ev'] != 'stuck' or e['t'] >= TMAX: continue
         on = [c for a, z, c in cursed_spans if a - 3 <= e['t'] <= z + 3]
