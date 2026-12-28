@@ -9,7 +9,7 @@ Scenes (ttyrec pieces on quadro, built with tools/scene_build.py range mode; fin
 2026-12-26 written for readers: visible text only gives the chart takeaway (rounded from data/pet-accompany.json), the 95% adjacent-trip figure (pet_trip_h), and verified mechanics; cohort sizes, definitions and cut-offs are in the audit comment above.
 -->
 
-About seven in ten players have a pet with them on the top levels, and more than four in ten still bring one down from Dlvl 5, taming a new pet when the original is lost. Beyond Dlvl 10, three in four players go without a pet, but some keep one to the end: of the games that go below Dlvl 20, about one in twenty has a pet along on its last trip down.
+About seven in ten ascenders keep a pet with them on the top levels, and more than four in ten still bring one down from Dlvl 5, taming a new pet when the original is lost. Beyond Dlvl 10, three in four ascenders go without a pet, but some keep one to the end: of the games that go below Dlvl 20, about one in twenty has a pet along on its last trip down.
 
 {{figure:pet-accompany}}
 
