@@ -1,0 +1,609 @@
+{
+ "role": "Wiz",
+ "ybc_strata_decisions": {
+  "faster/even": 97,
+  "slower/even": 104,
+  "equal/easy": 49,
+  "equal/even": 77,
+  "faster/easy": 45,
+  "slower/easy": 104,
+  "slower/hard": 4,
+  "equal/hard": 6
+ },
+ "ybc_strata_episodes": {
+  "faster/even": 48,
+  "slower/even": 37,
+  "equal/easy": 21,
+  "equal/even": 34,
+  "faster/easy": 22,
+  "slower/easy": 36,
+  "slower/hard": 3,
+  "equal/hard": 2
+ },
+ "groups": {
+  "ascended": {
+   "decisions": 257,
+   "episodes": 86,
+   "accounts_with_low": 20,
+   "coverage_decisions": 0.887,
+   "coverage_episodes": 0.887,
+   "strata_decisions": {
+    "faster/easy": 112,
+    "slower/easy": 55,
+    "equal/even": 20,
+    "slower/even": 33,
+    "faster/even": 36,
+    "slower/hard": 1
+   },
+   "raw_dec_melee": [
+    0.35,
+    0.145,
+    0.47
+   ],
+   "std_dec_melee": [
+    0.363,
+    0.191,
+    0.477
+   ],
+   "raw_dec_step_away": [
+    0.144,
+    0.084,
+    0.295
+   ],
+   "std_dec_step_away": [
+    0.187,
+    0.078,
+    0.347
+   ],
+   "raw_dec_elbereth": [
+    0.004,
+    0.0,
+    0.02
+   ],
+   "std_dec_elbereth": [
+    0.006,
+    0.0,
+    0.015
+   ],
+   "raw_dec_item": [
+    0.245,
+    0.139,
+    0.467
+   ],
+   "std_dec_item": [
+    0.213,
+    0.135,
+    0.407
+   ],
+   "raw_dec_pray": [
+    0.012,
+    0.0,
+    0.043
+   ],
+   "std_dec_pray": [
+    0.02,
+    0.0,
+    0.055
+   ],
+   "raw_dec_other": [
+    0.245,
+    0.138,
+    0.293
+   ],
+   "std_dec_other": [
+    0.212,
+    0.111,
+    0.27
+   ],
+   "std_first_melee": [
+    0.339,
+    0.176,
+    0.431
+   ],
+   "std_out_killed": [
+    0.675,
+    0.584,
+    0.842
+   ],
+   "std_out_separated": [
+    0.325,
+    0.158,
+    0.416
+   ],
+   "std_out_died": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "melee_by_stratum": {
+    "slower/even": {
+     "n": 33,
+     "melee": [
+      0.394,
+      0.176,
+      0.655
+     ]
+    },
+    "slower/easy": {
+     "n": 55,
+     "melee": [
+      0.455,
+      0.2,
+      0.72
+     ]
+    },
+    "faster/even": {
+     "n": 36,
+     "melee": [
+      0.278,
+      0.0,
+      0.517
+     ]
+    },
+    "equal/even": {
+     "n": 20,
+     "melee": [
+      0.3,
+      0.0,
+      0.441
+     ]
+    },
+    "equal/easy": {
+     "n": 0,
+     "melee": null
+    },
+    "faster/easy": {
+     "n": 112,
+     "melee": [
+      0.312,
+      0.0,
+      0.5
+     ]
+    }
+   }
+  },
+  "near": {
+   "decisions": 453,
+   "episodes": 169,
+   "accounts_with_low": 46,
+   "coverage_decisions": 1.0,
+   "coverage_episodes": 1.0,
+   "strata_decisions": {
+    "slower/easy": 125,
+    "equal/easy": 74,
+    "faster/easy": 36,
+    "equal/even": 76,
+    "slower/hard": 22,
+    "faster/even": 21,
+    "slower/even": 65,
+    "faster/hard": 6,
+    "equal/hard": 28
+   },
+   "raw_dec_melee": [
+    0.274,
+    0.197,
+    0.324
+   ],
+   "std_dec_melee": [
+    0.265,
+    0.182,
+    0.32
+   ],
+   "raw_dec_step_away": [
+    0.132,
+    0.06,
+    0.215
+   ],
+   "std_dec_step_away": [
+    0.144,
+    0.08,
+    0.198
+   ],
+   "raw_dec_elbereth": [
+    0.026,
+    0.006,
+    0.049
+   ],
+   "std_dec_elbereth": [
+    0.032,
+    0.005,
+    0.063
+   ],
+   "raw_dec_item": [
+    0.302,
+    0.225,
+    0.382
+   ],
+   "std_dec_item": [
+    0.34,
+    0.281,
+    0.447
+   ],
+   "raw_dec_pray": [
+    0.009,
+    0.0,
+    0.024
+   ],
+   "std_dec_pray": [
+    0.004,
+    0.0,
+    0.015
+   ],
+   "raw_dec_other": [
+    0.256,
+    0.197,
+    0.335
+   ],
+   "std_dec_other": [
+    0.215,
+    0.16,
+    0.291
+   ],
+   "std_first_melee": [
+    0.272,
+    0.146,
+    0.356
+   ],
+   "std_out_killed": [
+    0.51,
+    0.417,
+    0.609
+   ],
+   "std_out_separated": [
+    0.342,
+    0.182,
+    0.425
+   ],
+   "std_out_died": [
+    0.148,
+    0.058,
+    0.332
+   ],
+   "melee_by_stratum": {
+    "slower/even": {
+     "n": 65,
+     "melee": [
+      0.292,
+      0.125,
+      0.462
+     ]
+    },
+    "slower/easy": {
+     "n": 125,
+     "melee": [
+      0.384,
+      0.215,
+      0.481
+     ]
+    },
+    "faster/even": {
+     "n": 21,
+     "melee": [
+      0.19,
+      0.0,
+      0.333
+     ]
+    },
+    "equal/even": {
+     "n": 76,
+     "melee": [
+      0.184,
+      0.089,
+      0.272
+     ]
+    },
+    "equal/easy": {
+     "n": 74,
+     "melee": [
+      0.257,
+      0.182,
+      0.386
+     ]
+    },
+    "faster/easy": {
+     "n": 36,
+     "melee": [
+      0.25,
+      0.048,
+      0.375
+     ]
+    }
+   }
+  },
+  "ordinary": {
+   "decisions": 1161,
+   "episodes": 497,
+   "accounts_with_low": 111,
+   "coverage_decisions": 1.0,
+   "coverage_episodes": 1.0,
+   "strata_decisions": {
+    "slower/even": 356,
+    "faster/hard": 22,
+    "equal/even": 154,
+    "faster/even": 218,
+    "slower/easy": 232,
+    "faster/easy": 42,
+    "slower/hard": 39,
+    "equal/easy": 93,
+    "equal/hard": 5
+   },
+   "raw_dec_melee": [
+    0.333,
+    0.248,
+    0.43
+   ],
+   "std_dec_melee": [
+    0.334,
+    0.265,
+    0.384
+   ],
+   "raw_dec_step_away": [
+    0.196,
+    0.161,
+    0.234
+   ],
+   "std_dec_step_away": [
+    0.193,
+    0.157,
+    0.229
+   ],
+   "raw_dec_elbereth": [
+    0.032,
+    0.012,
+    0.062
+   ],
+   "std_dec_elbereth": [
+    0.03,
+    0.01,
+    0.06
+   ],
+   "raw_dec_item": [
+    0.245,
+    0.191,
+    0.305
+   ],
+   "std_dec_item": [
+    0.251,
+    0.198,
+    0.317
+   ],
+   "raw_dec_pray": [
+    0.022,
+    0.015,
+    0.034
+   ],
+   "std_dec_pray": [
+    0.019,
+    0.013,
+    0.03
+   ],
+   "raw_dec_other": [
+    0.171,
+    0.136,
+    0.213
+   ],
+   "std_dec_other": [
+    0.173,
+    0.138,
+    0.212
+   ],
+   "std_first_melee": [
+    0.322,
+    0.247,
+    0.382
+   ],
+   "std_out_killed": [
+    0.686,
+    0.618,
+    0.746
+   ],
+   "std_out_separated": [
+    0.266,
+    0.205,
+    0.335
+   ],
+   "std_out_died": [
+    0.047,
+    0.027,
+    0.075
+   ],
+   "melee_by_stratum": {
+    "slower/even": {
+     "n": 356,
+     "melee": [
+      0.326,
+      0.253,
+      0.389
+     ]
+    },
+    "slower/easy": {
+     "n": 232,
+     "melee": [
+      0.517,
+      0.369,
+      0.621
+     ]
+    },
+    "faster/even": {
+     "n": 218,
+     "melee": [
+      0.179,
+      0.076,
+      0.288
+     ]
+    },
+    "equal/even": {
+     "n": 154,
+     "melee": [
+      0.201,
+      0.119,
+      0.308
+     ]
+    },
+    "equal/easy": {
+     "n": 93,
+     "melee": [
+      0.71,
+      0.312,
+      0.889
+     ]
+    },
+    "faster/easy": {
+     "n": 42,
+     "melee": [
+      0.143,
+      0.021,
+      0.4
+     ]
+    }
+   }
+  },
+  "ybc": {
+   "decisions": 486,
+   "episodes": 203,
+   "accounts_with_low": 65,
+   "coverage_decisions": 1.0,
+   "coverage_episodes": 1.0,
+   "strata_decisions": {
+    "faster/even": 97,
+    "slower/even": 104,
+    "equal/easy": 49,
+    "equal/even": 77,
+    "faster/easy": 45,
+    "slower/easy": 104,
+    "slower/hard": 4,
+    "equal/hard": 6
+   },
+   "raw_dec_melee": [
+    0.14,
+    0.081,
+    0.22
+   ],
+   "std_dec_melee": [
+    0.14,
+    0.089,
+    0.205
+   ],
+   "raw_dec_step_away": [
+    0.261,
+    0.191,
+    0.336
+   ],
+   "std_dec_step_away": [
+    0.261,
+    0.189,
+    0.329
+   ],
+   "raw_dec_elbereth": [
+    0.23,
+    0.181,
+    0.288
+   ],
+   "std_dec_elbereth": [
+    0.23,
+    0.19,
+    0.292
+   ],
+   "raw_dec_item": [
+    0.136,
+    0.087,
+    0.192
+   ],
+   "std_dec_item": [
+    0.136,
+    0.085,
+    0.196
+   ],
+   "raw_dec_pray": [
+    0.021,
+    0.009,
+    0.036
+   ],
+   "std_dec_pray": [
+    0.021,
+    0.009,
+    0.035
+   ],
+   "raw_dec_other": [
+    0.212,
+    0.154,
+    0.277
+   ],
+   "std_dec_other": [
+    0.212,
+    0.154,
+    0.267
+   ],
+   "std_first_melee": [
+    0.128,
+    0.079,
+    0.189
+   ],
+   "std_out_killed": [
+    0.34,
+    0.265,
+    0.413
+   ],
+   "std_out_separated": [
+    0.483,
+    0.397,
+    0.553
+   ],
+   "std_out_died": [
+    0.177,
+    0.112,
+    0.26
+   ],
+   "melee_by_stratum": {
+    "slower/even": {
+     "n": 104,
+     "melee": [
+      0.067,
+      0.011,
+      0.136
+     ]
+    },
+    "slower/easy": {
+     "n": 104,
+     "melee": [
+      0.154,
+      0.0,
+      0.361
+     ]
+    },
+    "faster/even": {
+     "n": 97,
+     "melee": [
+      0.361,
+      0.229,
+      0.47
+     ]
+    },
+    "equal/even": {
+     "n": 77,
+     "melee": [
+      0.013,
+      0.0,
+      0.048
+     ]
+    },
+    "equal/easy": {
+     "n": 49,
+     "melee": [
+      0.082,
+      0.0,
+      0.333
+     ]
+    },
+    "faster/easy": {
+     "n": 45,
+     "melee": [
+      0.111,
+      0.0,
+      0.231
+     ]
+    }
+   }
+  }
+ }
+}

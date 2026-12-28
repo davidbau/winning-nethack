@@ -3,7 +3,7 @@
 the HP fraction at which they disengage, and how those episodes end.  Ascenders, near-ascenders, ordinary
 players, and optionally a ybc panel scanned by scripts/ybc-tactics-benchmark.py (teleport).
 
-usage: combat_lowhp.py SCANDIR OUT.json [YBC_SCANDIR]
+usage: combat_lowhp.py SCANDIR OUT.json [YBC_SCANDIR ...]
 For ybc each game is its own "account".  Intervals: rawn.account_bootstrap, 1,000 resamples, fixed seed.
 """
 import collections, json, multiprocessing as mp, os, statistics, sys
@@ -84,6 +84,17 @@ def run(pieces, letters, jobs=20):
     return out
 
 
+def ybc_pieces(yd):
+    gj = os.path.join(os.path.dirname(os.path.abspath(yd)), 'games.jsonl')
+    role_of = {str(g['seed']): g['role'][:3].capitalize() for g in map(json.loads, open(gj))} if os.path.exists(gj) else {}
+    out = []
+    for f in sorted(os.listdir(yd)):
+        if f.endswith('.jsonl'):
+            out.append({'id': f, 'group': 'ybc', 'role': role_of.get(f.split('.')[0], 'Val'),
+                        'account': os.path.abspath(yd) + '/' + f, 'path': os.path.join(yd, f)})
+    return out
+
+
 def main():
     scandir, outp = sys.argv[1], sys.argv[2]
     letters = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'monster_letters.json')))
@@ -92,14 +103,9 @@ def main():
         f = os.path.join(scandir, p['id'] + '.jsonl')
         if os.path.exists(f): pieces.append(dict(p, path=f))
     if len(sys.argv) > 3:
-        # a ybc panel's scan dir; roles from the panel's games.jsonl beside it (each game its own account)
-        yd = sys.argv[3]
-        gj = os.path.join(os.path.dirname(os.path.abspath(yd)), 'games.jsonl')
-        role_of = {str(g['seed']): g['role'][:3].capitalize() for g in map(json.loads, open(gj))} if os.path.exists(gj) else {}
-        for f in sorted(os.listdir(yd)):
-            if f.endswith('.jsonl'):
-                pieces.append({'id': f, 'group': 'ybc', 'role': role_of.get(f.split('.')[0], 'Val'), 'account': f,
-                               'path': os.path.join(yd, f)})
+        # ybc panels' scan dirs; roles from each panel's games.jsonl beside it (each game its own account)
+        for yd in sys.argv[3:]:
+            pieces.extend(ybc_pieces(yd))
     res = run(pieces, letters)
     json.dump(res, open(outp, 'w'), indent=1)
     for k, v in res.items():

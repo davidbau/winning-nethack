@@ -16,7 +16,7 @@ action and the outcome.  "Standardized" = sum over strata of (the group's share 
 share of decisions or episodes in that stratum); strata where the group has no data are dropped and the weights
 renormalized (the coverage is reported).  95% intervals resample accounts (rawn.account_bootstrap).
 
-usage: combat_matched.py SCANDIR OUT.json YBC_SCANDIR [ROLE]
+usage: combat_matched.py SCANDIR OUT.json YBC_SCANDIR[,YBC_SCANDIR...] [ROLE]
   ROLE (e.g. Val) restricts both sides to that role.
 """
 import collections, json, multiprocessing as mp, os, sys
@@ -85,12 +85,8 @@ def main(scandir, outp, ydir, role=None):
     letters = json.load(open(os.path.join(HERE, 'monster_letters.json')))
     pieces = [dict(p, path=os.path.join(scandir, p['id'] + '.jsonl')) for p in ca.cohort_pieces()
               if os.path.exists(os.path.join(scandir, p['id'] + '.jsonl'))]
-    gj = os.path.join(os.path.dirname(os.path.abspath(ydir)), 'games.jsonl')
-    role_of = {str(g['seed']): g['role'][:3].capitalize() for g in map(json.loads, open(gj))} if os.path.exists(gj) else {}
-    for f in sorted(os.listdir(ydir)):
-        if f.endswith('.jsonl'):
-            pieces.append({'id': f, 'group': 'ybc', 'role': role_of.get(f.split('.')[0], 'Val'), 'account': f,
-                           'path': os.path.join(ydir, f)})
+    for yd in ydir.split(','):
+        pieces.extend(lh.ybc_pieces(yd))
     if role:
         pieces = [p for p in pieces if p.get('role') == role]
     with mp.Pool(int(os.environ.get('JOBS', 20))) as pool:
