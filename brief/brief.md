@@ -3555,6 +3555,173 @@ A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. M
 
 Every variant but Orcish Town has a temple with a priest and a candle shop run by Izchak. Shops marked "maybe" may be missing.
 
+```{=html}
+<style>
+.tmaps{margin:1.2em 0}
+.tm-bar{display:flex;flex-wrap:wrap;gap:.3em;margin:0 0 .5em}
+.tm-bar button{font:inherit;font-size:14px;line-height:1.3;padding:.2em .65em;border:1px solid var(--color-rule,#d9ccb4);background:var(--color-bg,#fffff8);color:var(--color-text,#1a1a1a);border-radius:3px;cursor:pointer}
+.tm-bar button:hover{border-color:var(--color-accent,#6b2c2c);color:var(--color-accent,#6b2c2c)}
+.tm-bar button.on{background:var(--color-accent,#6b2c2c);color:var(--color-bg,#fffff8);border-color:var(--color-accent,#6b2c2c)}
+.tm-bar button:focus-visible{outline:2px solid #3a6ea5;outline-offset:1px}
+.tm-view{overflow-x:auto}
+.tm-frame[hidden]{display:none}
+.tm-note{font-size:.85em;color:#6b6358;margin:.4em 0 0}
+@media print{.tmaps{display:none}}
+</style>
+<div class="tmaps" id="tmaps-town" aria-label="Minetown maps">
+<div class="tm-bar"><button type="button" data-i="0" class="on">Orcish Town</button><button type="button" data-i="1">Town Square</button><button type="button" data-i="2">Alley Town</button><button type="button" data-i="3">College Town</button><button type="button" data-i="4">Grotto Town</button><button type="button" data-i="5">Bustling Town</button><button type="button" data-i="6">Bazaar Town</button></div>
+<div class="scene tm-view"><pre class="frame tm-frame" data-i="0">·····<span style="color:#5c5cff;font-weight:700">o</span>················o··············
+·┌───────────────<span style="color:#4fc0c0">#</span>─────────────────┐·
+<span style="color:#5c5cff">o</span>│·<span style="color:#f2e04a">o</span>···················<span style="color:#86a6ff">o</span>···········│·
+·│·┌───┬───┬───┐······┌──┬───┬───┐·│·
+·│·│···│···│···│······│··│···│···│·│<span style="color:#5c5cff">o</span>
+·<span style="color:#4fc0c0">#</span>·│···│··<span style="color:#5c5cff">o</span>│···│······│··│<span style="color:#c46fd8">o</span>··│···│·│·
+·│·│···│···│···│······│··│···│···│·<span style="color:#4fc0c0">#</span>·
+·│·│···│···├───┘····<span style="color:#c46fd8">o</span>·└──┴───┴───┘<span style="color:#86a6ff">o</span>│·
+·│·└───┴───┘·······················│·
+·│···<span style="color:#5c5cff">o</span>··········<span style="color:#86a6ff;font-weight:700">{</span>········<span style="color:#86a6ff;font-weight:700">{</span>·········│·
+·│·┌───┬───┐·····┌─···─┐···········│·
+·│·│···│···├───┐·│·····│·┌──┬────┐·│·
+·│·│···│··<span style="color:#f2e04a">o</span>│···│·│·····│·│·<span style="color:#5c5cff;font-weight:700">o</span>│····│·│·
+·│·│···│···│···│·│··<span style="color:#9a9ab5;font-weight:700">_</span>··│o│··│····│·│·
+<span style="color:#5c5cff;font-weight:700">o</span>│·│···│···│···│·│·····│·│··│···<span style="color:#c46fd8">o</span>│·│·
+·│·└───┴───┴───┘·└─────┘·└──┴────┘·│·
+·│<span style="color:#86a6ff">o</span>································<span style="color:#4fc0c0">#</span>·
+·└──────────<span style="color:#4fc0c0">#</span>────────────<span style="color:#4fc0c0">#</span>─────────┘·
+···········<span style="color:#f2e04a">o</span>·····<span style="color:#5c5cff">o</span>···················
+
+</pre><pre class="frame tm-frame" hidden data-i="1">┌─┬──┬──┬──┬────┬──┬──┬──┬──┬───┐
+│·│··│··│··│····│··│··│··│··│···│
+│·<span style="color:#c89a4f">+</span>··│··│··<span style="color:#c89a4f">+</span>····<span style="color:#c89a4f">+</span>··│··│··│··<span style="color:#c89a4f">+</span><span style="color:#4fb85a">@</span>··│
+│·└──┴─<span style="color:#c89a4f">+</span>┴──┘····└──┴─<span style="color:#c89a4f">+</span>┴─<span style="color:#c89a4f">+</span>┴──┘···│
+│·························<span style="color:#4fb85a">@</span>·<span style="color:#c89a4f">G</span>···│
+│·┌─<span style="color:#c89a4f">+</span>┬──┬─<span style="color:#c89a4f">+</span>┐···<span style="color:#4fb85a;font-weight:700">@</span>···┌──<span style="color:#c89a4f">+</span>─┬─<span style="color:#c89a4f">+</span>─┐···│
+│·│··│··│··│······<span style="color:#86a6ff;font-weight:700">{</span>│····│<span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">%</span>│···│
+│·│··│··│··│·····<span style="color:#4fb85a">@</span>·│····│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│···│
+│·└──┴─<span style="color:#c89a4f">+</span>┴──┘·<span style="color:#c89a4f">G</span>·····│··<span style="color:#9a9ab5;font-weight:700">_</span>·│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│···│
+│<span style="color:#5c5cff;font-weight:700">G</span>············<span style="color:#86a6ff;font-weight:700">{</span>····│··<span style="color:#ffffff;font-weight:700">@</span>·│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│···│
+│·┌────┬─<span style="color:#c89a4f">+</span>─┬────┐·┌┴───┬┴───┤···│
+│·│<span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">!</span><span style="color:#c89a4f">%</span>│···│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│·│····│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│···│
+│·<span style="color:#c89a4f">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#4fc0c0">)</span><span style="color:#4fc0c0">/</span><span style="color:#f2e04a">=</span>│···│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>·<span style="color:#c89a4f">+</span>····│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>···│
+│·│<span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span><span style="color:#c89a4f">(</span><span style="color:#4fc0c0">[</span>│···│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│·│····│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│<span style="color:#86a6ff">G</span>··│
+│·└────┴───┴────┘·└────┴────┘···│
+│·······<span style="color:#5c5cff;font-weight:700">G</span>··············<span style="color:#c89a4f">G</span><span style="color:#4fb85a">@</span>·······│
+└───────────────────────────────┘
+
+
+
+</pre><pre class="frame tm-frame" hidden data-i="2">┌───────────────────────────────┐
+│··<span style="color:#c89a4f">G</span>·······················<span style="color:#4fb85a">@</span>····│
+│·┌──┐····┌───┐·┌──┬─<span style="color:#c89a4f">+</span>┐··┌───┐··│
+│·│··│····│···│·│··│··│··│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··│
+│·│··│····│·<span style="color:#9a9ab5;font-weight:700">_</span>·│·<span style="color:#c89a4f">+</span>··│··│<span style="color:#4fb85a">@</span>·│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··│
+│·└─<span style="color:#c89a4f">+</span>┘····│·<span style="color:#ffffff;font-weight:700">@</span>·<span style="color:#c89a4f">+</span>·└──┴──┘··│<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span>│··│
+│·······<span style="color:#4fb85a">@</span>·│···│··········└─<span style="color:#c89a4f">+</span>─┘··│
+│·<span style="color:#86a6ff;font-weight:700">{</span>·······└┬──┤··<span style="color:#5c5cff;font-weight:700">G</span>·<span style="color:#4fb85a;font-weight:700">@</span>············│
+│·········<span style="color:#c89a4f">G</span>│··├─<span style="color:#c89a4f">+</span>┐········┌───┐·│
+│····┌─<span style="color:#c89a4f">+</span>┐··<span style="color:#c89a4f">+</span>··│··│········│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·│
+│·┌─<span style="color:#c89a4f">+</span>┤··│·┌┴──┤··│<span style="color:#5c5cff;font-weight:700">G</span>·······<span style="color:#c89a4f">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·│
+│·│··│··│·│<span style="color:#c89a4f">(</span><span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span>├──┤···┌──┐·└───┘<span style="color:#4fb85a">@</span>│
+│·│··├──┘·<span style="color:#c89a4f">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">%</span><span style="color:#4fc0c0">)</span>│··│···│··│·······│
+│·│··│····│<span style="color:#4fc0c0">/</span><span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span>│··│···│··<span style="color:#c89a4f">+</span>·······│
+│·└──┘····└───┴─<span style="color:#c89a4f">+</span>┘···└──┘·····<span style="color:#86a6ff;font-weight:700">{</span><span style="color:#c89a4f">G</span>│
+│·······························│
+└───────────────────────────────┘
+
+
+
+</pre><pre class="frame tm-frame" hidden data-i="3">┌──────────────────────────────┐
+│······················<span style="color:#5c5cff;font-weight:700">G</span>·<span style="color:#4fb85a">@</span>·····│
+│···┌───┬──┐·······┌──┬───┬──┐·│
+│···│<span style="color:#c46fd8">+</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">+</span>│··├─────┐·│··│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··│·│
+│···│<span style="color:#c46fd8">+</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">+</span>│··│·····│·│··│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··<span style="color:#c89a4f">+</span>·│
+│···│<span style="color:#c46fd8">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c46fd8">+</span>├─<span style="color:#c89a4f">+</span>┤··<span style="color:#9a9ab5;font-weight:700">_</span>··│·└─<span style="color:#c89a4f">+</span>┤<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span>├──┘·│
+│···└─<span style="color:#c89a4f">+</span>─┘··│··<span style="color:#ffffff;font-weight:700">@</span>··│····└─<span style="color:#c89a4f">+</span>─┘···<span style="color:#5c5cff;font-weight:700">G</span>│
+│··········│·····│·<span style="color:#4fb85a">@</span>·<span style="color:#4fb85a">@</span>·········│
+│········<span style="color:#86a6ff;font-weight:700">{</span>·└──<span style="color:#c89a4f">+</span>──┘·<span style="color:#86a6ff;font-weight:700">{</span>····<span style="color:#c89a4f">G</span>······│
+│·<span style="color:#4fb85a">@</span>·············<span style="color:#c89a4f">G</span>··············│
+│···┌─<span style="color:#c89a4f">+</span>─┐···········┌─<span style="color:#c89a4f">+</span>┬─<span style="color:#c89a4f">+</span>─┐···│
+│···│<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span>├──┬───┐·┌──┤··│<span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#4fc0c0">/</span>│···│
+│···│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·│··│··│<span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span><span style="color:#c89a4f">(</span>│···│
+│···│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>·<span style="color:#c89a4f">+</span>··├──┤<span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">!</span>│···│
+│···└───┴─<span style="color:#c89a4f">+</span>┴───┘·└──┘··└───┘···│
+│··················<span style="color:#c89a4f">G</span>······<span style="color:#4fb85a;font-weight:700">@</span>····│
+└──────────────────────────────┘
+
+
+
+</pre><pre class="frame tm-frame" hidden data-i="4">┌───┐         ┌───────┐
+│···└─┐  ┌────┘·······└┐    ┌─────┐                       ┌─────────────┐
+│<span style="color:#c89a4f">G</span>····└──┤·········┌┐··│    │·····│          ┌─────┐      │·············│
+└┐<span style="color:#c89a4f">G</span>·│····│·┌┬┬┬────┴┤··│    │··<span style="color:#9a9ab5;font-weight:700">_</span>··│          │·····│     ┌┴<span style="color:#c89a4f">+</span>┬──<span style="color:#c89a4f">+</span>┬┐·┌─┬─<span style="color:#c89a4f">+</span>┤
+ └┐·├─·····└┴┴┤     ├┬┬┤    │··<span style="color:#ffffff;font-weight:700">@</span>··│  ┌──┬─┐  └┐····├──┐  │··│···├┘·│·<span style="color:#c89a4f">+</span><span style="color:#e0554f">h</span>·│
+  └─┤···<span style="color:#c89a4f">G</span>·····├──┐  ├┴┴┴┐   └─┬<span style="color:#c89a4f">+</span>┬─┘  │··<span style="color:#c89a4f">+</span>·│   └┬┐··│··└──┤··├──<span style="color:#c89a4f">+</span>┘··└─┤··│
+    └──┐·│····│<span style="color:#5c5cff;font-weight:700">G</span>·└─┬┘···└┐    │·│    │··│·│    ├┴─<span style="color:#c89a4f">+</span>┘·····└<span style="color:#c89a4f">+</span>─┘········└─<span style="color:#c89a4f">+</span>┤
+       ├┬┼─┐··│<span style="color:#e0554f">h</span>···│·····└──┐ │·│    │··│·├──┬┬┘·<span style="color:#e0554f">h</span>·<span style="color:#4fb85a">@</span>··┌┐··<span style="color:#86a6ff">G</span>·············│
+    ┌──┴┴┤ │··│·············└─┘·└┐   ├──┤·<span style="color:#c89a4f">+</span><span style="color:#c89a4f">G</span>·├┤·······└┤··┌───────<span style="color:#c89a4f">+</span>─┐··┌┤
+    │<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│ └┐<span style="color:#c89a4f">G</span>·····──┐···········└───┤  │·│··├┤···<span style="color:#86a6ff;font-weight:700">{</span>····├──┤<span style="color:#4fc0c0">/</span><span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span><span style="color:#c89a4f">(</span><span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">!</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#4fc0c0">)</span>│··└┤
+    │<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">%</span>│  │········│···│···········└─┬┤·│··├┼┐·······│  │<span style="color:#c89a4f">(</span><span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span><span style="color:#c46fd8">!</span><span style="color:#c89a4f">%</span><span style="color:#4fc0c0">)</span><span style="color:#4fc0c0">/</span><span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span>│···│
+    ├┬┬<span style="color:#c89a4f">+</span>┬┼┬─┴─┬┐····┌┴─┬─┴┐···─┬─······└┤·├┬─┴┼┴─····──┤  ├┬┬┬─┬────┘···│
+ ┌──┼┼┘·└┴┘···└┤···┌┤··│··├┐···│··┌┬─···│·└┘··│···│····├┬─┴┴┴┤ │·······┌┘
+ │<span style="color:#c89a4f">G</span>·├┘·········│··─┴┤··│··├┼┐·····├┘····│········─┴┐···└┤<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│ │·┌───┬─┘
+ │··<span style="color:#c89a4f">+</span>···············└<span style="color:#c89a4f">+</span>─┴─<span style="color:#c89a4f">+</span>┴┴┴──··─┤·······<span style="color:#4fb85a;font-weight:700">@</span>··─┐····├─···<span style="color:#c89a4f">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│ │·│···│·
+┌┴──┘·····<span style="color:#86a6ff;font-weight:700">{</span><span style="color:#86a6ff">G</span>···┌┬─┐···············│········<span style="color:#c89a4f">G</span>··├─···│···┌┤<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│ │·│···│
+│·····<span style="color:#86a6ff">G</span>········└┤ ├─<span style="color:#c89a4f">+</span>─┐<span style="color:#5c5cff;font-weight:700">G</span>┌────┬──┐·········┌┐··│········├┼┬┬┬┬┤ │·└─<span style="color:#c89a4f">+</span>─┼────┐
+├<span style="color:#c89a4f">+</span>──┬─┐·········│ │···│·│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│  └┐·······┌┴┴──┤···│····├┴┴┴┴┴┴┬┘·<span style="color:#c89a4f">G</span>···│····│
+│···│ └┐··┌─────┘ │··<span style="color:#4fb85a">@</span>│·<span style="color:#c89a4f">+</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│   └─┐···┌─┘    └┐··│···─┘·····<span style="color:#4fb85a">@</span>│···<span style="color:#86a6ff;font-weight:700">{</span>··<span style="color:#c89a4f">+</span>·<span style="color:#4fb85a">@</span>┌<span style="color:#c89a4f">+</span>┤
+│···│  └──┘       └───┴─┤<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│     └───┘       └──┴┐·····┌──┐········│··│·│
+└───┘                   └────┘                     └─────┘  └────────┴──┴─┘</pre><pre class="frame tm-frame" hidden data-i="5">
+ │   ┌─              ─┐              │
+·├───┤················├───┬──┬───┬───┤·
+·│···│·<span style="color:#4fb85a;font-weight:700">@</span>··············│<span style="color:#4fc0c0">/</span><span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span>│·<span style="color:#c89a4f">G</span>│···│···│··
+·│···<span style="color:#c89a4f">+</span>··┌─<span style="color:#c89a4f">+</span>─┐······<span style="color:#4fb85a">@</span>··│<span style="color:#c89a4f">(</span><span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span>│<span style="color:#e0554f">h</span>·│···│···│·<span style="color:#ffffff">d</span>
+·│···│··│···│··┌───┐··│<span style="color:#c46fd8">!</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#4fc0c0">)</span>│··├─<span style="color:#c89a4f">+</span>─┴─<span style="color:#c89a4f">+</span>─┘··
+·└───┘··│···├──┤<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│<span style="color:#4fb85a;font-weight:700">@</span>·└─<span style="color:#c89a4f">+</span>─┴─<span style="color:#c89a4f">+</span>┘·········
+····<span style="color:#c89a4f">G</span>···│···│··│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>·····<span style="color:#e0554f">k</span>·······┌───┐·
+········├───┤··│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│o····<span style="color:#86a6ff">G</span>┌─<span style="color:#c89a4f">+</span>┐···│···│··
+ ┌──┐·<span style="color:#e0554f">h</span>·│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>├<span style="color:#c89a4f">+</span>─┴───┘··<span style="color:#86a6ff;font-weight:700">{</span>···│··│···<span style="color:#c89a4f">+</span>·<span style="color:#4fb85a">@</span>·│··
+ │··<span style="color:#c89a4f">+</span>··<span style="color:#c89a4f">G</span>│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│·····<span style="color:#c89a4f">G</span>····<span style="color:#c89a4f">G</span>··│··│···│···│··
+·│··│···│<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span>├─<span style="color:#c89a4f">+</span>┐·····┌──<span style="color:#c89a4f">+</span>─┴──┴───┴───┘·
+·└─┬┘···└─<span style="color:#c89a4f">+</span>─┤·<span style="color:#c89a4f">G</span>│··┌<span style="color:#c89a4f">+</span>─┤··<span style="color:#c89a4f">G</span>···············
+·<span style="color:#e0554f">h</span>·│········│··│··│·<span style="color:#4fb85a">h</span>├───┐····┌──────┐·
+···│··<span style="color:#4fb85a">#</span>·····└──┘··│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>····│······│<span style="color:#86a6ff">G</span><span style="color:#c89a4f">G</span>
+···├┐····<span style="color:#86a6ff;font-weight:700">{</span>········│<span style="color:#e0554f">h</span>·│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│···<span style="color:#4fb85a">@</span><span style="color:#c89a4f">+</span>····<span style="color:#9a9ab5;font-weight:700">_</span>·│ ·
+··<span style="color:#c89a4f">G</span>└┘··│····<span style="color:#4fb85a">#</span>·<span style="color:#c89a4f">G</span>···└──┴───┘····│····<span style="color:#ffffff;font-weight:700">@</span>·│ ·
+·······├┐········<span style="color:#86a6ff">G</span>···········<span style="color:#e0554f">h</span>├──────┴──
+·    ──┴┴─                  ──┘
+
+</pre><pre class="frame tm-frame" hidden data-i="6">┌──────────────────────────────┐
+│··········Y·········<span style="color:#86a6ff">G</span>···<span style="color:#4fb85a">@</span>·<span style="color:#4fb85a">@</span>··Y│
+│·┌────┬─<span style="color:#c89a4f">+</span>┬───┬────┬──┐····<span style="color:#c89a4f">G</span>···│
+│·│····│··│···│····│··│·<span style="color:#4fb85a">@</span>Y·····│
+│·│····│··│···│····│··<span style="color:#c89a4f">+</span>········│
+│·└──<span style="color:#c89a4f">+</span>─┼──┤···├<span style="color:#c89a4f">+</span>┬──┼──┤········│
+│·<span style="color:#4fb85a;font-weight:700">@</span>·<span style="color:#5c5cff;font-weight:700">G</span>··│··│···│·│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·┌────┐·│
+│·┌──┐·│··├─<span style="color:#c89a4f">+</span>─┘·│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·│····│·│
+│·│··│<span style="color:#c89a4f">G</span>└─<span style="color:#c89a4f">+</span>┘··<span style="color:#86a6ff;font-weight:700">{</span>··└─<span style="color:#c89a4f">+</span>┤<span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span>│<span style="color:#c89a4f">G</span>│··<span style="color:#9a9ab5;font-weight:700">_</span>·│·│
+│·│··<span style="color:#c89a4f">+</span>·Y··<span style="color:#86a6ff">n</span>····<span style="color:#4fb85a">@</span>···└─<span style="color:#c89a4f">+</span>┘·<span style="color:#c89a4f">+</span>··<span style="color:#ffffff;font-weight:700">@</span>·│·│
+│·├──┼─<span style="color:#c89a4f">+</span>─┐<span style="color:#5c5cff;font-weight:700">G</span>┌──┬─<span style="color:#c89a4f">+</span>┐······│····│·│
+│·│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">(</span>│·│··│<span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span>├──<span style="color:#c89a4f">+</span>─┬─┴┬───┤·│
+│·│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│<span style="color:#c89a4f">G</span><span style="color:#c89a4f">+</span>··│<span style="color:#f2e04a">=</span><span style="color:#ffffff">?</span>│····│<span style="color:#86a6ff;font-weight:700">{</span>·│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span>│·│
+│·│<span style="color:#c89a4f">(</span><span style="color:#ffffff;font-weight:700">@</span>│<span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span><span style="color:#c89a4f">(</span>│·└──┤<span style="color:#4fc0c0">[</span><span style="color:#c46fd8">+</span>│····│··│<span style="color:#c89a4f">%</span><span style="color:#c89a4f">%</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#c89a4f">+</span>·│
+│·└─<span style="color:#c89a4f">+</span>┴───┘··<span style="color:#86a6ff;font-weight:700">{</span>·└──┴────┴─<span style="color:#c89a4f">+</span>┴───┘·│
+│··<span style="color:#c46fd8">G</span>·····················<span style="color:#c89a4f">G</span>··Y··│
+└──────────────────────────────┘
+
+
+
+</pre></div>
+<p class="tm-note"><span style="color:#86a6ff">{</span> fountain, _ altar, @ priest, shopkeepers and the watch, + door, and the stock inside the shops. Which town you get is random, and cave surrounds it.</p>
+</div><script>
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.tmaps').forEach(function(w){
+ var b=w.querySelectorAll('.tm-bar button'),f=w.querySelectorAll('.tm-frame');
+ b.forEach(function(x){x.addEventListener('click',function(){var i=+x.dataset.i;
+  b.forEach(function(y){y.classList.toggle('on',y===x);});
+  f.forEach(function(p){p.hidden=(+p.dataset.i!==i);});});});});});
+</script>
+```
+
+::: print-only
 | Variant | Shops | Fountains | Note |
 |---|---|---|---|
 | Orcish Town | none; shopkeepers dead | 2 | no priest, defiled altar, orcs |
@@ -3564,6 +3731,7 @@ Every variant but Orcish Town has a temple with a priest and a candle shop run b
 | Grotto Town | general, tool, food | 3 | mostly dark |
 | Bustling Town | general, tool, food | 0 | two watch captains |
 | Bazaar Town | general, tool, food: maybe | 2 | small shops |
+:::
 
 In the six ordinary towns the altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells protection; [Altars](#altars) covers sacrifice and conversion. Orcish Town is one in seven: the altar is defiled (good for finding blessed and cursed items, never yours) and there is no Izchak, only a few candles on the floor.
 
@@ -3592,6 +3760,65 @@ Three layouts; the luckstone is in a different place in each:
 - Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. Four other niches hold a mimic posing as a luckstone, a loadstone, a flint stone or a touchstone, and one niche holds a real loadstone.
 - Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
 - Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
+
+```{=html}
+<div class="tmaps" id="tmaps-end" aria-label="Mines’ End maps">
+<div class="tm-bar"><button type="button" data-i="0" class="on">Mimic of the Mines</button><button type="button" data-i="1">Gnome King’s wine cellar</button><button type="button" data-i="2">Catacombs</button></div>
+<div class="scene tm-view"><pre class="frame tm-frame" data-i="0">┌────────────────────────┬───────┬─────┬───────┬───┬───────┬─────┐   ─────┐
+│                        │·······│     │·······│···│       │··<span style="color:#c89a4f">G</span>··│<span style="color:#f2e04a;font-weight:700">*</span>       │
+│    ┌───────┐        ┌──┘·······└─────┘···········│       ├──···└─┐      │
+│    │·······│        │·········<span style="color:#5c5cff;font-weight:700">G</span>················┌─┘      ┌┘····<span style="color:#5c5cff;font-weight:700">G</span>··│      │
+│    │······─┴────┐   ├──<span style="color:#c89a4f">G</span>··········<span style="color:#ffffff;font-weight:700">&lt;</span>·····<span style="color:#c89a4f">G</span>······│<span style="color:#f2e04a;font-weight:700">*</span>       │·······┌┘      │
+│    │··─┐<span style="color:#c89a4f">G</span>·······└───┘··········<span style="color:#c89a4f">G</span><span style="color:#c89a4f">G</span>···<span style="color:#86a6ff">G</span>·····<span style="color:#86a6ff">G</span>····│·       │·─··┌──┘       │
+│    └┐··└┐·──┬─┐<span style="color:#c89a4f">G</span>·······│·····················┌─┤        ├─··┌┘          │
+│     └┐··└┐·<span style="color:#f2e04a;font-weight:700">*</span>│ └──┬──┬──┴┐··················──┘·└────────┘··┌┘           │
+│      │···└┐·│    │·<span style="color:#f2e04a;font-weight:700">*</span>│···│·······<span style="color:#86a6ff">G</span>······┌─┐················┌┘            │
+│     ┌┴──··└─┴─┐  └──┴───┴───┐········┌─┘ └──────────┐···──┤             │
+│     │·········└┐            └────────┘              └─┐···└┐ ┌───┐      │
+│    ┌┘·····┌─┐·<span style="color:#c89a4f">G</span>└┐                           ┌──────┐  └┐···└─┘···└┐     │
+│ ┌──┘··│··┌┘ └┐··└┬──────────────────┐      ┌┘······└┐  └─┐·······<span style="color:#c46fd8">G</span>│     │
+├─┘····─┼──┘   └┐··│··················└─┐    │········│    │·······┌┘     │
+│·······│       └┐······················│<span style="color:#f2e04a;font-weight:700">*</span>·  └┐······─┤    ├──··┌──┘      │
+├─┐·──·┌┘        └──┐·················─┬┘     └────┐··└────┘···┌┘         │
+│ │····│<span style="color:#f2e04a;font-weight:700">*</span>·          │···············│··│         ·<span style="color:#f2e04a;font-weight:700">*</span>│···········│          │
+└─┴────┘            └───────────────┴──┘           └───────────┴──────────┘</pre><pre class="frame tm-frame" hidden data-i="1">┌───────────────────────────────────────────────────┬─────────────────────┐
+│·························<span style="color:#c89a4f">G</span>·························│                     │
+│·┌┬┬┬┬┬───┬─┬┐·┌─┐···┌──────────────────────────┐··│                     │
+│·├┼┴┴┴┤   │·├┴┬┤ │···│·····<span style="color:#86a6ff">G</span>····················│··│                     │
+│·├┤···│ ┌─┘·│·├┴─┘···│··<span style="color:#c89a4f">G</span>··········<span style="color:#ffffff;font-weight:700">&lt;</span>···············│                ··   │
+│·├┤···└─┤·····│····┌─┘··························│··│·               ·<span style="color:#f2e04a;font-weight:700">*</span>   │
+│·├┤·····├──┐··│····│····························│··│··                   │
+│·├┴──┐··│··│··└─┐··└────────────────────────────┘·<span style="color:#5c5cff;font-weight:700">G</span>├─·                   │
+│·│   │··│··│····│········<span style="color:#86a6ff">G</span>·····<span style="color:#c89a4f">G</span>···················│···                  │
+│·│   │··│··├────┘··┌┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┐··│····                 │
+│·└───┘··└──┤·······├┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┼┴┴┴┴┴┤··│·····                │
+│······<span style="color:#c89a4f">G</span>····├───┐·┌─┤·········<span style="color:#5c5cff;font-weight:700">G</span>············│     │<span style="color:#c89a4f">G</span>·│·······              │
+├┬┬┬┬┬┬┬┬┬┬┬┤···│·│ ├┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┐·│·└─────┘··│·<span style="color:#c89a4f">G</span>···│··             │
+├┴┴┴┴┴┴┴┴┴┴┴┘·<span style="color:#86a6ff;font-weight:700">{</span>·│·├─┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┘·│··········│·····│····           │
+│···············│·│···················<span style="color:#c89a4f">G</span>··├──────────┴──··─┴───···         │
+│·──────────────┘·├────────────────────┐·│·························       │
+│·<span style="color:#86a6ff">G</span>···············│                    │·······<span style="color:#c89a4f">G</span>···········<span style="color:#c46fd8">G</span>·│········    │
+└─────────────────┴────────────────────┴─────────────────────┴────────────┘</pre><pre class="frame tm-frame" hidden data-i="2">     │ ─ │       │ │         │ · │   │ │     │ │                     ·
+     │···│       │·│  ───    │···│   │·│     │·│              ───   ───
+     │ ─ │ │ │   │ │ │ · │   │ · │   │ │     │ │ │ │           ·
+           │·│      ─┘···│    ─── ───            │·│          ───  ┌─────┐
+ │ │       │ │   │ ─ · · │         ·             │ │               │·····│
+ │·│     ┌─┴─┴─┐ │·······└───     ───┬─────────┐                   │·····│
+ │ │ │   │·· ··│ │ ······· · │       │·········│             │ │   │<span style="color:#f2e04a;font-weight:700">*</span>····│
+   │·│   │·····│  ─┬─┐·······│     ┌─┤·········│             │·│   └─────┘
+   │ │   │··<span style="color:#86a6ff;font-weight:700">{</span>··│ │ │ │···· · │     │·│····<span style="color:#ffffff;font-weight:700">&lt;</span>····│             │ │
+         │·····│ │·│ │···┌───      └─┤·········│      ───
+         │·· ··│ │ │ │ · │     │ │   │·········│     │ · │
+  ┌──┐   ├─┬───┘     │···│     │·│   ├─────────┘     │···│
+┌─┤··│   │ │     │ │ │ · │     │ │ │ │               │ · │         │ │
+│<span style="color:#f2e04a;font-weight:700">*</span>│··│   │·│     │·│  ───     ─┴─  │·│    ───     ───┤···│         │·│
+├─┤··│   │ │ │ │ │ │         │ · │ │ │     ·   │ ─ · │ · │         │ │
+│<span style="color:#f2e04a;font-weight:700">*</span>│··│       │·│ │·│         │···│        ───  │···<span style="color:#86a6ff;font-weight:700">{</span>·├───
+└─┘· │       │ │ │ │         │ · │             │ · · │
+</pre></div>
+<p class="tm-note"><span style="color:#f2e04a">*</span> marks where the luckstone can be: one of seven niches in the first map, the far east chamber in the second, one of three spots in the third. The Catacombs fill the gaps with a maze of narrow passages, which is not drawn.</p>
+</div>
+```
 
 [Kick a gray stone](#gray-stones-kick-first) across open floor before you risk picking it up.
 

@@ -44,6 +44,9 @@ A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. M
 
 Every variant but Orcish Town has a temple with a priest and a candle shop run by Izchak. Shops marked "maybe" may be missing.
 
+{{html:town-maps}}
+
+::: print-only
 | Variant | Shops | Fountains | Note |
 |---|---|---|---|
 | Orcish Town | none; shopkeepers dead | 2 | no priest, defiled altar, orcs |
@@ -53,6 +56,7 @@ Every variant but Orcish Town has a temple with a priest and a candle shop run b
 | Grotto Town | general, tool, food | 3 | mostly dark |
 | Bustling Town | general, tool, food | 0 | two watch captains |
 | Bazaar Town | general, tool, food: maybe | 2 | small shops |
+:::
 
 In the six ordinary towns the altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells protection; [Altars](#altars) covers sacrifice and conversion. Orcish Town is one in seven: the altar is defiled (good for finding blessed and cursed items, never yours) and there is no Izchak, only a few candles on the floor.
 
@@ -81,6 +85,8 @@ Three layouts; the luckstone is in a different place in each:
 - Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. Four other niches hold a mimic posing as a luckstone, a loadstone, a flint stone or a touchstone, and one niche holds a real loadstone.
 - Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
 - Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
+
+{{html:end-maps}}
 
 [Kick a gray stone](#gray-stones-kick-first) across open floor before you risk picking it up.
 
