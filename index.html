@@ -3237,13 +3237,20 @@ wide. Half the time it is under 350, and one time in four under 210,
 which already allows another prayer in serious trouble. One time in ten
 it is over 900, and one time in twenty over 1,200, which means a wait of
 a thousand turns. Because you cannot see the timer, do not count on
-praying twice in a thousand turns. After you become a demigod, add a
-typical 1,000 or more.</p>
+praying twice in a thousand turns. Two events lengthen every later wait
+by a typical 1,000 turns or more. One is killing the Wizard of Yendor,
+which makes you a demigod. The other is being crowned. Your god may
+crown you when a prayer has fixed all your troubles, your Luck is 10 or
+higher and your alignment is at least 20: about one such prayer in eight
+at Luck 10, and two in nine at Luck 12 or more. It happens only once,
+and you get see invisible, fire, cold, shock, sleep and poison
+resistance and a gift weapon in return. The crown itself is a prize, but
+afterward expect to wait much longer between emergency prayers.</p>
 <p><strong>Do not spend a prayer on Hungry alone.</strong> Away from an
 altar, at zero Luck, you can pray on time and still go hungry. Weak
 counts as serious trouble, so the very same prayer can feed you. Eat if
 you can.</p>
-<!-- 2026-12-28 reset timer: pray.c pleased() u.ublesscnt = rnz(350), plus rnz(1000) each for udemigod and uhand_of_elbereth; rnz percentiles simulated from rnd.c (5%: 99, 10%: 138, 25%: 210, 50%: 350, 75%: 583, 90%: 886, 95%: 1231, 99%: 1900; demigod sum median about 1,490).
+<!-- 2026-12-28 crowning: pray.c pleased() pat_on_head, rn2((Luck+6)>>1) cases 7 and 8 call gcrownu() if ualign.record >= PIOUS (20) and not already crowned; udemigod set in wizard.c wizdeadorgone(); both add rnz(1000) at pray.c:1357. 2026-12-28 reset timer: pray.c pleased() u.ublesscnt = rnz(350), plus rnz(1000) each for udemigod and uhand_of_elbereth; rnz percentiles simulated from rnd.c (5%: 99, 10%: 138, 25%: 210, 50%: 350, 75%: 583, 90%: 886, 95%: 1231, 99%: 1900; demigod sum median about 1,490).
 -->
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 pray.c in_trouble checks WEAK before HUNGRY. can_pray sets the timer cutoffs (200 major, 100 minor). In pleased, off an altar at Luck 0 the action roll is 1 or 2. Neither fixes a minor trouble. Low alignment can reduce it further. This concerns relief, separate from whether prayer is premature.
