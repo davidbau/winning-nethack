@@ -3,7 +3,7 @@
 
 Data: data/armor-worn-lines.txt (the "(being worn)" inventory lines of every NAO dumplog, from `grep -H "(being worn)"`,
 dumplogs of 5.0 ascensions and near-ascensions fetched by dumpgrab.py) and data/armor-ledger.json (worn pieces seen on screen
-in the recordings, 654 games).
+in the recordings, 663 games).
 Per game and armor type: worn = the type is worn in the end-of-game inventory or appears in the ledger as a kept piece;
 enchanted = a piece of that type is +2 or better in the end inventory or at last sight in the ledger, or the ledger saw a piece
 rise within one wearing.  Types with 4+ games and 25%+ enchanted are drawn.  Unidentified shuffled appearances are dropped;
