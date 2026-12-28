@@ -3232,10 +3232,19 @@ too soon.</strong> You start with a hidden prayer timeout of 300. Each
 turn knocks off one. Serious trouble lets you pray with 200 left, minor
 trouble with 100 left. So Weak qualifies around turn 100, Hungry around
 turn 200 and a healthy hero around turn 300.</p>
+<p>A successful prayer resets the timer to about 350, but the roll is
+wide. Half the time it is under 350, and one time in four under 210,
+which already allows another prayer in serious trouble. One time in ten
+it is over 900, and one time in twenty over 1,200, which means a wait of
+a thousand turns. Because you cannot see the timer, do not count on
+praying twice in a thousand turns. After you become a demigod, add a
+typical 1,000 or more.</p>
 <p><strong>Do not spend a prayer on Hungry alone.</strong> Away from an
 altar, at zero Luck, you can pray on time and still go hungry. Weak
 counts as serious trouble, so the very same prayer can feed you. Eat if
 you can.</p>
+<!-- 2026-12-28 reset timer: pray.c pleased() u.ublesscnt = rnz(350), plus rnz(1000) each for udemigod and uhand_of_elbereth; rnz percentiles simulated from rnd.c (5%: 99, 10%: 138, 25%: 210, 50%: 350, 75%: 583, 90%: 886, 95%: 1231, 99%: 1900; demigod sum median about 1,490).
+-->
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 pray.c in_trouble checks WEAK before HUNGRY. can_pray sets the timer cutoffs (200 major, 100 minor). In pleased, off an altar at Luck 0 the action roll is 1 or 2. Neither fixes a minor trouble. Low alignment can reduce it further. This concerns relief, separate from whether prayer is premature.
 Cross-check: Companion 3b089ac, Divine Relations, lines 4599–4610. -->
