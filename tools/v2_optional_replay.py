@@ -65,7 +65,7 @@ if __name__ == '__main__':
     outdir = sys.argv[1]; os.makedirs(outdir, exist_ok=True)
     man = {e['id']: e for e in json.load(open(MANIFEST))}
     for p in sys.argv[2:]:
-        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] == 'raw3fixed' else '8,2'
+        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] in ('raw3fixed', 'reex') else '8,2'
         try: print(json.dumps(process(p, man[p]['layout_class'], outdir)), flush=True)
         except Exception as e:
             import traceback

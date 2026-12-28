@@ -95,7 +95,7 @@ if __name__ == '__main__':
     cls = {k: e['layout_class'] for k, e in man.items()}
     for p in sys.argv[2:]:
         if os.path.exists(os.path.join(outdir, p + '.jsonl')): continue
-        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] == 'raw3fixed' else '8,2'    # as the curses reader was run for rawN
+        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] in ('raw3fixed', 'reex') else '8,2'    # as the curses reader was run for rawN
         try: print(json.dumps(process(p, cls[p], outdir)), flush=True)
         except Exception as e:
             import traceback

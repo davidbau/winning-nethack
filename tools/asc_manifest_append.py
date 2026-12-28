@@ -5,7 +5,7 @@ makes them: same fields, same 'turns' rule).  Run on the cluster.
 usage: asc_manifest_append.py NEWROOT RAWN_DIR XLOG [--dry]
 NEWROOT holds classes.json and the raw / raw2 / raw3 directories of asc_extract_new.py.  Each piece becomes a symlink
 RAWN_DIR/<id>.jsonl into NEWROOT/<src>/ (a copy for the legacy pieces, as in rawn_build.py).  Pieces already in the manifest
-are skipped.  The xlog row gives group, role, game turns and death; games not in the xlog are an error."""
+are skipped.  turns_old_raw is null for these pieces (no old raw/ file); rawn_report.py compares with the old raw/ only for pieces that have one.  The xlog row gives group, role, game turns and death; games not in the xlog are an error."""
 import json, os, re, shutil, sys
 
 NAOTOOLS = os.path.expanduser(os.environ.get('NAOTOOLS', '~/nao/tools'))

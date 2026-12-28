@@ -26,7 +26,7 @@ if __name__ == '__main__':
     man = {e['id']: e for e in json.load(open(MANIFEST))}
     for p in sys.argv[3:]:
         if os.path.exists(os.path.join(adir, p + '.snap.json')): continue
-        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] == 'raw3fixed' else '8,2'
+        os.environ['CX_MARGIN'] = '80,40' if man[p]['source'] in ('raw3fixed', 'reex') else '8,2'
         try: print(json.dumps(process(p, man[p]['layout_class'], fdir, adir)), flush=True)
         except Exception as e:
             import traceback

@@ -56,7 +56,8 @@ def work(a):
             rec.update(cls='tty', src='raw2')
         elif lab == 'curses':
             ok = False
-            for margin in (None, '16,4', '30,6', '60,10'):
+            for margin in ('80,40', '60,10', None):      # 80,40 first: size inference is a lower bound, and a canvas that is too small
+                                                         # loses messages while the layout check still passes (curses_reextract.py)
                 if margin:
                     os.environ['CX_MARGIN'] = margin
                 else:

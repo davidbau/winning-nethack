@@ -4,7 +4,7 @@ analysis should share.  Pure standard library.
 
 Path convention: the directory comes from the environment variable RAWN (default ~/nao/events/rawN).
 It holds one <piece id>.jsonl per cohort recording piece (a symlink into raw2 for tty pieces, raw3 or
-v2/raw3fixed for curses pieces, or a copy of the old raw/ file for pieces neither reader handles) and
+v2/raw3fixed or a curses_reextract.py directory ('reex', every curses piece at canvas margin 80,40) for curses pieces, or a copy of the old raw/ file for pieces neither reader handles) and
 MANIFEST.json.  Piece id = the ttyrec file name without '.jsonl', e.g. 'Booker-1786868270.ttyrec'.
 
 Record schema (same as raw/): first line {"k":"H",...}; then {"k":"m"} message records (t, x, d, loc, xl, hp,
@@ -13,10 +13,11 @@ layout_class 'tty' or 'curses' for anything per turn or per status field; 'legac
 unreliable turn counter and top-line-only messages (see data/sizeaudit-summary.md).
 
 MANIFEST.json entry per piece:
-  id, source ('raw2' | 'raw3' | 'raw3fixed' | 'raw'), layout_class ('tty' | 'curses' | 'legacy-80x24'),
+  id, source ('raw2' | 'raw3' | 'raw3fixed' | 'reex' | 'raw'; the screen replays use canvas margin 80,40 for raw3fixed and reex pieces), layout_class ('tty' | 'curses' | 'legacy-80x24'),
   layout_label (the size audit label: tty, tty3, small, curses, none), group ('ascended' | 'near' | 'ordinary'),
   game [name, starttime], role, turns (last_T - first_T, observed turns in the piece), first_T, last_T,
   status_ok (T parsed on >= 95% of message records), n_msgs, path.
+  turns_old_raw is null for pieces added after the first build (asc_manifest_append.py): they have no old raw/ file.
 """
 import bisect, collections, json, math, os, random, re, statistics
 
