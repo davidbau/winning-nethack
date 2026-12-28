@@ -104,16 +104,11 @@ def _dual():
 
 
 def offhand():
-    """Off hand weapon of the two-weapon ascenders: silver saber, or what else."""
+    """Off hand weapon of the two-weapon ascenders: silver saber, katana or something else."""
     d = _dual()
-    kinds = [('Silver saber', 'silver saber'), ('Katana', 'katana'), ('Long sword', 'long sword'), ('Silver spear', 'silver spear')]
-    rows, left = [], list(d)
-    for label, key in kinds:
-        n = sum(key in off for _, off in left)
-        rows.append([label, n, len(d)])
-        left = [(m, off) for m, off in left if key not in off]
-    rows.append(['Other (dagger, silver mace, crysknife, lance)', len(left), len(d)])
-    return rows
+    sab = sum('silver saber' in off for _, off in d)
+    kat = sum('silver saber' not in off and 'katana' in off for _, off in d)
+    return [['Silver saber', sab, len(d)], ['Katana', kat, len(d)], ['Other weapons', len(d) - sab - kat, len(d)]]
 
 
 def pair():

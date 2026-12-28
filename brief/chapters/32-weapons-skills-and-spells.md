@@ -1,6 +1,7 @@
 ## Weapons, skills and spells {#weapons-skills-and-spells}
 
 <!-- audit
+2026-12-28 off-hand rewrite: chart rows are saber 107, katana 20, other 20 of 147 (tools/field_reduce.py offhand from weapons-dump.json). Other = long sword 6, silver spear 5, dagger 4 (elven, plain, silver), silver mace 2, crysknife 2, lance 1. Katana partners by main hand: Excalibur 8, Grayswandir 5, Snickersnee 4, Vorpal Blade, Frost Brand, Magicbane 1 each; 10 of the katana users were Samurai. Katana d10/d12, +1 to hit, long sword skill; long sword d8/d12 (objects.h). Silver spear and mace are an inference from silver damage, not measured as a reason.
 2026-12-27 new chapter. All numbers: data/weapons-summary.md (tools/weapons_dump.py over 383 ascender and 571 near-ascender dumplogs, data/weapons-dump.json; tools/weapons_scan.py, data/weapons-acq.jsonl for the timing check; data/kitskills-tables.md, data/cmds-summary.md). End-state numbers are complete for the games they cover; the dumplog lists the hero's items and spell failure rates at death, with whatever was worn then.
 - Weapon: primary weapon with a shown enchantment, ascenders 322 games mean +6.3, 92% at +6 or +7 (295), near-ascenders 440 games mean +4.6, 50% at +6 or +7, 30% at +3 or less. Named artifact in hand: 80% of ascenders (Monks left out) against 71%. Table: primary artifact counts from the same dumplogs (Ranger: the bow in hand is the Longbow of Diana in 9 of 14, data/kitskills-tables.md); main skill at Expert or better from data/kitskills-tables.md (Valkyrie: hammer 50%, long sword 40%); two weapons = an item "wielded in left hand" at the end.
 - Two weapons: seven roles whose player monster has two weapon attacks (include/monsters.h) 147 of 222 ascenders (66%) against 95 of 337 (28%); all roles 38% against 17%. Silver saber is the secondary of 107 of 147 ascender dual-wielders (73%, near 58%, using handedness). Valkyrie saber is Basic in 19 of 20 such games (cap).
@@ -33,11 +34,15 @@ At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop th
 
 ### Pair your artifact with a silver saber {#two-weapons-1}
 
-Check your row above. If your role can fight with two weapons, save a captain’s silver saber. Put your artifact in your main hand. A second artifact will resist, but an ordinary silver saber makes a fine partner. What did winners pair with a silver saber most often? Another silver saber, Grayswandir.
+Check your row above. If your role can fight with two weapons, put your artifact in your main hand. A second artifact will resist, so the other hand takes an ordinary weapon. Winners choose it in one of two ways.
+
+**Hold silver.** Silver adds 1d20 damage against demons, vampires and shades, and a blessed one adds 1d4 against demons and undead. Nearly three in four winners with two weapons hold a captain’s silver saber. A few use a silver spear (five winners) or a silver mace (two) instead.
+
+**Use the same skill as your main weapon.** A katana is a popular partner for long sword experts whose main hand holds Excalibur, Grayswandir or Snickersnee. It is slightly more deadly than a long sword (d10 against small monsters instead of d8, and +1 to hit) but trains the same skill. Twenty winners did this.
 
 {{field:saber}}
 
-Even at +0, silver adds 1d20 damage against demons, vampires and shades. Bless the saber for another 1d4 against demons and undead. Enchantment improves the ordinary hit against everything. Of 107 off-hand sabers at ascension, 98 were +6 or +7.
+Enchantment improves the ordinary hit against everything, silver or not. Of 107 off-hand sabers at ascension, 98 were +6 or +7. Of the saber pairings, Grayswandir is the most common main-hand weapon.
 
 Two-weapon combat uses the lower of your two-weapon skill and the weapon’s own skill. A Valkyrie’s saber caps at Basic, so she still takes a −7 penalty to hit with it. [How to switch hands and fight with both](#two-weapons).
 
