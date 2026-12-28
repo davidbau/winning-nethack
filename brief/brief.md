@@ -3265,13 +3265,13 @@ A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine ca
 
 ### A pickaxe from the dwarves
 
-One dwarf in four carries a pick-axe and one in eight a mattock. Either lets you:
+Only the Archeologist starts with a pickaxe, but more than a quarter of all dwarves in the Gnomish Mines carry a pickaxe or a mattock. They let you:
 
 - dig down for a fast descent and an escape from a bad fight (apply, direction `>`);
 - dig through walls to shortcut a level;
-- break into a closed vault: [Vaults](#vaults).
+- break into a closed [vault](#vaults).
 
-It takes turns, so do not start with a monster adjacent. A dwarvish hero digs far faster. Only the Archeologist starts with one.
+Digging is slow, but far faster for dwarves.
 
 You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower, Vlad's Tower, the Valley, the Sanctum, the Planes, the Castle or Mines' End. Sokoban walls are undiggable on every level, and so are the Castle's.
 
