@@ -25,6 +25,31 @@ extra = (tag(183, 'Dlvl 5-9') + tag(289, 'Dlvl 11-16') + tag(350, 'Dlvl 10-12') 
 m = m.replace('</svg>', extra + '</svg>')
 open('brief/figures/dungeon-map.svg', 'w').write(m)
 
+
+# ---- Gehennom and the Elemental Planes: the companion's next two maps, drawn to continue the dungeon map ----
+# Dlvl labels: Gehennom has 20 to 24 levels below the Castle (Dlvl 25 to 29), so Gehennom level k lies on Dlvl 25+k to 29+k
+# (dungeon.lua: valley 1, asmodeus 2-7, juiblex 4-7, baalz 6-9, orcus 10-15, wizard1 11-16 with wizard2 and wizard3 below, Vlad's branch 9-13, sanctum last).
+def _fit(name, src, rid, first, last):
+    g = open(src).read()
+    g = g.replace('id="arr"', f'id="{rid}"').replace('url(#arr)', f'url(#{rid})')
+    mt = '1.2em' if first else '0'
+    mb = '1.2em' if last else '0'
+    g = re.sub(r'style="display:block;margin:0 auto;max-width:760px;width:100%;height:auto;',
+               f'style="display:block;margin:{mt} auto {mb};max-width:700px;width:100%;height:auto;break-inside:avoid;page-break-inside:avoid;', g)
+    return g
+dm = open('brief/figures/dungeon-map.svg').read()
+dm = dm.replace('margin:1.2em auto;', 'margin:1.2em auto 0;', 1).replace('height:auto;', 'height:auto;break-inside:avoid;page-break-inside:avoid;', 1)
+open('brief/figures/dungeon-map.svg', 'w').write(dm)
+g = _fit('gehennom', 'data/gehennom-map-base.svg', 'arrg', False, False)
+g = g.replace('>Gehennom\'s entrance<', '>Dlvl 26-30, below the Castle<')
+def gtag(y, s, x=285, anchor='end'):
+    return f'<text x="{x}" y="{y}" font-size="12" font-style="italic" fill="#7a5a2a" text-anchor="{anchor}">{s}</text>'
+g = g.replace('</svg>', gtag(162, 'Dlvl 27-36') + gtag(212, 'Dlvl 29-36') + gtag(272, 'Dlvl 31-38', 477, 'start') + gtag(375, 'Dlvl 35-44') + gtag(440, 'Dlvl 36-45')
+              + gtag(266, 'branch on Dlvl 34-42, three levels up', 150, 'middle') .replace('y="266"', 'y="355"') + gtag(593, 'Dlvl 45-53', 224) + '</svg>')
+open('brief/figures/dungeon-map-gehennom.svg', 'w').write(g)
+p = _fit('planes', 'data/planes-map-base.svg', 'arrp', False, True)
+open('brief/figures/dungeon-map-planes.svg', 'w').write(p)
+
 # ---- route patterns ----
 D = json.load(open('data/dungeon-paths.json'))
 W = 720
