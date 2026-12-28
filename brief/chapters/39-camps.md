@@ -19,7 +19,7 @@ Left out: why near-ascenders camp more in the Mines (a few accounts); reasons fo
 
 Leave your books and spare supplies near a coaligned altar. Come back with blank paper, potions to bless and equipment to sort. You’ll have something to do between offerings.
 
-### Where the stays are
+### Winners stay in Sokoban and Minetown {#where-the-stays-are}
 
 In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mines, a temple gives you a reason to stay.
 
@@ -33,7 +33,7 @@ When the timer clears, offer your best fresh kill. From XL 3 with nonnegative Lu
 
 If you’re hoping for an artifact and can spare the water, keep offering. Praying for water now starts the wait all over again.
 
-### Elbereth is for pausing
+### Use Elbereth for a five-turn pause {#elbereth-is-for-pausing}
 
 What can you do in five or six turns on Elbereth? Read a scroll, write one or cast a spell. That’s about how long winners typically stayed. Few were below half health when they started.
 

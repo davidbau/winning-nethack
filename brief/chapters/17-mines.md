@@ -22,7 +22,7 @@ LEFT OUT as unverified: purchase timing relative to the first visit of a given g
 
 Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone at the bottom. Ascenders enter the Mines at about turn 1,160, reach Minetown at about turn 3,500, and get the luckstone around turn 13,800; 88% get it, and at the end 90% carry it blessed. See [Holy water](#holy-water).
 
-### The branch
+### The Mines branch: a second staircase on Dlvl 2 to 4 {#the-branch}
 
 A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, they are peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
 
@@ -40,7 +40,7 @@ You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower
 
 A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. Minetown's watchmen warn you once when you dig a wall, door, tree or fountain and arrest you on the next try; a zapped wand of digging gets no warning. When one turns hostile they all do.
 
-### Minetown
+### Minetown variants, shops and temple {#minetown}
 
 Every variant but Orcish Town has a temple with a priest and a candle shop run by Izchak. Shops marked "maybe" may be missing.
 
@@ -74,7 +74,7 @@ Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
 
 Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
 
-### Mines' End
+### Mines' End: where the luckstone hides {#mines-end}
 
 Three layouts; the luckstone is in a different place in each:
 

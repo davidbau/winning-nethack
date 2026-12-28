@@ -23,7 +23,7 @@ The two most popular roles sit near opposite ends of the difficulty scale. Valky
 
 *Among games that reached turn 100.*
 
-### Pacing character growth
+### Watch your armor class, not your level {#pacing-character-growth}
 
 {{html:pace}}
 

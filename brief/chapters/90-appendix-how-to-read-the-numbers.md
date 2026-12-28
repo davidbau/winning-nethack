@@ -29,7 +29,7 @@ Why 383 wins in one chart and 334 in another? We can count the weapons all 383 w
 
 A player who is deeper does different things, so a raw rate says little. The ratio compares uses per 1,000 observed turns at the same depth, band by band (Dlvl 1 to 4, 5 to 9, 10 to 14 and so on), then pools the bands. A ratio of 2 means ascenders do it twice as often at the same depth.
 
-### Medians only, and one more caution
+### Use medians: a few long games distort averages {#medians-only-and-one-more-caution}
 
 One long game can pull up the average. A median is the middle observation. Treat the middle half of nine games as a rough guide.
 

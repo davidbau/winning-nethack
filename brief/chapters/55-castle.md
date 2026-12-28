@@ -22,7 +22,7 @@ LEFT OUT as unverified: how ascenders enter the Castle (no detector); which towe
 
 Stand clear of the drawbridge and its portcullis before you start shooting. A single stray force bolt can bring the bridge down on you.
 
-### What the Castle does to you
+### Get in: open, destroy or cross the drawbridge {#what-the-castle-does-to-you}
 
 The drawbridge is closed. Ways in: open it (knock, a wand of opening, or the tune on an instrument), destroy it (force bolt or striking), or cross the moat by levitation or flying. The walls cannot be dug and you cannot teleport on the level.
 
@@ -42,7 +42,7 @@ Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A sc
 
 Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you rely on [remove curse](#spells), go back to your books while the trip is short. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
 
-### What the numbers say
+### Leave by trap door within 100 turns {#what-the-numbers-say}
 
 Strong players do not linger. Most spend under a hundred turns on the level, and every exit seen was by a trap door or hole. Soldiers are the most common kill there.
 

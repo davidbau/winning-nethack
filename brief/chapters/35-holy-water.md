@@ -25,7 +25,7 @@ LEFT OUT as unverified: the share of holy water that ascenders find ready-made (
 
 Your first bottle is the expensive one. Once you have it, you can make a dozen more without another prayer.
 
-### When and how much
+### Make about five bottles; bless blanks first {#when-and-how-much}
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
@@ -33,7 +33,7 @@ How much water is worth a prayer? A typical batch is about five bottles. If a cu
 
 {{field:water}}
 
-### Making it
+### Dilute twice to make water {#making-it}
 
 **Dilute twice.** Dip a stack of spare potions into a pool or fountain, then dip the diluted stack again. You get plain water. Twelve identical potions take two dips. Twelve different kinds can take twenty-four. Acid is destroyed. Save healing and speed if you plan to [mix potions](#healing-at-camp). Avoid the Minetown fountains.
 
@@ -49,7 +49,7 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
 
 {{scene:holy-water-altar}}
 
-### Using it
+### Test the bottle on an altar, then dip a stack {#using-it}
 
 One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
 

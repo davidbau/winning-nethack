@@ -24,11 +24,11 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
-### Who offers, and when
+### Offerings start on Dlvl 4 at level 6 {#who-offers-and-when}
 
 Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
 
-### Camps
+### Camp at one altar for four to ten offerings {#camps}
 
 Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The longest runs are 70 offerings at one placed altar and a few hundred at unplaced ones. Typical heavy camps:
 
@@ -38,7 +38,7 @@ Half the ascenders who offer have one altar with four or more offerings, and abo
 
 Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar. I cannot show that either place pays better.
 
-### What it pays
+### Offerings pay about two artifacts a game {#what-it-pays}
 
 Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game with recorded offerings.
 

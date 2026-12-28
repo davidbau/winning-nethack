@@ -21,22 +21,22 @@
 
 By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have reflection and 75% have free action. Near-ascenders: 59%, 75%, 78% and 35%. The set arrives in the middle game, between turns 14,000 and 28,000, before the Castle and Gehennom ask for it.
 
-### Speed
+### Speed boots make you very fast {#speed}
 
 Over three turns a **fast** hero averages four moves. A **very fast** hero gets five. Most fighters become fast at experience level 7. Monks and Samurai start that way.
 
 Very fast comes from speed boots (often the first special piece an ascender puts on), from blue dragon scale mail (new in this version) or briefly from a potion of speed or a wand of speed monster zapped at yourself.
 
-### Magic resistance
+### Get magic resistance before Gehennom {#magic-resistance}
 
 Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
 It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the most common first wish after silver: see [Wishes and genocide](#wishes-and-genocide).
 
-### Reflection
+### Reflection: scale mail, amulet or shield {#reflection}
 
 The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games ([Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze and turns Medusa's gaze back on her ([Medusa](#medusa)).
 
-### Free action
+### Free action: hit floating eyes safely {#free-action}
 
 With a ring of free action or orange dragon scale mail, you can hit a floating eye without freezing in place. The same protection works against a gelatinous cube’s paralysis, chest paralysis traps, potions of paralysis or sleeping and a monster’s paralysis spell.

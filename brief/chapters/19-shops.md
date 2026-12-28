@@ -26,7 +26,7 @@ The cheapest way to shop is to stand outside the door and let your pet go in alo
 
 Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 9, buy only now and then on Dlvl 10 to 14, and almost never shop deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something. Strong players buy about one and a half times as many items per turn as ordinary players and spend about twice the gold. They sell about the same.
 
-### Buying and selling
+### What strong players buy and sell {#buying-and-selling}
 
 A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
 
@@ -46,7 +46,7 @@ A shopkeeper pays half the base price for something you have identified. For a g
 
 Honest sales are about 5% of the new gold a strong player picks up, and 6% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 23 were bought and 3 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
 
-### The pet walks out with it
+### Pet thefts: one game in four {#the-pet-walks-out-with-it}
 
 About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls and armor, then food, potions and spellbooks. One player pulled it off ten times in one game.
 
@@ -56,7 +56,7 @@ Any one visit pays off only 2 to 7% of the time, so treat it as a bonus. I could
 
 {{scene:pet-theft}}
 
-### The credit trick
+### Drop a bag of gold for shop credit {#the-credit-trick}
 
 A few players use something stronger. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 

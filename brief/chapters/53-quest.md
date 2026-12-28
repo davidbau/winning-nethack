@@ -24,7 +24,7 @@ TODO-data: none needed for the text as written. Samurai nemesis question answere
 
 If your leader sends you away, go back to building your character. You can even kill [Medusa](#medusa) first. But you’ll have to return for the Bell of Opening. The Quest nemesis carries it, and you need it for the [invocation](#invocation-and-planes).
 
-### What the leader wants
+### Return at level 14 with alignment 20 {#what-the-leader-wants}
 
 Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Your Quest leader is waiting on the other side.
 
@@ -32,7 +32,7 @@ Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint tel
 
 One thing is not forgiven. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
 
-### What the Quest gives you
+### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 
 The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep; carrying it back to the leader identifies it and ends the Quest.
 
@@ -42,7 +42,7 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
 
 {{scene:takauji}}
 
-### Timing
+### Expect about 7,300 turns to win permission {#timing}
 
 For winners, the median wait from first entry to the leader’s permission was about 7,300 turns. Once they had permission, fetching the Bell took just 1,300.
 

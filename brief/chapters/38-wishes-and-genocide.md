@@ -23,7 +23,7 @@ TODO-data: the source of each wish (lamp, throne, fountain, wand) is not in the 
 
 Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Nine in ten ascenders make at least one wish, and the median makes five.
 
-### How many, what for
+### Five wishes, dragon scale mail first {#how-many-what-for}
 
 The first wish comes around turn 23,700. A typical winner makes one wish before Medusa dies, one between Medusa and the Valley and three more in Gehennom.
 
@@ -31,11 +31,11 @@ Dragon scale mail accounts for 42% of first wishes. Choose gray if you lack magi
 
 By the fifth wish, the [magic marker](#the-marker) has taken over. It accounts for just 7% of first wishes and 39% of fifth wishes. Nearly two thirds of winners ask for one eventually.
 
-### How to ask
+### Ask for blessed fixed greased +2 {#how-to-ask}
 
 Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one time in five. Each point above +2 adds another chance in five of getting zero. Check [Luck](#knowing-your-luck) first. At negative Luck the item can come out cursed and the wand can waste a charge. Every wish also adds 50 to 149 turns to your prayer timeout.
 
-### Where wishes come from
+### Wish sources: lamp, throne, fountain, wand {#where-wishes-come-from}
 
 About two thirds of winners with a recorded first wish made it before Medusa died.
 
@@ -45,7 +45,7 @@ About two thirds of winners with a recorded first wish made it before Medusa die
 - **Wand of wishing.** There’s one in the Castle.
 - **Amulet of Yendor.** The first time you pick it up, you get a wish.
 
-### The Castle wand and the Amulet
+### The Castle wand gives three wishes {#the-castle-wand-and-the-amulet}
 
 The wand in [the Castle](#castle) starts with one charge and can give you **three wishes**. Uncurse it if necessary. Bad Luck can waste a wish. Once you’ve used the first charge, look at the two numbers on the identified wand.
 
@@ -56,7 +56,7 @@ The wand in [the Castle](#castle) starts with one charge and can give you **thre
 mkobj.c initializes spe to 1. objnam.c prints recharged:spe. read.c recharge counts even a cursed attempt and always explodes a second time. Charging before the first use also works (1 becomes 2). zap.c zappable, dozap and zapnodir, include/hack.h WAND_WREST_CHANCE. A cursed wand can backfire and Luck + rn2(5) < 0 wastes the charge.
 Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
-### Genocide {#genocide-liches-then-sea-monsters-then-h}
+### Genocide liches first, then sea monsters {#genocide-liches-then-sea-monsters-then-h}
 
 **Dwarves, never genocide the class `h`.** It includes you. To get rid of mind flayers, read an uncursed scroll while clearheaded and name one species. Whatever you play, check your race and role before choosing a class.
 

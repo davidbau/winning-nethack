@@ -31,7 +31,7 @@ Zapped at yourself it moves you to a random square, and half of ascenders have t
 
 Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after.
 
-### Charging
+### Recharge the wand of death and the marker {#charging}
 
 Ascenders read charging at a median of turn 30,000, mostly on the wand of death, the marker and the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth; wishing and the marker take one recharge only ([Wishes and genocide](#wishes-and-genocide), [The marker](#the-marker)). Charge an empty wand with a blessed scroll.
 
@@ -47,7 +47,7 @@ Cross-check: Companion 3b089ac, lines 9727 and 10046–10089. -->
 
 Asmodeus, Baalzebub, Dispater and Geryon will bargain. Put away Excalibur or Demonbane before you meet them. Bag most of your gold but leave some loose. The price depends on the gold outside your bags, and a demand of zero starts a fight. Pay the full price and the demon vanishes. Orcus, Juiblex, Yeenoghu and Demogorgon fight.
 
-### Life saving
+### Wear the amulet of life saving {#life-saving}
 
 The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. One ascender in five used one, half of them after turn 50,000.
 

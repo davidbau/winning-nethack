@@ -73,13 +73,13 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 {{scene:polypile}}
 
-### What to keep {#marker-blank-paper-elbereth}
+### What to keep out of the pile {#marker-blank-paper-elbereth}
 
 Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
-### Three ways to grow stronger {#holy-water-wraiths-trolls-and-nurses}
+### Wraiths, trolls and nurses add levels {#holy-water-wraiths-trolls-and-nurses}
 
 **Wraiths.** Eat the corpse for an experience level.
 

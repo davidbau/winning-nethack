@@ -27,11 +27,11 @@ A vault deep in the dungeon may also hold the way to [Fort Ludios](#fort-ludios)
 
 Hear “someone counting gold coins”? Get out your pick-axe. Ordinary players go for shallow vaults as often as strong players do. The difference is Dlvl 5 to 9, where strong players go for more than one vault in three and ordinary players for fewer than one in four. About a tenth of the gold ascenders paid priests came from vaults. Shop sales contributed less.
 
-### How much it pays
+### A vault holds 1,200 to 3,200 gold {#how-much-it-pays}
 
 Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
 
-### Hearing the vault
+### Vault sounds: “counting gold” means gold {#hearing-the-vault}
 
 Every turn on a level with a vault there is a one in two hundred chance of a vault sound, and only if you are outside the vault and no guard is on the level. Half the sounds are footsteps of a guard on patrol, which tell you only that a vault exists. The other half tell you about the gold: "someone counting gold coins" means gold is on the floor, and "someone searching" means it has gone. On nine in ten of the levels where players robbed a vault, they had heard one first, so the sound is how it starts.
 

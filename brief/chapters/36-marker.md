@@ -24,7 +24,7 @@ Left out: price of markers at shops (not checked); wishing for a marker's starti
 
 I’d spend a second wish on a marker. Start saving blank paper before you find one.
 
-### When it starts, and when it matters
+### Winners keep writing scrolls all game {#when-it-starts-and-when-it-matters}
 
 Near-ascenders start writing just as early. Winners keep going. Look for a run of four or more scrolls in quick succession and you’re much more likely to find it in a winning game.
 

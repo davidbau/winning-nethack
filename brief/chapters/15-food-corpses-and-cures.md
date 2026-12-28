@@ -15,7 +15,7 @@
 
 Ascenders do not eat better than other players in any obvious way. What separates them is that they rarely let hunger get past Hungry.
 
-### Hungry and Weak
+### Eat before Hungry turns into Weak {#hungry-and-weak}
 
 With 900 nutrition at the start and about one spent per turn, you can expect Hungry around turn 750. That leaves about a hundred turns until Weak. In the first 30,000 turns, ascenders let one bout of hunger in ten get that far. Other players let one in three.
 
@@ -25,11 +25,11 @@ With 900 nutrition at the start and about one spent per turn, you can expect Hun
 
 If you’re Weak and out of food, check [when you last prayed](#prayer-and-elbereth) before you count on divine help.
 
-### What they carry
+### Carry lembas or K-rations {#what-they-carry}
 
 At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
 
-### Corpses
+### Eat corpses within 30 turns {#corpses}
 
 Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
@@ -40,7 +40,7 @@ The corpses ascenders eat on purpose:
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
 
-### Cures
+### Cure sickness with a unicorn horn {#cures}
 
 **Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
 

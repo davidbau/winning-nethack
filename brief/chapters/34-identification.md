@@ -76,7 +76,7 @@ Engrave with each unknown wand over an existing dust engraving. Each test spends
 
 For rings, a sink names many types and costs you the ring ([Fountains and sinks](#fountains-and-sinks)); without one, price narrows it and an identify scroll settles it.
 
-### Looking and naming
+### Look at floor objects and name what you see {#looking-and-naming}
 
 {{figure:identify-habits}}
 

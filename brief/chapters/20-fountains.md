@@ -52,7 +52,7 @@ Worth risking a rusty sword? Keep dipping a fresh long sword until the fountain 
 
 {{scene:excalibur}}
 
-### Sinks
+### Sinks: kick for a ring, rarely {#sinks}
 
 A sink looks like a fountain but is white, and it is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 

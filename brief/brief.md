@@ -945,7 +945,7 @@ The two most popular roles sit near opposite ends of the difficulty scale. Valky
 
 *Among games that reached turn 100.*
 
-### Pacing character growth
+### Watch your armor class, not your level {#pacing-character-growth}
 
 ```{=html}
 <div class="pacechart" id="pacechart">
@@ -3134,7 +3134,7 @@ Only enlightenment shows it: a potion or wand, or the disclosure at the end of t
 
 Ascenders do not eat better than other players in any obvious way. What separates them is that they rarely let hunger get past Hungry.
 
-### Hungry and Weak
+### Eat before Hungry turns into Weak {#hungry-and-weak}
 
 With 900 nutrition at the start and about one spent per turn, you can expect Hungry around turn 750. That leaves about a hundred turns until Weak. In the first 30,000 turns, ascenders let one bout of hunger in ten get that far. Other players let one in three.
 
@@ -3146,11 +3146,11 @@ With 900 nutrition at the start and about one spent per turn, you can expect Hun
 
 If you’re Weak and out of food, check [when you last prayed](#prayer-and-elbereth) before you count on divine help.
 
-### What they carry
+### Carry lembas or K-rations {#what-they-carry}
 
 At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
 
-### Corpses
+### Eat corpses within 30 turns {#corpses}
 
 Freshness won’t save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
@@ -3161,7 +3161,7 @@ The corpses ascenders eat on purpose:
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
 
-### Cures
+### Cure sickness with a unicorn horn {#cures}
 
 **Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
 
@@ -3196,7 +3196,7 @@ The Gnomish Mines is the first branch you meet: a second down staircase on Dlvl 
 
 The map above also shows the branches you do not have to visit. The Quest portal level is Dlvl 11 to 16. Fort Ludios is reached by a magic portal inside a vault somewhere from Dlvl 11 down to Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
 
-### How ascenders move between branches
+### Mines first, Sokoban later {#how-ascenders-move-between-branches}
 
 Almost every ascender visits the Mines first: they enter at about turn 1,200 and reach Minetown at about 3,500. Sokoban comes later, at about turn 9,500. Hardly anyone does Sokoban before the Mines (about 1 in 100).
 
@@ -3244,7 +3244,7 @@ LEFT OUT as unverified: purchase timing relative to the first visit of a given g
 
 Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone at the bottom. Ascenders enter the Mines at about turn 1,160, reach Minetown at about turn 3,500, and get the luckstone around turn 13,800; 88% get it, and at the end 90% carry it blessed. See [Holy water](#holy-water).
 
-### The branch
+### The Mines branch: a second staircase on Dlvl 2 to 4 {#the-branch}
 
 A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, they are peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
 
@@ -3262,7 +3262,7 @@ You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower
 
 A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. Minetown's watchmen warn you once when you dig a wall, door, tree or fountain and arrest you on the next try; a zapped wand of digging gets no warning. When one turns hostile they all do.
 
-### Minetown
+### Minetown variants, shops and temple {#minetown}
 
 Every variant but Orcish Town has a temple with a priest and a candle shop run by Izchak. Shops marked "maybe" may be missing.
 
@@ -3296,7 +3296,7 @@ Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
 
 Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
 
-### Mines' End
+### Mines' End: where the luckstone hides {#mines-end}
 
 Three layouts; the luckstone is in a different place in each:
 
@@ -4245,7 +4245,7 @@ The cheapest way to shop is to stand outside the door and let your pet go in alo
 
 Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 9, buy only now and then on Dlvl 10 to 14, and almost never shop deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something. Strong players buy about one and a half times as many items per turn as ordinary players and spend about twice the gold. They sell about the same.
 
-### Buying and selling
+### What strong players buy and sell {#buying-and-selling}
 
 A typical visit is small: one item bought, two sold. The median purchase costs 67 zorkmids, the median sale pays 25. General stores are the most common place to buy.
 
@@ -4265,7 +4265,7 @@ A shopkeeper pays half the base price for something you have identified. For a g
 
 Honest sales are about 5% of the new gold a strong player picks up, and 6% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 23 were bought and 3 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
 
-### The pet walks out with it
+### Pet thefts: one game in four {#the-pet-walks-out-with-it}
 
 About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls and armor, then food, potions and spellbooks. One player pulled it off ten times in one game.
 
@@ -4645,7 +4645,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:537                               </pr
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                               </pre><p class="cap">The hero stands at the door; the kitten carries a scroll out of the shop and drops it.</p></div>
 ```
 
-### The credit trick
+### Drop a bag of gold for shop credit {#the-credit-trick}
 
 A few players use something stronger. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 
@@ -5988,7 +5988,7 @@ Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           </pre><p class="cap">A lawful hero of level 5 or more dips a long sword in a fountain.</p></div>
 ```
 
-### Sinks
+### Sinks: kick for a ring, rarely {#sinks}
 
 A sink looks like a fountain but is white, and it is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
@@ -6025,11 +6025,11 @@ A vault deep in the dungeon may also hold the way to [Fort Ludios](#fort-ludios)
 
 Hear “someone counting gold coins”? Get out your pick-axe. Ordinary players go for shallow vaults as often as strong players do. The difference is Dlvl 5 to 9, where strong players go for more than one vault in three and ordinary players for fewer than one in four. About a tenth of the gold ascenders paid priests came from vaults. Shop sales contributed less.
 
-### How much it pays
+### A vault holds 1,200 to 3,200 gold {#how-much-it-pays}
 
 Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
 
-### Hearing the vault
+### Vault sounds: “counting gold” means gold {#hearing-the-vault}
 
 Every turn on a level with a vault there is a one in two hundred chance of a vault sound, and only if you are outside the vault and no guard is on the level. Half the sounds are footsteps of a guard on patrol, which tell you only that a vault exists. The other half tell you about the gold: "someone counting gold coins" means gold is on the floor, and "someone searching" means it has gone. On nine in ten of the levels where players robbed a vault, they had heard one first, so the sound is how it starts.
 
@@ -6313,11 +6313,11 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
-### Who offers, and when
+### Offerings start on Dlvl 4 at level 6 {#who-offers-and-when}
 
 Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
 
-### Camps
+### Camp at one altar for four to ten offerings {#camps}
 
 Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The longest runs are 70 offerings at one placed altar and a few hundred at unplaced ones. Typical heavy camps:
 
@@ -6327,7 +6327,7 @@ Half the ascenders who offer have one altar with four or more offerings, and abo
 
 Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar. I cannot show that either place pays better.
 
-### What it pays
+### Offerings pay about two artifacts a game {#what-it-pays}
 
 Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game with recorded offerings.
 
@@ -6609,7 +6609,7 @@ Source checks (nethack-c/upstream/src): read.c seffect_enchant_weapon ~1668 (ble
 
 Nine in ten winners reach Expert in something. So do nine in ten players who make it deep into the dungeon and die. Look at what’s in their hands.
 
-### The weapon
+### Enchant your weapon to +6 or +7, then stop {#the-weapon}
 
 At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. Among heroes whose final weapon shows its enchantment, 92% of winners finish at +6 or +7, against half of near-ascenders.
 
@@ -6629,7 +6629,7 @@ At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop th
 | Valkyrie | hammer 50% | 54% (19%) |
 | Wizard | dagger 89% | cannot |
 
-### Two weapons
+### Pair your artifact with a silver saber {#two-weapons-1}
 
 Check your row above. If your role can fight with two weapons, save a captain’s silver saber. Put your artifact in your main hand. A second artifact will resist, but an ordinary silver saber makes a fine partner. What did winners pair with a silver saber most often? Another silver saber, Grayswandir.
 
@@ -6641,7 +6641,7 @@ Even at +0, silver adds 1d20 damage against demons, vampires and shades. Bless t
 
 Two-weapon combat uses the lower of your two-weapon skill and the weapon’s own skill. A Valkyrie’s saber caps at Basic, so she still takes a −7 penalty to hit with it. [How to switch hands and fight with both](#two-weapons).
 
-### Spells
+### Fix a failing spell with your outfit {#spells}
 
 Winners finish with a median of 21 spells on the list, near-ascenders nine. Try changing your outfit before giving up on a spell.
 
@@ -6691,23 +6691,23 @@ Cross-check: Companion 3b089ac, Spellcasting, lines 8326–8332. -->
 
 By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have reflection and 75% have free action. Near-ascenders: 59%, 75%, 78% and 35%. The set arrives in the middle game, between turns 14,000 and 28,000, before the Castle and Gehennom ask for it.
 
-### Speed
+### Speed boots make you very fast {#speed}
 
 Over three turns a **fast** hero averages four moves. A **very fast** hero gets five. Most fighters become fast at experience level 7. Monks and Samurai start that way.
 
 Very fast comes from speed boots (often the first special piece an ascender puts on), from blue dragon scale mail (new in this version) or briefly from a potion of speed or a wand of speed monster zapped at yourself.
 
-### Magic resistance
+### Get magic resistance before Gehennom {#magic-resistance}
 
 Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
 It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the most common first wish after silver: see [Wishes and genocide](#wishes-and-genocide).
 
-### Reflection
+### Reflection: scale mail, amulet or shield {#reflection}
 
 The usual sources are silver dragon scale mail, an amulet of reflection and a shield of reflection. The Sokoban prize is the amulet in half the games ([Sokoban](#sokoban)). Reflection bounces rays, dragon breath and the floating eye's passive gaze and turns Medusa's gaze back on her ([Medusa](#medusa)).
 
-### Free action
+### Free action: hit floating eyes safely {#free-action}
 
 With a ring of free action or orange dragon scale mail, you can hit a floating eye without freezing in place. The same protection works against a gelatinous cube’s paralysis, chest paralysis traps, potions of paralysis or sleeping and a monster’s paralysis spell.
 
@@ -7010,7 +7010,7 @@ Engrave with each unknown wand over an existing dust engraving. Each test spends
 
 For rings, a sink names many types and costs you the ring ([Fountains and sinks](#fountains-and-sinks)); without one, price narrows it and an identify scroll settles it.
 
-### Looking and naming
+### Look at floor objects and name what you see {#looking-and-naming}
 
 ```{=html}
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" role="img" aria-label="Looking and naming: ascenders do more of it" style="display:block;margin:1.2em auto;max-width:720px;width:100%;height:auto;font-family:'EB Garamond','Garamond','Georgia',serif;"><text x="360.0" y="22.0" font-size="18" fill="#6b2c2c" text-anchor="middle" font-weight="700" >Looking and naming: ascenders do more of it</text><text x="360.0" y="40.0" font-size="12.5" fill="#6b6358" text-anchor="middle" font-weight="400" font-style="italic">ascenders (filled), near-ascenders (ring), ordinary games (square)</text><circle cx="19.0" cy="58.0" r="5" fill="#6b2c2c"/><text x="30.0" y="62.0" font-size="12.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >ascenders</text><circle cx="111.8" cy="58.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><text x="122.8" y="62.0" font-size="12.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >near-ascenders</text><rect x="236.6" y="54.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="251.6" y="62.0" font-size="12.5" fill="#1a1a1a" text-anchor="start" font-weight="400" >ordinary</text><text x="14.0" y="94.0" font-size="14.5" fill="#6b2c2c" text-anchor="start" font-weight="700" >Uses per 1,000 turns, median per account (log scale)</text><line x1="326.3" y1="114" x2="326.3" y2="248" stroke="#c4a882" stroke-width=".6"/><text x="326.3" y="109.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0.1</text><line x1="437.6" y1="114" x2="437.6" y2="248" stroke="#c4a882" stroke-width=".6"/><text x="437.6" y="109.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >1</text><line x1="548.9" y1="114" x2="548.9" y2="248" stroke="#c4a882" stroke-width=".6"/><text x="548.9" y="109.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >10</text><text x="203.0" y="131.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >#name or #call</text><text x="203.0" y="144.0" font-size="10.5" fill="#6b6358" text-anchor="end" font-weight="400" >median per account</text><line x1="248.5" y1="126" x2="357.3" y2="126" stroke="#c4a882" stroke-width="3" opacity=".8"/><circle cx="357.3" cy="126.0" r="5" fill="#6b2c2c"/><circle cx="345.9" cy="126.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><rect x="244.5" y="122.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="130.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >0.19 | 0.15 | 0.02</text><text x="203.0" y="164.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Farlook at a floor object</text><line x1="401.1" y1="159" x2="456.5" y2="159" stroke="#c4a882" stroke-width="3" opacity=".8"/><circle cx="456.5" cy="159.0" r="5" fill="#6b2c2c"/><circle cx="421.7" cy="159.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><rect x="397.1" y="155.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="163.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >1.48 | 0.72 | 0.47</text><text x="203.0" y="197.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Farlook, any</text><line x1="412.9" y1="192" x2="475.7" y2="192" stroke="#c4a882" stroke-width="3" opacity=".8"/><circle cx="475.7" cy="192.0" r="5" fill="#6b2c2c"/><circle cx="446.4" cy="192.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><rect x="408.9" y="188.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="196.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >2.2 | 1.2 | 0.6</text><text x="203.0" y="230.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Travel command</text><line x1="457.2" y1="225" x2="545.9" y2="225" stroke="#c4a882" stroke-width="3" opacity=".8"/><circle cx="545.9" cy="225.0" r="5" fill="#6b2c2c"/><circle cx="493.8" cy="225.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><rect x="453.2" y="221.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="229.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >9.4 | 3.2 | 1.5</text><text x="14.0" y="286.0" font-size="14.5" fill="#6b2c2c" text-anchor="start" font-weight="700" >Share of accounts using the command</text><line x1="215.0" y1="306" x2="215.0" y2="341" stroke="#c4a882" stroke-width=".6"/><text x="215.0" y="301.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="311.8" y1="306" x2="311.8" y2="341" stroke="#c4a882" stroke-width=".6"/><text x="311.8" y="301.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >25%</text><line x1="408.5" y1="306" x2="408.5" y2="341" stroke="#c4a882" stroke-width=".6"/><text x="408.5" y="301.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >50%</text><line x1="505.2" y1="306" x2="505.2" y2="341" stroke="#c4a882" stroke-width=".6"/><text x="505.2" y="301.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >75%</text><line x1="602.0" y1="306" x2="602.0" y2="341" stroke="#c4a882" stroke-width=".6"/><text x="602.0" y="301.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >100%</text><text x="203.0" y="323.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Accounts that use #name</text><text x="203.0" y="336.0" font-size="10.5" fill="#6b6358" text-anchor="end" font-weight="400" >72 / 106 / 169 accounts</text><line x1="416.2" y1="318" x2="493.6" y2="318" stroke="#c4a882" stroke-width="3" opacity=".8"/><circle cx="493.6" cy="318.0" r="5" fill="#6b2c2c"/><circle cx="431.7" cy="318.0" r="4.4" fill="#fffff8" stroke="#1a1a1a" stroke-width="1.7"/><rect x="412.2" y="314.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="322.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >72% | 56% | 52%</text><text x="14.0" y="379.0" font-size="14.5" fill="#6b2c2c" text-anchor="start" font-weight="700" >Kicked first (ascenders against all others, 95% interval)</text><line x1="215.0" y1="399" x2="215.0" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="215.0" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >0%</text><line x1="292.4" y1="399" x2="292.4" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="292.4" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >10%</text><line x1="369.8" y1="399" x2="369.8" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="369.8" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >20%</text><line x1="447.2" y1="399" x2="447.2" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="447.2" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >30%</text><line x1="524.6" y1="399" x2="524.6" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="524.6" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >40%</text><line x1="602.0" y1="399" x2="602.0" y2="434" stroke="#c4a882" stroke-width=".6"/><text x="602.0" y="394.0" font-size="11.5" fill="#6b6358" text-anchor="middle" font-weight="400" >50%</text><text x="203.0" y="416.0" font-size="13.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >Kicked the gray stone first</text><text x="203.0" y="429.0" font-size="10.5" fill="#6b6358" text-anchor="end" font-weight="400" >of kicks + pickups, 228 / 225</text><line x1="310.1" y1="411" x2="352.6" y2="411" stroke="#c4a882" stroke-width="3" opacity=".8"/><line x1="281.8" y1="411" x2="347.9" y2="411" stroke="#6b2c2c" stroke-width="2" opacity=".5"/><line x1="318.2" y1="411" x2="395.4" y2="411" stroke="#1a1a1a" stroke-width="2" opacity=".5"/><circle cx="310.1" cy="411.0" r="5" fill="#6b2c2c"/><rect x="348.6" y="407.0" width="8" height="8" fill="#9b8b6e" stroke="#fffff8" stroke-width="1"/><text x="712.0" y="415.0" font-size="12.5" fill="#1a1a1a" text-anchor="end" font-weight="400" >12% | 18%</text><text x="14.0" y="458.0" font-size="11.5" fill="#6b6358" text-anchor="start" font-weight="400" font-style="italic">Prompts counted in recording pieces. Price quotes cannot be told from reading.</text></svg>
@@ -7051,7 +7051,7 @@ LEFT OUT as unverified: the share of holy water that ascenders find ready-made (
 
 Your first bottle is the expensive one. Once you have it, you can make a dozen more without another prayer.
 
-### When and how much
+### Make about five bottles; bless blanks first {#when-and-how-much}
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
@@ -7061,7 +7061,7 @@ How much water is worth a prayer? A typical batch is about five bottles. If a cu
 <details class="wn" id="wn-water"><summary><span class="title">How many scrolls per dip?<small></small></span><span class="row"><span>blank paper</span><span class="track"><i style="width:100.00%"></i></span><b>10</b></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:20.00%"></i></span><b>2</b></span><span class="row"><span>genocide</span><span class="track"><i style="width:10.00%"></i></span><b>1</b></span><span class="key">Median pile for three scroll types</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
 ```
 
-### Making it
+### Dilute twice to make water {#making-it}
 
 **Dilute twice.** Dip a stack of spare potions into a pool or fountain, then dip the diluted stack again. You get plain water. Twelve identical potions take two dips. Twelve different kinds can take twenty-four. Acid is destroyed. Save healing and speed if you plan to [mix potions](#healing-at-camp). Avoid the Minetown fountains.
 
@@ -7286,7 +7286,7 @@ l-pleased.  You feel in good health again.
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11708                        </pre><p class="cap">Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.</p></div>
 ```
 
-### Using it
+### Test the bottle on an altar, then dip a stack {#using-it}
 
 One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
 
@@ -7324,7 +7324,7 @@ Left out: price of markers at shops (not checked); wishing for a marker's starti
 
 I’d spend a second wish on a marker. Start saving blank paper before you find one.
 
-### When it starts, and when it matters
+### Winners keep writing scrolls all game {#when-it-starts-and-when-it-matters}
 
 Near-ascenders start writing just as early. Winners keep going. Look for a run of four or more scrolls in quick succession and you’re much more likely to find it in a winning game.
 
@@ -7913,13 +7913,13 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24382                  </pre><p class="cap">Items dropped in a pile, then a wand of polymorph zapped down at them.</p></div>
 ```
 
-### What to keep {#marker-blank-paper-elbereth}
+### What to keep out of the pile {#marker-blank-paper-elbereth}
 
 Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
-### Three ways to grow stronger {#holy-water-wraiths-trolls-and-nurses}
+### Wraiths, trolls and nurses add levels {#holy-water-wraiths-trolls-and-nurses}
 
 **Wraiths.** Eat the corpse for an experience level.
 
@@ -7956,7 +7956,7 @@ TODO-data: the source of each wish (lamp, throne, fountain, wand) is not in the 
 
 Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Nine in ten ascenders make at least one wish, and the median makes five.
 
-### How many, what for
+### Five wishes, dragon scale mail first {#how-many-what-for}
 
 The first wish comes around turn 23,700. A typical winner makes one wish before Medusa dies, one between Medusa and the Valley and three more in Gehennom.
 
@@ -7964,11 +7964,11 @@ Dragon scale mail accounts for 42% of first wishes. Choose gray if you lack magi
 
 By the fifth wish, the [magic marker](#the-marker) has taken over. It accounts for just 7% of first wishes and 39% of fifth wishes. Nearly two thirds of winners ask for one eventually.
 
-### How to ask
+### Ask for blessed fixed greased +2 {#how-to-ask}
 
 Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one time in five. Each point above +2 adds another chance in five of getting zero. Check [Luck](#knowing-your-luck) first. At negative Luck the item can come out cursed and the wand can waste a charge. Every wish also adds 50 to 149 turns to your prayer timeout.
 
-### Where wishes come from
+### Wish sources: lamp, throne, fountain, wand {#where-wishes-come-from}
 
 About two thirds of winners with a recorded first wish made it before Medusa died.
 
@@ -7978,7 +7978,7 @@ About two thirds of winners with a recorded first wish made it before Medusa die
 - **Wand of wishing.** There’s one in the Castle.
 - **Amulet of Yendor.** The first time you pick it up, you get a wish.
 
-### The Castle wand and the Amulet
+### The Castle wand gives three wishes {#the-castle-wand-and-the-amulet}
 
 The wand in [the Castle](#castle) starts with one charge and can give you **three wishes**. Uncurse it if necessary. Bad Luck can waste a wish. Once you’ve used the first charge, look at the two numbers on the identified wand.
 
@@ -7989,7 +7989,7 @@ The wand in [the Castle](#castle) starts with one charge and can give you **thre
 mkobj.c initializes spe to 1. objnam.c prints recharged:spe. read.c recharge counts even a cursed attempt and always explodes a second time. Charging before the first use also works (1 becomes 2). zap.c zappable, dozap and zapnodir, include/hack.h WAND_WREST_CHANCE. A cursed wand can backfire and Luck + rn2(5) < 0 wastes the charge.
 Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
-### Genocide {#genocide-liches-then-sea-monsters-then-h}
+### Genocide liches first, then sea monsters {#genocide-liches-then-sea-monsters-then-h}
 
 **Dwarves, never genocide the class `h`.** It includes you. To get rid of mind flayers, read an uncursed scroll while clearheaded and name one species. Whatever you play, check your race and role before choosing a class.
 
@@ -8029,7 +8029,7 @@ Left out: why near-ascenders camp more in the Mines (a few accounts); reasons fo
 
 Leave your books and spare supplies near a coaligned altar. Come back with blank paper, potions to bless and equipment to sort. You’ll have something to do between offerings.
 
-### Where the stays are
+### Winners stay in Sokoban and Minetown {#where-the-stays-are}
 
 In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mines, a temple gives you a reason to stay.
 
@@ -8043,7 +8043,7 @@ When the timer clears, offer your best fresh kill. From XL 3 with nonnegative Lu
 
 If you’re hoping for an artifact and can spare the water, keep offering. Praying for water now starts the wait all over again.
 
-### Elbereth is for pausing
+### Use Elbereth for a five-turn pause {#elbereth-is-for-pausing}
 
 What can you do in five or six turns on Elbereth? Read a scroll, write one or cast a spell. That’s about how long winners typically stayed. Few were below half health when they started.
 
@@ -8137,7 +8137,7 @@ Zapped at yourself it moves you to a random square, and half of ascenders have t
 
 Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after.
 
-### Charging
+### Recharge the wand of death and the marker {#charging}
 
 Ascenders read charging at a median of turn 30,000, mostly on the wand of death, the marker and the wand of wishing. Each recharge risks an explosion, from none the first time to about one in five by the fifth; wishing and the marker take one recharge only ([Wishes and genocide](#wishes-and-genocide), [The marker](#the-marker)). Charge an empty wand with a blessed scroll.
 
@@ -8153,7 +8153,7 @@ Cross-check: Companion 3b089ac, lines 9727 and 10046–10089. -->
 
 Asmodeus, Baalzebub, Dispater and Geryon will bargain. Put away Excalibur or Demonbane before you meet them. Bag most of your gold but leave some loose. The price depends on the gold outside your bags, and a demand of zero starts a fight. Pay the full price and the demon vanishes. Orcus, Juiblex, Yeenoghu and Demogorgon fight.
 
-### Life saving
+### Wear the amulet of life saving {#life-saving}
 
 The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. One ascender in five used one, half of them after turn 50,000.
 
@@ -8191,7 +8191,7 @@ TODO-data: none needed for the text as written. Samurai nemesis question answere
 
 If your leader sends you away, go back to building your character. You can even kill [Medusa](#medusa) first. But you’ll have to return for the Bell of Opening. The Quest nemesis carries it, and you need it for the [invocation](#invocation-and-planes).
 
-### What the leader wants
+### Return at level 14 with alignment 20 {#what-the-leader-wants}
 
 Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Your Quest leader is waiting on the other side.
 
@@ -8199,7 +8199,7 @@ Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint tel
 
 One thing is not forgiven. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
 
-### What the Quest gives you
+### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 
 The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep; carrying it back to the leader identifies it and ends the Quest.
 
@@ -8487,7 +8487,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                    </p
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32912 Fly                </pre><p class="cap">A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level.</p></div>
 ```
 
-### Timing
+### Expect about 7,300 turns to win permission {#timing}
 
 For winners, the median wait from first entry to the leader’s permission was about 7,300 turns. Once they had permission, fetching the Bell took just 1,300.
 
@@ -8522,7 +8522,7 @@ LEFT OUT as unverified: whether the near-ascenders who dug down later came back 
 
 Put on a blindfold before you reach her island and cross by levitation or flying. Almost everyone who gets this far kills Medusa, at about turn 30,000, and few die on her level. What matters is how you cross.
 
-### What the game does to you
+### Cross the water and block the gaze {#what-the-game-does-to-you}
 
 Medusa is generated asleep on the down stairs, in all four versions of the level, and a statue of Perseus stands there too. The level does not allow teleporting. You arrive on the up-stairs island and she is across the water. She is level 20 with a weapon, claws, a poisonous bite and the gaze.
 
@@ -8562,7 +8562,7 @@ LEFT OUT as unverified: how ascenders enter the Castle (no detector); which towe
 
 Stand clear of the drawbridge and its portcullis before you start shooting. A single stray force bolt can bring the bridge down on you.
 
-### What the Castle does to you
+### Get in: open, destroy or cross the drawbridge {#what-the-castle-does-to-you}
 
 The drawbridge is closed. Ways in: open it (knock, a wand of opening, or the tune on an instrument), destroy it (force bolt or striking), or cross the moat by levitation or flying. The walls cannot be dug and you cannot teleport on the level.
 
@@ -8582,7 +8582,7 @@ Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A sc
 
 Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you rely on [remove curse](#spells), go back to your books while the trip is short. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
 
-### What the numbers say
+### Leave by trap door within 100 turns {#what-the-numbers-say}
 
 Strong players do not linger. Most spend under a hundred turns on the level, and every exit seen was by a trap door or hole. Soldiers are the most common kill there.
 
@@ -8621,7 +8621,7 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 **Don’t pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
-### What Gehennom does to you
+### Fourteen thousand turns from the Valley to the invocation {#what-gehennom-does-to-you}
 
 Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. The median ascender enters the Valley around turn 37,000.
 
@@ -8639,7 +8639,7 @@ The way into the Wizard’s tower is a magic portal in the upper left of one of 
 
 Once you kill the Wizard, random monsters appear twice as often. He can curse your gear, summon monsters, wake them up or come back himself. After the first interruption, expect another every 50 to 249 turns. The invocation starts the harassment even if you’ve spared him.
 
-### What the numbers say
+### Kill Vlad first, then the Wizard {#what-the-numbers-say-1}
 
 Of 378 wins with both kills recorded, 375 took Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
 
@@ -8714,13 +8714,13 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
-### The last 120 turns {#what-the-numbers-say-2}
+### Astral takes about 120 turns {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
 Death can drain maximum HP even through magic resistance. Pestilence makes you sick and Famine makes you hungry. Bring a cure and food you can reach.
 
-### One last look
+### Find your altar and offer the Amulet {#one-last-look}
 
 On Astral, Brudee the Tourist survived a blow from Famine that should have killed her. Eight turns later she killed Famine.
 
@@ -8773,7 +8773,7 @@ Why 383 wins in one chart and 334 in another? We can count the weapons all 383 w
 
 A player who is deeper does different things, so a raw rate says little. The ratio compares uses per 1,000 observed turns at the same depth, band by band (Dlvl 1 to 4, 5 to 9, 10 to 14 and so on), then pools the bands. A ratio of 2 means ascenders do it twice as often at the same depth.
 
-### Medians only, and one more caution
+### Use medians: a few long games distort averages {#medians-only-and-one-more-caution}
 
 One long game can pull up the average. A median is the middle observation. Treat the middle half of nine games as a rough guide.
 

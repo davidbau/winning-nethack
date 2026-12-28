@@ -11,7 +11,7 @@ Source checks (nethack-c/upstream/src): read.c seffect_enchant_weapon ~1668 (ble
 
 Nine in ten winners reach Expert in something. So do nine in ten players who make it deep into the dungeon and die. Look at what’s in their hands.
 
-### The weapon
+### Enchant your weapon to +6 or +7, then stop {#the-weapon}
 
 At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. Among heroes whose final weapon shows its enchantment, 92% of winners finish at +6 or +7, against half of near-ascenders.
 
@@ -31,7 +31,7 @@ At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop th
 | Valkyrie | hammer 50% | 54% (19%) |
 | Wizard | dagger 89% | cannot |
 
-### Two weapons
+### Pair your artifact with a silver saber {#two-weapons-1}
 
 Check your row above. If your role can fight with two weapons, save a captain’s silver saber. Put your artifact in your main hand. A second artifact will resist, but an ordinary silver saber makes a fine partner. What did winners pair with a silver saber most often? Another silver saber, Grayswandir.
 
@@ -41,7 +41,7 @@ Even at +0, silver adds 1d20 damage against demons, vampires and shades. Bless t
 
 Two-weapon combat uses the lower of your two-weapon skill and the weapon’s own skill. A Valkyrie’s saber caps at Basic, so she still takes a −7 penalty to hit with it. [How to switch hands and fight with both](#two-weapons).
 
-### Spells
+### Fix a failing spell with your outfit {#spells}
 
 Winners finish with a median of 21 spells on the list, near-ascenders nine. Try changing your outfit before giving up on a spell.
 

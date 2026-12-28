@@ -61,13 +61,13 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
-### The last 120 turns {#what-the-numbers-say-2}
+### Astral takes about 120 turns {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
 Death can drain maximum HP even through magic resistance. Pestilence makes you sick and Famine makes you hungry. Bring a cure and food you can reach.
 
-### One last look
+### Find your altar and offer the Amulet {#one-last-look}
 
 On Astral, Brudee the Tourist survived a blow from Famine that should have killed her. Eight turns later she killed Famine.
 
