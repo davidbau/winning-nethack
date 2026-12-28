@@ -49,12 +49,6 @@ One hero accounted for 15 of the 44 helm of brilliance enchantments.
 Players enchant the armor they know they will keep. That is why the T-shirt and the Hawaiian shirt share the top of the chart with silver and gray dragon scale mail: each is worn once found and not replaced, so every scroll put into it stays put. The other reason is armor whose plus turns into attributes. Each point on a helm of brilliance or gauntlets of dexterity is a point of Intelligence and Wisdom, or of Dexterity, so both end up enchanted about 90% of the time. Speed boots, a cloak of magic resistance and gauntlets of power follow, at 80% or more.
 
 
-### Getting the scroll onto the right piece {#everyone-strips-ascenders-read-more}
-
-Find a safe place to undress. Before taking off your gloves, check for a cockatrice corpse in hand. Before removing your cloak, consider what’s giving you magic resistance.
-
-The scroll starts with the cloak, falls back to the suit, then the shirt. Helm, gloves, boots and shield each get a chance to take over. For a sure result, wear only the piece you want. Put your defenses back on before you leave.
-
 ### Where the +4 comes from
 
 **At +3, read a blessed scroll. At +4, stop.** Reading again at +4 destroys the piece three times in four. Elven armor and a Wizard’s cornuthaum are safe to enchant starting as high as +5.
