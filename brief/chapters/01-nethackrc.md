@@ -30,11 +30,11 @@ You’ve cleared a level and want to get back to the upstairs. How many keys do 
 
 *How often each command is used by strong players compared to average play.*
 
-Download [**nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It highlights danger messages, color-codes blessed and cursed items, draws connected walls and shows the turn count.
+The other way to save keystrokes is to use a good nethackrc. Download [**this nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It highlights danger messages, color-codes blessed and cursed items, draws connected walls and shows the turn count. It’s not just cosmetic, because the autopickup rules save turns while keeping dangerous items out of your pack.
 
 {{figure:rc-screen}}
 
-The file is plain text, so change any line you disagree with. When two autopickup lines match, the one lower in the file wins, and the file relies on that. If the walls show as letters on your terminal, comment out the `symset` line.
+The file has a lot of common judgments, but of course you may want to change them based on your personal style.
 
 ### Picking up items
 
