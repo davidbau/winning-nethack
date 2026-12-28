@@ -2,9 +2,9 @@
 .scene { margin: 1.2em auto; max-width: 46em; }
 .scene pre.frame {
   font-family: "DejaVu Sans Mono", "Bitstream Vera Sans Mono", "Liberation Mono", Menlo, Consolas, monospace;
-  font-size: 0.74rem; line-height: 1.22; letter-spacing: 0;
+  font-size: 0.69rem; line-height: 1.22; letter-spacing: 0;
   background: #000; color: #c8c8c8; border-radius: 6px; padding: 0.7em 0.9em;
-  margin: 0; overflow-x: auto; white-space: pre; tab-size: 8;
+  margin: 0 auto; overflow-x: auto; white-space: pre; tab-size: 8;
 }
 .scene pre.frame span.cur { outline: 1px solid #f2e04a; outline-offset: -1px; }
 .scene .cap { font-style: italic; font-size: 0.92rem; color: #6b6358; margin: 0.5em 0 0; text-align: center; }
@@ -24,13 +24,8 @@
 .scene .ctl button { font: inherit; padding: 0.1em 0.7em; border: 1px solid #c4a882; background: #f5f0e8; color: #1a1a1a; border-radius: 3px; cursor: pointer; }
 .scene .ctl .pos { color: #6b6358; margin-left: 0.5em; }
 .scene.anim:not(.js) .ctl { display: none; }
-@media print {
-  .scene .ctl { display: none; }
-  .scene.anim pre.frame, .scene.anim.js pre.frame.on { display: none; }
-  .scene.anim pre.frame.key { display: block; }
-  .scene pre.frame { overflow: visible; font-size: 0.66rem; }
-}
-header.book-title { text-align: center; margin: 1.5em 0 1em; }
+header.book-title { text-align: center; }
+@media screen { header.book-title { margin: 1.5em 0 1em; } }
 header.book-title h1 { font-size: 2.8rem; margin: 0; }
 header.book-title .subtitle { font-style: italic; font-size: 1.2rem; color: #6b6358; margin: .3em 0 0; }
 svg a.ms { cursor: pointer; }
@@ -45,3 +40,28 @@ svg a.ms:hover rect { fill-opacity: .05; fill: #c4a882; }
 .scenegroup .sg-tabs button.sel { background: #6b2c2c; color: #fffff8; border-color: #6b2c2c; }
 .scenegroup .sg-ctl { display: flex; gap: .8em; align-items: center; margin-top: .5em; }
 .scenegroup .sg-ctl input[type=range] { flex: 1; accent-color: #6b2c2c; }
+
+@media print {
+  /* Ignore the current tab and the live playhead. */
+  .scenegroup .scene { display: none !important; }
+  .scenegroup .scene:has(pre.paper) { display: block !important; }
+  .scene.anim pre.frame:not(.paper), .scene .ctl { display: none !important; }
+  .scene.anim pre.frame.paper {
+    display: block; box-sizing: border-box; width: fit-content;
+    background: white; color: black; border: .45pt solid #adb2b6;
+    border-radius: 0; padding: .55em .8em; font-size: 6.65pt; line-height: 1.15;
+    overflow: visible; white-space: pre; margin: 0 auto .7em;
+  }
+  .scene .cap { color: #333; font-size: 9pt; line-height: 1.25; }
+  /* Map the recorded ANSI colors to dark inks. Preserve reverse video
+     with a pale fill so it also works with background printing off. */
+  .scene pre.frame span { color: black !important; background: none !important; }
+  .scene pre.frame span:is([style*="#ff0000"],[style*="#e0554f"],[style*="#ff7070"]) { color: #971928 !important; }
+  .scene pre.frame span:is([style*="#00ff00"],[style*="#00cd00"],[style*="#4fb85a"],[style*="#6fe07a"]) { color: #165b30 !important; }
+  .scene pre.frame span:is([style*="#0000ee"],[style*="#5c5cff"],[style*="#86a6ff"],[style*="#5f84e8"]) { color: #203b91 !important; }
+  .scene pre.frame span:is([style*="#00ffff"],[style*="#00cdcd"],[style*="#4fc0c0"]) { color: #00585e !important; }
+  .scene pre.frame span:is([style*="#ff00ff"],[style*="#c060c0"],[style*="#e282e2"]) { color: #81205f !important; }
+  .scene pre.frame span:is([style*="#ffff00"],[style*="#cdcd00"],[style*="#c89a4f"],[style*="#f2e04a"]) { color: #754000 !important; }
+  .scene pre.frame span[style*="background"] { background: #e7ebee !important; color: black !important; }
+  .scene pre.frame span.cur { outline: .65pt solid black; }
+}
