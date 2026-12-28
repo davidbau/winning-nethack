@@ -1,0 +1,114 @@
+{
+ "ybc": {
+  "pieces": 96,
+  "fights": 3635,
+  "opening": {
+   "cast_before_contact": 2139,
+   "per_fight": 0.588,
+   "pw_at_start_ge5": 0.804,
+   "cast_before_contact_when_pw_ge5": 0.611,
+   "median_pw_at_start": 28
+  },
+  "HP above 2/3": {
+   "adjacent_choices": 4878,
+   "cast_share": 0.393,
+   "pw_ge5_share": 0.748,
+   "cast_share_when_pw_ge5": 0.461,
+   "melee_share_when_pw_ge5": 0.301,
+   "top_choices": {
+    "cast": 1917,
+    "melee": 1898,
+    "step_away": 442,
+    "elbereth": 232,
+    "sidestep": 177,
+    "zap": 86
+   }
+  },
+  "HP 1/3 to 2/3": {
+   "adjacent_choices": 1158,
+   "cast_share": 0.124,
+   "pw_ge5_share": 0.763,
+   "cast_share_when_pw_ge5": 0.139,
+   "melee_share_when_pw_ge5": 0.165,
+   "top_choices": {
+    "elbereth": 289,
+    "melee": 226,
+    "step_away": 217,
+    "other": 148,
+    "cast": 144,
+    "sidestep": 75
+   }
+  },
+  "HP below 1/3": {
+   "adjacent_choices": 349,
+   "cast_share": 0.043,
+   "pw_ge5_share": 0.811,
+   "cast_share_when_pw_ge5": 0.039,
+   "melee_share_when_pw_ge5": 0.127,
+   "top_choices": {
+    "step_away": 104,
+    "elbereth": 83,
+    "sidestep": 51,
+    "melee": 49,
+    "other": 30,
+    "cast": 15
+   }
+  }
+ },
+ "people": {
+  "pieces": 271,
+  "fights": 8257,
+  "opening": {
+   "cast_before_contact": 2722,
+   "per_fight": 0.33,
+   "pw_at_start_ge5": 0.935,
+   "cast_before_contact_when_pw_ge5": 0.317,
+   "median_pw_at_start": 42
+  },
+  "HP above 2/3": {
+   "adjacent_choices": 12474,
+   "cast_share": 0.105,
+   "pw_ge5_share": 0.93,
+   "cast_share_when_pw_ge5": 0.1,
+   "melee_share_when_pw_ge5": 0.636,
+   "top_choices": {
+    "melee": 7881,
+    "other": 1446,
+    "cast": 1311,
+    "sidestep": 840,
+    "step_away": 782,
+    "zap": 50
+   }
+  },
+  "HP 1/3 to 2/3": {
+   "adjacent_choices": 3333,
+   "cast_share": 0.175,
+   "pw_ge5_share": 0.848,
+   "cast_share_when_pw_ge5": 0.183,
+   "melee_share_when_pw_ge5": 0.545,
+   "top_choices": {
+    "melee": 1799,
+    "cast": 583,
+    "step_away": 334,
+    "other": 316,
+    "sidestep": 156,
+    "zap": 53
+   }
+  },
+  "HP below 1/3": {
+   "adjacent_choices": 721,
+   "cast_share": 0.172,
+   "pw_ge5_share": 0.724,
+   "cast_share_when_pw_ge5": 0.203,
+   "melee_share_when_pw_ge5": 0.241,
+   "top_choices": {
+    "melee": 207,
+    "step_away": 152,
+    "cast": 124,
+    "other": 103,
+    "quaff": 28,
+    "sidestep": 21
+   }
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "ybc": {
+  "deaths_dlvl5_9": 312,
+  "no_fight_open": 54,
+  "by_cause": {
+   "unseen attacker": 24,
+   "melee fight the episode code did not tie to the death": 12,
+   "ranged attack": 10,
+   "starvation": 7,
+   "poison or bad corpse": 1
+  },
+  "killers": {
+   "unseen attacker": {
+    "hill orc": 3,
+    "elf-lady": 2,
+    "an orcish dagger": 1,
+    "gargoyle": 1,
+    "rope golem": 1,
+    "priestess of Tyr": 1,
+    "bolt of lightning zapped by a Green-elf": 1,
+    "leocrotta": 1
+   },
+   "ranged attack": {
+    "an aklys": 3,
+    "blast of fire exhaled by a red naga": 1,
+    "magic missile zapped by a gnome king": 1,
+    "bolt of fire zapped by a gnome lord": 1,
+    "crunched in the head by an iron ball": 1,
+    "bolt of lightning zapped by a wood nymph": 1,
+    "a crossbow bolt": 1,
+    "blast of frost exhaled by a winter wolf": 1
+   },
+   "melee fight the episode code did not tie to the death": {
+    "gnome king": 1,
+    "pyrolisk": 1,
+    "watch captain": 1,
+    "Elvenqueen": 1,
+    "elf-lord": 1,
+    "horse": 1,
+    "housecat": 1,
+    "gnome lady": 1
+   },
+   "starvation": {
+    "large dog": 1,
+    "invisible gnome": 1,
+    "invisible homunculus": 1,
+    "kitten": 1,
+    "invisible orc-captain": 1,
+    "gnome queen": 1,
+    "gnome king": 1
+   },
+   "poison or bad corpse": {
+    "rotted kobold corpse": 1
+   }
+  },
+  "examples": {
+   "unseen attacker": [
+    [
+     "Val",
+     "23007",
+     3614,
+     "an orcish dagger"
+    ],
+    [
+     "Val",
+     "23065",
+     14597,
+     "gargoyle"
+    ],
+    [
+     "Val",
+     "23069",
+     7169,
+     "rope golem"
+    ],
+    [
+     "Val",
+     "23095",
+     17970,
+     "priestess of Tyr"
+    ]
+   ],
+   "ranged attack": [
+    [
+     "Val",
+     "23026",
+     15752,
+     "blast of fire exhaled by a red naga"
+    ],
+    [
+     "Val",
+     "23078",
+     6160,
+     "magic missile zapped by a gnome king"
+    ],
+    [
+     "Val",
+     "23175",
+     4928,
+     "bolt of fire zapped by a gnome lord"
+    ],
+    [
+     "Val",
+     "23204",
+     4785,
+     "crunched in the head by an iron ball"
+    ]
+   ],
+   "melee fight the episode code did not tie to the death": [
+    [
+     "Val",
+     "23061",
+     8657,
+     "gnome king"
+    ],
+    [
+     "Val",
+     "23090",
+     22183,
+     "pyrolisk"
+    ],
+    [
+     "Val",
+     "23094",
+     18055,
+     "watch captain"
+    ],
+    [
+     "Val",
+     "23155",
+     20324,
+     "Elvenqueen"
+    ]
+   ],
+   "starvation": [
+    [
+     "Val",
+     "23241",
+     11562,
+     "large dog"
+    ],
+    [
+     "Wiz",
+     "1500004884",
+     7285,
+     "invisible gnome"
+    ],
+    [
+     "Wiz",
+     "1500004888",
+     11367,
+     "invisible homunculus"
+    ],
+    [
+     "Wiz",
+     "1500004891",
+     13630,
+     "kitten"
+    ]
+   ],
+   "poison or bad corpse": [
+    [
+     "Mon",
+     "1500005082",
+     6116,
+     "rotted kobold corpse"
+    ]
+   ]
+  }
+ },
+ "people": {
+  "deaths_dlvl5_9": 78,
+  "no_fight_open": 10,
+  "by_cause": {
+   "melee fight the episode code did not tie to the death": 7,
+   "unseen attacker": 3
+  },
+  "killers": {
+   "melee fight the episode code did not tie to the death": {
+    "null": 7
+   },
+   "unseen attacker": {
+    "null": 3
+   }
+  },
+  "examples": {
+   "melee fight the episode code did not tie to the death": [
+    [
+     "Val",
+     "baika-1785745654.ttyrec.jsonl",
+     5963,
+     null
+    ],
+    [
+     "Val",
+     "grusha-1790390631.ttyrec.jsonl",
+     9951,
+     null
+    ],
+    [
+     "Wiz",
+     "Eol01-1789400984.ttyrec.jsonl",
+     8173,
+     null
+    ],
+    [
+     "Arc",
+     "irollones-1790015781.ttyrec.jsonl",
+     5984,
+     null
+    ]
+   ],
+   "unseen attacker": [
+    [
+     "Wiz",
+     "Jandor-1791799910.ttyrec.jsonl",
+     6654,
+     null
+    ],
+    [
+     "Wiz",
+     "nmlkj-1796136760.ttyrec.jsonl",
+     9186,
+     null
+    ],
+    [
+     "Wiz",
+     "TheoRin-1781343638.ttyrec.jsonl",
+     6165,
+     null
+    ]
+   ]
+  }
+ }
+}

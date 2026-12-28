@@ -2,15 +2,15 @@
  "Val": {
   "ybc": {
    "pieces": 256,
-   "turns": 1496402,
+   "turns": 1650821,
    "fights": 31378,
    "deaths": 143,
-   "deaths_per_1k_turns": 0.1,
-   "fights_per_1k_turns": 20.97,
+   "deaths_per_1k_turns": 0.09,
+   "fights_per_1k_turns": 19.01,
    "1_stairs": {
     "fights_by_stairs": 155,
     "per_fight": 0.005,
-    "per_1k_turns": 0.1,
+    "per_1k_turns": 0.09,
     "up": 103,
     "down": 52,
     "outcome": {
@@ -27,19 +27,19 @@
     "any_ranged": 8285,
     "any_ranged_per_fight": 0.264,
     "any_melee_per_fight": 0.445,
-    "ranged_actions_per_1k_turns": 8.27
+    "ranged_actions_per_1k_turns": 7.5
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 0.77,
+    "w_and_x_per_1k_turns": 0.7,
     "wielded_at_death": {
-     "dwarvish spear": 51,
-     "spear": 43,
-     "Mjollnir": 13,
+     "dwarvish spear": 50,
+     "spear": 46,
      "none": 12,
+     "Mjollnir": 12,
      "elven dagger": 7,
-     "pick-axe": 5,
      "dagger": 5,
-     "orcish dagger": 4
+     "orcish dagger": 4,
+     "pick-axe": 4
     }
    },
    "4_pet": {
@@ -126,22 +126,22 @@
     "wand": {
      "fights": 832,
      "per_fight": 0.027,
-     "per_1k_turns": 0.8
+     "per_1k_turns": 0.73
     },
     "scroll/book": {
      "fights": 148,
      "per_fight": 0.005,
-     "per_1k_turns": 0.1
+     "per_1k_turns": 0.09
     },
     "potion": {
      "fights": 139,
      "per_fight": 0.004,
-     "per_1k_turns": 0.1
+     "per_1k_turns": 0.09
     },
     "tool": {
      "fights": 149,
      "per_fight": 0.005,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.11
     },
     "spell": {
      "fights": 0,
@@ -151,12 +151,12 @@
     "prayer": {
      "fights": 240,
      "per_fight": 0.008,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.15
     },
     "Elbereth": {
      "fights": 1658,
      "per_fight": 0.053,
-     "per_1k_turns": 1.55
+     "per_1k_turns": 1.4
     }
    },
    "low_hp_fights": {
@@ -189,23 +189,24 @@
    "death_classes": {
     "several monsters, escape tried, no pet strikes": 45,
     "one monster, no escape tried, no pet strikes": 34,
-    "no fight open (starved, trap, ray from out of sight...)": 26,
-    "one monster, escape tried, no pet strikes": 20,
+    "no fight open (starved, trap, ray from out of sight...)": 23,
+    "one monster, escape tried, no pet strikes": 22,
     "several monsters, no escape tried, no pet strikes": 15,
-    "several monsters, escape tried, pet fighting": 3
+    "several monsters, escape tried, pet fighting": 3,
+    "one monster, escape tried, pet fighting": 1
    }
   },
   "people": {
    "pieces": 242,
-   "turns": 321043,
+   "turns": 352987,
    "fights": 8318,
-   "deaths": 17,
+   "deaths": 18,
    "deaths_per_1k_turns": 0.05,
-   "fights_per_1k_turns": 25.91,
+   "fights_per_1k_turns": 23.56,
    "1_stairs": {
     "fights_by_stairs": 31,
     "per_fight": 0.004,
-    "per_1k_turns": 0.1,
+    "per_1k_turns": 0.09,
     "up": 25,
     "down": 6,
     "outcome": {
@@ -221,12 +222,12 @@
     "any_ranged": 669,
     "any_ranged_per_fight": 0.08,
     "any_melee_per_fight": 0.462,
-    "ranged_actions_per_1k_turns": 4.24
+    "ranged_actions_per_1k_turns": 3.85
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.28,
+    "w_and_x_per_1k_turns": 2.07,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 13,
+     "(starting weapon, never re-wielded on sc": 14,
      "3 +0 daggers": 1,
      "an uncursed whistle": 1,
      "a battle-axe": 1,
@@ -317,37 +318,37 @@
     "wand": {
      "fights": 233,
      "per_fight": 0.028,
-     "per_1k_turns": 0.99
+     "per_1k_turns": 0.9
     },
     "scroll/book": {
      "fights": 35,
      "per_fight": 0.004,
-     "per_1k_turns": 0.14
+     "per_1k_turns": 0.13
     },
     "potion": {
      "fights": 35,
      "per_fight": 0.004,
-     "per_1k_turns": 0.13
+     "per_1k_turns": 0.12
     },
     "tool": {
      "fights": 191,
      "per_fight": 0.023,
-     "per_1k_turns": 0.82
+     "per_1k_turns": 0.75
     },
     "spell": {
      "fights": 4,
      "per_fight": 0.0,
-     "per_1k_turns": 0.02
+     "per_1k_turns": 0.01
     },
     "prayer": {
      "fights": 36,
      "per_fight": 0.004,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.1
     },
     "Elbereth": {
      "fights": 24,
      "per_fight": 0.003,
-     "per_1k_turns": 0.09
+     "per_1k_turns": 0.08
     }
    },
    "low_hp_fights": {
@@ -378,7 +379,7 @@
     }
    },
    "death_classes": {
-    "one monster, escape tried, no pet strikes": 6,
+    "one monster, escape tried, no pet strikes": 7,
     "several monsters, escape tried, no pet strikes": 4,
     "one monster, no escape tried, no pet strikes": 3,
     "no fight open (starved, trap, ray from out of sight...)": 2,
@@ -387,15 +388,15 @@
   },
   "people near+ordinary": {
    "pieces": 168,
-   "turns": 231546,
+   "turns": 263326,
    "fights": 6359,
-   "deaths": 17,
+   "deaths": 18,
    "deaths_per_1k_turns": 0.07,
-   "fights_per_1k_turns": 27.46,
+   "fights_per_1k_turns": 24.15,
    "1_stairs": {
     "fights_by_stairs": 24,
     "per_fight": 0.004,
-    "per_1k_turns": 0.1,
+    "per_1k_turns": 0.09,
     "up": 22,
     "down": 2,
     "outcome": {
@@ -411,12 +412,12 @@
     "any_ranged": 528,
     "any_ranged_per_fight": 0.083,
     "any_melee_per_fight": 0.454,
-    "ranged_actions_per_1k_turns": 4.69
+    "ranged_actions_per_1k_turns": 4.12
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.48,
+    "w_and_x_per_1k_turns": 2.18,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 13,
+     "(starting weapon, never re-wielded on sc": 14,
      "3 +0 daggers": 1,
      "an uncursed whistle": 1,
      "a battle-axe": 1,
@@ -507,22 +508,22 @@
     "wand": {
      "fights": 196,
      "per_fight": 0.031,
-     "per_1k_turns": 1.11
+     "per_1k_turns": 0.98
     },
     "scroll/book": {
      "fights": 16,
      "per_fight": 0.003,
-     "per_1k_turns": 0.08
+     "per_1k_turns": 0.07
     },
     "potion": {
      "fights": 31,
      "per_fight": 0.005,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.14
     },
     "tool": {
      "fights": 104,
      "per_fight": 0.016,
-     "per_1k_turns": 0.6
+     "per_1k_turns": 0.52
     },
     "spell": {
      "fights": 4,
@@ -532,12 +533,12 @@
     "prayer": {
      "fights": 30,
      "per_fight": 0.005,
-     "per_1k_turns": 0.13
+     "per_1k_turns": 0.12
     },
     "Elbereth": {
      "fights": 19,
      "per_fight": 0.003,
-     "per_1k_turns": 0.1
+     "per_1k_turns": 0.08
     }
    },
    "low_hp_fights": {
@@ -568,7 +569,7 @@
     }
    },
    "death_classes": {
-    "one monster, escape tried, no pet strikes": 6,
+    "one monster, escape tried, no pet strikes": 7,
     "several monsters, escape tried, no pet strikes": 4,
     "one monster, no escape tried, no pet strikes": 3,
     "no fight open (starved, trap, ray from out of sight...)": 2,
@@ -579,15 +580,15 @@
  "Wiz": {
   "ybc": {
    "pieces": 96,
-   "turns": 182285,
+   "turns": 188301,
    "fights": 3635,
    "deaths": 59,
-   "deaths_per_1k_turns": 0.32,
-   "fights_per_1k_turns": 19.94,
+   "deaths_per_1k_turns": 0.31,
+   "fights_per_1k_turns": 19.3,
    "1_stairs": {
     "fights_by_stairs": 53,
     "per_fight": 0.015,
-    "per_1k_turns": 0.29,
+    "per_1k_turns": 0.28,
     "up": 47,
     "down": 6,
     "outcome": {
@@ -604,10 +605,10 @@
     "any_ranged": 2626,
     "any_ranged_per_fight": 0.722,
     "any_melee_per_fight": 0.225,
-    "ranged_actions_per_1k_turns": 27.56
+    "ranged_actions_per_1k_turns": 26.68
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 0.37,
+    "w_and_x_per_1k_turns": 0.36,
     "wielded_at_death": {
      "quarterstaff": 53,
      "none": 2,
@@ -700,7 +701,7 @@
     "wand": {
      "fights": 129,
      "per_fight": 0.035,
-     "per_1k_turns": 1.2
+     "per_1k_turns": 1.16
     },
     "scroll/book": {
      "fights": 15,
@@ -710,7 +711,7 @@
     "potion": {
      "fights": 28,
      "per_fight": 0.008,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.15
     },
     "tool": {
      "fights": 2,
@@ -720,17 +721,17 @@
     "spell": {
      "fights": 2349,
      "per_fight": 0.646,
-     "per_1k_turns": 21.8
+     "per_1k_turns": 21.1
     },
     "prayer": {
      "fights": 65,
      "per_fight": 0.018,
-     "per_1k_turns": 0.36
+     "per_1k_turns": 0.35
     },
     "Elbereth": {
      "fights": 505,
      "per_fight": 0.139,
-     "per_1k_turns": 4.39
+     "per_1k_turns": 4.25
     }
    },
    "low_hp_fights": {
@@ -772,15 +773,15 @@
   },
   "people": {
    "pieces": 366,
-   "turns": 384085,
+   "turns": 418171,
    "fights": 10500,
-   "deaths": 30,
+   "deaths": 32,
    "deaths_per_1k_turns": 0.08,
-   "fights_per_1k_turns": 27.34,
+   "fights_per_1k_turns": 25.11,
    "1_stairs": {
     "fights_by_stairs": 61,
     "per_fight": 0.006,
-    "per_1k_turns": 0.16,
+    "per_1k_turns": 0.15,
     "up": 42,
     "down": 19,
     "outcome": {
@@ -796,13 +797,13 @@
     "any_ranged": 4363,
     "any_ranged_per_fight": 0.416,
     "any_melee_per_fight": 0.349,
-    "ranged_actions_per_1k_turns": 19.29
+    "ranged_actions_per_1k_turns": 17.72
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 1.96,
+    "w_and_x_per_1k_turns": 1.8,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 12,
-     "a blessed +1 quarterstaff": 11,
+     "(starting weapon, never re-wielded on sc": 13,
+     "a blessed +1 quarterstaff": 12,
      "2 elven daggers": 1,
      "an uncursed dwarvish mattock": 1,
      "a blessed +2 quarterstaff": 1,
@@ -895,37 +896,37 @@
     "wand": {
      "fights": 308,
      "per_fight": 0.029,
-     "per_1k_turns": 1.05
+     "per_1k_turns": 0.97
     },
     "scroll/book": {
      "fights": 44,
      "per_fight": 0.004,
-     "per_1k_turns": 0.14
+     "per_1k_turns": 0.12
     },
     "potion": {
      "fights": 88,
      "per_fight": 0.008,
-     "per_1k_turns": 0.25
+     "per_1k_turns": 0.23
     },
     "tool": {
      "fights": 277,
      "per_fight": 0.026,
-     "per_1k_turns": 0.85
+     "per_1k_turns": 0.78
     },
     "spell": {
      "fights": 3980,
      "per_fight": 0.379,
-     "per_1k_turns": 16.5
+     "per_1k_turns": 15.16
     },
     "prayer": {
      "fights": 39,
      "per_fight": 0.004,
-     "per_1k_turns": 0.1
+     "per_1k_turns": 0.09
     },
     "Elbereth": {
      "fights": 69,
      "per_fight": 0.007,
-     "per_1k_turns": 0.24
+     "per_1k_turns": 0.22
     }
    },
    "low_hp_fights": {
@@ -958,22 +959,22 @@
    "death_classes": {
     "several monsters, escape tried, no pet strikes": 10,
     "one monster, escape tried, no pet strikes": 8,
-    "no fight open (starved, trap, ray from out of sight...)": 6,
+    "no fight open (starved, trap, ray from out of sight...)": 7,
     "one monster, no escape tried, no pet strikes": 5,
-    "several monsters, no escape tried, no pet strikes": 1
+    "several monsters, no escape tried, no pet strikes": 2
    }
   },
   "people near+ordinary": {
    "pieces": 271,
-   "turns": 314716,
+   "turns": 347988,
    "fights": 8257,
-   "deaths": 30,
-   "deaths_per_1k_turns": 0.1,
-   "fights_per_1k_turns": 26.24,
+   "deaths": 32,
+   "deaths_per_1k_turns": 0.09,
+   "fights_per_1k_turns": 23.73,
    "1_stairs": {
     "fights_by_stairs": 57,
     "per_fight": 0.007,
-    "per_1k_turns": 0.18,
+    "per_1k_turns": 0.16,
     "up": 39,
     "down": 18,
     "outcome": {
@@ -989,13 +990,13 @@
     "any_ranged": 3569,
     "any_ranged_per_fight": 0.432,
     "any_melee_per_fight": 0.351,
-    "ranged_actions_per_1k_turns": 19.66
+    "ranged_actions_per_1k_turns": 17.78
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 1.99,
+    "w_and_x_per_1k_turns": 1.8,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 12,
-     "a blessed +1 quarterstaff": 11,
+     "(starting weapon, never re-wielded on sc": 13,
+     "a blessed +1 quarterstaff": 12,
      "2 elven daggers": 1,
      "an uncursed dwarvish mattock": 1,
      "a blessed +2 quarterstaff": 1,
@@ -1088,37 +1089,37 @@
     "wand": {
      "fights": 279,
      "per_fight": 0.034,
-     "per_1k_turns": 1.16
+     "per_1k_turns": 1.05
     },
     "scroll/book": {
      "fights": 40,
      "per_fight": 0.005,
-     "per_1k_turns": 0.14
+     "per_1k_turns": 0.13
     },
     "potion": {
      "fights": 77,
      "per_fight": 0.009,
-     "per_1k_turns": 0.27
+     "per_1k_turns": 0.24
     },
     "tool": {
      "fights": 199,
      "per_fight": 0.024,
-     "per_1k_turns": 0.72
+     "per_1k_turns": 0.65
     },
     "spell": {
      "fights": 3220,
      "per_fight": 0.39,
-     "per_1k_turns": 16.57
+     "per_1k_turns": 14.99
     },
     "prayer": {
      "fights": 37,
      "per_fight": 0.004,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.11
     },
     "Elbereth": {
      "fights": 69,
      "per_fight": 0.008,
-     "per_1k_turns": 0.29
+     "per_1k_turns": 0.26
     }
    },
    "low_hp_fights": {
@@ -1151,24 +1152,24 @@
    "death_classes": {
     "several monsters, escape tried, no pet strikes": 10,
     "one monster, escape tried, no pet strikes": 8,
-    "no fight open (starved, trap, ray from out of sight...)": 6,
+    "no fight open (starved, trap, ray from out of sight...)": 7,
     "one monster, no escape tried, no pet strikes": 5,
-    "several monsters, no escape tried, no pet strikes": 1
+    "several monsters, no escape tried, no pet strikes": 2
    }
   }
  },
  "Arc": {
   "ybc": {
    "pieces": 96,
-   "turns": 123801,
+   "turns": 144588,
    "fights": 2920,
-   "deaths": 49,
-   "deaths_per_1k_turns": 0.4,
-   "fights_per_1k_turns": 23.59,
+   "deaths": 47,
+   "deaths_per_1k_turns": 0.33,
+   "fights_per_1k_turns": 20.2,
    "1_stairs": {
     "fights_by_stairs": 91,
     "per_fight": 0.031,
-    "per_1k_turns": 0.74,
+    "per_1k_turns": 0.63,
     "up": 73,
     "down": 18,
     "outcome": {
@@ -1185,12 +1186,12 @@
     "any_ranged": 383,
     "any_ranged_per_fight": 0.131,
     "any_melee_per_fight": 0.57,
-    "ranged_actions_per_1k_turns": 5.31
+    "ranged_actions_per_1k_turns": 4.54
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 0.92,
+    "w_and_x_per_1k_turns": 0.79,
     "wielded_at_death": {
-     "pick-axe": 36,
+     "pick-axe": 34,
      "bullwhip": 10,
      "none": 3
     }
@@ -1279,12 +1280,12 @@
     "wand": {
      "fights": 37,
      "per_fight": 0.013,
-     "per_1k_turns": 0.32
+     "per_1k_turns": 0.28
     },
     "scroll/book": {
      "fights": 12,
      "per_fight": 0.004,
-     "per_1k_turns": 0.1
+     "per_1k_turns": 0.08
     },
     "potion": {
      "fights": 3,
@@ -1294,7 +1295,7 @@
     "tool": {
      "fights": 20,
      "per_fight": 0.007,
-     "per_1k_turns": 0.19
+     "per_1k_turns": 0.16
     },
     "spell": {
      "fights": 0,
@@ -1304,12 +1305,12 @@
     "prayer": {
      "fights": 59,
      "per_fight": 0.02,
-     "per_1k_turns": 0.48
+     "per_1k_turns": 0.41
     },
     "Elbereth": {
      "fights": 669,
      "per_fight": 0.229,
-     "per_1k_turns": 7.96
+     "per_1k_turns": 6.82
     }
    },
    "low_hp_fights": {
@@ -1335,10 +1336,10 @@
     }
    },
    "death_classes": {
-    "no fight open (starved, trap, ray from out of sight...)": 13,
+    "no fight open (starved, trap, ray from out of sight...)": 10,
     "one monster, no escape tried, no pet strikes": 10,
     "one monster, escape tried, no pet strikes": 10,
-    "several monsters, no escape tried, no pet strikes": 7,
+    "several monsters, no escape tried, no pet strikes": 8,
     "several monsters, escape tried, no pet strikes": 7,
     "several monsters, no escape tried, pet fighting": 1,
     "one monster, escape tried, pet fighting": 1
@@ -1346,11 +1347,11 @@
   },
   "people": {
    "pieces": 119,
-   "turns": 204402,
+   "turns": 235046,
    "fights": 4330,
    "deaths": 23,
-   "deaths_per_1k_turns": 0.11,
-   "fights_per_1k_turns": 21.18,
+   "deaths_per_1k_turns": 0.1,
+   "fights_per_1k_turns": 18.42,
    "1_stairs": {
     "fights_by_stairs": 11,
     "per_fight": 0.003,
@@ -1370,10 +1371,10 @@
     "any_ranged": 273,
     "any_ranged_per_fight": 0.063,
     "any_melee_per_fight": 0.519,
-    "ranged_actions_per_1k_turns": 2.8
+    "ranged_actions_per_1k_turns": 2.43
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.58,
+    "w_and_x_per_1k_turns": 2.24,
     "wielded_at_death": {
      "(starting weapon, never re-wielded on sc": 16,
      "an uncursed sack containing 1 item": 1,
@@ -1469,22 +1470,22 @@
     "wand": {
      "fights": 136,
      "per_fight": 0.031,
-     "per_1k_turns": 0.92
+     "per_1k_turns": 0.8
     },
     "scroll/book": {
      "fights": 25,
      "per_fight": 0.006,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.14
     },
     "potion": {
      "fights": 32,
      "per_fight": 0.007,
-     "per_1k_turns": 0.19
+     "per_1k_turns": 0.17
     },
     "tool": {
      "fights": 251,
      "per_fight": 0.058,
-     "per_1k_turns": 2.04
+     "per_1k_turns": 1.77
     },
     "spell": {
      "fights": 7,
@@ -1494,12 +1495,12 @@
     "prayer": {
      "fights": 34,
      "per_fight": 0.008,
-     "per_1k_turns": 0.17
+     "per_1k_turns": 0.14
     },
     "Elbereth": {
      "fights": 56,
      "per_fight": 0.013,
-     "per_1k_turns": 0.54
+     "per_1k_turns": 0.47
     }
    },
    "low_hp_fights": {
@@ -1539,11 +1540,11 @@
   },
   "people near+ordinary": {
    "pieces": 96,
-   "turns": 181840,
+   "turns": 203814,
    "fights": 3735,
    "deaths": 23,
-   "deaths_per_1k_turns": 0.13,
-   "fights_per_1k_turns": 20.54,
+   "deaths_per_1k_turns": 0.11,
+   "fights_per_1k_turns": 18.33,
    "1_stairs": {
     "fights_by_stairs": 10,
     "per_fight": 0.003,
@@ -1563,10 +1564,10 @@
     "any_ranged": 262,
     "any_ranged_per_fight": 0.07,
     "any_melee_per_fight": 0.516,
-    "ranged_actions_per_1k_turns": 2.79
+    "ranged_actions_per_1k_turns": 2.49
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.39,
+    "w_and_x_per_1k_turns": 2.13,
     "wielded_at_death": {
      "(starting weapon, never re-wielded on sc": 16,
      "an uncursed sack containing 1 item": 1,
@@ -1662,37 +1663,37 @@
     "wand": {
      "fights": 130,
      "per_fight": 0.035,
-     "per_1k_turns": 0.98
+     "per_1k_turns": 0.87
     },
     "scroll/book": {
      "fights": 20,
      "per_fight": 0.005,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.11
     },
     "potion": {
      "fights": 27,
      "per_fight": 0.007,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.14
     },
     "tool": {
      "fights": 192,
      "per_fight": 0.051,
-     "per_1k_turns": 1.71
+     "per_1k_turns": 1.53
     },
     "spell": {
      "fights": 7,
      "per_fight": 0.002,
-     "per_1k_turns": 0.07
+     "per_1k_turns": 0.06
     },
     "prayer": {
      "fights": 33,
      "per_fight": 0.009,
-     "per_1k_turns": 0.18
+     "per_1k_turns": 0.16
     },
     "Elbereth": {
      "fights": 50,
      "per_fight": 0.013,
-     "per_1k_turns": 0.57
+     "per_1k_turns": 0.51
     }
    },
    "low_hp_fights": {
@@ -1734,15 +1735,15 @@
  "Mon": {
   "ybc": {
    "pieces": 96,
-   "turns": 607252,
+   "turns": 625538,
    "fights": 10842,
-   "deaths": 64,
-   "deaths_per_1k_turns": 0.11,
-   "fights_per_1k_turns": 17.85,
+   "deaths": 63,
+   "deaths_per_1k_turns": 0.1,
+   "fights_per_1k_turns": 17.33,
    "1_stairs": {
     "fights_by_stairs": 96,
     "per_fight": 0.009,
-    "per_1k_turns": 0.16,
+    "per_1k_turns": 0.15,
     "up": 69,
     "down": 27,
     "outcome": {
@@ -1759,12 +1760,12 @@
     "any_ranged": 692,
     "any_ranged_per_fight": 0.064,
     "any_melee_per_fight": 0.507,
-    "ranged_actions_per_1k_turns": 1.65
+    "ranged_actions_per_1k_turns": 1.6
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 0.6,
+    "w_and_x_per_1k_turns": 0.58,
     "wielded_at_death": {
-     "none": 63,
+     "none": 62,
      "pick-axe": 1
     }
    },
@@ -1852,7 +1853,7 @@
     "wand": {
      "fights": 209,
      "per_fight": 0.019,
-     "per_1k_turns": 0.41
+     "per_1k_turns": 0.4
     },
     "scroll/book": {
      "fights": 29,
@@ -1862,7 +1863,7 @@
     "potion": {
      "fights": 186,
      "per_fight": 0.017,
-     "per_1k_turns": 0.33
+     "per_1k_turns": 0.32
     },
     "tool": {
      "fights": 62,
@@ -1882,7 +1883,7 @@
     "Elbereth": {
      "fights": 974,
      "per_fight": 0.09,
-     "per_1k_turns": 2.17
+     "per_1k_turns": 2.11
     }
    },
    "low_hp_fights": {
@@ -1912,20 +1913,20 @@
     "one monster, escape tried, no pet strikes": 15,
     "no fight open (starved, trap, ray from out of sight...)": 15,
     "several monsters, escape tried, no pet strikes": 7,
-    "several monsters, no escape tried, no pet strikes": 6
+    "several monsters, no escape tried, no pet strikes": 5
    }
   },
   "people": {
    "pieces": 55,
-   "turns": 85005,
+   "turns": 87496,
    "fights": 2090,
    "deaths": 5,
    "deaths_per_1k_turns": 0.06,
-   "fights_per_1k_turns": 24.59,
+   "fights_per_1k_turns": 23.89,
    "1_stairs": {
     "fights_by_stairs": 9,
     "per_fight": 0.004,
-    "per_1k_turns": 0.11,
+    "per_1k_turns": 0.1,
     "up": 6,
     "down": 3,
     "outcome": {
@@ -1941,10 +1942,10 @@
     "any_ranged": 101,
     "any_ranged_per_fight": 0.048,
     "any_melee_per_fight": 0.519,
-    "ranged_actions_per_1k_turns": 2.61
+    "ranged_actions_per_1k_turns": 2.54
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 4.08,
+    "w_and_x_per_1k_turns": 3.97,
     "wielded_at_death": {
      "(starting weapon, never re-wielded on sc": 3,
      "a cursed pair of lenses": 1,
@@ -2035,7 +2036,7 @@
     "wand": {
      "fights": 48,
      "per_fight": 0.023,
-     "per_1k_turns": 0.76
+     "per_1k_turns": 0.74
     },
     "scroll/book": {
      "fights": 7,
@@ -2045,17 +2046,17 @@
     "potion": {
      "fights": 11,
      "per_fight": 0.005,
-     "per_1k_turns": 0.18
+     "per_1k_turns": 0.17
     },
     "tool": {
      "fights": 38,
      "per_fight": 0.018,
-     "per_1k_turns": 0.52
+     "per_1k_turns": 0.5
     },
     "spell": {
      "fights": 27,
      "per_fight": 0.013,
-     "per_1k_turns": 0.55
+     "per_1k_turns": 0.54
     },
     "prayer": {
      "fights": 2,
@@ -2065,7 +2066,7 @@
     "Elbereth": {
      "fights": 32,
      "per_fight": 0.015,
-     "per_1k_turns": 0.55
+     "per_1k_turns": 0.54
     }
    },
    "low_hp_fights": {
@@ -2098,15 +2099,15 @@
   },
   "people near+ordinary": {
    "pieces": 39,
-   "turns": 69017,
+   "turns": 71658,
    "fights": 1770,
    "deaths": 5,
    "deaths_per_1k_turns": 0.07,
-   "fights_per_1k_turns": 25.65,
+   "fights_per_1k_turns": 24.7,
    "1_stairs": {
     "fights_by_stairs": 6,
     "per_fight": 0.003,
-    "per_1k_turns": 0.09,
+    "per_1k_turns": 0.08,
     "up": 3,
     "down": 3,
     "outcome": {
@@ -2122,10 +2123,10 @@
     "any_ranged": 79,
     "any_ranged_per_fight": 0.045,
     "any_melee_per_fight": 0.519,
-    "ranged_actions_per_1k_turns": 2.8
+    "ranged_actions_per_1k_turns": 2.69
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 4.78,
+    "w_and_x_per_1k_turns": 4.61,
     "wielded_at_death": {
      "(starting weapon, never re-wielded on sc": 3,
      "a cursed pair of lenses": 1,
@@ -2216,27 +2217,27 @@
     "wand": {
      "fights": 30,
      "per_fight": 0.017,
-     "per_1k_turns": 0.64
+     "per_1k_turns": 0.61
     },
     "scroll/book": {
      "fights": 6,
      "per_fight": 0.003,
-     "per_1k_turns": 0.09
+     "per_1k_turns": 0.08
     },
     "potion": {
      "fights": 9,
      "per_fight": 0.005,
-     "per_1k_turns": 0.19
+     "per_1k_turns": 0.18
     },
     "tool": {
      "fights": 17,
      "per_fight": 0.01,
-     "per_1k_turns": 0.29
+     "per_1k_turns": 0.28
     },
     "spell": {
      "fights": 24,
      "per_fight": 0.014,
-     "per_1k_turns": 0.62
+     "per_1k_turns": 0.6
     },
     "prayer": {
      "fights": 2,
@@ -2246,7 +2247,7 @@
     "Elbereth": {
      "fights": 32,
      "per_fight": 0.018,
-     "per_1k_turns": 0.68
+     "per_1k_turns": 0.66
     }
    },
    "low_hp_fights": {
@@ -2281,15 +2282,15 @@
  "all": {
   "ybc": {
    "pieces": 544,
-   "turns": 2409740,
+   "turns": 2609248,
    "fights": 48775,
-   "deaths": 315,
-   "deaths_per_1k_turns": 0.13,
-   "fights_per_1k_turns": 20.24,
+   "deaths": 312,
+   "deaths_per_1k_turns": 0.12,
+   "fights_per_1k_turns": 18.69,
    "1_stairs": {
     "fights_by_stairs": 395,
     "per_fight": 0.008,
-    "per_1k_turns": 0.16,
+    "per_1k_turns": 0.15,
     "up": 292,
     "down": 103,
     "outcome": {
@@ -2306,17 +2307,17 @@
     "any_ranged": 11986,
     "any_ranged_per_fight": 0.246,
     "any_melee_per_fight": 0.45,
-    "ranged_actions_per_1k_turns": 7.91
+    "ranged_actions_per_1k_turns": 7.3
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 0.71,
+    "w_and_x_per_1k_turns": 0.65,
     "wielded_at_death": {
-     "none": 80,
+     "none": 79,
      "quarterstaff": 53,
-     "dwarvish spear": 51,
-     "pick-axe": 44,
-     "spear": 43,
-     "Mjollnir": 13,
+     "dwarvish spear": 50,
+     "spear": 46,
+     "pick-axe": 41,
+     "Mjollnir": 12,
      "bullwhip": 10,
      "elven dagger": 7
     }
@@ -2405,37 +2406,37 @@
     "wand": {
      "fights": 1207,
      "per_fight": 0.025,
-     "per_1k_turns": 0.71
+     "per_1k_turns": 0.66
     },
     "scroll/book": {
      "fights": 204,
      "per_fight": 0.004,
-     "per_1k_turns": 0.09
+     "per_1k_turns": 0.08
     },
     "potion": {
      "fights": 356,
      "per_fight": 0.007,
-     "per_1k_turns": 0.16
+     "per_1k_turns": 0.15
     },
     "tool": {
      "fights": 233,
      "per_fight": 0.005,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.11
     },
     "spell": {
      "fights": 2349,
      "per_fight": 0.048,
-     "per_1k_turns": 1.65
+     "per_1k_turns": 1.52
     },
     "prayer": {
      "fights": 450,
      "per_fight": 0.009,
-     "per_1k_turns": 0.19
+     "per_1k_turns": 0.17
     },
     "Elbereth": {
      "fights": 3806,
      "per_fight": 0.078,
-     "per_1k_turns": 2.25
+     "per_1k_turns": 2.08
     }
    },
    "low_hp_fights": {
@@ -2468,26 +2469,26 @@
    "death_classes": {
     "several monsters, escape tried, no pet strikes": 76,
     "one monster, no escape tried, no pet strikes": 73,
-    "one monster, escape tried, no pet strikes": 64,
-    "no fight open (starved, trap, ray from out of sight...)": 60,
+    "one monster, escape tried, no pet strikes": 66,
+    "no fight open (starved, trap, ray from out of sight...)": 54,
     "several monsters, no escape tried, no pet strikes": 34,
     "several monsters, escape tried, pet fighting": 5,
+    "one monster, escape tried, pet fighting": 2,
     "one monster, no escape tried, pet fighting": 1,
-    "several monsters, no escape tried, pet fighting": 1,
-    "one monster, escape tried, pet fighting": 1
+    "several monsters, no escape tried, pet fighting": 1
    }
   },
   "people": {
    "pieces": 782,
-   "turns": 994535,
+   "turns": 1093700,
    "fights": 25238,
-   "deaths": 75,
-   "deaths_per_1k_turns": 0.08,
-   "fights_per_1k_turns": 25.38,
+   "deaths": 78,
+   "deaths_per_1k_turns": 0.07,
+   "fights_per_1k_turns": 23.08,
    "1_stairs": {
     "fights_by_stairs": 112,
     "per_fight": 0.004,
-    "per_1k_turns": 0.11,
+    "per_1k_turns": 0.1,
     "up": 83,
     "down": 29,
     "outcome": {
@@ -2503,13 +2504,13 @@
     "any_ranged": 5406,
     "any_ranged_per_fight": 0.214,
     "any_melee_per_fight": 0.429,
-    "ranged_actions_per_1k_turns": 9.61
+    "ranged_actions_per_1k_turns": 8.74
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.37,
+    "w_and_x_per_1k_turns": 2.16,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 44,
-     "a blessed +1 quarterstaff": 11,
+     "(starting weapon, never re-wielded on sc": 46,
+     "a blessed +1 quarterstaff": 12,
      "an uncursed dwarvish mattock": 2,
      "an uncursed sack containing 1 item": 1,
      "a scroll of create monster": 1,
@@ -2602,37 +2603,37 @@
     "wand": {
      "fights": 725,
      "per_fight": 0.029,
-     "per_1k_turns": 0.98
+     "per_1k_turns": 0.89
     },
     "scroll/book": {
      "fights": 111,
      "per_fight": 0.004,
-     "per_1k_turns": 0.14
+     "per_1k_turns": 0.13
     },
     "potion": {
      "fights": 166,
      "per_fight": 0.007,
-     "per_1k_turns": 0.19
+     "per_1k_turns": 0.18
     },
     "tool": {
      "fights": 757,
      "per_fight": 0.03,
-     "per_1k_turns": 1.06
+     "per_1k_turns": 0.96
     },
     "spell": {
      "fights": 4018,
      "per_fight": 0.159,
-     "per_1k_turns": 6.44
+     "per_1k_turns": 5.85
     },
     "prayer": {
      "fights": 111,
      "per_fight": 0.004,
-     "per_1k_turns": 0.11
+     "per_1k_turns": 0.1
     },
     "Elbereth": {
      "fights": 181,
      "per_fight": 0.007,
-     "per_1k_turns": 0.28
+     "per_1k_turns": 0.25
     }
    },
    "low_hp_fights": {
@@ -2663,24 +2664,24 @@
     }
    },
    "death_classes": {
-    "one monster, escape tried, no pet strikes": 22,
+    "one monster, escape tried, no pet strikes": 23,
     "one monster, no escape tried, no pet strikes": 17,
     "several monsters, escape tried, no pet strikes": 16,
-    "several monsters, no escape tried, no pet strikes": 11,
-    "no fight open (starved, trap, ray from out of sight...)": 9
+    "several monsters, no escape tried, no pet strikes": 12,
+    "no fight open (starved, trap, ray from out of sight...)": 10
    }
   },
   "people near+ordinary": {
    "pieces": 574,
-   "turns": 797119,
+   "turns": 886786,
    "fights": 20121,
-   "deaths": 75,
+   "deaths": 78,
    "deaths_per_1k_turns": 0.09,
-   "fights_per_1k_turns": 25.24,
+   "fights_per_1k_turns": 22.69,
    "1_stairs": {
     "fights_by_stairs": 97,
     "per_fight": 0.005,
-    "per_1k_turns": 0.12,
+    "per_1k_turns": 0.11,
     "up": 73,
     "down": 24,
     "outcome": {
@@ -2696,13 +2697,13 @@
     "any_ranged": 4438,
     "any_ranged_per_fight": 0.221,
     "any_melee_per_fight": 0.429,
-    "ranged_actions_per_1k_turns": 10.0
+    "ranged_actions_per_1k_turns": 8.99
    },
    "3_weapons": {
-    "w_and_x_per_1k_turns": 2.47,
+    "w_and_x_per_1k_turns": 2.22,
     "wielded_at_death": {
-     "(starting weapon, never re-wielded on sc": 44,
-     "a blessed +1 quarterstaff": 11,
+     "(starting weapon, never re-wielded on sc": 46,
+     "a blessed +1 quarterstaff": 12,
      "an uncursed dwarvish mattock": 2,
      "an uncursed sack containing 1 item": 1,
      "a scroll of create monster": 1,
@@ -2795,37 +2796,37 @@
     "wand": {
      "fights": 635,
      "per_fight": 0.032,
-     "per_1k_turns": 1.06
+     "per_1k_turns": 0.95
     },
     "scroll/book": {
      "fights": 82,
      "per_fight": 0.004,
-     "per_1k_turns": 0.12
+     "per_1k_turns": 0.1
     },
     "potion": {
      "fights": 144,
      "per_fight": 0.007,
-     "per_1k_turns": 0.2
+     "per_1k_turns": 0.18
     },
     "tool": {
      "fights": 512,
      "per_fight": 0.025,
-     "per_1k_turns": 0.87
+     "per_1k_turns": 0.78
     },
     "spell": {
      "fights": 3255,
      "per_fight": 0.162,
-     "per_1k_turns": 6.62
+     "per_1k_turns": 5.95
     },
     "prayer": {
      "fights": 102,
      "per_fight": 0.005,
-     "per_1k_turns": 0.13
+     "per_1k_turns": 0.12
     },
     "Elbereth": {
      "fights": 170,
      "per_fight": 0.008,
-     "per_1k_turns": 0.33
+     "per_1k_turns": 0.3
     }
    },
    "low_hp_fights": {
@@ -2856,11 +2857,11 @@
     }
    },
    "death_classes": {
-    "one monster, escape tried, no pet strikes": 22,
+    "one monster, escape tried, no pet strikes": 23,
     "one monster, no escape tried, no pet strikes": 17,
     "several monsters, escape tried, no pet strikes": 16,
-    "several monsters, no escape tried, no pet strikes": 11,
-    "no fight open (starved, trap, ray from out of sight...)": 9
+    "several monsters, no escape tried, no pet strikes": 12,
+    "no fight open (starved, trap, ray from out of sight...)": 10
    }
   }
  }

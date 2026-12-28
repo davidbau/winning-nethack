@@ -31,8 +31,11 @@ def piece(path):
     recs = cl.load(path)
     eps, tot = cl.piece_episodes(recs, LETTERS)
     samples = [r for r in recs if r['k'] == 'P' and r.get('t') is not None]
+    # time on Dlvl 5-9 from every record carrying a turn and a Dlvl (messages and samples): samples alone exist
+    # only with a monster in view, and stop when the hero is not drawn as '@' (invisible)
+    timed = [r for r in recs if r['k'] in ('P', 'm') and r.get('t') is not None]
     turns = 0
-    for a, b in zip(samples, samples[1:]):
+    for a, b in zip(timed, timed[1:]):
         if a.get('d') is not None and LO <= a['d'] <= HI and 0 < b['t'] - a['t'] <= 300: turns += b['t'] - a['t']
     acts = [a for a in tot['actions'] if a[5] is not None and LO <= a[5] <= HI]
     wchanges = sum(1 for a in acts if a[1] in ('wield', 'xswap'))
@@ -44,7 +47,7 @@ def piece(path):
         m = WIELDED.match(r['x'])
         if m: wield_msg = m.group('o')
     if died is not None:
-        before = [s for s in samples if s['t'] <= died]
+        before = [s for s in timed if s['t'] <= died and s.get('d') is not None]
         death_d = before[-1]['d'] if before else None
     out = []
     act_t = [(a[0], a[1]) for a in tot['actions']]
