@@ -24,7 +24,7 @@
 2026-12-26 two-weapon paragraph rewritten; checked: u_init.c skill tables (two-weapon max: Archeologist and Barbarian Basic, Knight/Tourist/Valkyrie Skilled, Rogue/Samurai Expert; other roles none), weapon.c weapon_hit_bonus (-9/-7/-5/-3) and weapon_dam_bonus (-3/-1/0/+1) using the lower of two-weapon and weapon skill, wield.c can_twoweapon and TWOWEAPOK.
 -->
 
-You’ve cleared a level and want to get back to the upstairs. How many keys do you press? Try three. Type `_` to travel, `<` to find the stairs and `.` to go.
+You’ve cleared a level and want to get back to the upstairs. How many keys do you press? Just three. Type `_` to travel, `<` to find the stairs and `.` to go.
 
 {{figure:command-rates}}
 

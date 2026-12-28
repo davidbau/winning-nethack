@@ -28,8 +28,6 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 
 This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
 
-You can skip Fort Ludios. You can’t skip the Bell. And you can leave the Mines, do a little Sokoban and come back stronger.
-
 But before starting a game, let’s begin by covering basic options and commands used by the strongest players.
 
 <!-- 2026-12-27 revision: Median 56,381 turns from the 383 winners in data/late2-timeline.json. Pies use fill, not area. -->
