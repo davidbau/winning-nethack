@@ -6,7 +6,7 @@ dumplogs of 5.0 ascensions and near-ascensions fetched by dumpgrab.py) and data/
 in the recordings, 663 games).
 Per game and armor type: worn = the type is worn in the end-of-game inventory or appears in the ledger as a kept piece;
 enchanted = a piece of that type is +2 or better in the end inventory or at last sight in the ledger, or the ledger saw a piece
-rise within one wearing.  Types with 4+ games and 25%+ enchanted are drawn.  Unidentified shuffled appearances are dropped;
+rise within one wearing.  Types with 15+ games and 25%+ enchanted are drawn.  Unidentified shuffled appearances are dropped;
 fixed unidentified names are merged into their types (see MERGE).
 Outputs brief/figures/armor-enchanted.svg and data/armor-enchanted.json.
 """
@@ -69,7 +69,7 @@ def main():
         for n, m in mx.items():
             worn[n] += 1
             if m >= 2 or n in rise: ench[n] += 1
-    rows = [(n, slot[n], worn[n], ench[n]) for n in worn if worn[n] >= 4]
+    rows = [(n, slot[n], worn[n], ench[n]) for n in worn if worn[n] >= 15]
     rows.sort(key=lambda r: (-r[3] / r[2], -r[2]))
     keep = [r for r in rows if r[3] / r[2] >= .25]
     out = dict(games=len(games), with_dumplog=len(dl), with_ledger=len(ledger),
@@ -82,7 +82,7 @@ def main():
     svg = dumbbell([(cap(r[0]), cell(r), None) for r in keep], 'Armor that ends up enchanted',
                    'Share of games wearing the armor in which it reached +2 or better. Bars show 95% intervals. n counts games.',
                    hi=100, step=25, single='strong players',
-                   note='Strong players: ascenders and near-ascenders. Armor worn in at least 4 games and enchanted in at least a quarter of them.')
+                   note='Strong players: ascenders and near-ascenders. Armor worn in at least 15 games and enchanted in at least a quarter of them.')
     open(os.path.join(ROOT, 'brief/figures/armor-enchanted.svg'), 'w').write(svg)
     print(len(games), 'games;', len(rows), 'types;', len(keep), 'drawn')
     for r in keep: print('  %-28s %3d games %3d  %3.0f%%' % (r[0], r[2], r[3], 100 * r[3] / r[2]))
