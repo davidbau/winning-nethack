@@ -64,7 +64,7 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 Try `C` (or `#name`) in Minetown. Choose the last line and type “Izchak.” Now you can find the level in `^O` or type “Izchak” as your destination when you control a level teleport.
 
-Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules use these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd. Seven in ten ascender accounts name something, against half of ordinary players, and the typical ascender does it ten times as often. Ascenders open `^O` a few times a game.
+Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules look for these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd. Naming is a hallmark of ascenders: they do it ten times as often as ordinary players.
 
 ### Two weapons, `x` and `X` {#two-weapons}
 
