@@ -7919,14 +7919,15 @@ Just before sorting out her healing potions, Nowis dropped potions of hallucinat
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
-### Wraiths, trolls and nurses add levels {#holy-water-wraiths-trolls-and-nurses}
+### Wraiths, giants and nurses make you stronger {#holy-water-wraiths-trolls-and-nurses}
 
 **Wraiths.** Eat the corpse for an experience level.
 
-**Trolls.** Leave a troll corpse alone and three times out of four it’ll get up again. You can earn experience killing the same troll several times.
+**Giants.** Eat a giant corpse for Strength. About half of stone and hill giant corpses give a point or more. Seven in ten winners eat one, typically around turn 21,000.
 
 **Nurse dancing.** With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
 
+<!-- 2026-12-28 giants replace trolls: data/kitmile-summary.md (eat a giant: 70% of ascenders, median 21,060, quartiles 14,759 to 27,539), data/petsfood-summary.md (giants by 8 to 15 accounts per species), 15-food chapter audit for the half-give-a-point figure. Troll revival farming dropped: 14 of 214 ascender games against 11 of 308 near-ascender games (data/pipelines-summary.md), same revival rate in both groups (data/events-story.md), so no contrast. Nurse dancing has no detector; the paragraph is mechanics only (data/coverage-audit.md). The section came from the pipeline detectors, which cover wraiths and troll farms but not giant meals; the giant figures were measured for the food chapter only. -->
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
 
 ## Wishes and genocide {#wishes-and-genocide}
