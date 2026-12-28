@@ -9,7 +9,7 @@ from brief_svgkit import dumbbell
 ROOT = os.path.dirname(HERE)
 V = json.load(open(os.path.join(ROOT, 'data/ordinary-vaults.json')))
 cell = lambda g, k: (lambda c: (c['pct'], c['lo'], c['hi'], c['n']))(V[g][k])
-rows = [(lab, cell('strong', k), cell('ordinary', k)) for lab, k in (('Dlvl 1-4', '1-4'), ('Dlvl 5-9', '5-9'), ('Dlvl 10 and deeper', '10+'), ('all levels', 'all levels'))]
+rows = [(lab, cell('strong', k), cell('ordinary', k)) for lab, k in (('Dlvl 1-4', '1-4'), ('Dlvl 5-9', '5-9'), ('Dlvl 10 and deeper', '10+'))]
 s = dumbbell(rows, 'What happened after a vault sound?', 'Share with gold taken or a wall opened after the sound. Bars show 90% intervals. n counts levels.',
              hi=60, note='Strong players: ascenders and near-ascenders pooled. Partial recordings: lower bounds.',
              names=('strong players', 'ordinary players'))

@@ -21,7 +21,7 @@ Left out as unverified: how the guard's corridor and "follow me" behave (not rea
 
 {{figure:vaults-robbed}}
 
-*After a vault sound, strong players went for the vault on 30% of levels and ordinary players on 25%. On Dlvl 1 to 4 they match, 23% and 26%; on Dlvl 5 to 9 strong players go more often, 37% against 23%.*
+*Shallow vaults interest strong players a little less than ordinary players: on Dlvl 1 to 4 they go for the vault after 23% of sounds, against 26%. Deeper vaults capture more of their attention: 37% on Dlvl 5 to 9, against 23% for ordinary players, and 36% on Dlvl 10 and deeper.*
 
 A vault deep in the dungeon may also hold the way to [Fort Ludios](#fort-ludios).
 
