@@ -35,6 +35,47 @@ def norm(n):
         return 'other dragon scale mail'
     return MERGE.get(n, n)
 
+WIDGET = '''<style>
+.wn.ae .row{grid-template-columns:minmax(0,38%) 1fr minmax(4.2em,auto)}
+.wn.ae .track{background:#ebe5d9}
+.wn.ae .track u{position:absolute;top:2px;height:3px;background:var(--ink);opacity:.55}
+.wn.ae .track u:before,.wn.ae .track u:after{content:"";position:absolute;top:-2px;height:7px;width:1px;background:var(--ink)}
+.wn.ae .track u:before{left:0}.wn.ae .track u:after{right:0}
+.wn.ae .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.wn.ae .chips button.on{background:var(--ink);color:#fffff8;border-color:var(--ink)}
+.wn.ae .row small{display:block;font:11.5px system-ui;color:var(--muted)}
+.wn.ae .more-note{margin-top:6px}
+</style>
+<details class="wn ae" id="wn-armor-enchanted"><summary><span class="title">Share of games enchanted, by armor<small></small></span>
+@@TOP@@<span class="key">Share of games wearing the piece in which it ended at +2 or better. Open to see the rest, with 95% intervals.</span></summary>
+<div class="panel"><div class="chips" role="group" aria-label="Armor slot"></div>@@REST@@</div></details>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+var r=document.getElementById("wn-armor-enchanted");r.classList.add("live");
+var box=r.querySelector(".chips"),rows=[].slice.call(r.querySelectorAll(".row")),cur="all";
+var slots=["all"].concat(Array.from(new Set(rows.map(function(x){return x.dataset.slot}))));
+var order=["all","body","cloak","shirt","helm","gloves","boots","shield"].filter(function(x){return slots.indexOf(x)>=0});
+function show(){rows.forEach(function(x){x.hidden=!(cur=="all"||x.dataset.slot==cur)});
+[].forEach.call(box.children,function(b){b.classList.toggle("on",b.dataset.s==cur)})}
+order.forEach(function(s){var b=document.createElement("button");b.type="button";b.dataset.s=s;
+b.textContent=s=="all"?"All slots":s[0].toUpperCase()+s.slice(1);b.onclick=function(){cur=s;show()};box.appendChild(b)});
+show()});
+</script>'''
+
+
+def widget(keep, cap):
+    from brief_svgkit import wilson
+    def row(r, detail):
+        p, lo, hi = wilson(r[3], r[2])
+        small = ''
+        return (f'<span class="row" data-slot="{r[1]}"><span>{cap(r[0])}{small}</span>'
+                f'<span class="track"><i style="width:{p:.1f}%"></i><u style="left:{lo:.1f}%;width:{hi - lo:.1f}%"></u></span>'
+                f'<b>{p:.0f}%</b></span>')
+    cut = [r[0] for r in keep].index('speed boots') + 1
+    return (WIDGET.replace('@@TOP@@', ''.join(row(r, False) for r in keep[:cut]))
+            .replace('@@REST@@', ''.join(row(r, True) for r in keep[cut:])))
+
+
 def main():
     L = json.load(open(os.path.join(ROOT, 'data/armor-ledger.json')))
     ledger = {(g['name'], g['start']): g for g in L}
@@ -84,6 +125,7 @@ def main():
                    hi=100, step=25, single='strong players', show_n=False,
                    note='Strong players: ascenders and near-ascenders. Armor worn in at least 15 games and enchanted in at least a quarter of them.')
     open(os.path.join(ROOT, 'brief/figures/armor-enchanted.svg'), 'w').write(svg)
+    open(os.path.join(ROOT, 'brief/interactive/armor-enchanted.html'), 'w').write(widget(keep, cap))
     print(len(games), 'games;', len(rows), 'types;', len(keep), 'drawn')
     for r in keep: print('  %-28s %3d games %3d  %3.0f%%' % (r[0], r[2], r[3], 100 * r[3] / r[2]))
 

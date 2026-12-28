@@ -71,8 +71,6 @@ FIGURES = {
                      'Median pile for three scroll types', piles()),
     'ink': summary('ink', 'Which scrolls do winners try to write?', 'marker', 'Events',
                    'Requests · Some fail or are cancelled.', top('marker', 1)),
-    'armor': summary('armor', 'Which armor gets enchanted?', 'armor weapon', 'Games',
-                     'Winning games with a glow after reading a scroll.', top('armor', 2)),
     'saber': summary('saber', 'What goes in the other hand?', 'pair weapon armor', 'Share',
                      'Of 147 dual wielders · Open for the 107 saber pairings.', shares('offhand')),
     'spell': summary('spell', 'Which spells are ready to cast?', 'ready cast learn refresh list gone',

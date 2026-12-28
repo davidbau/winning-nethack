@@ -37,13 +37,17 @@ One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 ### Armor that ends up enchanted
 
+::: print-only
 {{figure:armor-enchanted}}
 
-*Of the games in which strong players wore each piece, the share in which it ended at +2 or better. Nothing else reached a quarter.*
+*Of the games in which strong players wore each piece, the share in which it ended at +2 or better.*
+:::
 
-Players enchant the armor they know they will keep. That is why the T-shirt and the Hawaiian shirt share the top of the chart with silver and gray dragon scale mail: each is worn once found and not replaced, so every scroll put into it stays put. The other reason is armor whose plus turns into attributes. Each point on a helm of brilliance or gauntlets of dexterity is a point of Intelligence and Wisdom, or of Dexterity, so both end up XX. Speed boots, a cloak of magic resistance and gauntlets of power follow, at 80% or more.
+{{html:armor-enchanted}}
 
-{{field:armor}}
+
+Players enchant the armor they know they will keep. That is why the T-shirt and the Hawaiian shirt share the top of the chart with silver and gray dragon scale mail: each is worn once found and not replaced, so every scroll put into it stays put. The other reason is armor whose plus turns into attributes. Each point on a helm of brilliance or gauntlets of dexterity is a point of Intelligence and Wisdom, or of Dexterity, so both end up enchanted about 90% of the time. Speed boots, a cloak of magic resistance and gauntlets of power follow, at 80% or more.
+
 
 ### Getting the scroll onto the right piece {#everyone-strips-ascenders-read-more}
 
