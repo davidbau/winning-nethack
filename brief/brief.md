@@ -7095,7 +7095,7 @@ You are wearing mithril over a Hawaiian shirt. Which piece deserves your first s
 
 ### The case for the shirt {#dragon-scale-mail-is-the-body-armor}
 
-A Tourist enchanted a Hawaiian shirt around turn 4,000. More than 40,000 turns later the hero ascended in a blessed +4 Hawaiian shirt.
+Every other piece of starting armor gets replaced sooner or later: the leather armor gives way to mithril, the cloak to a better cloak. A Tourist's Hawaiian shirt never does, because no shirt is better. One Tourist read a scroll on it around turn 4,000 and never took it off. More than 40,000 turns later the hero ascended in a blessed +4 Hawaiian shirt.
 
 **Enchant the shirt.** When you trade mithril for dragon scale mail, the shirt stays on underneath. A T-shirt works just as well.
 
