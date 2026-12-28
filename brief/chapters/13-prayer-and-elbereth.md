@@ -18,7 +18,7 @@ After a successful prayer, allow about 1,000 turns before the next. Bad Luck or 
 
 Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
-### Attacking from Elbereth erases it {#attacking-from-elbereth-erases-it}
+### Engrave Elbereth, check it, and never attack from it {#attacking-from-elbereth-erases-it}
 
 Press `E`, write **Elbereth** with your fingers, then check the floor with `:`. About one dust inscription in four comes out wrong. Even a perfect *Elbereth* will not work if you’ve added it to an old message. Give it a square of its own.
 

@@ -18,7 +18,7 @@ TODO-data: which escape items still work while carrying the Amulet beyond the tw
 
 {{figure:invocation-and-planes}}
 
-*Most games that reached the Astral Plane ascended; of those that did not, the recorded killer is most often one of the Riders.*
+*Most games that reached the Astral Plane ascended; of those that did not, the killer is most often one of the Riders.*
 
 Save a charge in the Bell of Opening. The place to ring it is the last floor of Gehennom before the Sanctum, on one particular square.
 
@@ -61,7 +61,7 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
-### Astral takes about 120 turns {#what-the-numbers-say-2}
+### About 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
@@ -77,9 +77,9 @@ Brudee still had to find the right altar.
 
 The Lady was her goddess. Brudee offered the Amulet and ascended.
 
-Your altar may be somewhere else. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still do not know whose it is.
+Your altar may not be where you expect. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still do not know whose it is.
 
-**Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game in escape. Offering it to Moloch in the Sanctum can kill you.
+**Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game as an escape, not an ascension. Offering it to Moloch in the Sanctum can kill you.
 
 One in six heroes who reached Astral still missed ascension. Take one last look. When you’re sure, stand on your altar, type `#offer` and choose the Amulet of Yendor.
 

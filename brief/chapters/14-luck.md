@@ -21,7 +21,7 @@ C source (nethack-c/upstream/src), read for this chapter:
 2026-12-27 first version; written for readers.
 -->
 
-Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and two in three kept every Sokoban rule, against just over half.
+Nine in ten ascenders end with a blessed luck item in the pack, usually the luckstone, against two in three near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and two in three kept every Sokoban rule, against just over half.
 
 {{figure:luck}}
 
@@ -29,7 +29,7 @@ Ascenders end with a blessed luckstone in the pack: 90% of them, against 67% of 
 
 **[Bless the luckstone](#holy-water) from Mines’ End.** An uncursed stone preserves bad Luck as faithfully as good. Bless it and the penalties wear off while the gains stay. A cursed stone does the reverse.
 
-The stone works only in the main pack, not in a bag. Any stone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
+The stone works only in the main pack, not in a bag. A luckstone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
 ### What changes Luck {#what-changes-luck}
 
@@ -43,7 +43,7 @@ Up:
 Down:
 
 - Killing a unicorn of your own alignment: -5.
-- Killing a peaceful: -1, and -2 for a peaceful human if you are lawful or neutral, which also costs you telepathy ("You murderer!").
+- Killing a peaceful: -1 half of the time. Killing a peaceful human as a lawful or neutral hero is murder: -2 more, and you lose telepathy ("You murderer!").
 - Breaking a mirror: -2.
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
 
@@ -56,5 +56,3 @@ Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder
 Luck is almost never directly revealed in the game. Only enlightenment shows it: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon.
 
 One more clue comes from altars. When an offering raises your Luck, you "glimpse a four-leaf clover at your feet", or "think something brushed your foot" if you are blind. The clover also appears when negative Luck is lifted back to zero. No clover means your Luck did not change: it was already as high as the corpse is worth, or the kill was too small to matter.
-
-Bless your luckstone. A blessed stone keeps your good Luck from wearing off and lets penalties like the ones above fade after 600 turns each.

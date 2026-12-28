@@ -24,23 +24,23 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
-### Offerings start on Dlvl 4 at level 6 {#who-offers-and-when}
+### Offerings start on Dlvl 4 at experience level 6 {#who-offers-and-when}
 
 Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
 
 ### Camp at one altar for four to ten offerings {#camps}
 
-Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The longest runs are 70 offerings at one placed altar and a few hundred at unplaced ones. Typical heavy camps:
+Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one placed altar over a whole game is 70, and a few hundred at unplaced ones. Typical heavy camps:
 
 - A plain altar in the main dungeon: most of them, about 11 offerings, begun late (turn 22,200, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
 - The Minetown temple: about 10 offerings, begun early (turn 4,600, XL 7) and finished in about 4,400 turns.
-- A temple on Dlvl 15 to 21: a few, begun very late.
+- A temple on Dlvl 15 to 21: a few offerings, begun very late.
 
-Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar. I cannot show that either place pays better.
+Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar.
 
 ### Offerings pay about two artifacts a game {#what-it-pays}
 
-Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game with recorded offerings.
+Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game.
 
 ### Sacrificing well
 
@@ -51,7 +51,7 @@ The corpse must be fresh, killed in the last 50 turns, and the altar must be you
 3. It lowers a running prayer timeout, by about 12 turns per point of the monster's difficulty (about 21 for chaotics).
 4. Only when the timeout is zero do you get the part ascenders camp for: a chance of an artifact, one in six for the first if you are XL 3 or better with Luck 0 or more, and rarer for each later one. A gift puts the timeout back up.
 
-If no gift comes, Luck rises with the value of the kill, never past the value itself, so a kobold does nothing and a troll something. Negative Luck is repaired by the same offerings, one point at a time, which is why a hero with bad Luck sacrifices before praying. The same timeout gates praying for [holy water](#holy-water).
+If no gift comes, Luck rises with the value of the kill, never past the value itself, so a kobold earns nothing and a troll earns some. Negative Luck is repaired by the same offerings, one point at a time, which is why a hero with bad Luck sacrifices before praying. The same timeout gates praying for [holy water](#holy-water).
 
 Three offerings go wrong:
 
@@ -59,7 +59,7 @@ Three offerings go wrong:
 - A former pet's corpse: "So this is how you repay loyalty?", alignment -3 and permanent aggravate monster.
 - A unicorn of your own alignment on your own altar: an insult, Wisdom -1 and the god upset. A unicorn of another alignment on your altar is worth extra.
 
-Offering a fresh corpse on another god's altar starts a contest instead. You win when `rn2(8 + XL)` comes up above 5: at level 8 that is ten chances in sixteen, and every level helps. Win and your god's power increases, Luck rises by one and the altar turns yours; lose and Luck falls by one. The priest of a temple altar you take turns hostile, so try it on a lone altar, and never on a high altar. Ordinary players try this earlier, at a median experience level of 4 against 8, and win half of their tries. Strong players win six in ten.
+Offering a fresh corpse on another god's altar starts a contest instead. You win when `rn2(8 + XL)` comes up above 5: at level 8 that is ten chances in sixteen, and every level helps. Win and your god's power increases, Luck rises by one and the altar turns yours; lose and Luck falls by one. The priest of a temple altar you convert turns hostile, so try it on a lone altar, and never on a high altar. Ordinary players try this earlier, at a median experience level of 4 against 8, and win half of their tries. Strong players win six in ten.
 
 {{scene:altar-conversion}}
 
@@ -67,7 +67,7 @@ An old corpse does nothing. Farlook (`;`) an altar to read its alignment before 
 
 ### Free information from any altar
 
-Drop an item on any altar, of any god, and it tells you its curse state: amber flash for blessed, black for cursed, a plain "lands on the altar" for uncursed. It does not work blind. Dropping the whole pack with `D` takes one move and one pickup takes it all back: it is the only free curse test in the game.
+Drop an item on any altar, of any god, and it tells you its curse state: amber flash for blessed, black for cursed, a plain "lands on the altar" for uncursed. It does not work blind. Dropping the whole pack with `D` takes one move and one pickup takes it all back: it is a free test that needs no pet. Unlike the pet test, which only tells cursed from not cursed, the altar also separates blessed from uncursed.
 
 Walking into a temple is a second test, on alignment. "You have a forbidding feeling" means the priest and shrine are not yours, or your alignment record is bad. "You experience a sense of peace" means the temple is yours and you are in good standing.
 

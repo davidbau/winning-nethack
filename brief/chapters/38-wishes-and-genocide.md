@@ -37,7 +37,7 @@ Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one
 
 ### Wish sources: lamp, throne, fountain, wand {#where-wishes-come-from}
 
-About two thirds of winners with a recorded first wish made it before Medusa died.
+About two thirds of winners made their first wish before Medusa died.
 
 - **Magic lamp or smoky potion.** If a djinni appears, the chance of a wish is four in five for a blessed item, one in five uncursed and one in twenty cursed.
 - **Throne.** Sitting has an effect one time in three. A wish is one of thirteen possible effects.

@@ -23,7 +23,7 @@ Left out: wand of polymorph at the end; polymorph traps (they do not polymorph o
 
 Before you dump the contents of your chest on the floor, sort out the things you can turn into something better without a wand.
 
-### How much healing should you drink? {#healing-at-camp}
+### Drink full healing when hurt; keep a bottle outside the bag {#healing-at-camp}
 
 By the time Nowis got back to the Castle, she was a level 29 Tourist. Her Amulet of Yendor was named “rodney.” At her chest, with “Elbereth” burned into the floor, she sorted her potions. A blessed potion of extra healing took her from 297/297 to 302/302. Two blessed full healings took her to 310/310, then 318/318. The three she packed joined five more in her bag.
 
@@ -41,7 +41,7 @@ She still had two blessed potions of full healing. Both were in her bag. She off
 
 {{field:potion}}
 
-### Before you dilute a potion
+### Mix potions before you dilute them {#before-you-dilute-a-potion}
 
 Check for a partner first. Winners made these two mixes most often.
 
@@ -73,17 +73,15 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 {{scene:polypile}}
 
-### What to keep out of the pile {#marker-blank-paper-elbereth}
+### Set aside what you want before you zap {#marker-blank-paper-elbereth}
 
 Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
 Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
 
-### Wraiths, giants and nurses make you stronger {#holy-water-wraiths-trolls-and-nurses}
+### Wraiths and nurses make you stronger {#holy-water-wraiths-trolls-and-nurses}
 
 **Wraiths.** Eat the corpse for an experience level.
-
-**Giants.** Eat a giant corpse for Strength. About half of stone and hill giant corpses give a point or more. Seven in ten winners eat one, typically around turn 21,000.
 
 **Nurse dancing.** With no weapon or weapon-tool in hand and no armor at all, a nurse's hit heals you and now and then raises your maximum HP, until you reach the limit for your level. She can leave: one raise in thirteen sends her away, and one hit in 33 she teleports off.
 

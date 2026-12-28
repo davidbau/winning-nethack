@@ -24,7 +24,7 @@ Left out as unverified: that a shopkeeper charges nothing for goods a pet carrie
 
 The cheapest way to shop is to stand outside the door and let your pet go in alone.
 
-Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 9, buy only now and then on Dlvl 10 to 14, and almost never shop deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something. Strong players buy about one and a half times as many items per turn as ordinary players and spend about twice the gold. They sell about the same.
+Shops matter in the first third of the game and hardly at all after it. Strong players buy and sell on Dlvl 2 to 8, buy only now and then on Dlvl 9 to 14, and almost never shop deeper. What a shop gives you is price information, a few cheap tools, a place to turn Mines junk and identified gems into gold, and, on Dlvl 2 or 3, a chance that your pet steals something. Strong players buy about one and a half times as many items per turn as ordinary players and spend about twice the gold. They sell about the same.
 
 ### What strong players buy and sell {#buying-and-selling}
 
@@ -50,15 +50,15 @@ Honest sales are about 5% of the new gold a strong player picks up, and 6% of wh
 
 About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls and armor, then food, potions and spellbooks. One player pulled it off ten times in one game.
 
-Almost none of it is staged. In most thefts the hero was standing at the door or outside when the pet picked the item up. That fits how a pet decides: it picks things up more readily when you are far away and drops them more readily when you are close. A pet in the shop with you adjacent mostly leaves things alone. A pet left inside while you wait just outside carries items to you.
+Almost none of these thefts is staged. In most thefts the hero was standing at the door or outside when the pet picked the item up. That fits how a pet decides: it picks things up more readily when you are far away and drops them more readily when you are close. A pet in the shop with you adjacent mostly leaves things alone. A pet left inside while you wait just outside carries items to you.
 
-Any one visit pays off only 2 to 7% of the time, so treat it as a bonus. I could not confirm how a shopkeeper treats goods a pet carries out, so do not count on them being free.
+Any one visit pays off only 2 to 7% of the time, so treat it as a bonus.
 
 {{scene:pet-theft}}
 
 ### Drop a bag of gold for shop credit {#the-credit-trick}
 
-A few players use something stronger. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
+A few players use a stronger trick. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 
 The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 8 to 25 rounds early in the game, around Dlvl 2 to 7, and mint 6,000 to 77,000 credit.
 
@@ -68,6 +68,6 @@ It is rare among winners, and it takes dozens of turns of the same keystrokes. D
 
 ### Armor, and the pet as a curse detector
 
-Strong players bought a couple of hundred armor pieces in all, a third of them from three players who trade in bulk. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
+Strong players bought a couple of hundred armor pieces in all. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
 
-The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and steps onto one anyway only about once in 13 times the number of uncursed squares around it. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
+The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and almost never steps onto one while it has an uncursed square to go to. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.

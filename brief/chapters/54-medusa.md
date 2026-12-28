@@ -35,5 +35,5 @@ Every version has jellyfish in the water. Three have giant eels, and one of thos
 
 Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1 in 4 in the other), levitation boots (the reverse), a blessed +2 scimitar half the time and a sack half the time. The statue stands on Medusa's square, so you reach it by killing her first; break it with force bolt or a pick-axe. The shield is cursed and +0.
 
-You can dig down on the island where you arrive. Remember where that leaves you on the way back up. You’ll emerge on Medusa’s island, with the water still to cross.
+You can dig down on the island where you arrive, which skips the crossing. Coming back up, you emerge on Medusa’s island with the water still to cross.
 

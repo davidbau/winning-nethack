@@ -28,7 +28,7 @@ Bring spare potions to make water, spare scrolls to make blank paper and, if you
 
 {{figure:fountains-dipped}}
 
-*Seven in ten dip prompts or more are potions, for strong and ordinary players alike.*
+*More than seven in ten dips are of potions, for strong and ordinary players alike.*
 
 In two out of five potion dips the bottle is already diluted. Why dip it again?
 
@@ -48,7 +48,7 @@ The water demon can grant a wish, but the chance is (20 minus the level difficul
 
 If Excalibur already exists, you’re out of luck. If you’re neutral or chaotic, the same hand can curse your sword, strip its rustproofing and even take a point of enchantment.
 
-Worth risking a rusty sword? Keep dipping a fresh long sword until the fountain dries up and a lawful Knight’s odds approach one in two. For other lawful heroes they’re about one in eight.
+Dipping rusts an ordinary long sword a little each time, but Excalibur comes back fully repaired. Keep dipping a fresh long sword until the fountain dries up, and a lawful Knight’s odds approach one in two. For other lawful heroes they’re about one in eight.
 
 {{scene:excalibur}}
 

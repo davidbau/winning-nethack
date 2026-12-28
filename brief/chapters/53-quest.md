@@ -24,7 +24,7 @@ TODO-data: none needed for the text as written. Samurai nemesis question answere
 
 If your leader sends you away, go back to building your character. You can even kill [Medusa](#medusa) first. But you’ll have to return for the Bell of Opening. The Quest nemesis carries it, and you need it for the [invocation](#invocation-and-planes).
 
-### Return at level 14 with alignment 20 {#what-the-leader-wants}
+### Return at experience level 14 with alignment 20 {#what-the-leader-wants}
 
 Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Your Quest leader is waiting on the other side.
 
@@ -34,7 +34,7 @@ One thing is not forgiven. If your alignment has changed, the leader banishes yo
 
 ### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 
-The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep; carrying it back to the leader identifies it and ends the Quest.
+The Quest has five or six levels, with the nemesis and the artifact on the last. Kill the nemesis and take the Bell. The artifact is yours to keep. When you carry the artifact back to the leader, the Quest ends and the artifact is identified.
 
 The nemesis is a hard fight, and the deepest levels are where hit points collapse. Ascenders arrive near AC -19 and stay near full hit points; near-ascenders arrive around -16 and many die there. Go as strong as you can.
 

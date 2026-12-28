@@ -29,7 +29,7 @@ Your first bottle is the expensive one. Once you have it, you can make a dozen m
 
 How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
 
-**Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks winners blessed was ten. For [enchant armor](#armor-and-enchantment) it was two.
+**Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks winners blessed was ten. For [enchant armor](#armor-and-enchantment) scrolls it was two.
 
 {{field:water}}
 
@@ -39,17 +39,17 @@ How much water is worth a prayer? A typical batch is about five bottles. If a cu
 
 At a fountain, answer no to “Dip it into the fountain?” to choose a potion instead. Dipping into the fountain can dry it up or bring out a demon, nymph or snakes. See [Fountains and sinks](#fountains-and-sinks).
 
-**Bless it at an altar.** Check the alignment with `;`. Drop the plain water on your god’s altar, stand on it and [pray when it’s safe](#the-first-prayer-works-earlier-than-you-think). “The potions on the altar glow light blue.” Pick them up.
+**Bless the water at an altar.** Check the alignment with `;`. Drop the plain water on your god’s altar, stand on it and [pray when it’s safe](#the-first-prayer-works-earlier-than-you-think). “The potions on the altar glow light blue.” Pick them up.
 
-If you’ve been sacrificing, “You have a hopeful feeling” means the wait got shorter. **Keep offering.** “You have a feeling of reconciliation” clears the timer. Your standing with your god and your [Luck](#knowing-your-luck) still matter.
+If you’ve been sacrificing, “You have a hopeful feeling” means the prayer timeout got shorter. **Keep offering.** “You have a feeling of reconciliation” clears the timer. Your standing with your god and your [Luck](#knowing-your-luck) still matter.
 
 On a cross-aligned altar the water goes the other way. It turns unholy, and if the prayer would have been safe anywhere else, the god is displeased by the attempt: Luck drops by 3, your prayer timeout goes up and the god is angered. Farlook the altar before you carry the potions in.
 
-**Multiply it.** With `#dip`, choose the stack of plain water first. Dip it into one holy water. You spend that bottle to bless the stack. A Priest starts with four holy waters.
+**Multiply the holy water.** With `#dip`, choose the stack of plain water first. Dip it into one holy water. You spend that bottle to bless the stack. A Priest starts with four holy waters.
 
 {{scene:holy-water-altar}}
 
-### Test the bottle on an altar, then dip a stack {#using-it}
+### One holy water blesses a whole stack {#using-it}
 
 One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
 

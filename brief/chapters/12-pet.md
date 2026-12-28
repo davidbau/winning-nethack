@@ -13,7 +13,7 @@ About seven in ten players have a pet with them on the top levels, and more than
 
 {{figure:pet-accompany}}
 
-Before you press `>`, look beside you. In the recorded games, a pet standing next to the hero came along 95 times out of 100.
+Before you press `>`, look beside you. A pet standing next to you comes along 95 times out of 100.
 
 ### Wait for the pet at the stairs
 

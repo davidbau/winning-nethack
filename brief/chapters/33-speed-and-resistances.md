@@ -31,7 +31,7 @@ Very fast comes from speed boots (often the first special piece an ascender puts
 
 Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
-It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the most common first wish after silver: see [Wishes and genocide](#wishes-and-genocide).
+It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the second most common first wish, after silver: see [Wishes and genocide](#wishes-and-genocide).
 
 ### Reflection: scale mail, amulet or shield {#reflection}
 

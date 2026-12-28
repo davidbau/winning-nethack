@@ -20,15 +20,15 @@ LEFT OUT as unverified: purchase timing relative to the first visit of a given g
 
 *Ascenders reach the Mines and Minetown on the same schedule as everyone else. A typical protection purchase costs 300 to 500 gold for each level you have reached.*
 
-Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone at the bottom. Ascenders enter the Mines at about turn 1,160, reach Minetown at about turn 3,500, and get the luckstone around turn 13,800; 88% get it, and at the end 90% carry it blessed. See [Holy water](#holy-water).
+Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone at the bottom. Ascenders enter the Mines at about turn 1,160, reach Minetown at about turn 3,500, and get the luckstone around turn 13,800; 88% get it, and at the end 90% carry a blessed luck item, usually the luckstone. See [Holy water](#holy-water).
 
 ### The Mines branch: a second staircase on Dlvl 2 to 4 {#the-branch}
 
 A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, they are peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
 
-### A pickaxe from the dwarves
+### A pick-axe from the dwarves {#a-pickaxe-from-the-dwarves}
 
-Only the Archeologist starts with a pickaxe, but more than a quarter of all dwarves in the Gnomish Mines carry a pickaxe or a mattock. They let you:
+Only the Archeologist starts with a pick-axe, but more than a third of the dwarves in the Gnomish Mines carry a pick-axe or a dwarvish mattock. They let you:
 
 - dig down for a fast descent and an escape from a bad fight (apply, direction `>`);
 - dig through walls to shortcut a level;
@@ -66,7 +66,7 @@ Which payment improved AC? Only the first. The second bought temporary clairvoya
 
 **Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” does not promise a gain.
 
-Do not round up to 6,072. At three times the lower quote you’ve passed the price of protection and the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
+Do not give much more than the priest asks. Pay about three times the lower quote and you have gone past the price of protection, so the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusive to 3X exclusive reach the protection loop. Use the displayed X, which includes the loose-gold multiplier. do_wear.c find_ac subtracts u.ublessed. Outside Gehennom, pray.c prayer_done type 0 calls gods_upset then angrygods, which zeros u.ublessed before rolling punishment. A prayer that merely fails to fix a minor trouble is different.
@@ -78,7 +78,7 @@ Check your purse before you chat. The priest counts loose gold. The higher quote
 
 Three layouts; the luckstone is in a different place in each:
 
-- Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. In another niche a mimic poses as a luckstone, and one niche holds a loadstone.
+- Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. Four other niches hold a mimic posing as a luckstone, a loadstone, a flint stone or a touchstone, and one niche holds a real loadstone.
 - Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
 - Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
 

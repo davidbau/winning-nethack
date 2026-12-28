@@ -15,7 +15,7 @@ Left out: why near-ascenders camp more in the Mines (a few accounts); reasons fo
 
 {{figure:camps}}
 
-*Where do winners spend 2,500 turns or more on one level? About half those stays are in Sokoban and a third in the Mines.*
+*Where do winners spend 2,500 turns or more on one level? About half of those stays are in Sokoban and a third in the Mines.*
 
 Leave your books and spare supplies near a coaligned altar. Come back with blank paper, potions to bless and equipment to sort. You’ll have something to do between offerings.
 
@@ -23,9 +23,9 @@ Leave your books and spare supplies near a coaligned altar. Come back with blank
 
 In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mines, a temple gives you a reason to stay.
 
-### When will the next offering count? {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
+### Offer fresh kills, and wait for the timer to clear {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
-The median run of offerings is just two. The longest was 41. You need not wait for a gift every time you visit.
+The median run of offerings is just two. The longest single run was 42, with no gap over 200 turns. You need not wait for a gift every time you visit.
 
 Bring fresh kills to a coaligned altar. Most corpses count for 50 turns. Acid blobs keep. A stronger monster is worth more, and taking a bite first lowers the value. Watch for [the two messages that tell you how soon you can pray](#making-it). A hopeful feeling also repairs one point of negative Luck. Reconciliation clears the whole deficit.
 

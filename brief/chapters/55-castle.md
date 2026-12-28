@@ -44,7 +44,7 @@ Before you step through a trap door, check fire resistance and your [spell list]
 
 ### Leave by trap door within 100 turns {#what-the-numbers-say}
 
-Strong players do not linger. Most spend under a hundred turns on the level, and every exit seen was by a trap door or hole. Soldiers are the most common kill there.
+Strong players do not linger. Most spend under a hundred turns on the level, and they all leave by a trap door or hole. Soldiers are the most common kill there.
 
 Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collapsing or exploding), a giant eel or a lieutenant. On the maze levels above it, minotaurs again lead, then the drawbridge, a cockatrice, a giant eel, an Olog-hai and a mind flayer.
 

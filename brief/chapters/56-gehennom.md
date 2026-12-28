@@ -45,7 +45,7 @@ Once you kill the Wizard, random monsters appear twice as often. He can curse yo
 
 ### Kill Vlad first, then the Wizard {#what-the-numbers-say-1}
 
-Of 378 wins with both kills recorded, 375 took Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
+In 375 of 378 wins, the hero killed Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
 
 The danger lasts all the way down. Among the killers before the invocation were cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus.
 

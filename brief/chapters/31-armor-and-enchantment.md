@@ -31,7 +31,7 @@ Of 54 scrolls winners read on body armor, 53 went to dragon scale mail. The exce
 
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
 
-Rank by games to see how many heroes chose each piece. One hero accounted for 15 of the 44 helm of brilliance enchantments.
+One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 {{field:armor}}
 
