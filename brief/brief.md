@@ -7093,11 +7093,11 @@ Helm and shirt +5: the scroll rules do explain it (see the second-pass note), bu
 
 You are wearing mithril over a Hawaiian shirt. Which piece deserves your first scroll of enchant armor?
 
-<!-- 2026-12-28 Tourist shirts: end-of-game dumplog worn lines of the 44 Tourist ascensions with a dumplog (xlog role Tou, version 5.0): 35 wear a Hawaiian shirt (80%), 41 wear a Hawaiian or T-shirt, 40 of those 41 at +4 or better (91% of 44 ascenders). Hawaiian at the end is taken to be the starting shirt (Tourists start with one; found ones are rare). 23 Tourist near-ascenders: 17 in a Hawaiian shirt, 14 at +4 or better. -->
+<!-- 2026-12-28 Tourist shirts: end-of-game dumplog worn lines of the 44 Tourist ascensions with a dumplog (xlog role Tou, version 5.0): 35 wear a Hawaiian shirt (80%), 41 wear a Hawaiian or T-shirt, 40 of those 41 at +4 or better (91% of 44 ascenders). Hawaiian at the end is taken to be the starting shirt (Tourists start with one; found ones are rare). Other roles' ascenders end in a Hawaiian shirt in 230 of 364 games (63%) and a T-shirt in 97 (27%), so a Hawaiian shirt at the end does not prove it was the starting one; 34 of the 35 Tourist Hawaiian shirts are +4 or better, 30 shown blessed. 23 Tourist near-ascenders: 17 in a Hawaiian shirt, 14 at +4 or better. -->
 
 ### The case for the shirt {#dragon-scale-mail-is-the-body-armor}
 
-Every other piece of starting armor gets replaced sooner or later: the leather armor gives way to mithril, the cloak to a better cloak. A Tourist's Hawaiian shirt is never replaced, because it can be worn underneath any other armor. Eight in ten Tourists ascend still wearing it, and nine in ten end in a shirt at +4 or better. One was first enchanted around turn 4,000 and was still on 40,000 turns later.
+Every other piece of starting armor gets replaced sooner or later: leather gives way to mithril, and mithril to dragon scales. A Tourist's Hawaiian shirt is never replaced, because it can be worn underneath any other armor. Most Tourists ascend in a Hawaiian shirt at +4 or better. One was first enchanted around turn 4,000 and was still on 40,000 turns later.
 
 **Enchant the shirt.** When you trade mithril for dragon scale mail, the shirt stays on underneath. A T-shirt works just as well.
 
