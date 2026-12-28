@@ -6548,7 +6548,7 @@ Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15
 
 ### Vault sounds: “counting gold” means gold {#hearing-the-vault}
 
-Every turn on a level with a vault there is a one in two hundred chance of a vault sound, but only if you are outside the vault and no guard is on the level. Half the sounds are footsteps of a guard on patrol, which tell you only that a vault exists. The other half tell you about the gold: "someone counting gold coins" means gold is on the floor, and "someone searching" means it has gone. On nine in ten of the levels where players robbed a vault, they had heard one first, so the sound is how it starts.
+Every turn on a level with a vault there is a one in two hundred chance of a vault sound, but only if you are outside the vault and no guard is on the level. Half the sounds are footsteps of a guard on patrol, which tell you only that a vault exists. The other half tell you about the gold: "someone counting gold coins" means gold is lying on the vault floor, and "someone searching" means no gold is lying there now. A monster may have carried it off, or you may have. On nine in ten of the levels where players robbed a vault, they had heard one first, so the sound is how it starts.
 
 ### The guard: leave within 30 turns, or say Croesus {#the-guard-and-why-a-heist-skips-him}
 
