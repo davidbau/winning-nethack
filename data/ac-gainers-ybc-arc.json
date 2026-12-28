@@ -1,0 +1,594 @@
+{
+ "meta": {
+  "panel": "/scratch/cleaver/tactics/tb/arc",
+  "games": 96,
+  "roles": {
+   "Archeologist": 96
+  }
+ },
+ "cells": {
+  "XL3": {
+   "games": 91,
+   "status_ac_median": 8,
+   "components": {
+    "P": 2.2857142857142856,
+    "base": 2.2527472527472527,
+    "ench": 0.04395604395604396,
+    "ero": -0.02197802197802198,
+    "rings": 0.01098901098901099,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 2.197802197802198,
+   "slots": {
+    "body": {
+     "share": 1.0,
+     "mean_base_all": 1.5714285714285714,
+     "mean_ench_net_all": -0.01098901098901099
+    },
+    "cloak": {
+     "share": 0.06593406593406594,
+     "mean_base_all": 0.07692307692307693,
+     "mean_ench_net_all": -0.04395604395604396
+    },
+    "helm": {
+     "share": 1.0,
+     "mean_base_all": 0.42857142857142855,
+     "mean_ench_net_all": 0.10989010989010989
+    },
+    "gloves": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "boots": {
+     "share": 0.0989010989010989,
+     "mean_base_all": 0.15384615384615385,
+     "mean_ench_net_all": -0.02197802197802198
+    },
+    "shield": {
+     "share": 0.02197802197802198,
+     "mean_base_all": 0.02197802197802198,
+     "mean_ench_net_all": 0.01098901098901099
+    }
+   },
+   "body_kinds": [
+    [
+     "leather jacket",
+     78
+    ],
+    [
+     "chain mail",
+     3
+    ],
+    [
+     "scale mail",
+     2
+    ],
+    [
+     "plate mail",
+     2
+    ],
+    [
+     "banded mail",
+     2
+    ],
+    [
+     "leather armor",
+     2
+    ],
+    [
+     "bronze plate mail",
+     1
+    ],
+    [
+     "splint mail",
+     1
+    ]
+   ],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.06593406593406594,
+     "share_games_any": 0.06593406593406594
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 0.4175824175824176,
+     "share_games_any": 0.1978021978021978
+    },
+    "wear_messages": {
+     "mean_per_game": 0.17582417582417584,
+     "share_games_any": 0.15384615384615385
+    }
+   }
+  },
+  "XL5": {
+   "games": 71,
+   "status_ac_median": 7,
+   "components": {
+    "P": 3.732394366197183,
+    "base": 3.436619718309859,
+    "ench": 0.323943661971831,
+    "ero": -0.056338028169014086,
+    "rings": 0.028169014084507043,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 2.380281690140845,
+   "slots": {
+    "body": {
+     "share": 0.9859154929577465,
+     "mean_base_all": 2.2535211267605635,
+     "mean_ench_net_all": 0.11267605633802817
+    },
+    "cloak": {
+     "share": 0.15492957746478872,
+     "mean_base_all": 0.15492957746478872,
+     "mean_ench_net_all": -0.04225352112676056
+    },
+    "helm": {
+     "share": 0.971830985915493,
+     "mean_base_all": 0.6901408450704225,
+     "mean_ench_net_all": 0.23943661971830985
+    },
+    "gloves": {
+     "share": 0.028169014084507043,
+     "mean_base_all": 0.028169014084507043,
+     "mean_ench_net_all": 0.014084507042253521
+    },
+    "boots": {
+     "share": 0.16901408450704225,
+     "mean_base_all": 0.2676056338028169,
+     "mean_ench_net_all": -0.04225352112676056
+    },
+    "shield": {
+     "share": 0.04225352112676056,
+     "mean_base_all": 0.04225352112676056,
+     "mean_ench_net_all": 0.04225352112676056
+    }
+   },
+   "body_kinds": [
+    [
+     "leather jacket",
+     47
+    ],
+    [
+     "elven mithril-coat",
+     9
+    ],
+    [
+     "banded mail",
+     3
+    ],
+    [
+     "plate mail",
+     2
+    ],
+    [
+     "scale mail",
+     2
+    ],
+    [
+     "leather armor",
+     2
+    ],
+    [
+     "orcish chain mail",
+     1
+    ],
+    [
+     "bronze plate mail",
+     1
+    ]
+   ],
+   "actions": {
+    "enchant_black": {
+     "mean_per_game": 0.014084507042253521,
+     "share_games_any": 0.014084507042253521
+    },
+    "enchant_silver": {
+     "mean_per_game": 0.2112676056338028,
+     "share_games_any": 0.19718309859154928
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 1.5492957746478873,
+     "share_games_any": 0.5070422535211268
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.014084507042253521,
+     "share_games_any": 0.014084507042253521
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0,
+     "share_games_any": 0.0
+    },
+    "wear_messages": {
+     "mean_per_game": 1.056338028169014,
+     "share_games_any": 0.4225352112676056
+    }
+   }
+  },
+  "XL8": {
+   "games": 5,
+   "status_ac_median": 4,
+   "components": {
+    "P": 6.6,
+    "base": 5.4,
+    "ench": 0.0,
+    "ero": 0.0,
+    "rings": 0.0,
+    "guard": 0.0,
+    "other": 1.2
+   },
+   "slots_filled": 3.0,
+   "slots": {
+    "body": {
+     "share": 0.8,
+     "mean_base_all": 2.6,
+     "mean_ench_net_all": -0.2
+    },
+    "cloak": {
+     "share": 0.6,
+     "mean_base_all": 0.6,
+     "mean_ench_net_all": 0.0
+    },
+    "helm": {
+     "share": 0.6,
+     "mean_base_all": 0.8,
+     "mean_ench_net_all": 0.0
+    },
+    "gloves": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "boots": {
+     "share": 0.4,
+     "mean_base_all": 0.6,
+     "mean_ench_net_all": 0.2
+    },
+    "shield": {
+     "share": 0.4,
+     "mean_base_all": 0.8,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [
+    [
+     "elven mithril-coat",
+     2
+    ],
+    [
+     "leather armor",
+     1
+    ],
+    [
+     "leather jacket",
+     1
+    ]
+   ],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.2,
+     "share_games_any": 0.2
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 7.4,
+     "share_games_any": 1.0
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.4,
+     "share_games_any": 0.2
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0,
+     "share_games_any": 0.0
+    },
+    "wear_messages": {
+     "mean_per_game": 3.4,
+     "share_games_any": 1.0
+    }
+   }
+  },
+  "XL10": {
+   "games": 0
+  },
+  "T3000": {
+   "games": 88,
+   "status_ac_median": 8.0,
+   "components": {
+    "P": 3.022727272727273,
+    "base": 2.875,
+    "ench": 0.14772727272727273,
+    "ero": -0.022727272727272728,
+    "rings": 0.022727272727272728,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 2.2613636363636362,
+   "slots": {
+    "body": {
+     "share": 0.9886363636363636,
+     "mean_base_all": 2.0,
+     "mean_ench_net_all": 0.03409090909090909
+    },
+    "cloak": {
+     "share": 0.09090909090909091,
+     "mean_base_all": 0.10227272727272728,
+     "mean_ench_net_all": -0.045454545454545456
+    },
+    "helm": {
+     "share": 1.0,
+     "mean_base_all": 0.5454545454545454,
+     "mean_ench_net_all": 0.17045454545454544
+    },
+    "gloves": {
+     "share": 0.022727272727272728,
+     "mean_base_all": 0.022727272727272728,
+     "mean_ench_net_all": 0.011363636363636364
+    },
+    "boots": {
+     "share": 0.11363636363636363,
+     "mean_base_all": 0.18181818181818182,
+     "mean_ench_net_all": -0.022727272727272728
+    },
+    "shield": {
+     "share": 0.022727272727272728,
+     "mean_base_all": 0.022727272727272728,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [
+    [
+     "leather jacket",
+     66
+    ],
+    [
+     "elven mithril-coat",
+     7
+    ],
+    [
+     "plate mail",
+     3
+    ],
+    [
+     "banded mail",
+     3
+    ],
+    [
+     "bronze plate mail",
+     2
+    ],
+    [
+     "chain mail",
+     2
+    ],
+    [
+     "leather armor",
+     2
+    ],
+    [
+     "scale mail",
+     1
+    ]
+   ],
+   "actions": {
+    "enchant_black": {
+     "mean_per_game": 0.011363636363636364,
+     "share_games_any": 0.011363636363636364
+    },
+    "enchant_silver": {
+     "mean_per_game": 0.13636363636363635,
+     "share_games_any": 0.125
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 0.9090909090909091,
+     "share_games_any": 0.3522727272727273
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.011363636363636364,
+     "share_games_any": 0.011363636363636364
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0,
+     "share_games_any": 0.0
+    },
+    "wear_messages": {
+     "mean_per_game": 0.6818181818181818,
+     "share_games_any": 0.2727272727272727
+    }
+   }
+  },
+  "T6000": {
+   "games": 65,
+   "status_ac_median": 6,
+   "components": {
+    "P": 4.3076923076923075,
+    "base": 4.046153846153846,
+    "ench": 0.35384615384615387,
+    "ero": -0.1076923076923077,
+    "rings": 0.03076923076923077,
+    "guard": 0.0,
+    "other": -0.015384615384615385
+   },
+   "slots_filled": 2.476923076923077,
+   "slots": {
+    "body": {
+     "share": 0.9538461538461539,
+     "mean_base_all": 2.476923076923077,
+     "mean_ench_net_all": 0.13846153846153847
+    },
+    "cloak": {
+     "share": 0.15384615384615385,
+     "mean_base_all": 0.15384615384615385,
+     "mean_ench_net_all": -0.015384615384615385
+    },
+    "helm": {
+     "share": 0.9230769230769231,
+     "mean_base_all": 0.8,
+     "mean_ench_net_all": 0.23076923076923078
+    },
+    "gloves": {
+     "share": 0.03076923076923077,
+     "mean_base_all": 0.03076923076923077,
+     "mean_ench_net_all": 0.0
+    },
+    "boots": {
+     "share": 0.3076923076923077,
+     "mean_base_all": 0.49230769230769234,
+     "mean_ench_net_all": 0.0
+    },
+    "shield": {
+     "share": 0.07692307692307693,
+     "mean_base_all": 0.09230769230769231,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [
+    [
+     "leather jacket",
+     35
+    ],
+    [
+     "elven mithril-coat",
+     8
+    ],
+    [
+     "leather armor",
+     4
+    ],
+    [
+     "banded mail",
+     3
+    ],
+    [
+     "plate mail",
+     2
+    ],
+    [
+     "scale mail",
+     2
+    ],
+    [
+     "splint mail",
+     2
+    ],
+    [
+     "chain mail",
+     2
+    ]
+   ],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.23076923076923078,
+     "share_games_any": 0.2
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 2.5538461538461537,
+     "share_games_any": 0.6
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.03076923076923077,
+     "share_games_any": 0.015384615384615385
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0,
+     "share_games_any": 0.0
+    },
+    "wear_messages": {
+     "mean_per_game": 1.2,
+     "share_games_any": 0.49230769230769234
+    }
+   }
+  },
+  "T10000": {
+   "games": 20,
+   "status_ac_median": 3.5,
+   "components": {
+    "P": 5.75,
+    "base": 5.65,
+    "ench": 0.2,
+    "ero": -0.1,
+    "rings": 0.05,
+    "guard": 0.0,
+    "other": -0.05
+   },
+   "slots_filled": 3.05,
+   "slots": {
+    "body": {
+     "share": 0.9,
+     "mean_base_all": 2.95,
+     "mean_ench_net_all": 0.3
+    },
+    "cloak": {
+     "share": 0.4,
+     "mean_base_all": 0.4,
+     "mean_ench_net_all": 0.05
+    },
+    "helm": {
+     "share": 0.95,
+     "mean_base_all": 1.05,
+     "mean_ench_net_all": 0.05
+    },
+    "gloves": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "boots": {
+     "share": 0.5,
+     "mean_base_all": 0.85,
+     "mean_ench_net_all": 0.0
+    },
+    "shield": {
+     "share": 0.25,
+     "mean_base_all": 0.4,
+     "mean_ench_net_all": -0.2
+    }
+   },
+   "body_kinds": [
+    [
+     "leather jacket",
+     7
+    ],
+    [
+     "elven mithril-coat",
+     7
+    ],
+    [
+     "leather armor",
+     2
+    ],
+    [
+     "plate mail",
+     1
+    ],
+    [
+     "splint mail",
+     1
+    ]
+   ],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.3,
+     "share_games_any": 0.25
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 4.9,
+     "share_games_any": 0.75
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.1,
+     "share_games_any": 0.05
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0,
+     "share_games_any": 0.0
+    },
+    "wear_messages": {
+     "mean_per_game": 1.3,
+     "share_games_any": 0.65
+    }
+   }
+  }
+ }
+}

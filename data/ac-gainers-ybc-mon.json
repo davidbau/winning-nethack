@@ -1,0 +1,554 @@
+{
+ "meta": {
+  "panel": "/scratch/cleaver/tactics/tb/mon",
+  "games": 96,
+  "roles": {
+   "Monk": 96
+  }
+ },
+ "cells": {
+  "XL3": {
+   "games": 94,
+   "status_ac_median": 3.0,
+   "components": {
+    "P": 6.76595744680851,
+    "base": 3.7127659574468086,
+    "ench": 3.0638297872340425,
+    "ero": -0.010638297872340425,
+    "rings": 0.0,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 2.6914893617021276,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 1.0,
+     "mean_base_all": 2.0,
+     "mean_ench_net_all": 1.0
+    },
+    "helm": {
+     "share": 0.574468085106383,
+     "mean_base_all": 0.574468085106383,
+     "mean_ench_net_all": -0.06382978723404255
+    },
+    "gloves": {
+     "share": 1.0,
+     "mean_base_all": 1.0,
+     "mean_ench_net_all": 2.117021276595745
+    },
+    "boots": {
+     "share": 0.09574468085106383,
+     "mean_base_all": 0.13829787234042554,
+     "mean_ench_net_all": 0.0
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.0851063829787234,
+     "share_games_any": 0.07446808510638298
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 0.3191489361702128,
+     "share_games_any": 0.1702127659574468
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.0851063829787234,
+     "share_games_any": 0.0851063829787234
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0425531914893617,
+     "share_games_any": 0.0425531914893617
+    },
+    "wear_messages": {
+     "mean_per_game": 0.13829787234042554,
+     "share_games_any": 0.09574468085106383
+    }
+   }
+  },
+  "XL5": {
+   "games": 93,
+   "status_ac_median": 3,
+   "components": {
+    "P": 7.279569892473118,
+    "base": 4.161290322580645,
+    "ench": 3.172043010752688,
+    "ero": -0.053763440860215055,
+    "rings": 0.0,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 3.075268817204301,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 1.0,
+     "mean_base_all": 1.989247311827957,
+     "mean_ench_net_all": 0.989247311827957
+    },
+    "helm": {
+     "share": 0.7526881720430108,
+     "mean_base_all": 0.7526881720430108,
+     "mean_ench_net_all": 0.03225806451612903
+    },
+    "gloves": {
+     "share": 1.0,
+     "mean_base_all": 1.0,
+     "mean_ench_net_all": 2.118279569892473
+    },
+    "boots": {
+     "share": 0.26881720430107525,
+     "mean_base_all": 0.41935483870967744,
+     "mean_ench_net_all": 0.021505376344086023
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.11827956989247312,
+     "share_games_any": 0.10752688172043011
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 1.1720430107526882,
+     "share_games_any": 0.45161290322580644
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.34408602150537637,
+     "share_games_any": 0.23655913978494625
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.13978494623655913,
+     "share_games_any": 0.0967741935483871
+    },
+    "wear_messages": {
+     "mean_per_game": 0.5053763440860215,
+     "share_games_any": 0.2903225806451613
+    },
+    "wishes": {
+     "mean_per_game": 0.03225806451612903,
+     "share_games_any": 0.010752688172043012
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.021505376344086023,
+     "share_games_any": 0.010752688172043012
+    }
+   }
+  },
+  "XL8": {
+   "games": 59,
+   "status_ac_median": 1,
+   "components": {
+    "P": 8.711864406779661,
+    "base": 5.6440677966101696,
+    "ench": 3.1864406779661016,
+    "ero": -0.13559322033898305,
+    "rings": 0.01694915254237288,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 3.7966101694915255,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 0.9152542372881356,
+     "mean_base_all": 1.7457627118644068,
+     "mean_ench_net_all": 0.8305084745762712
+    },
+    "helm": {
+     "share": 0.9830508474576272,
+     "mean_base_all": 1.271186440677966,
+     "mean_ench_net_all": 0.288135593220339
+    },
+    "gloves": {
+     "share": 0.9152542372881356,
+     "mean_base_all": 0.9152542372881356,
+     "mean_ench_net_all": 1.9322033898305084
+    },
+    "boots": {
+     "share": 0.8983050847457628,
+     "mean_base_all": 1.7118644067796611,
+     "mean_ench_net_all": 0.11864406779661017
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_black": {
+     "mean_per_game": 0.01694915254237288,
+     "share_games_any": 0.01694915254237288
+    },
+    "enchant_silver": {
+     "mean_per_game": 0.22033898305084745,
+     "share_games_any": 0.1694915254237288
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 8.016949152542374,
+     "share_games_any": 0.9491525423728814
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.4745762711864407,
+     "share_games_any": 0.3220338983050847
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.2033898305084746,
+     "share_games_any": 0.13559322033898305
+    },
+    "wear_messages": {
+     "mean_per_game": 1.7966101694915255,
+     "share_games_any": 0.5932203389830508
+    },
+    "wishes": {
+     "mean_per_game": 0.11864406779661017,
+     "share_games_any": 0.05084745762711865
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.0847457627118644,
+     "share_games_any": 0.05084745762711865
+    }
+   }
+  },
+  "XL10": {
+   "games": 16,
+   "status_ac_median": 1.5,
+   "components": {
+    "P": 7.75,
+    "base": 5.5625,
+    "ench": 3.125,
+    "ero": -0.9375,
+    "rings": 0.0,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 3.6875,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 0.875,
+     "mean_base_all": 1.625,
+     "mean_ench_net_all": 0.8125
+    },
+    "helm": {
+     "share": 0.875,
+     "mean_base_all": 1.1875,
+     "mean_ench_net_all": 0.375
+    },
+    "gloves": {
+     "share": 0.875,
+     "mean_base_all": 0.875,
+     "mean_ench_net_all": 1.875
+    },
+    "boots": {
+     "share": 1.0,
+     "mean_base_all": 1.875,
+     "mean_ench_net_all": 0.0625
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_black": {
+     "mean_per_game": 0.0625,
+     "share_games_any": 0.0625
+    },
+    "enchant_silver": {
+     "mean_per_game": 0.3125,
+     "share_games_any": 0.25
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 14.0,
+     "share_games_any": 1.0
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.25,
+     "share_games_any": 0.25
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.0625,
+     "share_games_any": 0.0625
+    },
+    "wear_messages": {
+     "mean_per_game": 2.0,
+     "share_games_any": 0.6875
+    },
+    "wishes": {
+     "mean_per_game": 0.4375,
+     "share_games_any": 0.1875
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.375,
+     "share_games_any": 0.1875
+    }
+   }
+  },
+  "T3000": {
+   "games": 94,
+   "status_ac_median": 3.0,
+   "components": {
+    "P": 7.180851063829787,
+    "base": 4.0212765957446805,
+    "ench": 3.1702127659574466,
+    "ero": -0.010638297872340425,
+    "rings": 0.0,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 2.9361702127659575,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 1.0,
+     "mean_base_all": 1.9893617021276595,
+     "mean_ench_net_all": 0.9893617021276596
+    },
+    "helm": {
+     "share": 0.6808510638297872,
+     "mean_base_all": 0.6808510638297872,
+     "mean_ench_net_all": 0.02127659574468085
+    },
+    "gloves": {
+     "share": 1.0,
+     "mean_base_all": 1.0,
+     "mean_ench_net_all": 2.117021276595745
+    },
+    "boots": {
+     "share": 0.22340425531914893,
+     "mean_base_all": 0.35106382978723405,
+     "mean_ench_net_all": 0.031914893617021274
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.11702127659574468,
+     "share_games_any": 0.10638297872340426
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 0.8085106382978723,
+     "share_games_any": 0.3617021276595745
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.2553191489361702,
+     "share_games_any": 0.19148936170212766
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.11702127659574468,
+     "share_games_any": 0.0851063829787234
+    },
+    "wear_messages": {
+     "mean_per_game": 0.35106382978723405,
+     "share_games_any": 0.2127659574468085
+    },
+    "wishes": {
+     "mean_per_game": 0.02127659574468085,
+     "share_games_any": 0.010638297872340425
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.010638297872340425,
+     "share_games_any": 0.010638297872340425
+    }
+   }
+  },
+  "T6000": {
+   "games": 88,
+   "status_ac_median": 2.0,
+   "components": {
+    "P": 8.125,
+    "base": 5.011363636363637,
+    "ench": 3.2045454545454546,
+    "ero": -0.10227272727272728,
+    "rings": 0.011363636363636364,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 3.4545454545454546,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 0.9545454545454546,
+     "mean_base_all": 1.8636363636363635,
+     "mean_ench_net_all": 0.9318181818181818
+    },
+    "helm": {
+     "share": 0.8863636363636364,
+     "mean_base_all": 1.0909090909090908,
+     "mean_ench_net_all": 0.1590909090909091
+    },
+    "gloves": {
+     "share": 0.9545454545454546,
+     "mean_base_all": 0.9545454545454546,
+     "mean_ench_net_all": 2.034090909090909
+    },
+    "boots": {
+     "share": 0.6022727272727273,
+     "mean_base_all": 1.1022727272727273,
+     "mean_ench_net_all": 0.06818181818181818
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_silver": {
+     "mean_per_game": 0.17045454545454544,
+     "share_games_any": 0.13636363636363635
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 2.977272727272727,
+     "share_games_any": 0.7272727272727273
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.48863636363636365,
+     "share_games_any": 0.3068181818181818
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.18181818181818182,
+     "share_games_any": 0.13636363636363635
+    },
+    "wear_messages": {
+     "mean_per_game": 0.8863636363636364,
+     "share_games_any": 0.4431818181818182
+    },
+    "wishes": {
+     "mean_per_game": 0.06818181818181818,
+     "share_games_any": 0.03409090909090909
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.045454545454545456,
+     "share_games_any": 0.03409090909090909
+    }
+   }
+  },
+  "T10000": {
+   "games": 58,
+   "status_ac_median": 1.0,
+   "components": {
+    "P": 8.60344827586207,
+    "base": 5.4655172413793105,
+    "ench": 3.2758620689655173,
+    "ero": -0.15517241379310345,
+    "rings": 0.017241379310344827,
+    "guard": 0.0,
+    "other": 0.0
+   },
+   "slots_filled": 3.6206896551724137,
+   "slots": {
+    "body": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    },
+    "cloak": {
+     "share": 0.896551724137931,
+     "mean_base_all": 1.7413793103448276,
+     "mean_ench_net_all": 0.8448275862068966
+    },
+    "helm": {
+     "share": 0.9482758620689655,
+     "mean_base_all": 1.2758620689655173,
+     "mean_ench_net_all": 0.3620689655172414
+    },
+    "gloves": {
+     "share": 0.8793103448275862,
+     "mean_base_all": 0.8793103448275862,
+     "mean_ench_net_all": 1.8793103448275863
+    },
+    "boots": {
+     "share": 0.8275862068965517,
+     "mean_base_all": 1.5689655172413792,
+     "mean_ench_net_all": 0.1724137931034483
+    },
+    "shield": {
+     "share": 0.0,
+     "mean_base_all": 0.0,
+     "mean_ench_net_all": 0.0
+    }
+   },
+   "body_kinds": [],
+   "actions": {
+    "enchant_black": {
+     "mean_per_game": 0.017241379310344827,
+     "share_games_any": 0.017241379310344827
+    },
+    "enchant_silver": {
+     "mean_per_game": 0.25862068965517243,
+     "share_games_any": 0.1896551724137931
+    },
+    "pet_armor_pickups": {
+     "mean_per_game": 10.017241379310345,
+     "share_games_any": 0.9137931034482759
+    },
+    "shop_purchases_all": {
+     "mean_per_game": 0.41379310344827586,
+     "share_games_any": 0.29310344827586204
+    },
+    "shop_purchases_armor": {
+     "mean_per_game": 0.1724137931034483,
+     "share_games_any": 0.1206896551724138
+    },
+    "wear_messages": {
+     "mean_per_game": 1.793103448275862,
+     "share_games_any": 0.5517241379310345
+    },
+    "wishes": {
+     "mean_per_game": 0.1206896551724138,
+     "share_games_any": 0.05172413793103448
+    },
+    "wishes_armor": {
+     "mean_per_game": 0.08620689655172414,
+     "share_games_any": 0.05172413793103448
+    }
+   }
+  }
+ }
+}

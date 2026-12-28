@@ -1,0 +1,2009 @@
+{
+ "near | elbereth": {
+  "n": 17,
+  "killed": 0.353,
+  "died": 0.0,
+  "speed": {
+   "slower": 0.353,
+   "equal": 0.176,
+   "faster": 0.471
+  },
+  "respects_elbereth": 1.0,
+  "adjacent": {
+   "1": 0.941,
+   "2": 0.0,
+   "3": 0.059
+  },
+  "hp": {
+   "hp <= 1/6": 0.235,
+   "hp 1/6-1/3": 0.765
+  },
+  "hard_monster": 0.176
+ },
+ "near | melee first": {
+  "n": 207,
+  "killed": 0.865,
+  "died": 0.014,
+  "speed": {
+   "slower": 0.536,
+   "equal": 0.237,
+   "faster": 0.227
+  },
+  "respects_elbereth": 0.923,
+  "adjacent": {
+   "1": 0.667,
+   "2": 0.15,
+   "3": 0.184
+  },
+  "hp": {
+   "hp <= 1/6": 0.039,
+   "hp 1/6-1/3": 0.961
+  },
+  "hard_monster": 0.077
+ },
+ "near | cells": {
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 71,
+   "melee first": 67,
+   "melee first killed": 62,
+   "melee first died": 0,
+   "elbereth": 4,
+   "elbereth killed": 3,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 37,
+   "melee first": 32,
+   "melee first killed": 27,
+   "melee first died": 1,
+   "elbereth": 5,
+   "elbereth killed": 2,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 27,
+   "melee first": 24,
+   "melee first killed": 20,
+   "melee first died": 0,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 18,
+   "melee first": 18,
+   "melee first killed": 13,
+   "melee first died": 1
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 18,
+   "melee first": 18,
+   "melee first killed": 16,
+   "melee first died": 0
+  },
+  "ignores | equal | adj 1 | hp 1/6-1/3": {
+   "n": 10,
+   "melee first": 10,
+   "melee first killed": 8,
+   "melee first died": 1
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 10,
+   "melee first": 9,
+   "melee first killed": 7,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 6,
+   "melee first": 6,
+   "melee first killed": 6,
+   "melee first died": 0
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 5,
+   "melee first": 5,
+   "melee first killed": 5,
+   "melee first died": 0
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 4,
+   "melee first": 4,
+   "melee first killed": 4,
+   "melee first died": 0
+  },
+  "ignores | equal | adj 3 | hp 1/6-1/3": {
+   "n": 4,
+   "melee first": 4,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 4,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0,
+   "elbereth": 2,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 2 | hp <= 1/6": {
+   "n": 2,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "respects | slower | adj 3 | hp <= 1/6": {
+   "n": 2,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "ignores | slower | adj 1 | hp 1/6-1/3": {
+   "n": 2,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "respects | faster | adj 1 | hp <= 1/6": {
+   "n": 2,
+   "elbereth": 2,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 3 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | equal | adj 1 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  }
+ },
+ "near | conditions": {
+  "faster": {
+   "n": 55,
+   "engrave_share": 0.145,
+   "elbereth": [
+    8,
+    0.25,
+    0.0
+   ],
+   "melee first": [
+    47,
+    0.851,
+    0.021
+   ]
+  },
+  "not faster": {
+   "n": 169,
+   "engrave_share": 0.053,
+   "elbereth": [
+    9,
+    0.444,
+    0.0
+   ],
+   "melee first": [
+    160,
+    0.869,
+    0.013
+   ]
+  },
+  "hard": {
+   "n": 19,
+   "engrave_share": 0.158,
+   "elbereth": [
+    3,
+    0.0,
+    0.0
+   ],
+   "melee first": [
+    16,
+    0.688,
+    0.062
+   ]
+  },
+  "not hard": {
+   "n": 205,
+   "engrave_share": 0.068,
+   "elbereth": [
+    14,
+    0.429,
+    0.0
+   ],
+   "melee first": [
+    191,
+    0.88,
+    0.01
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 12,
+   "engrave_share": 0.333,
+   "elbereth": [
+    4,
+    0.25,
+    0.0
+   ],
+   "melee first": [
+    8,
+    1.0,
+    0.0
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 212,
+   "engrave_share": 0.061,
+   "elbereth": [
+    13,
+    0.385,
+    0.0
+   ],
+   "melee first": [
+    199,
+    0.859,
+    0.015
+   ]
+  },
+  "adj 2+": {
+   "n": 70,
+   "engrave_share": 0.014,
+   "elbereth": [
+    1,
+    0.0,
+    0.0
+   ],
+   "melee first": [
+    69,
+    0.826,
+    0.014
+   ]
+  },
+  "adj 1": {
+   "n": 154,
+   "engrave_share": 0.104,
+   "elbereth": [
+    16,
+    0.375,
+    0.0
+   ],
+   "melee first": [
+    138,
+    0.884,
+    0.014
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 16,
+   "engrave_share": 0.0,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    16,
+    0.688,
+    0.062
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 75,
+   "engrave_share": 0.16,
+   "elbereth": [
+    12,
+    0.25,
+    0.0
+   ],
+   "melee first": [
+    63,
+    0.873,
+    0.016
+   ]
+  },
+  "rule not met": {
+   "n": 149,
+   "engrave_share": 0.034,
+   "elbereth": [
+    5,
+    0.6,
+    0.0
+   ],
+   "melee first": [
+    144,
+    0.861,
+    0.014
+   ]
+  }
+ },
+ "humans | elbereth": {
+  "n": 86,
+  "killed": 0.279,
+  "died": 0.105,
+  "speed": {
+   "slower": 0.337,
+   "equal": 0.174,
+   "faster": 0.488
+  },
+  "respects_elbereth": 0.988,
+  "adjacent": {
+   "1": 0.721,
+   "2": 0.174,
+   "3": 0.105
+  },
+  "hp": {
+   "hp <= 1/6": 0.128,
+   "hp 1/6-1/3": 0.872
+  },
+  "hard_monster": 0.163
+ },
+ "humans | melee first": {
+  "n": 742,
+  "killed": 0.837,
+  "died": 0.046,
+  "speed": {
+   "slower": 0.553,
+   "equal": 0.226,
+   "faster": 0.221
+  },
+  "respects_elbereth": 0.957,
+  "adjacent": {
+   "1": 0.722,
+   "2": 0.139,
+   "3": 0.139
+  },
+  "hp": {
+   "hp <= 1/6": 0.051,
+   "hp 1/6-1/3": 0.949
+  },
+  "hard_monster": 0.05
+ },
+ "humans | cells": {
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 293,
+   "melee first": 278,
+   "melee first killed": 241,
+   "melee first died": 7,
+   "elbereth": 15,
+   "elbereth killed": 6,
+   "elbereth died": 2
+  },
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 136,
+   "melee first": 110,
+   "melee first killed": 96,
+   "melee first died": 3,
+   "elbereth": 26,
+   "elbereth killed": 5,
+   "elbereth died": 1
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 109,
+   "melee first": 100,
+   "melee first killed": 82,
+   "melee first died": 6,
+   "elbereth": 9,
+   "elbereth killed": 2,
+   "elbereth died": 1
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 56,
+   "melee first": 53,
+   "melee first killed": 43,
+   "melee first died": 5,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 55,
+   "melee first": 51,
+   "melee first killed": 40,
+   "melee first died": 1,
+   "elbereth": 4,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 29,
+   "melee first": 25,
+   "melee first killed": 18,
+   "melee first died": 1,
+   "elbereth": 4,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 28,
+   "melee first": 19,
+   "melee first killed": 15,
+   "melee first died": 3,
+   "elbereth": 9,
+   "elbereth killed": 2,
+   "elbereth died": 3
+  },
+  "ignores | equal | adj 1 | hp 1/6-1/3": {
+   "n": 22,
+   "melee first": 21,
+   "melee first killed": 18,
+   "melee first died": 2,
+   "elbereth": 1,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 21,
+   "elbereth": 7,
+   "elbereth killed": 4,
+   "elbereth died": 0,
+   "melee first": 14,
+   "melee first killed": 11,
+   "melee first died": 1
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 21,
+   "melee first": 18,
+   "melee first killed": 16,
+   "melee first died": 1,
+   "elbereth": 3,
+   "elbereth killed": 3,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 19,
+   "melee first": 18,
+   "melee first killed": 16,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 1 | hp <= 1/6": {
+   "n": 7,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 0,
+   "melee first": 4,
+   "melee first killed": 2,
+   "melee first died": 1
+  },
+  "respects | slower | adj 2 | hp <= 1/6": {
+   "n": 6,
+   "melee first": 6,
+   "melee first killed": 6,
+   "melee first died": 0
+  },
+  "ignores | slower | adj 1 | hp 1/6-1/3": {
+   "n": 6,
+   "melee first": 6,
+   "melee first killed": 5,
+   "melee first died": 0
+  },
+  "ignores | equal | adj 3 | hp 1/6-1/3": {
+   "n": 5,
+   "melee first": 5,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "respects | faster | adj 2 | hp <= 1/6": {
+   "n": 4,
+   "melee first": 4,
+   "melee first killed": 2,
+   "melee first died": 2
+  },
+  "respects | equal | adj 1 | hp <= 1/6": {
+   "n": 4,
+   "melee first": 3,
+   "melee first killed": 3,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 2 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 1,
+   "melee first died": 1
+  },
+  "respects | slower | adj 3 | hp <= 1/6": {
+   "n": 2,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "respects | faster | adj 3 | hp <= 1/6": {
+   "n": 2,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  }
+ },
+ "humans | conditions": {
+  "faster": {
+   "n": 206,
+   "engrave_share": 0.204,
+   "elbereth": [
+    42,
+    0.167,
+    0.119
+   ],
+   "melee first": [
+    164,
+    0.823,
+    0.061
+   ]
+  },
+  "not faster": {
+   "n": 622,
+   "engrave_share": 0.071,
+   "elbereth": [
+    44,
+    0.386,
+    0.091
+   ],
+   "melee first": [
+    578,
+    0.841,
+    0.042
+   ]
+  },
+  "hard": {
+   "n": 51,
+   "engrave_share": 0.275,
+   "elbereth": [
+    14,
+    0.143,
+    0.071
+   ],
+   "melee first": [
+    37,
+    0.676,
+    0.054
+   ]
+  },
+  "not hard": {
+   "n": 777,
+   "engrave_share": 0.093,
+   "elbereth": [
+    72,
+    0.306,
+    0.111
+   ],
+   "melee first": [
+    705,
+    0.845,
+    0.045
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 49,
+   "engrave_share": 0.224,
+   "elbereth": [
+    11,
+    0.364,
+    0.0
+   ],
+   "melee first": [
+    38,
+    0.763,
+    0.132
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 779,
+   "engrave_share": 0.096,
+   "elbereth": [
+    75,
+    0.267,
+    0.12
+   ],
+   "melee first": [
+    704,
+    0.841,
+    0.041
+   ]
+  },
+  "adj 2+": {
+   "n": 230,
+   "engrave_share": 0.104,
+   "elbereth": [
+    24,
+    0.25,
+    0.208
+   ],
+   "melee first": [
+    206,
+    0.791,
+    0.068
+   ]
+  },
+  "adj 1": {
+   "n": 598,
+   "engrave_share": 0.104,
+   "elbereth": [
+    62,
+    0.29,
+    0.065
+   ],
+   "melee first": [
+    536,
+    0.854,
+    0.037
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 33,
+   "engrave_share": 0.03,
+   "elbereth": [
+    1,
+    1.0,
+    0.0
+   ],
+   "melee first": [
+    32,
+    0.781,
+    0.062
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 272,
+   "engrave_share": 0.206,
+   "elbereth": [
+    56,
+    0.232,
+    0.089
+   ],
+   "melee first": [
+    216,
+    0.81,
+    0.06
+   ]
+  },
+  "rule not met": {
+   "n": 556,
+   "engrave_share": 0.054,
+   "elbereth": [
+    30,
+    0.367,
+    0.133
+   ],
+   "melee first": [
+    526,
+    0.848,
+    0.04
+   ]
+  }
+ },
+ "ascended | elbereth": {
+  "n": 4,
+  "killed": 0.5,
+  "died": 0.0,
+  "speed": {
+   "slower": 0.5,
+   "equal": 0.0,
+   "faster": 0.5
+  },
+  "respects_elbereth": 1.0,
+  "adjacent": {
+   "1": 1.0,
+   "2": 0.0,
+   "3": 0.0
+  },
+  "hp": {
+   "hp <= 1/6": 0.75,
+   "hp 1/6-1/3": 0.25
+  },
+  "hard_monster": 0.0
+ },
+ "ascended | melee first": {
+  "n": 72,
+  "killed": 0.819,
+  "died": 0.0,
+  "speed": {
+   "slower": 0.542,
+   "equal": 0.25,
+   "faster": 0.208
+  },
+  "respects_elbereth": 1.0,
+  "adjacent": {
+   "1": 0.653,
+   "2": 0.125,
+   "3": 0.222
+  },
+  "hp": {
+   "hp <= 1/6": 0.056,
+   "hp 1/6-1/3": 0.944
+  },
+  "hard_monster": 0.069
+ },
+ "ascended | cells": {
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 24,
+   "melee first": 24,
+   "melee first killed": 20,
+   "melee first died": 0
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 12,
+   "melee first": 12,
+   "melee first killed": 10,
+   "melee first died": 0
+  },
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 10,
+   "melee first": 9,
+   "melee first killed": 9,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 8,
+   "melee first": 8,
+   "melee first killed": 6,
+   "melee first died": 0
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 5,
+   "melee first": 5,
+   "melee first killed": 4,
+   "melee first died": 0
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 5,
+   "melee first": 5,
+   "melee first killed": 4,
+   "melee first died": 0
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 3,
+   "elbereth": 2,
+   "elbereth killed": 1,
+   "elbereth died": 0,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | faster | adj 1 | hp <= 1/6": {
+   "n": 2,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | faster | adj 2 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | slower | adj 2 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 0,
+   "melee first died": 0
+  }
+ },
+ "ascended | conditions": {
+  "faster": {
+   "n": 17,
+   "engrave_share": 0.118,
+   "elbereth": [
+    2,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    15,
+    0.867,
+    0.0
+   ]
+  },
+  "not faster": {
+   "n": 59,
+   "engrave_share": 0.034,
+   "elbereth": [
+    2,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    57,
+    0.807,
+    0.0
+   ]
+  },
+  "hard": {
+   "n": 5,
+   "engrave_share": 0.0,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    5,
+    0.8,
+    0.0
+   ]
+  },
+  "not hard": {
+   "n": 71,
+   "engrave_share": 0.056,
+   "elbereth": [
+    4,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    67,
+    0.821,
+    0.0
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 7,
+   "engrave_share": 0.429,
+   "elbereth": [
+    3,
+    0.333,
+    0.0
+   ],
+   "melee first": [
+    4,
+    1.0,
+    0.0
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 69,
+   "engrave_share": 0.014,
+   "elbereth": [
+    1,
+    1.0,
+    0.0
+   ],
+   "melee first": [
+    68,
+    0.809,
+    0.0
+   ]
+  },
+  "adj 2+": {
+   "n": 25,
+   "engrave_share": 0.0,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    25,
+    0.72,
+    0.0
+   ]
+  },
+  "adj 1": {
+   "n": 51,
+   "engrave_share": 0.078,
+   "elbereth": [
+    4,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    47,
+    0.872,
+    0.0
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 0,
+   "engrave_share": null,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    0,
+    null,
+    null
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 25,
+   "engrave_share": 0.16,
+   "elbereth": [
+    4,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    21,
+    0.857,
+    0.0
+   ]
+  },
+  "rule not met": {
+   "n": 51,
+   "engrave_share": 0.0,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    51,
+    0.804,
+    0.0
+   ]
+  }
+ },
+ "ordinary | elbereth": {
+  "n": 65,
+  "killed": 0.246,
+  "died": 0.138,
+  "speed": {
+   "slower": 0.323,
+   "equal": 0.185,
+   "faster": 0.492
+  },
+  "respects_elbereth": 0.985,
+  "adjacent": {
+   "1": 0.646,
+   "2": 0.231,
+   "3": 0.123
+  },
+  "hp": {
+   "hp <= 1/6": 0.062,
+   "hp 1/6-1/3": 0.938
+  },
+  "hard_monster": 0.169
+ },
+ "ordinary | melee first": {
+  "n": 463,
+  "killed": 0.827,
+  "died": 0.067,
+  "speed": {
+   "slower": 0.562,
+   "equal": 0.218,
+   "faster": 0.22
+  },
+  "respects_elbereth": 0.965,
+  "adjacent": {
+   "1": 0.758,
+   "2": 0.136,
+   "3": 0.106
+  },
+  "hp": {
+   "hp <= 1/6": 0.056,
+   "hp 1/6-1/3": 0.944
+  },
+  "hard_monster": 0.035
+ },
+ "ordinary | cells": {
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 198,
+   "melee first": 187,
+   "melee first killed": 159,
+   "melee first died": 7,
+   "elbereth": 11,
+   "elbereth killed": 3,
+   "elbereth died": 2
+  },
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 89,
+   "melee first": 69,
+   "melee first killed": 60,
+   "melee first died": 2,
+   "elbereth": 20,
+   "elbereth killed": 2,
+   "elbereth died": 1
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 70,
+   "melee first": 64,
+   "melee first killed": 52,
+   "melee first died": 6,
+   "elbereth": 6,
+   "elbereth killed": 2,
+   "elbereth died": 1
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 33,
+   "melee first": 30,
+   "melee first killed": 23,
+   "melee first died": 5,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 29,
+   "melee first": 25,
+   "melee first killed": 21,
+   "melee first died": 0,
+   "elbereth": 4,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 22,
+   "melee first": 13,
+   "melee first killed": 9,
+   "melee first died": 3,
+   "elbereth": 9,
+   "elbereth killed": 2,
+   "elbereth died": 3
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 16,
+   "melee first": 13,
+   "melee first killed": 10,
+   "melee first died": 1,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 14,
+   "elbereth": 3,
+   "elbereth killed": 3,
+   "elbereth died": 0,
+   "melee first": 11,
+   "melee first killed": 10,
+   "melee first died": 1
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 14,
+   "melee first": 11,
+   "melee first killed": 8,
+   "melee first died": 1,
+   "elbereth": 3,
+   "elbereth killed": 2,
+   "elbereth died": 0
+  },
+  "ignores | equal | adj 1 | hp 1/6-1/3": {
+   "n": 12,
+   "melee first": 11,
+   "melee first killed": 10,
+   "melee first died": 1,
+   "elbereth": 1,
+   "elbereth killed": 1,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 10,
+   "melee first": 9,
+   "melee first killed": 8,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "ignores | slower | adj 1 | hp 1/6-1/3": {
+   "n": 4,
+   "melee first": 4,
+   "melee first killed": 3,
+   "melee first died": 0
+  },
+  "respects | slower | adj 2 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 3,
+   "melee first died": 0
+  },
+  "respects | faster | adj 1 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 1,
+   "melee first died": 1
+  },
+  "respects | equal | adj 2 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 1,
+   "melee first died": 1
+  },
+  "respects | equal | adj 1 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 2 | hp <= 1/6": {
+   "n": 3,
+   "melee first": 3,
+   "melee first killed": 1,
+   "melee first died": 2
+  },
+  "ignores | equal | adj 3 | hp 1/6-1/3": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | faster | adj 3 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  }
+ },
+ "ordinary | conditions": {
+  "faster": {
+   "n": 134,
+   "engrave_share": 0.239,
+   "elbereth": [
+    32,
+    0.125,
+    0.156
+   ],
+   "melee first": [
+    102,
+    0.804,
+    0.088
+   ]
+  },
+  "not faster": {
+   "n": 394,
+   "engrave_share": 0.084,
+   "elbereth": [
+    33,
+    0.364,
+    0.121
+   ],
+   "melee first": [
+    361,
+    0.834,
+    0.061
+   ]
+  },
+  "hard": {
+   "n": 27,
+   "engrave_share": 0.407,
+   "elbereth": [
+    11,
+    0.182,
+    0.091
+   ],
+   "melee first": [
+    16,
+    0.625,
+    0.062
+   ]
+  },
+  "not hard": {
+   "n": 501,
+   "engrave_share": 0.108,
+   "elbereth": [
+    54,
+    0.259,
+    0.148
+   ],
+   "melee first": [
+    447,
+    0.834,
+    0.067
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 30,
+   "engrave_share": 0.133,
+   "elbereth": [
+    4,
+    0.5,
+    0.0
+   ],
+   "melee first": [
+    26,
+    0.654,
+    0.192
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 498,
+   "engrave_share": 0.122,
+   "elbereth": [
+    61,
+    0.23,
+    0.148
+   ],
+   "melee first": [
+    437,
+    0.838,
+    0.059
+   ]
+  },
+  "adj 2+": {
+   "n": 135,
+   "engrave_share": 0.17,
+   "elbereth": [
+    23,
+    0.261,
+    0.217
+   ],
+   "melee first": [
+    112,
+    0.786,
+    0.116
+   ]
+  },
+  "adj 1": {
+   "n": 393,
+   "engrave_share": 0.107,
+   "elbereth": [
+    42,
+    0.238,
+    0.095
+   ],
+   "melee first": [
+    351,
+    0.84,
+    0.051
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 17,
+   "engrave_share": 0.059,
+   "elbereth": [
+    1,
+    1.0,
+    0.0
+   ],
+   "melee first": [
+    16,
+    0.875,
+    0.062
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 172,
+   "engrave_share": 0.233,
+   "elbereth": [
+    40,
+    0.2,
+    0.125
+   ],
+   "melee first": [
+    132,
+    0.773,
+    0.091
+   ]
+  },
+  "rule not met": {
+   "n": 356,
+   "engrave_share": 0.07,
+   "elbereth": [
+    25,
+    0.32,
+    0.16
+   ],
+   "melee first": [
+    331,
+    0.849,
+    0.057
+   ]
+  }
+ },
+ "tb | elbereth": {
+  "n": 685,
+  "killed": 0.155,
+  "died": 0.174,
+  "speed": {
+   "slower": 0.343,
+   "equal": 0.264,
+   "faster": 0.393
+  },
+  "respects_elbereth": 0.968,
+  "adjacent": {
+   "1": 0.596,
+   "2": 0.244,
+   "3": 0.161
+  },
+  "hp": {
+   "hp <= 1/6": 0.109,
+   "hp 1/6-1/3": 0.891
+  },
+  "hard_monster": 0.038
+ },
+ "tb | melee first": {
+  "n": 123,
+  "killed": 0.577,
+  "died": 0.325,
+  "speed": {
+   "slower": 0.374,
+   "equal": 0.285,
+   "faster": 0.341
+  },
+  "respects_elbereth": 0.894,
+  "adjacent": {
+   "1": 0.699,
+   "2": 0.187,
+   "3": 0.114
+  },
+  "hp": {
+   "hp <= 1/6": 0.016,
+   "hp 1/6-1/3": 0.984
+  },
+  "hard_monster": 0.106
+ },
+ "tb | cells": {
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 185,
+   "elbereth": 157,
+   "elbereth killed": 26,
+   "elbereth died": 18,
+   "melee first": 28,
+   "melee first killed": 13,
+   "melee first died": 10
+  },
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 151,
+   "elbereth": 119,
+   "elbereth killed": 17,
+   "elbereth died": 9,
+   "melee first": 32,
+   "melee first killed": 17,
+   "melee first died": 14
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 92,
+   "elbereth": 79,
+   "elbereth killed": 7,
+   "elbereth died": 14,
+   "melee first": 13,
+   "melee first killed": 7,
+   "melee first died": 6
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 67,
+   "elbereth": 59,
+   "elbereth killed": 14,
+   "elbereth died": 12,
+   "melee first": 8,
+   "melee first killed": 2,
+   "melee first died": 1
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 52,
+   "elbereth": 43,
+   "elbereth killed": 8,
+   "elbereth died": 5,
+   "melee first": 9,
+   "melee first killed": 7,
+   "melee first died": 2
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 42,
+   "melee first": 4,
+   "melee first killed": 3,
+   "melee first died": 1,
+   "elbereth": 38,
+   "elbereth killed": 7,
+   "elbereth died": 7
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 42,
+   "melee first": 6,
+   "melee first killed": 4,
+   "melee first died": 1,
+   "elbereth": 36,
+   "elbereth killed": 0,
+   "elbereth died": 6
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 34,
+   "elbereth": 31,
+   "elbereth killed": 5,
+   "elbereth died": 10,
+   "melee first": 3,
+   "melee first killed": 3,
+   "melee first died": 0
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 32,
+   "melee first": 6,
+   "melee first killed": 5,
+   "melee first died": 1,
+   "elbereth": 26,
+   "elbereth killed": 4,
+   "elbereth died": 9
+  },
+  "ignores | equal | adj 1 | hp 1/6-1/3": {
+   "n": 21,
+   "melee first": 8,
+   "melee first killed": 6,
+   "melee first died": 2,
+   "elbereth": 13,
+   "elbereth killed": 7,
+   "elbereth died": 5
+  },
+  "respects | faster | adj 1 | hp <= 1/6": {
+   "n": 19,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0,
+   "elbereth": 18,
+   "elbereth killed": 1,
+   "elbereth died": 5
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 10,
+   "elbereth": 10,
+   "elbereth killed": 0,
+   "elbereth died": 2
+  },
+  "respects | equal | adj 1 | hp <= 1/6": {
+   "n": 10,
+   "elbereth": 10,
+   "elbereth killed": 1,
+   "elbereth died": 1
+  },
+  "respects | slower | adj 2 | hp <= 1/6": {
+   "n": 10,
+   "elbereth": 10,
+   "elbereth killed": 1,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 2 | hp <= 1/6": {
+   "n": 8,
+   "elbereth": 8,
+   "elbereth killed": 1,
+   "elbereth died": 2
+  },
+  "respects | equal | adj 2 | hp <= 1/6": {
+   "n": 7,
+   "elbereth": 7,
+   "elbereth killed": 0,
+   "elbereth died": 4
+  },
+  "respects | faster | adj 3 | hp <= 1/6": {
+   "n": 5,
+   "elbereth": 5,
+   "elbereth killed": 0,
+   "elbereth died": 3
+  },
+  "ignores | slower | adj 1 | hp 1/6-1/3": {
+   "n": 5,
+   "melee first": 3,
+   "melee first killed": 2,
+   "melee first died": 1,
+   "elbereth": 2,
+   "elbereth killed": 2,
+   "elbereth died": 0
+  },
+  "respects | equal | adj 3 | hp <= 1/6": {
+   "n": 4,
+   "elbereth": 4,
+   "elbereth killed": 1,
+   "elbereth died": 2
+  },
+  "ignores | equal | adj 2 | hp 1/6-1/3": {
+   "n": 4,
+   "elbereth": 4,
+   "elbereth killed": 4,
+   "elbereth died": 0
+  },
+  "ignores | equal | adj 3 | hp 1/6-1/3": {
+   "n": 3,
+   "elbereth": 2,
+   "elbereth killed": 0,
+   "elbereth died": 1,
+   "melee first": 1,
+   "melee first killed": 0,
+   "melee first died": 1
+  },
+  "respects | slower | adj 3 | hp <= 1/6": {
+   "n": 3,
+   "elbereth": 3,
+   "elbereth killed": 0,
+   "elbereth died": 2
+  },
+  "ignores | slower | adj 3 | hp 1/6-1/3": {
+   "n": 1,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "ignores | equal | adj 1 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  }
+ },
+ "tb | conditions": {
+  "faster": {
+   "n": 311,
+   "engrave_share": 0.865,
+   "elbereth": [
+    269,
+    0.16,
+    0.149
+   ],
+   "melee first": [
+    42,
+    0.571,
+    0.31
+   ]
+  },
+  "not faster": {
+   "n": 497,
+   "engrave_share": 0.837,
+   "elbereth": [
+    416,
+    0.151,
+    0.19
+   ],
+   "melee first": [
+    81,
+    0.58,
+    0.333
+   ]
+  },
+  "hard": {
+   "n": 39,
+   "engrave_share": 0.667,
+   "elbereth": [
+    26,
+    0.038,
+    0.385
+   ],
+   "melee first": [
+    13,
+    0.077,
+    0.923
+   ]
+  },
+  "not hard": {
+   "n": 769,
+   "engrave_share": 0.857,
+   "elbereth": [
+    659,
+    0.159,
+    0.165
+   ],
+   "melee first": [
+    110,
+    0.636,
+    0.255
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 77,
+   "engrave_share": 0.974,
+   "elbereth": [
+    75,
+    0.067,
+    0.293
+   ],
+   "melee first": [
+    2,
+    1.0,
+    0.0
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 731,
+   "engrave_share": 0.834,
+   "elbereth": [
+    610,
+    0.166,
+    0.159
+   ],
+   "melee first": [
+    121,
+    0.57,
+    0.331
+   ]
+  },
+  "adj 2+": {
+   "n": 314,
+   "engrave_share": 0.882,
+   "elbereth": [
+    277,
+    0.162,
+    0.235
+   ],
+   "melee first": [
+    37,
+    0.649,
+    0.189
+   ]
+  },
+  "adj 1": {
+   "n": 494,
+   "engrave_share": 0.826,
+   "elbereth": [
+    408,
+    0.15,
+    0.132
+   ],
+   "melee first": [
+    86,
+    0.547,
+    0.384
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 35,
+   "engrave_share": 0.629,
+   "elbereth": [
+    22,
+    0.591,
+    0.318
+   ],
+   "melee first": [
+    13,
+    0.692,
+    0.308
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 377,
+   "engrave_share": 0.87,
+   "elbereth": [
+    328,
+    0.143,
+    0.183
+   ],
+   "melee first": [
+    49,
+    0.49,
+    0.408
+   ]
+  },
+  "rule not met": {
+   "n": 431,
+   "engrave_share": 0.828,
+   "elbereth": [
+    357,
+    0.165,
+    0.165
+   ],
+   "melee first": [
+    74,
+    0.635,
+    0.27
+   ]
+  }
+ },
+ "st1on | elbereth": {
+  "n": 23,
+  "killed": 0.174,
+  "died": 0.261,
+  "speed": {
+   "slower": 0.565,
+   "equal": 0.261,
+   "faster": 0.174
+  },
+  "respects_elbereth": 1.0,
+  "adjacent": {
+   "1": 0.435,
+   "2": 0.174,
+   "3": 0.391
+  },
+  "hp": {
+   "hp <= 1/6": 0.13,
+   "hp 1/6-1/3": 0.87
+  },
+  "hard_monster": 0.13
+ },
+ "st1on | melee first": {
+  "n": 14,
+  "killed": 0.714,
+  "died": 0.214,
+  "speed": {
+   "slower": 0.0,
+   "equal": 0.429,
+   "faster": 0.571
+  },
+  "respects_elbereth": 0.929,
+  "adjacent": {
+   "1": 0.643,
+   "2": 0.286,
+   "3": 0.071
+  },
+  "hp": {
+   "hp <= 1/6": 0.214,
+   "hp 1/6-1/3": 0.786
+  },
+  "hard_monster": 0.071
+ },
+ "st1on | cells": {
+  "respects | slower | adj 1 | hp 1/6-1/3": {
+   "n": 6,
+   "elbereth": 6,
+   "elbereth killed": 2,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 1 | hp 1/6-1/3": {
+   "n": 5,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0,
+   "melee first": 4,
+   "melee first killed": 4,
+   "melee first died": 0
+  },
+  "respects | equal | adj 1 | hp 1/6-1/3": {
+   "n": 4,
+   "melee first": 3,
+   "melee first killed": 0,
+   "melee first died": 2,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | slower | adj 3 | hp 1/6-1/3": {
+   "n": 4,
+   "elbereth": 4,
+   "elbereth killed": 2,
+   "elbereth died": 1
+  },
+  "respects | equal | adj 2 | hp 1/6-1/3": {
+   "n": 3,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0,
+   "elbereth": 2,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 2 | hp 1/6-1/3": {
+   "n": 3,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0,
+   "melee first": 2,
+   "melee first killed": 2,
+   "melee first died": 0
+  },
+  "respects | equal | adj 1 | hp <= 1/6": {
+   "n": 2,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | equal | adj 3 | hp 1/6-1/3": {
+   "n": 2,
+   "elbereth": 2,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 3 | hp 1/6-1/3": {
+   "n": 2,
+   "elbereth": 2,
+   "elbereth killed": 0,
+   "elbereth died": 1
+  },
+  "respects | faster | adj 3 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | slower | adj 3 | hp <= 1/6": {
+   "n": 1,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | slower | adj 2 | hp 1/6-1/3": {
+   "n": 1,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "ignores | equal | adj 1 | hp 1/6-1/3": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 1,
+   "melee first died": 0
+  },
+  "respects | slower | adj 1 | hp <= 1/6": {
+   "n": 1,
+   "elbereth": 1,
+   "elbereth killed": 0,
+   "elbereth died": 0
+  },
+  "respects | faster | adj 2 | hp <= 1/6": {
+   "n": 1,
+   "melee first": 1,
+   "melee first killed": 0,
+   "melee first died": 1
+  }
+ },
+ "st1on | conditions": {
+  "faster": {
+   "n": 12,
+   "engrave_share": 0.333,
+   "elbereth": [
+    4,
+    0.0,
+    0.25
+   ],
+   "melee first": [
+    8,
+    0.875,
+    0.125
+   ]
+  },
+  "not faster": {
+   "n": 25,
+   "engrave_share": 0.76,
+   "elbereth": [
+    19,
+    0.211,
+    0.263
+   ],
+   "melee first": [
+    6,
+    0.5,
+    0.333
+   ]
+  },
+  "hard": {
+   "n": 4,
+   "engrave_share": 0.75,
+   "elbereth": [
+    3,
+    0.0,
+    0.333
+   ],
+   "melee first": [
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "not hard": {
+   "n": 33,
+   "engrave_share": 0.606,
+   "elbereth": [
+    20,
+    0.2,
+    0.25
+   ],
+   "melee first": [
+    13,
+    0.769,
+    0.231
+   ]
+  },
+  "hp <= 1/6": {
+   "n": 6,
+   "engrave_share": 0.5,
+   "elbereth": [
+    3,
+    0.0,
+    0.333
+   ],
+   "melee first": [
+    3,
+    0.667,
+    0.333
+   ]
+  },
+  "hp 1/6-1/3": {
+   "n": 31,
+   "engrave_share": 0.645,
+   "elbereth": [
+    20,
+    0.2,
+    0.25
+   ],
+   "melee first": [
+    11,
+    0.727,
+    0.182
+   ]
+  },
+  "adj 2+": {
+   "n": 18,
+   "engrave_share": 0.722,
+   "elbereth": [
+    13,
+    0.154,
+    0.231
+   ],
+   "melee first": [
+    5,
+    0.8,
+    0.2
+   ]
+  },
+  "adj 1": {
+   "n": 19,
+   "engrave_share": 0.526,
+   "elbereth": [
+    10,
+    0.2,
+    0.3
+   ],
+   "melee first": [
+    9,
+    0.667,
+    0.222
+   ]
+  },
+  "ignores Elbereth": {
+   "n": 1,
+   "engrave_share": 0.0,
+   "elbereth": [
+    0,
+    null,
+    null
+   ],
+   "melee first": [
+    1,
+    1.0,
+    0.0
+   ]
+  },
+  "rule: respects and (faster or hard or hp <= 1/6)": {
+   "n": 18,
+   "engrave_share": 0.444,
+   "elbereth": [
+    8,
+    0.0,
+    0.25
+   ],
+   "melee first": [
+    10,
+    0.8,
+    0.1
+   ]
+  },
+  "rule not met": {
+   "n": 19,
+   "engrave_share": 0.789,
+   "elbereth": [
+    15,
+    0.267,
+    0.267
+   ],
+   "melee first": [
+    4,
+    0.5,
+    0.5
+   ]
+  }
+ }
+}
