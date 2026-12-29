@@ -49,7 +49,7 @@ Down:
 
 ### Sokoban costs Luck {#sokoban-costs-luck}
 
-Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one. With no stone or a blessed one the points wear off in 600 turns each, so a slip costs little. With an uncursed stone they never do.
+Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one. Each point wears off in 600 turns, unless you carry a luckstone that is not blessed.
 
 ### Knowing your Luck {#knowing-your-luck}
 
