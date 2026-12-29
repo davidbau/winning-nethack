@@ -7357,8 +7357,8 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 .priceid input[type=text]{font:inherit;font-size:15px;padding:2px 6px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;flex:1 1 10em;min-width:8em}
 .priceid .pi-more{font:inherit;font-size:14px;padding:2px 8px;border:1px solid #c4a882;background:#f5f0e8;color:#6b2c2c;cursor:pointer;border-radius:3px}
 .priceid #pi-r2 .pi-wrap button{font-size:13px;padding:1px 6px;margin:0 2px 3px 0}
-.priceid #pi-r0{display:flex}.priceid .pi-cls{display:flex;flex-wrap:nowrap;width:100%}
-.priceid .pi-cls button{flex:1 1 auto;font-size:13px;padding:3px 0;margin:0 0 0 -1px;border-radius:0;white-space:nowrap}.priceid .pi-cls button:first-child{margin:0;border-radius:3px 0 0 3px}.priceid .pi-cls button:last-child{border-radius:0 3px 3px 0}
+.priceid #pi-r0{display:flex}.priceid .pi-cls{display:flex;flex-wrap:nowrap;width:100%;gap:3px}
+.priceid .pi-cls button{flex:1 1 auto;font-size:13px;padding:3px 0;margin:0;border-radius:3px;white-space:nowrap}
 .priceid .pi-dim{opacity:.4}
 .priceid .pi-h{display:block;color:#6b6358;font-size:13px;line-height:1.3;margin-top:1px}
 .priceid td.pi-n{white-space:nowrap;width:5.5em}
