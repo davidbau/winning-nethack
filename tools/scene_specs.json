@@ -146,12 +146,12 @@
   "mode": "range",
   "ranges": [
    [
-    2909,
-    2934
+    2904,
+    2935
    ],
    [
-    3123,
-    3133
+    3118,
+    3136
    ]
   ],
   "max": 9999,
@@ -159,7 +159,7 @@
   "d_prompt": 1.0,
   "d_walk": 0.09,
   "d_end": 1.2,
-  "caption": "To travel to the downstairs, type _ then > then a period. The hero gets there in 17 turns.",
+  "caption": "To go to a staircase, type _, then < or >, then a period. The hero walks there by the shortest path and takes the stairs: 17 turns for the second trip.",
   "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back.",
   "d_msg": 1.0
  },
@@ -204,29 +204,14 @@
   "d_end": 2.0
  },
  {
-  "id": "medusa-reflection",
-  "chapter": "17-medusa",
-  "piece": "Arakanox-1797819077-2026-12-22.03_33_27.976.ttyrec",
-  "t_lo": 46860,
-  "t_hi": 46900,
-  "mode": "anim",
-  "key": "reflected|turned to stone|Medusa",
-  "before": 5,
-  "after": 3,
-  "max": 10,
-  "caption": "Reflection turns Medusa's gaze back on her.",
-  "alt": "Animation of Medusa being turned to stone by her own reflected gaze.",
-  "gap": 0.05
- },
- {
   "id": "pet-wait",
   "chapter": "02b-pet",
   "piece": "Nestorix-1785227214.ttyrec",
   "mode": "range",
   "ranges": [
    [
-    788,
-    808
+    772,
+    818
    ]
   ],
   "max": 9999,
@@ -234,7 +219,7 @@
   "d_prompt": 0.5,
   "d_walk": 0.5,
   "d_end": 1.5,
-  "caption": "The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.",
+  "caption": "Travel to the stairs, then wait there until the dog is next to you before going down: the dog arrives on the next level beside the hero.",
   "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog.",
   "d_msg": 1.0
  },
@@ -245,12 +230,12 @@
   "mode": "range",
   "ranges": [
    [
-    235,
-    257
+    218,
+    258
    ],
    [
-    357,
-    365
+    344,
+    372
    ]
   ],
   "max": 9999,
@@ -258,7 +243,7 @@
   "d_prompt": 0.7,
   "d_walk": 0.45,
   "d_end": 1.5,
-  "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.",
+  "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed. Later the same dog picks up a dropped crystal helmet, which is not cursed, and the hero wears it.",
   "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet.",
   "d_msg": 1.0
  },
@@ -269,8 +254,8 @@
   "mode": "range",
   "ranges": [
    [
-    511,
-    545
+    494,
+    548
    ]
   ],
   "max": 9999,
@@ -278,7 +263,7 @@
   "d_prompt": 0.7,
   "d_walk": 0.45,
   "d_end": 1.5,
-  "caption": "The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.",
+  "caption": "The hero drops books and waits at the shop door. The kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.",
   "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero, then repeats with a spellbook.",
   "d_msg": 1.0
  },
@@ -289,8 +274,8 @@
   "mode": "range",
   "ranges": [
    [
-    1404,
-    1432
+    1398,
+    1442
    ]
   ],
   "max": 9999,
@@ -298,7 +283,7 @@
   "d_prompt": 0.7,
   "d_walk": 0.5,
   "d_end": 1.5,
-  "caption": "The hero meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.",
+  "caption": "The hero comes down the stairs and meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.",
   "alt": "Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph.",
   "d_msg": 1.0
  },
@@ -309,16 +294,12 @@
   "mode": "range",
   "ranges": [
    [
-    20706,
-    20707
+    20704,
+    20711
    ],
    [
-    21318,
-    21322
-   ],
-   [
-    21329,
-    21343
+    21314,
+    21346
    ]
   ],
   "max": 9999,
@@ -326,7 +307,7 @@
   "d_prompt": 1.4,
   "d_walk": 0.45,
   "d_end": 1.8,
-  "caption": "On the Astral Plane the hero first looks at the high altar of Anu (lawful), the wrong one for a neutral. A few turns later the hero stands on the neutral altar of Ishtar, the right one, and offers the Amulet of Yendor.",
+  "caption": "On the Astral Plane the hero first stands on the high altar of Anu (lawful), the wrong one for a neutral. A few turns later the hero stands on the neutral altar of Ishtar, the right one, and offers the Amulet of Yendor: the hero ascends.",
   "alt": "Animation of a neutral hero on the Astral Plane: the message says there is a high altar to Anu (lawful), then later the hero is on the high altar to Ishtar (neutral), offers the Amulet of Yendor, and an invisible choir sings.",
   "d_msg": 1.0
  },

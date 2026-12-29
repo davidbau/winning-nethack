@@ -12,8 +12,8 @@ def fig(m):
 # animation playhead. Check the text too, so recutting a clip cannot
 # silently substitute the wrong move. Indices are zero-based.
 paper = {
-    'travel': [(22, 'T:1110'), (28, 'T:1127')],
-    'pet-between': [(8, 'You swap places with Sirius.'), (13, 'Sirius bites the wood nymph.')],
+    'travel': [(26, 'T:1110'), (38, 'T:1127')],
+    'pet-between': [(12, 'You swap places with Sirius.'), (17, 'Sirius bites the wood nymph.')],
     'elbereth': [(15, 'here? Elbereth'), (17, 'The kobold turns to flee.')],
     'pet-theft': [(12, 'The kitten picks up'), (27, 'A - a scroll labeled')],
     'credit-cloning': [(97, 'established 730 zorkmids credit'), (134, 'cat drops a bag')],
@@ -23,7 +23,7 @@ paper = {
     'holy-water-altar': [(4, '9 uncursed clear potions'), (21, 'glow light blue')],
     'marker-write': [(22, 'write? magic mapping'), (31, 'A map coalesces')],
     'polypile': [(34, 'wand called polymorph'), (39, 'shuddering vibrations')],
-    'astral-altars': [(1, 'high altar to Anu (lawful)'), (5, 'high altar to Ishtar (neutral)')],
+    'astral-altars': [(2, 'high altar to Anu (lawful)'), (14, 'high altar to Ishtar (neutral)')],
     'takauji': [(11, 'Ashikaga Takauji picks up'), (17, 'You kill Ashikaga Takauji!')],
 }
 
