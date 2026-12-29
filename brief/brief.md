@@ -7538,18 +7538,21 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
     if(!R.groups.length){
       out.innerHTML='<p class="pi-sum">No unidentified '+(st.cls=='any'?'object':st.cls)+' '+(st.mode=='buy'?'is quoted':'draws an offer of')+' '+price+' at these settings.</p><p class="pi-note">Check Charisma, the extra third, '+(st.mode=='buy'?'the enchantment of armor, ':'the number sold, ')+'and whether the type is already identified (an identified type shows its name).</p>';return;}
     h+='<p class="pi-sum">'+(st.mode=='buy'?(f[0]==f[1]?'Charisma '+cha+' leaves the base as it is':'Charisma '+cha+' scales the base by '+fs)+(extra?', and the extra third applies':'')+'. ':'He pays half the base'+(extra?' (a third for you)':'')+'. ')+R.groups.length+' possible base price'+(R.groups.length>1?'s':'')+'.</p>';
-    h+='<table><tr><th>Base</th><th>Chance</th><th>Could be</th></tr>';
+    var rows=[];
     R.groups.forEach(function(G){
       var how=G.items.reduce(function(a,i){for(var k in i.hows)a[k]=(a[k]||0)+i.hows[k];return a;},{}),note='';
-      if(st.mode=='buy'&&!G.label)note=how['a third more']&&!how.plain?'this object is the one in four with the third added':how['a third more']?'plain, or with the third added':'';
-      if(st.mode=='sell'&&!G.label)note=how['three quarters']&&!how.plain?'a shopkeeper who pays three quarters on unidentified goods':how['three quarters']?'':'';
-      h+='<tr><td class="pi-b">'+(G.label?'3 to 8':G.base)+'</td><td class="pi-p"><span class="pi-bar" style="width:'+Math.max(2,Math.round(44*G.p))+'px"></span>'+pct(G.p)+'</td><td>';
-      h+=G.items.slice(0,14).map(function(i){var n=i.name.replace(/^(scroll|potion|wand|ring|amulet|spellbook) of /,'').replace(/^worthless piece of /,'worthless ');return '<span class="pi-it">'+esc(n)+' <span>'+pct(i.p/G.p)+'</span></span>';}).join(', ');
-      if(G.items.length>14)h+=', and '+(G.items.length-14)+' more';
-      if(note)h+='<div class="pi-note">'+note+'</div>';
-      h+='</td></tr>';
+      if(st.mode=='buy'&&!G.label)note=how['a third more']&&!how.plain?'with the third added':how['a third more']?'plain or with the third added':'';
+      if(st.mode=='sell'&&!G.label)note=how['three quarters']&&!how.plain?'three-quarters payer':'';
+      G.items.forEach(function(i){rows.push({p:i.p,name:(st.cls=='any'&&/^(scroll|potion|wand|ring|amulet|spellbook)$/.test(i.cls)?i.cls+' of '+i.name:i.name.replace(/^(scroll|potion|wand|ring|amulet|spellbook) of /,'')).replace(/^worthless piece of /,'worthless '),base:G.label?'3 to 8':G.base,note:note});});
     });
-    h+='</table><p class="pi-note">Chance is the share among everything that fits; the percentage by each name is its share within that base price. '+(st.mode=='buy'?'Enter the price of one object.':'He may pay less if his purse is short, or offer credit at nine tenths.')+'</p>';
+    rows.sort(function(a,b){return b.p-a.p;});
+    h+='<table><tr><th>Chance</th><th>Could be</th><th>Base</th></tr>';
+    rows.slice(0,15).forEach(function(r){
+      h+='<tr><td class="pi-p"><span class="pi-bar" style="width:'+Math.max(2,Math.round(44*r.p/rows[0].p))+'px"></span>'+pct(r.p)+'</td><td>'+esc(r.name)+'</td><td class="pi-b">'+r.base+(r.note?' <span class="pi-note">('+r.note+')</span>':'')+'</td></tr>';
+    });
+    h+='</table>';
+    if(rows.length>15)h+='<p class="pi-note">And '+(rows.length-15)+' more, each under '+pct(rows[14].p)+'.</p>';
+    h+='<p class="pi-note">Chance is the share of everything that could produce this price, counting how common each base price and each item are. '+(st.mode=='buy'?'Enter the price of one object.':'He may pay less if his purse is short, or offer credit at nine tenths.')+'</p>';
     out.innerHTML=h;
   }
   build();
