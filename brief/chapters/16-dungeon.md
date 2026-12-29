@@ -23,7 +23,7 @@ The Gnomish Mines is the first branch you meet: a second down staircase on Dlvl 
 
 The map above also shows the branches you do not have to visit. The Quest portal level is Dlvl 11 to 16. Fort Ludios is reached by a magic portal inside a vault somewhere from Dlvl 11 down to Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
 
-### Mines first, Sokoban later {#how-ascenders-move-between-branches}
+### Mines first, Sokoban later, Mines later again {#how-ascenders-move-between-branches}
 
 Almost every ascender visits the Mines first: they enter at about turn 1,200 and reach Minetown at about 3,500. Sokoban comes later, at about turn 9,500. Hardly anyone does Sokoban before the Mines (about 1 in 100).
 
