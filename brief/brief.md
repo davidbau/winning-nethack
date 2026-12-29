@@ -3388,8 +3388,8 @@ Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth))
 
 Up:
 
-- Sacrificing at a co-aligned altar ([Altars](#altars)).
-- Throwing an identified valuable gem to a co-aligned unicorn: +5. Ascenders seldom do it.
+- Sacrificing at a co-aligned altar. This is important for ascenders: see [Altars](#altars).
+- Throwing a known gemstone to a co-aligned unicorn: +5. Ascenders seldom bother.
 
 Down:
 
