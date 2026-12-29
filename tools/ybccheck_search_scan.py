@@ -215,8 +215,8 @@ def scan_game(S):
     return dict(dturns=dict(dturns), stays=out_stays, finds=finds, episodes=eps, engr=engr)
 
 
-def main():
-    outf = sys.argv[1]
+def build_games():
+    """the cohort and de-duplication: {(name,start): (kind, [(first_T, jsonl path, layout class)])}, drop counts, capped-account count"""
     rows = []
     for l in open(XLOG, errors='replace'):
         d = dict(kv.split('=', 1) for kv in l.rstrip('\n').split('\t') if '=' in kv)
@@ -263,6 +263,12 @@ def main():
             if (name, start) in games:
                 drop['ord also strong'] += 1; continue
             games.setdefault((name, start), ('ordinary', []))[1].append((0, p, 'curses' if cls == 'curses' else 'tty'))
+    return games, drop, len(skip), X
+
+
+def main():
+    outf = sys.argv[1]
+    games, drop, nskip, X = build_games()
     res = []
     for (name, start), (kind, ps) in games.items():
         ps.sort()
@@ -271,7 +277,7 @@ def main():
         g = scan_game(S)
         g.update(name=name, start=start, kind=kind, role=r.get('role'), turns=int(r['turns']), n_pieces=len(ps), layouts=sorted({c for _, _, c in ps}))
         res.append(g)
-    json.dump(dict(games=res, excluded=dict(drop), capped_accounts=len(skip)), open(outf, 'w'), separators=(',', ':'))
+    json.dump(dict(games=res, excluded=dict(drop), capped_accounts=nskip), open(outf, 'w'), separators=(',', ':'))
     print(len(res), 'games', len({g['name'] for g in res}), 'accounts', dict(drop))
 
 

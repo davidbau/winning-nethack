@@ -1,0 +1,4579 @@
+{
+ "blank_min": 150,
+ "coverage": {
+  "strong|games": 546,
+  "strong|3+|spots": 2586,
+  "strong|3+|mapped": 1768,
+  "strong|1-2|spots": 269,
+  "strong|1-2|mapped": 180,
+  "ordinary|games": 298,
+  "ordinary|3+|spots": 1538,
+  "ordinary|3+|mapped": 1305,
+  "ordinary|1-2|spots": 304,
+  "ordinary|1-2|mapped": 273
+ },
+ "bias": {
+  "strong": {
+   "mapped": {
+    "spots": 1768,
+    "found": 546,
+    "found_pct": 30.9,
+    "found15": 511,
+    "found15_pct": 28.9,
+    "found30": 534,
+    "found30_pct": 30.2,
+    "effort": {
+     "n": 1768,
+     "q1": 4.0,
+     "median": 15.0,
+     "q3": 57.25
+    },
+    "effort_unfound": {
+     "n": 1222,
+     "q1": 12.25,
+     "median": 31.0,
+     "q3": 100.0
+    },
+    "effort_found": {
+     "n": 546,
+     "q1": 1.0,
+     "median": 3.0,
+     "q3": 5.0
+    },
+    "accounts": 74
+   },
+   "unmapped": {
+    "spots": 818,
+    "found": 222,
+    "found_pct": 27.1,
+    "found15": 213,
+    "found15_pct": 26.0,
+    "found30": 218,
+    "found30_pct": 26.7,
+    "effort": {
+     "n": 818,
+     "q1": 2.0,
+     "median": 10.0,
+     "q3": 22.0
+    },
+    "effort_unfound": {
+     "n": 596,
+     "q1": 5.0,
+     "median": 11.0,
+     "q3": 37.25
+    },
+    "effort_found": {
+     "n": 222,
+     "q1": 1.0,
+     "median": 3.0,
+     "q3": 6.0
+    },
+    "accounts": 38
+   }
+  },
+  "ordinary": {
+   "mapped": {
+    "spots": 1305,
+    "found": 365,
+    "found_pct": 28.0,
+    "found15": 329,
+    "found15_pct": 25.2,
+    "found30": 354,
+    "found30_pct": 27.1,
+    "effort": {
+     "n": 1305,
+     "q1": 7.0,
+     "median": 18,
+     "q3": 45.0
+    },
+    "effort_unfound": {
+     "n": 940,
+     "q1": 12.0,
+     "median": 22.0,
+     "q3": 66.0
+    },
+    "effort_found": {
+     "n": 365,
+     "q1": 2.0,
+     "median": 4,
+     "q3": 9.0
+    },
+    "accounts": 71
+   },
+   "unmapped": {
+    "spots": 233,
+    "found": 44,
+    "found_pct": 18.9,
+    "found15": 42,
+    "found15_pct": 18.0,
+    "found30": 43,
+    "found30_pct": 18.5,
+    "effort": {
+     "n": 233,
+     "q1": 6.0,
+     "median": 20,
+     "q3": 41.0
+    },
+    "effort_unfound": {
+     "n": 189,
+     "q1": 10.0,
+     "median": 20,
+     "q3": 60.0
+    },
+    "effort_found": {
+     "n": 44,
+     "q1": 2.0,
+     "median": 3.0,
+     "q3": 5.25
+    },
+    "accounts": 25
+   }
+  }
+ },
+ "context": {
+  "3+": {
+   "strong": {
+    "overall": {
+     "spots": 1768,
+     "found": 546,
+     "found_pct": 30.9,
+     "found15": 511,
+     "found15_pct": 28.9,
+     "found30": 534,
+     "found30_pct": 30.2,
+     "effort": {
+      "n": 1768,
+      "q1": 4.0,
+      "median": 15.0,
+      "q3": 57.25
+     },
+     "effort_unfound": {
+      "n": 1222,
+      "q1": 12.25,
+      "median": 31.0,
+      "q3": 100.0
+     },
+     "effort_found": {
+      "n": 546,
+      "q1": 1.0,
+      "median": 3.0,
+      "q3": 5.0
+     },
+     "accounts": 74
+    },
+    "dead end": {
+     "spots": 211,
+     "found": 166,
+     "found_pct": 78.7,
+     "found15": 160,
+     "found15_pct": 75.8,
+     "found30": 166,
+     "found30_pct": 78.7,
+     "effort": {
+      "n": 211,
+      "q1": 1.0,
+      "median": 3,
+      "q3": 9.0
+     },
+     "effort_unfound": {
+      "n": 45,
+      "q1": 10.0,
+      "median": 16,
+      "q3": 22.0
+     },
+     "effort_found": {
+      "n": 166,
+      "q1": 1.0,
+      "median": 2.0,
+      "q3": 5.0
+     },
+     "accounts": 29
+    },
+    "bend / fork": {
+     "spots": 278,
+     "found": 146,
+     "found_pct": 52.5,
+     "found15": 143,
+     "found15_pct": 51.4,
+     "found30": 145,
+     "found30_pct": 52.2,
+     "effort": {
+      "n": 278,
+      "q1": 3.0,
+      "median": 7.0,
+      "q3": 20.0
+     },
+     "effort_unfound": {
+      "n": 132,
+      "q1": 10.0,
+      "median": 20.0,
+      "q3": 65.25
+     },
+     "effort_found": {
+      "n": 146,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 5.0
+     },
+     "accounts": 38
+    },
+    "corridor": {
+     "spots": 12,
+     "found": 1,
+     "found_pct": 8.3,
+     "found15": 1,
+     "found15_pct": 8.3,
+     "found30": 1,
+     "found30_pct": 8.3,
+     "effort": {
+      "n": 12,
+      "q1": 9.0,
+      "median": 15.0,
+      "q3": 86.5
+     },
+     "effort_unfound": {
+      "n": 11,
+      "q1": 11.0,
+      "median": 16,
+      "q3": 91.0
+     },
+     "effort_found": {
+      "n": 1,
+      "q1": 6,
+      "median": 6,
+      "q3": 6
+     },
+     "accounts": 9
+    },
+    "doorway": {
+     "spots": 136,
+     "found": 52,
+     "found_pct": 38.2,
+     "found15": 49,
+     "found15_pct": 36.0,
+     "found30": 52,
+     "found30_pct": 38.2,
+     "effort": {
+      "n": 136,
+      "q1": 3.0,
+      "median": 10.0,
+      "q3": 40.0
+     },
+     "effort_unfound": {
+      "n": 84,
+      "q1": 10.0,
+      "median": 28.0,
+      "q3": 64.75
+     },
+     "effort_found": {
+      "n": 52,
+      "q1": 1.0,
+      "median": 2.0,
+      "q3": 5.0
+     },
+     "accounts": 33
+    },
+    "room wall": {
+     "spots": 744,
+     "found": 144,
+     "found_pct": 19.4,
+     "found15": 130,
+     "found15_pct": 17.5,
+     "found30": 138,
+     "found30_pct": 18.5,
+     "effort": {
+      "n": 744,
+      "q1": 6.75,
+      "median": 20.0,
+      "q3": 73.25
+     },
+     "effort_unfound": {
+      "n": 600,
+      "q1": 13.0,
+      "median": 30.0,
+      "q3": 99.25
+     },
+     "effort_found": {
+      "n": 144,
+      "q1": 1.0,
+      "median": 2.5,
+      "q3": 5.0
+     },
+     "accounts": 59
+    },
+    "room interior": {
+     "spots": 355,
+     "found": 26,
+     "found_pct": 7.3,
+     "found15": 21,
+     "found15_pct": 5.9,
+     "found30": 24,
+     "found30_pct": 6.8,
+     "effort": {
+      "n": 355,
+      "q1": 13.0,
+      "median": 45,
+      "q3": 113.5
+     },
+     "effort_unfound": {
+      "n": 329,
+      "q1": 17.0,
+      "median": 51,
+      "q3": 119.0
+     },
+     "effort_found": {
+      "n": 26,
+      "q1": 1.0,
+      "median": 4.0,
+      "q3": 11.5
+     },
+     "accounts": 34
+    },
+    "enclosed": {
+     "spots": 32,
+     "found": 11,
+     "found_pct": 34.4,
+     "found15": 7,
+     "found15_pct": 21.9,
+     "found30": 8,
+     "found30_pct": 25.0,
+     "effort": {
+      "n": 32,
+      "q1": 11.25,
+      "median": 27.0,
+      "q3": 123.5
+     },
+     "effort_unfound": {
+      "n": 21,
+      "q1": 19.0,
+      "median": 44,
+      "q3": 140.0
+     },
+     "effort_found": {
+      "n": 11,
+      "q1": 2.0,
+      "median": 12,
+      "q3": 30.0
+     },
+     "accounts": 11
+    },
+    "ALL": {
+     "spots": 1768,
+     "found": 546,
+     "found_pct": 30.9,
+     "found15": 511,
+     "found15_pct": 28.9,
+     "found30": 534,
+     "found30_pct": 30.2,
+     "effort": {
+      "n": 1768,
+      "q1": 4.0,
+      "median": 15.0,
+      "q3": 57.25
+     },
+     "effort_unfound": {
+      "n": 1222,
+      "q1": 12.25,
+      "median": 31.0,
+      "q3": 100.0
+     },
+     "effort_found": {
+      "n": 546,
+      "q1": 1.0,
+      "median": 3.0,
+      "q3": 5.0
+     },
+     "accounts": 74
+    }
+   },
+   "ordinary": {
+    "overall": {
+     "spots": 1305,
+     "found": 365,
+     "found_pct": 28.0,
+     "found15": 329,
+     "found15_pct": 25.2,
+     "found30": 354,
+     "found30_pct": 27.1,
+     "effort": {
+      "n": 1305,
+      "q1": 7.0,
+      "median": 18,
+      "q3": 45.0
+     },
+     "effort_unfound": {
+      "n": 940,
+      "q1": 12.0,
+      "median": 22.0,
+      "q3": 66.0
+     },
+     "effort_found": {
+      "n": 365,
+      "q1": 2.0,
+      "median": 4,
+      "q3": 9.0
+     },
+     "accounts": 71
+    },
+    "dead end": {
+     "spots": 165,
+     "found": 131,
+     "found_pct": 79.4,
+     "found15": 115,
+     "found15_pct": 69.7,
+     "found30": 129,
+     "found30_pct": 78.2,
+     "effort": {
+      "n": 165,
+      "q1": 3.0,
+      "median": 7,
+      "q3": 14.0
+     },
+     "effort_unfound": {
+      "n": 34,
+      "q1": 11.75,
+      "median": 20.0,
+      "q3": 32.75
+     },
+     "effort_found": {
+      "n": 131,
+      "q1": 3.0,
+      "median": 5,
+      "q3": 10.0
+     },
+     "accounts": 33
+    },
+    "bend / fork": {
+     "spots": 195,
+     "found": 73,
+     "found_pct": 37.4,
+     "found15": 66,
+     "found15_pct": 33.8,
+     "found30": 71,
+     "found30_pct": 36.4,
+     "effort": {
+      "n": 195,
+      "q1": 6.0,
+      "median": 17,
+      "q3": 38.0
+     },
+     "effort_unfound": {
+      "n": 122,
+      "q1": 17.0,
+      "median": 23.5,
+      "q3": 66.0
+     },
+     "effort_found": {
+      "n": 73,
+      "q1": 2.0,
+      "median": 4,
+      "q3": 10.0
+     },
+     "accounts": 40
+    },
+    "corridor": {
+     "spots": 19,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 19,
+      "q1": 10.0,
+      "median": 20,
+      "q3": 51.0
+     },
+     "effort_unfound": {
+      "n": 19,
+      "q1": 10.0,
+      "median": 20,
+      "q3": 51.0
+     },
+     "effort_found": null,
+     "accounts": 10
+    },
+    "doorway": {
+     "spots": 118,
+     "found": 60,
+     "found_pct": 50.8,
+     "found15": 56,
+     "found15_pct": 47.5,
+     "found30": 59,
+     "found30_pct": 50.0,
+     "effort": {
+      "n": 118,
+      "q1": 4.0,
+      "median": 10.0,
+      "q3": 21.75
+     },
+     "effort_unfound": {
+      "n": 58,
+      "q1": 10.25,
+      "median": 21.0,
+      "q3": 55.0
+     },
+     "effort_found": {
+      "n": 60,
+      "q1": 3.0,
+      "median": 4.0,
+      "q3": 9.0
+     },
+     "accounts": 31
+    },
+    "room wall": {
+     "spots": 587,
+     "found": 76,
+     "found_pct": 12.9,
+     "found15": 72,
+     "found15_pct": 12.3,
+     "found30": 74,
+     "found30_pct": 12.6,
+     "effort": {
+      "n": 587,
+      "q1": 9.0,
+      "median": 20,
+      "q3": 61.5
+     },
+     "effort_unfound": {
+      "n": 511,
+      "q1": 12.0,
+      "median": 22,
+      "q3": 72.5
+     },
+     "effort_found": {
+      "n": 76,
+      "q1": 2.0,
+      "median": 4.0,
+      "q3": 7.0
+     },
+     "accounts": 62
+    },
+    "room interior": {
+     "spots": 198,
+     "found": 15,
+     "found_pct": 7.6,
+     "found15": 15,
+     "found15_pct": 7.6,
+     "found30": 15,
+     "found30_pct": 7.6,
+     "effort": {
+      "n": 198,
+      "q1": 11.0,
+      "median": 20.0,
+      "q3": 57.75
+     },
+     "effort_unfound": {
+      "n": 183,
+      "q1": 14.0,
+      "median": 23,
+      "q3": 72.5
+     },
+     "effort_found": {
+      "n": 15,
+      "q1": 2.0,
+      "median": 4,
+      "q3": 8.0
+     },
+     "accounts": 35
+    },
+    "enclosed": {
+     "spots": 23,
+     "found": 10,
+     "found_pct": 43.5,
+     "found15": 5,
+     "found15_pct": 21.7,
+     "found30": 6,
+     "found30_pct": 26.1,
+     "effort": {
+      "n": 23,
+      "q1": 6.5,
+      "median": 38,
+      "q3": 111.5
+     },
+     "effort_unfound": {
+      "n": 13,
+      "q1": 20.0,
+      "median": 60,
+      "q3": 140.0
+     },
+     "effort_found": {
+      "n": 10,
+      "q1": 3.0,
+      "median": 12.5,
+      "q3": 87.25
+     },
+     "accounts": 10
+    },
+    "ALL": {
+     "spots": 1305,
+     "found": 365,
+     "found_pct": 28.0,
+     "found15": 329,
+     "found15_pct": 25.2,
+     "found30": 354,
+     "found30_pct": 27.1,
+     "effort": {
+      "n": 1305,
+      "q1": 7.0,
+      "median": 18,
+      "q3": 45.0
+     },
+     "effort_unfound": {
+      "n": 940,
+      "q1": 12.0,
+      "median": 22.0,
+      "q3": 66.0
+     },
+     "effort_found": {
+      "n": 365,
+      "q1": 2.0,
+      "median": 4,
+      "q3": 9.0
+     },
+     "accounts": 71
+    }
+   },
+   "share_diff_ci": {
+    "dead end": [
+     -5.1,
+     4.0
+    ],
+    "bend / fork": [
+     -5.9,
+     8.8
+    ],
+    "corridor": [
+     -2.1,
+     0.3
+    ],
+    "doorway": [
+     -5.2,
+     2.5
+    ],
+    "room wall": [
+     -15.5,
+     8.4
+    ],
+    "room interior": [
+     -5.8,
+     16.9
+    ],
+    "enclosed": [
+     -2.0,
+     2.2
+    ],
+    "ALL": null
+   },
+   "flags": {
+    "next to stairs (within 2)": {
+     "strong": {
+      "spots": 117,
+      "found": 20,
+      "found_pct": 17.1,
+      "found15": 17,
+      "found15_pct": 14.5,
+      "found30": 19,
+      "found30_pct": 16.2,
+      "effort": {
+       "n": 117,
+       "q1": 7.0,
+       "median": 22,
+       "q3": 63.0
+      },
+      "effort_unfound": {
+       "n": 97,
+       "q1": 12.0,
+       "median": 33,
+       "q3": 84.0
+      },
+      "effort_found": {
+       "n": 20,
+       "q1": 1.0,
+       "median": 2.5,
+       "q3": 5.0
+      },
+      "accounts": 34
+     },
+     "ordinary": {
+      "spots": 109,
+      "found": 16,
+      "found_pct": 14.7,
+      "found15": 15,
+      "found15_pct": 13.8,
+      "found30": 16,
+      "found30_pct": 14.7,
+      "effort": {
+       "n": 109,
+       "q1": 8.0,
+       "median": 19,
+       "q3": 46.0
+      },
+      "effort_unfound": {
+       "n": 93,
+       "q1": 12.0,
+       "median": 20,
+       "q3": 55.0
+      },
+      "effort_found": {
+       "n": 16,
+       "q1": 1.75,
+       "median": 3.0,
+       "q3": 4.25
+      },
+      "accounts": 32
+     },
+     "share_diff_ci": [
+      -4.0,
+      0.8
+     ]
+    },
+    "facing a large blank region (>= 150 cells)": {
+     "strong": {
+      "spots": 754,
+      "found": 418,
+      "found_pct": 55.4,
+      "found15": 397,
+      "found15_pct": 52.7,
+      "found30": 414,
+      "found30_pct": 54.9,
+      "effort": {
+       "n": 754,
+       "q1": 2.0,
+       "median": 7.0,
+       "q3": 20.0
+      },
+      "effort_unfound": {
+       "n": 336,
+       "q1": 12.0,
+       "median": 20.0,
+       "q3": 50.0
+      },
+      "effort_found": {
+       "n": 418,
+       "q1": 1.0,
+       "median": 3.0,
+       "q3": 5.0
+      },
+      "accounts": 54
+     },
+     "ordinary": {
+      "spots": 630,
+      "found": 288,
+      "found_pct": 45.7,
+      "found15": 261,
+      "found15_pct": 41.4,
+      "found30": 279,
+      "found30_pct": 44.3,
+      "effort": {
+       "n": 630,
+       "q1": 4.0,
+       "median": 11.0,
+       "q3": 23.0
+      },
+      "effort_unfound": {
+       "n": 342,
+       "q1": 12.0,
+       "median": 20.0,
+       "q3": 52.5
+      },
+      "effort_found": {
+       "n": 288,
+       "q1": 2.0,
+       "median": 4.0,
+       "q3": 10.0
+      },
+      "accounts": 61
+     },
+     "share_diff_ci": [
+      -16.0,
+      5.4
+     ]
+    },
+    "facing a very large blank region (>= 300 cells)": {
+     "strong": {
+      "spots": 499,
+      "found": 304,
+      "found_pct": 60.9,
+      "found15": 292,
+      "found15_pct": 58.5,
+      "found30": 301,
+      "found30_pct": 60.3,
+      "effort": {
+       "n": 499,
+       "q1": 2.0,
+       "median": 5,
+       "q3": 16.0
+      },
+      "effort_unfound": {
+       "n": 195,
+       "q1": 12.0,
+       "median": 20,
+       "q3": 46.0
+      },
+      "effort_found": {
+       "n": 304,
+       "q1": 1.0,
+       "median": 3.0,
+       "q3": 5.0
+      },
+      "accounts": 48
+     },
+     "ordinary": {
+      "spots": 419,
+      "found": 228,
+      "found_pct": 54.4,
+      "found15": 207,
+      "found15_pct": 49.4,
+      "found30": 221,
+      "found30_pct": 52.7,
+      "effort": {
+       "n": 419,
+       "q1": 4.0,
+       "median": 10,
+       "q3": 21.5
+      },
+      "effort_unfound": {
+       "n": 191,
+       "q1": 11.5,
+       "median": 20,
+       "q3": 46.5
+      },
+      "effort_found": {
+       "n": 228,
+       "q1": 2.0,
+       "median": 4.0,
+       "q3": 10.0
+      },
+      "accounts": 55
+     },
+     "share_diff_ci": [
+      -12.1,
+      4.8
+     ]
+    },
+    "closet-like pocket (walkable area <= 8 squares)": {
+     "strong": {
+      "spots": 42,
+      "found": 13,
+      "found_pct": 31.0,
+      "found15": 9,
+      "found15_pct": 21.4,
+      "found30": 10,
+      "found30_pct": 23.8,
+      "effort": {
+       "n": 42,
+       "q1": 12.0,
+       "median": 27.0,
+       "q3": 111.0
+      },
+      "effort_unfound": {
+       "n": 29,
+       "q1": 20.0,
+       "median": 44,
+       "q3": 140.0
+      },
+      "effort_found": {
+       "n": 13,
+       "q1": 2.0,
+       "median": 8,
+       "q3": 26.0
+      },
+      "accounts": 16
+     },
+     "ordinary": {
+      "spots": 31,
+      "found": 13,
+      "found_pct": 41.9,
+      "found15": 8,
+      "found15_pct": 25.8,
+      "found30": 9,
+      "found30_pct": 29.0,
+      "effort": {
+       "n": 31,
+       "q1": 5.5,
+       "median": 31,
+       "q3": 80.0
+      },
+      "effort_unfound": {
+       "n": 18,
+       "q1": 27.0,
+       "median": 38.5,
+       "q3": 102.0
+      },
+      "effort_found": {
+       "n": 13,
+       "q1": 3.0,
+       "median": 4,
+       "q3": 49.0
+      },
+      "accounts": 14
+     },
+     "share_diff_ci": [
+      -2.7,
+      2.7
+     ]
+    },
+    "dead end AND large blank region": {
+     "strong": {
+      "spots": 191,
+      "found": 153,
+      "found_pct": 80.1,
+      "found15": 147,
+      "found15_pct": 77.0,
+      "found30": 153,
+      "found30_pct": 80.1,
+      "effort": {
+       "n": 191,
+       "q1": 1.0,
+       "median": 3,
+       "q3": 9.0
+      },
+      "effort_unfound": {
+       "n": 38,
+       "q1": 10.0,
+       "median": 15.5,
+       "q3": 20.0
+      },
+      "effort_found": {
+       "n": 153,
+       "q1": 1.0,
+       "median": 2,
+       "q3": 5.0
+      },
+      "accounts": 28
+     },
+     "ordinary": {
+      "spots": 147,
+      "found": 121,
+      "found_pct": 82.3,
+      "found15": 105,
+      "found15_pct": 71.4,
+      "found30": 119,
+      "found30_pct": 81.0,
+      "effort": {
+       "n": 147,
+       "q1": 3.0,
+       "median": 6,
+       "q3": 13.0
+      },
+      "effort_unfound": {
+       "n": 26,
+       "q1": 11.75,
+       "median": 20.0,
+       "q3": 44.25
+      },
+      "effort_found": {
+       "n": 121,
+       "q1": 3.0,
+       "median": 5,
+       "q3": 10.0
+      },
+      "accounts": 33
+     },
+     "share_diff_ci": [
+      -4.8,
+      4.1
+     ]
+    },
+    "no blank region (< 60 cells) and not a dead end": {
+     "strong": {
+      "spots": 669,
+      "found": 48,
+      "found_pct": 7.2,
+      "found15": 43,
+      "found15_pct": 6.4,
+      "found30": 44,
+      "found30_pct": 6.6,
+      "effort": {
+       "n": 669,
+       "q1": 10.0,
+       "median": 32,
+       "q3": 96.0
+      },
+      "effort_unfound": {
+       "n": 621,
+       "q1": 12.0,
+       "median": 36,
+       "q3": 100.0
+      },
+      "effort_found": {
+       "n": 48,
+       "q1": 1.0,
+       "median": 2.5,
+       "q3": 8.25
+      },
+      "accounts": 61
+     },
+     "ordinary": {
+      "spots": 438,
+      "found": 28,
+      "found_pct": 6.4,
+      "found15": 23,
+      "found15_pct": 5.3,
+      "found30": 27,
+      "found30_pct": 6.2,
+      "effort": {
+       "n": 438,
+       "q1": 11.0,
+       "median": 24.0,
+       "q3": 88.75
+      },
+      "effort_unfound": {
+       "n": 410,
+       "q1": 13.0,
+       "median": 30.0,
+       "q3": 94.5
+      },
+      "effort_found": {
+       "n": 28,
+       "q1": 3.0,
+       "median": 4.0,
+       "q3": 11.0
+      },
+      "accounts": 54
+     },
+     "share_diff_ci": [
+      -5.3,
+      14.2
+     ]
+    }
+   },
+   "groups": {
+    "corridor spots (dead end, bend / fork, straight)": {
+     "strong": {
+      "spots": 501,
+      "found": 313,
+      "found_pct": 62.5,
+      "found15": 304,
+      "found15_pct": 60.7,
+      "found30": 312,
+      "found30_pct": 62.3,
+      "effort": {
+       "n": 501,
+       "q1": 2.0,
+       "median": 5,
+       "q3": 15.0
+      },
+      "effort_unfound": {
+       "n": 188,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 44.5
+      },
+      "effort_found": {
+       "n": 313,
+       "q1": 1.0,
+       "median": 3,
+       "q3": 5.0
+      },
+      "accounts": 41
+     },
+     "ordinary": {
+      "spots": 379,
+      "found": 204,
+      "found_pct": 53.8,
+      "found15": 181,
+      "found15_pct": 47.8,
+      "found30": 200,
+      "found30_pct": 52.8,
+      "effort": {
+       "n": 379,
+       "q1": 4.0,
+       "median": 11,
+       "q3": 22.0
+      },
+      "effort_unfound": {
+       "n": 175,
+       "q1": 15.0,
+       "median": 22,
+       "q3": 59.5
+      },
+      "effort_found": {
+       "n": 204,
+       "q1": 3.0,
+       "median": 5.0,
+       "q3": 10.0
+      },
+      "accounts": 49
+     },
+     "found_diff_ci": [
+      -4.1,
+      22.6
+     ],
+     "found15_diff_ci": [
+      0.0,
+      26.0
+     ],
+     "eff_share": [
+      9.4,
+      27.4
+     ]
+    },
+    "dead end": {
+     "strong": {
+      "spots": 211,
+      "found": 166,
+      "found_pct": 78.7,
+      "found15": 160,
+      "found15_pct": 75.8,
+      "found30": 166,
+      "found30_pct": 78.7,
+      "effort": {
+       "n": 211,
+       "q1": 1.0,
+       "median": 3,
+       "q3": 9.0
+      },
+      "effort_unfound": {
+       "n": 45,
+       "q1": 10.0,
+       "median": 16,
+       "q3": 22.0
+      },
+      "effort_found": {
+       "n": 166,
+       "q1": 1.0,
+       "median": 2.0,
+       "q3": 5.0
+      },
+      "accounts": 29
+     },
+     "ordinary": {
+      "spots": 165,
+      "found": 131,
+      "found_pct": 79.4,
+      "found15": 115,
+      "found15_pct": 69.7,
+      "found30": 129,
+      "found30_pct": 78.2,
+      "effort": {
+       "n": 165,
+       "q1": 3.0,
+       "median": 7,
+       "q3": 14.0
+      },
+      "effort_unfound": {
+       "n": 34,
+       "q1": 11.75,
+       "median": 20.0,
+       "q3": 32.75
+      },
+      "effort_found": {
+       "n": 131,
+       "q1": 3.0,
+       "median": 5,
+       "q3": 10.0
+      },
+      "accounts": 33
+     },
+     "found_diff_ci": [
+      -7.7,
+      7.9
+     ],
+     "found15_diff_ci": [
+      -4.0,
+      16.1
+     ],
+     "eff_share": [
+      1.3,
+      2.6
+     ]
+    },
+    "bend / fork": {
+     "strong": {
+      "spots": 278,
+      "found": 146,
+      "found_pct": 52.5,
+      "found15": 143,
+      "found15_pct": 51.4,
+      "found30": 145,
+      "found30_pct": 52.2,
+      "effort": {
+       "n": 278,
+       "q1": 3.0,
+       "median": 7.0,
+       "q3": 20.0
+      },
+      "effort_unfound": {
+       "n": 132,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 65.25
+      },
+      "effort_found": {
+       "n": 146,
+       "q1": 2.0,
+       "median": 3.0,
+       "q3": 5.0
+      },
+      "accounts": 38
+     },
+     "ordinary": {
+      "spots": 195,
+      "found": 73,
+      "found_pct": 37.4,
+      "found15": 66,
+      "found15_pct": 33.8,
+      "found30": 71,
+      "found30_pct": 36.4,
+      "effort": {
+       "n": 195,
+       "q1": 6.0,
+       "median": 17,
+       "q3": 38.0
+      },
+      "effort_unfound": {
+       "n": 122,
+       "q1": 17.0,
+       "median": 23.5,
+       "q3": 66.0
+      },
+      "effort_found": {
+       "n": 73,
+       "q1": 2.0,
+       "median": 4,
+       "q3": 10.0
+      },
+      "accounts": 40
+     },
+     "found_diff_ci": [
+      -2.6,
+      30.6
+     ],
+     "found15_diff_ci": [
+      0.8,
+      34.2
+     ],
+     "eff_share": [
+      7.6,
+      23.9
+     ]
+    },
+    "doorway": {
+     "strong": {
+      "spots": 136,
+      "found": 52,
+      "found_pct": 38.2,
+      "found15": 49,
+      "found15_pct": 36.0,
+      "found30": 52,
+      "found30_pct": 38.2,
+      "effort": {
+       "n": 136,
+       "q1": 3.0,
+       "median": 10.0,
+       "q3": 40.0
+      },
+      "effort_unfound": {
+       "n": 84,
+       "q1": 10.0,
+       "median": 28.0,
+       "q3": 64.75
+      },
+      "effort_found": {
+       "n": 52,
+       "q1": 1.0,
+       "median": 2.0,
+       "q3": 5.0
+      },
+      "accounts": 33
+     },
+     "ordinary": {
+      "spots": 118,
+      "found": 60,
+      "found_pct": 50.8,
+      "found15": 56,
+      "found15_pct": 47.5,
+      "found30": 59,
+      "found30_pct": 50.0,
+      "effort": {
+       "n": 118,
+       "q1": 4.0,
+       "median": 10.0,
+       "q3": 21.75
+      },
+      "effort_unfound": {
+       "n": 58,
+       "q1": 10.25,
+       "median": 21.0,
+       "q3": 55.0
+      },
+      "effort_found": {
+       "n": 60,
+       "q1": 3.0,
+       "median": 4.0,
+       "q3": 9.0
+      },
+      "accounts": 31
+     },
+     "found_diff_ci": [
+      -31.6,
+      7.5
+     ],
+     "found15_diff_ci": [
+      -29.0,
+      7.0
+     ],
+     "eff_share": [
+      5.2,
+      4.8
+     ]
+    },
+    "room wall": {
+     "strong": {
+      "spots": 744,
+      "found": 144,
+      "found_pct": 19.4,
+      "found15": 130,
+      "found15_pct": 17.5,
+      "found30": 138,
+      "found30_pct": 18.5,
+      "effort": {
+       "n": 744,
+       "q1": 6.75,
+       "median": 20.0,
+       "q3": 73.25
+      },
+      "effort_unfound": {
+       "n": 600,
+       "q1": 13.0,
+       "median": 30.0,
+       "q3": 99.25
+      },
+      "effort_found": {
+       "n": 144,
+       "q1": 1.0,
+       "median": 2.5,
+       "q3": 5.0
+      },
+      "accounts": 59
+     },
+     "ordinary": {
+      "spots": 587,
+      "found": 76,
+      "found_pct": 12.9,
+      "found15": 72,
+      "found15_pct": 12.3,
+      "found30": 74,
+      "found30_pct": 12.6,
+      "effort": {
+       "n": 587,
+       "q1": 9.0,
+       "median": 20,
+       "q3": 61.5
+      },
+      "effort_unfound": {
+       "n": 511,
+       "q1": 12.0,
+       "median": 22,
+       "q3": 72.5
+      },
+      "effort_found": {
+       "n": 76,
+       "q1": 2.0,
+       "median": 4.0,
+       "q3": 7.0
+      },
+      "accounts": 62
+     },
+     "found_diff_ci": [
+      -3.5,
+      18.3
+     ],
+     "found15_diff_ci": [
+      -5.0,
+      16.1
+     ],
+     "eff_share": [
+      57.5,
+      50.9
+     ]
+    },
+    "room interior": {
+     "strong": {
+      "spots": 355,
+      "found": 26,
+      "found_pct": 7.3,
+      "found15": 21,
+      "found15_pct": 5.9,
+      "found30": 24,
+      "found30_pct": 6.8,
+      "effort": {
+       "n": 355,
+       "q1": 13.0,
+       "median": 45,
+       "q3": 113.5
+      },
+      "effort_unfound": {
+       "n": 329,
+       "q1": 17.0,
+       "median": 51,
+       "q3": 119.0
+      },
+      "effort_found": {
+       "n": 26,
+       "q1": 1.0,
+       "median": 4.0,
+       "q3": 11.5
+      },
+      "accounts": 34
+     },
+     "ordinary": {
+      "spots": 198,
+      "found": 15,
+      "found_pct": 7.6,
+      "found15": 15,
+      "found15_pct": 7.6,
+      "found30": 15,
+      "found30_pct": 7.6,
+      "effort": {
+       "n": 198,
+       "q1": 11.0,
+       "median": 20.0,
+       "q3": 57.75
+      },
+      "effort_unfound": {
+       "n": 183,
+       "q1": 14.0,
+       "median": 23,
+       "q3": 72.5
+      },
+      "effort_found": {
+       "n": 15,
+       "q1": 2.0,
+       "median": 4,
+       "q3": 8.0
+      },
+      "accounts": 35
+     },
+     "found_diff_ci": [
+      -9.2,
+      7.7
+     ],
+     "found15_diff_ci": [
+      -10.1,
+      6.4
+     ],
+     "eff_share": [
+      26.1,
+      14.6
+     ]
+    },
+    "room spots (doorway, wall, interior)": {
+     "strong": {
+      "spots": 1235,
+      "found": 222,
+      "found_pct": 18.0,
+      "found15": 200,
+      "found15_pct": 16.2,
+      "found30": 214,
+      "found30_pct": 17.3,
+      "effort": {
+       "n": 1235,
+       "q1": 7.0,
+       "median": 22,
+       "q3": 84.0
+      },
+      "effort_unfound": {
+       "n": 1013,
+       "q1": 13.0,
+       "median": 33,
+       "q3": 105.0
+      },
+      "effort_found": {
+       "n": 222,
+       "q1": 1.0,
+       "median": 2.5,
+       "q3": 5.0
+      },
+      "accounts": 67
+     },
+     "ordinary": {
+      "spots": 903,
+      "found": 151,
+      "found_pct": 16.7,
+      "found15": 143,
+      "found15_pct": 15.8,
+      "found30": 148,
+      "found30_pct": 16.4,
+      "effort": {
+       "n": 903,
+       "q1": 8.0,
+       "median": 20,
+       "q3": 53.5
+      },
+      "effort_unfound": {
+       "n": 752,
+       "q1": 12.0,
+       "median": 22.0,
+       "q3": 71.0
+      },
+      "effort_found": {
+       "n": 151,
+       "q1": 2.0,
+       "median": 4,
+       "q3": 8.0
+      },
+      "accounts": 65
+     },
+     "found_diff_ci": [
+      -6.6,
+      10.2
+     ],
+     "found15_diff_ci": [
+      -7.5,
+      9.1
+     ],
+     "eff_share": [
+      88.9,
+      70.4
+     ]
+    }
+   },
+   "found_diff_ci": [
+    -7.0,
+    12.6
+   ],
+   "found15_diff_ci": [
+    -6.0,
+    13.6
+   ]
+  },
+  "1-2": {
+   "strong": {
+    "overall": {
+     "spots": 180,
+     "found": 7,
+     "found_pct": 3.9,
+     "found15": 6,
+     "found15_pct": 3.3,
+     "found30": 7,
+     "found30_pct": 3.9,
+     "effort": {
+      "n": 180,
+      "q1": 10.0,
+      "median": 20.0,
+      "q3": 57.25
+     },
+     "effort_unfound": {
+      "n": 173,
+      "q1": 10.0,
+      "median": 20,
+      "q3": 67.0
+     },
+     "effort_found": {
+      "n": 7,
+      "q1": 5.0,
+      "median": 11,
+      "q3": 14.0
+     },
+     "accounts": 44
+    },
+    "dead end": {
+     "spots": 13,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 13,
+      "q1": 20.0,
+      "median": 20,
+      "q3": 28.0
+     },
+     "effort_unfound": {
+      "n": 13,
+      "q1": 20.0,
+      "median": 20,
+      "q3": 28.0
+     },
+     "effort_found": null,
+     "accounts": 12
+    },
+    "bend / fork": {
+     "spots": 31,
+     "found": 3,
+     "found_pct": 9.7,
+     "found15": 3,
+     "found15_pct": 9.7,
+     "found30": 3,
+     "found30_pct": 9.7,
+     "effort": {
+      "n": 31,
+      "q1": 10.0,
+      "median": 20,
+      "q3": 40.0
+     },
+     "effort_unfound": {
+      "n": 28,
+      "q1": 10.0,
+      "median": 25.0,
+      "q3": 40.0
+     },
+     "effort_found": {
+      "n": 3,
+      "q1": 7.0,
+      "median": 11,
+      "q3": 12.5
+     },
+     "accounts": 19
+    },
+    "corridor": {
+     "spots": 2,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 2,
+      "q1": 15.25,
+      "median": 18.5,
+      "q3": 21.75
+     },
+     "effort_unfound": {
+      "n": 2,
+      "q1": 15.25,
+      "median": 18.5,
+      "q3": 21.75
+     },
+     "effort_found": null,
+     "accounts": 2
+    },
+    "doorway": {
+     "spots": 19,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 19,
+      "q1": 10.0,
+      "median": 19,
+      "q3": 80.5
+     },
+     "effort_unfound": {
+      "n": 19,
+      "q1": 10.0,
+      "median": 19,
+      "q3": 80.5
+     },
+     "effort_found": null,
+     "accounts": 11
+    },
+    "room wall": {
+     "spots": 80,
+     "found": 4,
+     "found_pct": 5.0,
+     "found15": 3,
+     "found15_pct": 3.8,
+     "found30": 4,
+     "found30_pct": 5.0,
+     "effort": {
+      "n": 80,
+      "q1": 10.0,
+      "median": 20.0,
+      "q3": 59.25
+     },
+     "effort_unfound": {
+      "n": 76,
+      "q1": 10.0,
+      "median": 20.0,
+      "q3": 74.75
+     },
+     "effort_found": {
+      "n": 4,
+      "q1": 5.5,
+      "median": 10.5,
+      "q3": 15.25
+     },
+     "accounts": 31
+    },
+    "room interior": {
+     "spots": 33,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 33,
+      "q1": 13.0,
+      "median": 44,
+      "q3": 87.0
+     },
+     "effort_unfound": {
+      "n": 33,
+      "q1": 13.0,
+      "median": 44,
+      "q3": 87.0
+     },
+     "effort_found": null,
+     "accounts": 11
+    },
+    "enclosed": {
+     "spots": 2,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 2,
+      "q1": 26.25,
+      "median": 30.5,
+      "q3": 34.75
+     },
+     "effort_unfound": {
+      "n": 2,
+      "q1": 26.25,
+      "median": 30.5,
+      "q3": 34.75
+     },
+     "effort_found": null,
+     "accounts": 2
+    },
+    "ALL": {
+     "spots": 180,
+     "found": 7,
+     "found_pct": 3.9,
+     "found15": 6,
+     "found15_pct": 3.3,
+     "found30": 7,
+     "found30_pct": 3.9,
+     "effort": {
+      "n": 180,
+      "q1": 10.0,
+      "median": 20.0,
+      "q3": 57.25
+     },
+     "effort_unfound": {
+      "n": 173,
+      "q1": 10.0,
+      "median": 20,
+      "q3": 67.0
+     },
+     "effort_found": {
+      "n": 7,
+      "q1": 5.0,
+      "median": 11,
+      "q3": 14.0
+     },
+     "accounts": 44
+    }
+   },
+   "ordinary": {
+    "overall": {
+     "spots": 273,
+     "found": 5,
+     "found_pct": 1.8,
+     "found15": 3,
+     "found15_pct": 1.1,
+     "found30": 4,
+     "found30_pct": 1.5,
+     "effort": {
+      "n": 273,
+      "q1": 17.0,
+      "median": 36,
+      "q3": 82.0
+     },
+     "effort_unfound": {
+      "n": 268,
+      "q1": 17.0,
+      "median": 37.0,
+      "q3": 87.5
+     },
+     "effort_found": {
+      "n": 5,
+      "q1": 3.0,
+      "median": 8,
+      "q3": 16.0
+     },
+     "accounts": 50
+    },
+    "dead end": {
+     "spots": 18,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 18,
+      "q1": 20.0,
+      "median": 20.0,
+      "q3": 22.0
+     },
+     "effort_unfound": {
+      "n": 18,
+      "q1": 20.0,
+      "median": 20.0,
+      "q3": 22.0
+     },
+     "effort_found": null,
+     "accounts": 14
+    },
+    "bend / fork": {
+     "spots": 32,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 32,
+      "q1": 11.75,
+      "median": 20.0,
+      "q3": 65.0
+     },
+     "effort_unfound": {
+      "n": 32,
+      "q1": 11.75,
+      "median": 20.0,
+      "q3": 65.0
+     },
+     "effort_found": null,
+     "accounts": 15
+    },
+    "corridor": {
+     "spots": 3,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 3,
+      "q1": 17.5,
+      "median": 32,
+      "q3": 46.0
+     },
+     "effort_unfound": {
+      "n": 3,
+      "q1": 17.5,
+      "median": 32,
+      "q3": 46.0
+     },
+     "effort_found": null,
+     "accounts": 3
+    },
+    "doorway": {
+     "spots": 36,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 36,
+      "q1": 15.75,
+      "median": 35.5,
+      "q3": 60.0
+     },
+     "effort_unfound": {
+      "n": 36,
+      "q1": 15.75,
+      "median": 35.5,
+      "q3": 60.0
+     },
+     "effort_found": null,
+     "accounts": 17
+    },
+    "room wall": {
+     "spots": 120,
+     "found": 5,
+     "found_pct": 4.2,
+     "found15": 3,
+     "found15_pct": 2.5,
+     "found30": 4,
+     "found30_pct": 3.3,
+     "effort": {
+      "n": 120,
+      "q1": 14.75,
+      "median": 33.0,
+      "q3": 76.25
+     },
+     "effort_unfound": {
+      "n": 115,
+      "q1": 15.0,
+      "median": 33,
+      "q3": 83.0
+     },
+     "effort_found": {
+      "n": 5,
+      "q1": 3.0,
+      "median": 8,
+      "q3": 16.0
+     },
+     "accounts": 40
+    },
+    "room interior": {
+     "spots": 63,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 63,
+      "q1": 23.5,
+      "median": 50,
+      "q3": 139.0
+     },
+     "effort_unfound": {
+      "n": 63,
+      "q1": 23.5,
+      "median": 50,
+      "q3": 139.0
+     },
+     "effort_found": null,
+     "accounts": 20
+    },
+    "enclosed": {
+     "spots": 1,
+     "found": 0,
+     "found_pct": 0.0,
+     "found15": 0,
+     "found15_pct": 0.0,
+     "found30": 0,
+     "found30_pct": 0.0,
+     "effort": {
+      "n": 1,
+      "q1": 87,
+      "median": 87,
+      "q3": 87
+     },
+     "effort_unfound": {
+      "n": 1,
+      "q1": 87,
+      "median": 87,
+      "q3": 87
+     },
+     "effort_found": null,
+     "accounts": 1
+    },
+    "ALL": {
+     "spots": 273,
+     "found": 5,
+     "found_pct": 1.8,
+     "found15": 3,
+     "found15_pct": 1.1,
+     "found30": 4,
+     "found30_pct": 1.5,
+     "effort": {
+      "n": 273,
+      "q1": 17.0,
+      "median": 36,
+      "q3": 82.0
+     },
+     "effort_unfound": {
+      "n": 268,
+      "q1": 17.0,
+      "median": 37.0,
+      "q3": 87.5
+     },
+     "effort_found": {
+      "n": 5,
+      "q1": 3.0,
+      "median": 8,
+      "q3": 16.0
+     },
+     "accounts": 50
+    }
+   },
+   "share_diff_ci": {
+    "dead end": [
+     -5.4,
+     7.4
+    ],
+    "bend / fork": [
+     -3.3,
+     16.4
+    ],
+    "corridor": [
+     -1.7,
+     2.2
+    ],
+    "doorway": [
+     -10.2,
+     3.8
+    ],
+    "room wall": [
+     -12.1,
+     11.4
+    ],
+    "room interior": [
+     -17.6,
+     6.3
+    ],
+    "enclosed": [
+     -0.8,
+     3.1
+    ],
+    "ALL": null
+   },
+   "flags": {
+    "next to stairs (within 2)": {
+     "strong": {
+      "spots": 35,
+      "found": 2,
+      "found_pct": 5.7,
+      "found15": 2,
+      "found15_pct": 5.7,
+      "found30": 2,
+      "found30_pct": 5.7,
+      "effort": {
+       "n": 35,
+       "q1": 11.0,
+       "median": 40,
+       "q3": 154.0
+      },
+      "effort_unfound": {
+       "n": 33,
+       "q1": 12.0,
+       "median": 41,
+       "q3": 169.0
+      },
+      "effort_found": {
+       "n": 2,
+       "q1": 8.75,
+       "median": 10.5,
+       "q3": 12.25
+      },
+      "accounts": 14
+     },
+     "ordinary": {
+      "spots": 27,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 27,
+       "q1": 28.5,
+       "median": 90,
+       "q3": 165.5
+      },
+      "effort_unfound": {
+       "n": 27,
+       "q1": 28.5,
+       "median": 90,
+       "q3": 165.5
+      },
+      "effort_found": null,
+      "accounts": 15
+     },
+     "share_diff_ci": [
+      -3.6,
+      19.7
+     ]
+    },
+    "facing a large blank region (>= 150 cells)": {
+     "strong": {
+      "spots": 69,
+      "found": 2,
+      "found_pct": 2.9,
+      "found15": 2,
+      "found15_pct": 2.9,
+      "found30": 2,
+      "found30_pct": 2.9,
+      "effort": {
+       "n": 69,
+       "q1": 10.0,
+       "median": 20,
+       "q3": 39.0
+      },
+      "effort_unfound": {
+       "n": 67,
+       "q1": 10.0,
+       "median": 20,
+       "q3": 39.5
+      },
+      "effort_found": {
+       "n": 2,
+       "q1": 1.5,
+       "median": 2.0,
+       "q3": 2.5
+      },
+      "accounts": 31
+     },
+     "ordinary": {
+      "spots": 101,
+      "found": 2,
+      "found_pct": 2.0,
+      "found15": 2,
+      "found15_pct": 2.0,
+      "found30": 2,
+      "found30_pct": 2.0,
+      "effort": {
+       "n": 101,
+       "q1": 12.0,
+       "median": 20,
+       "q3": 44.0
+      },
+      "effort_unfound": {
+       "n": 99,
+       "q1": 13.5,
+       "median": 20,
+       "q3": 44.0
+      },
+      "effort_found": {
+       "n": 2,
+       "q1": 1.5,
+       "median": 2.0,
+       "q3": 2.5
+      },
+      "accounts": 37
+     },
+     "share_diff_ci": [
+      -9.0,
+      10.5
+     ]
+    },
+    "facing a very large blank region (>= 300 cells)": {
+     "strong": {
+      "spots": 29,
+      "found": 2,
+      "found_pct": 6.9,
+      "found15": 2,
+      "found15_pct": 6.9,
+      "found30": 2,
+      "found30_pct": 6.9,
+      "effort": {
+       "n": 29,
+       "q1": 10.0,
+       "median": 20,
+       "q3": 32.0
+      },
+      "effort_unfound": {
+       "n": 27,
+       "q1": 10.0,
+       "median": 22,
+       "q3": 32.5
+      },
+      "effort_found": {
+       "n": 2,
+       "q1": 1.5,
+       "median": 2.0,
+       "q3": 2.5
+      },
+      "accounts": 21
+     },
+     "ordinary": {
+      "spots": 52,
+      "found": 2,
+      "found_pct": 3.8,
+      "found15": 2,
+      "found15_pct": 3.8,
+      "found30": 2,
+      "found30_pct": 3.8,
+      "effort": {
+       "n": 52,
+       "q1": 11.75,
+       "median": 20.0,
+       "q3": 40.25
+      },
+      "effort_unfound": {
+       "n": 50,
+       "q1": 14.25,
+       "median": 20.0,
+       "q3": 40.75
+      },
+      "effort_found": {
+       "n": 2,
+       "q1": 1.5,
+       "median": 2.0,
+       "q3": 2.5
+      },
+      "accounts": 24
+     },
+     "share_diff_ci": [
+      -10.9,
+      6.3
+     ]
+    },
+    "closet-like pocket (walkable area <= 8 squares)": {
+     "strong": {
+      "spots": 3,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 3,
+       "q1": 30.5,
+       "median": 39,
+       "q3": 42.5
+      },
+      "effort_unfound": {
+       "n": 3,
+       "q1": 30.5,
+       "median": 39,
+       "q3": 42.5
+      },
+      "effort_found": null,
+      "accounts": 3
+     },
+     "ordinary": {
+      "spots": 5,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 5,
+       "q1": 25.0,
+       "median": 32,
+       "q3": 33.0
+      },
+      "effort_unfound": {
+       "n": 5,
+       "q1": 25.0,
+       "median": 32,
+       "q3": 33.0
+      },
+      "effort_found": null,
+      "accounts": 4
+     },
+     "share_diff_ci": [
+      -2.8,
+      3.2
+     ]
+    },
+    "dead end AND large blank region": {
+     "strong": {
+      "spots": 11,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 11,
+       "q1": 15.0,
+       "median": 20,
+       "q3": 26.0
+      },
+      "effort_unfound": {
+       "n": 11,
+       "q1": 15.0,
+       "median": 20,
+       "q3": 26.0
+      },
+      "effort_found": null,
+      "accounts": 10
+     },
+     "ordinary": {
+      "spots": 14,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 14,
+       "q1": 20.0,
+       "median": 20.0,
+       "q3": 22.0
+      },
+      "effort_unfound": {
+       "n": 14,
+       "q1": 20.0,
+       "median": 20.0,
+       "q3": 22.0
+      },
+      "effort_found": null,
+      "accounts": 12
+     },
+     "share_diff_ci": [
+      -3.8,
+      8.5
+     ]
+    },
+    "no blank region (< 60 cells) and not a dead end": {
+     "strong": {
+      "spots": 66,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 66,
+       "q1": 11.25,
+       "median": 25.0,
+       "q3": 90.25
+      },
+      "effort_unfound": {
+       "n": 66,
+       "q1": 11.25,
+       "median": 25.0,
+       "q3": 90.25
+      },
+      "effort_found": null,
+      "accounts": 21
+     },
+     "ordinary": {
+      "spots": 108,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 108,
+       "q1": 21.75,
+       "median": 52.5,
+       "q3": 138.0
+      },
+      "effort_unfound": {
+       "n": 108,
+       "q1": 21.75,
+       "median": 52.5,
+       "q3": 138.0
+      },
+      "effort_found": null,
+      "accounts": 30
+     },
+     "share_diff_ci": [
+      -16.0,
+      8.8
+     ]
+    }
+   },
+   "groups": {
+    "corridor spots (dead end, bend / fork, straight)": {
+     "strong": {
+      "spots": 46,
+      "found": 3,
+      "found_pct": 6.5,
+      "found15": 3,
+      "found15_pct": 6.5,
+      "found30": 3,
+      "found30_pct": 6.5,
+      "effort": {
+       "n": 46,
+       "q1": 10.25,
+       "median": 20.0,
+       "q3": 33.0
+      },
+      "effort_unfound": {
+       "n": 43,
+       "q1": 11.0,
+       "median": 20,
+       "q3": 33.0
+      },
+      "effort_found": {
+       "n": 3,
+       "q1": 7.0,
+       "median": 11,
+       "q3": 12.5
+      },
+      "accounts": 25
+     },
+     "ordinary": {
+      "spots": 53,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 53,
+       "q1": 16.0,
+       "median": 20,
+       "q3": 44.0
+      },
+      "effort_unfound": {
+       "n": 53,
+       "q1": 16.0,
+       "median": 20,
+       "q3": 44.0
+      },
+      "effort_found": null,
+      "accounts": 24
+     },
+     "found_diff_ci": [
+      0.0,
+      14.6
+     ],
+     "found15_diff_ci": [
+      0.0,
+      14.7
+     ],
+     "eff_share": [
+      11.7,
+      5.6
+     ]
+    },
+    "dead end": {
+     "strong": {
+      "spots": 13,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 13,
+       "q1": 20.0,
+       "median": 20,
+       "q3": 28.0
+      },
+      "effort_unfound": {
+       "n": 13,
+       "q1": 20.0,
+       "median": 20,
+       "q3": 28.0
+      },
+      "effort_found": null,
+      "accounts": 12
+     },
+     "ordinary": {
+      "spots": 18,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 18,
+       "q1": 20.0,
+       "median": 20.0,
+       "q3": 22.0
+      },
+      "effort_unfound": {
+       "n": 18,
+       "q1": 20.0,
+       "median": 20.0,
+       "q3": 22.0
+      },
+      "effort_found": null,
+      "accounts": 14
+     },
+     "found_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "found15_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "eff_share": [
+      2.5,
+      1.1
+     ]
+    },
+    "bend / fork": {
+     "strong": {
+      "spots": 31,
+      "found": 3,
+      "found_pct": 9.7,
+      "found15": 3,
+      "found15_pct": 9.7,
+      "found30": 3,
+      "found30_pct": 9.7,
+      "effort": {
+       "n": 31,
+       "q1": 10.0,
+       "median": 20,
+       "q3": 40.0
+      },
+      "effort_unfound": {
+       "n": 28,
+       "q1": 10.0,
+       "median": 25.0,
+       "q3": 40.0
+      },
+      "effort_found": {
+       "n": 3,
+       "q1": 7.0,
+       "median": 11,
+       "q3": 12.5
+      },
+      "accounts": 19
+     },
+     "ordinary": {
+      "spots": 32,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 32,
+       "q1": 11.75,
+       "median": 20.0,
+       "q3": 65.0
+      },
+      "effort_unfound": {
+       "n": 32,
+       "q1": 11.75,
+       "median": 20.0,
+       "q3": 65.0
+      },
+      "effort_found": null,
+      "accounts": 15
+     },
+     "found_diff_ci": [
+      0.0,
+      22.2
+     ],
+     "found15_diff_ci": [
+      0.0,
+      22.2
+     ],
+     "eff_share": [
+      9.0,
+      4.3
+     ]
+    },
+    "doorway": {
+     "strong": {
+      "spots": 19,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 19,
+       "q1": 10.0,
+       "median": 19,
+       "q3": 80.5
+      },
+      "effort_unfound": {
+       "n": 19,
+       "q1": 10.0,
+       "median": 19,
+       "q3": 80.5
+      },
+      "effort_found": null,
+      "accounts": 11
+     },
+     "ordinary": {
+      "spots": 36,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 36,
+       "q1": 15.75,
+       "median": 35.5,
+       "q3": 60.0
+      },
+      "effort_unfound": {
+       "n": 36,
+       "q1": 15.75,
+       "median": 35.5,
+       "q3": 60.0
+      },
+      "effort_found": null,
+      "accounts": 17
+     },
+     "found_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "found15_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "eff_share": [
+      17.6,
+      7.0
+     ]
+    },
+    "room wall": {
+     "strong": {
+      "spots": 80,
+      "found": 4,
+      "found_pct": 5.0,
+      "found15": 3,
+      "found15_pct": 3.8,
+      "found30": 4,
+      "found30_pct": 5.0,
+      "effort": {
+       "n": 80,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 59.25
+      },
+      "effort_unfound": {
+       "n": 76,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 74.75
+      },
+      "effort_found": {
+       "n": 4,
+       "q1": 5.5,
+       "median": 10.5,
+       "q3": 15.25
+      },
+      "accounts": 31
+     },
+     "ordinary": {
+      "spots": 120,
+      "found": 5,
+      "found_pct": 4.2,
+      "found15": 3,
+      "found15_pct": 2.5,
+      "found30": 4,
+      "found30_pct": 3.3,
+      "effort": {
+       "n": 120,
+       "q1": 14.75,
+       "median": 33.0,
+       "q3": 76.25
+      },
+      "effort_unfound": {
+       "n": 115,
+       "q1": 15.0,
+       "median": 33,
+       "q3": 83.0
+      },
+      "effort_found": {
+       "n": 5,
+       "q1": 3.0,
+       "median": 8,
+       "q3": 16.0
+      },
+      "accounts": 40
+     },
+     "found_diff_ci": [
+      -6.3,
+      9.8
+     ],
+     "found15_diff_ci": [
+      -4.3,
+      8.5
+     ],
+     "eff_share": [
+      54.4,
+      71.3
+     ]
+    },
+    "room interior": {
+     "strong": {
+      "spots": 33,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 33,
+       "q1": 13.0,
+       "median": 44,
+       "q3": 87.0
+      },
+      "effort_unfound": {
+       "n": 33,
+       "q1": 13.0,
+       "median": 44,
+       "q3": 87.0
+      },
+      "effort_found": null,
+      "accounts": 11
+     },
+     "ordinary": {
+      "spots": 63,
+      "found": 0,
+      "found_pct": 0.0,
+      "found15": 0,
+      "found15_pct": 0.0,
+      "found30": 0,
+      "found30_pct": 0.0,
+      "effort": {
+       "n": 63,
+       "q1": 23.5,
+       "median": 50,
+       "q3": 139.0
+      },
+      "effort_unfound": {
+       "n": 63,
+       "q1": 23.5,
+       "median": 50,
+       "q3": 139.0
+      },
+      "effort_found": null,
+      "accounts": 20
+     },
+     "found_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "found15_diff_ci": [
+      0.0,
+      0.0
+     ],
+     "eff_share": [
+      15.9,
+      15.9
+     ]
+    },
+    "room spots (doorway, wall, interior)": {
+     "strong": {
+      "spots": 132,
+      "found": 4,
+      "found_pct": 3.0,
+      "found15": 3,
+      "found15_pct": 2.3,
+      "found30": 4,
+      "found30_pct": 3.0,
+      "effort": {
+       "n": 132,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 83.25
+      },
+      "effort_unfound": {
+       "n": 128,
+       "q1": 10.0,
+       "median": 20.0,
+       "q3": 84.25
+      },
+      "effort_found": {
+       "n": 4,
+       "q1": 5.5,
+       "median": 10.5,
+       "q3": 15.25
+      },
+      "accounts": 37
+     },
+     "ordinary": {
+      "spots": 219,
+      "found": 5,
+      "found_pct": 2.3,
+      "found15": 3,
+      "found15_pct": 1.4,
+      "found30": 4,
+      "found30_pct": 1.8,
+      "effort": {
+       "n": 219,
+       "q1": 17.0,
+       "median": 40,
+       "q3": 91.5
+      },
+      "effort_unfound": {
+       "n": 214,
+       "q1": 18.25,
+       "median": 40.0,
+       "q3": 95.25
+      },
+      "effort_found": {
+       "n": 5,
+       "q1": 3.0,
+       "median": 8,
+       "q3": 16.0
+      },
+      "accounts": 45
+     },
+     "found_diff_ci": [
+      -3.8,
+      6.7
+     ],
+     "found15_diff_ci": [
+      -2.4,
+      5.1
+     ],
+     "eff_share": [
+      87.9,
+      94.2
+     ]
+    }
+   },
+   "found_diff_ci": [
+    -1.2,
+    6.8
+   ],
+   "found15_diff_ci": [
+    -0.8,
+    6.6
+   ]
+  }
+ },
+ "fullhp": {
+  "dead end": {
+   "strong": {
+    "spots": 163,
+    "found": 127,
+    "found_pct": 77.9,
+    "found15": 122,
+    "found15_pct": 74.8,
+    "found30": 127,
+    "found30_pct": 77.9,
+    "effort": {
+     "n": 163,
+     "q1": 1.0,
+     "median": 4,
+     "q3": 9.5
+    },
+    "effort_unfound": {
+     "n": 36,
+     "q1": 10.0,
+     "median": 15.5,
+     "q3": 20.5
+    },
+    "effort_found": {
+     "n": 127,
+     "q1": 1.0,
+     "median": 3,
+     "q3": 5.0
+    },
+    "accounts": 29
+   },
+   "ordinary": {
+    "spots": 133,
+    "found": 108,
+    "found_pct": 81.2,
+    "found15": 96,
+    "found15_pct": 72.2,
+    "found30": 107,
+    "found30_pct": 80.5,
+    "effort": {
+     "n": 133,
+     "q1": 3.0,
+     "median": 7,
+     "q3": 13.0
+    },
+    "effort_unfound": {
+     "n": 25,
+     "q1": 16.0,
+     "median": 20,
+     "q3": 32.0
+    },
+    "effort_found": {
+     "n": 108,
+     "q1": 3.0,
+     "median": 5.0,
+     "q3": 10.0
+    },
+    "accounts": 31
+   }
+  },
+  "bend / fork": {
+   "strong": {
+    "spots": 159,
+    "found": 111,
+    "found_pct": 69.8,
+    "found15": 110,
+    "found15_pct": 69.2,
+    "found30": 111,
+    "found30_pct": 69.8,
+    "effort": {
+     "n": 159,
+     "q1": 2.0,
+     "median": 4,
+     "q3": 11.5
+    },
+    "effort_unfound": {
+     "n": 48,
+     "q1": 10.75,
+     "median": 20.0,
+     "q3": 35.0
+    },
+    "effort_found": {
+     "n": 111,
+     "q1": 2.0,
+     "median": 3,
+     "q3": 5.0
+    },
+    "accounts": 34
+   },
+   "ordinary": {
+    "spots": 113,
+    "found": 61,
+    "found_pct": 54.0,
+    "found15": 58,
+    "found15_pct": 51.3,
+    "found30": 60,
+    "found30_pct": 53.1,
+    "effort": {
+     "n": 113,
+     "q1": 4.0,
+     "median": 11,
+     "q3": 20.0
+    },
+    "effort_unfound": {
+     "n": 52,
+     "q1": 15.0,
+     "median": 20.0,
+     "q3": 30.0
+    },
+    "effort_found": {
+     "n": 61,
+     "q1": 2.0,
+     "median": 4,
+     "q3": 8.0
+    },
+    "accounts": 33
+   }
+  },
+  "corridor": {
+   "strong": {
+    "spots": 8,
+    "found": 1,
+    "found_pct": 12.5,
+    "found15": 1,
+    "found15_pct": 12.5,
+    "found30": 1,
+    "found30_pct": 12.5,
+    "effort": {
+     "n": 8,
+     "q1": 9.0,
+     "median": 18.0,
+     "q3": 86.5
+    },
+    "effort_unfound": {
+     "n": 7,
+     "q1": 13.0,
+     "median": 20,
+     "q3": 91.0
+    },
+    "effort_found": {
+     "n": 1,
+     "q1": 6,
+     "median": 6,
+     "q3": 6
+    },
+    "accounts": 6
+   },
+   "ordinary": {
+    "spots": 11,
+    "found": 0,
+    "found_pct": 0.0,
+    "found15": 0,
+    "found15_pct": 0.0,
+    "found30": 0,
+    "found30_pct": 0.0,
+    "effort": {
+     "n": 11,
+     "q1": 14.5,
+     "median": 20,
+     "q3": 51.0
+    },
+    "effort_unfound": {
+     "n": 11,
+     "q1": 14.5,
+     "median": 20,
+     "q3": 51.0
+    },
+    "effort_found": null,
+    "accounts": 4
+   }
+  },
+  "doorway": {
+   "strong": {
+    "spots": 92,
+    "found": 41,
+    "found_pct": 44.6,
+    "found15": 38,
+    "found15_pct": 41.3,
+    "found30": 41,
+    "found30_pct": 44.6,
+    "effort": {
+     "n": 92,
+     "q1": 2.0,
+     "median": 7.5,
+     "q3": 27.75
+    },
+    "effort_unfound": {
+     "n": 51,
+     "q1": 10.0,
+     "median": 21,
+     "q3": 55.0
+    },
+    "effort_found": {
+     "n": 41,
+     "q1": 1.0,
+     "median": 2,
+     "q3": 5.0
+    },
+    "accounts": 25
+   },
+   "ordinary": {
+    "spots": 90,
+    "found": 50,
+    "found_pct": 55.6,
+    "found15": 47,
+    "found15_pct": 52.2,
+    "found30": 49,
+    "found30_pct": 54.4,
+    "effort": {
+     "n": 90,
+     "q1": 3.25,
+     "median": 9.0,
+     "q3": 20.0
+    },
+    "effort_unfound": {
+     "n": 40,
+     "q1": 10.0,
+     "median": 20.0,
+     "q3": 33.75
+    },
+    "effort_found": {
+     "n": 50,
+     "q1": 2.25,
+     "median": 4.0,
+     "q3": 8.75
+    },
+    "accounts": 27
+   }
+  },
+  "room wall": {
+   "strong": {
+    "spots": 383,
+    "found": 94,
+    "found_pct": 24.5,
+    "found15": 89,
+    "found15_pct": 23.2,
+    "found30": 93,
+    "found30_pct": 24.3,
+    "effort": {
+     "n": 383,
+     "q1": 5.0,
+     "median": 18,
+     "q3": 64.5
+    },
+    "effort_unfound": {
+     "n": 289,
+     "q1": 13.0,
+     "median": 30,
+     "q3": 104.0
+    },
+    "effort_found": {
+     "n": 94,
+     "q1": 1.0,
+     "median": 2.0,
+     "q3": 4.0
+    },
+    "accounts": 44
+   },
+   "ordinary": {
+    "spots": 321,
+    "found": 64,
+    "found_pct": 19.9,
+    "found15": 61,
+    "found15_pct": 19.0,
+    "found30": 63,
+    "found30_pct": 19.6,
+    "effort": {
+     "n": 321,
+     "q1": 8.0,
+     "median": 18,
+     "q3": 33.0
+    },
+    "effort_unfound": {
+     "n": 257,
+     "q1": 11.0,
+     "median": 20,
+     "q3": 50.0
+    },
+    "effort_found": {
+     "n": 64,
+     "q1": 2.0,
+     "median": 4.0,
+     "q3": 7.0
+    },
+    "accounts": 50
+   }
+  },
+  "room interior": {
+   "strong": {
+    "spots": 165,
+    "found": 20,
+    "found_pct": 12.1,
+    "found15": 17,
+    "found15_pct": 10.3,
+    "found30": 18,
+    "found30_pct": 10.9,
+    "effort": {
+     "n": 165,
+     "q1": 10.0,
+     "median": 40,
+     "q3": 122.0
+    },
+    "effort_unfound": {
+     "n": 145,
+     "q1": 15.0,
+     "median": 52,
+     "q3": 138.0
+    },
+    "effort_found": {
+     "n": 20,
+     "q1": 1.0,
+     "median": 4.0,
+     "q3": 10.5
+    },
+    "accounts": 22
+   },
+   "ordinary": {
+    "spots": 80,
+    "found": 9,
+    "found_pct": 11.2,
+    "found15": 9,
+    "found15_pct": 11.2,
+    "found30": 9,
+    "found30_pct": 11.2,
+    "effort": {
+     "n": 80,
+     "q1": 10.0,
+     "median": 20.0,
+     "q3": 34.0
+    },
+    "effort_unfound": {
+     "n": 71,
+     "q1": 12.0,
+     "median": 20,
+     "q3": 39.0
+    },
+    "effort_found": {
+     "n": 9,
+     "q1": 2.0,
+     "median": 4,
+     "q3": 7.0
+    },
+    "accounts": 27
+   }
+  },
+  "enclosed": {
+   "strong": {
+    "spots": 18,
+    "found": 10,
+    "found_pct": 55.6,
+    "found15": 6,
+    "found15_pct": 33.3,
+    "found30": 7,
+    "found30_pct": 38.9,
+    "effort": {
+     "n": 18,
+     "q1": 5.25,
+     "median": 16.5,
+     "q3": 37.0
+    },
+    "effort_unfound": {
+     "n": 8,
+     "q1": 11.25,
+     "median": 28.0,
+     "q3": 44.75
+    },
+    "effort_found": {
+     "n": 10,
+     "q1": 2.0,
+     "median": 13.0,
+     "q3": 32.0
+    },
+    "accounts": 7
+   },
+   "ordinary": {
+    "spots": 16,
+    "found": 10,
+    "found_pct": 62.5,
+    "found15": 5,
+    "found15_pct": 31.2,
+    "found30": 6,
+    "found30_pct": 37.5,
+    "effort": {
+     "n": 16,
+     "q1": 3.0,
+     "median": 21.0,
+     "q3": 70.0
+    },
+    "effort_unfound": {
+     "n": 6,
+     "q1": 12.5,
+     "median": 29.0,
+     "q3": 54.5
+    },
+    "effort_found": {
+     "n": 10,
+     "q1": 3.0,
+     "median": 12.5,
+     "q3": 87.25
+    },
+    "accounts": 6
+   }
+  },
+  "ALL": {
+   "strong": {
+    "spots": 988,
+    "found": 404,
+    "found_pct": 40.9,
+    "found15": 383,
+    "found15_pct": 38.8,
+    "found30": 398,
+    "found30_pct": 40.3,
+    "effort": {
+     "n": 988,
+     "q1": 3.0,
+     "median": 10.0,
+     "q3": 37.0
+    },
+    "effort_unfound": {
+     "n": 584,
+     "q1": 12.0,
+     "median": 28.0,
+     "q3": 99.25
+    },
+    "effort_found": {
+     "n": 404,
+     "q1": 1.0,
+     "median": 3.0,
+     "q3": 5.0
+    },
+    "accounts": 64
+   },
+   "ordinary": {
+    "spots": 764,
+    "found": 302,
+    "found_pct": 39.5,
+    "found15": 276,
+    "found15_pct": 36.1,
+    "found30": 294,
+    "found30_pct": 38.5,
+    "effort": {
+     "n": 764,
+     "q1": 5.0,
+     "median": 12.0,
+     "q3": 22.0
+    },
+    "effort_unfound": {
+     "n": 462,
+     "q1": 12.0,
+     "median": 20.0,
+     "q3": 40.0
+    },
+    "effort_found": {
+     "n": 302,
+     "q1": 2.0,
+     "median": 4.0,
+     "q3": 9.0
+    },
+    "accounts": 63
+   }
+  }
+ },
+ "heat": {
+  "bin": [
+   4,
+   3
+  ],
+  "cols": 20,
+  "rows": 7,
+  "strong|3+|all": {
+   "n": 1768,
+   "grid": [
+    [
+     0,
+     0,
+     4,
+     2,
+     4,
+     6,
+     10,
+     3,
+     3,
+     1,
+     3,
+     5,
+     3,
+     1,
+     3,
+     3,
+     1,
+     3,
+     2,
+     1
+    ],
+    [
+     3,
+     10,
+     16,
+     23,
+     25,
+     24,
+     16,
+     16,
+     14,
+     18,
+     11,
+     21,
+     13,
+     14,
+     16,
+     16,
+     16,
+     13,
+     10,
+     7
+    ],
+    [
+     4,
+     11,
+     14,
+     26,
+     19,
+     31,
+     20,
+     21,
+     19,
+     19,
+     24,
+     25,
+     15,
+     12,
+     16,
+     18,
+     8,
+     12,
+     6,
+     2
+    ],
+    [
+     3,
+     16,
+     12,
+     9,
+     9,
+     29,
+     21,
+     16,
+     24,
+     31,
+     19,
+     30,
+     28,
+     14,
+     13,
+     7,
+     10,
+     12,
+     14,
+     0
+    ],
+    [
+     6,
+     13,
+     8,
+     9,
+     19,
+     13,
+     42,
+     22,
+     25,
+     24,
+     29,
+     40,
+     31,
+     19,
+     16,
+     17,
+     13,
+     8,
+     7,
+     3
+    ],
+    [
+     3,
+     11,
+     9,
+     13,
+     11,
+     23,
+     19,
+     25,
+     20,
+     22,
+     9,
+     24,
+     38,
+     14,
+     20,
+     21,
+     13,
+     10,
+     7,
+     2
+    ],
+    [
+     1,
+     8,
+     0,
+     4,
+     0,
+     9,
+     5,
+     3,
+     9,
+     5,
+     6,
+     11,
+     8,
+     5,
+     2,
+     3,
+     0,
+     7,
+     4,
+     1
+    ]
+   ]
+  },
+  "strong|3+|found": {
+   "n": 546,
+   "grid": [
+    [
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     5,
+     1,
+     1,
+     1,
+     1,
+     3,
+     2,
+     1,
+     2,
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     3,
+     7,
+     10,
+     12,
+     6,
+     1,
+     3,
+     8,
+     8,
+     3,
+     4,
+     7,
+     6,
+     5,
+     5,
+     8,
+     4,
+     1,
+     0
+    ],
+    [
+     1,
+     6,
+     3,
+     8,
+     11,
+     11,
+     5,
+     5,
+     10,
+     6,
+     5,
+     11,
+     2,
+     4,
+     7,
+     8,
+     5,
+     5,
+     2,
+     0
+    ],
+    [
+     1,
+     4,
+     7,
+     4,
+     5,
+     5,
+     6,
+     3,
+     6,
+     7,
+     9,
+     5,
+     9,
+     5,
+     5,
+     1,
+     5,
+     7,
+     3,
+     0
+    ],
+    [
+     4,
+     4,
+     1,
+     3,
+     7,
+     7,
+     4,
+     6,
+     7,
+     5,
+     12,
+     11,
+     3,
+     3,
+     2,
+     8,
+     9,
+     2,
+     2,
+     1
+    ],
+    [
+     0,
+     5,
+     6,
+     7,
+     5,
+     6,
+     4,
+     6,
+     6,
+     5,
+     4,
+     1,
+     10,
+     5,
+     5,
+     3,
+     1,
+     4,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     0,
+     1,
+     0,
+     5,
+     0,
+     2,
+     0,
+     3,
+     3,
+     0,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  "strong|1-2|all": {
+   "n": 180,
+   "grid": [
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     4,
+     2,
+     3,
+     1,
+     0,
+     1,
+     1,
+     1,
+     2,
+     5,
+     1,
+     3,
+     1,
+     3,
+     2,
+     4,
+     20,
+     4,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     4,
+     0,
+     2,
+     2,
+     1,
+     1,
+     0,
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     3,
+     12,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     4,
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     2,
+     3,
+     3,
+     0,
+     7,
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     1,
+     0,
+     3,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     2,
+     3,
+     1,
+     0,
+     0,
+     5,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "strong|1-2|found": {
+   "n": 7,
+   "grid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ordinary|3+|all": {
+   "n": 1305,
+   "grid": [
+    [
+     0,
+     0,
+     1,
+     2,
+     3,
+     6,
+     3,
+     3,
+     4,
+     4,
+     0,
+     4,
+     1,
+     7,
+     5,
+     3,
+     1,
+     3,
+     3,
+     0
+    ],
+    [
+     8,
+     6,
+     10,
+     10,
+     18,
+     15,
+     16,
+     18,
+     12,
+     14,
+     15,
+     12,
+     13,
+     18,
+     25,
+     11,
+     18,
+     12,
+     10,
+     1
+    ],
+    [
+     2,
+     10,
+     11,
+     14,
+     15,
+     11,
+     12,
+     19,
+     11,
+     15,
+     16,
+     10,
+     8,
+     12,
+     12,
+     17,
+     6,
+     10,
+     6,
+     3
+    ],
+    [
+     1,
+     9,
+     16,
+     19,
+     12,
+     10,
+     19,
+     22,
+     47,
+     26,
+     13,
+     14,
+     11,
+     7,
+     4,
+     9,
+     16,
+     18,
+     10,
+     1
+    ],
+    [
+     3,
+     13,
+     12,
+     12,
+     15,
+     19,
+     8,
+     11,
+     12,
+     12,
+     21,
+     9,
+     19,
+     8,
+     11,
+     6,
+     15,
+     8,
+     9,
+     3
+    ],
+    [
+     1,
+     9,
+     15,
+     17,
+     13,
+     9,
+     15,
+     13,
+     13,
+     9,
+     11,
+     12,
+     17,
+     11,
+     13,
+     9,
+     13,
+     2,
+     7,
+     2
+    ],
+    [
+     2,
+     3,
+     0,
+     1,
+     5,
+     3,
+     5,
+     5,
+     1,
+     1,
+     4,
+     1,
+     3,
+     3,
+     4,
+     1,
+     3,
+     3,
+     1,
+     0
+    ]
+   ]
+  },
+  "ordinary|3+|found": {
+   "n": 365,
+   "grid": [
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     3,
+     3,
+     6,
+     5,
+     7,
+     3,
+     5,
+     1,
+     3,
+     2,
+     5,
+     4,
+     2,
+     4,
+     4,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     3,
+     7,
+     1,
+     3,
+     2,
+     5,
+     6,
+     0,
+     4,
+     3,
+     4,
+     7,
+     5,
+     7,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     2,
+     4,
+     7,
+     4,
+     3,
+     4,
+     9,
+     3,
+     12,
+     4,
+     8,
+     2,
+     4,
+     4,
+     3,
+     5,
+     4,
+     4,
+     0
+    ],
+    [
+     2,
+     2,
+     3,
+     3,
+     0,
+     7,
+     3,
+     3,
+     3,
+     3,
+     4,
+     2,
+     6,
+     5,
+     9,
+     3,
+     5,
+     3,
+     1,
+     2
+    ],
+    [
+     0,
+     3,
+     5,
+     6,
+     3,
+     3,
+     1,
+     8,
+     7,
+     4,
+     2,
+     4,
+     1,
+     1,
+     5,
+     3,
+     6,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ordinary|1-2|all": {
+   "n": 273,
+   "grid": [
+    [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     6,
+     1,
+     6,
+     3,
+     3,
+     2,
+     12,
+     5,
+     0,
+     1,
+     3,
+     2,
+     2,
+     1,
+     5,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     11,
+     7,
+     3,
+     5,
+     6,
+     3,
+     1,
+     1,
+     4,
+     2,
+     5,
+     3,
+     5,
+     3,
+     1,
+     8,
+     4,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     4,
+     4,
+     4,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     5,
+     6,
+     4,
+     1,
+     6,
+     3,
+     2,
+     1,
+     2,
+     2,
+     1,
+     3,
+     1,
+     0,
+     2,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     3,
+     3,
+     4,
+     12,
+     5,
+     5,
+     6,
+     0,
+     3,
+     1,
+     2,
+     1,
+     4,
+     2,
+     1,
+     3,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "ordinary|1-2|found": {
+   "n": 5,
+   "grid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "cosine_similarity": {
+   "3+|all": 0.872,
+   "3+|found": 0.766,
+   "1-2|all": 0.417,
+   "1-2|found": 0.0,
+   "strong split halves|3+|all": 0.9,
+   "ordinary split halves|3+|all": 0.919
+  }
+ }
+}
