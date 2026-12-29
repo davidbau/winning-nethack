@@ -1,0 +1,5832 @@
+{
+ "meta": {
+  "source": "rawN message tables (events/rawN/MANIFEST.json) on minisforum; tools/holywater_scan.py",
+  "excluded": {
+   "capped account": 318,
+   "under 1000 turns": 1,
+   "no xlog row": 181
+  },
+  "capped_accounts": 79,
+  "layouts": {
+   "tty": 359,
+   "legacy-80x24": 78,
+   "curses": 123
+  }
+ },
+ "results": {
+  "strong": {
+   "games": 546,
+   "accounts": 212,
+   "observed_share_median": 0.047,
+   "games_recorded_from_start_and_90pct": 19,
+   "q1_altar": {
+    "glow_events": 165,
+    "light_blue": 165,
+    "black": 0,
+    "games": 79,
+    "accounts": 42,
+    "count_source": {
+     "dropped": 116,
+     "plural only": 28,
+     "picked up": 5,
+     "message": 16
+    },
+    "per_prayer": {
+     "dist": {
+      "n": 137,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 21,
+      "mean": 5.36,
+      "sum": 734
+     },
+     "bins": {
+      "1": {
+       "n": 16,
+       "pct": 11.7
+      },
+      "2-4": {
+       "n": 55,
+       "pct": 40.1
+      },
+      "5-9": {
+       "n": 48,
+       "pct": 35.0
+      },
+      "10+": {
+       "n": 18,
+       "pct": 13.1
+      }
+     },
+     "recovered": 137,
+     "unrecovered_at_least_2": 28
+    },
+    "per_prayer_all_lower_bound": {
+     "dist": {
+      "n": 165,
+      "median": 3,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 21,
+      "mean": 4.79,
+      "sum": 790
+     },
+     "bins": {
+      "1": {
+       "n": 16,
+       "pct": 9.7
+      },
+      "2-4": {
+       "n": 83,
+       "pct": 50.3
+      },
+      "5-9": {
+       "n": 48,
+       "pct": 29.1
+      },
+      "10+": {
+       "n": 18,
+       "pct": 10.9
+      }
+     }
+    },
+    "per_prayer_max_of_drop_and_pickup": {
+     "dist": {
+      "n": 165,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 21,
+      "mean": 4.86,
+      "sum": 802
+     }
+    },
+    "validation": {
+     "prayers_with_drops_and_pickup": 113,
+     "equal": 98,
+     "pickup_smaller": 10,
+     "pickup_larger": 5,
+     "message_variants": {
+      "The / potions": 143,
+      "The / potion": 16,
+      "Some of the / potions": 5,
+      "One of the / potions": 1
+     },
+     "singular_with_pile_not_1": 0,
+     "plural_with_pile_1": 1
+    },
+    "visits": {
+     "n": 161,
+     "prayers_per_visit": {
+      "1": 157,
+      "2": 4
+     },
+     "dist": {
+      "n": 133,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 21,
+      "mean": 5.47,
+      "sum": 727
+     },
+     "bins": {
+      "1": {
+       "n": 14,
+       "pct": 10.5
+      },
+      "2-4": {
+       "n": 55,
+       "pct": 41.4
+      },
+      "5-9": {
+       "n": 45,
+       "pct": 33.8
+      },
+      "10+": {
+       "n": 19,
+       "pct": 14.3
+      }
+     },
+     "unrecovered": 28
+    },
+    "per_game_total": {
+     "games": 79,
+     "dist_lower_bound": {
+      "n": 79,
+      "median": 6,
+      "q1": 3.0,
+      "q3": 11.5,
+      "max": 89,
+      "mean": 10.0,
+      "sum": 790
+     },
+     "games_all_prayers_recovered": 56,
+     "dist_all_recovered": {
+      "n": 56,
+      "median": 6.0,
+      "q1": 3.0,
+      "q3": 11.25,
+      "max": 89,
+      "mean": 9.86,
+      "sum": 552
+     }
+    },
+    "per_game_total_fully_recorded_games": {
+     "games": 16,
+     "dist": {
+      "n": 16,
+      "median": 9.0,
+      "q1": 3.75,
+      "q3": 12.25,
+      "max": 89,
+      "mean": 16.75,
+      "sum": 268
+     }
+    },
+    "account_concentration": {
+     "top_accounts_prayers": [
+      [
+       "rschaff",
+       65
+      ],
+      [
+       "Prowler",
+       18
+      ],
+      [
+       "KnightLite",
+       6
+      ]
+     ],
+     "top_account_share_pct": 39.4
+    },
+    "per_account_median_of_account_medians": {
+     "n": 38,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 16,
+     "mean": 5.01,
+     "sum": 190.5
+    },
+    "prayers_per_game_making_holy_water": {
+     "dist": {
+      "n": 79,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 18,
+      "mean": 2.09,
+      "sum": 165
+     },
+     "bins": [
+      [
+       1,
+       51
+      ],
+      [
+       2,
+       14
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       18,
+       1
+      ]
+     ]
+    },
+    "prayers_with_water_dropped_and_no_glow": {
+     "prayers_with_water_on_altar": 131,
+     "no_glow_after": 2
+    }
+   },
+   "q2_dilute": {
+    "dilute_messages": 2228,
+    "dip_events": 1992,
+    "other_messages": 236,
+    "games": 114,
+    "accounts": 56,
+    "water_lines_excluded": 0,
+    "sources": {
+     "fountain": 1131,
+     "moat": 346,
+     "pool of water": 283,
+     "swamp": 187,
+     "shallow sea": 45
+    },
+    "first_dilutions": 1003,
+    "further_dilutions": 989,
+    "potions_first": 1521,
+    "potions_further_now_water": 1505,
+    "by_type_potions": [
+     {
+      "type": "unidentified",
+      "events": 386,
+      "potions": 659,
+      "further_events": 191,
+      "games": 56,
+      "accounts": 33
+     },
+     {
+      "type": "healing",
+      "events": 143,
+      "potions": 290,
+      "further_events": 73,
+      "games": 38,
+      "accounts": 21
+     },
+     {
+      "type": "fruit juice",
+      "events": 131,
+      "potions": 273,
+      "further_events": 66,
+      "games": 33,
+      "accounts": 17
+     },
+     {
+      "type": "object detection",
+      "events": 117,
+      "potions": 189,
+      "further_events": 57,
+      "games": 31,
+      "accounts": 24
+     },
+     {
+      "type": "invisibility",
+      "events": 129,
+      "potions": 161,
+      "further_events": 64,
+      "games": 36,
+      "accounts": 21
+     },
+     {
+      "type": "booze",
+      "events": 77,
+      "potions": 137,
+      "further_events": 39,
+      "games": 22,
+      "accounts": 13
+     },
+     {
+      "type": "monster detection",
+      "events": 106,
+      "potions": 132,
+      "further_events": 53,
+      "games": 30,
+      "accounts": 19
+     },
+     {
+      "type": "sleeping",
+      "events": 102,
+      "potions": 132,
+      "further_events": 51,
+      "games": 28,
+      "accounts": 16
+     },
+     {
+      "type": "paralysis",
+      "events": 96,
+      "potions": 130,
+      "further_events": 48,
+      "games": 31,
+      "accounts": 16
+     },
+     {
+      "type": "oil",
+      "events": 72,
+      "potions": 120,
+      "further_events": 38,
+      "games": 25,
+      "accounts": 14
+     },
+     {
+      "type": "sickness",
+      "events": 98,
+      "potions": 110,
+      "further_events": 49,
+      "games": 28,
+      "accounts": 18
+     },
+     {
+      "type": "hallucination",
+      "events": 76,
+      "potions": 96,
+      "further_events": 38,
+      "games": 21,
+      "accounts": 13
+     },
+     {
+      "type": "see invisible",
+      "events": 72,
+      "potions": 91,
+      "further_events": 37,
+      "games": 27,
+      "accounts": 15
+     },
+     {
+      "type": "blindness",
+      "events": 80,
+      "potions": 90,
+      "further_events": 40,
+      "games": 26,
+      "accounts": 17
+     },
+     {
+      "type": "levitation",
+      "events": 70,
+      "potions": 89,
+      "further_events": 36,
+      "games": 23,
+      "accounts": 14
+     },
+     {
+      "type": "speed",
+      "events": 70,
+      "potions": 86,
+      "further_events": 35,
+      "games": 18,
+      "accounts": 13
+     },
+     {
+      "type": "confusion",
+      "events": 52,
+      "potions": 70,
+      "further_events": 26,
+      "games": 12,
+      "accounts": 8
+     },
+     {
+      "type": "restore ability",
+      "events": 38,
+      "potions": 58,
+      "further_events": 19,
+      "games": 9,
+      "accounts": 8
+     },
+     {
+      "type": "extra healing",
+      "events": 19,
+      "potions": 24,
+      "further_events": 5,
+      "games": 14,
+      "accounts": 7
+     },
+     {
+      "type": "sake",
+      "events": 8,
+      "potions": 24,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "full healing",
+      "events": 10,
+      "potions": 16,
+      "further_events": 0,
+      "games": 8,
+      "accounts": 3
+     },
+     {
+      "type": "enlightenment",
+      "events": 12,
+      "potions": 14,
+      "further_events": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "polymorph",
+      "events": 10,
+      "potions": 14,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "gain ability",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "unidentified",
+      "events": 386,
+      "potions": 659,
+      "further_events": 191,
+      "games": 56,
+      "accounts": 33
+     },
+     {
+      "type": "healing",
+      "events": 143,
+      "potions": 290,
+      "further_events": 73,
+      "games": 38,
+      "accounts": 21
+     },
+     {
+      "type": "fruit juice",
+      "events": 131,
+      "potions": 273,
+      "further_events": 66,
+      "games": 33,
+      "accounts": 17
+     },
+     {
+      "type": "invisibility",
+      "events": 129,
+      "potions": 161,
+      "further_events": 64,
+      "games": 36,
+      "accounts": 21
+     },
+     {
+      "type": "object detection",
+      "events": 117,
+      "potions": 189,
+      "further_events": 57,
+      "games": 31,
+      "accounts": 24
+     },
+     {
+      "type": "monster detection",
+      "events": 106,
+      "potions": 132,
+      "further_events": 53,
+      "games": 30,
+      "accounts": 19
+     },
+     {
+      "type": "sleeping",
+      "events": 102,
+      "potions": 132,
+      "further_events": 51,
+      "games": 28,
+      "accounts": 16
+     },
+     {
+      "type": "sickness",
+      "events": 98,
+      "potions": 110,
+      "further_events": 49,
+      "games": 28,
+      "accounts": 18
+     },
+     {
+      "type": "paralysis",
+      "events": 96,
+      "potions": 130,
+      "further_events": 48,
+      "games": 31,
+      "accounts": 16
+     },
+     {
+      "type": "blindness",
+      "events": 80,
+      "potions": 90,
+      "further_events": 40,
+      "games": 26,
+      "accounts": 17
+     },
+     {
+      "type": "booze",
+      "events": 77,
+      "potions": 137,
+      "further_events": 39,
+      "games": 22,
+      "accounts": 13
+     },
+     {
+      "type": "hallucination",
+      "events": 76,
+      "potions": 96,
+      "further_events": 38,
+      "games": 21,
+      "accounts": 13
+     },
+     {
+      "type": "see invisible",
+      "events": 72,
+      "potions": 91,
+      "further_events": 37,
+      "games": 27,
+      "accounts": 15
+     },
+     {
+      "type": "oil",
+      "events": 72,
+      "potions": 120,
+      "further_events": 38,
+      "games": 25,
+      "accounts": 14
+     },
+     {
+      "type": "levitation",
+      "events": 70,
+      "potions": 89,
+      "further_events": 36,
+      "games": 23,
+      "accounts": 14
+     },
+     {
+      "type": "speed",
+      "events": 70,
+      "potions": 86,
+      "further_events": 35,
+      "games": 18,
+      "accounts": 13
+     },
+     {
+      "type": "confusion",
+      "events": 52,
+      "potions": 70,
+      "further_events": 26,
+      "games": 12,
+      "accounts": 8
+     },
+     {
+      "type": "restore ability",
+      "events": 38,
+      "potions": 58,
+      "further_events": 19,
+      "games": 9,
+      "accounts": 8
+     },
+     {
+      "type": "extra healing",
+      "events": 19,
+      "potions": 24,
+      "further_events": 5,
+      "games": 14,
+      "accounts": 7
+     },
+     {
+      "type": "enlightenment",
+      "events": 12,
+      "potions": 14,
+      "further_events": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "full healing",
+      "events": 10,
+      "potions": 16,
+      "further_events": 0,
+      "games": 8,
+      "accounts": 3
+     },
+     {
+      "type": "polymorph",
+      "events": 10,
+      "potions": 14,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "sake",
+      "events": 8,
+      "potions": 24,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "gain ability",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     }
+    ],
+    "distinct_identified_types": 25,
+    "class_events": {
+     "identified": 1606,
+     "called": 265,
+     "appearance": 121
+    },
+    "class_potions": {
+     "identified": 2367,
+     "called": 511,
+     "appearance": 148
+    },
+    "unidentified_share": {
+     "events_pct": 19.4,
+     "potions_pct": 21.8,
+     "appearance_only_events_pct": 6.1,
+     "called_events_pct": 13.3,
+     "total_events": 1992,
+     "total_potions": 3026
+    },
+    "stack_size": {
+     "dist": {
+      "n": 1992,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.52,
+      "sum": 3026
+     },
+     "bins": {
+      "1": {
+       "n": 1435,
+       "pct": 72.0
+      },
+      "2-4": {
+       "n": 492,
+       "pct": 24.7
+      },
+      "5-9": {
+       "n": 57,
+       "pct": 2.9
+      },
+      "10+": {
+       "n": 8,
+       "pct": 0.4
+      }
+     },
+     "first": {
+      "n": 1003,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.52,
+      "sum": 1521
+     },
+     "further": {
+      "n": 989,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.52,
+      "sum": 1505
+     }
+    },
+    "twice_in_one_session": {
+     "first_dilutions": 1003,
+     "followed_by_further_within_300_turns": 925,
+     "pct": 92.2,
+     "further_events": 989,
+     "further_with_first_seen_within_300_turns": 925,
+     "further_without_first_seen": 64
+    },
+    "events_per_game": {
+     "n": 114,
+     "median": 9.5,
+     "q1": 6.0,
+     "q3": 17.75,
+     "max": 119,
+     "mean": 17.47,
+     "sum": 1992
+    },
+    "potions_per_game": {
+     "n": 114,
+     "median": 15.0,
+     "q1": 8.0,
+     "q3": 32.75,
+     "max": 169,
+     "mean": 26.54,
+     "sum": 3026
+    },
+    "top_accounts_dip_events": [
+     [
+      "rschaff",
+      476
+     ],
+     [
+      "Prowler",
+      216
+     ],
+     [
+      "MrSnide",
+      180
+     ]
+    ]
+   },
+   "q3_fade": {
+    "fade_messages": 385,
+    "dip_events": 332,
+    "other_messages": 53,
+    "games": 49,
+    "accounts": 29,
+    "sources": {
+     "fountain": 153,
+     "pool of water": 100,
+     "moat": 60,
+     "swamp": 19
+    },
+    "kinds": {
+     "scroll": 322,
+     "spellbook": 10
+    },
+    "by_type_items": [
+     {
+      "type": "scroll of create monster",
+      "events": 79,
+      "items": 153,
+      "games": 30,
+      "accounts": 17
+     },
+     {
+      "type": "scroll of light",
+      "events": 44,
+      "items": 81,
+      "games": 25,
+      "accounts": 17
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 17,
+      "items": 49,
+      "games": 15,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 22,
+      "items": 41,
+      "games": 17,
+      "accounts": 13
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 26,
+      "items": 40,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 31,
+      "items": 38,
+      "games": 19,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 18,
+      "items": 23,
+      "games": 13,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of fire",
+      "events": 15,
+      "items": 21,
+      "games": 13,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 18,
+      "items": 18,
+      "games": 12,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of identify",
+      "events": 9,
+      "items": 17,
+      "games": 8,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of earth",
+      "events": 10,
+      "items": 15,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 7,
+      "items": 10,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 7,
+      "items": 8,
+      "games": 6,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 6,
+      "items": 8,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 5,
+      "items": 7,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 5,
+      "items": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of detect monsters",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of taming",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cause fear",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "scroll of create monster",
+      "events": 79,
+      "items": 153,
+      "games": 30,
+      "accounts": 17
+     },
+     {
+      "type": "scroll of light",
+      "events": 44,
+      "items": 81,
+      "games": 25,
+      "accounts": 17
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 31,
+      "items": 38,
+      "games": 19,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 26,
+      "items": 40,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 22,
+      "items": 41,
+      "games": 17,
+      "accounts": 13
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 18,
+      "items": 23,
+      "games": 13,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 18,
+      "items": 18,
+      "games": 12,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 17,
+      "items": 49,
+      "games": 15,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of fire",
+      "events": 15,
+      "items": 21,
+      "games": 13,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of earth",
+      "events": 10,
+      "items": 15,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of identify",
+      "events": 9,
+      "items": 17,
+      "games": 8,
+      "accounts": 6
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 7,
+      "items": 10,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 7,
+      "items": 8,
+      "games": 6,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 6,
+      "items": 8,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 5,
+      "items": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 5,
+      "items": 7,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "spellbook of detect monsters",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of taming",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cause fear",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "scroll_class_events": {
+     "identified": 315,
+     "called": 6,
+     "appearance": 1,
+     "unlabeled": 0
+    },
+    "scroll_unidentified_pct_events": 2.2,
+    "scroll_unidentified_pct_items": 1.9,
+    "stack_size_scrolls": {
+     "dist": {
+      "n": 322,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 14,
+      "mean": 1.67,
+      "sum": 539
+     },
+     "bins": {
+      "1": {
+       "n": 215,
+       "pct": 66.8
+      },
+      "2-4": {
+       "n": 92,
+       "pct": 28.6
+      },
+      "5-9": {
+       "n": 13,
+       "pct": 4.0
+      },
+      "10+": {
+       "n": 2,
+       "pct": 0.6
+      }
+     }
+    },
+    "blessed_by_holy_water": {
+     "events": 762,
+     "items": 2264,
+     "games": 158,
+     "accounts": 80,
+     "by_type_items": [
+      {
+       "type": "scroll of blank paper",
+       "events": 47,
+       "items": 581,
+       "games": 29,
+       "accounts": 14
+      },
+      {
+       "type": "scroll of identify",
+       "events": 184,
+       "items": 430,
+       "games": 75,
+       "accounts": 43
+      },
+      {
+       "type": "scroll of enchant weapon",
+       "events": 92,
+       "items": 253,
+       "games": 57,
+       "accounts": 34
+      },
+      {
+       "type": "scroll of remove curse",
+       "events": 90,
+       "items": 238,
+       "games": 58,
+       "accounts": 31
+      },
+      {
+       "type": "scroll of enchant armor",
+       "events": 95,
+       "items": 230,
+       "games": 63,
+       "accounts": 36
+      },
+      {
+       "type": "scroll (unidentified)",
+       "events": 53,
+       "items": 129,
+       "games": 33,
+       "accounts": 21
+      },
+      {
+       "type": "scroll of charging",
+       "events": 42,
+       "items": 100,
+       "games": 35,
+       "accounts": 20
+      },
+      {
+       "type": "scroll of taming",
+       "events": 26,
+       "items": 82,
+       "games": 24,
+       "accounts": 11
+      },
+      {
+       "type": "scroll of genocide",
+       "events": 41,
+       "items": 53,
+       "games": 35,
+       "accounts": 24
+      },
+      {
+       "type": "scroll (blank, unlabeled)",
+       "events": 7,
+       "items": 37,
+       "games": 7,
+       "accounts": 5
+      },
+      {
+       "type": "scroll of scare monster",
+       "events": 22,
+       "items": 32,
+       "games": 14,
+       "accounts": 8
+      },
+      {
+       "type": "scroll of magic mapping",
+       "events": 5,
+       "items": 27,
+       "games": 5,
+       "accounts": 4
+      },
+      {
+       "type": "spellbook (unidentified)",
+       "events": 20,
+       "items": 20,
+       "games": 9,
+       "accounts": 7
+      },
+      {
+       "type": "scroll of teleportation",
+       "events": 2,
+       "items": 12,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "spellbook of extra healing",
+       "events": 5,
+       "items": 5,
+       "games": 4,
+       "accounts": 4
+      },
+      {
+       "type": "scroll of fire",
+       "events": 2,
+       "items": 4,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of stinking cloud",
+       "events": 2,
+       "items": 4,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "spellbook of identify",
+       "events": 3,
+       "items": 3,
+       "games": 3,
+       "accounts": 3
+      },
+      {
+       "type": "spellbook of charm monster",
+       "events": 3,
+       "items": 3,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "spellbook of cancellation",
+       "events": 3,
+       "items": 3,
+       "games": 2,
+       "accounts": 2
+      }
+     ],
+     "stack_size": {
+      "n": 712,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 4.0,
+      "max": 55,
+      "mean": 3.11,
+      "sum": 2214
+     }
+    },
+    "faded_vs_blessed": {
+     "scrolls_faded_by_dip": 539,
+     "scrolls_blessed_by_holy_water": 2214,
+     "faded_share_pct": 19.6
+    }
+   },
+   "q4_dip_multiply": {
+    "water_dips": 153,
+    "games": 92,
+    "accounts": 51,
+    "other_potion_dips": 562,
+    "other_potion_games": 135,
+    "potion_dips_total": 715,
+    "water_share_of_potion_dips_pct": 21.4,
+    "with_into_prompt": 145,
+    "stack_size": {
+     "dist": {
+      "n": 153,
+      "median": 8,
+      "q1": 5.0,
+      "q3": 13.0,
+      "max": 52,
+      "mean": 10.44,
+      "sum": 1597
+     },
+     "bins": {
+      "1": {
+       "n": 1,
+       "pct": 0.7
+      },
+      "2-4": {
+       "n": 27,
+       "pct": 17.6
+      },
+      "5-9": {
+       "n": 65,
+       "pct": 42.5
+      },
+      "10+": {
+       "n": 60,
+       "pct": 39.2
+      }
+     }
+    },
+    "dips_per_game": {
+     "dist": {
+      "n": 92,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 10,
+      "mean": 1.66,
+      "sum": 153
+     },
+     "counts": [
+      [
+       1,
+       65
+      ],
+      [
+       2,
+       14
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ]
+     ]
+    },
+    "waters_blessed_by_dip_per_game": {
+     "n": 92,
+     "median": 13.0,
+     "q1": 7.0,
+     "q3": 19.0,
+     "max": 102,
+     "mean": 17.36,
+     "sum": 1597
+    },
+    "production": {
+     "altar_waters_lower_bound": 790,
+     "altar_prayers": 165,
+     "dip_waters_gross": 1597,
+     "dip_holy_water_used": 153,
+     "dip_waters_net": 1444,
+     "dip_share_of_all_pct_gross": 66.9,
+     "dip_share_of_all_pct_net": 64.6
+    },
+    "games_by_source": {
+     "altar_only": 56,
+     "dip_only": 69,
+     "both": 23,
+     "either": 148
+    },
+    "both_games_totals": {
+     "altar_waters": 398,
+     "dip_gross": 555
+    },
+    "share_of_games_with_altar_blessing_that_also_dip": 29.1,
+    "first_source_in_games_with_both": {
+     "A": 21,
+     "D": 2
+    },
+    "first_four_steps_in_games_with_both": [
+     [
+      "A D D D",
+      4
+     ],
+     [
+      "A D",
+      4
+     ],
+     [
+      "A A A A",
+      3
+     ],
+     [
+      "A A D A",
+      2
+     ],
+     [
+      "A D D",
+      2
+     ],
+     [
+      "A A D D",
+      2
+     ],
+     [
+      "A A A D",
+      2
+     ],
+     [
+      "D A",
+      1
+     ]
+    ],
+    "water_dip_before_any_altar_blessing": 0,
+    "top_accounts_water_dips": [
+     [
+      "rschaff",
+      13
+     ],
+     [
+      "zwarf",
+      13
+     ],
+     [
+      "MrSnide",
+      11
+     ]
+    ]
+   }
+  },
+  "ascended": {
+   "games": 281,
+   "accounts": 104,
+   "observed_share_median": 0.046,
+   "games_recorded_from_start_and_90pct": 12,
+   "q1_altar": {
+    "glow_events": 130,
+    "light_blue": 130,
+    "black": 0,
+    "games": 52,
+    "accounts": 21,
+    "count_source": {
+     "dropped": 100,
+     "plural only": 19,
+     "message": 11
+    },
+    "per_prayer": {
+     "dist": {
+      "n": 111,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 21,
+      "mean": 5.5,
+      "sum": 611
+     },
+     "bins": {
+      "1": {
+       "n": 11,
+       "pct": 9.9
+      },
+      "2-4": {
+       "n": 47,
+       "pct": 42.3
+      },
+      "5-9": {
+       "n": 37,
+       "pct": 33.3
+      },
+      "10+": {
+       "n": 16,
+       "pct": 14.4
+      }
+     },
+     "recovered": 111,
+     "unrecovered_at_least_2": 19
+    },
+    "per_prayer_all_lower_bound": {
+     "dist": {
+      "n": 130,
+      "median": 4.0,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 21,
+      "mean": 4.99,
+      "sum": 649
+     },
+     "bins": {
+      "1": {
+       "n": 11,
+       "pct": 8.5
+      },
+      "2-4": {
+       "n": 66,
+       "pct": 50.8
+      },
+      "5-9": {
+       "n": 37,
+       "pct": 28.5
+      },
+      "10+": {
+       "n": 16,
+       "pct": 12.3
+      }
+     }
+    },
+    "per_prayer_max_of_drop_and_pickup": {
+     "dist": {
+      "n": 130,
+      "median": 4.0,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 21,
+      "mean": 5.05,
+      "sum": 657
+     }
+    },
+    "validation": {
+     "prayers_with_drops_and_pickup": 98,
+     "equal": 90,
+     "pickup_smaller": 5,
+     "pickup_larger": 3,
+     "message_variants": {
+      "The / potions": 117,
+      "The / potion": 11,
+      "Some of the / potions": 2
+     },
+     "singular_with_pile_not_1": 0,
+     "plural_with_pile_1": 0
+    },
+    "visits": {
+     "n": 129,
+     "prayers_per_visit": {
+      "1": 128,
+      "2": 1
+     },
+     "dist": {
+      "n": 110,
+      "median": 4.0,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 21,
+      "mean": 5.55,
+      "sum": 611
+     },
+     "bins": {
+      "1": {
+       "n": 9,
+       "pct": 8.2
+      },
+      "2-4": {
+       "n": 48,
+       "pct": 43.6
+      },
+      "5-9": {
+       "n": 37,
+       "pct": 33.6
+      },
+      "10+": {
+       "n": 16,
+       "pct": 14.5
+      }
+     },
+     "unrecovered": 19
+    },
+    "per_game_total": {
+     "games": 52,
+     "dist_lower_bound": {
+      "n": 52,
+      "median": 7.5,
+      "q1": 4.0,
+      "q3": 14.25,
+      "max": 89,
+      "mean": 12.48,
+      "sum": 649
+     },
+     "games_all_prayers_recovered": 37,
+     "dist_all_recovered": {
+      "n": 37,
+      "median": 7,
+      "q1": 4.0,
+      "q3": 13.0,
+      "max": 89,
+      "mean": 11.84,
+      "sum": 438
+     }
+    },
+    "per_game_total_fully_recorded_games": {
+     "games": 11,
+     "dist": {
+      "n": 11,
+      "median": 11,
+      "q1": 4.0,
+      "q3": 19.5,
+      "max": 89,
+      "mean": 21.82,
+      "sum": 240
+     }
+    },
+    "account_concentration": {
+     "top_accounts_prayers": [
+      [
+       "rschaff",
+       65
+      ],
+      [
+       "Prowler",
+       18
+      ],
+      [
+       "Yurla",
+       6
+      ]
+     ],
+     "top_account_share_pct": 50.0
+    },
+    "per_account_median_of_account_medians": {
+     "n": 21,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 6.5,
+     "max": 16,
+     "mean": 4.69,
+     "sum": 98.5
+    },
+    "prayers_per_game_making_holy_water": {
+     "dist": {
+      "n": 52,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.25,
+      "max": 18,
+      "mean": 2.5,
+      "sum": 130
+     },
+     "bins": [
+      [
+       1,
+       31
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       18,
+       1
+      ]
+     ]
+    },
+    "prayers_with_water_dropped_and_no_glow": {
+     "prayers_with_water_on_altar": 110,
+     "no_glow_after": 0
+    }
+   },
+   "q2_dilute": {
+    "dilute_messages": 1805,
+    "dip_events": 1699,
+    "other_messages": 106,
+    "games": 80,
+    "accounts": 32,
+    "water_lines_excluded": 0,
+    "sources": {
+     "fountain": 884,
+     "moat": 324,
+     "pool of water": 264,
+     "swamp": 187,
+     "shallow sea": 40
+    },
+    "first_dilutions": 859,
+    "further_dilutions": 840,
+    "potions_first": 1311,
+    "potions_further_now_water": 1289,
+    "by_type_potions": [
+     {
+      "type": "unidentified",
+      "events": 269,
+      "potions": 489,
+      "further_events": 133,
+      "games": 39,
+      "accounts": 18
+     },
+     {
+      "type": "healing",
+      "events": 125,
+      "potions": 256,
+      "further_events": 63,
+      "games": 28,
+      "accounts": 11
+     },
+     {
+      "type": "fruit juice",
+      "events": 123,
+      "potions": 255,
+      "further_events": 62,
+      "games": 29,
+      "accounts": 13
+     },
+     {
+      "type": "object detection",
+      "events": 94,
+      "potions": 149,
+      "further_events": 46,
+      "games": 23,
+      "accounts": 17
+     },
+     {
+      "type": "invisibility",
+      "events": 115,
+      "potions": 147,
+      "further_events": 57,
+      "games": 30,
+      "accounts": 17
+     },
+     {
+      "type": "sleeping",
+      "events": 94,
+      "potions": 122,
+      "further_events": 47,
+      "games": 25,
+      "accounts": 14
+     },
+     {
+      "type": "paralysis",
+      "events": 90,
+      "potions": 120,
+      "further_events": 45,
+      "games": 28,
+      "accounts": 14
+     },
+     {
+      "type": "monster detection",
+      "events": 94,
+      "potions": 116,
+      "further_events": 47,
+      "games": 25,
+      "accounts": 16
+     },
+     {
+      "type": "oil",
+      "events": 68,
+      "potions": 114,
+      "further_events": 36,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "booze",
+      "events": 61,
+      "potions": 109,
+      "further_events": 31,
+      "games": 19,
+      "accounts": 10
+     },
+     {
+      "type": "sickness",
+      "events": 84,
+      "potions": 92,
+      "further_events": 42,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "hallucination",
+      "events": 70,
+      "potions": 88,
+      "further_events": 35,
+      "games": 18,
+      "accounts": 11
+     },
+     {
+      "type": "blindness",
+      "events": 70,
+      "potions": 80,
+      "further_events": 35,
+      "games": 21,
+      "accounts": 12
+     },
+     {
+      "type": "see invisible",
+      "events": 62,
+      "potions": 79,
+      "further_events": 31,
+      "games": 21,
+      "accounts": 10
+     },
+     {
+      "type": "levitation",
+      "events": 64,
+      "potions": 78,
+      "further_events": 32,
+      "games": 19,
+      "accounts": 11
+     },
+     {
+      "type": "speed",
+      "events": 60,
+      "potions": 76,
+      "further_events": 30,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "confusion",
+      "events": 52,
+      "potions": 70,
+      "further_events": 26,
+      "games": 12,
+      "accounts": 8
+     },
+     {
+      "type": "restore ability",
+      "events": 36,
+      "potions": 56,
+      "further_events": 18,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "extra healing",
+      "events": 18,
+      "potions": 23,
+      "further_events": 4,
+      "games": 13,
+      "accounts": 6
+     },
+     {
+      "type": "sake",
+      "events": 6,
+      "potions": 22,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "full healing",
+      "events": 10,
+      "potions": 16,
+      "further_events": 0,
+      "games": 8,
+      "accounts": 3
+     },
+     {
+      "type": "polymorph",
+      "events": 10,
+      "potions": 14,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "gain ability",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "unidentified",
+      "events": 269,
+      "potions": 489,
+      "further_events": 133,
+      "games": 39,
+      "accounts": 18
+     },
+     {
+      "type": "healing",
+      "events": 125,
+      "potions": 256,
+      "further_events": 63,
+      "games": 28,
+      "accounts": 11
+     },
+     {
+      "type": "fruit juice",
+      "events": 123,
+      "potions": 255,
+      "further_events": 62,
+      "games": 29,
+      "accounts": 13
+     },
+     {
+      "type": "invisibility",
+      "events": 115,
+      "potions": 147,
+      "further_events": 57,
+      "games": 30,
+      "accounts": 17
+     },
+     {
+      "type": "object detection",
+      "events": 94,
+      "potions": 149,
+      "further_events": 46,
+      "games": 23,
+      "accounts": 17
+     },
+     {
+      "type": "monster detection",
+      "events": 94,
+      "potions": 116,
+      "further_events": 47,
+      "games": 25,
+      "accounts": 16
+     },
+     {
+      "type": "sleeping",
+      "events": 94,
+      "potions": 122,
+      "further_events": 47,
+      "games": 25,
+      "accounts": 14
+     },
+     {
+      "type": "paralysis",
+      "events": 90,
+      "potions": 120,
+      "further_events": 45,
+      "games": 28,
+      "accounts": 14
+     },
+     {
+      "type": "sickness",
+      "events": 84,
+      "potions": 92,
+      "further_events": 42,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "hallucination",
+      "events": 70,
+      "potions": 88,
+      "further_events": 35,
+      "games": 18,
+      "accounts": 11
+     },
+     {
+      "type": "blindness",
+      "events": 70,
+      "potions": 80,
+      "further_events": 35,
+      "games": 21,
+      "accounts": 12
+     },
+     {
+      "type": "oil",
+      "events": 68,
+      "potions": 114,
+      "further_events": 36,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "levitation",
+      "events": 64,
+      "potions": 78,
+      "further_events": 32,
+      "games": 19,
+      "accounts": 11
+     },
+     {
+      "type": "see invisible",
+      "events": 62,
+      "potions": 79,
+      "further_events": 31,
+      "games": 21,
+      "accounts": 10
+     },
+     {
+      "type": "booze",
+      "events": 61,
+      "potions": 109,
+      "further_events": 31,
+      "games": 19,
+      "accounts": 10
+     },
+     {
+      "type": "speed",
+      "events": 60,
+      "potions": 76,
+      "further_events": 30,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "confusion",
+      "events": 52,
+      "potions": 70,
+      "further_events": 26,
+      "games": 12,
+      "accounts": 8
+     },
+     {
+      "type": "restore ability",
+      "events": 36,
+      "potions": 56,
+      "further_events": 18,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "extra healing",
+      "events": 18,
+      "potions": 23,
+      "further_events": 4,
+      "games": 13,
+      "accounts": 6
+     },
+     {
+      "type": "full healing",
+      "events": 10,
+      "potions": 16,
+      "further_events": 0,
+      "games": 8,
+      "accounts": 3
+     },
+     {
+      "type": "polymorph",
+      "events": 10,
+      "potions": 14,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "gain ability",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "sake",
+      "events": 6,
+      "potions": 22,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     }
+    ],
+    "distinct_identified_types": 25,
+    "class_events": {
+     "called": 206,
+     "appearance": 63,
+     "identified": 1430
+    },
+    "class_potions": {
+     "called": 411,
+     "appearance": 78,
+     "identified": 2111
+    },
+    "unidentified_share": {
+     "events_pct": 15.8,
+     "potions_pct": 18.8,
+     "appearance_only_events_pct": 3.7,
+     "called_events_pct": 12.1,
+     "total_events": 1699,
+     "total_potions": 2600
+    },
+    "stack_size": {
+     "dist": {
+      "n": 1699,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.53,
+      "sum": 2600
+     },
+     "bins": {
+      "1": {
+       "n": 1223,
+       "pct": 72.0
+      },
+      "2-4": {
+       "n": 421,
+       "pct": 24.8
+      },
+      "5-9": {
+       "n": 47,
+       "pct": 2.8
+      },
+      "10+": {
+       "n": 8,
+       "pct": 0.5
+      }
+     },
+     "first": {
+      "n": 859,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.53,
+      "sum": 1311
+     },
+     "further": {
+      "n": 840,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 15,
+      "mean": 1.53,
+      "sum": 1289
+     }
+    },
+    "twice_in_one_session": {
+     "first_dilutions": 859,
+     "followed_by_further_within_300_turns": 787,
+     "pct": 91.6,
+     "further_events": 840,
+     "further_with_first_seen_within_300_turns": 787,
+     "further_without_first_seen": 53
+    },
+    "events_per_game": {
+     "n": 80,
+     "median": 10.0,
+     "q1": 6.0,
+     "q3": 24.5,
+     "max": 119,
+     "mean": 21.24,
+     "sum": 1699
+    },
+    "potions_per_game": {
+     "n": 80,
+     "median": 18.0,
+     "q1": 10.0,
+     "q3": 41.25,
+     "max": 169,
+     "mean": 32.5,
+     "sum": 2600
+    },
+    "top_accounts_dip_events": [
+     [
+      "rschaff",
+      476
+     ],
+     [
+      "Prowler",
+      216
+     ],
+     [
+      "MrSnide",
+      180
+     ]
+    ]
+   },
+   "q3_fade": {
+    "fade_messages": 350,
+    "dip_events": 317,
+    "other_messages": 33,
+    "games": 43,
+    "accounts": 24,
+    "sources": {
+     "fountain": 143,
+     "pool of water": 100,
+     "moat": 55,
+     "swamp": 19
+    },
+    "kinds": {
+     "scroll": 308,
+     "spellbook": 9
+    },
+    "by_type_items": [
+     {
+      "type": "scroll of create monster",
+      "events": 78,
+      "items": 152,
+      "games": 29,
+      "accounts": 16
+     },
+     {
+      "type": "scroll of light",
+      "events": 42,
+      "items": 79,
+      "games": 23,
+      "accounts": 15
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 14,
+      "items": 44,
+      "games": 12,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 26,
+      "items": 40,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 20,
+      "items": 38,
+      "games": 15,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 30,
+      "items": 37,
+      "games": 18,
+      "accounts": 10
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 17,
+      "items": 22,
+      "games": 12,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of fire",
+      "events": 15,
+      "items": 21,
+      "games": 13,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of identify",
+      "events": 9,
+      "items": 17,
+      "games": 8,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 16,
+      "items": 16,
+      "games": 10,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of earth",
+      "events": 10,
+      "items": 15,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 6,
+      "items": 8,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 7,
+      "items": 8,
+      "games": 6,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 6,
+      "items": 8,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 5,
+      "items": 7,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 5,
+      "items": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of detect monsters",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cause fear",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of dig",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "scroll of create monster",
+      "events": 78,
+      "items": 152,
+      "games": 29,
+      "accounts": 16
+     },
+     {
+      "type": "scroll of light",
+      "events": 42,
+      "items": 79,
+      "games": 23,
+      "accounts": 15
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 30,
+      "items": 37,
+      "games": 18,
+      "accounts": 10
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 26,
+      "items": 40,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 20,
+      "items": 38,
+      "games": 15,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 17,
+      "items": 22,
+      "games": 12,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 16,
+      "items": 16,
+      "games": 10,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of fire",
+      "events": 15,
+      "items": 21,
+      "games": 13,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 14,
+      "items": 44,
+      "games": 12,
+      "accounts": 9
+     },
+     {
+      "type": "scroll of earth",
+      "events": 10,
+      "items": 15,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of identify",
+      "events": 9,
+      "items": 17,
+      "games": 8,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 7,
+      "items": 8,
+      "games": 6,
+      "accounts": 5
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 6,
+      "items": 8,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 6,
+      "items": 8,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 5,
+      "items": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 5,
+      "items": 7,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "spellbook of detect monsters",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cause fear",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of dig",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "scroll_class_events": {
+     "identified": 302,
+     "called": 5,
+     "appearance": 1,
+     "unlabeled": 0
+    },
+    "scroll_unidentified_pct_events": 1.9,
+    "scroll_unidentified_pct_items": 1.5,
+    "stack_size_scrolls": {
+     "dist": {
+      "n": 308,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 14,
+      "mean": 1.69,
+      "sum": 521
+     },
+     "bins": {
+      "1": {
+       "n": 204,
+       "pct": 66.2
+      },
+      "2-4": {
+       "n": 89,
+       "pct": 28.9
+      },
+      "5-9": {
+       "n": 13,
+       "pct": 4.2
+      },
+      "10+": {
+       "n": 2,
+       "pct": 0.6
+      }
+     }
+    },
+    "blessed_by_holy_water": {
+     "events": 611,
+     "items": 1895,
+     "games": 108,
+     "accounts": 49,
+     "by_type_items": [
+      {
+       "type": "scroll of blank paper",
+       "events": 43,
+       "items": 499,
+       "games": 26,
+       "accounts": 11
+      },
+      {
+       "type": "scroll of identify",
+       "events": 144,
+       "items": 349,
+       "games": 54,
+       "accounts": 25
+      },
+      {
+       "type": "scroll of enchant weapon",
+       "events": 76,
+       "items": 222,
+       "games": 45,
+       "accounts": 23
+      },
+      {
+       "type": "scroll of remove curse",
+       "events": 78,
+       "items": 213,
+       "games": 47,
+       "accounts": 21
+      },
+      {
+       "type": "scroll of enchant armor",
+       "events": 81,
+       "items": 199,
+       "games": 51,
+       "accounts": 27
+      },
+      {
+       "type": "scroll of charging",
+       "events": 36,
+       "items": 89,
+       "games": 29,
+       "accounts": 15
+      },
+      {
+       "type": "scroll of taming",
+       "events": 25,
+       "items": 79,
+       "games": 23,
+       "accounts": 10
+      },
+      {
+       "type": "scroll (unidentified)",
+       "events": 30,
+       "items": 77,
+       "games": 20,
+       "accounts": 9
+      },
+      {
+       "type": "scroll of genocide",
+       "events": 36,
+       "items": 47,
+       "games": 31,
+       "accounts": 20
+      },
+      {
+       "type": "scroll of scare monster",
+       "events": 20,
+       "items": 30,
+       "games": 12,
+       "accounts": 6
+      },
+      {
+       "type": "scroll (blank, unlabeled)",
+       "events": 6,
+       "items": 27,
+       "games": 6,
+       "accounts": 4
+      },
+      {
+       "type": "scroll of magic mapping",
+       "events": 3,
+       "items": 20,
+       "games": 3,
+       "accounts": 3
+      },
+      {
+       "type": "spellbook (unidentified)",
+       "events": 16,
+       "items": 16,
+       "games": 7,
+       "accounts": 5
+      },
+      {
+       "type": "scroll of teleportation",
+       "events": 2,
+       "items": 12,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of fire",
+       "events": 1,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of extra healing",
+       "events": 2,
+       "items": 2,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "spellbook of cancellation",
+       "events": 2,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of dig",
+       "events": 2,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of cure sickness",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of polymorph",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      }
+     ],
+     "stack_size": {
+      "n": 583,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 4.0,
+      "max": 40,
+      "mean": 3.2,
+      "sum": 1867
+     }
+    },
+    "faded_vs_blessed": {
+     "scrolls_faded_by_dip": 521,
+     "scrolls_blessed_by_holy_water": 1867,
+     "faded_share_pct": 21.8
+    }
+   },
+   "q4_dip_multiply": {
+    "water_dips": 119,
+    "games": 68,
+    "accounts": 36,
+    "other_potion_dips": 510,
+    "other_potion_games": 110,
+    "potion_dips_total": 629,
+    "water_share_of_potion_dips_pct": 18.9,
+    "with_into_prompt": 115,
+    "stack_size": {
+     "dist": {
+      "n": 119,
+      "median": 9,
+      "q1": 5.0,
+      "q3": 14.0,
+      "max": 52,
+      "mean": 11.09,
+      "sum": 1320
+     },
+     "bins": {
+      "1": {
+       "n": 0,
+       "pct": 0.0
+      },
+      "2-4": {
+       "n": 21,
+       "pct": 17.6
+      },
+      "5-9": {
+       "n": 48,
+       "pct": 40.3
+      },
+      "10+": {
+       "n": 50,
+       "pct": 42.0
+      }
+     }
+    },
+    "dips_per_game": {
+     "dist": {
+      "n": 68,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 10,
+      "mean": 1.75,
+      "sum": 119
+     },
+     "counts": [
+      [
+       1,
+       47
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ]
+     ]
+    },
+    "waters_blessed_by_dip_per_game": {
+     "n": 68,
+     "median": 13.0,
+     "q1": 7.0,
+     "q3": 22.75,
+     "max": 102,
+     "mean": 19.41,
+     "sum": 1320
+    },
+    "production": {
+     "altar_waters_lower_bound": 649,
+     "altar_prayers": 130,
+     "dip_waters_gross": 1320,
+     "dip_holy_water_used": 119,
+     "dip_waters_net": 1201,
+     "dip_share_of_all_pct_gross": 67.0,
+     "dip_share_of_all_pct_net": 64.9
+    },
+    "games_by_source": {
+     "altar_only": 34,
+     "dip_only": 50,
+     "both": 18,
+     "either": 102
+    },
+    "both_games_totals": {
+     "altar_waters": 370,
+     "dip_gross": 498
+    },
+    "share_of_games_with_altar_blessing_that_also_dip": 34.6,
+    "first_source_in_games_with_both": {
+     "A": 17,
+     "D": 1
+    },
+    "first_four_steps_in_games_with_both": [
+     [
+      "A D D D",
+      4
+     ],
+     [
+      "A A A A",
+      3
+     ],
+     [
+      "A D",
+      2
+     ],
+     [
+      "A A A D",
+      2
+     ],
+     [
+      "A A D A",
+      2
+     ],
+     [
+      "A D D",
+      1
+     ],
+     [
+      "D A",
+      1
+     ],
+     [
+      "A D A A",
+      1
+     ]
+    ],
+    "water_dip_before_any_altar_blessing": 0,
+    "top_accounts_water_dips": [
+     [
+      "rschaff",
+      13
+     ],
+     [
+      "zwarf",
+      13
+     ],
+     [
+      "MrSnide",
+      11
+     ]
+    ]
+   }
+  },
+  "near": {
+   "games": 265,
+   "accounts": 155,
+   "observed_share_median": 0.051,
+   "games_recorded_from_start_and_90pct": 7,
+   "q1_altar": {
+    "glow_events": 35,
+    "light_blue": 35,
+    "black": 0,
+    "games": 27,
+    "accounts": 23,
+    "count_source": {
+     "plural only": 9,
+     "picked up": 5,
+     "dropped": 16,
+     "message": 5
+    },
+    "per_prayer": {
+     "dist": {
+      "n": 26,
+      "median": 4.5,
+      "q1": 2.25,
+      "q3": 7.0,
+      "max": 11,
+      "mean": 4.73,
+      "sum": 123
+     },
+     "bins": {
+      "1": {
+       "n": 5,
+       "pct": 19.2
+      },
+      "2-4": {
+       "n": 8,
+       "pct": 30.8
+      },
+      "5-9": {
+       "n": 11,
+       "pct": 42.3
+      },
+      "10+": {
+       "n": 2,
+       "pct": 7.7
+      }
+     },
+     "recovered": 26,
+     "unrecovered_at_least_2": 9
+    },
+    "per_prayer_all_lower_bound": {
+     "dist": {
+      "n": 35,
+      "median": 3,
+      "q1": 2.0,
+      "q3": 6.0,
+      "max": 11,
+      "mean": 4.03,
+      "sum": 141
+     },
+     "bins": {
+      "1": {
+       "n": 5,
+       "pct": 14.3
+      },
+      "2-4": {
+       "n": 17,
+       "pct": 48.6
+      },
+      "5-9": {
+       "n": 11,
+       "pct": 31.4
+      },
+      "10+": {
+       "n": 2,
+       "pct": 5.7
+      }
+     }
+    },
+    "per_prayer_max_of_drop_and_pickup": {
+     "dist": {
+      "n": 35,
+      "median": 3,
+      "q1": 2.0,
+      "q3": 6.0,
+      "max": 11,
+      "mean": 4.14,
+      "sum": 145
+     }
+    },
+    "validation": {
+     "prayers_with_drops_and_pickup": 15,
+     "equal": 8,
+     "pickup_smaller": 5,
+     "pickup_larger": 2,
+     "message_variants": {
+      "The / potions": 26,
+      "The / potion": 5,
+      "Some of the / potions": 3,
+      "One of the / potions": 1
+     },
+     "singular_with_pile_not_1": 0,
+     "plural_with_pile_1": 1
+    },
+    "visits": {
+     "n": 32,
+     "prayers_per_visit": {
+      "1": 29,
+      "2": 3
+     },
+     "dist": {
+      "n": 23,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 14,
+      "mean": 5.04,
+      "sum": 116
+     },
+     "bins": {
+      "1": {
+       "n": 5,
+       "pct": 21.7
+      },
+      "2-4": {
+       "n": 7,
+       "pct": 30.4
+      },
+      "5-9": {
+       "n": 8,
+       "pct": 34.8
+      },
+      "10+": {
+       "n": 3,
+       "pct": 13.0
+      }
+     },
+     "unrecovered": 9
+    },
+    "per_game_total": {
+     "games": 27,
+     "dist_lower_bound": {
+      "n": 27,
+      "median": 3,
+      "q1": 2.0,
+      "q3": 8.5,
+      "max": 14,
+      "mean": 5.22,
+      "sum": 141
+     },
+     "games_all_prayers_recovered": 19,
+     "dist_all_recovered": {
+      "n": 19,
+      "median": 5,
+      "q1": 3.0,
+      "q3": 9.0,
+      "max": 14,
+      "mean": 6.0,
+      "sum": 114
+     }
+    },
+    "per_game_total_fully_recorded_games": {
+     "games": 5,
+     "dist": {
+      "n": 5,
+      "median": 3,
+      "q1": 3.0,
+      "q3": 9.0,
+      "max": 11,
+      "mean": 5.6,
+      "sum": 28
+     }
+    },
+    "account_concentration": {
+     "top_accounts_prayers": [
+      [
+       "samic",
+       6
+      ],
+      [
+       "Katti",
+       3
+      ],
+      [
+       "jdjenk",
+       3
+      ]
+     ],
+     "top_account_share_pct": 17.1
+    },
+    "per_account_median_of_account_medians": {
+     "n": 19,
+     "median": 5,
+     "q1": 2.5,
+     "q3": 7.5,
+     "max": 11,
+     "mean": 5.32,
+     "sum": 101.0
+    },
+    "prayers_per_game_making_holy_water": {
+     "dist": {
+      "n": 27,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.5,
+      "max": 3,
+      "mean": 1.3,
+      "sum": 35
+     },
+     "bins": [
+      [
+       1,
+       20
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    },
+    "prayers_with_water_dropped_and_no_glow": {
+     "prayers_with_water_on_altar": 21,
+     "no_glow_after": 2
+    }
+   },
+   "q2_dilute": {
+    "dilute_messages": 423,
+    "dip_events": 293,
+    "other_messages": 130,
+    "games": 34,
+    "accounts": 29,
+    "water_lines_excluded": 0,
+    "sources": {
+     "fountain": 247,
+     "moat": 22,
+     "pool of water": 19,
+     "shallow sea": 5
+    },
+    "first_dilutions": 144,
+    "further_dilutions": 149,
+    "potions_first": 210,
+    "potions_further_now_water": 216,
+    "by_type_potions": [
+     {
+      "type": "unidentified",
+      "events": 117,
+      "potions": 170,
+      "further_events": 58,
+      "games": 17,
+      "accounts": 16
+     },
+     {
+      "type": "object detection",
+      "events": 23,
+      "potions": 40,
+      "further_events": 11,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "healing",
+      "events": 18,
+      "potions": 34,
+      "further_events": 10,
+      "games": 10,
+      "accounts": 10
+     },
+     {
+      "type": "booze",
+      "events": 16,
+      "potions": 28,
+      "further_events": 8,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "sickness",
+      "events": 14,
+      "potions": 18,
+      "further_events": 7,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "fruit juice",
+      "events": 8,
+      "potions": 18,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "monster detection",
+      "events": 12,
+      "potions": 16,
+      "further_events": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "invisibility",
+      "events": 14,
+      "potions": 14,
+      "further_events": 7,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "see invisible",
+      "events": 10,
+      "potions": 12,
+      "further_events": 6,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "levitation",
+      "events": 6,
+      "potions": 11,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "blindness",
+      "events": 10,
+      "potions": 10,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "paralysis",
+      "events": 6,
+      "potions": 10,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "sleeping",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "speed",
+      "events": 10,
+      "potions": 10,
+      "further_events": 5,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "hallucination",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "oil",
+      "events": 4,
+      "potions": 6,
+      "further_events": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 6,
+      "further_events": 3,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "restore ability",
+      "events": 2,
+      "potions": 2,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "sake",
+      "events": 2,
+      "potions": 2,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "extra healing",
+      "events": 1,
+      "potions": 1,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "unidentified",
+      "events": 117,
+      "potions": 170,
+      "further_events": 58,
+      "games": 17,
+      "accounts": 16
+     },
+     {
+      "type": "object detection",
+      "events": 23,
+      "potions": 40,
+      "further_events": 11,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "healing",
+      "events": 18,
+      "potions": 34,
+      "further_events": 10,
+      "games": 10,
+      "accounts": 10
+     },
+     {
+      "type": "booze",
+      "events": 16,
+      "potions": 28,
+      "further_events": 8,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "sickness",
+      "events": 14,
+      "potions": 18,
+      "further_events": 7,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "invisibility",
+      "events": 14,
+      "potions": 14,
+      "further_events": 7,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "monster detection",
+      "events": 12,
+      "potions": 16,
+      "further_events": 6,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "see invisible",
+      "events": 10,
+      "potions": 12,
+      "further_events": 6,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "blindness",
+      "events": 10,
+      "potions": 10,
+      "further_events": 5,
+      "games": 5,
+      "accounts": 5
+     },
+     {
+      "type": "speed",
+      "events": 10,
+      "potions": 10,
+      "further_events": 5,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "fruit juice",
+      "events": 8,
+      "potions": 18,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "sleeping",
+      "events": 8,
+      "potions": 10,
+      "further_events": 4,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "hallucination",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 6,
+      "further_events": 3,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "paralysis",
+      "events": 6,
+      "potions": 10,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "levitation",
+      "events": 6,
+      "potions": 11,
+      "further_events": 4,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "oil",
+      "events": 4,
+      "potions": 6,
+      "further_events": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "restore ability",
+      "events": 2,
+      "potions": 2,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "sake",
+      "events": 2,
+      "potions": 2,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "extra healing",
+      "events": 1,
+      "potions": 1,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "distinct_identified_types": 19,
+    "class_events": {
+     "identified": 176,
+     "appearance": 58,
+     "called": 59
+    },
+    "class_potions": {
+     "identified": 256,
+     "appearance": 70,
+     "called": 100
+    },
+    "unidentified_share": {
+     "events_pct": 39.9,
+     "potions_pct": 39.9,
+     "appearance_only_events_pct": 19.8,
+     "called_events_pct": 20.1,
+     "total_events": 293,
+     "total_potions": 426
+    },
+    "stack_size": {
+     "dist": {
+      "n": 293,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 6,
+      "mean": 1.45,
+      "sum": 426
+     },
+     "bins": {
+      "1": {
+       "n": 212,
+       "pct": 72.4
+      },
+      "2-4": {
+       "n": 71,
+       "pct": 24.2
+      },
+      "5-9": {
+       "n": 10,
+       "pct": 3.4
+      },
+      "10+": {
+       "n": 0,
+       "pct": 0.0
+      }
+     },
+     "first": {
+      "n": 144,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 6,
+      "mean": 1.46,
+      "sum": 210
+     },
+     "further": {
+      "n": 149,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 6,
+      "mean": 1.45,
+      "sum": 216
+     }
+    },
+    "twice_in_one_session": {
+     "first_dilutions": 144,
+     "followed_by_further_within_300_turns": 138,
+     "pct": 95.8,
+     "further_events": 149,
+     "further_with_first_seen_within_300_turns": 138,
+     "further_without_first_seen": 11
+    },
+    "events_per_game": {
+     "n": 34,
+     "median": 6.0,
+     "q1": 2.5,
+     "q3": 11.5,
+     "max": 28,
+     "mean": 8.62,
+     "sum": 293
+    },
+    "potions_per_game": {
+     "n": 34,
+     "median": 10.0,
+     "q1": 4.5,
+     "q3": 15.5,
+     "max": 38,
+     "mean": 12.53,
+     "sum": 426
+    },
+    "top_accounts_dip_events": [
+     [
+      "jdjenk",
+      30
+     ],
+     [
+      "Silvie",
+      28
+     ],
+     [
+      "PawnOfGerald",
+      26
+     ]
+    ]
+   },
+   "q3_fade": {
+    "fade_messages": 35,
+    "dip_events": 15,
+    "other_messages": 20,
+    "games": 6,
+    "accounts": 6,
+    "sources": {
+     "fountain": 10,
+     "moat": 5
+    },
+    "kinds": {
+     "scroll": 14,
+     "spellbook": 1
+    },
+    "by_type_items": [
+     {
+      "type": "scroll of teleportation",
+      "events": 3,
+      "items": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 2,
+      "items": 3,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of light",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of taming",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of light",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "scroll of teleportation",
+      "events": 3,
+      "items": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 2,
+      "items": 3,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of light",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of taming",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of light",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "scroll_class_events": {
+     "identified": 13,
+     "called": 1,
+     "appearance": 0,
+     "unlabeled": 0
+    },
+    "scroll_unidentified_pct_events": 7.1,
+    "scroll_unidentified_pct_items": 11.1,
+    "stack_size_scrolls": {
+     "dist": {
+      "n": 14,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 3,
+      "mean": 1.29,
+      "sum": 18
+     },
+     "bins": {
+      "1": {
+       "n": 11,
+       "pct": 78.6
+      },
+      "2-4": {
+       "n": 3,
+       "pct": 21.4
+      },
+      "5-9": {
+       "n": 0,
+       "pct": 0.0
+      },
+      "10+": {
+       "n": 0,
+       "pct": 0.0
+      }
+     }
+    },
+    "blessed_by_holy_water": {
+     "events": 151,
+     "items": 369,
+     "games": 50,
+     "accounts": 42,
+     "by_type_items": [
+      {
+       "type": "scroll of blank paper",
+       "events": 4,
+       "items": 82,
+       "games": 3,
+       "accounts": 3
+      },
+      {
+       "type": "scroll of identify",
+       "events": 40,
+       "items": 81,
+       "games": 21,
+       "accounts": 19
+      },
+      {
+       "type": "scroll (unidentified)",
+       "events": 23,
+       "items": 52,
+       "games": 13,
+       "accounts": 13
+      },
+      {
+       "type": "scroll of enchant armor",
+       "events": 14,
+       "items": 31,
+       "games": 12,
+       "accounts": 11
+      },
+      {
+       "type": "scroll of enchant weapon",
+       "events": 16,
+       "items": 31,
+       "games": 12,
+       "accounts": 12
+      },
+      {
+       "type": "scroll of remove curse",
+       "events": 12,
+       "items": 25,
+       "games": 11,
+       "accounts": 11
+      },
+      {
+       "type": "scroll of charging",
+       "events": 6,
+       "items": 11,
+       "games": 6,
+       "accounts": 5
+      },
+      {
+       "type": "scroll (blank, unlabeled)",
+       "events": 1,
+       "items": 10,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "scroll of magic mapping",
+       "events": 2,
+       "items": 7,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of genocide",
+       "events": 5,
+       "items": 6,
+       "games": 4,
+       "accounts": 4
+      },
+      {
+       "type": "spellbook (unidentified)",
+       "events": 4,
+       "items": 4,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "spellbook of extra healing",
+       "events": 3,
+       "items": 3,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of taming",
+       "events": 1,
+       "items": 3,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of charm monster",
+       "events": 3,
+       "items": 3,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of stinking cloud",
+       "events": 1,
+       "items": 3,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of identify",
+       "events": 2,
+       "items": 2,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of scare monster",
+       "events": 2,
+       "items": 2,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of fire",
+       "events": 1,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "scroll of enchant ar\u250c\u2500\u2510",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of cone of cold",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      }
+     ],
+     "stack_size": {
+      "n": 129,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 55,
+      "mean": 2.69,
+      "sum": 347
+     }
+    },
+    "faded_vs_blessed": {
+     "scrolls_faded_by_dip": 18,
+     "scrolls_blessed_by_holy_water": 347,
+     "faded_share_pct": 4.9
+    }
+   },
+   "q4_dip_multiply": {
+    "water_dips": 34,
+    "games": 24,
+    "accounts": 21,
+    "other_potion_dips": 52,
+    "other_potion_games": 25,
+    "potion_dips_total": 86,
+    "water_share_of_potion_dips_pct": 39.5,
+    "with_into_prompt": 30,
+    "stack_size": {
+     "dist": {
+      "n": 34,
+      "median": 8.0,
+      "q1": 5.0,
+      "q3": 10.75,
+      "max": 16,
+      "mean": 8.15,
+      "sum": 277
+     },
+     "bins": {
+      "1": {
+       "n": 1,
+       "pct": 2.9
+      },
+      "2-4": {
+       "n": 6,
+       "pct": 17.6
+      },
+      "5-9": {
+       "n": 17,
+       "pct": 50.0
+      },
+      "10+": {
+       "n": 10,
+       "pct": 29.4
+      }
+     }
+    },
+    "dips_per_game": {
+     "dist": {
+      "n": 24,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.25,
+      "max": 4,
+      "mean": 1.42,
+      "sum": 34
+     },
+     "counts": [
+      [
+       1,
+       18
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    },
+    "waters_blessed_by_dip_per_game": {
+     "n": 24,
+     "median": 12.0,
+     "q1": 7.75,
+     "q3": 16.0,
+     "max": 29,
+     "mean": 11.54,
+     "sum": 277
+    },
+    "production": {
+     "altar_waters_lower_bound": 141,
+     "altar_prayers": 35,
+     "dip_waters_gross": 277,
+     "dip_holy_water_used": 34,
+     "dip_waters_net": 243,
+     "dip_share_of_all_pct_gross": 66.3,
+     "dip_share_of_all_pct_net": 63.3
+    },
+    "games_by_source": {
+     "altar_only": 22,
+     "dip_only": 19,
+     "both": 5,
+     "either": 46
+    },
+    "both_games_totals": {
+     "altar_waters": 28,
+     "dip_gross": 57
+    },
+    "share_of_games_with_altar_blessing_that_also_dip": 18.5,
+    "first_source_in_games_with_both": {
+     "A": 4,
+     "D": 1
+    },
+    "first_four_steps_in_games_with_both": [
+     [
+      "A D",
+      2
+     ],
+     [
+      "A A D D",
+      1
+     ],
+     [
+      "D D D D",
+      1
+     ],
+     [
+      "A D D",
+      1
+     ]
+    ],
+    "water_dip_before_any_altar_blessing": 0,
+    "top_accounts_water_dips": [
+     [
+      "Arakanox",
+      4
+     ],
+     [
+      "Mushroomi",
+      4
+     ],
+     [
+      "jdjenk",
+      3
+     ]
+    ]
+   }
+  },
+  "strong_noncurses_events_only": {
+   "games": 546,
+   "accounts": 212,
+   "observed_share_median": 0.047,
+   "games_recorded_from_start_and_90pct": 19,
+   "q1_altar": {
+    "glow_events": 128,
+    "light_blue": 128,
+    "black": 0,
+    "games": 53,
+    "accounts": 30,
+    "count_source": {
+     "dropped": 92,
+     "plural only": 19,
+     "picked up": 3,
+     "message": 14
+    },
+    "per_prayer": {
+     "dist": {
+      "n": 109,
+      "median": 4,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 15,
+      "mean": 5.05,
+      "sum": 550
+     },
+     "bins": {
+      "1": {
+       "n": 14,
+       "pct": 12.8
+      },
+      "2-4": {
+       "n": 48,
+       "pct": 44.0
+      },
+      "5-9": {
+       "n": 32,
+       "pct": 29.4
+      },
+      "10+": {
+       "n": 15,
+       "pct": 13.8
+      }
+     },
+     "recovered": 109,
+     "unrecovered_at_least_2": 19
+    },
+    "per_prayer_all_lower_bound": {
+     "dist": {
+      "n": 128,
+      "median": 3.0,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 15,
+      "mean": 4.59,
+      "sum": 588
+     },
+     "bins": {
+      "1": {
+       "n": 14,
+       "pct": 10.9
+      },
+      "2-4": {
+       "n": 67,
+       "pct": 52.3
+      },
+      "5-9": {
+       "n": 32,
+       "pct": 25.0
+      },
+      "10+": {
+       "n": 15,
+       "pct": 11.7
+      }
+     }
+    },
+    "per_prayer_max_of_drop_and_pickup": {
+     "dist": {
+      "n": 128,
+      "median": 3.0,
+      "q1": 2.0,
+      "q3": 7.0,
+      "max": 15,
+      "mean": 4.66,
+      "sum": 596
+     }
+    },
+    "validation": {
+     "prayers_with_drops_and_pickup": 90,
+     "equal": 80,
+     "pickup_smaller": 7,
+     "pickup_larger": 3,
+     "message_variants": {
+      "The / potions": 110,
+      "The / potion": 14,
+      "Some of the / potions": 4
+     },
+     "singular_with_pile_not_1": 0,
+     "plural_with_pile_1": 1
+    },
+    "visits": {
+     "n": 127,
+     "prayers_per_visit": {
+      "1": 126,
+      "2": 1
+     },
+     "dist": {
+      "n": 108,
+      "median": 4.0,
+      "q1": 2.0,
+      "q3": 8.0,
+      "max": 15,
+      "mean": 5.09,
+      "sum": 550
+     },
+     "bins": {
+      "1": {
+       "n": 12,
+       "pct": 11.1
+      },
+      "2-4": {
+       "n": 49,
+       "pct": 45.4
+      },
+      "5-9": {
+       "n": 32,
+       "pct": 29.6
+      },
+      "10+": {
+       "n": 15,
+       "pct": 13.9
+      }
+     },
+     "unrecovered": 19
+    },
+    "per_game_total": {
+     "games": 53,
+     "dist_lower_bound": {
+      "n": 53,
+      "median": 5,
+      "q1": 3.0,
+      "q3": 12.0,
+      "max": 89,
+      "mean": 11.09,
+      "sum": 588
+     },
+     "games_all_prayers_recovered": 37,
+     "dist_all_recovered": {
+      "n": 37,
+      "median": 6,
+      "q1": 3.0,
+      "q3": 11.0,
+      "max": 89,
+      "mean": 10.76,
+      "sum": 398
+     }
+    },
+    "per_game_total_fully_recorded_games": {
+     "games": 10,
+     "dist": {
+      "n": 10,
+      "median": 7.5,
+      "q1": 3.0,
+      "q3": 22.25,
+      "max": 89,
+      "mean": 21.7,
+      "sum": 217
+     }
+    },
+    "account_concentration": {
+     "top_accounts_prayers": [
+      [
+       "rschaff",
+       65
+      ],
+      [
+       "KnightLite",
+       6
+      ],
+      [
+       "Yurla",
+       6
+      ]
+     ],
+     "top_account_share_pct": 50.8
+    },
+    "per_account_median_of_account_medians": {
+     "n": 27,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 7.25,
+     "max": 11,
+     "mean": 4.72,
+     "sum": 127.5
+    },
+    "prayers_per_game_making_holy_water": {
+     "dist": {
+      "n": 53,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 18,
+      "mean": 2.42,
+      "sum": 128
+     },
+     "bins": [
+      [
+       1,
+       32
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       6,
+       1
+      ],
+      [
+       18,
+       1
+      ]
+     ]
+    },
+    "prayers_with_water_dropped_and_no_glow": {
+     "prayers_with_water_on_altar": 106,
+     "no_glow_after": 2
+    }
+   },
+   "q2_dilute": {
+    "dilute_messages": 1476,
+    "dip_events": 1340,
+    "other_messages": 136,
+    "games": 63,
+    "accounts": 36,
+    "water_lines_excluded": 0,
+    "sources": {
+     "fountain": 682,
+     "moat": 230,
+     "pool of water": 217,
+     "swamp": 166,
+     "shallow sea": 45
+    },
+    "first_dilutions": 671,
+    "further_dilutions": 669,
+    "potions_first": 911,
+    "potions_further_now_water": 903,
+    "by_type_potions": [
+     {
+      "type": "unidentified",
+      "events": 205,
+      "potions": 303,
+      "further_events": 102,
+      "games": 28,
+      "accounts": 21
+     },
+     {
+      "type": "healing",
+      "events": 108,
+      "potions": 180,
+      "further_events": 54,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "fruit juice",
+      "events": 100,
+      "potions": 142,
+      "further_events": 50,
+      "games": 21,
+      "accounts": 12
+     },
+     {
+      "type": "invisibility",
+      "events": 102,
+      "potions": 128,
+      "further_events": 51,
+      "games": 26,
+      "accounts": 15
+     },
+     {
+      "type": "object detection",
+      "events": 69,
+      "potions": 91,
+      "further_events": 34,
+      "games": 19,
+      "accounts": 16
+     },
+     {
+      "type": "monster detection",
+      "events": 72,
+      "potions": 86,
+      "further_events": 36,
+      "games": 20,
+      "accounts": 12
+     },
+     {
+      "type": "sleeping",
+      "events": 66,
+      "potions": 84,
+      "further_events": 33,
+      "games": 17,
+      "accounts": 9
+     },
+     {
+      "type": "sickness",
+      "events": 75,
+      "potions": 83,
+      "further_events": 38,
+      "games": 20,
+      "accounts": 12
+     },
+     {
+      "type": "speed",
+      "events": 66,
+      "potions": 82,
+      "further_events": 33,
+      "games": 16,
+      "accounts": 12
+     },
+     {
+      "type": "paralysis",
+      "events": 62,
+      "potions": 76,
+      "further_events": 31,
+      "games": 17,
+      "accounts": 11
+     },
+     {
+      "type": "hallucination",
+      "events": 58,
+      "potions": 72,
+      "further_events": 29,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "booze",
+      "events": 44,
+      "potions": 70,
+      "further_events": 22,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "blindness",
+      "events": 60,
+      "potions": 70,
+      "further_events": 30,
+      "games": 17,
+      "accounts": 11
+     },
+     {
+      "type": "levitation",
+      "events": 52,
+      "potions": 67,
+      "further_events": 27,
+      "games": 18,
+      "accounts": 12
+     },
+     {
+      "type": "oil",
+      "events": 40,
+      "potions": 62,
+      "further_events": 20,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "see invisible",
+      "events": 52,
+      "potions": 61,
+      "further_events": 27,
+      "games": 17,
+      "accounts": 9
+     },
+     {
+      "type": "confusion",
+      "events": 42,
+      "potions": 60,
+      "further_events": 21,
+      "games": 9,
+      "accounts": 5
+     },
+     {
+      "type": "restore ability",
+      "events": 28,
+      "potions": 34,
+      "further_events": 14,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "extra healing",
+      "events": 11,
+      "potions": 15,
+      "further_events": 4,
+      "games": 8,
+      "accounts": 5
+     },
+     {
+      "type": "sake",
+      "events": 2,
+      "potions": 10,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "polymorph",
+      "events": 6,
+      "potions": 10,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "full healing",
+      "events": 3,
+      "potions": 6,
+      "further_events": 0,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "gain ability",
+      "events": 2,
+      "potions": 4,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "unidentified",
+      "events": 205,
+      "potions": 303,
+      "further_events": 102,
+      "games": 28,
+      "accounts": 21
+     },
+     {
+      "type": "healing",
+      "events": 108,
+      "potions": 180,
+      "further_events": 54,
+      "games": 23,
+      "accounts": 13
+     },
+     {
+      "type": "invisibility",
+      "events": 102,
+      "potions": 128,
+      "further_events": 51,
+      "games": 26,
+      "accounts": 15
+     },
+     {
+      "type": "fruit juice",
+      "events": 100,
+      "potions": 142,
+      "further_events": 50,
+      "games": 21,
+      "accounts": 12
+     },
+     {
+      "type": "sickness",
+      "events": 75,
+      "potions": 83,
+      "further_events": 38,
+      "games": 20,
+      "accounts": 12
+     },
+     {
+      "type": "monster detection",
+      "events": 72,
+      "potions": 86,
+      "further_events": 36,
+      "games": 20,
+      "accounts": 12
+     },
+     {
+      "type": "object detection",
+      "events": 69,
+      "potions": 91,
+      "further_events": 34,
+      "games": 19,
+      "accounts": 16
+     },
+     {
+      "type": "sleeping",
+      "events": 66,
+      "potions": 84,
+      "further_events": 33,
+      "games": 17,
+      "accounts": 9
+     },
+     {
+      "type": "speed",
+      "events": 66,
+      "potions": 82,
+      "further_events": 33,
+      "games": 16,
+      "accounts": 12
+     },
+     {
+      "type": "paralysis",
+      "events": 62,
+      "potions": 76,
+      "further_events": 31,
+      "games": 17,
+      "accounts": 11
+     },
+     {
+      "type": "blindness",
+      "events": 60,
+      "potions": 70,
+      "further_events": 30,
+      "games": 17,
+      "accounts": 11
+     },
+     {
+      "type": "hallucination",
+      "events": 58,
+      "potions": 72,
+      "further_events": 29,
+      "games": 15,
+      "accounts": 9
+     },
+     {
+      "type": "see invisible",
+      "events": 52,
+      "potions": 61,
+      "further_events": 27,
+      "games": 17,
+      "accounts": 9
+     },
+     {
+      "type": "levitation",
+      "events": 52,
+      "potions": 67,
+      "further_events": 27,
+      "games": 18,
+      "accounts": 12
+     },
+     {
+      "type": "booze",
+      "events": 44,
+      "potions": 70,
+      "further_events": 22,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "confusion",
+      "events": 42,
+      "potions": 60,
+      "further_events": 21,
+      "games": 9,
+      "accounts": 5
+     },
+     {
+      "type": "oil",
+      "events": 40,
+      "potions": 62,
+      "further_events": 20,
+      "games": 14,
+      "accounts": 9
+     },
+     {
+      "type": "restore ability",
+      "events": 28,
+      "potions": 34,
+      "further_events": 14,
+      "games": 6,
+      "accounts": 6
+     },
+     {
+      "type": "extra healing",
+      "events": 11,
+      "potions": 15,
+      "further_events": 4,
+      "games": 8,
+      "accounts": 5
+     },
+     {
+      "type": "gain energy",
+      "events": 9,
+      "potions": 10,
+      "further_events": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "enlightenment",
+      "events": 6,
+      "potions": 8,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "polymorph",
+      "events": 6,
+      "potions": 10,
+      "further_events": 3,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "full healing",
+      "events": 3,
+      "potions": 6,
+      "further_events": 0,
+      "games": 3,
+      "accounts": 2
+     },
+     {
+      "type": "sake",
+      "events": 2,
+      "potions": 10,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "gain ability",
+      "events": 2,
+      "potions": 4,
+      "further_events": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "distinct_identified_types": 24,
+    "class_events": {
+     "identified": 1135,
+     "called": 118,
+     "appearance": 87
+    },
+    "class_potions": {
+     "identified": 1511,
+     "called": 197,
+     "appearance": 106
+    },
+    "unidentified_share": {
+     "events_pct": 15.3,
+     "potions_pct": 16.7,
+     "appearance_only_events_pct": 6.5,
+     "called_events_pct": 8.8,
+     "total_events": 1340,
+     "total_potions": 1814
+    },
+    "stack_size": {
+     "dist": {
+      "n": 1340,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 7,
+      "mean": 1.35,
+      "sum": 1814
+     },
+     "bins": {
+      "1": {
+       "n": 1021,
+       "pct": 76.2
+      },
+      "2-4": {
+       "n": 299,
+       "pct": 22.3
+      },
+      "5-9": {
+       "n": 20,
+       "pct": 1.5
+      },
+      "10+": {
+       "n": 0,
+       "pct": 0.0
+      }
+     },
+     "first": {
+      "n": 671,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 7,
+      "mean": 1.36,
+      "sum": 911
+     },
+     "further": {
+      "n": 669,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 7,
+      "mean": 1.35,
+      "sum": 903
+     }
+    },
+    "twice_in_one_session": {
+     "first_dilutions": 671,
+     "followed_by_further_within_300_turns": 640,
+     "pct": 95.4,
+     "further_events": 669,
+     "further_with_first_seen_within_300_turns": 640,
+     "further_without_first_seen": 29
+    },
+    "events_per_game": {
+     "n": 63,
+     "median": 10,
+     "q1": 5.5,
+     "q3": 20.0,
+     "max": 118,
+     "mean": 21.27,
+     "sum": 1340
+    },
+    "potions_per_game": {
+     "n": 63,
+     "median": 12,
+     "q1": 8.5,
+     "q3": 33.0,
+     "max": 140,
+     "mean": 28.79,
+     "sum": 1814
+    },
+    "top_accounts_dip_events": [
+     [
+      "rschaff",
+      476
+     ],
+     [
+      "Yurla",
+      124
+     ],
+     [
+      "zwarf",
+      123
+     ]
+    ]
+   },
+   "q3_fade": {
+    "fade_messages": 257,
+    "dip_events": 212,
+    "other_messages": 45,
+    "games": 33,
+    "accounts": 20,
+    "sources": {
+     "fountain": 84,
+     "pool of water": 84,
+     "moat": 25,
+     "swamp": 19
+    },
+    "kinds": {
+     "scroll": 206,
+     "spellbook": 6
+    },
+    "by_type_items": [
+     {
+      "type": "scroll of create monster",
+      "events": 54,
+      "items": 109,
+      "games": 22,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of light",
+      "events": 26,
+      "items": 53,
+      "games": 15,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 10,
+      "items": 37,
+      "games": 10,
+      "accounts": 8
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 19,
+      "items": 37,
+      "games": 14,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 18,
+      "items": 28,
+      "games": 10,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 15,
+      "items": 17,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of fire",
+      "events": 11,
+      "items": 15,
+      "games": 9,
+      "accounts": 8
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 12,
+      "items": 15,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of identify",
+      "events": 5,
+      "items": 12,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of earth",
+      "events": 7,
+      "items": 10,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 8,
+      "items": 8,
+      "games": 5,
+      "accounts": 4
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 5,
+      "items": 6,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 4,
+      "items": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 4,
+      "items": 5,
+      "games": 4,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 4,
+      "items": 5,
+      "games": 2,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of sleep",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of enchant armor",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "by_type_events": [
+     {
+      "type": "scroll of create monster",
+      "events": 54,
+      "items": 109,
+      "games": 22,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of light",
+      "events": 26,
+      "items": 53,
+      "games": 15,
+      "accounts": 12
+     },
+     {
+      "type": "scroll of destroy armor",
+      "events": 19,
+      "items": 37,
+      "games": 14,
+      "accounts": 11
+     },
+     {
+      "type": "scroll of confuse monster",
+      "events": 18,
+      "items": 28,
+      "games": 10,
+      "accounts": 6
+     },
+     {
+      "type": "scroll of amnesia",
+      "events": 15,
+      "items": 17,
+      "games": 9,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of food detection",
+      "events": 12,
+      "items": 15,
+      "games": 8,
+      "accounts": 7
+     },
+     {
+      "type": "scroll of fire",
+      "events": 11,
+      "items": 15,
+      "games": 9,
+      "accounts": 8
+     },
+     {
+      "type": "scroll of teleportation",
+      "events": 10,
+      "items": 37,
+      "games": 10,
+      "accounts": 8
+     },
+     {
+      "type": "scroll of stinking cloud",
+      "events": 8,
+      "items": 8,
+      "games": 5,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of earth",
+      "events": 7,
+      "items": 10,
+      "games": 6,
+      "accounts": 4
+     },
+     {
+      "type": "scroll (unidentified)",
+      "events": 5,
+      "items": 6,
+      "games": 4,
+      "accounts": 4
+     },
+     {
+      "type": "scroll of identify",
+      "events": 5,
+      "items": 12,
+      "games": 4,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of punishment",
+      "events": 4,
+      "items": 5,
+      "games": 3,
+      "accounts": 3
+     },
+     {
+      "type": "scroll of enchant weapon",
+      "events": 4,
+      "items": 5,
+      "games": 4,
+      "accounts": 2
+     },
+     {
+      "type": "scroll of scare monster",
+      "events": 4,
+      "items": 5,
+      "games": 2,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of magic mapping",
+      "events": 2,
+      "items": 2,
+      "games": 2,
+      "accounts": 2
+     },
+     {
+      "type": "spellbook of create monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of force bolt",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of cure blindness",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of magic missile",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of confuse monster",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of gold detection",
+      "events": 1,
+      "items": 2,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "spellbook of sleep",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     },
+     {
+      "type": "scroll of enchant armor",
+      "events": 1,
+      "items": 1,
+      "games": 1,
+      "accounts": 1
+     }
+    ],
+    "scroll_class_events": {
+     "identified": 201,
+     "called": 4,
+     "appearance": 1,
+     "unlabeled": 0
+    },
+    "scroll_unidentified_pct_events": 2.4,
+    "scroll_unidentified_pct_items": 1.6,
+    "stack_size_scrolls": {
+     "dist": {
+      "n": 206,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 14,
+      "mean": 1.78,
+      "sum": 367
+     },
+     "bins": {
+      "1": {
+       "n": 134,
+       "pct": 65.0
+      },
+      "2-4": {
+       "n": 59,
+       "pct": 28.6
+      },
+      "5-9": {
+       "n": 11,
+       "pct": 5.3
+      },
+      "10+": {
+       "n": 2,
+       "pct": 1.0
+      }
+     }
+    },
+    "blessed_by_holy_water": {
+     "events": 446,
+     "items": 1202,
+     "games": 95,
+     "accounts": 55,
+     "by_type_items": [
+      {
+       "type": "scroll of identify",
+       "events": 107,
+       "items": 253,
+       "games": 42,
+       "accounts": 28
+      },
+      {
+       "type": "scroll of blank paper",
+       "events": 26,
+       "items": 191,
+       "games": 15,
+       "accounts": 9
+      },
+      {
+       "type": "scroll of remove curse",
+       "events": 62,
+       "items": 179,
+       "games": 35,
+       "accounts": 20
+      },
+      {
+       "type": "scroll of enchant weapon",
+       "events": 48,
+       "items": 135,
+       "games": 31,
+       "accounts": 22
+      },
+      {
+       "type": "scroll of enchant armor",
+       "events": 56,
+       "items": 118,
+       "games": 35,
+       "accounts": 24
+      },
+      {
+       "type": "scroll of taming",
+       "events": 22,
+       "items": 77,
+       "games": 21,
+       "accounts": 8
+      },
+      {
+       "type": "scroll of charging",
+       "events": 30,
+       "items": 70,
+       "games": 25,
+       "accounts": 14
+      },
+      {
+       "type": "scroll (unidentified)",
+       "events": 19,
+       "items": 53,
+       "games": 14,
+       "accounts": 12
+      },
+      {
+       "type": "scroll of genocide",
+       "events": 23,
+       "items": 29,
+       "games": 18,
+       "accounts": 14
+      },
+      {
+       "type": "scroll of magic mapping",
+       "events": 5,
+       "items": 27,
+       "games": 5,
+       "accounts": 4
+      },
+      {
+       "type": "scroll (blank, unlabeled)",
+       "events": 5,
+       "items": 22,
+       "games": 5,
+       "accounts": 3
+      },
+      {
+       "type": "scroll of scare monster",
+       "events": 10,
+       "items": 14,
+       "games": 4,
+       "accounts": 3
+      },
+      {
+       "type": "spellbook (unidentified)",
+       "events": 10,
+       "items": 10,
+       "games": 5,
+       "accounts": 5
+      },
+      {
+       "type": "spellbook of extra healing",
+       "events": 4,
+       "items": 4,
+       "games": 3,
+       "accounts": 3
+      },
+      {
+       "type": "spellbook of identify",
+       "events": 2,
+       "items": 2,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of fire",
+       "events": 1,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of charm monster",
+       "events": 2,
+       "items": 2,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of magic mapping",
+       "events": 2,
+       "items": 2,
+       "games": 2,
+       "accounts": 2
+      },
+      {
+       "type": "scroll of enchant ar\u250c\u2500\u2510",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      },
+      {
+       "type": "spellbook of cure sickness",
+       "events": 1,
+       "items": 1,
+       "games": 1,
+       "accounts": 1
+      }
+     ],
+     "stack_size": {
+      "n": 416,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 20,
+      "mean": 2.82,
+      "sum": 1172
+     }
+    },
+    "faded_vs_blessed": {
+     "scrolls_faded_by_dip": 367,
+     "scrolls_blessed_by_holy_water": 1172,
+     "faded_share_pct": 23.8
+    }
+   },
+   "q4_dip_multiply": {
+    "water_dips": 94,
+    "games": 54,
+    "accounts": 33,
+    "other_potion_dips": 366,
+    "other_potion_games": 90,
+    "potion_dips_total": 460,
+    "water_share_of_potion_dips_pct": 20.4,
+    "with_into_prompt": 94,
+    "stack_size": {
+     "dist": {
+      "n": 94,
+      "median": 7.0,
+      "q1": 5.0,
+      "q3": 11.0,
+      "max": 39,
+      "mean": 9.01,
+      "sum": 847
+     },
+     "bins": {
+      "1": {
+       "n": 1,
+       "pct": 1.1
+      },
+      "2-4": {
+       "n": 22,
+       "pct": 23.4
+      },
+      "5-9": {
+       "n": 42,
+       "pct": 44.7
+      },
+      "10+": {
+       "n": 29,
+       "pct": 30.9
+      }
+     }
+    },
+    "dips_per_game": {
+     "dist": {
+      "n": 54,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.75,
+      "max": 10,
+      "mean": 1.74,
+      "sum": 94
+     },
+     "counts": [
+      [
+       1,
+       40
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ]
+     ]
+    },
+    "waters_blessed_by_dip_per_game": {
+     "n": 54,
+     "median": 12.5,
+     "q1": 7.0,
+     "q3": 16.0,
+     "max": 102,
+     "mean": 15.69,
+     "sum": 847
+    },
+    "production": {
+     "altar_waters_lower_bound": 588,
+     "altar_prayers": 128,
+     "dip_waters_gross": 847,
+     "dip_holy_water_used": 94,
+     "dip_waters_net": 753,
+     "dip_share_of_all_pct_gross": 59.0,
+     "dip_share_of_all_pct_net": 56.2
+    },
+    "games_by_source": {
+     "altar_only": 37,
+     "dip_only": 38,
+     "both": 16,
+     "either": 91
+    },
+    "both_games_totals": {
+     "altar_waters": 337,
+     "dip_gross": 290
+    },
+    "share_of_games_with_altar_blessing_that_also_dip": 30.2,
+    "first_source_in_games_with_both": {
+     "A": 14,
+     "D": 2
+    },
+    "first_four_steps_in_games_with_both": [
+     [
+      "A A D D",
+      3
+     ],
+     [
+      "A A A A",
+      3
+     ],
+     [
+      "A D",
+      2
+     ],
+     [
+      "A D D D",
+      2
+     ],
+     [
+      "A A D A",
+      2
+     ],
+     [
+      "D A",
+      1
+     ],
+     [
+      "A D A A",
+      1
+     ],
+     [
+      "A A D",
+      1
+     ]
+    ],
+    "water_dip_before_any_altar_blessing": 0,
+    "top_accounts_water_dips": [
+     [
+      "rschaff",
+      13
+     ],
+     [
+      "zwarf",
+      12
+     ],
+     [
+      "Arakanox",
+      10
+     ]
+    ]
+   }
+  }
+ },
+ "examples": {
+  "altar": [
+   {
+    "game": "IceCreamJones-1783304550",
+    "t": 43564,
+    "drops": [
+     "7 potions of water land on the altar."
+    ],
+    "glow": "The potions on the altar glow light blue for a moment.>>",
+    "count_from_pickup": 7,
+    "count_from_drops": 7
+   },
+   {
+    "game": "Katti-1796582249",
+    "t": 5388,
+    "drops": [
+     "2 uncursed clear potions land on the altar.",
+     "3 uncursed clear potions land on the altar."
+    ],
+    "glow": "The potions on the altar glow light blue for a moment.",
+    "count_from_pickup": 5,
+    "count_from_drops": 5
+   },
+   {
+    "game": "Kinoko-1794027806",
+    "t": 34517,
+    "drops": [
+     "8 uncursed potions of water land on the altar."
+    ],
+    "glow": "The potions on the altar glow light blue for a moment.",
+    "count_from_pickup": 8,
+    "count_from_drops": 8
+   }
+  ],
+  "altar_singular": [
+   {
+    "game": "Gadzook-1778554198",
+    "t": 4400,
+    "glow": "The potion on the altar glows light blue for a moment."
+   }
+  ],
+  "dilute": [
+   {
+    "game": "Arakanox-1797819077",
+    "t": 19074,
+    "prompt": "Dip 7 potions called guiness into the fountain? [yn] (n)",
+    "message": "Your potions called guiness dilute."
+   },
+   {
+    "game": "BaeHund-1782153043",
+    "t": 4771,
+    "prompt": "Dip 2 uncursed diluted orange potions into the fountain? [yn] (n)",
+    "message": "Your diluted orange potions dilute further."
+   },
+   {
+    "game": "Burrrrp-1789135928",
+    "t": 79331,
+    "prompt": "Dip 2 diluted potions called juice into the fountain? [yn] (n)",
+    "message": "Your diluted potions called juice dilute further."
+   }
+  ],
+  "fade": [
+   {
+    "game": "BaeHund-1780276322",
+    "t": 7114,
+    "prompt": "Dip 2 uncursed scrolls of teleportation into the fountain? [yn] (n)",
+    "message": "Your scrolls of teleportation fade."
+   },
+   {
+    "game": "Burrrrp-1790612466",
+    "t": 39896,
+    "prompt": "Dip 2 scrolls of create monster into the swamp? [yn] (n)",
+    "message": "Your scrolls of create monster fade."
+   },
+   {
+    "game": "Eol01-1794597557",
+    "t": 43820,
+    "prompt": "Dip 5 uncursed scrolls of light into the fountain? [yn] (n)",
+    "message": "Your scrolls of light fade."
+   }
+  ],
+  "dip_water": [
+   {
+    "game": "Arakanox-1795761802",
+    "t": 45036,
+    "prompt": "What do you want to dip 7 uncursed potions of water into? [wz or ?*]",
+    "message": "Your 7 potions of water glow with a light blue aura."
+   },
+   {
+    "game": "Burrrrp-1789135928",
+    "t": 79364,
+    "prompt": "What do you want to dip 10 uncursed potions of water into? [BC or ?*]",
+    "message": "Your 10 potions of water glow with a light blue aura."
+   },
+   {
+    "game": "DrabEmordnilap-1783623795",
+    "t": 45245,
+    "prompt": "What do you want to dip 16 uncursed potions of water into? [pCD or ?*]",
+    "message": "Your 16 potions of water glow with a light blue aura."
+   }
+  ],
+  "bless_scroll": [
+   {
+    "game": "Arakanox-1795761802",
+    "t": 46122,
+    "prompt": "What do you want to dip an uncursed scroll called scare into? [dkpT or ?*]",
+    "message": "Your scroll called scare glows with a light blue aura."
+   },
+   {
+    "game": "BaeHund-1780276322",
+    "t": 4885,
+    "prompt": "What do you want to dip a scroll of taming into? [cjmpP or ?*]",
+    "message": "Your scroll of taming glows with a light blue aura."
+   }
+  ]
+ }
+}
