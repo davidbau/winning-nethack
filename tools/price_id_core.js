@@ -45,10 +45,12 @@ var PriceId = (function () {
     if (o.sucker) { m *= 4; d *= 3; }
     if (o.extra) { m *= 4; d *= 3; }
     f = chaFactor(o.cha); m *= f[0]; d *= f[1];
-    return scale(t, m, d);
+    t = scale(t, m, d);
+    /* an angry shopkeeper's surcharge is added after the rest (shk.c get_cost) */
+    return o.angry ? t + Math.floor((t + 2) / 3) : t;
   }
   /* get_cost() for worthless glass: the price of a real gem, no id surcharge */
-  function glassQuote(realCost, o) { return buyQuote(realCost, { sucker: false, extra: o.extra, cha: o.cha }); }
+  function glassQuote(realCost, o) { return buyQuote(realCost, { sucker: false, extra: o.extra, cha: o.cha, angry: o.angry }); }
   /* set_cost(): what the shopkeeper offers for qty objects of unit price `unit` (not a gem of value) */
   function sellOffer(unit, qty, o) {
     var tmp = unit * qty, m = 1, d = o.extra ? 3 : 2;
@@ -152,7 +154,7 @@ var PriceId = (function () {
         if (!prob) return;
         w = cw * prob / tot;
         var looks = pool ? D.pools[pool].map(function (d) { return lookStr(ck, d, mat); }) : [own];
-        function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha }); }
+        function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha, angry: q.angry }); }
         function plainAsk(base) { return [{ price: ask(base, false), prob: 3 / 4 }, { price: ask(base, true), prob: 1 / 4 }]; }
         function push(nm, wt, spe, askv, offerv, look) {
           out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, otyp: otyp });
