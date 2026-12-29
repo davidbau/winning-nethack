@@ -120,6 +120,114 @@ var PriceId = (function () {
     groups.sort(function (a, b) { return b.p - a.p; });
     return { groups: groups, total: sum };
   }
-  return { scale: scale, chaFactor: chaFactor, buyQuote: buyQuote, sellOffer: sellOffer, gemOffer: gemOffer, glassQuote: glassQuote, candidates: candidates, gemProbs: gemProbs };
+
+  /* ---- one row per item type and enchantment: what it would cost, what it would fetch, how likely it fits ---- */
+  /* chance that a generated armor or weapon has a positive enchantment, then rne(3) (ulevel < 15: 1 to 5, 2/3 per step) */
+  var RNE = [54 / 81, 18 / 81, 6 / 81, 2 / 81, 1 / 81];
+  var CURSED_ARMOR = { 'fumble boots': 1, 'levitation boots': 1, 'helm of opposite alignment': 1, 'gauntlets of fumbling': 1 };
+  function spePmf(ck, name) {
+    var pos = ck === 'weapon' ? 1 / 11 : ck === 'armor' ? (CURSED_ARMOR[name] ? 1 / 100 : 101 / 1100) : 0, out = [[0, 1 - pos]];
+    if (pos) RNE.forEach(function (r, i) { out.push([i + 1, pos * r]); });
+    return out;
+  }
+  var NOUN = { potion: ' potion', wand: ' wand', ring: ' ring', amulet: ' amulet', spellbook: ' spellbook' };
+  function lookStr(ck, d, mat) {
+    if (!d) return '';
+    if (ck === 'scroll') return 'scroll labeled ' + d;
+    if (ck === 'gem') return d + (mat === 'mineral' ? ' stone' : ' gem');
+    return d + (NOUN[ck] || '');
+  }
+  var QUAL = { scroll: 1, potion: 1, wand: 1, ring: 1, spellbook: 1 };
+  function fullName(ck, name) { return QUAL[ck] ? ck + ' of ' + name : name; }
+  /* every item type that could be on sale, with its price and offer distributions at these settings.
+     q: {mode, cls, cha, extra, qty, lev}.  Each entry: {cls, name, look, looks, spe, w, ask:[{price,prob}], offer:[{price,prob,text}], hint} */
+  function entries(D, q) {
+    var out = [], classes = q.cls === 'any' ? Object.keys(D.classes) : [q.cls], qty = q.qty || 1;
+    classes.forEach(function (ck) {
+      var C = D.classes[ck], cw = q.cls === 'any' ? D.classProb[ck] / 100 : 1, gp = ck === 'gem' ? gemProbs(D, q.lev) : null, tot = C.total;
+      if (gp) { tot = 0; D.gems.items.forEach(function (it) { tot += gp[it[4]]; }); }
+      C.items.forEach(function (it) {
+        var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], pool = it[7], hint = it[8], w, own = lookStr(ck, desc, mat);
+        if (gp) prob = gp[otyp];
+        if (!prob) return;
+        w = cw * prob / tot;
+        var looks = pool ? D.pools[pool].map(function (d) { return lookStr(ck, d, mat); }) : [own];
+        function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha }); }
+        function plainAsk(base) { return [{ price: ask(base, false), prob: 3 / 4 }, { price: ask(base, true), prob: 1 / 4 }]; }
+        function push(nm, wt, spe, askv, offerv, look) {
+          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, ask: askv, offer: offerv, hint: hint, otyp: otyp });
+        }
+        if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
+          var offers = [0, 1, 2].map(function (k) { return { price: gemOffer(otyp, D.gems.firstReal, k, qty), prob: 1 / 3, text: '3 to 8 each' }; });
+          if (mat === 'glass') D.glass[otyp].forEach(function (g) {
+            push('glass priced as ' + g, w / 2, 0, [{ price: glassQuote(D.byName[g].cost, q), prob: 1 }], offers);
+          });
+          else push(name, w, 0, plainAsk(cost), offers);
+        } else if (ck === 'potion' && name === 'water') {
+          push('uncursed water', w * 3 / 4, 0, plainAsk(0), []);
+          push('holy or unholy water', w / 4, 0, plainAsk(cost), [{ price: sellOffer(cost, qty, { extra: q.extra, lowball: false }), prob: 3 / 4 }, { price: sellOffer(cost, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 }]);
+        } else {
+          spePmf(ck, name).forEach(function (sp) {
+            var base = cost + 10 * sp[0], offerv = [{ price: sellOffer(base, qty, { extra: q.extra, lowball: false }), prob: ck === 'gem' ? 1 : 3 / 4 }];
+            if (ck !== 'gem') offerv.push({ price: sellOffer(base, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 });
+            if (sp[1] > 0) push(name, w * sp[1], sp[0], plainAsk(base), offerv);
+          });
+        }
+      });
+    });
+    return out;
+  }
+  function matches(e, sub) {
+    if (!sub) return true;
+    var s = sub.toLowerCase();
+    if (fullName(e.cls, e.name).toLowerCase().indexOf(s) >= 0) return true;
+    return e.looks.some(function (l) { return l.toLowerCase().indexOf(s) >= 0; });
+  }
+  /* q adds: price (0 or NaN for none), sub (appearance or name fragment).
+     returns {rows (fit the price, chance p each), near (closest items when nothing fits), list (price empty: everything matching)} */
+  function lookup(D, q) {
+    var all = entries(D, q), sub = (q.sub || '').trim(), key = q.mode === 'buy' ? 'ask' : 'offer', price = Math.round(+q.price) || 0, rows = [], sum = 0, res = {};
+    var pool = all.filter(function (e) { return matches(e, sub); });
+    if (price > 0) {
+      pool.forEach(function (e) {
+        var hit = 0;
+        e[key].forEach(function (v) { if (v.price === price) { hit += v.prob; v.hit = true; } });
+        if (hit > 0) { rows.push(e); e.p = e.w * hit; sum += e.p; }
+      });
+      rows.forEach(function (e) { e.p /= sum; });
+      rows.sort(function (a, b) { return b.p - a.p; });
+      res.rows = rows;
+      if (!rows.length && sub) {
+        var seen = {}, near = [], every = entries(D, { mode: q.mode, cls: 'any', cha: q.cha, extra: q.extra, qty: q.qty, lev: 30 });
+        every.filter(function (e) { return matches(e, sub) && e[key].length; }).forEach(function (e) {
+          var k = e.cls + '|' + e.name + '|' + e.spe; if (seen[k] || e.spe) return; seen[k] = 1; e.rep = e[key][0].price; near.push(e);
+        });
+        near.sort(function (a, b) { return Math.abs(a.rep - price) - Math.abs(b.rep - price) || b.rep - a.rep; });
+        res.near = near.slice(0, 3); res.nearTotal = near.length;
+      }
+      if (q.cls === 'gem' || q.cls === 'any') res.gemLevels = gemLevels(D, q, sub, price, rows);
+    } else if (sub) {
+      var seen2 = {}, list = [];
+      pool.forEach(function (e) {
+        var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || !e[key].length) return; seen2[k] = 1; e.rep = e[key][0].price; list.push(e);
+      });
+      list.sort(function (a, b) { return b.rep - a.rep; });
+      res.list = list;
+    }
+    return res;
+  }
+  /* real gems that would fit but are not on sale at this shop level, with the shallowest level that stocks them */
+  function gemLevels(D, q, sub, price, rows) {
+    var have = {}, need = {}, key = q.mode === 'buy' ? 'ask' : 'offer';
+    rows.forEach(function (r) { if (r.cls === 'gem') have[r.name] = 1; });
+    for (var lev = 1; lev <= 30; lev++) {
+      entries(D, { mode: q.mode, cls: 'gem', cha: q.cha, extra: q.extra, qty: q.qty, lev: lev }).forEach(function (e) {
+        if (have[e.name] || need[e.name] || e.name.indexOf('glass') >= 0 || !matches(e, sub)) return;
+        if (e[key].some(function (v) { return v.price === price; })) need[e.name] = lev;
+      });
+    }
+    return Object.keys(need).map(function (n) { return { name: n, lev: need[n] }; });
+  }
+  return { entries: entries, lookup: lookup, fullName: fullName, spePmf: spePmf, scale: scale, chaFactor: chaFactor, buyQuote: buyQuote, sellOffer: sellOffer, gemOffer: gemOffer, glassQuote: glassQuote, candidates: candidates, gemProbs: gemProbs };
 })();
 if (typeof module !== 'undefined') module.exports = PriceId;

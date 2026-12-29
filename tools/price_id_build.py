@@ -10,6 +10,8 @@ and replaces the print table between the price-table markers in brief/chapters/3
 usage: python3 tools/price_id_build.py [path to nethack-c/upstream]
 """
 import json, os, re, subprocess, sys, tempfile, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from price_id_hints import H as HINTS
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream'
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -23,6 +25,9 @@ int main(void){ int i; objects_globals_init();
    printf("O|%d|%s|%s|%d|%d|%d|%d|%d\n", i, obj_descr[i].oc_name ? obj_descr[i].oc_name : "",
           obj_descr[i].oc_descr ? obj_descr[i].oc_descr : "", objects[i].oc_class, objects[i].oc_prob,
           objects[i].oc_cost, objects[i].oc_material, objects[i].oc_name_known);
+ for (i = 0; i < NUM_OBJECTS; i++)
+   printf("X|%d|%d|%d|%d|%d\n", i, objects[i].oc_magic, objects[i].oc_unique, objects[i].oc_level, objects[i].oc_skill);
+ printf("S|%d|%d|%d|%d|%d|%d|%d\n", P_ATTACK_SPELL, P_HEALING_SPELL, P_DIVINATION_SPELL, P_ENCHANTMENT_SPELL, P_CLERIC_SPELL, P_ESCAPE_SPELL, P_MATTER_SPELL);
  printf("C|%d|%d|%d|%d|%d|%d|%d|%d|%d|%d\n", WEAPON_CLASS, ARMOR_CLASS, RING_CLASS, AMULET_CLASS, TOOL_CLASS,
         FOOD_CLASS, POTION_CLASS, SCROLL_CLASS, SPBOOK_CLASS, WAND_CLASS);
  printf("G|%d\n", GEM_CLASS);
@@ -50,6 +55,12 @@ def main():
             _, i, name, desc, oc, prob, cost, mat, nmkn = l.split('|')
             objs.append(dict(i=int(i), name=name, desc=desc, cls=by_id.get(int(oc)), prob=int(prob), cost=int(cost),
                              mat=int(mat), known=int(nmkn)))
+    for l in lines:
+        if l.startswith('X|'):
+            i, mg, un, lv, sk = map(int, l.split("|")[1:])
+            objs[i].update(magic=mg, unique=un, level=lv, skill=sk)
+    SK = list(map(int, [l for l in lines if l.startswith('S|')][0].split('|')[1:]))
+    school = dict(zip(SK, ['attack', 'healing', 'divination', 'enchantment', 'clerical', 'escape', 'matter']))
     # the class mix of a general store: mkobj.c mkobjprobs
     mk = open(SRC + '/src/mkobj.c').read()
     block = re.search(r'mkobjprobs\[\] = \{(.*?)\};', mk, re.S).group(1)
@@ -70,16 +81,40 @@ def main():
     # classes of unidentified types: those with a description (o_init.c: a type is pre-known exactly when it has none)
     def matname(o):
         return 'glass' if o['mat'] == GLASS else 'gem' if o['mat'] == GEMSTONE else 'mineral' if o['mat'] == MINERAL else 'other'
+    # shuffle pools (o_init.c obj_shuffle_range): descriptions that can be on any type of the pool
+    POOLS = {'helm': ['helmet', 'helm of brilliance', 'helm of opposite alignment', 'helm of telepathy'],
+             'gloves': ['leather gloves', 'gauntlets of fumbling', 'gauntlets of power', 'gauntlets of dexterity'],
+             'cloak': ['cloak of protection', 'cloak of invisibility', 'cloak of magic resistance', 'cloak of displacement'],
+             'boots': ['speed boots', 'water walking boots', 'jumping boots', 'elven boots', 'kicking boots', 'fumble boots', 'levitation boots']}
+    pool_of = {}
+    for pk, pnames in POOLS.items():
+        for n in pnames: pool_of[('armor', n)] = pk
+    for o in objs:
+        ck = o['cls']
+        if ck in ('ring', 'wand') and o['i'] >= 1 and o['desc']: pool_of[(ck, o['name'])] = ck
+        if ck == 'potion' and o['desc'] and o['name'] != 'water': pool_of[(ck, o['name'])] = ck
+        if ck in ('amulet', 'scroll', 'spellbook') and o['desc'] and o['magic'] and not o['unique']: pool_of[(ck, o['name'])] = ck
+    pools = {}
+    for o in objs:
+        pk = pool_of.get((o['cls'], o['name']))
+        if pk and o['desc'] and not o['name'].startswith('generic'): pools.setdefault(pk, []).append(o['desc'])
+    def hint(o):
+        ck = o['cls']
+        if ck == 'spellbook' and o['name'] in [x['name'] for x in objs if x['cls'] == 'spellbook']:
+            sc = school.get(abs(o['skill']))
+            if sc and o['magic']: return 'Level %d %s spell.' % (o['level'], sc)
+        return HINTS.get(ck + ':' + o['name'], '')
     classes = {}
-    for ck in ['scroll', 'potion', 'wand', 'ring', 'amulet', 'spellbook', 'armor', 'tool', 'gem']:
+    for ck in ['scroll', 'potion', 'wand', 'ring', 'amulet', 'spellbook', 'armor', 'tool', 'gem', 'weapon']:
         allc = [o for o in objs if o['cls'] == ck and o['i'] >= 1 and not o['name'].startswith('generic')]
         total = sum(o['prob'] for o in allc)
-        items = [[o['name'], o['desc'], o['prob'], o['cost'], o['i'], matname(o)] + ([slot[o['name']]] if ck == 'armor' else [])
+        items = [[o['name'], o['desc'], o['prob'], o['cost'], o['i'], matname(o), slot[o['name']] if ck == 'armor' else '',
+                  pool_of.get((ck, o['name']), ''), hint(o)]
                  for o in allc if o['desc'] and (o['prob'] or ck == 'gem')]
         classes[ck] = dict(total=total, items=items)
     gems_all = [[o['name'], o['desc'], o['prob'], o['cost'], o['i'], matname(o)] for o in objs if o['cls'] == 'gem' and o['i'] >= 1
                 and not o['name'].startswith('generic')]
-    D = dict(classes=classes, classProb=mix, glass={str(k): v for k, v in glass.items()},
+    D = dict(classes=classes, classProb=mix, pools=pools, glass={str(k): v for k, v in glass.items()},
              byName={n: dict(cost=names[n]['cost']) for v in glass.values() for n in v},
              gems=dict(firstReal=FRG, lastReal=LRG, items=gems_all))
     json.dump(D, open(ROOT + '/data/price-id-data.json', 'w'), separators=(',', ':'))
