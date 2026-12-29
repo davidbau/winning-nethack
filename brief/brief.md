@@ -6915,7 +6915,7 @@ The corpse must be fresh, killed in the last 50 turns, and the altar must be you
 
 1. It placates an angry god.
 2. With a negative alignment record it partly absolves you.
-3. It lowers a running prayer timeout, by about 12 turns per point of the monster's difficulty (about 21 for chaotics).
+3. It lowers a running prayer timeout, by about 12 turns per point of the monster's difficulty (about 21 for chaotics). A hill orc is worth 5 points, so its corpse takes about 60 turns off the timeout, or about 100 for a chaotic.
 4. Only when the timeout is zero do you get the part ascenders camp for: a chance of an artifact, one in six for the first if you are XL 3 or better with Luck 0 or more, and rarer for each later one. A gift puts the timeout back up.
 
 If no gift comes, Luck rises with the value of the kill, never past the value itself, so a kobold earns nothing and a troll earns some. Negative Luck is repaired by the same offerings, one point at a time, which is why a hero with bad Luck sacrifices before praying. The same timeout gates praying for [holy water](#holy-water).
