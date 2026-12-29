@@ -8124,9 +8124,11 @@ above 18.</p>
 .priceid .pi-note{color:#6b6358;font-size:14px}
 .priceid .pi-it{white-space:nowrap}
 .priceid .pi-it span{color:#6b6358}
-.priceid input[type=text]{font:inherit;font-size:15px;padding:2px 6px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;width:13em;max-width:100%}
+.priceid input[type=text]{font:inherit;font-size:15px;padding:2px 6px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;flex:1 1 10em;min-width:8em}
 .priceid .pi-more{font:inherit;font-size:14px;padding:2px 8px;border:1px solid #c4a882;background:#f5f0e8;color:#6b2c2c;cursor:pointer;border-radius:3px}
 .priceid #pi-r2 .pi-wrap button{font-size:13px;padding:1px 6px;margin:0 2px 3px 0}
+.priceid #pi-r0{display:flex}.priceid .pi-cls{display:flex;flex-wrap:nowrap;width:100%}
+.priceid .pi-cls button{flex:1 1 auto;font-size:13px;padding:3px 0;margin:0 0 0 -1px;border-radius:0;white-space:nowrap}.priceid .pi-cls button:first-child{margin:0;border-radius:3px 0 0 3px}.priceid .pi-cls button:last-child{border-radius:0 3px 3px 0}
 .priceid .pi-dim{opacity:.4}
 .priceid .pi-h{display:block;color:#6b6358;font-size:13px;line-height:1.3;margin-top:1px}
 .priceid td.pi-n{white-space:nowrap;width:5.5em}
@@ -8134,8 +8136,8 @@ above 18.</p>
 .priceid td.pi-n .pi-lo{color:#6b6358}
 @media print{.priceid{display:none}}
 </style>
-<div class="pi-row" id="pi-r0"></div>
 <div class="pi-row" id="pi-r1"></div>
+<div class="pi-row" id="pi-r0"></div>
 <div class="pi-row" id="pi-r2"></div>
 <div class="pi-out" id="pi-out" aria-live="polite"></div>
 <script>
@@ -8362,7 +8364,7 @@ above 18.</p>
   var CL=[['scroll','Scroll'],['potion','Potion'],['wand','Wand'],['ring','Ring'],['amulet','Amulet'],['spellbook','Spellbook'],['armor','Armor'],['weapon','Weapon'],['tool','Tool'],['food','Food'],['gem','Gem']];
   var LOOK=[['none','None'],['tourist','Tourist < XL15'],['dunce','Dunce cap'],['shirt','Shirt showing']];
   var CHA=[[5,'\u22645'],[7,'6\u20137'],[10,'8\u201310'],[13,'11\u201315'],[17,'16\u201317'],[18,'18'],[19,'\u226519']];
-  var st={more:false,mode:'buy',cls:'scroll',price:'133',cha:13,look:'none',angry:false,qty:1,lev:5,sub:''};
+  var st={more:false,mode:'buy',cls:'',price:'133',cha:13,look:'none',angry:false,qty:1,lev:5,sub:''};
   var out=document.getElementById('pi-out'),r0=document.getElementById('pi-r0'),r1=document.getElementById('pi-r1'),r2=document.getElementById('pi-r2'),priceBox=null;
   function mk(t,a,c){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(c)e.textContent=c;return e;}
   function lab(text,ctl){var l=mk('label',{});l.appendChild(document.createTextNode(text+' '));l.appendChild(ctl);return l;}
@@ -8381,7 +8383,7 @@ above 18.</p>
     w.appendChild(i);w.appendChild(c);priceBox=w;return w;}
   function build(){
     r0.innerHTML='';r1.innerHTML='';r2.innerHTML='';
-    r0.appendChild(lab('Class',sel(CL,'cls',function(){build();},true)));
+    var cs=sel(CL,'cls',function(){build();},true);cs.className='pi-seg pi-cls';r0.appendChild(cs);
     r1.appendChild(lab('Price',priceCtl()));
     r1.appendChild(sel([['buy','Buying'],['sell','Selling']],'mode',function(){build();},true));
     var s=mk('input',{type:'text',placeholder:'appearance or name',autocomplete:'off',spellcheck:'false','aria-label':'Part of an appearance or name'});s.value=st.sub;s.oninput=function(){st.sub=s.value;st.more=false;render();};
