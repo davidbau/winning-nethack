@@ -1,0 +1,11875 @@
+{
+ "meta": {
+  "strong_games": 463,
+  "strong_accounts": 200,
+  "ordinary_games": 279,
+  "ordinary_accounts": 169,
+  "ordinary_games_with_capped": 656,
+  "strong_recorded_turns": 3725786,
+  "ordinary_recorded_turns": 1233277,
+  "strong_game_turns": 23395118,
+  "ordinary_game_turns": 2691285,
+  "strong_median_turns": 46907,
+  "ordinary_median_turns": 7885,
+  "strong_well_covered": 23,
+  "ordinary_well_covered": 82,
+  "strong_ascended": 231,
+  "strong_near": 232,
+  "excluded": {
+   "capped account": 318,
+   "legacy or failed status piece": 128,
+   "under 1000 turns": 1,
+   "no xlog row": 181
+  },
+  "capped_accounts": 79
+ },
+ "roles": {
+  "strong": {
+   "Wiz": 69,
+   "Mon": 24,
+   "Rog": 31,
+   "Ran": 21,
+   "Hea": 21,
+   "Bar": 38,
+   "Sam": 33,
+   "Arc": 26,
+   "Val": 96,
+   "Kni": 26,
+   "Tou": 40,
+   "Pri": 22,
+   "Cav": 16
+  },
+  "ordinary": {
+   "Wiz": 72,
+   "Tou": 21,
+   "Bar": 26,
+   "Arc": 19,
+   "Ran": 12,
+   "Val": 56,
+   "Pri": 17,
+   "Mon": 10,
+   "Rog": 19,
+   "Kni": 6,
+   "Sam": 7,
+   "Hea": 10,
+   "Cav": 4
+  }
+ },
+ "kills": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 454,
+    "total": 110981.0,
+    "share_any": [
+     98.3,
+     96.8,
+     99.4
+    ],
+    "median_per_1000_among_with": [
+     32.459,
+     29.978,
+     36.523
+    ],
+    "pooled_per_1000": [
+     29.787,
+     21.724,
+     40.234
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 271,
+    "total": 20191.0,
+    "share_any": [
+     97.1,
+     95.2,
+     98.9
+    ],
+    "median_per_1000_among_with": [
+     16.742,
+     15.251,
+     17.926
+    ],
+    "pooled_per_1000": [
+     16.372,
+     15.093,
+     17.598
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 213,
+    "total": 31007.0,
+    "share_any": [
+     98.2,
+     96.0,
+     99.6
+    ],
+    "median_per_1000_among_with": [
+     19.342,
+     18.046,
+     21.668
+    ],
+    "pooled_per_1000": [
+     21.195,
+     19.816,
+     22.728
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 261,
+    "total": 19035.0,
+    "share_any": [
+     97.4,
+     95.4,
+     99.0
+    ],
+    "median_per_1000_among_with": [
+     16.49,
+     15.267,
+     17.857
+    ],
+    "pooled_per_1000": [
+     16.138,
+     14.743,
+     17.467
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 31332.0,
+    "share_any": [
+     95.7,
+     87.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     34.608,
+     27.553,
+     37.732
+    ],
+    "pooled_per_1000": [
+     19.679,
+     9.717,
+     39.3
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 10709.0,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     17.951,
+     15.274,
+     19.677
+    ],
+    "pooled_per_1000": [
+     17.27,
+     15.355,
+     18.989
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "petkills": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 374,
+    "total": 11849.0,
+    "share_any": [
+     81.0,
+     76.7,
+     85.2
+    ],
+    "median_per_1000_among_with": [
+     2.966,
+     2.359,
+     3.536
+    ],
+    "pooled_per_1000": [
+     3.18,
+     2.265,
+     4.448
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 241,
+    "total": 3756.0,
+    "share_any": [
+     86.4,
+     82.6,
+     89.7
+    ],
+    "median_per_1000_among_with": [
+     2.733,
+     2.072,
+     3.07
+    ],
+    "pooled_per_1000": [
+     3.046,
+     2.571,
+     3.581
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 205,
+    "total": 4783.0,
+    "share_any": [
+     94.5,
+     91.1,
+     97.1
+    ],
+    "median_per_1000_among_with": [
+     2.156,
+     1.882,
+     2.759
+    ],
+    "pooled_per_1000": [
+     3.27,
+     2.582,
+     3.873
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 235,
+    "total": 3687.0,
+    "share_any": [
+     87.7,
+     84.2,
+     91.0
+    ],
+    "median_per_1000_among_with": [
+     2.747,
+     2.106,
+     3.058
+    ],
+    "pooled_per_1000": [
+     3.126,
+     2.653,
+     3.683
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 23,
+    "total": 1872.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.382,
+     1.035,
+     2.105
+    ],
+    "pooled_per_1000": [
+     1.176,
+     0.528,
+     2.673
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 80,
+    "total": 1876.0,
+    "share_any": [
+     97.6,
+     94.6,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.116,
+     1.511,
+     3.084
+    ],
+    "pooled_per_1000": [
+     3.025,
+     2.467,
+     3.716
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "expected_corpses_any": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 443,
+    "total": 49565.4,
+    "share_any": [
+     95.9,
+     93.9,
+     97.5
+    ],
+    "median_per_1000_among_with": [
+     14.688,
+     13.209,
+     17.346
+    ],
+    "pooled_per_1000": [
+     13.303,
+     9.639,
+     17.888
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 266,
+    "total": 7792.9,
+    "share_any": [
+     95.3,
+     92.7,
+     97.6
+    ],
+    "median_per_1000_among_with": [
+     6.278,
+     5.554,
+     6.67
+    ],
+    "pooled_per_1000": [
+     6.319,
+     5.764,
+     6.853
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 12934.4,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     7.795,
+     7.139,
+     8.616
+    ],
+    "pooled_per_1000": [
+     8.842,
+     8.238,
+     9.534
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 255,
+    "total": 7312.6,
+    "share_any": [
+     95.1,
+     92.4,
+     97.6
+    ],
+    "median_per_1000_among_with": [
+     6.152,
+     5.524,
+     6.669
+    ],
+    "pooled_per_1000": [
+     6.199,
+     5.634,
+     6.727
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 14562.6,
+    "share_any": [
+     95.7,
+     87.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     15.653,
+     13.209,
+     18.003
+    ],
+    "pooled_per_1000": [
+     9.146,
+     4.513,
+     18.25
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 4147.2,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     6.683,
+     5.451,
+     7.46
+    ],
+    "pooled_per_1000": [
+     6.688,
+     5.864,
+     7.45
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "expected_corpses_edible": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 442,
+    "total": 42891.8,
+    "share_any": [
+     95.7,
+     93.6,
+     97.4
+    ],
+    "median_per_1000_among_with": [
+     12.846,
+     11.678,
+     15.092
+    ],
+    "pooled_per_1000": [
+     11.512,
+     8.346,
+     15.437
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 265,
+    "total": 7195.8,
+    "share_any": [
+     95.0,
+     92.3,
+     97.4
+    ],
+    "median_per_1000_among_with": [
+     5.584,
+     5.167,
+     6.106
+    ],
+    "pooled_per_1000": [
+     5.835,
+     5.321,
+     6.327
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 11747.7,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     7.073,
+     6.591,
+     7.834
+    ],
+    "pooled_per_1000": [
+     8.03,
+     7.5,
+     8.634
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 254,
+    "total": 6757.1,
+    "share_any": [
+     94.8,
+     92.0,
+     97.3
+    ],
+    "median_per_1000_among_with": [
+     5.565,
+     5.162,
+     6.1
+    ],
+    "pooled_per_1000": [
+     5.729,
+     5.209,
+     6.211
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 12388.4,
+    "share_any": [
+     95.7,
+     87.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     12.971,
+     11.406,
+     15.577
+    ],
+    "pooled_per_1000": [
+     7.781,
+     3.803,
+     15.543
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 3837.8,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     6.1,
+     5.058,
+     7.039
+    ],
+    "pooled_per_1000": [
+     6.189,
+     5.431,
+     6.888
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "expected_corpses_safe": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 441,
+    "total": 34748.5,
+    "share_any": [
+     95.5,
+     93.4,
+     97.2
+    ],
+    "median_per_1000_among_with": [
+     10.91,
+     10.005,
+     12.05
+    ],
+    "pooled_per_1000": [
+     9.326,
+     6.782,
+     12.397
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 264,
+    "total": 6477.4,
+    "share_any": [
+     94.6,
+     91.9,
+     97.1
+    ],
+    "median_per_1000_among_with": [
+     5.129,
+     4.697,
+     5.429
+    ],
+    "pooled_per_1000": [
+     5.252,
+     4.787,
+     5.67
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 10460.6,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     6.443,
+     5.989,
+     7.195
+    ],
+    "pooled_per_1000": [
+     7.151,
+     6.663,
+     7.684
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 253,
+    "total": 6093.9,
+    "share_any": [
+     94.4,
+     91.5,
+     97.0
+    ],
+    "median_per_1000_among_with": [
+     5.062,
+     4.691,
+     5.42
+    ],
+    "pooled_per_1000": [
+     5.166,
+     4.696,
+     5.599
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 10081.8,
+    "share_any": [
+     95.7,
+     87.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     11.07,
+     9.542,
+     12.415
+    ],
+    "pooled_per_1000": [
+     6.332,
+     3.124,
+     12.611
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 3454.5,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     5.347,
+     4.658,
+     6.188
+    ],
+    "pooled_per_1000": [
+     5.571,
+     4.908,
+     6.185
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "kill_species_mapped": {
+  "strong": {
+   "kills": 110981,
+   "species_found_in_table_pct": 94.9
+  },
+  "ordinary": {
+   "kills": 20191,
+   "species_found_in_table_pct": 96.5
+  }
+ },
+ "edible_per_kill": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 442,
+    "total": 42891.8,
+    "share_any": [
+     95.7,
+     93.6,
+     97.4
+    ],
+    "median_per_1000_among_with": [
+     0.379,
+     0.372,
+     0.385
+    ],
+    "pooled_per_1000": [
+     0.386,
+     0.38,
+     0.393
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 265,
+    "total": 7195.8,
+    "share_any": [
+     95.0,
+     92.3,
+     97.4
+    ],
+    "median_per_1000_among_with": [
+     0.35,
+     0.342,
+     0.356
+    ],
+    "pooled_per_1000": [
+     0.356,
+     0.349,
+     0.363
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 11747.7,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     0.366,
+     0.364,
+     0.373
+    ],
+    "pooled_per_1000": [
+     0.379,
+     0.375,
+     0.382
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 254,
+    "total": 6757.1,
+    "share_any": [
+     94.8,
+     92.0,
+     97.3
+    ],
+    "median_per_1000_among_with": [
+     0.35,
+     0.341,
+     0.355
+    ],
+    "pooled_per_1000": [
+     0.355,
+     0.349,
+     0.361
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "safe_per_kill": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 441,
+    "total": 34748.5,
+    "share_any": [
+     95.5,
+     93.4,
+     97.2
+    ],
+    "median_per_1000_among_with": [
+     0.32,
+     0.313,
+     0.33
+    ],
+    "pooled_per_1000": [
+     0.313,
+     0.305,
+     0.321
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 264,
+    "total": 6477.4,
+    "share_any": [
+     94.6,
+     91.9,
+     97.1
+    ],
+    "median_per_1000_among_with": [
+     0.319,
+     0.311,
+     0.326
+    ],
+    "pooled_per_1000": [
+     0.321,
+     0.315,
+     0.327
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 10460.6,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     0.333,
+     0.33,
+     0.339
+    ],
+    "pooled_per_1000": [
+     0.337,
+     0.333,
+     0.341
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 253,
+    "total": 6093.9,
+    "share_any": [
+     94.4,
+     91.5,
+     97.0
+    ],
+    "median_per_1000_among_with": [
+     0.319,
+     0.311,
+     0.328
+    ],
+    "pooled_per_1000": [
+     0.32,
+     0.315,
+     0.325
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "anycorpse_per_kill": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 443,
+    "total": 49565.4,
+    "share_any": [
+     95.9,
+     93.9,
+     97.5
+    ],
+    "median_per_1000_among_with": [
+     0.425,
+     0.417,
+     0.432
+    ],
+    "pooled_per_1000": [
+     0.447,
+     0.441,
+     0.451
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 266,
+    "total": 7792.9,
+    "share_any": [
+     95.3,
+     92.7,
+     97.6
+    ],
+    "median_per_1000_among_with": [
+     0.375,
+     0.367,
+     0.379
+    ],
+    "pooled_per_1000": [
+     0.386,
+     0.379,
+     0.393
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 207,
+    "total": 12934.4,
+    "share_any": [
+     95.4,
+     92.8,
+     97.8
+    ],
+    "median_per_1000_among_with": [
+     0.396,
+     0.391,
+     0.403
+    ],
+    "pooled_per_1000": [
+     0.417,
+     0.412,
+     0.421
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 255,
+    "total": 7312.6,
+    "share_any": [
+     95.1,
+     92.4,
+     97.6
+    ],
+    "median_per_1000_among_with": [
+     0.373,
+     0.366,
+     0.377
+    ],
+    "pooled_per_1000": [
+     0.384,
+     0.378,
+     0.39
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_meals_started": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 380,
+    "total": 7371.0,
+    "share_any": [
+     82.3,
+     79.1,
+     85.4
+    ],
+    "median_per_1000_among_with": [
+     2.681,
+     2.43,
+     2.944
+    ],
+    "pooled_per_1000": [
+     1.978,
+     1.326,
+     2.771
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 252,
+    "total": 3325.0,
+    "share_any": [
+     90.3,
+     86.9,
+     93.2
+    ],
+    "median_per_1000_among_with": [
+     2.705,
+     2.429,
+     2.992
+    ],
+    "pooled_per_1000": [
+     2.696,
+     2.423,
+     2.941
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 204,
+    "total": 4365.0,
+    "share_any": [
+     94.0,
+     91.1,
+     96.6
+    ],
+    "median_per_1000_among_with": [
+     2.907,
+     2.519,
+     3.303
+    ],
+    "pooled_per_1000": [
+     2.984,
+     2.596,
+     3.331
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 242,
+    "total": 3223.0,
+    "share_any": [
+     90.3,
+     86.9,
+     93.3
+    ],
+    "median_per_1000_among_with": [
+     2.73,
+     2.467,
+     3.085
+    ],
+    "pooled_per_1000": [
+     2.732,
+     2.478,
+     2.985
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 1897.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.286,
+     1.255,
+     2.914
+    ],
+    "pooled_per_1000": [
+     1.191,
+     0.551,
+     2.744
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 1817.0,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     3.079,
+     2.429,
+     3.297
+    ],
+    "pooled_per_1000": [
+     2.93,
+     2.546,
+     3.307
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_meals_finished": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 357,
+    "total": 6119.0,
+    "share_any": [
+     77.3,
+     73.4,
+     81.3
+    ],
+    "median_per_1000_among_with": [
+     2.16,
+     1.888,
+     2.408
+    ],
+    "pooled_per_1000": [
+     1.642,
+     1.093,
+     2.301
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 249,
+    "total": 3024.0,
+    "share_any": [
+     89.2,
+     85.7,
+     92.4
+    ],
+    "median_per_1000_among_with": [
+     2.433,
+     2.24,
+     2.728
+    ],
+    "pooled_per_1000": [
+     2.452,
+     2.206,
+     2.687
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 204,
+    "total": 3889.0,
+    "share_any": [
+     94.0,
+     91.1,
+     96.6
+    ],
+    "median_per_1000_among_with": [
+     2.678,
+     2.362,
+     2.946
+    ],
+    "pooled_per_1000": [
+     2.658,
+     2.32,
+     2.964
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 239,
+    "total": 2935.0,
+    "share_any": [
+     89.2,
+     85.7,
+     92.5
+    ],
+    "median_per_1000_among_with": [
+     2.518,
+     2.288,
+     2.813
+    ],
+    "pooled_per_1000": [
+     2.488,
+     2.25,
+     2.72
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 1580.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.742,
+     1.037,
+     2.386
+    ],
+    "pooled_per_1000": [
+     0.992,
+     0.46,
+     2.294
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 1635.0,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.65,
+     2.055,
+     3.044
+    ],
+    "pooled_per_1000": [
+     2.637,
+     2.296,
+     2.989
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_onspot": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 367,
+    "total": 5912.0,
+    "share_any": [
+     79.4,
+     75.8,
+     82.9
+    ],
+    "median_per_1000_among_with": [
+     2.199,
+     1.981,
+     2.429
+    ],
+    "pooled_per_1000": [
+     1.587,
+     1.065,
+     2.203
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 239,
+    "total": 2630.0,
+    "share_any": [
+     85.7,
+     81.2,
+     89.5
+    ],
+    "median_per_1000_among_with": [
+     2.096,
+     1.952,
+     2.425
+    ],
+    "pooled_per_1000": [
+     2.133,
+     1.88,
+     2.366
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 194,
+    "total": 3413.0,
+    "share_any": [
+     89.4,
+     85.2,
+     92.9
+    ],
+    "median_per_1000_among_with": [
+     2.493,
+     2.135,
+     2.904
+    ],
+    "pooled_per_1000": [
+     2.333,
+     2.024,
+     2.599
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 229,
+    "total": 2549.0,
+    "share_any": [
+     85.4,
+     81.3,
+     89.4
+    ],
+    "median_per_1000_among_with": [
+     2.232,
+     1.963,
+     2.53
+    ],
+    "pooled_per_1000": [
+     2.161,
+     1.914,
+     2.411
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 21,
+    "total": 1569.0,
+    "share_any": [
+     91.3,
+     80.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.087,
+     0.814,
+     2.497
+    ],
+    "pooled_per_1000": [
+     0.985,
+     0.466,
+     2.277
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 79,
+    "total": 1459.0,
+    "share_any": [
+     96.3,
+     91.2,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.467,
+     1.924,
+     2.912
+    ],
+    "pooled_per_1000": [
+     2.353,
+     1.994,
+     2.702
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "kills_eaten_on_spot": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 367,
+    "total": 5912.0,
+    "share_any": [
+     79.4,
+     75.8,
+     82.9
+    ],
+    "median_per_1000_among_with": [
+     2.199,
+     1.981,
+     2.429
+    ],
+    "pooled_per_1000": [
+     1.587,
+     1.065,
+     2.203
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 239,
+    "total": 2630.0,
+    "share_any": [
+     85.7,
+     81.2,
+     89.5
+    ],
+    "median_per_1000_among_with": [
+     2.096,
+     1.952,
+     2.425
+    ],
+    "pooled_per_1000": [
+     2.133,
+     1.88,
+     2.366
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 194,
+    "total": 3413.0,
+    "share_any": [
+     89.4,
+     85.2,
+     92.9
+    ],
+    "median_per_1000_among_with": [
+     2.493,
+     2.135,
+     2.904
+    ],
+    "pooled_per_1000": [
+     2.333,
+     2.024,
+     2.599
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 229,
+    "total": 2549.0,
+    "share_any": [
+     85.4,
+     81.3,
+     89.4
+    ],
+    "median_per_1000_among_with": [
+     2.232,
+     1.963,
+     2.53
+    ],
+    "pooled_per_1000": [
+     2.161,
+     1.914,
+     2.411
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 21,
+    "total": 1569.0,
+    "share_any": [
+     91.3,
+     80.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.087,
+     0.814,
+     2.497
+    ],
+    "pooled_per_1000": [
+     0.985,
+     0.466,
+     2.277
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 79,
+    "total": 1459.0,
+    "share_any": [
+     96.3,
+     91.2,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.467,
+     1.924,
+     2.912
+    ],
+    "pooled_per_1000": [
+     2.353,
+     1.994,
+     2.702
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_meals_safe": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 371,
+    "total": 6753.0,
+    "share_any": [
+     80.3,
+     76.8,
+     83.7
+    ],
+    "median_per_1000_among_with": [
+     2.521,
+     2.233,
+     2.787
+    ],
+    "pooled_per_1000": [
+     1.813,
+     1.201,
+     2.543
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 247,
+    "total": 3151.0,
+    "share_any": [
+     88.5,
+     84.7,
+     91.7
+    ],
+    "median_per_1000_among_with": [
+     2.564,
+     2.328,
+     2.816
+    ],
+    "pooled_per_1000": [
+     2.555,
+     2.296,
+     2.787
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 202,
+    "total": 4101.0,
+    "share_any": [
+     93.1,
+     90.1,
+     95.9
+    ],
+    "median_per_1000_among_with": [
+     2.852,
+     2.449,
+     3.115
+    ],
+    "pooled_per_1000": [
+     2.803,
+     2.429,
+     3.141
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 239,
+    "total": 3054.0,
+    "share_any": [
+     89.2,
+     85.5,
+     92.3
+    ],
+    "median_per_1000_among_with": [
+     2.624,
+     2.422,
+     2.837
+    ],
+    "pooled_per_1000": [
+     2.589,
+     2.349,
+     2.826
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 1705.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.124,
+     1.21,
+     2.628
+    ],
+    "pooled_per_1000": [
+     1.071,
+     0.488,
+     2.477
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 1720.0,
+    "share_any": [
+     98.8,
+     96.3,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.833,
+     2.311,
+     3.293
+    ],
+    "pooled_per_1000": [
+     2.774,
+     2.422,
+     3.138
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_meals_resist": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 143,
+    "total": 474.0,
+    "share_any": [
+     31.0,
+     26.2,
+     35.4
+    ],
+    "median_per_1000_among_with": [
+     0.278,
+     0.239,
+     0.338
+    ],
+    "pooled_per_1000": [
+     0.127,
+     0.089,
+     0.182
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 75,
+    "total": 136.0,
+    "share_any": [
+     26.9,
+     21.9,
+     32.0
+    ],
+    "median_per_1000_among_with": [
+     0.258,
+     0.236,
+     0.289
+    ],
+    "pooled_per_1000": [
+     0.11,
+     0.084,
+     0.136
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 76,
+    "total": 198.0,
+    "share_any": [
+     35.0,
+     29.2,
+     40.5
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.153,
+     0.267
+    ],
+    "pooled_per_1000": [
+     0.135,
+     0.107,
+     0.169
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 70,
+    "total": 131.0,
+    "share_any": [
+     26.1,
+     21.3,
+     31.0
+    ],
+    "median_per_1000_among_with": [
+     0.271,
+     0.246,
+     0.295
+    ],
+    "pooled_per_1000": [
+     0.111,
+     0.085,
+     0.138
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 19,
+    "total": 146.0,
+    "share_any": [
+     82.6,
+     68.2,
+     95.5
+    ],
+    "median_per_1000_among_with": [
+     0.118,
+     0.078,
+     0.206
+    ],
+    "pooled_per_1000": [
+     0.092,
+     0.042,
+     0.22
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 33,
+    "total": 71.0,
+    "share_any": [
+     40.2,
+     31.2,
+     49.4
+    ],
+    "median_per_1000_among_with": [
+     0.224,
+     0.182,
+     0.28
+    ],
+    "pooled_per_1000": [
+     0.114,
+     0.083,
+     0.152
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "corpse_meals_never": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 58,
+    "total": 126.0,
+    "share_any": [
+     12.6,
+     8.5,
+     17.6
+    ],
+    "median_per_1000_among_with": [
+     0.132,
+     0.106,
+     0.239
+    ],
+    "pooled_per_1000": [
+     0.034,
+     0.018,
+     0.053
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 21,
+    "total": 33.0,
+    "share_any": [
+     7.5,
+     4.9,
+     10.2
+    ],
+    "median_per_1000_among_with": [
+     0.176,
+     0.137,
+     0.212
+    ],
+    "pooled_per_1000": [
+     0.027,
+     0.016,
+     0.038
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 32,
+    "total": 54.0,
+    "share_any": [
+     14.7,
+     8.8,
+     20.3
+    ],
+    "median_per_1000_among_with": [
+     0.133,
+     0.115,
+     0.169
+    ],
+    "pooled_per_1000": [
+     0.037,
+     0.021,
+     0.05
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 21,
+    "total": 33.0,
+    "share_any": [
+     7.8,
+     5.0,
+     10.6
+    ],
+    "median_per_1000_among_with": [
+     0.176,
+     0.137,
+     0.212
+    ],
+    "pooled_per_1000": [
+     0.028,
+     0.017,
+     0.04
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 10,
+    "total": 44.0,
+    "share_any": [
+     43.5,
+     20.8,
+     63.6
+    ],
+    "median_per_1000_among_with": [
+     0.081,
+     0.061,
+     0.205
+    ],
+    "pooled_per_1000": [
+     0.028,
+     0.01,
+     0.073
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 12,
+    "total": 22.0,
+    "share_any": [
+     14.6,
+     8.1,
+     21.2
+    ],
+    "median_per_1000_among_with": [
+     0.152,
+     0.123,
+     0.212
+    ],
+    "pooled_per_1000": [
+     0.035,
+     0.018,
+     0.056
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_meals_unknown": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 15,
+    "total": 18.0,
+    "share_any": [
+     3.2,
+     1.9,
+     4.8
+    ],
+    "median_per_1000_among_with": [
+     0.11,
+     0.087,
+     0.161
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.003,
+     0.009
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 3,
+    "total": 5.0,
+    "share_any": [
+     1.1,
+     0.3,
+     2.2
+    ],
+    "median_per_1000_among_with": [
+     0.183,
+     0.083,
+     0.335
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.001,
+     0.009
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 10,
+    "total": 12.0,
+    "share_any": [
+     4.6,
+     2.5,
+     6.8
+    ],
+    "median_per_1000_among_with": [
+     0.114,
+     0.079,
+     0.167
+    ],
+    "pooled_per_1000": [
+     0.008,
+     0.004,
+     0.014
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 3,
+    "total": 5.0,
+    "share_any": [
+     1.1,
+     0.0,
+     2.3
+    ],
+    "median_per_1000_among_with": [
+     0.183,
+     0.083,
+     0.335
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.0,
+     0.009
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 2,
+    "total": 2.0,
+    "share_any": [
+     8.7,
+     0.0,
+     20.0
+    ],
+    "median_per_1000_among_with": [
+     0.02,
+     0.016,
+     0.024
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.004
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     2.4,
+     0.0,
+     5.7
+    ],
+    "median_per_1000_among_with": [
+     0.209,
+     0.083,
+     0.335
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.0,
+     0.016
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_wraith": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 95,
+    "total": 193.0,
+    "share_any": [
+     20.6,
+     17.0,
+     23.8
+    ],
+    "median_per_1000_among_with": [
+     0.236,
+     0.159,
+     0.341
+    ],
+    "pooled_per_1000": [
+     0.052,
+     0.036,
+     0.073
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 8,
+    "total": 8.0,
+    "share_any": [
+     2.9,
+     1.4,
+     4.5
+    ],
+    "median_per_1000_among_with": [
+     0.11,
+     0.07,
+     0.16
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.003,
+     0.01
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 19,
+    "total": 26.0,
+    "share_any": [
+     8.8,
+     5.3,
+     11.6
+    ],
+    "median_per_1000_among_with": [
+     0.075,
+     0.067,
+     0.118
+    ],
+    "pooled_per_1000": [
+     0.018,
+     0.012,
+     0.023
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 7,
+    "total": 7.0,
+    "share_any": [
+     2.6,
+     1.1,
+     4.2
+    ],
+    "median_per_1000_among_with": [
+     0.108,
+     0.07,
+     0.118
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.003,
+     0.01
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 15,
+    "total": 60.0,
+    "share_any": [
+     65.2,
+     45.0,
+     81.5
+    ],
+    "median_per_1000_among_with": [
+     0.095,
+     0.085,
+     0.108
+    ],
+    "pooled_per_1000": [
+     0.038,
+     0.016,
+     0.083
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 4,
+    "total": 4.0,
+    "share_any": [
+     4.9,
+     1.2,
+     9.1
+    ],
+    "median_per_1000_among_with": [
+     0.104,
+     0.067,
+     0.118
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.002,
+     0.012
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  }
+ },
+ "corpse_lichen": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 136,
+    "total": 349.0,
+    "share_any": [
+     29.4,
+     24.2,
+     35.3
+    ],
+    "median_per_1000_among_with": [
+     0.261,
+     0.214,
+     0.355
+    ],
+    "pooled_per_1000": [
+     0.094,
+     0.065,
+     0.128
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 144,
+    "total": 325.0,
+    "share_any": [
+     51.6,
+     46.0,
+     57.5
+    ],
+    "median_per_1000_among_with": [
+     0.403,
+     0.347,
+     0.471
+    ],
+    "pooled_per_1000": [
+     0.264,
+     0.229,
+     0.299
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 128,
+    "total": 315.0,
+    "share_any": [
+     59.0,
+     51.2,
+     65.7
+    ],
+    "median_per_1000_among_with": [
+     0.325,
+     0.264,
+     0.365
+    ],
+    "pooled_per_1000": [
+     0.215,
+     0.191,
+     0.236
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 144,
+    "total": 325.0,
+    "share_any": [
+     53.7,
+     47.5,
+     59.7
+    ],
+    "median_per_1000_among_with": [
+     0.407,
+     0.356,
+     0.471
+    ],
+    "pooled_per_1000": [
+     0.276,
+     0.242,
+     0.311
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 18,
+    "total": 68.0,
+    "share_any": [
+     78.3,
+     63.6,
+     90.9
+    ],
+    "median_per_1000_among_with": [
+     0.094,
+     0.07,
+     0.122
+    ],
+    "pooled_per_1000": [
+     0.043,
+     0.02,
+     0.096
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 62,
+    "total": 149.0,
+    "share_any": [
+     75.6,
+     67.8,
+     83.3
+    ],
+    "median_per_1000_among_with": [
+     0.3,
+     0.274,
+     0.358
+    ],
+    "pooled_per_1000": [
+     0.24,
+     0.202,
+     0.286
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_lizard": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 46,
+    "total": 91.0,
+    "share_any": [
+     10.0,
+     7.7,
+     12.6
+    ],
+    "median_per_1000_among_with": [
+     0.204,
+     0.117,
+     0.343
+    ],
+    "pooled_per_1000": [
+     0.024,
+     0.016,
+     0.04
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 26,
+    "total": 39.0,
+    "share_any": [
+     9.3,
+     6.3,
+     12.4
+    ],
+    "median_per_1000_among_with": [
+     0.17,
+     0.156,
+     0.22
+    ],
+    "pooled_per_1000": [
+     0.032,
+     0.021,
+     0.042
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 19,
+    "total": 25.0,
+    "share_any": [
+     8.8,
+     5.4,
+     12.5
+    ],
+    "median_per_1000_among_with": [
+     0.116,
+     0.067,
+     0.133
+    ],
+    "pooled_per_1000": [
+     0.017,
+     0.01,
+     0.027
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 26,
+    "total": 39.0,
+    "share_any": [
+     9.7,
+     6.7,
+     12.7
+    ],
+    "median_per_1000_among_with": [
+     0.177,
+     0.162,
+     0.245
+    ],
+    "pooled_per_1000": [
+     0.033,
+     0.022,
+     0.044
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 9,
+    "total": 29.0,
+    "share_any": [
+     39.1,
+     20.0,
+     56.5
+    ],
+    "median_per_1000_among_with": [
+     0.085,
+     0.052,
+     0.091
+    ],
+    "pooled_per_1000": [
+     0.018,
+     0.007,
+     0.047
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 15,
+    "total": 24.0,
+    "share_any": [
+     18.3,
+     10.7,
+     25.3
+    ],
+    "median_per_1000_among_with": [
+     0.168,
+     0.151,
+     0.258
+    ],
+    "pooled_per_1000": [
+     0.039,
+     0.024,
+     0.055
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_floating_eye": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 114,
+    "total": 182.0,
+    "share_any": [
+     24.7,
+     19.4,
+     30.3
+    ],
+    "median_per_1000_among_with": [
+     0.152,
+     0.12,
+     0.208
+    ],
+    "pooled_per_1000": [
+     0.049,
+     0.034,
+     0.068
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 81,
+    "total": 121.0,
+    "share_any": [
+     29.0,
+     24.2,
+     33.7
+    ],
+    "median_per_1000_among_with": [
+     0.201,
+     0.181,
+     0.219
+    ],
+    "pooled_per_1000": [
+     0.098,
+     0.081,
+     0.116
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 97,
+    "total": 147.0,
+    "share_any": [
+     44.7,
+     37.8,
+     51.2
+    ],
+    "median_per_1000_among_with": [
+     0.177,
+     0.133,
+     0.2
+    ],
+    "pooled_per_1000": [
+     0.1,
+     0.086,
+     0.117
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 81,
+    "total": 121.0,
+    "share_any": [
+     30.2,
+     25.2,
+     35.4
+    ],
+    "median_per_1000_among_with": [
+     0.201,
+     0.183,
+     0.219
+    ],
+    "pooled_per_1000": [
+     0.103,
+     0.084,
+     0.121
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 16,
+    "total": 44.0,
+    "share_any": [
+     69.6,
+     52.2,
+     85.7
+    ],
+    "median_per_1000_among_with": [
+     0.057,
+     0.049,
+     0.11
+    ],
+    "pooled_per_1000": [
+     0.028,
+     0.013,
+     0.064
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 39,
+    "total": 62.0,
+    "share_any": [
+     47.6,
+     38.0,
+     57.3
+    ],
+    "median_per_1000_among_with": [
+     0.166,
+     0.155,
+     0.199
+    ],
+    "pooled_per_1000": [
+     0.1,
+     0.077,
+     0.123
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_newt": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 114,
+    "total": 211.0,
+    "share_any": [
+     24.7,
+     19.8,
+     30.0
+    ],
+    "median_per_1000_among_with": [
+     0.226,
+     0.18,
+     0.305
+    ],
+    "pooled_per_1000": [
+     0.057,
+     0.036,
+     0.082
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 122,
+    "total": 210.0,
+    "share_any": [
+     43.7,
+     38.4,
+     49.7
+    ],
+    "median_per_1000_among_with": [
+     0.285,
+     0.249,
+     0.315
+    ],
+    "pooled_per_1000": [
+     0.17,
+     0.146,
+     0.194
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 108,
+    "total": 191.0,
+    "share_any": [
+     49.8,
+     42.6,
+     57.1
+    ],
+    "median_per_1000_among_with": [
+     0.234,
+     0.2,
+     0.27
+    ],
+    "pooled_per_1000": [
+     0.131,
+     0.106,
+     0.151
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 121,
+    "total": 207.0,
+    "share_any": [
+     45.1,
+     39.6,
+     51.1
+    ],
+    "median_per_1000_among_with": [
+     0.287,
+     0.25,
+     0.32
+    ],
+    "pooled_per_1000": [
+     0.175,
+     0.15,
+     0.202
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 13,
+    "total": 36.0,
+    "share_any": [
+     56.5,
+     36.4,
+     73.9
+    ],
+    "median_per_1000_among_with": [
+     0.07,
+     0.061,
+     0.083
+    ],
+    "pooled_per_1000": [
+     0.023,
+     0.009,
+     0.057
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 55,
+    "total": 108.0,
+    "share_any": [
+     67.1,
+     58.0,
+     76.2
+    ],
+    "median_per_1000_among_with": [
+     0.21,
+     0.183,
+     0.252
+    ],
+    "pooled_per_1000": [
+     0.174,
+     0.143,
+     0.209
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_jackal": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 119,
+    "total": 269.0,
+    "share_any": [
+     25.8,
+     21.1,
+     30.8
+    ],
+    "median_per_1000_among_with": [
+     0.335,
+     0.197,
+     0.401
+    ],
+    "pooled_per_1000": [
+     0.072,
+     0.047,
+     0.106
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 129,
+    "total": 279.0,
+    "share_any": [
+     46.2,
+     40.5,
+     51.8
+    ],
+    "median_per_1000_among_with": [
+     0.4,
+     0.377,
+     0.486
+    ],
+    "pooled_per_1000": [
+     0.226,
+     0.192,
+     0.259
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 117,
+    "total": 260.0,
+    "share_any": [
+     53.9,
+     47.4,
+     60.5
+    ],
+    "median_per_1000_among_with": [
+     0.335,
+     0.205,
+     0.394
+    ],
+    "pooled_per_1000": [
+     0.178,
+     0.142,
+     0.211
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 128,
+    "total": 272.0,
+    "share_any": [
+     47.8,
+     41.6,
+     53.3
+    ],
+    "median_per_1000_among_with": [
+     0.399,
+     0.374,
+     0.49
+    ],
+    "pooled_per_1000": [
+     0.231,
+     0.2,
+     0.266
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 13,
+    "total": 29.0,
+    "share_any": [
+     56.5,
+     35.0,
+     76.9
+    ],
+    "median_per_1000_among_with": [
+     0.054,
+     0.047,
+     0.072
+    ],
+    "pooled_per_1000": [
+     0.018,
+     0.008,
+     0.044
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 52,
+    "total": 145.0,
+    "share_any": [
+     63.4,
+     54.1,
+     72.6
+    ],
+    "median_per_1000_among_with": [
+     0.353,
+     0.231,
+     0.387
+    ],
+    "pooled_per_1000": [
+     0.234,
+     0.187,
+     0.283
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "corpse_giants": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 96,
+    "total": 224.0,
+    "share_any": [
+     20.8,
+     16.8,
+     24.2
+    ],
+    "median_per_1000_among_with": [
+     0.268,
+     0.169,
+     0.353
+    ],
+    "pooled_per_1000": [
+     0.06,
+     0.039,
+     0.084
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 3,
+    "total": 5.0,
+    "share_any": [
+     1.1,
+     0.0,
+     2.2
+    ],
+    "median_per_1000_among_with": [
+     1.224,
+     0.135,
+     1.404
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.001,
+     0.008
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 18,
+    "total": 21.0,
+    "share_any": [
+     8.3,
+     4.9,
+     11.3
+    ],
+    "median_per_1000_among_with": [
+     0.07,
+     0.067,
+     0.102
+    ],
+    "pooled_per_1000": [
+     0.014,
+     0.009,
+     0.019
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_per_1000_among_with": [
+     0.679,
+     0.135,
+     1.224
+    ],
+    "pooled_per_1000": [
+     0.003,
+     0.0,
+     0.006
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 15,
+    "total": 64.0,
+    "share_any": [
+     65.2,
+     47.6,
+     81.0
+    ],
+    "median_per_1000_among_with": [
+     0.083,
+     0.056,
+     0.11
+    ],
+    "pooled_per_1000": [
+     0.04,
+     0.017,
+     0.089
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 1,
+    "total": 2.0,
+    "share_any": [
+     1.2,
+     0.0,
+     3.6
+    ],
+    "median_per_1000_among_with": [
+     0.135,
+     0.135,
+     0.135
+    ],
+    "pooled_per_1000": [
+     0.003,
+     0.0,
+     0.009
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  }
+ },
+ "ratios": {
+  "all": {
+   "corpse_meals_per_kill": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 380,
+     "total": 7371.0,
+     "share_any": [
+      82.3,
+      79.1,
+      85.4
+     ],
+     "median_per_1000_among_with": [
+      0.079,
+      0.059,
+      0.094
+     ],
+     "pooled_per_1000": [
+      0.066,
+      0.05,
+      0.084
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 252,
+     "total": 3325.0,
+     "share_any": [
+      90.3,
+      86.9,
+      93.2
+     ],
+     "median_per_1000_among_with": [
+      0.17,
+      0.16,
+      0.184
+     ],
+     "pooled_per_1000": [
+      0.165,
+      0.147,
+      0.181
+     ]
+    },
+    "verdict_rate": "strong lower",
+    "verdict_share": "strong lower"
+   },
+   "corpse_meals_per_expected_edible": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 380,
+     "total": 7371.0,
+     "share_any": [
+      82.3,
+      79.1,
+      85.4
+     ],
+     "median_per_1000_among_with": [
+      0.198,
+      0.158,
+      0.244
+     ],
+     "pooled_per_1000": [
+      0.172,
+      0.129,
+      0.215
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 252,
+     "total": 3325.0,
+     "share_any": [
+      90.3,
+      86.9,
+      93.2
+     ],
+     "median_per_1000_among_with": [
+      0.49,
+      0.458,
+      0.533
+     ],
+     "pooled_per_1000": [
+      0.462,
+      0.412,
+      0.509
+     ]
+    },
+    "verdict_rate": "strong lower",
+    "verdict_share": "strong lower"
+   },
+   "onspot_per_kill": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 367,
+     "total": 5912.0,
+     "share_any": [
+      79.4,
+      75.8,
+      82.9
+     ],
+     "median_per_1000_among_with": [
+      0.062,
+      0.051,
+      0.078
+     ],
+     "pooled_per_1000": [
+      0.053,
+      0.04,
+      0.066
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 239,
+     "total": 2630.0,
+     "share_any": [
+      85.7,
+      81.2,
+      89.5
+     ],
+     "median_per_1000_among_with": [
+      0.143,
+      0.133,
+      0.15
+     ],
+     "pooled_per_1000": [
+      0.13,
+      0.117,
+      0.143
+     ]
+    },
+    "verdict_rate": "strong lower",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "onspot_share_of_meals": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 367,
+     "total": 5912.0,
+     "share_any": [
+      79.4,
+      75.8,
+      82.9
+     ],
+     "median_per_1000_among_with": [
+      0.857,
+      0.832,
+      0.9
+     ],
+     "pooled_per_1000": [
+      0.802,
+      0.779,
+      0.832
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 239,
+     "total": 2630.0,
+     "share_any": [
+      85.7,
+      81.2,
+      89.5
+     ],
+     "median_per_1000_among_with": [
+      0.846,
+      0.83,
+      0.875
+     ],
+     "pooled_per_1000": [
+      0.791,
+      0.761,
+      0.817
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   }
+  },
+  "early": {
+   "corpse_meals_per_kill": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 204,
+     "total": 4365.0,
+     "share_any": [
+      94.0,
+      91.1,
+      96.6
+     ],
+     "median_per_1000_among_with": [
+      0.164,
+      0.143,
+      0.183
+     ],
+     "pooled_per_1000": [
+      0.141,
+      0.119,
+      0.162
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 242,
+     "total": 3223.0,
+     "share_any": [
+      90.3,
+      86.9,
+      93.3
+     ],
+     "median_per_1000_among_with": [
+      0.172,
+      0.161,
+      0.185
+     ],
+     "pooled_per_1000": [
+      0.169,
+      0.154,
+      0.185
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "corpse_meals_per_expected_edible": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 204,
+     "total": 4365.0,
+     "share_any": [
+      94.0,
+      91.1,
+      96.6
+     ],
+     "median_per_1000_among_with": [
+      0.438,
+      0.395,
+      0.506
+     ],
+     "pooled_per_1000": [
+      0.372,
+      0.315,
+      0.428
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 242,
+     "total": 3223.0,
+     "share_any": [
+      90.3,
+      86.9,
+      93.3
+     ],
+     "median_per_1000_among_with": [
+      0.511,
+      0.467,
+      0.551
+     ],
+     "pooled_per_1000": [
+      0.477,
+      0.433,
+      0.525
+     ]
+    },
+    "verdict_rate": "strong lower",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "onspot_per_kill": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 194,
+     "total": 3413.0,
+     "share_any": [
+      89.4,
+      85.2,
+      92.9
+     ],
+     "median_per_1000_among_with": [
+      0.135,
+      0.12,
+      0.147
+     ],
+     "pooled_per_1000": [
+      0.11,
+      0.094,
+      0.125
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 229,
+     "total": 2549.0,
+     "share_any": [
+      85.4,
+      81.3,
+      89.4
+     ],
+     "median_per_1000_among_with": [
+      0.143,
+      0.134,
+      0.156
+     ],
+     "pooled_per_1000": [
+      0.134,
+      0.121,
+      0.146
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "onspot_share_of_meals": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 194,
+     "total": 3413.0,
+     "share_any": [
+      89.4,
+      85.2,
+      92.9
+     ],
+     "median_per_1000_among_with": [
+      0.832,
+      0.8,
+      0.864
+     ],
+     "pooled_per_1000": [
+      0.782,
+      0.752,
+      0.819
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 229,
+     "total": 2549.0,
+     "share_any": [
+      85.4,
+      81.3,
+      89.4
+     ],
+     "median_per_1000_among_with": [
+      0.846,
+      0.832,
+      0.882
+     ],
+     "pooled_per_1000": [
+      0.791,
+      0.756,
+      0.818
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   }
+  }
+ },
+ "corpses_picked_up": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 327,
+    "total": 4116.0,
+    "share_any": [
+     70.8,
+     66.3,
+     74.9
+    ],
+    "median_per_1000_among_with": [
+     1.211,
+     1.028,
+     1.337
+    ],
+    "pooled_per_1000": [
+     1.105,
+     0.746,
+     1.494
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 186,
+    "total": 1028.0,
+    "share_any": [
+     66.7,
+     61.7,
+     71.5
+    ],
+    "median_per_1000_among_with": [
+     0.802,
+     0.702,
+     0.959
+    ],
+    "pooled_per_1000": [
+     0.834,
+     0.716,
+     0.958
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 189,
+    "total": 1997.0,
+    "share_any": [
+     87.1,
+     82.5,
+     91.1
+    ],
+    "median_per_1000_among_with": [
+     1.214,
+     1.034,
+     1.366
+    ],
+    "pooled_per_1000": [
+     1.365,
+     1.136,
+     1.555
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 180,
+    "total": 979.0,
+    "share_any": [
+     67.2,
+     62.3,
+     72.0
+    ],
+    "median_per_1000_among_with": [
+     0.816,
+     0.714,
+     0.964
+    ],
+    "pooled_per_1000": [
+     0.83,
+     0.724,
+     0.949
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 23,
+    "total": 1175.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.256,
+     0.691,
+     1.617
+    ],
+    "pooled_per_1000": [
+     0.738,
+     0.32,
+     1.61
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 71,
+    "total": 478.0,
+    "share_any": [
+     86.6,
+     80.0,
+     92.6
+    ],
+    "median_per_1000_among_with": [
+     0.662,
+     0.56,
+     0.905
+    ],
+    "pooled_per_1000": [
+     0.771,
+     0.622,
+     0.911
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pet_eats_corpse": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 99,
+    "total": 1353.0,
+    "share_any": [
+     21.4,
+     16.4,
+     26.5
+    ],
+    "median_per_1000_among_with": [
+     1.796,
+     1.551,
+     2.227
+    ],
+    "pooled_per_1000": [
+     0.363,
+     0.213,
+     0.531
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 82,
+    "total": 664.0,
+    "share_any": [
+     29.4,
+     23.8,
+     35.6
+    ],
+    "median_per_1000_among_with": [
+     1.911,
+     1.674,
+     2.056
+    ],
+    "pooled_per_1000": [
+     0.538,
+     0.397,
+     0.705
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 85,
+    "total": 1204.0,
+    "share_any": [
+     39.2,
+     30.3,
+     47.2
+    ],
+    "median_per_1000_among_with": [
+     2.051,
+     1.783,
+     2.525
+    ],
+    "pooled_per_1000": [
+     0.823,
+     0.552,
+     1.045
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 81,
+    "total": 658.0,
+    "share_any": [
+     30.2,
+     24.6,
+     36.8
+    ],
+    "median_per_1000_among_with": [
+     1.898,
+     1.618,
+     2.059
+    ],
+    "pooled_per_1000": [
+     0.558,
+     0.418,
+     0.705
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 10,
+    "total": 273.0,
+    "share_any": [
+     43.5,
+     27.3,
+     60.9
+    ],
+    "median_per_1000_among_with": [
+     0.519,
+     0.105,
+     1.039
+    ],
+    "pooled_per_1000": [
+     0.171,
+     0.06,
+     0.499
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 21,
+    "total": 297.0,
+    "share_any": [
+     25.6,
+     17.3,
+     34.9
+    ],
+    "median_per_1000_among_with": [
+     1.695,
+     1.349,
+     2.102
+    ],
+    "pooled_per_1000": [
+     0.479,
+     0.28,
+     0.701
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pet_eats_food": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 56,
+    "total": 144.0,
+    "share_any": [
+     12.1,
+     8.5,
+     15.9
+    ],
+    "median_per_1000_among_with": [
+     0.301,
+     0.212,
+     0.415
+    ],
+    "pooled_per_1000": [
+     0.039,
+     0.023,
+     0.057
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 51,
+    "total": 120.0,
+    "share_any": [
+     18.3,
+     14.2,
+     23.3
+    ],
+    "median_per_1000_among_with": [
+     0.458,
+     0.393,
+     0.552
+    ],
+    "pooled_per_1000": [
+     0.097,
+     0.068,
+     0.132
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 52,
+    "total": 129.0,
+    "share_any": [
+     24.0,
+     17.4,
+     30.2
+    ],
+    "median_per_1000_among_with": [
+     0.307,
+     0.267,
+     0.415
+    ],
+    "pooled_per_1000": [
+     0.088,
+     0.059,
+     0.113
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 50,
+    "total": 118.0,
+    "share_any": [
+     18.7,
+     14.1,
+     23.9
+    ],
+    "median_per_1000_among_with": [
+     0.453,
+     0.385,
+     0.552
+    ],
+    "pooled_per_1000": [
+     0.1,
+     0.07,
+     0.136
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 9,
+    "total": 42.0,
+    "share_any": [
+     39.1,
+     22.7,
+     55.0
+    ],
+    "median_per_1000_among_with": [
+     0.097,
+     0.088,
+     0.111
+    ],
+    "pooled_per_1000": [
+     0.026,
+     0.01,
+     0.065
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 16,
+    "total": 36.0,
+    "share_any": [
+     19.5,
+     12.3,
+     27.6
+    ],
+    "median_per_1000_among_with": [
+     0.312,
+     0.173,
+     0.42
+    ],
+    "pooled_per_1000": [
+     0.058,
+     0.031,
+     0.091
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pet_eats_rations": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 4,
+    "total": 4.0,
+    "share_any": [
+     0.9,
+     0.2,
+     1.6
+    ],
+    "median_per_1000_among_with": [
+     0.102,
+     0.028,
+     0.145
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 4,
+    "total": 5.0,
+    "share_any": [
+     1.4,
+     0.4,
+     2.7
+    ],
+    "median_per_1000_among_with": [
+     0.329,
+     0.189,
+     0.609
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.001,
+     0.008
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 3,
+    "total": 3.0,
+    "share_any": [
+     1.4,
+     0.4,
+     2.6
+    ],
+    "median_per_1000_among_with": [
+     0.115,
+     0.075,
+     0.128
+    ],
+    "pooled_per_1000": [
+     0.002,
+     0.001,
+     0.004
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 4,
+    "total": 5.0,
+    "share_any": [
+     1.5,
+     0.4,
+     2.7
+    ],
+    "median_per_1000_among_with": [
+     0.329,
+     0.189,
+     0.609
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.001,
+     0.008
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     4.3,
+     0.0,
+     13.0
+    ],
+    "median_per_1000_among_with": [
+     0.028,
+     0.028,
+     0.028
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.003
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     2.4,
+     0.0,
+     5.7
+    ],
+    "median_per_1000_among_with": [
+     0.299,
+     0.189,
+     0.408
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.0,
+     0.012
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pet_eats_tripe": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 42,
+    "total": 69.0,
+    "share_any": [
+     9.1,
+     6.2,
+     11.9
+    ],
+    "median_per_1000_among_with": [
+     0.18,
+     0.146,
+     0.243
+    ],
+    "pooled_per_1000": [
+     0.019,
+     0.012,
+     0.027
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 35,
+    "total": 65.0,
+    "share_any": [
+     12.5,
+     9.0,
+     16.7
+    ],
+    "median_per_1000_among_with": [
+     0.392,
+     0.263,
+     0.521
+    ],
+    "pooled_per_1000": [
+     0.053,
+     0.035,
+     0.075
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 40,
+    "total": 63.0,
+    "share_any": [
+     18.4,
+     13.5,
+     22.9
+    ],
+    "median_per_1000_among_with": [
+     0.233,
+     0.183,
+     0.295
+    ],
+    "pooled_per_1000": [
+     0.043,
+     0.032,
+     0.054
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 35,
+    "total": 65.0,
+    "share_any": [
+     13.1,
+     9.3,
+     17.3
+    ],
+    "median_per_1000_among_with": [
+     0.392,
+     0.263,
+     0.521
+    ],
+    "pooled_per_1000": [
+     0.055,
+     0.035,
+     0.078
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 7,
+    "total": 19.0,
+    "share_any": [
+     30.4,
+     16.0,
+     48.0
+    ],
+    "median_per_1000_among_with": [
+     0.083,
+     0.053,
+     0.097
+    ],
+    "pooled_per_1000": [
+     0.012,
+     0.004,
+     0.034
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 11,
+    "total": 20.0,
+    "share_any": [
+     13.4,
+     7.4,
+     20.2
+    ],
+    "median_per_1000_among_with": [
+     0.191,
+     0.15,
+     0.314
+    ],
+    "pooled_per_1000": [
+     0.032,
+     0.013,
+     0.057
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "swap_pet": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 405,
+    "total": 18180.0,
+    "share_any": [
+     87.7,
+     84.5,
+     90.7
+    ],
+    "median_per_1000_among_with": [
+     6.394,
+     5.643,
+     7.345
+    ],
+    "pooled_per_1000": [
+     4.88,
+     3.553,
+     6.755
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 247,
+    "total": 11694.0,
+    "share_any": [
+     88.5,
+     85.0,
+     92.2
+    ],
+    "median_per_1000_among_with": [
+     9.981,
+     8.904,
+     11.478
+    ],
+    "pooled_per_1000": [
+     9.482,
+     8.223,
+     10.961
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 209,
+    "total": 13019.0,
+    "share_any": [
+     96.3,
+     93.8,
+     98.2
+    ],
+    "median_per_1000_among_with": [
+     10.521,
+     8.672,
+     11.813
+    ],
+    "pooled_per_1000": [
+     8.899,
+     7.992,
+     10.058
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 237,
+    "total": 11386.0,
+    "share_any": [
+     88.4,
+     84.6,
+     92.3
+    ],
+    "median_per_1000_among_with": [
+     10.253,
+     8.913,
+     11.732
+    ],
+    "pooled_per_1000": [
+     9.653,
+     8.363,
+     11.121
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 2971.0,
+    "share_any": [
+     95.7,
+     87.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     3.914,
+     2.911,
+     5.505
+    ],
+    "pooled_per_1000": [
+     1.866,
+     0.904,
+     4.145
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 74,
+    "total": 5638.0,
+    "share_any": [
+     90.2,
+     83.5,
+     96.3
+    ],
+    "median_per_1000_among_with": [
+     8.936,
+     6.825,
+     10.491
+    ],
+    "pooled_per_1000": [
+     9.092,
+     7.357,
+     11.244
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pet_food_items": {
+  "strong": {
+   "tripe ration": 69,
+   "egg": 28,
+   "carrot": 21,
+   "apple": 15,
+   "meatball": 5,
+   "food ration": 4,
+   "fortune cookie": 2
+  },
+  "ordinary": {
+   "tripe ration": 65,
+   "egg": 31,
+   "apple": 9,
+   "carrot": 8,
+   "food ration": 4,
+   "enormous meatball": 1,
+   "meatball": 1,
+   "cram ration": 1
+  }
+ },
+ "pickup_food_any": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 419,
+    "total": 22037.0,
+    "share_any": [
+     90.7,
+     87.7,
+     93.2
+    ],
+    "median_per_1000_among_with": [
+     5.066,
+     4.444,
+     5.55
+    ],
+    "pooled_per_1000": [
+     5.915,
+     4.119,
+     8.219
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 256,
+    "total": 3871.0,
+    "share_any": [
+     91.8,
+     88.7,
+     94.4
+    ],
+    "median_per_1000_among_with": [
+     3.017,
+     2.754,
+     3.401
+    ],
+    "pooled_per_1000": [
+     3.139,
+     2.796,
+     3.517
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 214,
+    "total": 7806.0,
+    "share_any": [
+     98.6,
+     97.0,
+     99.6
+    ],
+    "median_per_1000_among_with": [
+     4.211,
+     3.897,
+     4.537
+    ],
+    "pooled_per_1000": [
+     5.336,
+     4.622,
+     5.939
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 247,
+    "total": 3767.0,
+    "share_any": [
+     92.2,
+     89.3,
+     94.7
+    ],
+    "median_per_1000_among_with": [
+     3.0,
+     2.743,
+     3.377
+    ],
+    "pooled_per_1000": [
+     3.194,
+     2.876,
+     3.519
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 23,
+    "total": 7370.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     5.907,
+     4.526,
+     9.339
+    ],
+    "pooled_per_1000": [
+     4.629,
+     2.024,
+     10.147
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 82,
+    "total": 1806.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.74,
+     2.501,
+     3.153
+    ],
+    "pooled_per_1000": [
+     2.912,
+     2.524,
+     3.388
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pickup_rations": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 383,
+    "total": 12186.0,
+    "share_any": [
+     82.9,
+     79.0,
+     86.4
+    ],
+    "median_per_1000_among_with": [
+     2.422,
+     2.149,
+     2.651
+    ],
+    "pooled_per_1000": [
+     3.271,
+     2.181,
+     4.733
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 240,
+    "total": 1865.0,
+    "share_any": [
+     86.0,
+     81.8,
+     89.7
+    ],
+    "median_per_1000_among_with": [
+     1.384,
+     1.261,
+     1.566
+    ],
+    "pooled_per_1000": [
+     1.512,
+     1.333,
+     1.707
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 203,
+    "total": 3597.0,
+    "share_any": [
+     93.5,
+     91.1,
+     95.8
+    ],
+    "median_per_1000_among_with": [
+     1.992,
+     1.852,
+     2.107
+    ],
+    "pooled_per_1000": [
+     2.459,
+     2.067,
+     2.843
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 233,
+    "total": 1820.0,
+    "share_any": [
+     86.9,
+     83.3,
+     90.6
+    ],
+    "median_per_1000_among_with": [
+     1.393,
+     1.259,
+     1.552
+    ],
+    "pooled_per_1000": [
+     1.543,
+     1.372,
+     1.733
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 23,
+    "total": 4292.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.853,
+     2.265,
+     4.092
+    ],
+    "pooled_per_1000": [
+     2.696,
+     1.135,
+     6.14
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 82,
+    "total": 911.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.271,
+     1.01,
+     1.458
+    ],
+    "pooled_per_1000": [
+     1.469,
+     1.229,
+     1.766
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pickup_food_ration": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 312,
+    "total": 5434.0,
+    "share_any": [
+     67.5,
+     63.4,
+     71.4
+    ],
+    "median_per_1000_among_with": [
+     1.681,
+     1.499,
+     1.821
+    ],
+    "pooled_per_1000": [
+     1.458,
+     0.986,
+     2.002
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 225,
+    "total": 1540.0,
+    "share_any": [
+     80.6,
+     76.3,
+     85.1
+    ],
+    "median_per_1000_among_with": [
+     1.201,
+     1.091,
+     1.294
+    ],
+    "pooled_per_1000": [
+     1.249,
+     1.1,
+     1.412
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 190,
+    "total": 2700.0,
+    "share_any": [
+     87.6,
+     84.1,
+     90.9
+    ],
+    "median_per_1000_among_with": [
+     1.609,
+     1.44,
+     1.781
+    ],
+    "pooled_per_1000": [
+     1.846,
+     1.614,
+     2.042
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 218,
+    "total": 1501.0,
+    "share_any": [
+     81.3,
+     77.1,
+     85.4
+    ],
+    "median_per_1000_among_with": [
+     1.203,
+     1.097,
+     1.309
+    ],
+    "pooled_per_1000": [
+     1.273,
+     1.13,
+     1.429
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 21,
+    "total": 1848.0,
+    "share_any": [
+     91.3,
+     80.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.033,
+     1.694,
+     2.447
+    ],
+    "pooled_per_1000": [
+     1.161,
+     0.52,
+     2.483
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 81,
+    "total": 755.0,
+    "share_any": [
+     98.8,
+     96.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.121,
+     0.905,
+     1.319
+    ],
+    "pooled_per_1000": [
+     1.218,
+     1.015,
+     1.473
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pickup_lembas_wafer": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 163,
+    "total": 740.0,
+    "share_any": [
+     35.3,
+     29.6,
+     40.8
+    ],
+    "median_per_1000_among_with": [
+     0.449,
+     0.357,
+     0.648
+    ],
+    "pooled_per_1000": [
+     0.199,
+     0.13,
+     0.292
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 65,
+    "total": 137.0,
+    "share_any": [
+     23.3,
+     19.0,
+     27.6
+    ],
+    "median_per_1000_among_with": [
+     0.309,
+     0.236,
+     0.378
+    ],
+    "pooled_per_1000": [
+     0.111,
+     0.085,
+     0.138
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 83,
+    "total": 282.0,
+    "share_any": [
+     38.2,
+     31.8,
+     43.5
+    ],
+    "median_per_1000_among_with": [
+     0.346,
+     0.267,
+     0.4
+    ],
+    "pooled_per_1000": [
+     0.193,
+     0.146,
+     0.235
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 62,
+    "total": 134.0,
+    "share_any": [
+     23.1,
+     18.4,
+     27.7
+    ],
+    "median_per_1000_among_with": [
+     0.313,
+     0.252,
+     0.387
+    ],
+    "pooled_per_1000": [
+     0.114,
+     0.089,
+     0.143
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 17,
+    "total": 137.0,
+    "share_any": [
+     73.9,
+     56.0,
+     90.9
+    ],
+    "median_per_1000_among_with": [
+     0.158,
+     0.078,
+     0.273
+    ],
+    "pooled_per_1000": [
+     0.086,
+     0.034,
+     0.211
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 32,
+    "total": 70.0,
+    "share_any": [
+     39.0,
+     28.9,
+     47.8
+    ],
+    "median_per_1000_among_with": [
+     0.206,
+     0.191,
+     0.274
+    ],
+    "pooled_per_1000": [
+     0.113,
+     0.075,
+     0.154
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_cram_ration": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 103,
+    "total": 377.0,
+    "share_any": [
+     22.3,
+     17.2,
+     27.3
+    ],
+    "median_per_1000_among_with": [
+     0.329,
+     0.243,
+     0.418
+    ],
+    "pooled_per_1000": [
+     0.101,
+     0.062,
+     0.159
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 72,
+    "total": 179.0,
+    "share_any": [
+     25.8,
+     21.7,
+     30.6
+    ],
+    "median_per_1000_among_with": [
+     0.358,
+     0.305,
+     0.448
+    ],
+    "pooled_per_1000": [
+     0.145,
+     0.098,
+     0.208
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 78,
+    "total": 227.0,
+    "share_any": [
+     35.9,
+     29.0,
+     41.6
+    ],
+    "median_per_1000_among_with": [
+     0.349,
+     0.267,
+     0.387
+    ],
+    "pooled_per_1000": [
+     0.155,
+     0.118,
+     0.188
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 70,
+    "total": 176.0,
+    "share_any": [
+     26.1,
+     21.9,
+     31.0
+    ],
+    "median_per_1000_among_with": [
+     0.369,
+     0.306,
+     0.471
+    ],
+    "pooled_per_1000": [
+     0.149,
+     0.099,
+     0.213
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 15,
+    "total": 71.0,
+    "share_any": [
+     65.2,
+     45.0,
+     81.5
+    ],
+    "median_per_1000_among_with": [
+     0.106,
+     0.053,
+     0.173
+    ],
+    "pooled_per_1000": [
+     0.045,
+     0.019,
+     0.101
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 23,
+    "total": 80.0,
+    "share_any": [
+     28.0,
+     20.2,
+     36.8
+    ],
+    "median_per_1000_among_with": [
+     0.171,
+     0.158,
+     0.278
+    ],
+    "pooled_per_1000": [
+     0.129,
+     0.055,
+     0.251
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_K_ration": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 126,
+    "total": 2867.0,
+    "share_any": [
+     27.3,
+     22.7,
+     31.4
+    ],
+    "median_per_1000_among_with": [
+     1.395,
+     0.959,
+     2.114
+    ],
+    "pooled_per_1000": [
+     0.77,
+     0.427,
+     1.229
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 3,
+    "total": 6.0,
+    "share_any": [
+     1.1,
+     0.0,
+     2.2
+    ],
+    "median_per_1000_among_with": [
+     0.166,
+     0.067,
+     0.555
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.0,
+     0.01
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 20,
+    "total": 179.0,
+    "share_any": [
+     9.2,
+     5.9,
+     12.8
+    ],
+    "median_per_1000_among_with": [
+     0.233,
+     0.2,
+     0.43
+    ],
+    "pooled_per_1000": [
+     0.122,
+     0.044,
+     0.241
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 3,
+    "total": 6.0,
+    "share_any": [
+     1.1,
+     0.0,
+     2.3
+    ],
+    "median_per_1000_among_with": [
+     0.166,
+     0.067,
+     0.555
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.001,
+     0.011
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 17,
+    "total": 1111.0,
+    "share_any": [
+     73.9,
+     57.1,
+     88.0
+    ],
+    "median_per_1000_among_with": [
+     0.486,
+     0.323,
+     1.426
+    ],
+    "pooled_per_1000": [
+     0.698,
+     0.236,
+     1.75
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     2.4,
+     0.0,
+     5.5
+    ],
+    "median_per_1000_among_with": [
+     0.117,
+     0.067,
+     0.166
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.0,
+     0.011
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_C_ration": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 104,
+    "total": 2768.0,
+    "share_any": [
+     22.5,
+     18.8,
+     26.2
+    ],
+    "median_per_1000_among_with": [
+     0.987,
+     0.648,
+     1.433
+    ],
+    "pooled_per_1000": [
+     0.743,
+     0.378,
+     1.304
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_per_1000_among_with": [
+     0.109,
+     0.083,
+     0.135
+    ],
+    "pooled_per_1000": [
+     0.002,
+     0.0,
+     0.006
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 25,
+    "total": 209.0,
+    "share_any": [
+     11.5,
+     7.3,
+     15.4
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.146,
+     0.202
+    ],
+    "pooled_per_1000": [
+     0.143,
+     0.045,
+     0.306
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_per_1000_among_with": [
+     0.109,
+     0.083,
+     0.135
+    ],
+    "pooled_per_1000": [
+     0.003,
+     0.0,
+     0.006
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 17,
+    "total": 1125.0,
+    "share_any": [
+     73.9,
+     57.1,
+     88.5
+    ],
+    "median_per_1000_among_with": [
+     0.397,
+     0.211,
+     1.152
+    ],
+    "pooled_per_1000": [
+     0.707,
+     0.235,
+     2.034
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     2.4,
+     0.0,
+     5.5
+    ],
+    "median_per_1000_among_with": [
+     0.109,
+     0.083,
+     0.135
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.0,
+     0.011
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_tin": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 200,
+    "total": 1818.0,
+    "share_any": [
+     43.3,
+     38.1,
+     48.7
+    ],
+    "median_per_1000_among_with": [
+     0.553,
+     0.478,
+     0.705
+    ],
+    "pooled_per_1000": [
+     0.488,
+     0.294,
+     0.712
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 96,
+    "total": 236.0,
+    "share_any": [
+     34.4,
+     29.3,
+     39.3
+    ],
+    "median_per_1000_among_with": [
+     0.343,
+     0.271,
+     0.39
+    ],
+    "pooled_per_1000": [
+     0.191,
+     0.154,
+     0.231
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 108,
+    "total": 446.0,
+    "share_any": [
+     49.8,
+     42.2,
+     57.0
+    ],
+    "median_per_1000_among_with": [
+     0.351,
+     0.305,
+     0.471
+    ],
+    "pooled_per_1000": [
+     0.305,
+     0.247,
+     0.355
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 93,
+    "total": 230.0,
+    "share_any": [
+     34.7,
+     29.4,
+     39.6
+    ],
+    "median_per_1000_among_with": [
+     0.347,
+     0.28,
+     0.39
+    ],
+    "pooled_per_1000": [
+     0.195,
+     0.159,
+     0.235
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 20,
+    "total": 818.0,
+    "share_any": [
+     87.0,
+     75.0,
+     96.3
+    ],
+    "median_per_1000_among_with": [
+     0.479,
+     0.224,
+     0.863
+    ],
+    "pooled_per_1000": [
+     0.514,
+     0.203,
+     1.215
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 46,
+    "total": 125.0,
+    "share_any": [
+     56.1,
+     45.5,
+     66.2
+    ],
+    "median_per_1000_among_with": [
+     0.255,
+     0.209,
+     0.337
+    ],
+    "pooled_per_1000": [
+     0.202,
+     0.149,
+     0.267
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_tripe_ration": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 168,
+    "total": 1105.0,
+    "share_any": [
+     36.4,
+     31.4,
+     41.4
+    ],
+    "median_per_1000_among_with": [
+     0.498,
+     0.403,
+     0.66
+    ],
+    "pooled_per_1000": [
+     0.297,
+     0.175,
+     0.446
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 121,
+    "total": 385.0,
+    "share_any": [
+     43.4,
+     38.2,
+     48.5
+    ],
+    "median_per_1000_among_with": [
+     0.503,
+     0.43,
+     0.58
+    ],
+    "pooled_per_1000": [
+     0.312,
+     0.265,
+     0.366
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 125,
+    "total": 682.0,
+    "share_any": [
+     57.6,
+     51.5,
+     63.2
+    ],
+    "median_per_1000_among_with": [
+     0.467,
+     0.4,
+     0.558
+    ],
+    "pooled_per_1000": [
+     0.466,
+     0.383,
+     0.539
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 118,
+    "total": 375.0,
+    "share_any": [
+     44.0,
+     38.4,
+     49.2
+    ],
+    "median_per_1000_among_with": [
+     0.505,
+     0.424,
+     0.566
+    ],
+    "pooled_per_1000": [
+     0.318,
+     0.268,
+     0.368
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 21,
+    "total": 264.0,
+    "share_any": [
+     91.3,
+     80.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     0.173,
+     0.126,
+     0.452
+    ],
+    "pooled_per_1000": [
+     0.166,
+     0.056,
+     0.425
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 52,
+    "total": 181.0,
+    "share_any": [
+     63.4,
+     55.1,
+     71.0
+    ],
+    "median_per_1000_among_with": [
+     0.367,
+     0.305,
+     0.455
+    ],
+    "pooled_per_1000": [
+     0.292,
+     0.233,
+     0.358
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_egg": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 123,
+    "total": 664.0,
+    "share_any": [
+     26.6,
+     21.5,
+     31.4
+    ],
+    "median_per_1000_among_with": [
+     0.514,
+     0.39,
+     0.586
+    ],
+    "pooled_per_1000": [
+     0.178,
+     0.101,
+     0.274
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 59,
+    "total": 109.0,
+    "share_any": [
+     21.1,
+     17.1,
+     25.0
+    ],
+    "median_per_1000_among_with": [
+     0.342,
+     0.309,
+     0.42
+    ],
+    "pooled_per_1000": [
+     0.088,
+     0.065,
+     0.117
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 71,
+    "total": 246.0,
+    "share_any": [
+     32.7,
+     26.1,
+     38.2
+    ],
+    "median_per_1000_among_with": [
+     0.454,
+     0.268,
+     0.524
+    ],
+    "pooled_per_1000": [
+     0.168,
+     0.123,
+     0.208
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 57,
+    "total": 105.0,
+    "share_any": [
+     21.3,
+     17.1,
+     25.4
+    ],
+    "median_per_1000_among_with": [
+     0.342,
+     0.29,
+     0.397
+    ],
+    "pooled_per_1000": [
+     0.089,
+     0.067,
+     0.116
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 14,
+    "total": 152.0,
+    "share_any": [
+     60.9,
+     40.9,
+     79.2
+    ],
+    "median_per_1000_among_with": [
+     0.169,
+     0.056,
+     0.29
+    ],
+    "pooled_per_1000": [
+     0.095,
+     0.022,
+     0.26
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 21,
+    "total": 35.0,
+    "share_any": [
+     25.6,
+     18.6,
+     33.0
+    ],
+    "median_per_1000_among_with": [
+     0.189,
+     0.164,
+     0.337
+    ],
+    "pooled_per_1000": [
+     0.056,
+     0.038,
+     0.078
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_apple": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 61,
+    "total": 576.0,
+    "share_any": [
+     13.2,
+     10.3,
+     16.1
+    ],
+    "median_per_1000_among_with": [
+     0.27,
+     0.206,
+     0.415
+    ],
+    "pooled_per_1000": [
+     0.155,
+     0.067,
+     0.308
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 27,
+    "total": 95.0,
+    "share_any": [
+     9.7,
+     6.9,
+     12.6
+    ],
+    "median_per_1000_among_with": [
+     0.397,
+     0.289,
+     0.619
+    ],
+    "pooled_per_1000": [
+     0.077,
+     0.042,
+     0.117
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 44,
+    "total": 265.0,
+    "share_any": [
+     20.3,
+     16.1,
+     24.2
+    ],
+    "median_per_1000_among_with": [
+     0.308,
+     0.2,
+     0.415
+    ],
+    "pooled_per_1000": [
+     0.181,
+     0.121,
+     0.252
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 26,
+    "total": 94.0,
+    "share_any": [
+     9.7,
+     6.7,
+     12.8
+    ],
+    "median_per_1000_among_with": [
+     0.393,
+     0.279,
+     0.58
+    ],
+    "pooled_per_1000": [
+     0.08,
+     0.044,
+     0.12
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 12,
+    "total": 331.0,
+    "share_any": [
+     52.2,
+     36.0,
+     68.0
+    ],
+    "median_per_1000_among_with": [
+     0.142,
+     0.059,
+     0.466
+    ],
+    "pooled_per_1000": [
+     0.208,
+     0.03,
+     0.696
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 11,
+    "total": 37.0,
+    "share_any": [
+     13.4,
+     7.4,
+     20.0
+    ],
+    "median_per_1000_among_with": [
+     0.31,
+     0.18,
+     0.424
+    ],
+    "pooled_per_1000": [
+     0.06,
+     0.021,
+     0.108
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_orange": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 161,
+    "total": 1312.0,
+    "share_any": [
+     34.8,
+     29.2,
+     40.8
+    ],
+    "median_per_1000_among_with": [
+     0.594,
+     0.505,
+     0.699
+    ],
+    "pooled_per_1000": [
+     0.352,
+     0.23,
+     0.493
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 119,
+    "total": 388.0,
+    "share_any": [
+     42.7,
+     37.7,
+     48.0
+    ],
+    "median_per_1000_among_with": [
+     0.552,
+     0.361,
+     0.595
+    ],
+    "pooled_per_1000": [
+     0.315,
+     0.248,
+     0.377
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 128,
+    "total": 743.0,
+    "share_any": [
+     59.0,
+     51.4,
+     65.8
+    ],
+    "median_per_1000_among_with": [
+     0.599,
+     0.45,
+     0.733
+    ],
+    "pooled_per_1000": [
+     0.508,
+     0.381,
+     0.611
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 114,
+    "total": 382.0,
+    "share_any": [
+     42.5,
+     37.4,
+     47.5
+    ],
+    "median_per_1000_among_with": [
+     0.546,
+     0.354,
+     0.601
+    ],
+    "pooled_per_1000": [
+     0.324,
+     0.26,
+     0.389
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 493.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     0.481,
+     0.314,
+     0.518
+    ],
+    "pooled_per_1000": [
+     0.31,
+     0.125,
+     0.74
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 48,
+    "total": 148.0,
+    "share_any": [
+     58.5,
+     49.4,
+     67.9
+    ],
+    "median_per_1000_among_with": [
+     0.293,
+     0.224,
+     0.334
+    ],
+    "pooled_per_1000": [
+     0.239,
+     0.175,
+     0.311
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "pickup_banana": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 40,
+    "total": 234.0,
+    "share_any": [
+     8.7,
+     6.2,
+     11.1
+    ],
+    "median_per_1000_among_with": [
+     0.235,
+     0.191,
+     0.418
+    ],
+    "pooled_per_1000": [
+     0.063,
+     0.018,
+     0.146
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 19,
+    "total": 28.0,
+    "share_any": [
+     6.8,
+     3.8,
+     10.1
+    ],
+    "median_per_1000_among_with": [
+     0.22,
+     0.199,
+     0.32
+    ],
+    "pooled_per_1000": [
+     0.023,
+     0.013,
+     0.033
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 29,
+    "total": 106.0,
+    "share_any": [
+     13.4,
+     8.8,
+     17.6
+    ],
+    "median_per_1000_among_with": [
+     0.23,
+     0.142,
+     0.293
+    ],
+    "pooled_per_1000": [
+     0.072,
+     0.032,
+     0.129
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 17,
+    "total": 26.0,
+    "share_any": [
+     6.3,
+     3.4,
+     9.4
+    ],
+    "median_per_1000_among_with": [
+     0.22,
+     0.194,
+     0.341
+    ],
+    "pooled_per_1000": [
+     0.022,
+     0.012,
+     0.033
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 4,
+    "total": 111.0,
+    "share_any": [
+     17.4,
+     4.2,
+     33.3
+    ],
+    "median_per_1000_among_with": [
+     0.243,
+     0.037,
+     1.584
+    ],
+    "pooled_per_1000": [
+     0.07,
+     0.002,
+     0.251
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 8,
+    "total": 12.0,
+    "share_any": [
+     9.8,
+     3.7,
+     17.6
+    ],
+    "median_per_1000_among_with": [
+     0.202,
+     0.15,
+     0.279
+    ],
+    "pooled_per_1000": [
+     0.019,
+     0.007,
+     0.033
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "pickup_fruit_veg": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 314,
+    "total": 6169.0,
+    "share_any": [
+     68.0,
+     63.0,
+     72.3
+    ],
+    "median_per_1000_among_with": [
+     1.782,
+     1.528,
+     2.009
+    ],
+    "pooled_per_1000": [
+     1.656,
+     1.145,
+     2.275
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 208,
+    "total": 1276.0,
+    "share_any": [
+     74.6,
+     69.7,
+     79.0
+    ],
+    "median_per_1000_among_with": [
+     1.062,
+     0.987,
+     1.206
+    ],
+    "pooled_per_1000": [
+     1.035,
+     0.886,
+     1.18
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 186,
+    "total": 2785.0,
+    "share_any": [
+     85.7,
+     80.3,
+     90.1
+    ],
+    "median_per_1000_among_with": [
+     1.68,
+     1.335,
+     1.933
+    ],
+    "pooled_per_1000": [
+     1.904,
+     1.59,
+     2.158
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 199,
+    "total": 1237.0,
+    "share_any": [
+     74.3,
+     69.2,
+     79.1
+    ],
+    "median_per_1000_among_with": [
+     1.03,
+     0.936,
+     1.182
+    ],
+    "pooled_per_1000": [
+     1.049,
+     0.915,
+     1.185
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 1841.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.633,
+     1.255,
+     2.341
+    ],
+    "pooled_per_1000": [
+     1.156,
+     0.505,
+     2.658
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 76,
+    "total": 554.0,
+    "share_any": [
+     92.7,
+     86.3,
+     97.6
+    ],
+    "median_per_1000_among_with": [
+     0.761,
+     0.589,
+     0.981
+    ],
+    "pooled_per_1000": [
+     0.893,
+     0.736,
+     1.057
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "drops_food": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 192,
+    "total": 3172.0,
+    "share_any": [
+     41.6,
+     35.0,
+     48.0
+    ],
+    "median_per_1000_among_with": [
+     0.961,
+     0.787,
+     1.17
+    ],
+    "pooled_per_1000": [
+     0.851,
+     0.554,
+     1.23
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 101,
+    "total": 648.0,
+    "share_any": [
+     36.2,
+     30.8,
+     41.7
+    ],
+    "median_per_1000_among_with": [
+     0.629,
+     0.58,
+     0.81
+    ],
+    "pooled_per_1000": [
+     0.525,
+     0.357,
+     0.718
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 123,
+    "total": 1463.0,
+    "share_any": [
+     56.7,
+     47.7,
+     63.9
+    ],
+    "median_per_1000_among_with": [
+     0.826,
+     0.62,
+     1.129
+    ],
+    "pooled_per_1000": [
+     1.0,
+     0.715,
+     1.293
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 99,
+    "total": 617.0,
+    "share_any": [
+     36.9,
+     31.2,
+     42.6
+    ],
+    "median_per_1000_among_with": [
+     0.629,
+     0.566,
+     0.81
+    ],
+    "pooled_per_1000": [
+     0.523,
+     0.36,
+     0.727
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 18,
+    "total": 1039.0,
+    "share_any": [
+     78.3,
+     61.9,
+     92.0
+    ],
+    "median_per_1000_among_with": [
+     0.801,
+     0.353,
+     1.141
+    ],
+    "pooled_per_1000": [
+     0.653,
+     0.241,
+     1.622
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 48,
+    "total": 402.0,
+    "share_any": [
+     58.5,
+     48.2,
+     68.7
+    ],
+    "median_per_1000_among_with": [
+     0.501,
+     0.356,
+     0.644
+    ],
+    "pooled_per_1000": [
+     0.648,
+     0.346,
+     1.043
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "net_rations_picked": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 378,
+    "total": 10383.0,
+    "share_any": [
+     81.8,
+     77.8,
+     85.4
+    ],
+    "median_per_1000_among_with": [
+     2.142,
+     1.96,
+     2.472
+    ],
+    "pooled_per_1000": [
+     2.787,
+     1.855,
+     4.046
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 228,
+    "total": 1620.0,
+    "share_any": [
+     81.7,
+     77.2,
+     86.2
+    ],
+    "median_per_1000_among_with": [
+     1.278,
+     1.183,
+     1.451
+    ],
+    "pooled_per_1000": [
+     1.314,
+     1.161,
+     1.479
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 200,
+    "total": 3027.0,
+    "share_any": [
+     92.2,
+     89.4,
+     94.8
+    ],
+    "median_per_1000_among_with": [
+     1.769,
+     1.606,
+     1.908
+    ],
+    "pooled_per_1000": [
+     2.069,
+     1.743,
+     2.453
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 221,
+    "total": 1575.0,
+    "share_any": [
+     82.5,
+     78.1,
+     86.5
+    ],
+    "median_per_1000_among_with": [
+     1.309,
+     1.186,
+     1.451
+    ],
+    "pooled_per_1000": [
+     1.335,
+     1.194,
+     1.486
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 23,
+    "total": 3545.0,
+    "share_any": [
+     100.0,
+     100.0,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     2.773,
+     1.979,
+     4.092
+    ],
+    "pooled_per_1000": [
+     2.227,
+     0.966,
+     5.02
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 80,
+    "total": 740.0,
+    "share_any": [
+     97.6,
+     94.7,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.069,
+     0.887,
+     1.208
+    ],
+    "pooled_per_1000": [
+     1.193,
+     1.024,
+     1.39
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "bought_food": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 82,
+    "total": 390.0,
+    "share_any": [
+     17.7,
+     13.7,
+     21.8
+    ],
+    "median_per_1000_among_with": [
+     0.328,
+     0.256,
+     0.513
+    ],
+    "pooled_per_1000": [
+     0.105,
+     0.056,
+     0.201
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 59,
+    "total": 237.0,
+    "share_any": [
+     21.1,
+     17.0,
+     25.5
+    ],
+    "median_per_1000_among_with": [
+     0.552,
+     0.41,
+     0.66
+    ],
+    "pooled_per_1000": [
+     0.192,
+     0.133,
+     0.261
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 76,
+    "total": 364.0,
+    "share_any": [
+     35.0,
+     28.6,
+     40.8
+    ],
+    "median_per_1000_among_with": [
+     0.393,
+     0.3,
+     0.504
+    ],
+    "pooled_per_1000": [
+     0.249,
+     0.143,
+     0.415
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 58,
+    "total": 233.0,
+    "share_any": [
+     21.6,
+     17.4,
+     26.3
+    ],
+    "median_per_1000_among_with": [
+     0.55,
+     0.42,
+     0.66
+    ],
+    "pooled_per_1000": [
+     0.198,
+     0.134,
+     0.278
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 12,
+    "total": 43.0,
+    "share_any": [
+     52.2,
+     34.8,
+     71.4
+    ],
+    "median_per_1000_among_with": [
+     0.072,
+     0.038,
+     0.13
+    ],
+    "pooled_per_1000": [
+     0.027,
+     0.012,
+     0.071
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 29,
+    "total": 170.0,
+    "share_any": [
+     35.4,
+     26.2,
+     44.6
+    ],
+    "median_per_1000_among_with": [
+     0.438,
+     0.356,
+     0.798
+    ],
+    "pooled_per_1000": [
+     0.274,
+     0.16,
+     0.428
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "bought_rations": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 48,
+    "total": 127.0,
+    "share_any": [
+     10.4,
+     7.2,
+     13.7
+    ],
+    "median_per_1000_among_with": [
+     0.199,
+     0.18,
+     0.274
+    ],
+    "pooled_per_1000": [
+     0.034,
+     0.02,
+     0.056
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 40,
+    "total": 119.0,
+    "share_any": [
+     14.3,
+     10.9,
+     17.7
+    ],
+    "median_per_1000_among_with": [
+     0.402,
+     0.279,
+     0.45
+    ],
+    "pooled_per_1000": [
+     0.096,
+     0.06,
+     0.137
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 43,
+    "total": 113.0,
+    "share_any": [
+     19.8,
+     14.2,
+     24.3
+    ],
+    "median_per_1000_among_with": [
+     0.209,
+     0.18,
+     0.291
+    ],
+    "pooled_per_1000": [
+     0.077,
+     0.052,
+     0.108
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 39,
+    "total": 118.0,
+    "share_any": [
+     14.6,
+     11.0,
+     17.8
+    ],
+    "median_per_1000_among_with": [
+     0.418,
+     0.279,
+     0.486
+    ],
+    "pooled_per_1000": [
+     0.1,
+     0.064,
+     0.148
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 8,
+    "total": 16.0,
+    "share_any": [
+     34.8,
+     19.0,
+     52.4
+    ],
+    "median_per_1000_among_with": [
+     0.035,
+     0.02,
+     0.169
+    ],
+    "pooled_per_1000": [
+     0.01,
+     0.004,
+     0.028
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 25,
+    "total": 91.0,
+    "share_any": [
+     30.5,
+     22.5,
+     38.9
+    ],
+    "median_per_1000_among_with": [
+     0.339,
+     0.198,
+     0.449
+    ],
+    "pooled_per_1000": [
+     0.147,
+     0.079,
+     0.231
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "shop_pickups_food": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 95,
+    "total": 629.0,
+    "share_any": [
+     20.6,
+     16.4,
+     24.5
+    ],
+    "median_per_1000_among_with": [
+     0.376,
+     0.287,
+     0.55
+    ],
+    "pooled_per_1000": [
+     0.169,
+     0.101,
+     0.3
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 77,
+    "total": 442.0,
+    "share_any": [
+     27.6,
+     22.6,
+     33.0
+    ],
+    "median_per_1000_among_with": [
+     0.61,
+     0.525,
+     0.749
+    ],
+    "pooled_per_1000": [
+     0.358,
+     0.235,
+     0.525
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 88,
+    "total": 591.0,
+    "share_any": [
+     40.6,
+     34.3,
+     46.7
+    ],
+    "median_per_1000_among_with": [
+     0.434,
+     0.333,
+     0.602
+    ],
+    "pooled_per_1000": [
+     0.404,
+     0.243,
+     0.634
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 76,
+    "total": 438.0,
+    "share_any": [
+     28.4,
+     23.6,
+     33.6
+    ],
+    "median_per_1000_among_with": [
+     0.613,
+     0.525,
+     0.765
+    ],
+    "pooled_per_1000": [
+     0.371,
+     0.242,
+     0.541
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 13,
+    "total": 93.0,
+    "share_any": [
+     56.5,
+     39.1,
+     76.2
+    ],
+    "median_per_1000_among_with": [
+     0.091,
+     0.04,
+     0.173
+    ],
+    "pooled_per_1000": [
+     0.058,
+     0.02,
+     0.187
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 33,
+    "total": 266.0,
+    "share_any": [
+     40.2,
+     30.8,
+     49.4
+    ],
+    "median_per_1000_among_with": [
+     0.56,
+     0.392,
+     0.765
+    ],
+    "pooled_per_1000": [
+     0.429,
+     0.222,
+     0.749
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "soldier_rations": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 74,
+    "total": 797.0,
+    "share_any": [
+     16.0,
+     12.5,
+     19.4
+    ],
+    "median_per_1000_among_with": [
+     0.4,
+     0.293,
+     0.576
+    ],
+    "pooled_per_1000": [
+     0.214,
+     0.098,
+     0.39
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_per_1000_among_with": [
+     0.143,
+     0.083,
+     0.202
+    ],
+    "pooled_per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 20,
+    "total": 75.0,
+    "share_any": [
+     9.2,
+     5.4,
+     12.6
+    ],
+    "median_per_1000_among_with": [
+     0.133,
+     0.129,
+     0.284
+    ],
+    "pooled_per_1000": [
+     0.051,
+     0.029,
+     0.076
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_per_1000_among_with": [
+     0.143,
+     0.083,
+     0.202
+    ],
+    "pooled_per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 16,
+    "total": 281.0,
+    "share_any": [
+     69.6,
+     52.2,
+     85.2
+    ],
+    "median_per_1000_among_with": [
+     0.18,
+     0.097,
+     0.49
+    ],
+    "pooled_per_1000": [
+     0.176,
+     0.06,
+     0.431
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     2.4,
+     0.0,
+     5.5
+    ],
+    "median_per_1000_among_with": [
+     0.143,
+     0.083,
+     0.202
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.0,
+     0.016
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  }
+ },
+ "wish_food": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 15,
+    "total": 48.0,
+    "share_any": [
+     3.2,
+     1.9,
+     5.0
+    ],
+    "median_per_1000_among_with": [
+     0.325,
+     0.272,
+     0.678
+    ],
+    "pooled_per_1000": [
+     0.013,
+     0.004,
+     0.027
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.5,
+     0.0,
+     1.4
+    ],
+    "median_per_1000_among_with": [
+     0.144,
+     0.144,
+     0.144
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 1,
+    "total": 8.0,
+    "share_any": [
+     4.3,
+     0.0,
+     13.0
+    ],
+    "median_per_1000_among_with": [
+     0.197,
+     0.197,
+     0.197
+    ],
+    "pooled_per_1000": [
+     0.005,
+     0.0,
+     0.023
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "food_stolen": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 15,
+    "total": 16.0,
+    "share_any": [
+     3.2,
+     1.9,
+     4.7
+    ],
+    "median_per_1000_among_with": [
+     0.115,
+     0.077,
+     0.129
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.002,
+     0.007
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 16,
+    "total": 19.0,
+    "share_any": [
+     5.7,
+     3.7,
+     7.8
+    ],
+    "median_per_1000_among_with": [
+     0.149,
+     0.129,
+     0.276
+    ],
+    "pooled_per_1000": [
+     0.015,
+     0.01,
+     0.022
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 13,
+    "total": 14.0,
+    "share_any": [
+     6.0,
+     3.6,
+     9.0
+    ],
+    "median_per_1000_among_with": [
+     0.118,
+     0.08,
+     0.133
+    ],
+    "pooled_per_1000": [
+     0.01,
+     0.006,
+     0.015
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 15,
+    "total": 18.0,
+    "share_any": [
+     5.6,
+     3.5,
+     7.8
+    ],
+    "median_per_1000_among_with": [
+     0.158,
+     0.136,
+     0.276
+    ],
+    "pooled_per_1000": [
+     0.015,
+     0.009,
+     0.023
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 3,
+    "total": 3.0,
+    "share_any": [
+     13.0,
+     3.7,
+     27.3
+    ],
+    "median_per_1000_among_with": [
+     0.024,
+     0.018,
+     0.097
+    ],
+    "pooled_per_1000": [
+     0.002,
+     0.0,
+     0.006
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 10,
+    "total": 10.0,
+    "share_any": [
+     12.2,
+     6.5,
+     19.0
+    ],
+    "median_per_1000_among_with": [
+     0.132,
+     0.112,
+     0.14
+    ],
+    "pooled_per_1000": [
+     0.016,
+     0.009,
+     0.025
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "wishes_made": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 147,
+    "total": 1132.0,
+    "share_any": [
+     31.8,
+     27.5,
+     36.0
+    ],
+    "median_per_1000_among_with": [
+     0.733,
+     0.601,
+     1.008
+    ],
+    "pooled_per_1000": [
+     0.304,
+     0.199,
+     0.472
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 14,
+    "total": 80.0,
+    "share_any": [
+     5.0,
+     3.1,
+     7.2
+    ],
+    "median_per_1000_among_with": [
+     0.614,
+     0.324,
+     0.99
+    ],
+    "pooled_per_1000": [
+     0.065,
+     0.03,
+     0.111
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 30,
+    "total": 266.0,
+    "share_any": [
+     13.8,
+     9.5,
+     18.0
+    ],
+    "median_per_1000_among_with": [
+     0.554,
+     0.357,
+     0.695
+    ],
+    "pooled_per_1000": [
+     0.182,
+     0.093,
+     0.292
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 14,
+    "total": 80.0,
+    "share_any": [
+     5.2,
+     3.0,
+     7.4
+    ],
+    "median_per_1000_among_with": [
+     0.614,
+     0.324,
+     1.174
+    ],
+    "pooled_per_1000": [
+     0.068,
+     0.032,
+     0.114
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 17,
+    "total": 208.0,
+    "share_any": [
+     73.9,
+     55.0,
+     88.5
+    ],
+    "median_per_1000_among_with": [
+     0.206,
+     0.139,
+     0.284
+    ],
+    "pooled_per_1000": [
+     0.131,
+     0.06,
+     0.287
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 5,
+    "total": 53.0,
+    "share_any": [
+     6.1,
+     2.4,
+     10.0
+    ],
+    "median_per_1000_among_with": [
+     0.99,
+     0.54,
+     2.154
+    ],
+    "pooled_per_1000": [
+     0.085,
+     0.018,
+     0.165
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "stop_eating": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 307,
+    "total": 2539.0,
+    "share_any": [
+     66.5,
+     61.8,
+     70.9
+    ],
+    "median_per_1000_among_with": [
+     0.98,
+     0.84,
+     1.104
+    ],
+    "pooled_per_1000": [
+     0.681,
+     0.486,
+     0.943
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 173,
+    "total": 950.0,
+    "share_any": [
+     62.0,
+     56.6,
+     67.1
+    ],
+    "median_per_1000_among_with": [
+     0.791,
+     0.674,
+     0.997
+    ],
+    "pooled_per_1000": [
+     0.77,
+     0.664,
+     0.875
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 155,
+    "total": 1147.0,
+    "share_any": [
+     71.4,
+     66.2,
+     76.8
+    ],
+    "median_per_1000_among_with": [
+     0.817,
+     0.667,
+     0.932
+    ],
+    "pooled_per_1000": [
+     0.784,
+     0.703,
+     0.89
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 165,
+    "total": 892.0,
+    "share_any": [
+     61.6,
+     56.2,
+     66.5
+    ],
+    "median_per_1000_among_with": [
+     0.8,
+     0.68,
+     0.997
+    ],
+    "pooled_per_1000": [
+     0.756,
+     0.652,
+     0.862
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 588.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     0.572,
+     0.333,
+     0.793
+    ],
+    "pooled_per_1000": [
+     0.369,
+     0.172,
+     0.85
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 75,
+    "total": 544.0,
+    "share_any": [
+     91.5,
+     86.6,
+     96.3
+    ],
+    "median_per_1000_among_with": [
+     0.8,
+     0.638,
+     0.978
+    ],
+    "pooled_per_1000": [
+     0.877,
+     0.725,
+     1.034
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "hardtime": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 120,
+    "total": 303.0,
+    "share_any": [
+     26.0,
+     22.3,
+     29.6
+    ],
+    "median_per_1000_among_with": [
+     0.247,
+     0.221,
+     0.322
+    ],
+    "pooled_per_1000": [
+     0.081,
+     0.057,
+     0.114
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 28,
+    "total": 57.0,
+    "share_any": [
+     10.0,
+     6.6,
+     13.8
+    ],
+    "median_per_1000_among_with": [
+     0.36,
+     0.236,
+     0.445
+    ],
+    "pooled_per_1000": [
+     0.046,
+     0.027,
+     0.066
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 38,
+    "total": 64.0,
+    "share_any": [
+     17.5,
+     13.3,
+     21.7
+    ],
+    "median_per_1000_among_with": [
+     0.133,
+     0.103,
+     0.178
+    ],
+    "pooled_per_1000": [
+     0.044,
+     0.033,
+     0.056
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 25,
+    "total": 51.0,
+    "share_any": [
+     9.3,
+     5.7,
+     13.1
+    ],
+    "median_per_1000_among_with": [
+     0.366,
+     0.269,
+     0.452
+    ],
+    "pooled_per_1000": [
+     0.043,
+     0.024,
+     0.065
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 14,
+    "total": 86.0,
+    "share_any": [
+     60.9,
+     45.5,
+     76.0
+    ],
+    "median_per_1000_among_with": [
+     0.101,
+     0.072,
+     0.173
+    ],
+    "pooled_per_1000": [
+     0.054,
+     0.023,
+     0.133
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 12,
+    "total": 32.0,
+    "share_any": [
+     14.6,
+     8.0,
+     21.7
+    ],
+    "median_per_1000_among_with": [
+     0.375,
+     0.188,
+     0.452
+    ],
+    "pooled_per_1000": [
+     0.052,
+     0.024,
+     0.084
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "choke": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 11,
+    "total": 15.0,
+    "share_any": [
+     2.4,
+     1.2,
+     3.8
+    ],
+    "median_per_1000_among_with": [
+     0.932,
+     0.548,
+     6.211
+    ],
+    "pooled_per_1000": [
+     0.004,
+     0.002,
+     0.007
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.0
+    ],
+    "median_per_1000_among_with": [
+     0.161,
+     0.161,
+     0.161
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_per_1000_among_with": [
+     0.161,
+     0.161,
+     0.161
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     1.2,
+     0.0,
+     3.4
+    ],
+    "median_per_1000_among_with": [
+     0.161,
+     0.161,
+     0.161
+    ],
+    "pooled_per_1000": [
+     0.002,
+     0.0,
+     0.005
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "vomit": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 28,
+    "total": 37.0,
+    "share_any": [
+     6.1,
+     3.8,
+     8.3
+    ],
+    "median_per_1000_among_with": [
+     0.115,
+     0.074,
+     0.178
+    ],
+    "pooled_per_1000": [
+     0.01,
+     0.006,
+     0.015
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 24,
+    "total": 28.0,
+    "share_any": [
+     8.6,
+     6.0,
+     11.6
+    ],
+    "median_per_1000_among_with": [
+     0.196,
+     0.161,
+     0.314
+    ],
+    "pooled_per_1000": [
+     0.023,
+     0.015,
+     0.031
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 25,
+    "total": 32.0,
+    "share_any": [
+     11.5,
+     7.5,
+     15.2
+    ],
+    "median_per_1000_among_with": [
+     0.119,
+     0.07,
+     0.167
+    ],
+    "pooled_per_1000": [
+     0.022,
+     0.013,
+     0.03
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 23,
+    "total": 27.0,
+    "share_any": [
+     8.6,
+     6.0,
+     11.2
+    ],
+    "median_per_1000_among_with": [
+     0.194,
+     0.161,
+     0.26
+    ],
+    "pooled_per_1000": [
+     0.023,
+     0.015,
+     0.031
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 6,
+    "total": 9.0,
+    "share_any": [
+     26.1,
+     10.0,
+     41.7
+    ],
+    "median_per_1000_among_with": [
+     0.051,
+     0.018,
+     0.102
+    ],
+    "pooled_per_1000": [
+     0.006,
+     0.002,
+     0.016
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 12,
+    "total": 13.0,
+    "share_any": [
+     14.6,
+     9.0,
+     21.0
+    ],
+    "median_per_1000_among_with": [
+     0.169,
+     0.146,
+     0.195
+    ],
+    "pooled_per_1000": [
+     0.021,
+     0.012,
+     0.032
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "rotten": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 314,
+    "total": 1652.0,
+    "share_any": [
+     68.0,
+     63.5,
+     72.4
+    ],
+    "median_per_1000_among_with": [
+     0.673,
+     0.629,
+     0.713
+    ],
+    "pooled_per_1000": [
+     0.443,
+     0.312,
+     0.598
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 195,
+    "total": 686.0,
+    "share_any": [
+     69.9,
+     65.0,
+     74.6
+    ],
+    "median_per_1000_among_with": [
+     0.598,
+     0.533,
+     0.645
+    ],
+    "pooled_per_1000": [
+     0.556,
+     0.498,
+     0.615
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 175,
+    "total": 874.0,
+    "share_any": [
+     80.6,
+     76.1,
+     84.9
+    ],
+    "median_per_1000_among_with": [
+     0.631,
+     0.573,
+     0.687
+    ],
+    "pooled_per_1000": [
+     0.597,
+     0.531,
+     0.661
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 188,
+    "total": 661.0,
+    "share_any": [
+     70.1,
+     65.0,
+     75.2
+    ],
+    "median_per_1000_among_with": [
+     0.598,
+     0.533,
+     0.65
+    ],
+    "pooled_per_1000": [
+     0.56,
+     0.501,
+     0.62
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 431.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     0.486,
+     0.388,
+     0.553
+    ],
+    "pooled_per_1000": [
+     0.271,
+     0.133,
+     0.58
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 79,
+    "total": 379.0,
+    "share_any": [
+     96.3,
+     92.7,
+     98.9
+    ],
+    "median_per_1000_among_with": [
+     0.561,
+     0.483,
+     0.65
+    ],
+    "pooled_per_1000": [
+     0.611,
+     0.527,
+     0.695
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "tin_opened": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 168,
+    "total": 655.0,
+    "share_any": [
+     36.4,
+     30.4,
+     42.3
+    ],
+    "median_per_1000_among_with": [
+     0.324,
+     0.265,
+     0.416
+    ],
+    "pooled_per_1000": [
+     0.176,
+     0.12,
+     0.243
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 76,
+    "total": 132.0,
+    "share_any": [
+     27.2,
+     22.7,
+     31.7
+    ],
+    "median_per_1000_among_with": [
+     0.279,
+     0.212,
+     0.326
+    ],
+    "pooled_per_1000": [
+     0.107,
+     0.085,
+     0.13
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 106,
+    "total": 271.0,
+    "share_any": [
+     48.8,
+     40.3,
+     56.6
+    ],
+    "median_per_1000_among_with": [
+     0.223,
+     0.2,
+     0.333
+    ],
+    "pooled_per_1000": [
+     0.185,
+     0.155,
+     0.214
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 74,
+    "total": 130.0,
+    "share_any": [
+     27.6,
+     23.0,
+     32.5
+    ],
+    "median_per_1000_among_with": [
+     0.279,
+     0.216,
+     0.337
+    ],
+    "pooled_per_1000": [
+     0.11,
+     0.088,
+     0.134
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 20,
+    "total": 276.0,
+    "share_any": [
+     87.0,
+     75.0,
+     96.4
+    ],
+    "median_per_1000_among_with": [
+     0.219,
+     0.148,
+     0.518
+    ],
+    "pooled_per_1000": [
+     0.173,
+     0.076,
+     0.397
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 38,
+    "total": 67.0,
+    "share_any": [
+     46.3,
+     37.5,
+     55.4
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.158,
+     0.265
+    ],
+    "pooled_per_1000": [
+     0.108,
+     0.082,
+     0.138
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "hungry_msgs": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 357,
+    "total": 3840.0,
+    "share_any": [
+     77.3,
+     72.8,
+     81.7
+    ],
+    "median_per_1000_among_with": [
+     1.362,
+     1.248,
+     1.522
+    ],
+    "pooled_per_1000": [
+     1.031,
+     0.734,
+     1.366
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 230,
+    "total": 1453.0,
+    "share_any": [
+     82.4,
+     78.2,
+     86.4
+    ],
+    "median_per_1000_among_with": [
+     1.229,
+     1.144,
+     1.271
+    ],
+    "pooled_per_1000": [
+     1.178,
+     1.067,
+     1.289
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 194,
+    "total": 1814.0,
+    "share_any": [
+     89.4,
+     84.7,
+     93.1
+    ],
+    "median_per_1000_among_with": [
+     1.25,
+     1.164,
+     1.334
+    ],
+    "pooled_per_1000": [
+     1.24,
+     1.125,
+     1.333
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 223,
+    "total": 1416.0,
+    "share_any": [
+     83.2,
+     79.0,
+     87.4
+    ],
+    "median_per_1000_among_with": [
+     1.224,
+     1.134,
+     1.271
+    ],
+    "pooled_per_1000": [
+     1.2,
+     1.097,
+     1.306
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 22,
+    "total": 1001.0,
+    "share_any": [
+     95.7,
+     86.4,
+     100.0
+    ],
+    "median_per_1000_among_with": [
+     1.061,
+     0.972,
+     1.264
+    ],
+    "pooled_per_1000": [
+     0.629,
+     0.287,
+     1.338
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 79,
+    "total": 738.0,
+    "share_any": [
+     96.3,
+     92.7,
+     98.9
+    ],
+    "median_per_1000_among_with": [
+     1.21,
+     1.083,
+     1.343
+    ],
+    "pooled_per_1000": [
+     1.19,
+     1.055,
+     1.329
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "weak_msgs": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 134,
+    "total": 476.0,
+    "share_any": [
+     29.0,
+     23.6,
+     34.5
+    ],
+    "median_per_1000_among_with": [
+     0.394,
+     0.332,
+     0.455
+    ],
+    "pooled_per_1000": [
+     0.128,
+     0.08,
+     0.188
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 124,
+    "total": 444.0,
+    "share_any": [
+     44.4,
+     38.4,
+     50.4
+    ],
+    "median_per_1000_among_with": [
+     0.551,
+     0.456,
+     0.663
+    ],
+    "pooled_per_1000": [
+     0.36,
+     0.273,
+     0.46
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 83,
+    "total": 300.0,
+    "share_any": [
+     38.2,
+     29.8,
+     45.9
+    ],
+    "median_per_1000_among_with": [
+     0.402,
+     0.323,
+     0.456
+    ],
+    "pooled_per_1000": [
+     0.205,
+     0.149,
+     0.256
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 120,
+    "total": 435.0,
+    "share_any": [
+     44.8,
+     38.5,
+     51.0
+    ],
+    "median_per_1000_among_with": [
+     0.551,
+     0.456,
+     0.643
+    ],
+    "pooled_per_1000": [
+     0.369,
+     0.283,
+     0.467
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 15,
+    "total": 77.0,
+    "share_any": [
+     65.2,
+     45.0,
+     84.0
+    ],
+    "median_per_1000_among_with": [
+     0.106,
+     0.087,
+     0.21
+    ],
+    "pooled_per_1000": [
+     0.048,
+     0.016,
+     0.131
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 48,
+    "total": 219.0,
+    "share_any": [
+     58.5,
+     48.7,
+     68.8
+    ],
+    "median_per_1000_among_with": [
+     0.452,
+     0.38,
+     0.561
+    ],
+    "pooled_per_1000": [
+     0.353,
+     0.252,
+     0.468
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "faint_msgs": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 22,
+    "total": 52.0,
+    "share_any": [
+     4.8,
+     3.0,
+     6.6
+    ],
+    "median_per_1000_among_with": [
+     0.253,
+     0.172,
+     0.417
+    ],
+    "pooled_per_1000": [
+     0.014,
+     0.007,
+     0.027
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 43,
+    "total": 170.0,
+    "share_any": [
+     15.4,
+     11.3,
+     19.5
+    ],
+    "median_per_1000_among_with": [
+     0.383,
+     0.319,
+     0.5
+    ],
+    "pooled_per_1000": [
+     0.138,
+     0.069,
+     0.237
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 17,
+    "total": 40.0,
+    "share_any": [
+     7.8,
+     4.9,
+     11.5
+    ],
+    "median_per_1000_among_with": [
+     0.277,
+     0.215,
+     0.43
+    ],
+    "pooled_per_1000": [
+     0.027,
+     0.014,
+     0.048
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 43,
+    "total": 170.0,
+    "share_any": [
+     16.0,
+     12.2,
+     20.1
+    ],
+    "median_per_1000_among_with": [
+     0.383,
+     0.319,
+     0.515
+    ],
+    "pooled_per_1000": [
+     0.144,
+     0.069,
+     0.246
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 5,
+    "total": 21.0,
+    "share_any": [
+     21.7,
+     8.3,
+     38.1
+    ],
+    "median_per_1000_among_with": [
+     0.123,
+     0.06,
+     1.555
+    ],
+    "pooled_per_1000": [
+     0.013,
+     0.003,
+     0.046
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 19,
+    "total": 62.0,
+    "share_any": [
+     23.2,
+     15.7,
+     31.4
+    ],
+    "median_per_1000_among_with": [
+     0.314,
+     0.231,
+     0.424
+    ],
+    "pooled_per_1000": [
+     0.1,
+     0.054,
+     0.159
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "prayers": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 169,
+    "total": 442.0,
+    "share_any": [
+     36.6,
+     31.3,
+     42.0
+    ],
+    "median_per_1000_among_with": [
+     0.3,
+     0.194,
+     0.369
+    ],
+    "pooled_per_1000": [
+     0.119,
+     0.078,
+     0.177
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 138,
+    "total": 277.0,
+    "share_any": [
+     49.5,
+     43.4,
+     54.7
+    ],
+    "median_per_1000_among_with": [
+     0.362,
+     0.319,
+     0.411
+    ],
+    "pooled_per_1000": [
+     0.225,
+     0.196,
+     0.253
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 116,
+    "total": 253.0,
+    "share_any": [
+     53.5,
+     46.9,
+     60.0
+    ],
+    "median_per_1000_among_with": [
+     0.25,
+     0.2,
+     0.349
+    ],
+    "pooled_per_1000": [
+     0.173,
+     0.142,
+     0.209
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 136,
+    "total": 271.0,
+    "share_any": [
+     50.7,
+     44.9,
+     56.4
+    ],
+    "median_per_1000_among_with": [
+     0.366,
+     0.314,
+     0.412
+    ],
+    "pooled_per_1000": [
+     0.23,
+     0.201,
+     0.261
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 20,
+    "total": 131.0,
+    "share_any": [
+     87.0,
+     75.0,
+     96.4
+    ],
+    "median_per_1000_among_with": [
+     0.108,
+     0.079,
+     0.181
+    ],
+    "pooled_per_1000": [
+     0.082,
+     0.03,
+     0.213
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 60,
+    "total": 153.0,
+    "share_any": [
+     73.2,
+     64.2,
+     81.1
+    ],
+    "median_per_1000_among_with": [
+     0.289,
+     0.202,
+     0.39
+    ],
+    "pooled_per_1000": [
+     0.247,
+     0.2,
+     0.295
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "prayers_while_weak": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 30,
+    "total": 48.0,
+    "share_any": [
+     6.5,
+     4.5,
+     8.7
+    ],
+    "median_per_1000_among_with": [
+     0.189,
+     0.103,
+     0.409
+    ],
+    "pooled_per_1000": [
+     0.013,
+     0.008,
+     0.022
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 49,
+    "total": 90.0,
+    "share_any": [
+     17.6,
+     13.4,
+     21.8
+    ],
+    "median_per_1000_among_with": [
+     0.393,
+     0.316,
+     0.456
+    ],
+    "pooled_per_1000": [
+     0.073,
+     0.051,
+     0.094
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 29,
+    "total": 45.0,
+    "share_any": [
+     13.4,
+     9.2,
+     18.2
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.116,
+     0.409
+    ],
+    "pooled_per_1000": [
+     0.031,
+     0.02,
+     0.045
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 49,
+    "total": 90.0,
+    "share_any": [
+     18.3,
+     13.9,
+     23.0
+    ],
+    "median_per_1000_among_with": [
+     0.393,
+     0.337,
+     0.456
+    ],
+    "pooled_per_1000": [
+     0.076,
+     0.054,
+     0.104
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 2,
+    "total": 2.0,
+    "share_any": [
+     8.7,
+     0.0,
+     18.5
+    ],
+    "median_per_1000_among_with": [
+     0.045,
+     0.017,
+     0.072
+    ],
+    "pooled_per_1000": [
+     0.001,
+     0.0,
+     0.004
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 18,
+    "total": 44.0,
+    "share_any": [
+     22.0,
+     14.1,
+     30.1
+    ],
+    "median_per_1000_among_with": [
+     0.186,
+     0.143,
+     0.471
+    ],
+    "pooled_per_1000": [
+     0.071,
+     0.04,
+     0.111
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "time_hungry_or_worse": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 17,
+    "total": 87.8,
+    "share_any": [
+     3.7,
+     1.6,
+     5.9
+    ],
+    "median_per_1000_among_with": [
+     0.048,
+     0.036,
+     0.122
+    ],
+    "pooled_per_1000": [
+     0.03,
+     0.025,
+     0.034
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 12,
+    "total": 69.3,
+    "share_any": [
+     4.3,
+     2.2,
+     6.6
+    ],
+    "median_per_1000_among_with": [
+     0.162,
+     0.155,
+     0.203
+    ],
+    "pooled_per_1000": [
+     0.058,
+     0.05,
+     0.068
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 6,
+    "total": 52.2,
+    "share_any": [
+     2.8,
+     1.0,
+     4.6
+    ],
+    "median_per_1000_among_with": [
+     0.117,
+     0.079,
+     0.182
+    ],
+    "pooled_per_1000": [
+     0.036,
+     0.03,
+     0.041
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 12,
+    "total": 67.5,
+    "share_any": [
+     4.5,
+     2.3,
+     6.7
+    ],
+    "median_per_1000_among_with": [
+     0.162,
+     0.148,
+     0.203
+    ],
+    "pooled_per_1000": [
+     0.059,
+     0.05,
+     0.068
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "time_weak_or_worse": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 0,
+    "total": 4.9,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.002,
+     0.001,
+     0.002
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 10.4,
+    "share_any": [
+     0.7,
+     0.0,
+     1.7
+    ],
+    "median_per_1000_among_with": [
+     0.201,
+     0.095,
+     0.306
+    ],
+    "pooled_per_1000": [
+     0.009,
+     0.006,
+     0.012
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 0,
+    "total": 3.8,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_per_1000_among_with": null,
+    "pooled_per_1000": [
+     0.003,
+     0.002,
+     0.004
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 10.3,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_per_1000_among_with": [
+     0.201,
+     0.095,
+     0.306
+    ],
+    "pooled_per_1000": [
+     0.009,
+     0.006,
+     0.012
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "time_satiated": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 89,
+    "total": 337.4,
+    "share_any": [
+     19.3,
+     14.9,
+     23.7
+    ],
+    "median_per_1000_among_with": [
+     0.189,
+     0.155,
+     0.26
+    ],
+    "pooled_per_1000": [
+     0.114,
+     0.096,
+     0.136
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 25,
+    "total": 77.1,
+    "share_any": [
+     9.0,
+     5.6,
+     12.8
+    ],
+    "median_per_1000_among_with": [
+     0.242,
+     0.206,
+     0.397
+    ],
+    "pooled_per_1000": [
+     0.065,
+     0.046,
+     0.083
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 36,
+    "total": 110.4,
+    "share_any": [
+     16.6,
+     12.1,
+     21.0
+    ],
+    "median_per_1000_among_with": [
+     0.156,
+     0.127,
+     0.19
+    ],
+    "pooled_per_1000": [
+     0.076,
+     0.062,
+     0.092
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 23,
+    "total": 71.4,
+    "share_any": [
+     8.6,
+     5.3,
+     12.2
+    ],
+    "median_per_1000_among_with": [
+     0.242,
+     0.206,
+     0.382
+    ],
+    "pooled_per_1000": [
+     0.062,
+     0.044,
+     0.083
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "time_not_hungry": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 350,
+    "total": 2534.9,
+    "share_any": [
+     75.8,
+     71.2,
+     80.3
+    ],
+    "median_per_1000_among_with": [
+     0.904,
+     0.891,
+     0.918
+    ],
+    "pooled_per_1000": [
+     0.856,
+     0.835,
+     0.876
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 230,
+    "total": 1045.8,
+    "share_any": [
+     82.4,
+     78.1,
+     86.3
+    ],
+    "median_per_1000_among_with": [
+     0.909,
+     0.893,
+     0.921
+    ],
+    "pooled_per_1000": [
+     0.877,
+     0.86,
+     0.894
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 196,
+    "total": 1293.9,
+    "share_any": [
+     90.3,
+     86.5,
+     93.5
+    ],
+    "median_per_1000_among_with": [
+     0.92,
+     0.904,
+     0.932
+    ],
+    "pooled_per_1000": [
+     0.888,
+     0.873,
+     0.901
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 221,
+    "total": 1009.3,
+    "share_any": [
+     82.5,
+     78.2,
+     86.6
+    ],
+    "median_per_1000_among_with": [
+     0.912,
+     0.894,
+     0.922
+    ],
+    "pooled_per_1000": [
+     0.879,
+     0.86,
+     0.897
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "weak_prayer_share": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 30,
+    "total": 48.0,
+    "share_any": [
+     6.5,
+     4.5,
+     8.7
+    ],
+    "median_per_1000_among_with": [
+     0.9,
+     0.5,
+     1.0
+    ],
+    "pooled_per_1000": [
+     0.109,
+     0.065,
+     0.175
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 49,
+    "total": 90.0,
+    "share_any": [
+     17.6,
+     13.4,
+     21.8
+    ],
+    "median_per_1000_among_with": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "pooled_per_1000": [
+     0.325,
+     0.247,
+     0.396
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "strong lower"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 29,
+    "total": 45.0,
+    "share_any": [
+     13.4,
+     9.2,
+     18.2
+    ],
+    "median_per_1000_among_with": [
+     1.0,
+     0.5,
+     1.0
+    ],
+    "pooled_per_1000": [
+     0.178,
+     0.119,
+     0.249
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 49,
+    "total": 90.0,
+    "share_any": [
+     18.3,
+     13.9,
+     23.0
+    ],
+    "median_per_1000_among_with": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "pooled_per_1000": [
+     0.332,
+     0.252,
+     0.419
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "stop_per_meal": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 307,
+    "total": 2539.0,
+    "share_any": [
+     66.5,
+     61.8,
+     70.9
+    ],
+    "median_per_1000_among_with": [
+     0.25,
+     0.228,
+     0.3
+    ],
+    "pooled_per_1000": [
+     0.244,
+     0.216,
+     0.279
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 173,
+    "total": 950.0,
+    "share_any": [
+     62.0,
+     56.6,
+     67.1
+    ],
+    "median_per_1000_among_with": [
+     0.204,
+     0.182,
+     0.247
+    ],
+    "pooled_per_1000": [
+     0.22,
+     0.195,
+     0.243
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 155,
+    "total": 1147.0,
+    "share_any": [
+     71.4,
+     66.2,
+     76.8
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.176,
+     0.222
+    ],
+    "pooled_per_1000": [
+     0.201,
+     0.179,
+     0.229
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 165,
+    "total": 892.0,
+    "share_any": [
+     61.6,
+     56.2,
+     66.5
+    ],
+    "median_per_1000_among_with": [
+     0.2,
+     0.172,
+     0.245
+    ],
+    "pooled_per_1000": [
+     0.212,
+     0.19,
+     0.236
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "hardtime_per_meal": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 120,
+    "total": 303.0,
+    "share_any": [
+     26.0,
+     22.3,
+     29.6
+    ],
+    "median_per_1000_among_with": [
+     0.08,
+     0.061,
+     0.102
+    ],
+    "pooled_per_1000": [
+     0.029,
+     0.024,
+     0.036
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 28,
+    "total": 57.0,
+    "share_any": [
+     10.0,
+     6.6,
+     13.8
+    ],
+    "median_per_1000_among_with": [
+     0.087,
+     0.065,
+     0.155
+    ],
+    "pooled_per_1000": [
+     0.013,
+     0.008,
+     0.019
+    ]
+   },
+   "verdict_rate": "strong higher",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 38,
+    "total": 64.0,
+    "share_any": [
+     17.5,
+     13.3,
+     21.7
+    ],
+    "median_per_1000_among_with": [
+     0.038,
+     0.029,
+     0.045
+    ],
+    "pooled_per_1000": [
+     0.011,
+     0.009,
+     0.014
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 25,
+    "total": 51.0,
+    "share_any": [
+     9.3,
+     5.7,
+     13.1
+    ],
+    "median_per_1000_among_with": [
+     0.087,
+     0.059,
+     0.137
+    ],
+    "pooled_per_1000": [
+     0.012,
+     0.007,
+     0.018
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "rings_worn_message": {
+  "slow digestion": {
+   "strong": [
+    18.4,
+    14.2,
+    22.6
+   ],
+   "ordinary": [
+    6.1,
+    3.6,
+    8.9
+   ],
+   "verdict": "strong higher",
+   "strong_well": [
+    34.8,
+    17.4,
+    55.0
+   ],
+   "ordinary_well": [
+    6.1,
+    2.4,
+    10.7
+   ],
+   "verdict_well": "strong higher",
+   "raw": {
+    "strong_games": 85,
+    "strong_n": 463,
+    "ordinary_games": 17,
+    "ordinary_n": 279
+   }
+  },
+  "regeneration": {
+   "strong": [
+    15.1,
+    11.4,
+    19.2
+   ],
+   "ordinary": [
+    1.1,
+    0.3,
+    2.3
+   ],
+   "verdict": "strong higher",
+   "strong_well": [
+    47.8,
+    28.6,
+    66.7
+   ],
+   "ordinary_well": [
+    1.2,
+    0.0,
+    3.7
+   ],
+   "verdict_well": "strong higher",
+   "raw": {
+    "strong_games": 70,
+    "strong_n": 463,
+    "ordinary_games": 3,
+    "ordinary_n": 279
+   }
+  },
+  "hunger": {
+   "strong": [
+    0.2,
+    0.0,
+    0.6
+   ],
+   "ordinary": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "verdict": "NOT DIFFERENT",
+   "strong_well": [
+    4.3,
+    0.0,
+    13.6
+   ],
+   "ordinary_well": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "verdict_well": "NOT DIFFERENT",
+   "raw": {
+    "strong_games": 1,
+    "strong_n": 463,
+    "ordinary_games": 0,
+    "ordinary_n": 279
+   }
+  },
+  "conflict": {
+   "strong": [
+    23.3,
+    19.0,
+    27.1
+   ],
+   "ordinary": [
+    1.4,
+    0.4,
+    2.7
+   ],
+   "verdict": "strong higher",
+   "strong_well": [
+    52.2,
+    33.3,
+    68.0
+   ],
+   "ordinary_well": [
+    3.7,
+    0.0,
+    7.5
+   ],
+   "verdict_well": "strong higher",
+   "raw": {
+    "strong_games": 108,
+    "strong_n": 463,
+    "ordinary_games": 4,
+    "ordinary_n": 279
+   }
+  }
+ },
+ "rings_other": {
+  "slow digestion": {
+   "strong_games": 85,
+   "strong_n": 463,
+   "ordinary_games": 17,
+   "ordinary_n": 279
+  },
+  "regeneration": {
+   "strong_games": 70,
+   "strong_n": 463,
+   "ordinary_games": 3,
+   "ordinary_n": 279
+  },
+  "hunger": {
+   "strong_games": 1,
+   "strong_n": 463,
+   "ordinary_games": 0,
+   "ordinary_n": 279
+  },
+  "conflict": {
+   "strong_games": 108,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "free action": {
+   "strong_games": 115,
+   "strong_n": 463,
+   "ordinary_games": 8,
+   "ordinary_n": 279
+  },
+  "levitation": {
+   "strong_games": 131,
+   "strong_n": 463,
+   "ordinary_games": 7,
+   "ordinary_n": 279
+  },
+  "increase damage": {
+   "strong_games": 39,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "protection": {
+   "strong_games": 29,
+   "strong_n": 463,
+   "ordinary_games": 10,
+   "ordinary_n": 279
+  },
+  "invisibility": {
+   "strong_games": 20,
+   "strong_n": 463,
+   "ordinary_games": 10,
+   "ordinary_n": 279
+  },
+  "teleport control": {
+   "strong_games": 57,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "polymorph control": {
+   "strong_games": 13,
+   "strong_n": 463,
+   "ordinary_games": 3,
+   "ordinary_n": 279
+  },
+  "see invisible": {
+   "strong_games": 4,
+   "strong_n": 463,
+   "ordinary_games": 3,
+   "ordinary_n": 279
+  },
+  "warning": {
+   "strong_games": 5,
+   "strong_n": 463,
+   "ordinary_games": 2,
+   "ordinary_n": 279
+  },
+  "searching": {
+   "strong_games": 11,
+   "strong_n": 463,
+   "ordinary_games": 1,
+   "ordinary_n": 279
+  },
+  "stealth": {
+   "strong_games": 22,
+   "strong_n": 463,
+   "ordinary_games": 7,
+   "ordinary_n": 279
+  },
+  "fire resistance": {
+   "strong_games": 9,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "cold resistance": {
+   "strong_games": 2,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "shock resistance": {
+   "strong_games": 30,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "poison resistance": {
+   "strong_games": 6,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "sustain ability": {
+   "strong_games": 13,
+   "strong_n": 463,
+   "ordinary_games": 4,
+   "ordinary_n": 279
+  },
+  "life saving": {
+   "strong_games": 81,
+   "strong_n": 463,
+   "ordinary_games": 1,
+   "ordinary_n": 279
+  },
+  "reflection": {
+   "strong_games": 40,
+   "strong_n": 463,
+   "ordinary_games": 3,
+   "ordinary_n": 279
+  },
+  "ESP": {
+   "strong_games": 0,
+   "strong_n": 463,
+   "ordinary_games": 0,
+   "ordinary_n": 279
+  },
+  "magical breathing": {
+   "strong_games": 34,
+   "strong_n": 463,
+   "ordinary_games": 2,
+   "ordinary_n": 279
+  },
+  "guarding": {
+   "strong_games": 20,
+   "strong_n": 463,
+   "ordinary_games": 5,
+   "ordinary_n": 279
+  },
+  "strangulation": {
+   "strong_games": 2,
+   "strong_n": 463,
+   "ordinary_games": 1,
+   "ordinary_n": 279
+  },
+  "restful sleep": {
+   "strong_games": 0,
+   "strong_n": 463,
+   "ordinary_games": 0,
+   "ordinary_n": 279
+  },
+  "flying": {
+   "strong_games": 55,
+   "strong_n": 463,
+   "ordinary_games": 3,
+   "ordinary_n": 279
+  },
+  "unchanging": {
+   "strong_games": 3,
+   "strong_n": 463,
+   "ordinary_games": 0,
+   "ordinary_n": 279
+  },
+  "versus poison": {
+   "strong_games": 0,
+   "strong_n": 463,
+   "ordinary_games": 0,
+   "ordinary_n": 279
+  }
+ },
+ "dumplog_end_state": {
+  "strong": {
+   "games": 373,
+   "slow_digestion_worn_pct": 16.9,
+   "slower_digestion_final_attr_pct": 19.0,
+   "regeneration_worn_pct": 19.3,
+   "hunger_ring_worn_pct": 0.0,
+   "conflict_worn_pct": 28.2,
+   "any_food_pct": 97.3,
+   "pct_with_food ration": 45.3,
+   "median_food ration": 0,
+   "median_among_with_food ration": 4,
+   "pct_with_lembas wafer": 45.0,
+   "median_lembas wafer": 0,
+   "median_among_with_lembas wafer": 2.5,
+   "pct_with_cram ration": 8.6,
+   "median_cram ration": 0,
+   "median_among_with_cram ration": 2.0,
+   "pct_with_K-ration": 47.5,
+   "median_K-ration": 0,
+   "median_among_with_K-ration": 7,
+   "pct_with_C-ration": 24.4,
+   "median_C-ration": 0,
+   "median_among_with_C-ration": 3,
+   "pct_with_tin": 26.5,
+   "median_tin": 0,
+   "median_among_with_tin": 2,
+   "pct_with_tripe ration": 21.2,
+   "median_tripe ration": 0,
+   "median_among_with_tripe ration": 2,
+   "median_food_weight_listed": 105,
+   "median_food_nutrition_listed": 4880,
+   "median_nutrition_per_weight": 40.0,
+   "end_hunger": {
+    "Fly": 22,
+    "Burdened": 15,
+    "Not hungry": 266,
+    "Stun": 4,
+    "Deaf": 2,
+    "Satiated": 35,
+    "Stressed": 1,
+    "Hungry": 6,
+    "Blind": 8,
+    "Stone": 3,
+    "Lev": 5,
+    "Conf": 1,
+    "TermIll": 4,
+    "Weak": 1
+   },
+   "vegetarian_text_pct": 13.4
+  },
+  "ascended": {
+   "games": 231,
+   "slow_digestion_worn_pct": 18.2,
+   "slower_digestion_final_attr_pct": 19.9,
+   "regeneration_worn_pct": 20.8,
+   "hunger_ring_worn_pct": 0.0,
+   "conflict_worn_pct": 37.2,
+   "any_food_pct": 99.1,
+   "pct_with_food ration": 39.8,
+   "median_food ration": 0,
+   "median_among_with_food ration": 4.0,
+   "pct_with_lembas wafer": 52.8,
+   "median_lembas wafer": 1,
+   "median_among_with_lembas wafer": 3.0,
+   "pct_with_cram ration": 6.9,
+   "median_cram ration": 0,
+   "median_among_with_cram ration": 2.0,
+   "pct_with_K-ration": 51.1,
+   "median_K-ration": 1,
+   "median_among_with_K-ration": 9.0,
+   "pct_with_C-ration": 17.7,
+   "median_C-ration": 0,
+   "median_among_with_C-ration": 5,
+   "pct_with_tin": 28.6,
+   "median_tin": 0,
+   "median_among_with_tin": 2.0,
+   "pct_with_tripe ration": 13.9,
+   "median_tripe ration": 0,
+   "median_among_with_tripe ration": 1.0,
+   "median_food_weight_listed": 110,
+   "median_food_nutrition_listed": 5600,
+   "median_nutrition_per_weight": 41.4,
+   "end_hunger": {
+    "Fly": 12,
+    "Not hungry": 176,
+    "Satiated": 24,
+    "Burdened": 6,
+    "Stressed": 1,
+    "Hungry": 4,
+    "Blind": 5,
+    "Lev": 2,
+    "TermIll": 1
+   },
+   "vegetarian_text_pct": 11.7
+  },
+  "near": {
+   "games": 142,
+   "slow_digestion_worn_pct": 14.8,
+   "slower_digestion_final_attr_pct": 17.6,
+   "regeneration_worn_pct": 16.9,
+   "hunger_ring_worn_pct": 0.0,
+   "conflict_worn_pct": 13.4,
+   "any_food_pct": 94.4,
+   "pct_with_food ration": 54.2,
+   "median_food ration": 1.0,
+   "median_among_with_food ration": 5,
+   "pct_with_lembas wafer": 32.4,
+   "median_lembas wafer": 0.0,
+   "median_among_with_lembas wafer": 2.0,
+   "pct_with_cram ration": 11.3,
+   "median_cram ration": 0.0,
+   "median_among_with_cram ration": 1.5,
+   "pct_with_K-ration": 41.5,
+   "median_K-ration": 0.0,
+   "median_among_with_K-ration": 4,
+   "pct_with_C-ration": 35.2,
+   "median_C-ration": 0.0,
+   "median_among_with_C-ration": 3.0,
+   "pct_with_tin": 23.2,
+   "median_tin": 0.0,
+   "median_among_with_tin": 2,
+   "pct_with_tripe ration": 33.1,
+   "median_tripe ration": 0.0,
+   "median_among_with_tripe ration": 2,
+   "median_food_weight_listed": 100.0,
+   "median_food_nutrition_listed": 4000.0,
+   "median_nutrition_per_weight": 40.0,
+   "end_hunger": {
+    "Fly": 10,
+    "Burdened": 9,
+    "Not hungry": 90,
+    "Stun": 4,
+    "Deaf": 2,
+    "Blind": 3,
+    "Stone": 3,
+    "Lev": 3,
+    "Satiated": 11,
+    "Hungry": 2,
+    "Conf": 1,
+    "TermIll": 3,
+    "Weak": 1
+   },
+   "vegetarian_text_pct": 16.2
+  }
+ },
+ "kills_dumplog": {
+  "games": 373,
+  "vanquished_per_1000_game_turns_median": 45.53,
+  "vanquished_per_1000_game_turns_pooled": 46.6,
+  "message_kills_per_1000_recorded_pooled": 30.63,
+  "note": "vanquished counts every kill of the game by anyone (pets included) except genocide; the message count sees only the hero kills in the recorded stretch"
+ },
+ "spell_menus": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 194,
+    "total": 12492.0,
+    "share_any": [
+     42.0,
+     35.2,
+     48.1
+    ],
+    "median_per_1000_among_with": [
+     7.685,
+     5.569,
+     11.038
+    ],
+    "pooled_per_1000": [
+     3.353,
+     2.027,
+     5.637
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 110,
+    "total": 4786.0,
+    "share_any": [
+     39.4,
+     33.5,
+     46.0
+    ],
+    "median_per_1000_among_with": [
+     8.359,
+     5.519,
+     10.033
+    ],
+    "pooled_per_1000": [
+     3.881,
+     2.764,
+     4.998
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 58,
+    "total": 1950.0,
+    "share_any": [
+     26.7,
+     20.1,
+     34.6
+    ],
+    "median_per_1000_among_with": [
+     4.516,
+     2.692,
+     7.872
+    ],
+    "pooled_per_1000": [
+     1.333,
+     0.792,
+     2.005
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 106,
+    "total": 4508.0,
+    "share_any": [
+     39.6,
+     33.3,
+     46.1
+    ],
+    "median_per_1000_among_with": [
+     8.359,
+     5.519,
+     10.052
+    ],
+    "pooled_per_1000": [
+     3.822,
+     2.751,
+     5.002
+    ]
+   },
+   "verdict_rate": "strong lower",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 13,
+    "total": 4190.0,
+    "share_any": [
+     56.5,
+     34.8,
+     77.3
+    ],
+    "median_per_1000_among_with": [
+     1.769,
+     0.198,
+     6.727
+    ],
+    "pooled_per_1000": [
+     2.632,
+     0.571,
+     8.302
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 42,
+    "total": 3064.0,
+    "share_any": [
+     51.2,
+     40.5,
+     62.5
+    ],
+    "median_per_1000_among_with": [
+     9.319,
+     6.071,
+     10.985
+    ],
+    "pooled_per_1000": [
+     4.941,
+     3.151,
+     6.716
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  }
+ },
+ "spell_fail": {
+  "all": {
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 123,
+    "total": 1042.0,
+    "share_any": [
+     26.6,
+     22.1,
+     31.0
+    ],
+    "median_per_1000_among_with": [
+     0.678,
+     0.536,
+     0.878
+    ],
+    "pooled_per_1000": [
+     0.28,
+     0.177,
+     0.423
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 39,
+    "total": 357.0,
+    "share_any": [
+     14.0,
+     10.6,
+     18.1
+    ],
+    "median_per_1000_among_with": [
+     0.66,
+     0.471,
+     1.09
+    ],
+    "pooled_per_1000": [
+     0.289,
+     0.134,
+     0.504
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  },
+  "early": {
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 30,
+    "total": 201.0,
+    "share_any": [
+     13.8,
+     10.1,
+     17.9
+    ],
+    "median_per_1000_among_with": [
+     0.304,
+     0.238,
+     0.479
+    ],
+    "pooled_per_1000": [
+     0.137,
+     0.081,
+     0.206
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 39,
+    "total": 314.0,
+    "share_any": [
+     14.6,
+     10.9,
+     18.4
+    ],
+    "median_per_1000_among_with": [
+     0.66,
+     0.472,
+     1.09
+    ],
+    "pooled_per_1000": [
+     0.266,
+     0.138,
+     0.427
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "NOT DIFFERENT"
+  },
+  "all_well_covered": {
+   "strong": {
+    "games": 23,
+    "accounts": 19,
+    "games_with": 16,
+    "total": 401.0,
+    "share_any": [
+     69.6,
+     52.2,
+     85.2
+    ],
+    "median_per_1000_among_with": [
+     0.201,
+     0.122,
+     0.73
+    ],
+    "pooled_per_1000": [
+     0.252,
+     0.087,
+     0.663
+    ]
+   },
+   "ordinary": {
+    "games": 82,
+    "accounts": 62,
+    "games_with": 18,
+    "total": 270.0,
+    "share_any": [
+     22.0,
+     14.8,
+     29.5
+    ],
+    "median_per_1000_among_with": [
+     0.68,
+     0.3,
+     1.187
+    ],
+    "pooled_per_1000": [
+     0.435,
+     0.146,
+     0.82
+    ]
+   },
+   "verdict_rate": "NOT DIFFERENT",
+   "verdict_share": "strong higher"
+  }
+ },
+ "spell_by_role": {
+  "Wizard": {
+   "strong": {
+    "games": 69,
+    "spell_menus_per_1000": 6.99
+   },
+   "ordinary": {
+    "games": 72,
+    "spell_menus_per_1000": 11.09
+   }
+  },
+  "Priest or Healer": {
+   "strong": {
+    "games": 43,
+    "spell_menus_per_1000": 3.77
+   },
+   "ordinary": {
+    "games": 27,
+    "spell_menus_per_1000": 3.99
+   }
+  },
+  "other roles": {
+   "strong": {
+    "games": 351,
+    "spell_menus_per_1000": 1.35
+   },
+   "ordinary": {
+    "games": 180,
+    "spell_menus_per_1000": 0.17
+   }
+  }
+ },
+ "game_length": {
+  "strong": {
+   "median_turns": 46907,
+   "mean_turns": 50529,
+   "recorded_turns_median": 2742
+  },
+  "ordinary": {
+   "median_turns": 7885,
+   "mean_turns": 9646,
+   "recorded_turns_median": 3666
+  }
+ },
+ "nutrition": {
+  "all": {
+   "total": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 418,
+     "total": 3187065.0,
+     "share_any": [
+      90.5,
+      87.8,
+      92.9
+     ],
+     "median_per_1000_among_with": [
+      1026.764,
+      995.025,
+      1073.442
+     ],
+     "pooled_per_1000": [
+      855.407,
+      601.988,
+      1141.685
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 261,
+     "total": 1078053.0,
+     "share_any": [
+      93.5,
+      91.0,
+      95.9
+     ],
+     "median_per_1000_among_with": [
+      909.091,
+      875.862,
+      941.938
+     ],
+     "pooled_per_1000": [
+      874.137,
+      812.085,
+      927.416
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "demand_note": "plain hunger burns 1 per turn: 1,000 per 1,000 turns before rings, regeneration, encumbrance and spells",
+   "corpses": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 356,
+     "total": 1399137.0,
+     "share_any": [
+      77.1,
+      73.1,
+      81.1
+     ],
+     "median_per_1000_among_with": [
+      486.975,
+      415.448,
+      527.108
+     ],
+     "pooled_per_1000": [
+      375.528,
+      240.624,
+      531.82
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 249,
+     "total": 444388.0,
+     "share_any": [
+      89.2,
+      85.7,
+      92.4
+     ],
+     "median_per_1000_among_with": [
+      379.098,
+      339.109,
+      403.175
+     ],
+     "pooled_per_1000": [
+      360.331,
+      322.114,
+      397.702
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "strong lower"
+   },
+   "food rations": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 266,
+     "total": 1228000.0,
+     "share_any": [
+      57.6,
+      52.9,
+      62.3
+     ],
+     "median_per_1000_among_with": [
+      532.897,
+      487.805,
+      574.988
+     ],
+     "pooled_per_1000": [
+      329.595,
+      230.236,
+      445.06
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 196,
+     "total": 497600.0,
+     "share_any": [
+      70.3,
+      65.4,
+      75.2
+     ],
+     "median_per_1000_among_with": [
+      499.155,
+      453.129,
+      535.334
+     ],
+     "pooled_per_1000": [
+      403.478,
+      361.786,
+      449.552
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "strong lower"
+   },
+   "lembas and cram": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 113,
+     "total": 154600.0,
+     "share_any": [
+      24.5,
+      19.4,
+      29.7
+     ],
+     "median_per_1000_among_with": [
+      140.746,
+      95.534,
+      209.534
+     ],
+     "pooled_per_1000": [
+      41.495,
+      28.802,
+      57.994
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 72,
+     "total": 75000.0,
+     "share_any": [
+      25.8,
+      21.7,
+      30.3
+     ],
+     "median_per_1000_among_with": [
+      153.037,
+      126.37,
+      168.239
+     ],
+     "pooled_per_1000": [
+      60.814,
+      49.285,
+      73.072
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "K- and C-rations": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 117,
+     "total": 204200.0,
+     "share_any": [
+      25.3,
+      20.7,
+      29.7
+     ],
+     "median_per_1000_among_with": [
+      230.024,
+      129.457,
+      332.356
+     ],
+     "pooled_per_1000": [
+      54.807,
+      34.345,
+      88.078
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_per_1000_among_with": null,
+     "pooled_per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "strong higher"
+   },
+   "fruit and vegetables": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 223,
+     "total": 141673.0,
+     "share_any": [
+      48.3,
+      44.1,
+      52.6
+     ],
+     "median_per_1000_among_with": [
+      53.367,
+      47.406,
+      65.102
+     ],
+     "pooled_per_1000": [
+      38.025,
+      26.579,
+      54.172
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 127,
+     "total": 42370.0,
+     "share_any": [
+      45.5,
+      40.4,
+      50.3
+     ],
+     "median_per_1000_among_with": [
+      52.966,
+      39.781,
+      59.312
+     ],
+     "pooled_per_1000": [
+      34.356,
+      28.647,
+      40.683
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "tripe, eggs, meat": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 33,
+     "total": 7055.0,
+     "share_any": [
+      7.1,
+      5.2,
+      9.3
+     ],
+     "median_per_1000_among_with": [
+      21.157,
+      14.69,
+      36.677
+     ],
+     "pooled_per_1000": [
+      1.894,
+      1.136,
+      3.126
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 34,
+     "total": 8135.0,
+     "share_any": [
+      12.2,
+      8.9,
+      15.5
+     ],
+     "median_per_1000_among_with": [
+      34.115,
+      23.618,
+      51.56
+     ],
+     "pooled_per_1000": [
+      6.596,
+      4.439,
+      9.122
+     ]
+    },
+    "verdict_rate": "strong lower",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "tins": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 168,
+     "total": 52400.0,
+     "share_any": [
+      36.4,
+      30.4,
+      42.3
+     ],
+     "median_per_1000_among_with": [
+      25.899,
+      21.207,
+      33.287
+     ],
+     "pooled_per_1000": [
+      14.064,
+      9.59,
+      19.408
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 76,
+     "total": 10560.0,
+     "share_any": [
+      27.2,
+      22.7,
+      31.7
+     ],
+     "median_per_1000_among_with": [
+      22.356,
+      16.937,
+      26.086
+     ],
+     "pooled_per_1000": [
+      8.563,
+      6.83,
+      10.374
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "corpses_safe": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 347,
+     "total": 1316742.0,
+     "share_any": [
+      75.1,
+      70.9,
+      79.1
+     ],
+     "median_per_1000_among_with": [
+      465.844,
+      409.375,
+      508.798
+     ],
+     "pooled_per_1000": [
+      353.413,
+      225.643,
+      501.554
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 244,
+     "total": 427308.0,
+     "share_any": [
+      87.5,
+      83.5,
+      90.9
+     ],
+     "median_per_1000_among_with": [
+      374.93,
+      337.024,
+      399.812
+     ],
+     "pooled_per_1000": [
+      346.482,
+      309.237,
+      383.203
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "strong lower"
+   },
+   "corpses_resist": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 143,
+     "total": 51145.0,
+     "share_any": [
+      31.0,
+      26.2,
+      35.4
+     ],
+     "median_per_1000_among_with": [
+      24.917,
+      23.012,
+      32.494
+     ],
+     "pooled_per_1000": [
+      13.727,
+      9.639,
+      19.356
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 75,
+     "total": 8850.0,
+     "share_any": [
+      26.9,
+      21.9,
+      32.0
+     ],
+     "median_per_1000_among_with": [
+      17.649,
+      14.219,
+      22.234
+     ],
+     "pooled_per_1000": [
+      7.176,
+      5.384,
+      8.97
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "corpses_never": {
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 53,
+     "total": 31250.0,
+     "share_any": [
+      11.5,
+      7.4,
+      16.6
+     ],
+     "median_per_1000_among_with": [
+      30.678,
+      22.493,
+      40.301
+     ],
+     "pooled_per_1000": [
+      8.387,
+      4.397,
+      13.224
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 20,
+     "total": 8230.0,
+     "share_any": [
+      7.2,
+      4.8,
+      9.8
+     ],
+     "median_per_1000_among_with": [
+      50.675,
+      41.211,
+      94.429
+     ],
+     "pooled_per_1000": [
+      6.673,
+      3.777,
+      9.923
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "shares_pct": {
+    "strong": {
+     "corpses": 43.9,
+     "food rations": 38.5,
+     "K- and C-rations": 6.4,
+     "lembas and cram": 4.9,
+     "fruit and vegetables": 4.4,
+     "tins": 1.6,
+     "tripe, eggs, meat": 0.2
+    },
+    "ordinary": {
+     "food rations": 46.2,
+     "corpses": 41.2,
+     "lembas and cram": 7.0,
+     "fruit and vegetables": 3.9,
+     "tins": 1.0,
+     "tripe, eggs, meat": 0.8
+    }
+   }
+  },
+  "early": {
+   "total": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 211,
+     "total": 1500237.0,
+     "share_any": [
+      97.2,
+      95.5,
+      98.9
+     ],
+     "median_per_1000_among_with": [
+      975.456,
+      939.819,
+      1012.067
+     ],
+     "pooled_per_1000": [
+      1025.518,
+      944.2,
+      1099.651
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 250,
+     "total": 1036663.0,
+     "share_any": [
+      93.3,
+      90.5,
+      95.8
+     ],
+     "median_per_1000_among_with": [
+      910.283,
+      874.018,
+      943.209
+     ],
+     "pooled_per_1000": [
+      878.866,
+      824.065,
+      923.695
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "demand_note": "plain hunger burns 1 per turn: 1,000 per 1,000 turns before rings, regeneration, encumbrance and spells",
+   "corpses": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 203,
+     "total": 666696.0,
+     "share_any": [
+      93.5,
+      90.5,
+      96.2
+     ],
+     "median_per_1000_among_with": [
+      429.967,
+      354.652,
+      510.462
+     ],
+     "pooled_per_1000": [
+      455.734,
+      379.536,
+      525.666
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 239,
+     "total": 422033.0,
+     "share_any": [
+      89.2,
+      85.7,
+      92.5
+     ],
+     "median_per_1000_among_with": [
+      379.098,
+      344.203,
+      400.768
+     ],
+     "pooled_per_1000": [
+      357.793,
+      324.057,
+      391.59
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "food rations": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 159,
+     "total": 664800.0,
+     "share_any": [
+      73.3,
+      67.8,
+      78.2
+     ],
+     "median_per_1000_among_with": [
+      503.461,
+      440.286,
+      568.384
+     ],
+     "pooled_per_1000": [
+      454.438,
+      410.61,
+      497.539
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 188,
+     "total": 480800.0,
+     "share_any": [
+      70.1,
+      64.8,
+      75.4
+     ],
+     "median_per_1000_among_with": [
+      496.124,
+      448.347,
+      530.504
+     ],
+     "pooled_per_1000": [
+      407.614,
+      366.716,
+      447.381
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "lembas and cram": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 71,
+     "total": 79200.0,
+     "share_any": [
+      32.7,
+      25.0,
+      39.4
+     ],
+     "median_per_1000_among_with": [
+      120.008,
+      80.669,
+      144.3
+     ],
+     "pooled_per_1000": [
+      54.139,
+      39.095,
+      68.689
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 71,
+     "total": 74400.0,
+     "share_any": [
+      26.5,
+      22.1,
+      31.2
+     ],
+     "median_per_1000_among_with": [
+      153.051,
+      128.824,
+      168.527
+     ],
+     "pooled_per_1000": [
+      63.075,
+      50.998,
+      75.716
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "K- and C-rations": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 13,
+     "total": 5600.0,
+     "share_any": [
+      6.0,
+      2.0,
+      9.9
+     ],
+     "median_per_1000_among_with": [
+      20.06,
+      20.013,
+      49.038
+     ],
+     "pooled_per_1000": [
+      3.828,
+      1.451,
+      6.01
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_per_1000_among_with": null,
+     "pooled_per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "strong higher"
+   },
+   "fruit and vegetables": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 132,
+     "total": 57521.0,
+     "share_any": [
+      60.8,
+      54.7,
+      65.7
+     ],
+     "median_per_1000_among_with": [
+      43.922,
+      38.669,
+      51.57
+     ],
+     "pooled_per_1000": [
+      39.32,
+      33.912,
+      44.998
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 124,
+     "total": 41100.0,
+     "share_any": [
+      46.3,
+      40.8,
+      50.8
+     ],
+     "median_per_1000_among_with": [
+      50.134,
+      39.584,
+      58.883
+     ],
+     "pooled_per_1000": [
+      34.844,
+      28.846,
+      40.715
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "strong higher"
+   },
+   "tripe, eggs, meat": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 24,
+     "total": 4740.0,
+     "share_any": [
+      11.1,
+      7.4,
+      15.4
+     ],
+     "median_per_1000_among_with": [
+      23.133,
+      14.41,
+      28.531
+     ],
+     "pooled_per_1000": [
+      3.24,
+      2.041,
+      4.732
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 33,
+     "total": 7930.0,
+     "share_any": [
+      12.3,
+      9.0,
+      16.0
+     ],
+     "median_per_1000_among_with": [
+      35.442,
+      24.752,
+      52.88
+     ],
+     "pooled_per_1000": [
+      6.723,
+      4.384,
+      9.426
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "tins": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 106,
+     "total": 21680.0,
+     "share_any": [
+      48.8,
+      40.3,
+      56.6
+     ],
+     "median_per_1000_among_with": [
+      17.84,
+      16.001,
+      26.67
+     ],
+     "pooled_per_1000": [
+      14.82,
+      12.429,
+      17.128
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 74,
+     "total": 10400.0,
+     "share_any": [
+      27.6,
+      23.0,
+      32.5
+     ],
+     "median_per_1000_among_with": [
+      22.356,
+      17.244,
+      26.927
+     ],
+     "pooled_per_1000": [
+      8.817,
+      7.063,
+      10.747
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "strong higher"
+   },
+   "corpses_safe": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 202,
+     "total": 634446.0,
+     "share_any": [
+      93.1,
+      90.1,
+      95.9
+     ],
+     "median_per_1000_among_with": [
+      422.825,
+      352.887,
+      487.244
+     ],
+     "pooled_per_1000": [
+      433.689,
+      360.087,
+      500.964
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 236,
+     "total": 405438.0,
+     "share_any": [
+      88.1,
+      84.3,
+      91.4
+     ],
+     "median_per_1000_among_with": [
+      370.39,
+      335.227,
+      397.942
+     ],
+     "pooled_per_1000": [
+      343.724,
+      310.085,
+      375.491
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "corpses_resist": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 76,
+     "total": 18360.0,
+     "share_any": [
+      35.0,
+      29.2,
+      40.5
+     ],
+     "median_per_1000_among_with": [
+      20.015,
+      18.208,
+      24.026
+     ],
+     "pooled_per_1000": [
+      12.55,
+      10.372,
+      14.432
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 70,
+     "total": 8365.0,
+     "share_any": [
+      26.1,
+      21.3,
+      31.0
+     ],
+     "median_per_1000_among_with": [
+      17.194,
+      13.51,
+      22.414
+     ],
+     "pooled_per_1000": [
+      7.092,
+      5.372,
+      8.873
+     ]
+    },
+    "verdict_rate": "strong higher",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "corpses_never": {
+    "strong": {
+     "games": 217,
+     "accounts": 116,
+     "games_with": 31,
+     "total": 13890.0,
+     "share_any": [
+      14.3,
+      8.3,
+      20.0
+     ],
+     "median_per_1000_among_with": [
+      35.613,
+      28.65,
+      41.84
+     ],
+     "pooled_per_1000": [
+      9.495,
+      5.249,
+      13.205
+     ]
+    },
+    "ordinary": {
+     "games": 268,
+     "accounts": 165,
+     "games_with": 20,
+     "total": 8230.0,
+     "share_any": [
+      7.5,
+      4.9,
+      10.3
+     ],
+     "median_per_1000_among_with": [
+      50.675,
+      41.211,
+      61.134
+     ],
+     "pooled_per_1000": [
+      6.977,
+      4.044,
+      10.24
+     ]
+    },
+    "verdict_rate": "NOT DIFFERENT",
+    "verdict_share": "NOT DIFFERENT"
+   },
+   "shares_pct": {
+    "strong": {
+     "corpses": 44.4,
+     "food rations": 44.3,
+     "lembas and cram": 5.3,
+     "fruit and vegetables": 3.8,
+     "tins": 1.4,
+     "K- and C-rations": 0.4,
+     "tripe, eggs, meat": 0.3
+    },
+    "ordinary": {
+     "food rations": 46.4,
+     "corpses": 40.7,
+     "lembas and cram": 7.2,
+     "fruit and vegetables": 4.0,
+     "tins": 1.0,
+     "tripe, eggs, meat": 0.8
+    }
+   }
+  }
+ },
+ "late_30000_plus": {
+  "strong": {
+   "kills": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     36.508,
+     19.092,
+     65.952
+    ]
+   },
+   "corpse_meals_started": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     1.055,
+     0.542,
+     2.134
+    ]
+   },
+   "pickup_rations": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     3.251,
+     1.561,
+     7.096
+    ]
+   },
+   "soldier_rations": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     0.266,
+     0.084,
+     0.731
+    ]
+   },
+   "nutrition_total": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     668.39,
+     347.886,
+     1308.575
+    ]
+   },
+   "nutrition_corpses": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     265.426,
+     136.37,
+     550.862
+    ]
+   },
+   "nutrition_KC": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     101.719,
+     50.943,
+     216.85
+    ]
+   },
+   "nutrition_food_rations": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     218.148,
+     107.893,
+     440.751
+    ]
+   },
+   "nutrition_lembas_cram": {
+    "games": 225,
+    "accounts": 122,
+    "pooled_per_1000": [
+     36.66,
+     17.576,
+     76.992
+    ]
+   },
+   "time_hungry_or_worse": {
+    "games": 225,
+    "accounts": 122,
+    "pooled": [
+     0.024,
+     0.018,
+     0.031
+    ]
+   },
+   "time_satiated": {
+    "games": 225,
+    "accounts": 122,
+    "pooled": [
+     0.156,
+     0.121,
+     0.197
+    ]
+   }
+  },
+  "ordinary": {
+   "kills": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     17.912,
+     17.912,
+     17.912
+    ]
+   },
+   "corpse_meals_started": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     2.559,
+     2.559,
+     2.559
+    ]
+   },
+   "pickup_rations": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     3.071,
+     3.071,
+     3.071
+    ]
+   },
+   "soldier_rations": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "nutrition_total": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     1530.194,
+     1530.194,
+     1530.194
+    ]
+   },
+   "nutrition_corpses": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     562.948,
+     562.948,
+     562.948
+    ]
+   },
+   "nutrition_KC": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "nutrition_food_rations": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     818.833,
+     818.833,
+     818.833
+    ]
+   },
+   "nutrition_lembas_cram": {
+    "games": 1,
+    "accounts": 1,
+    "pooled_per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "time_hungry_or_worse": {
+    "games": 1,
+    "accounts": 1,
+    "pooled": [
+     0.128,
+     0.128,
+     0.128
+    ]
+   },
+   "time_satiated": {
+    "games": 1,
+    "accounts": 1,
+    "pooled": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "slow_digestion_split": {
+  "strong": {
+   "with slow digestion ring seen": {
+    "games": 85,
+    "accounts": 52,
+    "nutrition_per_1000_recorded_turns": [
+     757.167,
+     637.269,
+     922.565
+    ]
+   },
+   "without": {
+    "games": 378,
+    "accounts": 182,
+    "nutrition_per_1000_recorded_turns": [
+     880.898,
+     568.725,
+     1230.108
+    ]
+   }
+  },
+  "ordinary": {
+   "with slow digestion ring seen": {
+    "games": 17,
+    "accounts": 15,
+    "nutrition_per_1000_recorded_turns": [
+     201.857,
+     110.475,
+     350.635
+    ]
+   },
+   "without": {
+    "games": 262,
+    "accounts": 162,
+    "nutrition_per_1000_recorded_turns": [
+     940.508,
+     911.216,
+     969.966
+    ]
+   }
+  }
+ },
+ "starved": {
+  "strong": {
+   "games": 463,
+   "starved_pct": 0.0,
+   "starved_games": 0
+  },
+  "ordinary": {
+   "games": 279,
+   "starved_pct": 0.0,
+   "starved_games": 0
+  },
+  "ordinary_with_capped": {
+   "games": 656,
+   "starved_pct": 0.15,
+   "starved_games": 1
+  },
+  "all_cohort_games": {
+   "games": 17558,
+   "starved": 74,
+   "ascended": 335,
+   "starved_among_ascensions": 0
+  }
+ }
+}

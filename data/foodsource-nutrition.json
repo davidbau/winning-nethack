@@ -1,0 +1,4277 @@
+{
+ "foods": {
+  "C-ration": {
+   "delay": 1,
+   "nutrition": 300,
+   "prob": 0,
+   "wt": 10
+  },
+  "K-ration": {
+   "delay": 1,
+   "nutrition": 400,
+   "prob": 0,
+   "wt": 10
+  },
+  "apple": {
+   "delay": 1,
+   "nutrition": 50,
+   "prob": 15,
+   "wt": 2
+  },
+  "banana": {
+   "delay": 1,
+   "nutrition": 80,
+   "prob": 10,
+   "wt": 2
+  },
+  "candy bar": {
+   "delay": 1,
+   "nutrition": 100,
+   "prob": 13,
+   "wt": 2
+  },
+  "carrot": {
+   "delay": 1,
+   "nutrition": 50,
+   "prob": 15,
+   "wt": 2
+  },
+  "clove of garlic": {
+   "delay": 1,
+   "nutrition": 40,
+   "prob": 7,
+   "wt": 1
+  },
+  "corpse": {
+   "delay": 1,
+   "nutrition": 0,
+   "prob": 0,
+   "wt": 0
+  },
+  "cram ration": {
+   "delay": 3,
+   "nutrition": 600,
+   "prob": 20,
+   "wt": 15
+  },
+  "cream pie": {
+   "delay": 1,
+   "nutrition": 100,
+   "prob": 25,
+   "wt": 10
+  },
+  "egg": {
+   "delay": 1,
+   "nutrition": 80,
+   "prob": 85,
+   "wt": 1
+  },
+  "enormous meatball": {
+   "delay": 20,
+   "nutrition": 2000,
+   "prob": 0,
+   "wt": 400
+  },
+  "eucalyptus leaf": {
+   "delay": 1,
+   "nutrition": 1,
+   "prob": 3,
+   "wt": 1
+  },
+  "food ration": {
+   "delay": 5,
+   "nutrition": 800,
+   "prob": 380,
+   "wt": 20
+  },
+  "fortune cookie": {
+   "delay": 1,
+   "nutrition": 40,
+   "prob": 55,
+   "wt": 1
+  },
+  "glob of black pudding": {
+   "delay": 2,
+   "nutrition": 20,
+   "prob": 0,
+   "wt": 20
+  },
+  "glob of brown pudding": {
+   "delay": 2,
+   "nutrition": 20,
+   "prob": 0,
+   "wt": 20
+  },
+  "glob of gray ooze": {
+   "delay": 2,
+   "nutrition": 20,
+   "prob": 0,
+   "wt": 20
+  },
+  "glob of green slime": {
+   "delay": 2,
+   "nutrition": 20,
+   "prob": 0,
+   "wt": 20
+  },
+  "kelp frond": {
+   "delay": 1,
+   "nutrition": 30,
+   "prob": 0,
+   "wt": 1
+  },
+  "lembas wafer": {
+   "delay": 2,
+   "nutrition": 800,
+   "prob": 20,
+   "wt": 5
+  },
+  "lump of royal jelly": {
+   "delay": 1,
+   "nutrition": 200,
+   "prob": 0,
+   "wt": 2
+  },
+  "meat stick": {
+   "delay": 1,
+   "nutrition": 5,
+   "prob": 0,
+   "wt": 1
+  },
+  "meatball": {
+   "delay": 1,
+   "nutrition": 5,
+   "prob": 0,
+   "wt": 1
+  },
+  "melon": {
+   "delay": 1,
+   "nutrition": 100,
+   "prob": 10,
+   "wt": 5
+  },
+  "orange": {
+   "delay": 1,
+   "nutrition": 80,
+   "prob": 10,
+   "wt": 2
+  },
+  "pancake": {
+   "delay": 2,
+   "nutrition": 200,
+   "prob": 25,
+   "wt": 2
+  },
+  "pear": {
+   "delay": 1,
+   "nutrition": 50,
+   "prob": 10,
+   "wt": 2
+  },
+  "slime mold": {
+   "delay": 1,
+   "nutrition": 250,
+   "prob": 75,
+   "wt": 5
+  },
+  "sprig of wolfsbane": {
+   "delay": 1,
+   "nutrition": 40,
+   "prob": 7,
+   "wt": 1
+  },
+  "tin": {
+   "delay": 0,
+   "nutrition": 0,
+   "prob": 75,
+   "wt": 10
+  },
+  "tripe ration": {
+   "delay": 2,
+   "nutrition": 200,
+   "prob": 140,
+   "wt": 10
+  }
+ },
+ "monsters": {
+  "Aleax": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ANGEL"
+  },
+  "Angel": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ANGEL"
+  },
+  "Arch Priest": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Archon": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_ANGEL"
+  },
+  "Ashikaga Takauji": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Asmodeus": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_DEMON"
+  },
+  "Baalzebub": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "Cerberus": {
+   "cnutrit": 350,
+   "cwt": 1000,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_DOG"
+  },
+  "Charon": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Chromatic Dragon": {
+   "cnutrit": 1700,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "Croesus": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Cyclops": {
+   "cnutrit": 700,
+   "cwt": 1900,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "Dark One": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Death": {
+   "cnutrit": 1,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "Demogorgon": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_DEMON"
+  },
+  "Dispater": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "Earendil": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF",
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Elvenking": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Elvenqueen": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Elwing": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF",
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Famine": {
+   "cnutrit": 1,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "Geryon": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_DEMON"
+  },
+  "Goblin King": {
+   "cnutrit": 350,
+   "cwt": 750,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "Grand Master": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Green-elf": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Grey-elf": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "High-elf": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Hippocrates": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Ixoth": {
+   "cnutrit": 1600,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "Juiblex": {
+   "cnutrit": 0,
+   "cwt": 1500,
+   "flags": [
+    "M1_ACID",
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "Keystone Kop": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_KOP"
+  },
+  "King Arthur": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Kop Kaptain": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_KOP"
+  },
+  "Kop Lieutenant": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_KOP"
+  },
+  "Kop Sergeant": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_KOP"
+  },
+  "Lord Carnarvon": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Lord Sato": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Lord Surtur": {
+   "cnutrit": 850,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "Master Assassin": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Master Kaen": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Master of Thieves": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Medusa": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_HUMAN"
+  },
+  "Minion of Huhetotl": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "Mordor orc": {
+   "cnutrit": 200,
+   "cwt": 1200,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "Nalzok": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "Nazgul": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_WRAITH"
+  },
+  "Neferet the Green": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Norn": {
+   "cnutrit": 550,
+   "cwt": 1800,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_HUMAN"
+  },
+  "Olog-hai": {
+   "cnutrit": 400,
+   "cwt": 1500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_TROLL"
+  },
+  "Oracle": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Orcus": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_DEMON"
+  },
+  "Orion": {
+   "cnutrit": 700,
+   "cwt": 2200,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_HUMAN"
+  },
+  "Pelias": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Pestilence": {
+   "cnutrit": 1,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "Scorpius": {
+   "cnutrit": 350,
+   "cwt": 750,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_SPIDER"
+  },
+  "Shaman Karnov": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Thoth Amon": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Twoflower": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Uruk-hai": {
+   "cnutrit": 300,
+   "cwt": 1300,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "Vlad the Impaler": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_VAMPIRE"
+  },
+  "Wizard of Yendor": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Woodland-elf": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "Yeenoghu": {
+   "cnutrit": 500,
+   "cwt": 900,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "abbot": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "acid blob": {
+   "cnutrit": 10,
+   "cwt": 30,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_BLOB"
+  },
+  "acolyte": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "air elemental": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ELEMENTAL"
+  },
+  "ape": {
+   "cnutrit": 500,
+   "cwt": 1100,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_YETI"
+  },
+  "apprentice": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "arch-lich": {
+   "cnutrit": 100,
+   "cwt": 1200,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_LICH"
+  },
+  "archeologist": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "attendant": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "baby black dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby blue dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby crocodile": {
+   "cnutrit": 200,
+   "cwt": 200,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_LIZARD"
+  },
+  "baby gold dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby gray dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby green dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby long worm": {
+   "cnutrit": 250,
+   "cwt": 600,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_WORM"
+  },
+  "baby orange dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby purple worm": {
+   "cnutrit": 250,
+   "cwt": 600,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_WORM"
+  },
+  "baby red dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby shimmering dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby silver dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby white dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "baby yellow dragon": {
+   "cnutrit": 500,
+   "cwt": 0,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_DRAGON"
+  },
+  "balrog": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "baluchitherium": {
+   "cnutrit": 800,
+   "cwt": 3800,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "barbarian": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "barbed devil": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "barrow wight": {
+   "cnutrit": 0,
+   "cwt": 1200,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_WRAITH"
+  },
+  "bat": {
+   "cnutrit": 20,
+   "cwt": 20,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_BAT"
+  },
+  "beholder": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "black dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "black light": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_LIGHT"
+  },
+  "black naga": {
+   "cnutrit": 400,
+   "cwt": 2600,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_NAGA"
+  },
+  "black naga hatchling": {
+   "cnutrit": 100,
+   "cwt": 500,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_NAGA"
+  },
+  "black pudding": {
+   "cnutrit": 250,
+   "cwt": 900,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_PUDDING"
+  },
+  "black unicorn": {
+   "cnutrit": 300,
+   "cwt": 1300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UNICORN"
+  },
+  "blue dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "blue jelly": {
+   "cnutrit": 20,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_JELLY"
+  },
+  "bone devil": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "brown mold": {
+   "cnutrit": 30,
+   "cwt": 50,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "brown pudding": {
+   "cnutrit": 250,
+   "cwt": 500,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_MEDIUM",
+   "sym": "S_PUDDING"
+  },
+  "bugbear": {
+   "cnutrit": 250,
+   "cwt": 1250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_HUMANOID"
+  },
+  "captain": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "carnivorous ape": {
+   "cnutrit": 550,
+   "cwt": 1250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_YETI"
+  },
+  "cave spider": {
+   "cnutrit": 50,
+   "cwt": 50,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_SPIDER"
+  },
+  "caveman": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "cavewoman": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "centipede": {
+   "cnutrit": 50,
+   "cwt": 50,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_SPIDER"
+  },
+  "chameleon": {
+   "cnutrit": 100,
+   "cwt": 100,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LIZARD"
+  },
+  "chickatrice": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_COCKATRICE"
+  },
+  "chieftain": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "clay golem": {
+   "cnutrit": 0,
+   "cwt": 1550,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "cobra": {
+   "cnutrit": 100,
+   "cwt": 250,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_SNAKE"
+  },
+  "cockatrice": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_COCKATRICE"
+  },
+  "couatl": {
+   "cnutrit": 400,
+   "cwt": 900,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_ANGEL"
+  },
+  "coyote": {
+   "cnutrit": 250,
+   "cwt": 300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "crocodile": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_LIZARD"
+  },
+  "demilich": {
+   "cnutrit": 100,
+   "cwt": 1200,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_LICH"
+  },
+  "dingo": {
+   "cnutrit": 200,
+   "cwt": 400,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "disenchanter": {
+   "cnutrit": 200,
+   "cwt": 750,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_RUSTMONST"
+  },
+  "displacer beast": {
+   "cnutrit": 400,
+   "cwt": 750,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_FELINE"
+  },
+  "djinni": {
+   "cnutrit": 400,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "dog": {
+   "cnutrit": 200,
+   "cwt": 400,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "doppelganger": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "dust vortex": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "dwarf": {
+   "cnutrit": 300,
+   "cwt": 900,
+   "flags": [
+    "M2_DWARF"
+   ],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "dwarf king": {
+   "cnutrit": 300,
+   "cwt": 900,
+   "flags": [
+    "M2_DWARF"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "dwarf lady": {
+   "cnutrit": 300,
+   "cwt": 900,
+   "flags": [
+    "M2_DWARF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "dwarf lord": {
+   "cnutrit": 300,
+   "cwt": 900,
+   "flags": [
+    "M2_DWARF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "dwarf mummy": {
+   "cnutrit": 150,
+   "cwt": 900,
+   "flags": [
+    "M1_POIS",
+    "M2_DWARF",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_MUMMY"
+  },
+  "dwarf queen": {
+   "cnutrit": 300,
+   "cwt": 900,
+   "flags": [
+    "M2_DWARF"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "dwarf zombie": {
+   "cnutrit": 150,
+   "cwt": 900,
+   "flags": [
+    "M1_POIS",
+    "M2_DWARF",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ZOMBIE"
+  },
+  "earth elemental": {
+   "cnutrit": 0,
+   "cwt": 2500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ELEMENTAL"
+  },
+  "electric eel": {
+   "cnutrit": 250,
+   "cwt": 200,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_EEL"
+  },
+  "elf": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "elf mummy": {
+   "cnutrit": 175,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_ELF",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_MUMMY"
+  },
+  "elf zombie": {
+   "cnutrit": 175,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ZOMBIE"
+  },
+  "elf-lady": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "elf-lord": {
+   "cnutrit": 350,
+   "cwt": 0,
+   "flags": [
+    "M2_ELF"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "energy vortex": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "ettin": {
+   "cnutrit": 500,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "ettin mummy": {
+   "cnutrit": 250,
+   "cwt": 1700,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_MUMMY"
+  },
+  "ettin zombie": {
+   "cnutrit": 250,
+   "cwt": 1700,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ZOMBIE"
+  },
+  "fire ant": {
+   "cnutrit": 10,
+   "cwt": 30,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_ANT"
+  },
+  "fire elemental": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ELEMENTAL"
+  },
+  "fire giant": {
+   "cnutrit": 750,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "fire vortex": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "flaming sphere": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "flesh golem": {
+   "cnutrit": 600,
+   "cwt": 1400,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "floating eye": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "fog cloud": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "forest centaur": {
+   "cnutrit": 600,
+   "cwt": 2550,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_CENTAUR"
+  },
+  "fox": {
+   "cnutrit": 250,
+   "cwt": 300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "freezing sphere": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "frost giant": {
+   "cnutrit": 750,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "gargoyle": {
+   "cnutrit": 200,
+   "cwt": 1000,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_GREMLIN"
+  },
+  "garter snake": {
+   "cnutrit": 60,
+   "cwt": 50,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_SNAKE"
+  },
+  "gas spore": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "gecko": {
+   "cnutrit": 20,
+   "cwt": 10,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LIZARD"
+  },
+  "gelatinous cube": {
+   "cnutrit": 150,
+   "cwt": 600,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_BLOB"
+  },
+  "genetic engineer": {
+   "cnutrit": 20,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_QUANTMECH"
+  },
+  "ghost": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_GHOST"
+  },
+  "ghoul": {
+   "cnutrit": 50,
+   "cwt": 400,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_ZOMBIE"
+  },
+  "giant": {
+   "cnutrit": 750,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "giant ant": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_ANT"
+  },
+  "giant bat": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_BAT"
+  },
+  "giant beetle": {
+   "cnutrit": 50,
+   "cwt": 200,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_ANT"
+  },
+  "giant eel": {
+   "cnutrit": 250,
+   "cwt": 200,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_EEL"
+  },
+  "giant mimic": {
+   "cnutrit": 500,
+   "cwt": 800,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_MIMIC"
+  },
+  "giant mummy": {
+   "cnutrit": 375,
+   "cwt": 2050,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_MUMMY"
+  },
+  "giant rat": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_RODENT"
+  },
+  "giant spider": {
+   "cnutrit": 100,
+   "cwt": 200,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_SPIDER"
+  },
+  "giant zombie": {
+   "cnutrit": 375,
+   "cwt": 2050,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ZOMBIE"
+  },
+  "glass golem": {
+   "cnutrit": 0,
+   "cwt": 1800,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "glass piercer": {
+   "cnutrit": 300,
+   "cwt": 400,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_PIERCER"
+  },
+  "gnome": {
+   "cnutrit": 100,
+   "cwt": 650,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "gnome king": {
+   "cnutrit": 150,
+   "cwt": 750,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "gnome lady": {
+   "cnutrit": 120,
+   "cwt": 700,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "gnome lord": {
+   "cnutrit": 120,
+   "cwt": 700,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "gnome mummy": {
+   "cnutrit": 50,
+   "cwt": 650,
+   "flags": [
+    "M1_POIS",
+    "M2_GNOME",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_MUMMY"
+  },
+  "gnome queen": {
+   "cnutrit": 150,
+   "cwt": 750,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "gnome zombie": {
+   "cnutrit": 50,
+   "cwt": 650,
+   "flags": [
+    "M1_POIS",
+    "M2_GNOME",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_ZOMBIE"
+  },
+  "gnomish wizard": {
+   "cnutrit": 120,
+   "cwt": 700,
+   "flags": [
+    "M2_GNOME"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GNOME"
+  },
+  "goblin": {
+   "cnutrit": 100,
+   "cwt": 400,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_ORC"
+  },
+  "gold dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "gold golem": {
+   "cnutrit": 0,
+   "cwt": 450,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "golden naga": {
+   "cnutrit": 400,
+   "cwt": 2600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_NAGA"
+  },
+  "golden naga hatchling": {
+   "cnutrit": 100,
+   "cwt": 500,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_NAGA"
+  },
+  "gray dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "gray ooze": {
+   "cnutrit": 250,
+   "cwt": 500,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_MEDIUM",
+   "sym": "S_PUDDING"
+  },
+  "gray unicorn": {
+   "cnutrit": 300,
+   "cwt": 1300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UNICORN"
+  },
+  "green dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "green mold": {
+   "cnutrit": 30,
+   "cwt": 50,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "green slime": {
+   "cnutrit": 150,
+   "cwt": 400,
+   "flags": [
+    "M1_ACID",
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_PUDDING"
+  },
+  "gremlin": {
+   "cnutrit": 20,
+   "cwt": 100,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_GREMLIN"
+  },
+  "grid bug": {
+   "cnutrit": 10,
+   "cwt": 15,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": true,
+   "size": "MZ_TINY",
+   "sym": "S_XAN"
+  },
+  "guard": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "guardian naga": {
+   "cnutrit": 400,
+   "cwt": 2600,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_NAGA"
+  },
+  "guardian naga hatchling": {
+   "cnutrit": 100,
+   "cwt": 500,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_NAGA"
+  },
+  "guide": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "healer": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "hell hound": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "hell hound pup": {
+   "cnutrit": 200,
+   "cwt": 200,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "hezrou": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "high priest": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "high priestess": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "hill giant": {
+   "cnutrit": 700,
+   "cwt": 2200,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "hill orc": {
+   "cnutrit": 200,
+   "cwt": 1000,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "hobbit": {
+   "cnutrit": 200,
+   "cwt": 500,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_HUMANOID"
+  },
+  "hobgoblin": {
+   "cnutrit": 200,
+   "cwt": 1000,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "homunculus": {
+   "cnutrit": 100,
+   "cwt": 60,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_IMP"
+  },
+  "horned devil": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "horse": {
+   "cnutrit": 300,
+   "cwt": 1500,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UNICORN"
+  },
+  "housecat": {
+   "cnutrit": 200,
+   "cwt": 200,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FELINE"
+  },
+  "human": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "human mummy": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_MUMMY"
+  },
+  "human zombie": {
+   "cnutrit": 200,
+   "cwt": 0,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ZOMBIE"
+  },
+  "hunter": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "ice devil": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "ice troll": {
+   "cnutrit": 300,
+   "cwt": 1000,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_TROLL"
+  },
+  "ice vortex": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "iguana": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LIZARD"
+  },
+  "imp": {
+   "cnutrit": 10,
+   "cwt": 20,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_IMP"
+  },
+  "iron golem": {
+   "cnutrit": 0,
+   "cwt": 2000,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "iron piercer": {
+   "cnutrit": 300,
+   "cwt": 400,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_PIERCER"
+  },
+  "jabberwock": {
+   "cnutrit": 600,
+   "cwt": 1300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_JABBERWOCK"
+  },
+  "jackal": {
+   "cnutrit": 250,
+   "cwt": 300,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "jaguar": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_FELINE"
+  },
+  "jellyfish": {
+   "cnutrit": 20,
+   "cwt": 80,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_EEL"
+  },
+  "ki-rin": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_ANGEL"
+  },
+  "killer bee": {
+   "cnutrit": 5,
+   "cwt": 1,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_ANT"
+  },
+  "kitten": {
+   "cnutrit": 150,
+   "cwt": 150,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FELINE"
+  },
+  "knight": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "kobold": {
+   "cnutrit": 100,
+   "cwt": 400,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_KOBOLD"
+  },
+  "kobold lady": {
+   "cnutrit": 200,
+   "cwt": 500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_KOBOLD"
+  },
+  "kobold lord": {
+   "cnutrit": 200,
+   "cwt": 500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_KOBOLD"
+  },
+  "kobold mummy": {
+   "cnutrit": 50,
+   "cwt": 400,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_MUMMY"
+  },
+  "kobold shaman": {
+   "cnutrit": 150,
+   "cwt": 450,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_KOBOLD"
+  },
+  "kobold zombie": {
+   "cnutrit": 50,
+   "cwt": 400,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_ZOMBIE"
+  },
+  "kraken": {
+   "cnutrit": 1000,
+   "cwt": 1800,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_EEL"
+  },
+  "large cat": {
+   "cnutrit": 250,
+   "cwt": 250,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FELINE"
+  },
+  "large dog": {
+   "cnutrit": 250,
+   "cwt": 800,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "large kobold": {
+   "cnutrit": 150,
+   "cwt": 450,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_KOBOLD"
+  },
+  "large mimic": {
+   "cnutrit": 400,
+   "cwt": 600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_MIMIC"
+  },
+  "leather golem": {
+   "cnutrit": 0,
+   "cwt": 800,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "lemure": {
+   "cnutrit": 100,
+   "cwt": 150,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_MEDIUM",
+   "sym": "S_IMP"
+  },
+  "leocrotta": {
+   "cnutrit": 500,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "leprechaun": {
+   "cnutrit": 30,
+   "cwt": 60,
+   "flags": [],
+   "freq": 4,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LEPRECHAUN"
+  },
+  "lich": {
+   "cnutrit": 100,
+   "cwt": 1200,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_LICH"
+  },
+  "lichen": {
+   "cnutrit": 200,
+   "cwt": 20,
+   "flags": [],
+   "freq": 4,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "lieutenant": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "little dog": {
+   "cnutrit": 150,
+   "cwt": 150,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "lizard": {
+   "cnutrit": 40,
+   "cwt": 10,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LIZARD"
+  },
+  "long worm": {
+   "cnutrit": 500,
+   "cwt": 1500,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_WORM"
+  },
+  "long worm tail": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "0",
+   "sym": "S_WORM_TAIL"
+  },
+  "lurker above": {
+   "cnutrit": 350,
+   "cwt": 800,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_TRAPPER"
+  },
+  "lynx": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FELINE"
+  },
+  "mail daemon": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "manes": {
+   "cnutrit": 100,
+   "cwt": 100,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_IMP"
+  },
+  "marilith": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "master lich": {
+   "cnutrit": 100,
+   "cwt": 1200,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_LICH"
+  },
+  "master mind flayer": {
+   "cnutrit": 400,
+   "cwt": 1450,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "mastodon": {
+   "cnutrit": 800,
+   "cwt": 3800,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "mind flayer": {
+   "cnutrit": 400,
+   "cwt": 1450,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMANOID"
+  },
+  "minotaur": {
+   "cnutrit": 700,
+   "cwt": 1500,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_GIANT"
+  },
+  "monk": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "monkey": {
+   "cnutrit": 50,
+   "cwt": 100,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_YETI"
+  },
+  "mountain centaur": {
+   "cnutrit": 500,
+   "cwt": 2550,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_CENTAUR"
+  },
+  "mountain nymph": {
+   "cnutrit": 300,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_NYMPH"
+  },
+  "mumak": {
+   "cnutrit": 500,
+   "cwt": 2500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "nalfeshnee": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "neanderthal": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "newt": {
+   "cnutrit": 20,
+   "cwt": 10,
+   "flags": [],
+   "freq": 5,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_LIZARD"
+  },
+  "ninja": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "nurse": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "ochre jelly": {
+   "cnutrit": 20,
+   "cwt": 0,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_JELLY"
+  },
+  "ogre": {
+   "cnutrit": 500,
+   "cwt": 1600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_OGRE"
+  },
+  "ogre king": {
+   "cnutrit": 750,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_OGRE"
+  },
+  "ogre lady": {
+   "cnutrit": 700,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_OGRE"
+  },
+  "ogre lord": {
+   "cnutrit": 700,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_OGRE"
+  },
+  "ogre queen": {
+   "cnutrit": 750,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_OGRE"
+  },
+  "orange dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "orc": {
+   "cnutrit": 150,
+   "cwt": 850,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "orc mummy": {
+   "cnutrit": 75,
+   "cwt": 850,
+   "flags": [
+    "M1_POIS",
+    "M2_ORC",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_MUMMY"
+  },
+  "orc shaman": {
+   "cnutrit": 300,
+   "cwt": 1000,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "orc zombie": {
+   "cnutrit": 75,
+   "cwt": 850,
+   "flags": [
+    "M1_POIS",
+    "M2_ORC",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ZOMBIE"
+  },
+  "orc-captain": {
+   "cnutrit": 350,
+   "cwt": 1350,
+   "flags": [
+    "M2_ORC"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_ORC"
+  },
+  "owlbear": {
+   "cnutrit": 700,
+   "cwt": 1700,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_YETI"
+  },
+  "page": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "panther": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_FELINE"
+  },
+  "paper golem": {
+   "cnutrit": 0,
+   "cwt": 400,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "piranha": {
+   "cnutrit": 30,
+   "cwt": 60,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_EEL"
+  },
+  "pit fiend": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "pit viper": {
+   "cnutrit": 60,
+   "cwt": 100,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_SNAKE"
+  },
+  "plains centaur": {
+   "cnutrit": 500,
+   "cwt": 2500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_CENTAUR"
+  },
+  "pony": {
+   "cnutrit": 250,
+   "cwt": 1300,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_UNICORN"
+  },
+  "priest": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "priestess": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "prisoner": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "purple worm": {
+   "cnutrit": 700,
+   "cwt": 2700,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_WORM"
+  },
+  "pyrolisk": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_COCKATRICE"
+  },
+  "python": {
+   "cnutrit": 100,
+   "cwt": 250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_SNAKE"
+  },
+  "quantum mechanic": {
+   "cnutrit": 20,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_QUANTMECH"
+  },
+  "quasit": {
+   "cnutrit": 200,
+   "cwt": 200,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_IMP"
+  },
+  "queen bee": {
+   "cnutrit": 5,
+   "cwt": 1,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_ANT"
+  },
+  "quivering blob": {
+   "cnutrit": 100,
+   "cwt": 200,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_BLOB"
+  },
+  "rabid rat": {
+   "cnutrit": 5,
+   "cwt": 30,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_RODENT"
+  },
+  "ranger": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "raven": {
+   "cnutrit": 20,
+   "cwt": 40,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_BAT"
+  },
+  "red dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "red mold": {
+   "cnutrit": 30,
+   "cwt": 50,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "red naga": {
+   "cnutrit": 400,
+   "cwt": 2600,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_NAGA"
+  },
+  "red naga hatchling": {
+   "cnutrit": 100,
+   "cwt": 500,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_NAGA"
+  },
+  "rock mole": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_RODENT"
+  },
+  "rock piercer": {
+   "cnutrit": 200,
+   "cwt": 200,
+   "flags": [],
+   "freq": 4,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_PIERCER"
+  },
+  "rock troll": {
+   "cnutrit": 300,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_TROLL"
+  },
+  "rogue": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "rope golem": {
+   "cnutrit": 0,
+   "cwt": 450,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "roshi": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "rothe": {
+   "cnutrit": 100,
+   "cwt": 400,
+   "flags": [],
+   "freq": 4,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "rust monster": {
+   "cnutrit": 250,
+   "cwt": 1000,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_RUSTMONST"
+  },
+  "salamander": {
+   "cnutrit": 400,
+   "cwt": 1500,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_LIZARD"
+  },
+  "samurai": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "sandestin": {
+   "cnutrit": 400,
+   "cwt": 1500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "sasquatch": {
+   "cnutrit": 750,
+   "cwt": 1550,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_YETI"
+  },
+  "scorpion": {
+   "cnutrit": 100,
+   "cwt": 50,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_SPIDER"
+  },
+  "sergeant": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "sewer rat": {
+   "cnutrit": 12,
+   "cwt": 20,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_RODENT"
+  },
+  "shade": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_GHOST"
+  },
+  "shark": {
+   "cnutrit": 350,
+   "cwt": 500,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_EEL"
+  },
+  "shimmering dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "shocking sphere": {
+   "cnutrit": 10,
+   "cwt": 10,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_EYE"
+  },
+  "shopkeeper": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "shrieker": {
+   "cnutrit": 100,
+   "cwt": 100,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "silver dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "skeleton": {
+   "cnutrit": 5,
+   "cwt": 300,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_ZOMBIE"
+  },
+  "small mimic": {
+   "cnutrit": 200,
+   "cwt": 300,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_MIMIC"
+  },
+  "snake": {
+   "cnutrit": 80,
+   "cwt": 100,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_SNAKE"
+  },
+  "soldier": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "soldier ant": {
+   "cnutrit": 5,
+   "cwt": 20,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_ANT"
+  },
+  "spotted jelly": {
+   "cnutrit": 20,
+   "cwt": 0,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_JELLY"
+  },
+  "stalker": {
+   "cnutrit": 400,
+   "cwt": 900,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_ELEMENTAL"
+  },
+  "steam vortex": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_VORTEX"
+  },
+  "stone giant": {
+   "cnutrit": 750,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "stone golem": {
+   "cnutrit": 0,
+   "cwt": 1900,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "storm giant": {
+   "cnutrit": 750,
+   "cwt": 2250,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "straw golem": {
+   "cnutrit": 0,
+   "cwt": 400,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "student": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "tengu": {
+   "cnutrit": 200,
+   "cwt": 300,
+   "flags": [],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_IMP"
+  },
+  "thug": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "tiger": {
+   "cnutrit": 300,
+   "cwt": 600,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_FELINE"
+  },
+  "titan": {
+   "cnutrit": 900,
+   "cwt": 2300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_GIANT"
+  },
+  "titanothere": {
+   "cnutrit": 650,
+   "cwt": 2650,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "tourist": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "trapper": {
+   "cnutrit": 350,
+   "cwt": 800,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUGE",
+   "sym": "S_TRAPPER"
+  },
+  "troll": {
+   "cnutrit": 350,
+   "cwt": 800,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_TROLL"
+  },
+  "umber hulk": {
+   "cnutrit": 500,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UMBER"
+  },
+  "valkyrie": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "vampire": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_VAMPIRE"
+  },
+  "vampire bat": {
+   "cnutrit": 20,
+   "cwt": 30,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_BAT"
+  },
+  "vampire lady": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_VAMPIRE"
+  },
+  "vampire lord": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_VAMPIRE"
+  },
+  "vampire mage": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_UNDEAD"
+   ],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_VAMPIRE"
+  },
+  "violet fungus": {
+   "cnutrit": 100,
+   "cwt": 100,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "vorpal jabberwock": {
+   "cnutrit": 600,
+   "cwt": 1300,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_JABBERWOCK"
+  },
+  "vrock": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_DEMON"
+  },
+  "warg": {
+   "cnutrit": 350,
+   "cwt": 850,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "warhorse": {
+   "cnutrit": 350,
+   "cwt": 1800,
+   "flags": [
+    "M2_DOMESTIC"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UNICORN"
+  },
+  "warrior": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "watch captain": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "watchman": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "water demon": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": true,
+   "size": "MZ_HUMAN",
+   "sym": "S_DEMON"
+  },
+  "water elemental": {
+   "cnutrit": 0,
+   "cwt": 2500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_HUGE",
+   "sym": "S_ELEMENTAL"
+  },
+  "water moccasin": {
+   "cnutrit": 80,
+   "cwt": 150,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_SNAKE"
+  },
+  "water nymph": {
+   "cnutrit": 300,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_NYMPH"
+  },
+  "water troll": {
+   "cnutrit": 350,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_TROLL"
+  },
+  "werejackal": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_HUMAN",
+    "M2_WERE"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "wererat": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_HUMAN",
+    "M2_WERE"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "werewolf": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M1_POIS",
+    "M2_HUMAN",
+    "M2_WERE"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "white dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "white unicorn": {
+   "cnutrit": 300,
+   "cwt": 1300,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_UNICORN"
+  },
+  "winged gargoyle": {
+   "cnutrit": 300,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_GREMLIN"
+  },
+  "winter wolf": {
+   "cnutrit": 300,
+   "cwt": 700,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_DOG"
+  },
+  "winter wolf cub": {
+   "cnutrit": 200,
+   "cwt": 250,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_DOG"
+  },
+  "wizard": {
+   "cnutrit": 400,
+   "cwt": 0,
+   "flags": [
+    "M2_HUMAN"
+   ],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_HUMAN"
+  },
+  "wolf": {
+   "cnutrit": 250,
+   "cwt": 500,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_DOG"
+  },
+  "wood golem": {
+   "cnutrit": 0,
+   "cwt": 900,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": true,
+   "size": "MZ_LARGE",
+   "sym": "S_GOLEM"
+  },
+  "wood nymph": {
+   "cnutrit": 300,
+   "cwt": 0,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_NYMPH"
+  },
+  "woodchuck": {
+   "cnutrit": 30,
+   "cwt": 30,
+   "flags": [],
+   "freq": 0,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_RODENT"
+  },
+  "wraith": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [
+    "M2_UNDEAD"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_HUMAN",
+   "sym": "S_WRAITH"
+  },
+  "wumpus": {
+   "cnutrit": 500,
+   "cwt": 2500,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_QUADRUPED"
+  },
+  "xan": {
+   "cnutrit": 300,
+   "cwt": 300,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 3,
+   "nocorpse": false,
+   "size": "MZ_TINY",
+   "sym": "S_XAN"
+  },
+  "xorn": {
+   "cnutrit": 700,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_MEDIUM",
+   "sym": "S_XORN"
+  },
+  "yellow dragon": {
+   "cnutrit": 1500,
+   "cwt": 0,
+   "flags": [
+    "M1_ACID"
+   ],
+   "freq": 1,
+   "nocorpse": false,
+   "size": "MZ_GIGANTIC",
+   "sym": "S_DRAGON"
+  },
+  "yellow light": {
+   "cnutrit": 0,
+   "cwt": 0,
+   "flags": [],
+   "freq": 4,
+   "nocorpse": true,
+   "size": "MZ_SMALL",
+   "sym": "S_LIGHT"
+  },
+  "yellow mold": {
+   "cnutrit": 30,
+   "cwt": 50,
+   "flags": [
+    "M1_POIS"
+   ],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_SMALL",
+   "sym": "S_FUNGUS"
+  },
+  "yeti": {
+   "cnutrit": 700,
+   "cwt": 1600,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_YETI"
+  },
+  "zruty": {
+   "cnutrit": 600,
+   "cwt": 1200,
+   "flags": [],
+   "freq": 2,
+   "nocorpse": false,
+   "size": "MZ_LARGE",
+   "sym": "S_ZRUTY"
+  }
+ }
+}
