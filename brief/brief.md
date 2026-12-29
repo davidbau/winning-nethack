@@ -3429,9 +3429,11 @@ With 900 nutrition at the start and about one spent per turn, you can expect to 
 
 If you’re Weak and out of food, check [when you last prayed](#prayer-and-elbereth) before you count on divine help.
 
+<!-- 2026-12-29 K-ration (objects.h FOOD: prob 0, delay 1, weight 10, nutrition 400; apples, candy bar, C-ration 300 etc. also delay 1; food ration delay 5, lembas 2; makemon.c m_initinv: soldiers get a K-ration with chance 1/3 and C-ration 1/2). mkmaze.c also lists K-/C-rations among items it can deliver by special arrival: not described in prose. -->
+
 ### Carry lembas or K-rations {#what-they-carry}
 
-At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten.
+At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. Other foods also take one turn, but none of them feeds like it. They are never generated on the floor; soldiers carry one in three.
 
 ### Eat corpses within 30 turns {#corpses}
 
