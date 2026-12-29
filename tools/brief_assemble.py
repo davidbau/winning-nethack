@@ -12,8 +12,7 @@ def fig(m):
 # animation playhead. Check the text too, so recutting a clip cannot
 # silently substitute the wrong move. Indices are zero-based.
 paper = {
-    'medusa-crossing': [(20, 'You are now in flight'), (311, 'Medusa is turned to stone')],
-    'medusa-blindfold': [(21, 'You are now wearing a blindfold'), (115, 'You kill Medusa!')],
+    'medusa-blindfold': [(357, 'You are now wearing a blindfold'), (451, 'You kill Medusa!')],
     'travel': [(26, 'T:1110'), (38, 'T:1127')],
     'pet-between': [(12, 'You swap places with Sirius.'), (17, 'Sirius bites the wood nymph.')],
     'elbereth': [(15, 'here? Elbereth'), (17, 'The kobold turns to flee.')],
