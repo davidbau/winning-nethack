@@ -10,13 +10,13 @@
 Source checks (nethack-c/upstream/src): read.c seffect_enchant_weapon ~1668 (blessed rnd(3 - spe/3), spe >= 9 only 1/spe) and wield.c chwepon ~918 (spe > 5 and rn2(3) evaporates); wield.c can_twoweapon ~190 (two weapon attacks, one-handed weapons, no shield, secondary not an artifact, not cursed), dotwoweapon; weapon.c weapon_hit_bonus ~1578 and weapon_dam_bonus ~1680 (two-weapon uses the lower of two-weapon skill and the weapon's skill), uwep_skill_type 1532 (training goes to two-weapon combat), skill_advance ("more" or "most" skilled), slots_required, add_weapon_skill; skills.h practice_needed_to_advance; uhitm.c ~1376 silver rnd(20); spell.c percent_success 2173 and use_skill(skill, spellev) ~1599; role.c spell numbers; objects.h (helm of brilliance is glass, gauntlets of power iron); objclass.h is_metallic (iron through mithril). No Wizard or Priest "emergency" bonus exists in percent_success; the only role bonus is the healing-spell one (Healer -3, Knight, Monk, Priest, Valkyrie -2).
 -->
 
-Nine in ten winners reach Expert in something. So do nine in ten players who make it deep into the dungeon and die. Let’s take a look at the weapons they wield.
+Nine in ten strong heroes reach Expert in something. Let’s take a look at the weapons they wield.
 
 ### Enchant your weapon to +6 or +7, then stop {#the-weapon}
 
 At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. Among heroes whose final weapon shows its enchantment, 92% of winners finish at +6 or +7, against half of near-ascenders.
 
-| Role | Expert in | Two weapons (others) |
+| Role | Expert or better in | Two weapons (others) |
 |---|---|---|
 | Archeologist | saber 68% | 68% (22%) |
 | Barbarian | axe 67% | 37% (21%) |
