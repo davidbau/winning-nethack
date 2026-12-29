@@ -1,0 +1,603 @@
+{
+ "strong": {
+  "pieces": 236,
+  "turns_before_10k": 284552,
+  "casts": {
+   "force bolt": 2681,
+   "other level 2": 123,
+   "other level 1": 166,
+   "failed": 140,
+   "magic missile": 156,
+   "other level 3": 51
+  },
+  "casts_per_1000_turns": {
+   "force bolt": 9.42,
+   "other level 2": 0.43,
+   "other level 1": 0.58,
+   "failed": 0.49,
+   "magic missile": 0.55,
+   "other level 3": 0.18
+  },
+  "cast_energy_fraction": {
+   "force bolt|25-50%": 529,
+   "force bolt|50-75%": 551,
+   "force bolt|75-100%": 1147,
+   "force bolt|<25%": 454,
+   "other|25-50%": 114,
+   "other|50-75%": 128,
+   "other|75-100%": 269,
+   "other|<25%": 125
+  },
+  "cast_energy_points": {
+   "force bolt|10-19": 512,
+   "force bolt|20-39": 818,
+   "force bolt|40+": 966,
+   "force bolt|<10": 385,
+   "other|10-19": 129,
+   "other|20-39": 162,
+   "other|40+": 320,
+   "other|<10": 25
+  },
+  "fights_by_difficulty": {
+   "0-2": {
+    "fights": 1109,
+    "with_spell": 568,
+    "spell_attacks": 911,
+    "melee_attacks": 1781,
+    "other_attacks": 13,
+    "melee_only": 533,
+    "melee_swings_pw>=5": 1632,
+    "killed_by:spell": 541,
+    "killed_by:melee": 468,
+    "killed_by:unclear": 31,
+    "killed_by:None": 69
+   },
+   "diff>=XL": {
+    "fights": 948,
+    "with_spell": 466,
+    "spell_attacks": 966,
+    "melee_attacks": 2265,
+    "other_attacks": 85,
+    "melee_only": 446,
+    "melee_swings_pw>=5": 2044,
+    "killed_by:spell": 387,
+    "killed_by:melee": 354,
+    "killed_by:None": 158,
+    "killed_by:unclear": 35,
+    "killed_by:other": 14
+   },
+   "all": {
+    "fights": 5278,
+    "with_spell": 2180,
+    "spell_attacks": 4220,
+    "melee_attacks": 11546,
+    "other_attacks": 361,
+    "melee_only": 2920,
+    "melee_swings_pw>=5": 10384,
+    "killed_by:spell": 1868,
+    "killed_by:melee": 2225,
+    "killed_by:unclear": 167,
+    "killed_by:None": 924,
+    "killed_by:other": 94
+   },
+   "3-5": {
+    "fights": 2533,
+    "with_spell": 1271,
+    "spell_attacks": 2421,
+    "melee_attacks": 5191,
+    "other_attacks": 163,
+    "melee_only": 1180,
+    "melee_swings_pw>=5": 4478,
+    "killed_by:spell": 1102,
+    "killed_by:None": 258,
+    "killed_by:melee": 1053,
+    "killed_by:unclear": 66,
+    "killed_by:other": 54
+   },
+   "unknown": {
+    "fights": 592,
+    "with_spell": 66,
+    "spell_attacks": 142,
+    "melee_attacks": 1645,
+    "other_attacks": 36,
+    "melee_only": 511,
+    "melee_swings_pw>=5": 1505,
+    "killed_by:None": 398,
+    "killed_by:unclear": 9,
+    "killed_by:spell": 52,
+    "killed_by:melee": 126,
+    "killed_by:other": 7
+   },
+   "6+": {
+    "fights": 1044,
+    "with_spell": 275,
+    "spell_attacks": 746,
+    "melee_attacks": 2929,
+    "other_attacks": 149,
+    "melee_only": 696,
+    "melee_swings_pw>=5": 2769,
+    "killed_by:spell": 173,
+    "killed_by:melee": 578,
+    "killed_by:unclear": 61,
+    "killed_by:None": 199,
+    "killed_by:other": 33
+   }
+  },
+  "melee_swings_by_pw": {
+   "pw>=5": 10384,
+   "pw<5": 1162
+  },
+  "deaths_before_10k_last_20_turns": {
+   "deaths_with_attacks": 1,
+   "spell_attacks": 0,
+   "melee_attacks": 11,
+   "any_spell": 0,
+   "melee_no_spell": 1,
+   "last_attack_pw>=5": 1,
+   "melee_no_spell_pw>=5": 1
+  },
+  "top_fight_monsters_6plus": [
+   [
+    "soldier",
+    64
+   ],
+   [
+    "small mimic",
+    62
+   ],
+   [
+    "killer bee",
+    42
+   ],
+   [
+    "vampire bat",
+    41
+   ],
+   [
+    "raven",
+    32
+   ],
+   [
+    "lizard",
+    30
+   ],
+   [
+    "gnome king",
+    30
+   ],
+   [
+    "ape",
+    28
+   ],
+   [
+    "tengu",
+    26
+   ],
+   [
+    "giant spider",
+    24
+   ],
+   [
+    "white unicorn",
+    22
+   ],
+   [
+    "snake",
+    20
+   ],
+   [
+    "giant beetle",
+    17
+   ],
+   [
+    "rust monster",
+    17
+   ],
+   [
+    "jaguar",
+    16
+   ]
+  ]
+ },
+ "ordinary": {
+  "pieces": 156,
+  "turns_before_10k": 670824,
+  "casts": {
+   "force bolt": 6684,
+   "magic missile": 278,
+   "failed": 384,
+   "other level 2": 258,
+   "other level 1": 226,
+   "other level 3": 55,
+   "healing": 1,
+   "sleep": 35,
+   "other level 4": 1
+  },
+  "casts_per_1000_turns": {
+   "force bolt": 9.96,
+   "magic missile": 0.41,
+   "failed": 0.57,
+   "other level 2": 0.38,
+   "other level 1": 0.34,
+   "other level 3": 0.08,
+   "healing": 0.0,
+   "sleep": 0.05,
+   "other level 4": 0.0
+  },
+  "cast_energy_fraction": {
+   "force bolt|25-50%": 1208,
+   "force bolt|50-75%": 1598,
+   "force bolt|75-100%": 3172,
+   "force bolt|<25%": 706,
+   "other|25-50%": 332,
+   "other|50-75%": 301,
+   "other|75-100%": 426,
+   "other|<25%": 179
+  },
+  "cast_energy_points": {
+   "force bolt|10-19": 1159,
+   "force bolt|20-39": 2374,
+   "force bolt|40+": 2335,
+   "force bolt|<10": 816,
+   "other|10-19": 223,
+   "other|20-39": 429,
+   "other|40+": 540,
+   "other|<10": 46
+  },
+  "fights_by_difficulty": {
+   "0-2": {
+    "fights": 3203,
+    "with_spell": 1535,
+    "spell_attacks": 2460,
+    "melee_attacks": 6126,
+    "other_attacks": 86,
+    "melee_only": 1632,
+    "melee_swings_pw>=5": 5804,
+    "killed_by:None": 263,
+    "killed_by:melee": 1391,
+    "killed_by:spell": 1475,
+    "killed_by:unclear": 57,
+    "killed_by:other": 17
+   },
+   "diff>=XL": {
+    "fights": 2400,
+    "with_spell": 1410,
+    "spell_attacks": 3178,
+    "melee_attacks": 5047,
+    "other_attacks": 176,
+    "melee_only": 912,
+    "melee_swings_pw>=5": 4541,
+    "killed_by:None": 392,
+    "killed_by:melee": 727,
+    "killed_by:spell": 1192,
+    "killed_by:unclear": 46,
+    "killed_by:other": 43
+   },
+   "all": {
+    "fights": 10828,
+    "with_spell": 5721,
+    "spell_attacks": 11745,
+    "melee_attacks": 22484,
+    "other_attacks": 747,
+    "melee_only": 4798,
+    "melee_swings_pw>=5": 20920,
+    "killed_by:None": 2054,
+    "killed_by:melee": 3275,
+    "killed_by:spell": 5112,
+    "killed_by:unclear": 222,
+    "killed_by:other": 165
+   },
+   "3-5": {
+    "fights": 5241,
+    "with_spell": 3309,
+    "spell_attacks": 6869,
+    "melee_attacks": 10555,
+    "other_attacks": 387,
+    "melee_only": 1782,
+    "melee_swings_pw>=5": 9800,
+    "killed_by:melee": 1474,
+    "killed_by:None": 586,
+    "killed_by:unclear": 119,
+    "killed_by:spell": 2986,
+    "killed_by:other": 76
+   },
+   "unknown": {
+    "fights": 1315,
+    "with_spell": 255,
+    "spell_attacks": 554,
+    "melee_attacks": 3122,
+    "other_attacks": 101,
+    "melee_only": 1020,
+    "melee_swings_pw>=5": 2964,
+    "killed_by:None": 940,
+    "killed_by:melee": 126,
+    "killed_by:spell": 218,
+    "killed_by:other": 19,
+    "killed_by:unclear": 12
+   },
+   "6+": {
+    "fights": 1069,
+    "with_spell": 622,
+    "spell_attacks": 1862,
+    "melee_attacks": 2681,
+    "other_attacks": 173,
+    "melee_only": 364,
+    "melee_swings_pw>=5": 2352,
+    "killed_by:melee": 284,
+    "killed_by:spell": 433,
+    "killed_by:None": 265,
+    "killed_by:unclear": 34,
+    "killed_by:other": 53
+   }
+  },
+  "melee_swings_by_pw": {
+   "pw>=5": 20920,
+   "pw<5": 1564
+  },
+  "deaths_before_10k_last_20_turns": {
+   "deaths_with_attacks": 35,
+   "spell_attacks": 116,
+   "melee_attacks": 249,
+   "any_spell": 21,
+   "melee_no_spell": 12,
+   "last_attack_pw>=5": 29,
+   "melee_no_spell_pw>=5": 11,
+   "no_attack_seen_last_20_turns": 11
+  },
+  "top_fight_monsters_6plus": [
+   [
+    "small mimic",
+    103
+   ],
+   [
+    "wolf",
+    68
+   ],
+   [
+    "lizard",
+    49
+   ],
+   [
+    "killer bee",
+    47
+   ],
+   [
+    "giant beetle",
+    34
+   ],
+   [
+    "orc-captain",
+    32
+   ],
+   [
+    "gnome king",
+    31
+   ],
+   [
+    "jaguar",
+    31
+   ],
+   [
+    "large mimic",
+    28
+   ],
+   [
+    "giant spider",
+    27
+   ],
+   [
+    "raven",
+    25
+   ],
+   [
+    "werewolf",
+    23
+   ],
+   [
+    "dust vortex",
+    22
+   ],
+   [
+    "ape",
+    22
+   ],
+   [
+    "soldier ant",
+    21
+   ]
+  ]
+ },
+ "ybc": {
+  "pieces": 96,
+  "turns_before_10k": 661737,
+  "casts": {
+   "force bolt": 9260,
+   "failed": 1260
+  },
+  "casts_per_1000_turns": {
+   "force bolt": 13.99,
+   "failed": 1.9
+  },
+  "cast_energy_fraction": {
+   "force bolt|25-50%": 1766,
+   "force bolt|50-75%": 2130,
+   "force bolt|75-100%": 4024,
+   "force bolt|<25%": 1340,
+   "other|25-50%": 302,
+   "other|50-75%": 337,
+   "other|75-100%": 347,
+   "other|<25%": 274
+  },
+  "cast_energy_points": {
+   "force bolt|10-19": 1926,
+   "force bolt|20-39": 3397,
+   "force bolt|40+": 2292,
+   "force bolt|<10": 1645,
+   "other|10-19": 276,
+   "other|20-39": 446,
+   "other|40+": 372,
+   "other|<10": 166
+  },
+  "fights_by_difficulty": {
+   "0-2": {
+    "fights": 4699,
+    "with_spell": 4311,
+    "spell_attacks": 4814,
+    "melee_attacks": 679,
+    "other_attacks": 134,
+    "melee_only": 329,
+    "melee_swings_pw>=5": 318,
+    "killed_by:spell": 4155,
+    "killed_by:melee": 286,
+    "killed_by:None": 212,
+    "killed_by:unclear": 32,
+    "killed_by:other": 14
+   },
+   "diff>=XL": {
+    "fights": 1228,
+    "with_spell": 971,
+    "spell_attacks": 1255,
+    "melee_attacks": 688,
+    "other_attacks": 30,
+    "melee_only": 239,
+    "melee_swings_pw>=5": 341,
+    "killed_by:spell": 812,
+    "killed_by:melee": 151,
+    "killed_by:None": 242,
+    "killed_by:unclear": 21,
+    "killed_by:other": 2
+   },
+   "all": {
+    "fights": 9591,
+    "with_spell": 8028,
+    "spell_attacks": 10386,
+    "melee_attacks": 3447,
+    "other_attacks": 400,
+    "melee_only": 1381,
+    "melee_swings_pw>=5": 2099,
+    "killed_by:spell": 7213,
+    "killed_by:melee": 806,
+    "killed_by:None": 1460,
+    "killed_by:unclear": 88,
+    "killed_by:other": 24
+   },
+   "3-5": {
+    "fights": 3936,
+    "with_spell": 3231,
+    "spell_attacks": 4710,
+    "melee_attacks": 1754,
+    "other_attacks": 223,
+    "melee_only": 600,
+    "melee_swings_pw>=5": 934,
+    "killed_by:spell": 2755,
+    "killed_by:None": 726,
+    "killed_by:unclear": 42,
+    "killed_by:melee": 404,
+    "killed_by:other": 9
+   },
+   "unknown": {
+    "fights": 456,
+    "with_spell": 139,
+    "spell_attacks": 213,
+    "melee_attacks": 453,
+    "other_attacks": 30,
+    "melee_only": 303,
+    "melee_swings_pw>=5": 410,
+    "killed_by:spell": 105,
+    "killed_by:None": 317,
+    "killed_by:melee": 30,
+    "killed_by:other": 1,
+    "killed_by:unclear": 3
+   },
+   "6+": {
+    "fights": 500,
+    "with_spell": 347,
+    "spell_attacks": 649,
+    "melee_attacks": 561,
+    "other_attacks": 13,
+    "melee_only": 149,
+    "melee_swings_pw>=5": 437,
+    "killed_by:None": 205,
+    "killed_by:spell": 198,
+    "killed_by:unclear": 11,
+    "killed_by:melee": 86
+   }
+  },
+  "melee_swings_by_pw": {
+   "pw<5": 1348,
+   "pw>=5": 2099
+  },
+  "deaths_before_10k_last_20_turns": {
+   "deaths_with_attacks": 29,
+   "spell_attacks": 21,
+   "melee_attacks": 48,
+   "any_spell": 12,
+   "melee_no_spell": 16,
+   "last_attack_pw>=5": 23,
+   "melee_no_spell_pw>=5": 14,
+   "no_attack_seen_last_20_turns": 42
+  },
+  "top_fight_monsters_6plus": [
+   [
+    "ape",
+    40
+   ],
+   [
+    "killer bee",
+    35
+   ],
+   [
+    "lizard",
+    33
+   ],
+   [
+    "wolf",
+    33
+   ],
+   [
+    "gold golem",
+    32
+   ],
+   [
+    "giant beetle",
+    29
+   ],
+   [
+    "jaguar",
+    20
+   ],
+   [
+    "dust vortex",
+    16
+   ],
+   [
+    "snake",
+    16
+   ],
+   [
+    "small mimic",
+    15
+   ],
+   [
+    "raven",
+    14
+   ],
+   [
+    "rope golem",
+    13
+   ],
+   [
+    "gnome king",
+    11
+   ],
+   [
+    "brown pudding",
+    11
+   ],
+   [
+    "fire ant",
+    11
+   ]
+  ]
+ }
+}
