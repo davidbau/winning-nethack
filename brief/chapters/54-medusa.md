@@ -31,6 +31,8 @@ Her gaze turns you to stone if she can see you, you can see her, you are not asl
 
 **Land before you try the stairs.** Levitation gets you across the water but keeps you floating above the steps. If you flew across, you can go straight down.
 
+{{scene:medusa-crossing}}
+
 Every version has jellyfish in the water. Three have giant eels, and one of those a kraken as well; the fourth has six electric eels beside the arrival island and a titan. An eel grabs on one hit in ten, and the next hit drowns you if you are not swimming, breathing under water or breathless. Levitation does not help once you are held. A greased cloak, or an oilskin cloak, makes the eel slip off (the grease wears off one time in two).
 
 Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1 in 4 in the other), levitation boots (the reverse), a blessed +2 scimitar half the time and a sack half the time. The statue stands on Medusa's square, so you reach it by killing her first; break it with force bolt or a pick-axe. The shield is cursed and +0.
