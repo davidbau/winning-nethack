@@ -150,7 +150,7 @@ var PriceId = (function () {
       var C = D.classes[ck], cw = q.cls === 'any' ? D.classProb[ck] / 100 : 1, gp = ck === 'gem' ? gemProbs(D, q.lev) : null, tot = C.total;
       if (gp) { tot = 0; D.gems.items.forEach(function (it) { tot += gp[it[4]]; }); }
       C.items.forEach(function (it) {
-        var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], pool = it[7], hint = it[8], w, own = lookStr(ck, desc, mat);
+        var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], pool = it[7], hint = it[8], hid = it[9] || [], w, own = lookStr(ck, desc, mat);
         if (gp) prob = gp[otyp];
         if (!prob) return;
         w = cw * prob / tot;
@@ -160,7 +160,7 @@ var PriceId = (function () {
         function push(nm, wt, spe, askv, offerv, look) {
           /* a shopkeeper with no cash offers credit instead: nine tenths, at least 1 (shk.c sellobj) */
           if (q.credit) offerv = offerv.map(function (v) { return { price: v.price > 0 ? Math.floor(v.price * 9 / 10) + (v.price <= 1 ? 1 : 0) : 0, prob: v.prob, text: v.text }; });
-          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, otyp: otyp });
+          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, hid: hid, otyp: otyp });
         }
         if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
           var offers = [0, 1, 2].map(function (k) { return { price: gemOffer(otyp, D.gems.firstReal, k, qty), prob: 1 / 3, text: '3 to 8 each' }; });
@@ -189,7 +189,7 @@ var PriceId = (function () {
     if (!sub) return true;
     var s = sub.toLowerCase();
     if (fullName(e.cls, e.name).toLowerCase().indexOf(s) >= 0) return true;
-    if (byHint && (e.hint || '').toLowerCase().indexOf(s) >= 0) return true;
+    if (byHint && ((e.hint || '') + ' ' + (e.hid || []).join(' ')).toLowerCase().indexOf(s) >= 0) return true;
     return e.looks.some(function (l) { return l.toLowerCase().indexOf(s) >= 0; });
   }
   /* q adds: price (0 or NaN for none), sub (appearance or name fragment).

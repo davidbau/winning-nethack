@@ -127,12 +127,19 @@ def main():
         if ck == 'scroll' and o['name'] in CONFUSED: h = (h + ' Confused: ' + CONFUSED[o['name']]).strip()
         c = CURSED.get(ck + ':' + o['name'], '')
         return (h + ' ' + c).strip()
+    def split_hint(o):
+        """scroll effects (Read:, Confused:) are not listed by default; they are searchable"""
+        h = hint(o)
+        if o['cls'] != 'scroll': return h, []
+        hid = re.findall(r'(?:Read|Confused): .*?\.(?= |$)', h)
+        for x in hid: h = h.replace(x, '')
+        return re.sub(r'\s+', ' ', h).strip(), hid
     classes = {}
     for ck in ['scroll', 'potion', 'wand', 'ring', 'amulet', 'spellbook', 'armor', 'tool', 'gem', 'weapon', 'food']:
         allc = [o for o in objs if o['cls'] == ck and o['i'] >= 1 and not o['name'].startswith('generic')]
         total = sum(o['prob'] for o in allc)
         items = [[o['name'], o['desc'], o['prob'], o['cost'], o['i'], matname(o), slot[o['name']] if ck == 'armor' else '',
-                  pool_of.get((ck, o['name']), ''), hint(o)]
+                  pool_of.get((ck, o['name']), ''), split_hint(o)[0], split_hint(o)[1]]
                  for o in allc if o['name'] and (o['prob'] or (ck == 'gem' and o['desc']))]
         classes[ck] = dict(total=total, items=items)
     gems_all = [[o['name'], o['desc'], o['prob'], o['cost'], o['i'], matname(o)] for o in objs if o['cls'] == 'gem' and o['i'] >= 1
