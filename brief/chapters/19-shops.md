@@ -66,7 +66,7 @@ A few players use more devious financial thievery. If you drop a bag with gold i
 
 The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 8 to 25 rounds early in the game, around Dlvl 2 to 7, and mint 6,000 to 77,000 credit.
 
-It is rare among winners, and it takes dozens of turns of the same keystrokes. Do not plan an early game around it.
+It is rare among winners, and it takes dozens of repetitive turns. Most find it not worth the tedium.
 
 {{scene:credit-cloning}}
 
