@@ -7648,7 +7648,10 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
   function nameOf(e){var n=PriceId.fullName(e.cls,e.name);
     if(st.cls&&!st.sub)n=e.name;
     n=n.replace(/^worthless piece of /,'worthless ');
-    return (e.spe?'+'+e.spe+' ':'')+esc(n)+(e.look?' <span class="pi-note">('+esc(e.look)+')</span>':'')+(e.minLev>1?' <span class="pi-note">(Dlvl '+e.minLev+'+)</span>':'');}
+    var shown=e.look;
+    if(!shown&&st.sub){var s=st.sub.trim().toLowerCase();/* matched through an appearance it might have: say which */
+      if(s&&PriceId.fullName(e.cls,e.name).toLowerCase().indexOf(s)<0)shown=(e.looks.filter(function(l){return l.toLowerCase().indexOf(s)>=0;})[0]||'');}
+    return (e.spe?'+'+e.spe+' ':'')+esc(n)+(shown?' <span class="pi-note">('+esc(shown)+')</span>':'')+(e.minLev>1?' <span class="pi-note">(Dlvl '+e.minLev+'+)</span>':'');}
   function row(e,price,chance){
     return '<tr><td>'+nameOf(e)+(chance?' <span class="pi-note">('+pct(e.p)+')</span>':'')+(e.hint?'<span class="pi-h">'+esc(e.hint)+'</span>':'')+'</td>'+
       '<td class="pi-n">'+cell(e.ask,'ask',st.mode!='sell'?price:-1)+'</td><td class="pi-n">'+cell(e.offer,'offer',st.mode!='buy'?price:-1)+'</td></tr>';}
