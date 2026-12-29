@@ -32,6 +32,7 @@
 .priceid .pi-it{white-space:nowrap}
 .priceid .pi-it span{color:#6b6358}
 .priceid input[type=text]{font:inherit;font-size:15px;padding:2px 6px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;width:13em;max-width:100%}
+.priceid .pi-more{font:inherit;font-size:14px;padding:2px 8px;border:1px solid #c4a882;background:#f5f0e8;color:#6b2c2c;cursor:pointer;border-radius:3px}
 .priceid .pi-dim{opacity:.4}
 .priceid .pi-h{display:block;color:#6b6358;font-size:13px;line-height:1.3;margin-top:1px}
 .priceid td.pi-n{white-space:nowrap;width:5.5em}
@@ -49,7 +50,7 @@
   var D=/*DATA*/null, root=document.getElementById('priceid');
   var CL=[['scroll','Scroll'],['potion','Potion'],['wand','Wand'],['ring','Ring'],['amulet','Amulet'],['spellbook','Spellbook'],['armor','Armor'],['weapon','Weapon'],['tool','Tool'],['gem','Gem'],['any','Any']];
   var LOOK=[['none','Ordinary'],['tourist','Tourist under XL 15'],['dunce','Dunce cap on'],['shirt','Shirt showing']];
-  var st={mode:'buy',cls:'scroll',price:'133',cha:12,look:'none',qty:1,lev:5,sub:''};
+  var st={more:false,mode:'buy',cls:'scroll',price:'133',cha:12,look:'none',qty:1,lev:5,sub:''};
   var out=document.getElementById('pi-out'),r0=document.getElementById('pi-r0'),r1=document.getElementById('pi-r1'),r2=document.getElementById('pi-r2'),priceBox=null;
   function mk(t,a,c){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(c)e.textContent=c;return e;}
   function lab(text,ctl){var l=mk('label',{});l.appendChild(document.createTextNode(text+' '));l.appendChild(ctl);return l;}
@@ -71,12 +72,12 @@
     r0.appendChild(lab('Class',sel(CL,'cls',function(){build();})));
     r1.appendChild(lab('Price',priceCtl()));
     r1.appendChild(sel([['buy','Buying'],['sell','Selling']],'mode',function(){build();}));
-    var s=mk('input',{type:'text',placeholder:'appearance or name',autocomplete:'off',spellcheck:'false','aria-label':'Part of an appearance or name'});s.value=st.sub;s.oninput=function(){st.sub=s.value;render();};
+    var s=mk('input',{type:'text',placeholder:'appearance or name',autocomplete:'off',spellcheck:'false','aria-label':'Part of an appearance or name'});s.value=st.sub;s.oninput=function(){st.sub=s.value;st.more=false;render();};
     r1.appendChild(s);
     r2.appendChild(lab('Charisma',num('cha',3,25,'pi-cha')));
     r2.appendChild(lab('You look like',sel(LOOK,'look')));
     if(st.mode=='sell')r2.appendChild(lab('Number sold',num('qty',1,1000)));
-    if(st.cls=='gem'||st.cls=='any')r2.appendChild(lab('Shop level',num('lev',1,50,'pi-cha')));
+    r2.appendChild(lab('Dungeon level',num('lev',1,50,'pi-cha')));
     render();
   }
   function pct(p){var v=100*p;return v>=10?Math.round(v)+'%':v>=1?(Math.round(v*10)/10)+'%':v>0?'<1%':'0%';}
@@ -95,29 +96,28 @@
     if(st.cls!='any'&&!st.sub)n=e.name;
     n=n.replace(/^worthless piece of /,'worthless ');
     return (e.spe?'+'+e.spe+' ':'')+esc(n)+(e.look?' <span class="pi-note">('+esc(e.look)+')</span>':'');}
-  function row(e,price,chance,max){
-    return '<tr>'+(chance?'<td class="pi-p"><span class="pi-bar" style="width:'+Math.max(2,Math.round(44*e.p/max))+'px"></span>'+pct(e.p)+'</td>':'')+
-      '<td>'+nameOf(e)+(e.hint?'<span class="pi-h">'+esc(e.hint)+'</span>':'')+'</td>'+
+  function row(e,price,chance){
+    return '<tr><td>'+nameOf(e)+(chance?' <span class="pi-note">('+pct(e.p)+')</span>':'')+(e.hint?'<span class="pi-h">'+esc(e.hint)+'</span>':'')+'</td>'+
       '<td class="pi-n">'+cell(e.ask,'ask',st.mode=='buy'?price:-1)+'</td><td class="pi-n">'+cell(e.offer,'offer',st.mode=='sell'?price:-1)+'</td></tr>';}
   function render(){
     var s=settings(),price=Math.round(+st.price)||0,h='',R,f=PriceId.chaFactor(s.cha),fs=f[0]+'/'+f[1];
     s.price=price;R=PriceId.lookup(D,s);
     var offerHead=s.qty>1&&st.mode=='sell'?'Offer (for '+s.qty+')':'Offer';
-    function table(rows,chance){var o='<table><tr>'+(chance?'<th>Chance</th>':'')+'<th>Could be</th><th>Price</th><th>'+offerHead+'</th></tr>',max=rows.length?rows[0].p:1;
-      rows.forEach(function(e){o+=row(e,price,chance,max);});return o+'</table>';}
+    function table(rows,chance){var o='<table><tr><th>Could be'+(chance?' (chance)':'')+'</th><th>Price</th><th>'+offerHead+'</th></tr>';
+      rows.forEach(function(e){o+=row(e,price,chance);});return o+'</table>';}
+    function more(rows,chance,n){var shown=st.more?rows:rows.slice(0,n),o=table(shown,chance);
+      if(rows.length>n)o+='<p class="pi-note"><button type="button" class="pi-more">'+(st.more?'Show fewer':'Show '+(rows.length-n)+' more')+'</button></p>';return o;}
     var dim=false;
     if(!price&&!s.sub){h='<p class="pi-sum">Enter a price, or part of an appearance or name.</p>';}
     else if(!price){
       if(!R.list.length)h='<p class="pi-sum">Nothing has a name or appearance containing \u201c'+esc(s.sub)+'\u201d.</p>';
-      else{h='<p class="pi-sum">Every item whose name or appearance contains \u201c'+esc(s.sub)+'\u201d, dearest first.</p>'+table(R.list.slice(0,15),false);
-        if(R.list.length>15)h+='<p class="pi-note">And '+(R.list.length-15)+' more.</p>';}
+      else{h='<p class="pi-sum">Every item whose name or appearance contains \u201c'+esc(s.sub)+'\u201d, dearest first.</p>'+more(R.list,false,3);}
     } else if(R.rows.length){
       var rows=R.rows;
       h+='<p class="pi-sum">'+(st.mode=='buy'?(f[0]==f[1]?'Charisma '+s.cha+' leaves the base as it is':'Charisma '+s.cha+' scales the base by '+fs)+(s.extra?', and the extra third applies':'')+'.':'He pays half the base'+(s.extra?' (a third for you)':'')+'.')+'</p>';
-      h+=table(rows.slice(0,15),true);
-      if(rows.length>15)h+='<p class="pi-note">And '+(rows.length-15)+' more, each under '+pct(rows[14].p)+'.</p>';
-      h+='<p class="pi-note">Chance is the share of everything that could produce this price, counting how common each item is. A price in parentheses is the unlikely one: (1/4) is the one in four that is charged a third more or paid a third less. '+(st.mode=='sell'?'He may pay less if his purse is short, or offer credit at nine tenths.':'')+'</p>';
-      if(R.gemLevels&&R.gemLevels.length)h+='<p class="pi-note">'+R.gemLevels.map(function(g){return g.name+' is not stocked at shop level '+s.lev+'; it needs level '+g.lev+' or deeper';}).join('. ')+'.</p>';
+      h+=more(rows,true,3);
+      h+='<p class="pi-note">The chance is the share of everything that could produce this price, counting how common each item is. A price in parentheses is the unlikely one: (1/4) is the one in four that is charged a third more or paid a third less. '+(st.mode=='sell'?'He may pay less if his purse is short, or offer credit at nine tenths.':'')+'</p>';
+      if(R.gemLevels&&R.gemLevels.length)h+='<p class="pi-note">'+R.gemLevels.map(function(g){return g.name+' is not stocked at dungeon level '+s.lev+'; it needs level '+g.lev+' or deeper';}).join('. ')+'.</p>';
     } else if(s.sub&&R.near&&R.near.length){
       dim=true;
       h+='<p class="pi-sum">Nothing with \u201c'+esc(s.sub)+'\u201d fits '+price+' here. '+(R.nearTotal>3?'The closest '+(st.mode=='buy'?'prices':'offers')+':':'It sells at:')+'</p>'+table(R.near,false);
@@ -125,10 +125,11 @@
       h='<p class="pi-sum">Nothing has a name or appearance containing \u201c'+esc(s.sub)+'\u201d.</p>';
     } else {
       h='<p class="pi-sum">No unidentified '+(st.cls=='any'?'object':st.cls)+' '+(st.mode=='buy'?'is quoted':'draws an offer of')+' '+price+' at these settings.</p><p class="pi-note">Check Charisma, the extra third, '+(st.mode=='sell'?'the number sold, ':'')+'and whether the type is already identified (an identified type shows its name).'+
-        (R.gemLevels&&R.gemLevels.length?' '+R.gemLevels.map(function(g){return g.name+' needs shop level '+g.lev+' or deeper.';}).join(' '):'')+'</p>';
+        (R.gemLevels&&R.gemLevels.length?' '+R.gemLevels.map(function(g){return g.name+' needs dungeon level '+g.lev+' or deeper.';}).join(' '):'')+'</p>';
     }
     if(priceBox)priceBox.className=priceBox.className.replace(/ ?pi-dim/,'')+(dim?' pi-dim':'');
     out.innerHTML=h;
+    var mb=out.querySelector('.pi-more');if(mb)mb.onclick=function(){st.more=!st.more;render();};
   }
   build();
 })();
