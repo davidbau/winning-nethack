@@ -10,27 +10,8 @@ def add(cls, d):
         H[cls + ':' + k] = v
 
 add('scroll', {
-    'enchant armor': 'Read: a worn piece of armor glows silver.',
-    'destroy armor': 'Read: a piece of your armor crumbles to dust.',
-    'confuse monster': 'Read: your hands begin to glow red.',
-    'scare monster': 'Monsters flee if you stand on it. It can turn to dust when picked up. Read: you hear maniacal laughter, in the distance or close by, and monsters you can see flee.',
-    'remove curse': 'Read: you feel like someone is helping you.',
-    'enchant weapon': 'Read: your wielded weapon glows blue.',
-    'create monster': 'Read: a monster appears next to you.',
-    'taming': 'Read: monsters next to you become pets.',
-    'genocide': 'Read: asks which kind of monster to wipe out.',
-    'light': 'Read: the area around you lights up.',
-    'teleportation': 'Read: you jump to a random spot on the level.',
-    'gold detection': 'Read: gold on the level is shown.',
-    'food detection': 'Read: food on the level is shown.',
-    'identify': 'Read: asks what to identify. The most common scroll.',
-    'magic mapping': 'Read: the map of the level appears.',
-    'amnesia': 'Read: you forget part of the map and some identifications.',
-    'fire': 'Read: it bursts into flame.',
-    'earth': 'Read: boulders fall around you.',
-    'punishment': 'Read: a ball and chain are fastened to you.',
-    'charging': 'Read: asks what to charge.',
-    'stinking cloud': 'Read: asks where to put the cloud.',
+    'scare monster': 'Monsters flee if you stand on it. It can turn to dust when picked up.',
+    'identify': 'The most common scroll.',
     'blank paper': 'Unlabeled. Always looks the same.',
 })
 add('potion', {
@@ -224,24 +205,23 @@ VAPOR = {
     'gain ability': 'A cursed one: "Ulch! That potion smells terrible!"',
     'restore ability': 'A cursed one: "Ulch! That potion smells terrible!"',
 }
-# What reading a scroll does while you are confused (src/read.c)
+# Effects of reading a scroll, searchable but not listed unless a search matches them (src/read.c)
+READ = {
+    'enchant armor': 'armor glows silver', 'destroy armor': 'armor crumbles to dust', 'confuse monster': 'hands glow red',
+    'scare monster': 'maniacal laughter', 'remove curse': 'feel like someone is helping you', 'enchant weapon': 'weapon glows blue',
+    'create monster': 'a monster appears', 'taming': 'nearby monsters turn friendly', 'genocide': 'asks what to genocide',
+    'light': 'area lights up', 'teleportation': 'teleports you to a random spot', 'gold detection': 'gold is shown',
+    'food detection': 'food is shown', 'identify': 'asks what to identify', 'magic mapping': 'map appears',
+    'amnesia': 'forget the map and some identifications', 'fire': 'bursts into flame', 'earth': 'boulders fall',
+    'punishment': 'ball and chain', 'charging': 'asks what to charge', 'stinking cloud': 'asks where to put the cloud',
+    'blank paper': 'seems to be blank',
+}
 CONFUSED = {
-    'enchant armor': 'your armor is covered by a shimmering golden shield and cannot rust.',
-    'destroy armor': 'your armor glows purple and loses any rustproofing.',
-    'enchant weapon': 'your weapon is covered by a shimmering golden shield and cannot rust.',
-    'confuse monster': 'your hands glow purple and you grow more confused.',
-    'remove curse': 'you feel in touch with the Universal Oneness; items change between cursed and uncursed at random.',
-    'create monster': 'acid blobs appear.',
-    'earth': 'rocks fall instead of boulders.',
-    'light': 'a yellow light appears and explodes, blinding you (a black light if cursed).',
-    'charging': 'you feel charged up: your magic energy is restored.',
-    'fire': 'a little water around you vaporizes, or you burn your hands.',
-    'genocide': 'you create monsters instead of wiping them out.',
-    'gold detection': 'traps are shown instead of gold.',
-    'identify': 'it identifies only itself.',
-    'magic mapping': '"Unfortunately, you can\'t grasp the details": the map is scrambled.',
-    'scare monster': 'you hear sad wailing instead, and monsters you can see wake up and lose their fear.',
-    'taming': 'the effect reaches five squares around you.',
-    'teleportation': 'you are teleported to another level.',
-    'punishment': 'you feel guilty, and no ball and chain appear.',
+    'enchant armor': 'armor gets a golden shield (rustproof)', 'destroy armor': 'armor glows purple, loses rustproofing',
+    'enchant weapon': 'weapon gets a golden shield (rustproof)', 'confuse monster': 'hands glow purple',
+    'remove curse': 'feel in touch with the Universal Oneness', 'create monster': 'acid blobs', 'earth': 'rocks instead of boulders',
+    'light': 'yellow light explodes', 'charging': 'restores magic energy', 'fire': 'water vaporizes or burns your hands',
+    'genocide': 'creates monsters instead', 'gold detection': 'shows traps', 'identify': 'identifies only itself',
+    'magic mapping': 'map is scrambled', 'scare monster': 'sad wailing', 'taming': 'five-square reach',
+    'teleportation': 'teleports you to another level', 'punishment': 'feel guilty, no ball and chain',
 }

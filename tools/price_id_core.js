@@ -185,12 +185,18 @@ var PriceId = (function () {
     });
     return out;
   }
+  /* the name or an appearance contains the text */
+  function identity(e, sub) {
+    var s = sub.toLowerCase();
+    return fullName(e.cls, e.name).toLowerCase().indexOf(s) >= 0 || e.looks.some(function (l) { return l.toLowerCase().indexOf(s) >= 0; });
+  }
+  /* hidden effects (a scroll's Read and Confused lines) are always searched; the clue text only when byHint */
   function matches(e, sub, byHint) {
     if (!sub) return true;
     var s = sub.toLowerCase();
-    if (fullName(e.cls, e.name).toLowerCase().indexOf(s) >= 0) return true;
-    if (byHint && ((e.hint || '') + ' ' + (e.hid || []).join(' ')).toLowerCase().indexOf(s) >= 0) return true;
-    return e.looks.some(function (l) { return l.toLowerCase().indexOf(s) >= 0; });
+    if (identity(e, s)) return true;
+    if ((e.hid || []).join(' ').toLowerCase().indexOf(s) >= 0) return true;
+    return !!byHint && (e.hint || '').toLowerCase().indexOf(s) >= 0;
   }
   /* q adds: price (0 or NaN for none), sub (appearance or name fragment).
      returns {rows (fit the price, chance p each), near (closest items when nothing fits), list (price empty: everything matching)} */
@@ -240,6 +246,6 @@ var PriceId = (function () {
     }
     return Object.keys(need).map(function (n) { return { name: n, lev: need[n] }; });
   }
-  return { entries: entries, lookup: lookup, fullName: fullName, spePmf: spePmf, scale: scale, chaFactor: chaFactor, buyQuote: buyQuote, sellOffer: sellOffer, gemOffer: gemOffer, glassQuote: glassQuote, candidates: candidates, gemProbs: gemProbs };
+  return { identity: identity, entries: entries, lookup: lookup, fullName: fullName, spePmf: spePmf, scale: scale, chaFactor: chaFactor, buyQuote: buyQuote, sellOffer: sellOffer, gemOffer: gemOffer, glassQuote: glassQuote, candidates: candidates, gemProbs: gemProbs };
 })();
 if (typeof module !== 'undefined') module.exports = PriceId;
