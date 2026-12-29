@@ -11,7 +11,7 @@ usage: python3 tools/price_id_build.py [path to nethack-c/upstream]
 """
 import json, os, re, subprocess, sys, tempfile, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from price_id_hints import H as HINTS
+from price_id_hints import H as HINTS, CURSED
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream'
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -121,7 +121,9 @@ def main():
             if o['bimanual']: bits.append('two-handed')
             if o['hitbon']: bits.append('%+d to hit' % o['hitbon'])
             return ', '.join(b for b in bits if b) + '.'
-        return HINTS.get(ck + ':' + o['name'], '')
+        h = HINTS.get(ck + ':' + o['name'], '')
+        c = CURSED.get(ck + ':' + o['name'], '')
+        return (h + ' ' + c).strip()
     classes = {}
     for ck in ['scroll', 'potion', 'wand', 'ring', 'amulet', 'spellbook', 'armor', 'tool', 'gem', 'weapon', 'food']:
         allc = [o for o in objs if o['cls'] == ck and o['i'] >= 1 and not o['name'].startswith('generic')]

@@ -91,7 +91,7 @@ add('ring', {
     'invisibility': 'Put on: you cannot see yourself (unless you see invisible).',
     'see invisible': 'Put on: if you are invisible, you see yourself.',
     'conflict': 'Put on: nearby monsters and pets attack each other. Drains Power.',
-    'hunger': 'Hunger rises quickly. Often cursed.',
+    'hunger': 'Hunger rises quickly.',
     'aggravate monster': 'Wakes monsters.',
     'teleportation': 'You teleport at random.',
     'polymorph': 'You change shape at random.',
@@ -113,13 +113,13 @@ add('armor', {
     'cornuthaum': 'Helps a Wizard see further; others lose Charisma.',
     'dunce cap': 'It sticks to your head and sets Intelligence and Wisdom to 6.',
     'helm of brilliance': 'Worn: Intelligence and Wisdom change by its enchantment.',
-    'helm of opposite alignment': 'Worn: "Your mind oscillates briefly." It curses itself and flips your alignment.',
+    'helm of opposite alignment': 'Worn: "Your mind oscillates briefly." It flips your alignment, and the curse keeps it on.',
     'helm of telepathy': 'Blind, you sense monsters.',
     'cloak of protection': 'Worn: armor class improves by 3 plus enchantment, more than any other cloak.',
     'cloak of invisibility': 'Worn: you cannot see yourself (unless you see invisible).',
     'cloak of magic resistance': 'Armor class improves by 1.',
     'cloak of displacement': 'Monsters sometimes attack where they think you are.',
-    'gauntlets of fumbling': 'Worn: you trip now and then. Usually cursed.',
+    'gauntlets of fumbling': 'Worn: you trip now and then.',
     'gauntlets of power': 'Worn: Strength becomes 25.',
     'gauntlets of dexterity': 'Worn: Dexterity changes by its enchantment.',
     'speed boots': 'Worn: "You feel yourself speed up."',
@@ -127,8 +127,8 @@ add('armor', {
     'jumping boots': 'Worn: the #jump command works.',
     'elven boots': 'Worn: "You walk very quietly."',
     'kicking boots': 'Kicks hit hard.',
-    'fumble boots': 'Worn: you trip now and then. Usually cursed.',
-    'levitation boots': 'Worn: you float up. A cursed pair will not come off.',
+    'fumble boots': 'Worn: you trip now and then.',
+    'levitation boots': 'Worn: you float up, and a cursed pair will not come off.',
     'shield of reflection': 'Rays bounce off you.',
 })
 add('tool', {
@@ -154,8 +154,22 @@ add('tool', {
 })
 add('gem', {
     'luckstone': 'Carrying it keeps your luck from fading.',
-    'loadstone': 'Very heavy, and a cursed one cannot be dropped. Kick it to test.',
+    'loadstone': 'Very heavy, and being cursed it cannot be dropped. Kick it to test.',
     'touchstone': 'Rub gems on it to tell real ones from glass.',
     'flint': 'Light, and good sling ammunition.',
 })
 SCHOOLS = {}  # filled by the build from the C constants
+
+# Chance an item is generated cursed, where it is high (src/mkobj.c mksobj): 90% for the types the code curses unless a
+# 1-in-10 roll spares them (rings, amulets, armor), always for the loadstone, 43% for the six rings with plusses (a simulation
+# of the blessorcurse(3), enchantment and negative-ring rules), 25% for blessorcurse(2) on magic lamps and crystal balls.
+CURSED = {}
+for k in ('ring:teleportation', 'ring:polymorph', 'ring:aggravate monster', 'ring:hunger', 'amulet:amulet of strangulation',
+          'amulet:amulet of change', 'amulet:amulet of restful sleep', 'armor:fumble boots', 'armor:levitation boots',
+          'armor:helm of opposite alignment', 'armor:gauntlets of fumbling'):
+    CURSED[k] = 'Cursed 90% of the time.'
+for k in ('adornment', 'gain strength', 'gain constitution', 'increase accuracy', 'increase damage', 'protection'):
+    CURSED['ring:' + k] = 'Cursed 43% of the time.'
+CURSED['gem:loadstone'] = 'Always cursed.'
+CURSED['tool:magic lamp'] = 'Cursed 25% of the time.'
+CURSED['tool:crystal ball'] = 'Cursed 25% of the time.'
