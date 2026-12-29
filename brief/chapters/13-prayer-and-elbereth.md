@@ -18,7 +18,8 @@ Cross-check: Companion 3b089ac, Divine Relations, lines 4599–4610. -->
 
 Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
 
-After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
+<!-- 2026-12-29 data/ybccheck-items.md: lycanthropy cured by prayer in 12 ascender, 10 near and 18 ordinary games; prayers within 500 turns of a previous prayer: ordinary 38 with 10 bad (26%), ascenders 0 of 28, near-ascenders 1 of 23; pray.c angrygods ('Thou art arrogant', 'relearn thy lessons'). -->
+After a successful prayer, allow about 1,000 turns before the next. That includes a prayer that cured lycanthropy, which is how almost everyone cures it. Ordinary players who prayed again within 500 turns were punished one time in four; strong players almost never did it. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
 
 Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 

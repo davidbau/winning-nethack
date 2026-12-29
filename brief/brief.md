@@ -3118,7 +3118,8 @@ Cross-check: Companion 3b089ac, Divine Relations, lines 4599–4610. -->
 
 Five HP or fewer counts as serious trouble. So does having at most a fifth of your maximum at levels 1–5, a sixth at 6–13, a seventh at 14–21, an eighth at 22–29 or a ninth at 30. For this calculation, count at most 15 maximum HP per experience level.
 
-After a successful prayer, allow about 1,000 turns before the next. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
+<!-- 2026-12-29 data/ybccheck-items.md: lycanthropy cured by prayer in 12 ascender, 10 near and 18 ordinary games; prayers within 500 turns of a previous prayer: ordinary 38 with 10 bad (26%), ascenders 0 of 28, near-ascenders 1 of 23; pray.c angrygods ('Thou art arrogant', 'relearn thy lessons'). -->
+After a successful prayer, allow about 1,000 turns before the next. That includes a prayer that cured lycanthropy, which is how almost everyone cures it. Ordinary players who prayed again within 500 turns were punished one time in four; strong players almost never did it. Bad Luck or an angry god can spoil even a well-timed prayer. In Gehennom your god can’t help you.
 
 Cavemen, Priests, Tourists, Valkyries and Wizards begin with alignment 0. At 0 with ordinary Luck, even a timely prayer in serious trouble has only an even chance of help. Build up some alignment by killing hostile monsters while you’re healthy.
 
@@ -4787,6 +4788,10 @@ A shopkeeper pays half the base price for something you have identified. For a g
 ### Shops are not where the money comes from
 
 Honest sales are about 5% of the new gold a strong player picks up, and 6% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 23 were bought and 3 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
+
+A leprechaun can only take gold you carry loose, or gold on the square you stand on. Gold inside a sack or bag is safe. More than half of ascenders stash gold in a container at some point, and more than half of strong players end the game with their gold in one. Put your gold in a container before you walk into a leprechaun.
+
+<!-- 2026-12-29 steal.c (gold stolen only from your square or from the top-level gold stack in inventory; containers are never opened); data/ybccheck-items.md: 55% of ascender, 44% of near-ascender and 29% of ordinary games ever stash gold in a container; 54% of strong players end with gold in a container; leprechaun hits in about 22% of games; a stash cuts exposure (gold carried in 48% of hits after a stash against 76% before), not the size of a theft. -->
 
 ### Pet thefts: one game in four {#the-pet-walks-out-with-it}
 
@@ -7177,7 +7182,8 @@ To rustproof a favorite piece of iron armor, read a non-cursed scroll of enchant
 
 ### Test cheap armor before you wear it
 
-About 2 to 3% of untested pieces found on the floor and worn turned out cursed. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
+<!-- 2026-12-29 replaced 'About 2 to 3% of untested pieces ... turned out cursed': that figure (11 of 506, 16 of 509) counted only pieces whose curse had already shown in the log. mkobj.c: about 15.6% of random armor generated cursed (12.3% ordinary types, about 90% fumble boots, levitation boots, gauntlets of fumbling, helm of opposite alignment); random boots 27%; 74% of cursed pieces also have a minus sign. Untested pieces showed a minus on 3.0% (ascenders) and 5.5% (near-ascenders): data/ybccheck-items.md. The agent figure of about 10% (173 of 1,735) sits between. -->
+About one random armor piece in six is cursed, and boots of unknown kind one in four. Most cursed pieces also have a minus sign. Strong players who wore floor pieces untested still found one in twenty or so cursed in plain sight. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". The absence of the message proves less than its presence. To uncurse armor you have, see [Holy water](#holy-water).
 
 Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is normal.
 

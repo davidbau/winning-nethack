@@ -46,6 +46,10 @@ A shopkeeper pays half the base price for something you have identified. For a g
 
 Honest sales are about 5% of the new gold a strong player picks up, and 6% of what ends up with a temple priest. Shops are a small route to the final kit too: of 2,301 armor pieces worn at the end, 23 were bought and 3 were pet thefts, against 185 wished for. The big sources are vaults, Fort Ludios, floor piles and monster drops: see [Vaults](#vaults).
 
+A leprechaun can only take gold you carry loose, or gold on the square you stand on. Gold inside a sack or bag is safe. More than half of ascenders stash gold in a container at some point, and more than half of strong players end the game with their gold in one. Put your gold in a container before you walk into a leprechaun.
+
+<!-- 2026-12-29 steal.c (gold stolen only from your square or from the top-level gold stack in inventory; containers are never opened); data/ybccheck-items.md: 55% of ascender, 44% of near-ascender and 29% of ordinary games ever stash gold in a container; 54% of strong players end with gold in a container; leprechaun hits in about 22% of games; a stash cuts exposure (gold carried in 48% of hits after a stash against 76% before), not the size of a theft. -->
+
 ### Pet thefts: one game in four {#the-pet-walks-out-with-it}
 
 About one game in four where the pet goes into a shop ends with it carrying something out. Most thefts are on Dlvl 2 to 4, at experience level 2 or 3. The loot is mostly scrolls and armor, then food, potions and spellbooks. One player pulled it off ten times in one game.
