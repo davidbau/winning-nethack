@@ -14843,5 +14843,238 @@
     "name": "fire ant"
    }
   ]
+ },
+ "actions_screen": {
+  "before_T10000": {
+   "nao": {
+    "strong": {
+     "sandwich": {
+      "melee, same or unknown": 30,
+      "melee, weaker side": 15,
+      "melee, stronger side": 8,
+      "wait/other": 2,
+      "pray": 1,
+      "step": 1,
+      "zap": 1,
+      "read": 1,
+      "elbereth": 1
+     },
+     "boxed_open": {
+      "melee, same or unknown": 14,
+      "melee, stronger side": 9,
+      "melee, weaker side": 6,
+      "zap": 3,
+      "apply": 2,
+      "step": 2,
+      "wait/other": 2,
+      "stairs": 1,
+      "pray": 1
+     }
+    },
+    "ordinary": {
+     "sandwich": {
+      "melee, same or unknown": 48,
+      "melee, weaker side": 30,
+      "melee, stronger side": 28,
+      "zap": 9,
+      "wait/other": 3,
+      "apply": 2,
+      "step": 2,
+      "read": 1,
+      "throw": 1
+     },
+     "boxed_open": {
+      "melee, stronger side": 13,
+      "melee, same or unknown": 13,
+      "throw": 10,
+      "wait/other": 9,
+      "zap": 7,
+      "melee, weaker side": 5,
+      "quaff": 2,
+      "elbereth": 2,
+      "step": 2,
+      "read": 2,
+      "pray": 1
+     }
+    }
+   },
+   "ybc_p32": {
+    "ybc_p32": {
+     "sandwich": {
+      "melee, same or unknown": 15,
+      "wait/other": 9,
+      "elbereth": 8,
+      "melee, weaker side": 2,
+      "melee, stronger side": 1
+     },
+     "boxed_open": {
+      "elbereth": 7,
+      "melee, same or unknown": 3,
+      "melee, stronger side": 1
+     }
+    }
+   }
+  },
+  "all_turns": {
+   "nao": {
+    "strong": {
+     "sandwich": {
+      "step": 500,
+      "melee, weaker side": 245,
+      "melee, stronger side": 230,
+      "melee, same or unknown": 229,
+      "zap": 80,
+      "wait/other": 60,
+      "apply": 54,
+      "stairs": 5,
+      "read": 4,
+      "pray": 3,
+      "throw": 3,
+      "quaff": 2,
+      "elbereth": 1
+     },
+     "boxed_open": {
+      "melee, weaker side": 720,
+      "melee, stronger side": 438,
+      "melee, same or unknown": 292,
+      "step": 260,
+      "zap": 175,
+      "apply": 126,
+      "wait/other": 126,
+      "quaff": 20,
+      "read": 6,
+      "elbereth": 5,
+      "stairs": 3,
+      "pray": 3,
+      "throw": 1
+     }
+    },
+    "ordinary": {
+     "sandwich": {
+      "melee, same or unknown": 77,
+      "melee, stronger side": 47,
+      "melee, weaker side": 40,
+      "zap": 12,
+      "wait/other": 6,
+      "throw": 6,
+      "step": 4,
+      "apply": 2,
+      "read": 1
+     },
+     "boxed_open": {
+      "melee, stronger side": 17,
+      "throw": 10,
+      "melee, same or unknown": 10,
+      "wait/other": 9,
+      "zap": 7,
+      "melee, weaker side": 7,
+      "quaff": 2,
+      "elbereth": 2,
+      "step": 2,
+      "read": 2,
+      "pray": 1
+     }
+    }
+   },
+   "ybc_p32": {
+    "ybc_p32": {
+     "sandwich": {
+      "melee, same or unknown": 16,
+      "elbereth": 10,
+      "wait/other": 10,
+      "melee, stronger side": 8,
+      "melee, weaker side": 5
+     },
+     "boxed_open": {
+      "elbereth": 7,
+      "melee, same or unknown": 3,
+      "melee, stronger side": 1,
+      "wait/other": 1
+     }
+    }
+   }
+  }
+ },
+ "actions_ybc_trace_before_T10000_no_floating_eye": {
+  "arc": {
+   "sandwich": {
+    "wait/other": 132,
+    "melee": 93,
+    "elbereth": 63,
+    "throw": 47,
+    "pray": 6,
+    "step": 4
+   },
+   "boxed_open": {
+    "wait/other": 36,
+    "elbereth": 31,
+    "melee": 19,
+    "stairs": 5,
+    "pray": 4,
+    "step": 1
+   }
+  },
+  "val": {
+   "sandwich": {
+    "wait/other": 353,
+    "throw": 271,
+    "melee": 109,
+    "elbereth": 54,
+    "step": 8,
+    "pray": 4,
+    "quaff": 2,
+    "zap": 2,
+    "read": 1
+   },
+   "boxed_open": {
+    "elbereth": 54,
+    "wait/other": 36,
+    "throw": 33,
+    "melee": 20,
+    "pray": 7,
+    "read": 3,
+    "step": 2,
+    "zap": 1,
+    "stairs": 1
+   }
+  }
+ },
+ "episodes_by_action_ybc_trace_all_turns_no_floating_eye": {
+  "arc": {
+   "neither": [
+    94,
+    5
+   ],
+   "elbereth": [
+    48,
+    5
+   ],
+   "attack only": [
+    53,
+    4
+   ],
+   "pray": [
+    6,
+    1
+   ]
+  },
+  "val": {
+   "attack only": [
+    254,
+    11
+   ],
+   "elbereth": [
+    94,
+    10
+   ],
+   "neither": [
+    246,
+    16
+   ],
+   "pray": [
+    11,
+    3
+   ]
+  }
  }
 }
