@@ -1,0 +1,4405 @@
+{
+ "mirror_melee": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": []
+ },
+ "mirror_any": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.6
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": []
+ },
+ "pet_killed": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.13,
+    0.08,
+    0.22
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 33,
+   "accounts_with": 30,
+   "share": 7.1,
+   "interval": [
+    5.1,
+    9.4
+   ],
+   "total": 48,
+   "median_among_with": 1,
+   "max": 4,
+   "per_1000_observed_turns": 0.013
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.09,
+    0.04,
+    0.14
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 10,
+   "accounts_with": 8,
+   "share": 3.6,
+   "interval": [
+    1.8,
+    5.9
+   ],
+   "total": 11,
+   "median_among_with": 1.0,
+   "max": 2,
+   "per_1000_observed_turns": 0.009
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.0,
+    0.1
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 13.0,
+   "interval": [
+    3.8,
+    25.0
+   ],
+   "total": 5,
+   "median_among_with": 1,
+   "max": 3,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.06,
+    0.02,
+    0.12
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 4,
+   "accounts_with": 4,
+   "share": 4.9,
+   "interval": [
+    1.2,
+    9.2
+   ],
+   "total": 4,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.006
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.07,
+    0.04,
+    0.1
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 21,
+   "accounts_with": 15,
+   "share": 3.2,
+   "interval": [
+    1.9,
+    4.8
+   ],
+   "total": 22,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.007
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "You hear the rumble of distant thunder...",
+   "You hear the rumble of distant thunder...distant thunder...",
+   "You hear the studio audience applaud!"
+  ]
+ },
+ "murderer": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.06,
+    0.03,
+    0.1
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 11,
+   "accounts_with": 11,
+   "share": 2.4,
+   "interval": [
+    1.4,
+    3.4
+   ],
+   "total": 21,
+   "median_among_with": 1,
+   "max": 5,
+   "per_1000_observed_turns": 0.006
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.04,
+    0.0,
+    0.12
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.0
+   ],
+   "total": 5,
+   "median_among_with": 5,
+   "max": 5,
+   "per_1000_observed_turns": 0.004
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.04,
+    0.01,
+    0.12
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 5,
+   "accounts_with": 5,
+   "share": 21.7,
+   "interval": [
+    8.7,
+    36.0
+   ],
+   "total": 7,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.004
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 0.5,
+   "interval": [
+    0.0,
+    0.9
+   ],
+   "total": 7,
+   "median_among_with": 1,
+   "max": 5,
+   "per_1000_observed_turns": 0.002
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "You murderer!"
+  ]
+ },
+ "peaceful_attack_kill": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.6
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.5
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "You kill the stone giant!",
+   "You kill the Green-elf!"
+  ]
+ },
+ "really_attack": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 5,
+   "accounts_with": 5,
+   "share": 1.1,
+   "interval": [
+    0.4,
+    1.8
+   ],
+   "total": 5,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.01,
+    0.04
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 8,
+   "accounts_with": 8,
+   "share": 1.2,
+   "interval": [
+    0.6,
+    1.9
+   ],
+   "total": 9,
+   "median_among_with": 1.0,
+   "max": 2,
+   "per_1000_observed_turns": 0.003
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "Really attack Gibbity Bibbity? [yn] (n)",
+   "Really attack the stone giant? [yn] (n)",
+   "Really attack the gnomish wizard? [yn] (n)"
+  ]
+ },
+ "cannibal": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 5,
+   "accounts_with": 5,
+   "share": 1.1,
+   "interval": [
+    0.4,
+    2.0
+   ],
+   "total": 5,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 4.3,
+   "interval": [
+    0.0,
+    11.5
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.01,
+    0.04
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 7,
+   "accounts_with": 6,
+   "share": 1.1,
+   "interval": [
+    0.4,
+    1.8
+   ],
+   "total": 7,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.002
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "You cannibal!"
+  ]
+ },
+ "unicorn_guilt": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.01,
+    0.04
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 7,
+   "accounts_with": 7,
+   "share": 1.5,
+   "interval": [
+    0.6,
+    2.4
+   ],
+   "total": 8,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 4.3,
+   "interval": [
+    0.0,
+    13.0
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.4
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "strong higher",
+  "examples": [
+   "You feel guilty..."
+  ]
+ },
+ "blind_mon": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 0.5,
+   "interval": [
+    0.1,
+    0.9
+   ],
+   "total": 3,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The blind floating eye cannot defend itself."
+  ]
+ },
+ "quest_bad": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": []
+ },
+ "elf_iron": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": []
+ },
+ "altar_up": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.2,
+    0.13,
+    0.28
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 56,
+   "accounts_with": 36,
+   "share": 12.1,
+   "interval": [
+    9.0,
+    15.4
+   ],
+   "total": 74,
+   "median_among_with": 1.0,
+   "max": 4,
+   "per_1000_observed_turns": 0.02
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.24,
+    0.15,
+    0.34
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 25,
+   "accounts_with": 21,
+   "share": 9.0,
+   "interval": [
+    6.0,
+    12.5
+   ],
+   "total": 30,
+   "median_among_with": 1,
+   "max": 3,
+   "per_1000_observed_turns": 0.024
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.15,
+    0.06,
+    0.36
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 14,
+   "accounts_with": 11,
+   "share": 60.9,
+   "interval": [
+    42.1,
+    76.9
+   ],
+   "total": 24,
+   "median_among_with": 1.5,
+   "max": 4,
+   "per_1000_observed_turns": 0.015
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.27,
+    0.13,
+    0.44
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 14,
+   "accounts_with": 10,
+   "share": 17.1,
+   "interval": [
+    8.6,
+    25.6
+   ],
+   "total": 17,
+   "median_among_with": 1.0,
+   "max": 2,
+   "per_1000_observed_turns": 0.027
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.29,
+    0.22,
+    0.36
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 87,
+   "accounts_with": 49,
+   "share": 13.3,
+   "interval": [
+    10.4,
+    16.5
+   ],
+   "total": 97,
+   "median_among_with": 1,
+   "max": 3,
+   "per_1000_observed_turns": 0.029
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "You feel the power of Tyr increase.",
+   "You feel the power of The Lady increase.",
+   "You feel the power of Lugh increase."
+  ]
+ },
+ "altar_down": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.1,
+    0.07,
+    0.16
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 29,
+   "accounts_with": 24,
+   "share": 6.3,
+   "interval": [
+    4.5,
+    8.1
+   ],
+   "total": 39,
+   "median_among_with": 1,
+   "max": 4,
+   "per_1000_observed_turns": 0.01
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.22,
+    0.13,
+    0.33
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 16,
+   "accounts_with": 15,
+   "share": 5.7,
+   "interval": [
+    3.3,
+    8.2
+   ],
+   "total": 27,
+   "median_among_with": 1.5,
+   "max": 4,
+   "per_1000_observed_turns": 0.022
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.06,
+    0.02,
+    0.15
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 7,
+   "accounts_with": 7,
+   "share": 30.4,
+   "interval": [
+    16.0,
+    47.6
+   ],
+   "total": 9,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.006
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.29,
+    0.14,
+    0.45
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 10,
+   "accounts_with": 9,
+   "share": 12.2,
+   "interval": [
+    6.4,
+    18.5
+   ],
+   "total": 18,
+   "median_among_with": 2.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.029
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.3,
+    0.2,
+    0.42
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 59,
+   "accounts_with": 41,
+   "share": 9.0,
+   "interval": [
+    6.6,
+    11.5
+   ],
+   "total": 100,
+   "median_among_with": 1,
+   "max": 6,
+   "per_1000_observed_turns": 0.03
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "Unluckily, you feel the power of Mars decrease.",
+   "Unluckily, you feel the power of Kos decrease.",
+   "Unluckily, you feel the power of Set decrease."
+  ]
+ },
+ "altar_wrath_cross": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.6
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 0.5,
+   "interval": [
+    0.1,
+    0.9
+   ],
+   "total": 4,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "\"Thou shalt pay, infidel!\""
+  ]
+ },
+ "altar_wrath_co": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.7
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 0.5,
+   "interval": [
+    0.1,
+    0.9
+   ],
+   "total": 3,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The voice of Crom booms out: \"How darest thou desecrate my altar!\"",
+   "The voice of Tyr booms out: \"How darest thou desecrate my altar!\"",
+   "The voice of Anhur thunders: \"How darest thou desecrate my altar!\""
+  ]
+ },
+ "uni_seen": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.89,
+    0.63,
+    1.2
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 202,
+   "accounts_with": 102,
+   "share": 43.6,
+   "interval": [
+    37.8,
+    49.1
+   ],
+   "total": 331,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.089
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.67,
+    0.55,
+    0.8
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 64,
+   "accounts_with": 55,
+   "share": 22.9,
+   "interval": [
+    19.1,
+    26.6
+   ],
+   "total": 83,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.067
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.35,
+    0.17,
+    0.72
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 22,
+   "accounts_with": 18,
+   "share": 95.7,
+   "interval": [
+    87.0,
+    100.0
+   ],
+   "total": 55,
+   "median_among_with": 3.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.035
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.73,
+    0.56,
+    0.9
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 34,
+   "accounts_with": 31,
+   "share": 41.5,
+   "interval": [
+    32.5,
+    49.5
+   ],
+   "total": 45,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.073
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.67,
+    0.58,
+    0.77
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 165,
+   "accounts_with": 99,
+   "share": 25.2,
+   "interval": [
+    21.8,
+    28.6
+   ],
+   "total": 226,
+   "median_among_with": 1,
+   "max": 3,
+   "per_1000_observed_turns": 0.067
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The black unicorn vanishes and reappears next to you.",
+   "peaceful black unicorn",
+   "The black unicorn strikes at your displaced image and misses you!"
+  ]
+ },
+ "uni_gift": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.25,
+    0.15,
+    0.39
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 45,
+   "accounts_with": 27,
+   "share": 9.7,
+   "interval": [
+    6.6,
+    12.6
+   ],
+   "total": 94,
+   "median_among_with": 1,
+   "max": 12,
+   "per_1000_observed_turns": 0.025
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.08,
+    0.03,
+    0.15
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 7,
+   "accounts_with": 7,
+   "share": 2.5,
+   "interval": [
+    1.1,
+    4.2
+   ],
+   "total": 10,
+   "median_among_with": 1,
+   "max": 4,
+   "per_1000_observed_turns": 0.008
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.19,
+    0.07,
+    0.53
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 9,
+   "accounts_with": 8,
+   "share": 39.1,
+   "interval": [
+    22.7,
+    54.5
+   ],
+   "total": 31,
+   "median_among_with": 2,
+   "max": 12,
+   "per_1000_observed_turns": 0.019
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.0,
+    0.08
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 2.4,
+   "interval": [
+    0.0,
+    5.3
+   ],
+   "total": 2,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.09,
+    0.05,
+    0.13
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 18,
+   "accounts_with": 15,
+   "share": 2.7,
+   "interval": [
+    1.7,
+    3.9
+   ],
+   "total": 29,
+   "median_among_with": 1.0,
+   "max": 4,
+   "per_1000_observed_turns": 0.009
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The black unicorn gratefully accepts your gift.",
+   "The white unicorn gratefully accepts your gift.",
+   "The gray unicorn gratefully accepts your gift."
+  ]
+ },
+ "uni_grateful": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.19,
+    0.12,
+    0.3
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 38,
+   "accounts_with": 23,
+   "share": 8.2,
+   "interval": [
+    5.3,
+    10.9
+   ],
+   "total": 72,
+   "median_among_with": 1.0,
+   "max": 12,
+   "per_1000_observed_turns": 0.019
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.04
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.7,
+   "interval": [
+    0.0,
+    1.6
+   ],
+   "total": 2,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.19,
+    0.07,
+    0.52
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 9,
+   "accounts_with": 8,
+   "share": 39.1,
+   "interval": [
+    22.7,
+    54.5
+   ],
+   "total": 30,
+   "median_among_with": 2,
+   "max": 12,
+   "per_1000_observed_turns": 0.019
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.7
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.04,
+    0.02,
+    0.07
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 9,
+   "accounts_with": 7,
+   "share": 1.4,
+   "interval": [
+    0.6,
+    2.3
+   ],
+   "total": 14,
+   "median_among_with": 1,
+   "max": 3,
+   "per_1000_observed_turns": 0.004
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "strong higher",
+  "examples": [
+   "The black unicorn gratefully accepts your gift.",
+   "The white unicorn gratefully accepts your gift.",
+   "The gray unicorn gratefully accepts your gift."
+  ]
+ },
+ "uni_hesitant": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.01,
+    0.06
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 4,
+   "accounts_with": 4,
+   "share": 0.9,
+   "interval": [
+    0.2,
+    1.5
+   ],
+   "total": 11,
+   "median_among_with": 2.5,
+   "max": 5,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.6
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.01,
+    0.03
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 5,
+   "accounts_with": 5,
+   "share": 0.8,
+   "interval": [
+    0.3,
+    1.4
+   ],
+   "total": 5,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The white unicorn hesitatingly accepts your gift.",
+   "The gray unicorn hesitatingly accepts your gift."
+  ]
+ },
+ "uni_gracious": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 4,
+   "accounts_with": 3,
+   "share": 0.9,
+   "interval": [
+    0.2,
+    1.8
+   ],
+   "total": 8,
+   "median_among_with": 1.0,
+   "max": 5,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.01,
+    0.06
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 4,
+   "accounts_with": 4,
+   "share": 1.4,
+   "interval": [
+    0.4,
+    2.7
+   ],
+   "total": 4,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.003
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 4.3,
+   "interval": [
+    0.0,
+    13.0
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.01,
+    0.04
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 6,
+   "accounts_with": 6,
+   "share": 0.9,
+   "interval": [
+    0.3,
+    1.6
+   ],
+   "total": 7,
+   "median_among_with": 1.0,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The black unicorn graciously accepts your gift.",
+   "The white unicorn graciously accepts your gift.",
+   "The gray unicorn graciously accepts your gift."
+  ]
+ },
+ "uni_junk": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    0.9
+   ],
+   "total": 3,
+   "median_among_with": 1.5,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.06
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.7,
+   "interval": [
+    0.0,
+    1.7
+   ],
+   "total": 3,
+   "median_among_with": 1.5,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.3,
+   "interval": [
+    0.0,
+    0.7
+   ],
+   "total": 3,
+   "median_among_with": 1.5,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The gray unicorn is not interested in your junk.",
+   "The white unicorn is not interested in your junk."
+  ]
+ },
+ "sit_throne": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.84,
+    0.54,
+    1.26
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 66,
+   "accounts_with": 48,
+   "share": 14.3,
+   "interval": [
+    11.0,
+    17.4
+   ],
+   "total": 312,
+   "median_among_with": 4.0,
+   "max": 21,
+   "per_1000_observed_turns": 0.084
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.11,
+    0.03,
+    0.21
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 6,
+   "accounts_with": 5,
+   "share": 2.2,
+   "interval": [
+    0.7,
+    3.8
+   ],
+   "total": 14,
+   "median_among_with": 2.0,
+   "max": 5,
+   "per_1000_observed_turns": 0.011
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.67,
+    0.28,
+    1.56
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 16,
+   "accounts_with": 12,
+   "share": 69.6,
+   "interval": [
+    50.0,
+    84.6
+   ],
+   "total": 107,
+   "median_among_with": 4.5,
+   "max": 21,
+   "per_1000_observed_turns": 0.067
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.1,
+    0.0,
+    0.22
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 3,
+   "accounts_with": 2,
+   "share": 3.7,
+   "interval": [
+    0.0,
+    8.4
+   ],
+   "total": 6,
+   "median_among_with": 2,
+   "max": 3,
+   "per_1000_observed_turns": 0.01
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.12,
+    0.06,
+    0.19
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 19,
+   "accounts_with": 12,
+   "share": 2.9,
+   "interval": [
+    1.4,
+    4.8
+   ],
+   "total": 40,
+   "median_among_with": 1,
+   "max": 5,
+   "per_1000_observed_turns": 0.012
+  },
+  "verdict": "strong higher",
+  "verdict_well_covered": "strong higher",
+  "verdict_rate": "strong higher",
+  "examples": []
+ },
+ "pray": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    1.17,
+    0.77,
+    1.74
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 169,
+   "accounts_with": 97,
+   "share": 36.5,
+   "interval": [
+    31.4,
+    41.5
+   ],
+   "total": 436,
+   "median_among_with": 2,
+   "max": 38,
+   "per_1000_observed_turns": 0.117
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    2.16,
+    1.88,
+    2.46
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 138,
+   "accounts_with": 94,
+   "share": 49.5,
+   "interval": [
+    43.1,
+    55.1
+   ],
+   "total": 267,
+   "median_among_with": 2.0,
+   "max": 8,
+   "per_1000_observed_turns": 0.216
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.8,
+    0.29,
+    2.05
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 20,
+   "accounts_with": 16,
+   "share": 87.0,
+   "interval": [
+    73.9,
+    96.4
+   ],
+   "total": 127,
+   "median_among_with": 3.0,
+   "max": 38,
+   "per_1000_observed_turns": 0.08
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    2.35,
+    1.94,
+    2.84
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 60,
+   "accounts_with": 48,
+   "share": 73.2,
+   "interval": [
+    64.8,
+    81.7
+   ],
+   "total": 146,
+   "median_among_with": 2.0,
+   "max": 8,
+   "per_1000_observed_turns": 0.235
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    2.64,
+    2.24,
+    3.01
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 363,
+   "accounts_with": 151,
+   "share": 55.3,
+   "interval": [
+    50.5,
+    60.2
+   ],
+   "total": 889,
+   "median_among_with": 2,
+   "max": 41,
+   "per_1000_observed_turns": 0.264
+  },
+  "verdict": "strong lower",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "strong lower",
+  "examples": [
+   "You begin praying to Kos.",
+   "You begin praying to Thoth.",
+   "You begin praying to Quetzalcoatl."
+  ]
+ },
+ "p_displeased": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.03
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 5,
+   "accounts_with": 5,
+   "share": 1.1,
+   "interval": [
+    0.4,
+    2.0
+   ],
+   "total": 6,
+   "median_among_with": 1,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.1,
+    0.05,
+    0.15
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 10,
+   "accounts_with": 10,
+   "share": 3.6,
+   "interval": [
+    1.8,
+    5.4
+   ],
+   "total": 12,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.01
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 4.3,
+   "interval": [
+    0.0,
+    12.5
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.13,
+    0.05,
+    0.24
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 6,
+   "accounts_with": 6,
+   "share": 7.3,
+   "interval": [
+    3.3,
+    12.8
+   ],
+   "total": 8,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.013
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.09,
+    0.06,
+    0.13
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 28,
+   "accounts_with": 25,
+   "share": 4.3,
+   "interval": [
+    3.0,
+    5.5
+   ],
+   "total": 31,
+   "median_among_with": 1.0,
+   "max": 3,
+   "per_1000_observed_turns": 0.009
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "strong lower",
+  "examples": [
+   "You feel that Set is displeased.",
+   "You feel that Tyr is displeased.",
+   "You feel that Odin is displeased."
+  ]
+ },
+ "p_angered": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.01
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.0
+   ],
+   "total": 2,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.03
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 4.3,
+   "interval": [
+    0.0,
+    13.0
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.0,
+    0.1
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.7
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.5
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "The voice of Ptah booms out: \"Thou hast angered me.\"",
+   "The voice of Tyr booms out: \"Thou hast angered me.\"",
+   "The voice of Camaxtli booms: \"Thou hast angered me.\""
+  ]
+ },
+ "p_relearn": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.05,
+    0.02,
+    0.09
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 6,
+   "accounts_with": 6,
+   "share": 2.2,
+   "interval": [
+    0.7,
+    3.6
+   ],
+   "total": 6,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.005
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.05,
+    0.0,
+    0.1
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 3,
+   "accounts_with": 3,
+   "share": 3.7,
+   "interval": [
+    1.1,
+    7.5
+   ],
+   "total": 3,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.005
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.02,
+    0.05
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 11,
+   "accounts_with": 10,
+   "share": 1.7,
+   "interval": [
+    0.9,
+    2.5
+   ],
+   "total": 11,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.003
+  },
+  "verdict": "strong lower",
+  "verdict_well_covered": "strong lower",
+  "verdict_rate": "strong lower",
+  "examples": [
+   "\"Thou must relearn thy lessons!\""
+  ]
+ },
+ "p_durst": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.0,
+    0.1
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.7
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.5
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "\"Thou durst call upon me?\""
+  ]
+ },
+ "p_bolt": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.01
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.0
+   ],
+   "total": 2,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.7
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.002
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.5
+   ],
+   "total": 1,
+   "median_among_with": 1,
+   "max": 1,
+   "per_1000_observed_turns": 0.0
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "Suddenly, a bolt of lightning strikes you!"
+  ]
+ },
+ "p_smited_minion": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.02,
+    0.0,
+    0.05
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.4,
+   "interval": [
+    0.0,
+    1.1
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.002
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 0,
+   "accounts_with": 0,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "total": 0,
+   "median_among_with": null,
+   "max": 0,
+   "per_1000_observed_turns": 0.0
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.0,
+    0.1
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 1.2,
+   "interval": [
+    0.0,
+    3.7
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 1,
+   "accounts_with": 1,
+   "share": 0.2,
+   "interval": [
+    0.0,
+    0.5
+   ],
+   "total": 2,
+   "median_among_with": 2,
+   "max": 2,
+   "per_1000_observed_turns": 0.001
+  },
+  "verdict": "NOT DIFFERENT",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "NOT DIFFERENT",
+  "examples": [
+   "\"Then die, mortal!\""
+  ]
+ },
+ "pray_bad_any": {
+  "strong": {
+   "rate_per_10k_observed_turns": [
+    0.03,
+    0.01,
+    0.05
+   ],
+   "games": 463,
+   "accounts": 200,
+   "games_with": 8,
+   "accounts_with": 8,
+   "share": 1.7,
+   "interval": [
+    0.8,
+    2.9
+   ],
+   "total": 10,
+   "median_among_with": 1.0,
+   "max": 2,
+   "per_1000_observed_turns": 0.003
+  },
+  "ordinary": {
+   "rate_per_10k_observed_turns": [
+    0.2,
+    0.08,
+    0.37
+   ],
+   "games": 279,
+   "accounts": 169,
+   "games_with": 14,
+   "accounts_with": 14,
+   "share": 5.0,
+   "interval": [
+    3.1,
+    7.2
+   ],
+   "total": 25,
+   "median_among_with": 1.0,
+   "max": 11,
+   "per_1000_observed_turns": 0.02
+  },
+  "strong_well": {
+   "rate_per_10k_observed_turns": [
+    0.01,
+    0.0,
+    0.05
+   ],
+   "games": 23,
+   "accounts": 19,
+   "games_with": 2,
+   "accounts_with": 2,
+   "share": 8.7,
+   "interval": [
+    0.0,
+    19.0
+   ],
+   "total": 2,
+   "median_among_with": 1.0,
+   "max": 1,
+   "per_1000_observed_turns": 0.001
+  },
+  "ordinary_well": {
+   "rate_per_10k_observed_turns": [
+    0.29,
+    0.07,
+    0.64
+   ],
+   "games": 82,
+   "accounts": 62,
+   "games_with": 8,
+   "accounts_with": 8,
+   "share": 9.8,
+   "interval": [
+    4.9,
+    15.8
+   ],
+   "total": 18,
+   "median_among_with": 1.0,
+   "max": 11,
+   "per_1000_observed_turns": 0.029
+  },
+  "ordinary_with_capped": {
+   "rate_per_10k_observed_turns": [
+    0.15,
+    0.09,
+    0.22
+   ],
+   "games": 656,
+   "accounts": 233,
+   "games_with": 36,
+   "accounts_with": 29,
+   "share": 5.5,
+   "interval": [
+    3.9,
+    6.9
+   ],
+   "total": 49,
+   "median_among_with": 1.0,
+   "max": 11,
+   "per_1000_observed_turns": 0.015
+  },
+  "verdict": "strong lower",
+  "verdict_well_covered": "NOT DIFFERENT",
+  "verdict_rate": "strong lower",
+  "examples": [
+   "You feel that Set is displeased.",
+   "You feel that Tyr is displeased.",
+   "You feel that Odin is displeased."
+  ]
+ },
+ "pray_rates": {
+  "strong": {
+   "prayers": 436,
+   "prayers_followed_by_bad_line": 6,
+   "bad_per_100_prayers": 1.4,
+   "bad_lines_not_after_a_prayer": 4,
+   "line_kinds_after_prayers": {
+    "p_displeased": 6
+   },
+   "games_with_prayer": 169
+  },
+  "ordinary": {
+   "prayers": 267,
+   "prayers_followed_by_bad_line": 15,
+   "bad_per_100_prayers": 5.6,
+   "bad_lines_not_after_a_prayer": 9,
+   "line_kinds_after_prayers": {
+    "p_displeased": 10,
+    "p_relearn": 5,
+    "p_angered": 1
+   },
+   "games_with_prayer": 138
+  },
+  "ordinary_with_capped": {
+   "prayers": 889,
+   "prayers_followed_by_bad_line": 38,
+   "bad_per_100_prayers": 4.3,
+   "bad_lines_not_after_a_prayer": 10,
+   "line_kinds_after_prayers": {
+    "p_displeased": 28,
+    "p_relearn": 10,
+    "p_angered": 1
+   },
+   "games_with_prayer": 363
+  }
+ },
+ "unicorn": {
+  "strong": {
+   "games": 463,
+   "games_meeting_any_unicorn": 202,
+   "share_any": 43.6,
+   "games_meeting_coaligned": 125,
+   "share_coaligned": 27.0,
+   "games_that_threw_gem": 45,
+   "thrown_share_of_coaligned_games": 35.2,
+   "gifts": 94,
+   "by_kind": {
+    "uni_gracious": 8,
+    "uni_grateful": 72,
+    "uni_hesitant": 11,
+    "uni_junk": 3
+   },
+   "grateful_by_name_class": {
+    "guess": 11,
+    "identified": 59,
+    "unknown": 2
+   },
+   "hesitant_by_name_class": {
+    "identified": 8,
+    "unidentified": 2,
+    "guess": 1
+   },
+   "gracious_by_name_class": {
+    "unidentified": 8
+   },
+   "games_grateful_identified": 37,
+   "accounts_grateful_identified": 22,
+   "accounts_meeting_coaligned": 70,
+   "median_identified_per_game": 1,
+   "games_grateful_any": 38,
+   "thrown_samples": [
+    "agate stone",
+    "amber stone",
+    "amethyst stone",
+    "aquamarine stone",
+    "chrysoberyl stone",
+    "citrine stone",
+    "diamond",
+    "emerald",
+    "fluorite stone",
+    "garnet stone",
+    "gem called black x",
+    "gem called gem",
+    "gem called goot black",
+    "gem called white val1"
+   ]
+  },
+  "ordinary": {
+   "games": 279,
+   "games_meeting_any_unicorn": 64,
+   "share_any": 22.9,
+   "games_meeting_coaligned": 24,
+   "share_coaligned": 8.6,
+   "games_that_threw_gem": 7,
+   "thrown_share_of_coaligned_games": 16.7,
+   "gifts": 10,
+   "by_kind": {
+    "uni_grateful": 2,
+    "uni_hesitant": 1,
+    "uni_junk": 3,
+    "uni_gracious": 4
+   },
+   "grateful_by_name_class": {
+    "identified": 1,
+    "unidentified": 1
+   },
+   "hesitant_by_name_class": {
+    "unidentified": 1
+   },
+   "gracious_by_name_class": {
+    "unidentified": 4
+   },
+   "games_grateful_identified": 1,
+   "accounts_grateful_identified": 1,
+   "accounts_meeting_coaligned": 21,
+   "median_identified_per_game": 1,
+   "games_grateful_any": 2,
+   "thrown_samples": [
+    "garnet stone",
+    "gem called gem",
+    "gem called glass",
+    "gem called violet gem",
+    "green gem",
+    "violet gem",
+    "yellow gem",
+    "yellowish brown gem"
+   ]
+  },
+  "ordinary_with_capped": {
+   "games": 656,
+   "games_meeting_any_unicorn": 165,
+   "share_any": 25.2,
+   "games_meeting_coaligned": 66,
+   "share_coaligned": 10.1,
+   "games_that_threw_gem": 18,
+   "thrown_share_of_coaligned_games": 19.7,
+   "gifts": 29,
+   "by_kind": {
+    "uni_grateful": 14,
+    "uni_hesitant": 5,
+    "uni_gracious": 7,
+    "uni_junk": 3
+   },
+   "grateful_by_name_class": {
+    "identified": 11,
+    "unidentified": 3
+   },
+   "hesitant_by_name_class": {
+    "unidentified": 2,
+    "identified": 2,
+    "guess": 1
+   },
+   "gracious_by_name_class": {
+    "unidentified": 7
+   },
+   "games_grateful_identified": 7,
+   "accounts_grateful_identified": 5,
+   "accounts_meeting_coaligned": 46,
+   "median_identified_per_game": 1,
+   "games_grateful_any": 9,
+   "thrown_samples": [
+    "black gem",
+    "diamond",
+    "emerald",
+    "garnet stone",
+    "gem called gem",
+    "gem called glass",
+    "gem called violet gem",
+    "green gem",
+    "jade stone",
+    "jasper stone",
+    "jet stone",
+    "obsidian stone",
+    "opal",
+    "orange gem"
+   ]
+  }
+ },
+ "throne_detail": {
+  "strong": {
+   "sits": 312,
+   "games_with_sit": 66,
+   "accounts_with_sit": 48,
+   "median_sits_among": 4.0,
+   "outcomes": {
+    "nothing_out_of_place": {
+     "sits": 160,
+     "games": 51
+    },
+    "vanished": {
+     "sits": 102,
+     "games": 57
+    },
+    "nothing_comfortable": {
+     "sits": 38,
+     "games": 9
+    },
+    "vlad": {
+     "sits": 22,
+     "games": 11
+    },
+    "wish": {
+     "sits": 17,
+     "games": 16
+    },
+    "genocide": {
+     "sits": 15,
+     "games": 14
+    },
+    "attr_loss": {
+     "sits": 11,
+     "games": 9
+    },
+    "no_gold": {
+     "sits": 10,
+     "games": 9
+    },
+    "shock": {
+     "sits": 10,
+     "games": 10
+    },
+    "heal": {
+     "sits": 9,
+     "games": 9
+    },
+    "confused": {
+     "sits": 8,
+     "games": 6
+    },
+    "map": {
+     "sits": 7,
+     "games": 6
+    },
+    "attr_gain": {
+     "sits": 7,
+     "games": 7
+    },
+    "curse": {
+     "sits": 7,
+     "games": 6
+    },
+    "teleport": {
+     "sits": 7,
+     "games": 6
+    },
+    "audience": {
+     "sits": 5,
+     "games": 5
+    },
+    "see_inv": {
+     "sits": 4,
+     "games": 4
+    },
+    "identify": {
+     "sits": 3,
+     "games": 3
+    },
+    "grease": {
+     "sits": 2,
+     "games": 2
+    },
+    "acid": {
+     "sits": 1,
+     "games": 1
+    }
+   },
+   "sits_with_no_listed_outcome": 13
+  },
+  "ordinary": {
+   "sits": 14,
+   "games_with_sit": 6,
+   "accounts_with_sit": 5,
+   "median_sits_among": 2.0,
+   "outcomes": {
+    "nothing_out_of_place": {
+     "sits": 10,
+     "games": 5
+    },
+    "vanished": {
+     "sits": 5,
+     "games": 5
+    },
+    "identify": {
+     "sits": 2,
+     "games": 2
+    },
+    "audience": {
+     "sits": 1,
+     "games": 1
+    },
+    "attr_gain": {
+     "sits": 1,
+     "games": 1
+    },
+    "curse": {
+     "sits": 1,
+     "games": 1
+    },
+    "heal": {
+     "sits": 1,
+     "games": 1
+    },
+    "teleport": {
+     "sits": 1,
+     "games": 1
+    },
+    "attr_loss": {
+     "sits": 1,
+     "games": 1
+    }
+   },
+   "sits_with_no_listed_outcome": 1
+  },
+  "ordinary_with_capped": {
+   "sits": 40,
+   "games_with_sit": 19,
+   "accounts_with_sit": 12,
+   "median_sits_among": 1,
+   "outcomes": {
+    "nothing_out_of_place": {
+     "sits": 31,
+     "games": 16
+    },
+    "vanished": {
+     "sits": 19,
+     "games": 17
+    },
+    "identify": {
+     "sits": 4,
+     "games": 4
+    },
+    "shock": {
+     "sits": 2,
+     "games": 2
+    },
+    "confused": {
+     "sits": 2,
+     "games": 2
+    },
+    "attr_gain": {
+     "sits": 2,
+     "games": 2
+    },
+    "teleport": {
+     "sits": 2,
+     "games": 2
+    },
+    "audience": {
+     "sits": 1,
+     "games": 1
+    },
+    "genocide": {
+     "sits": 1,
+     "games": 1
+    },
+    "curse": {
+     "sits": 1,
+     "games": 1
+    },
+    "heal": {
+     "sits": 1,
+     "games": 1
+    },
+    "attr_loss": {
+     "sits": 1,
+     "games": 1
+    }
+   },
+   "sits_with_no_listed_outcome": 2
+  }
+ },
+ "murder_victims": [
+  [
+   [
+    "strong",
+    "Law",
+    "watchman"
+   ],
+   11
+  ],
+  [
+   [
+    "ordinary",
+    "Law",
+    "watchman"
+   ],
+   4
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Law",
+    "watchman"
+   ],
+   4
+  ],
+  [
+   [
+    "strong",
+    "Law",
+    "watch captain"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Neu",
+    "priestess of The Lady"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Law",
+    "priest of Lugh"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Law",
+    "high priestess of Moloch"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Neu",
+    "priest of Thoth"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Neu",
+    "priestess of Thoth"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Neu",
+    "it"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Neu",
+    "priestess of Crom"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Law",
+    "it"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Law",
+    "priestess of Lugh"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary",
+    "Law",
+    "watch captain"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Law",
+    "watch captain"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Law",
+    "priest of Susanowo"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Law",
+    "Kinojevis"
+   ],
+   1
+  ]
+ ],
+ "throne_tty_only": {
+  "strong": {
+   "games": 340,
+   "games_with_sit": 40,
+   "share": 11.8,
+   "sits": 246,
+   "median_sits_among": 4.5
+  },
+  "ordinary": {
+   "games": 229,
+   "games_with_sit": 4,
+   "share": 1.7,
+   "sits": 11,
+   "median_sits_among": 2.5
+  },
+  "ordinary_with_capped": {
+   "games": 515,
+   "games_with_sit": 14,
+   "share": 2.7,
+   "sits": 32,
+   "median_sits_among": 1.5
+  }
+ },
+ "monk": {
+  "strong": {
+   "monk_games": 24,
+   "accounts": 21,
+   "games_guilty": 9,
+   "share": 37.5,
+   "interval": [
+    20.7,
+    54.5
+   ],
+   "total": 46,
+   "median_among": 3,
+   "max": 15,
+   "scroll_guilt": 1,
+   "by_kind": {
+    "corpse": 36,
+    "other": 10
+   },
+   "per_1000_observed_turns": 0.292,
+   "examples": [
+    [
+     "There is a wraith corpse here; eat it? [ynq] (n)",
+     "You see here a wraith corpse."
+    ],
+    [
+     "There is a floating eye corpse here; eat it? [ynq] (n)",
+     "You see here a floating eye corpse."
+    ],
+    [
+     "There is a floating eye corpse here; eat it? [ynq] (n)",
+     "You see here a floating eye corpse."
+    ],
+    []
+   ],
+   "well_covered_games": 1,
+   "well_covered_share": 100.0
+  },
+  "ordinary": {
+   "monk_games": 10,
+   "accounts": 9,
+   "games_guilty": 1,
+   "share": 10.0,
+   "interval": [
+    0.0,
+    30.0
+   ],
+   "total": 1,
+   "median_among": 1,
+   "max": 1,
+   "scroll_guilt": 0,
+   "by_kind": {
+    "corpse": 0,
+    "other": 1
+   },
+   "per_1000_observed_turns": 0.022,
+   "examples": [
+    []
+   ],
+   "well_covered_games": 2,
+   "well_covered_share": 0.0
+  },
+  "ordinary_with_capped": {
+   "monk_games": 23,
+   "accounts": 15,
+   "games_guilty": 5,
+   "share": 21.7,
+   "interval": [
+    4.5,
+    41.7
+   ],
+   "total": 37,
+   "median_among": 3,
+   "max": 17,
+   "scroll_guilt": 0,
+   "by_kind": {
+    "corpse": 28,
+    "other": 9
+   },
+   "per_1000_observed_turns": 0.26,
+   "examples": [
+    [
+     "There is a hobbit corpse here; eat it? [ynq] (n)",
+     "Things that are here:"
+    ],
+    [
+     "There is a fox corpse here; eat it? [ynq] (n)",
+     "You see here a fox corpse."
+    ],
+    [
+     "There is a gnome lord corpse here; eat it? [ynq] (n)"
+    ],
+    [
+     "There is a bugbear corpse here; eat it? [ynq] (n)",
+     "You see here a bugbear corpse."
+    ]
+   ],
+   "well_covered_games": 11,
+   "well_covered_share": 27.3
+  },
+  "verdict": "NOT DIFFERENT"
+ },
+ "fedora": {
+  "strong": {
+   "arc_games": 26,
+   "accounts": 23,
+   "took_fedora_off": 8,
+   "share_off": 30.8,
+   "put_fedora_on": 3,
+   "share_on": 11.5,
+   "dumplogs": 24,
+   "fedora_worn_at_end": 0,
+   "fedora_in_pack_not_worn": 1,
+   "helm_worn_instead": [
+    [
+     "helm of brilliance",
+     10
+    ],
+    [
+     "elven leather helm",
+     4
+    ],
+    [
+     "helm of caution",
+     2
+    ],
+    [
+     "helm of opposite alignment",
+     2
+    ],
+    [
+     "burnt +7 elven leather helm",
+     1
+    ],
+    [
+     "helm of telepathy",
+     1
+    ]
+   ]
+  },
+  "ordinary": {
+   "arc_games": 19,
+   "accounts": 12,
+   "took_fedora_off": 12,
+   "share_off": 63.2,
+   "put_fedora_on": 4,
+   "share_on": 21.1
+  },
+  "ordinary_with_capped": {
+   "arc_games": 79,
+   "accounts": 26,
+   "took_fedora_off": 55,
+   "share_off": 69.6,
+   "put_fedora_on": 11,
+   "share_on": 13.9
+  }
+ },
+ "moon": {
+  "strong": {
+   "games_from_start": 159,
+   "accounts": 95,
+   "full": 25,
+   "new": 22,
+   "fri13": 0,
+   "share_full": 15.7,
+   "interval_full": [
+    11.8,
+    20.4
+   ],
+   "share_new": 13.8,
+   "interval_new": [
+    9.3,
+    18.4
+   ],
+   "share_fri13": 0.0,
+   "interval_fri13": [
+    0.0,
+    0.0
+   ]
+  },
+  "ordinary": {
+   "games_from_start": 197,
+   "accounts": 121,
+   "full": 32,
+   "new": 35,
+   "fri13": 0,
+   "share_full": 16.2,
+   "interval_full": [
+    11.5,
+    21.3
+   ],
+   "share_new": 17.8,
+   "interval_new": [
+    12.7,
+    23.2
+   ],
+   "share_fri13": 0.0,
+   "interval_fri13": [
+    0.0,
+    0.0
+   ]
+  },
+  "ordinary_with_capped": {
+   "games_from_start": 481,
+   "accounts": 177,
+   "full": 71,
+   "new": 76,
+   "fri13": 0,
+   "share_full": 14.8,
+   "interval_full": [
+    12.0,
+    17.7
+   ],
+   "share_new": 15.8,
+   "interval_new": [
+    12.5,
+    19.4
+   ],
+   "share_fri13": 0.0,
+   "interval_fri13": [
+    0.0,
+    0.0
+   ]
+  },
+  "calendar_all_uncapped_games_1000_turns": {
+   "games": 17498,
+   "full": 2093,
+   "new": 2328,
+   "fri13": 83,
+   "share_full": 12.0,
+   "share_new": 13.3,
+   "share_fri13": 0.5
+  },
+  "calendar_strong": {
+   "games": 463,
+   "full": 60,
+   "new": 65,
+   "fri13": 4
+  },
+  "calendar_ordinary": {
+   "games": 279,
+   "full": 44,
+   "new": 55,
+   "fri13": 0
+  },
+  "calendar_check_recorded_vs_clock": [
+   [
+    [
+     "new",
+     "new",
+     false,
+     false
+    ],
+    98
+   ],
+   [
+    [
+     "none",
+     "none",
+     false,
+     false
+    ],
+    443
+   ],
+   [
+    [
+     "full",
+     "full",
+     false,
+     false
+    ],
+    95
+   ],
+   [
+    [
+     "full",
+     "none",
+     false,
+     false
+    ],
+    1
+   ],
+   [
+    [
+     "none",
+     "new",
+     false,
+     false
+    ],
+    3
+   ]
+  ]
+ },
+ "cannibal_by_race_role": [
+  [
+   [
+    "ordinary_with_capped",
+    "Elf",
+    "Pri"
+   ],
+   3
+  ],
+  [
+   [
+    "strong",
+    "Elf",
+    "Wiz"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Hum",
+    "Val"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Hum",
+    "Wiz"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Hum",
+    "Bar"
+   ],
+   1
+  ],
+  [
+   [
+    "strong",
+    "Hum",
+    "Mon"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary",
+    "Dwa",
+    "Val"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Dwa",
+    "Arc"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Elf",
+    "Wiz"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Gno",
+    "Arc"
+   ],
+   1
+  ],
+  [
+   [
+    "ordinary_with_capped",
+    "Dwa",
+    "Val"
+   ],
+   1
+  ]
+ ],
+ "cannibal_contexts": [
+  [
+   "strong",
+   "Elf",
+   "Wiz",
+   "You cannibal!",
+   [
+    "You have a bad feeling deep inside.",
+    "You eat the Elvenqueen's brain!"
+   ]
+  ],
+  [
+   "strong",
+   "Hum",
+   "Val",
+   "You cannibal!",
+   [
+    "This lieutenant corpse is tough.",
+    "There is a lieutenant corpse here; eat it? [ynq] (n)"
+   ]
+  ],
+  [
+   "strong",
+   "Hum",
+   "Wiz",
+   "You cannibal!",
+   [
+    "You feel rather light headed.",
+    "Rotten food!"
+   ]
+  ],
+  [
+   "strong",
+   "Hum",
+   "Bar",
+   "You cannibal!",
+   [
+    "This nurse corpse is stringy."
+   ]
+  ],
+  [
+   "strong",
+   "Hum",
+   "Mon",
+   "You cannibal!",
+   [
+    "You seem unaffected by the poison.",
+    "Ecch - that must have been poisonous!"
+   ]
+  ],
+  [
+   "ordinary",
+   "Dwa",
+   "Arc",
+   "You cannibal!",
+   [
+    "This dwarf corpse is tough.",
+    "There is a dwarf corpse here; eat it? [ynq] (n)"
+   ]
+  ],
+  [
+   "ordinary",
+   "Elf",
+   "Pri",
+   "You cannibal!",
+   [
+    "This jackal corpse tastes okay.",
+    "There is a jackal corpse here; eat it? [ynq] (n)"
+   ]
+  ],
+  [
+   "ordinary",
+   "Elf",
+   "Wiz",
+   "You cannibal!",
+   [
+    "This wolf corpse is fatty.",
+    "There is a wolf corpse here; eat it? [ynq] (n)"
+   ]
+  ],
+  [
+   "ordinary",
+   "Gno",
+   "Arc",
+   "You cannibal!",
+   []
+  ],
+  [
+   "ordinary",
+   "Dwa",
+   "Val",
+   "You cannibal!",
+   [
+    "You consume homemade dwarf.",
+    "Eat it? [yn] (n)"
+   ]
+  ],
+  [
+   "ordinary",
+   "Elf",
+   "Pri",
+   "You cannibal!",
+   [
+    "This coyote corpse is fatty.",
+    "There is a coyote corpse here; eat it? [ynq] (n)"
+   ]
+  ],
+  [
+   "ordinary",
+   "Elf",
+   "Pri",
+   "You cannibal!",
+   [
+    "This jackal corpse is tough."
+   ]
+  ]
+ ],
+ "cohort": {
+  "strong": {
+   "games": 463,
+   "accounts": 200,
+   "observed_turns": 3725786,
+   "game_turns": 23395118,
+   "median_game_turns": 46907,
+   "roles": {
+    "Val": 96,
+    "Wiz": 69,
+    "Tou": 40,
+    "Bar": 38,
+    "Sam": 33,
+    "Rog": 31,
+    "Arc": 26,
+    "Kni": 26,
+    "Mon": 24,
+    "Pri": 22,
+    "Ran": 21,
+    "Hea": 21,
+    "Cav": 16
+   }
+  },
+  "ordinary": {
+   "games": 279,
+   "accounts": 169,
+   "observed_turns": 1233277,
+   "game_turns": 2691285,
+   "median_game_turns": 7885,
+   "roles": {
+    "Wiz": 72,
+    "Val": 56,
+    "Bar": 26,
+    "Tou": 21,
+    "Arc": 19,
+    "Rog": 19,
+    "Pri": 17,
+    "Ran": 12,
+    "Mon": 10,
+    "Hea": 10,
+    "Sam": 7,
+    "Kni": 6,
+    "Cav": 4
+   }
+  },
+  "strong_well": {
+   "games": 23,
+   "accounts": 19,
+   "observed_turns": 1592158,
+   "game_turns": 951835,
+   "median_game_turns": 42212,
+   "roles": {
+    "Val": 7,
+    "Wiz": 6,
+    "Kni": 3,
+    "Sam": 2,
+    "Tou": 2,
+    "Ran": 1,
+    "Rog": 1,
+    "Mon": 1
+   }
+  },
+  "ordinary_well": {
+   "games": 82,
+   "accounts": 62,
+   "observed_turns": 620090,
+   "game_turns": 634964,
+   "median_game_turns": 7022.5,
+   "roles": {
+    "Wiz": 26,
+    "Val": 18,
+    "Bar": 6,
+    "Rog": 6,
+    "Arc": 5,
+    "Ran": 4,
+    "Pri": 4,
+    "Hea": 4,
+    "Tou": 3,
+    "Kni": 3,
+    "Mon": 2,
+    "Cav": 1
+   }
+  },
+  "ordinary_with_capped": {
+   "games": 656,
+   "accounts": 233,
+   "observed_turns": 3371218,
+   "game_turns": 6324464,
+   "median_game_turns": 7959.0,
+   "roles": {
+    "Wiz": 170,
+    "Val": 94,
+    "Arc": 79,
+    "Tou": 63,
+    "Pri": 60,
+    "Rog": 47,
+    "Bar": 39,
+    "Sam": 28,
+    "Ran": 26,
+    "Mon": 23,
+    "Hea": 12,
+    "Kni": 10,
+    "Cav": 5
+   }
+  }
+ },
+ "excluded": {
+  "capped account": 318,
+  "legacy or failed status piece": 128,
+  "under 1000 turns": 1,
+  "no xlog row": 181
+ },
+ "capped_accounts": 79
+}
