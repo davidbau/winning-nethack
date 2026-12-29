@@ -23,6 +23,8 @@ do, why it works, and what to do differently tomorrow. Each chapter is rewritten
   where the contrast helps; prefer "strong players" or just the behaviour.
 - Labels such as (GOOD)/(BAD), em-dashes (use a colon or a period), stock words ("load-bearing", "notably", "crucially").
 
+- Scenes show every changed screen in the web view, one frame per keystroke or turn, with a lead-in that sets the scene and the result at the end. Only the print version picks one or two frames (`paper` entries in tools/brief_assemble.py). Scene sources keep full frames; the page packs them (tools/scene_pack.py).
+
 ## Voice
 Plain, terse, concrete English. Short paragraphs. Active voice; "you". Understated, no dramatic metaphors. Where the book
 speaks as the author, first person active ("I would", "my advice"). Keep commands in `code`. Keep it correct against the

@@ -54,6 +54,7 @@ def build_range(sp, path, name):
     while npro + (nwalk + k - 1) // k > sp.get('max', 45):
         k += 1
     chosen, delays = [], []
+    prev_msg = ''
     for ent in kinds:
         walk = 0
         lastp = max((j for j, e in enumerate(ent) if e[2] == 'prompt'), default=-1)
@@ -63,8 +64,11 @@ def build_range(sp, path, name):
                 if (walk - 1) % k:
                     continue
             chosen.append((i, sn))
+            msg = S.text(sn, 0).strip()
+            newmsg = kind == 'walk' and msg and msg != prev_msg
+            prev_msg = msg
             delays.append(sp.get('d_end', 1.2) if kind == 'end' else sp.get('d_prompt', 1.0) if j == lastp
-                          else sp.get('d_walk', 0.09) if kind == 'walk' else sp.get('d_lead', 0.4))
+                          else sp.get('d_msg', 1.0) if newmsg else sp.get('d_walk', 0.09) if kind == 'walk' else sp.get('d_lead', 0.4))
     snaps = [sn if REAL else S.redact(sn, [name]) for _, sn in chosen]
     frames = [S.render_frame(sn) for sn in snaps]
     cap = sp['caption']

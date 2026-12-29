@@ -1001,10 +1001,22 @@ $body$
 // Scenes: a ttyrec animation plays once when it first scrolls into view; hovering replays it.
 // A .scenegroup holds several scenes under tab buttons, with a play button and a scrubber.
 (function(){
+  // Frames are packed (tools/scene_pack.py): per frame the rows that changed since the one before, spans as one
+  // private-use character per style.  nhDecode returns the html of every frame.
+  function nhDecode(sc){
+    var d=JSON.parse(sc.querySelector('script.nhd').textContent),rows=[],out=[];
+    d.f.forEach(function(f){
+      rows.length=f[0];
+      f[1].forEach(function(e){rows[e[0]]=e[1];});
+      out.push(rows.join('\n').replace(/[\ue000-\uf8fe]/g,function(c){return d.s[c.charCodeAt(0)-0xe000];}).replace(/\uf8ff/g,'</span>'));
+    });
+    return out;
+  }
+  window.nhDecode=nhDecode;
   function player(sc){
-    var fr=sc.querySelectorAll('pre.frame'),d=JSON.parse(sc.getAttribute('data-delays')),t=null,run=0,cur=0,onframe=null;
-    sc.classList.add('js');
-    function show(k){cur=k;for(var j=0;j<fr.length;j++)fr[j].classList.toggle('on',j==k);if(onframe)onframe(k);}
+    var live=sc.querySelector('pre.frame'),fr=nhDecode(sc),d=JSON.parse(sc.getAttribute('data-delays')),t=null,run=0,cur=0,onframe=null;
+    sc.classList.add('js');live.classList.add('on');
+    function show(k){cur=k;live.innerHTML=fr[k];if(onframe)onframe(k);}
     function stop(){clearTimeout(t);run++;}
     function play(){
       clearTimeout(t);var my=++run,i=0;show(0);
