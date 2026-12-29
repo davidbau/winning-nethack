@@ -125,7 +125,7 @@ def main():
         if ck == 'ring' and o['name'] in SINK: h = ('Sink: ' + SINK[o['name']] + ' ' + h).strip()
         if ck == 'potion' and o['name'] in VAPOR:
             v = VAPOR[o['name']]
-            h = (h + (' Cursed vapors: ' + v[len('A cursed one: '):] if v.startswith('A cursed one: ') else ' Vapors, if it breaks next to you: ' + v)).strip()
+            h = (h + (' Cursed vapors: ' + v[len('A cursed one: '):] if v.startswith('A cursed one: ') else ' Vapors: ' + v)).strip()
         c = CURSED.get(ck + ':' + o['name'], '')
         return (h + ' ' + c).strip()
     def split_hint(o):
