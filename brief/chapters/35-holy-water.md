@@ -17,17 +17,18 @@ LEFT OUT as unverified: the share of holy water that ascenders find ready-made (
 2026-12-27 groups pooled in the first-holy-water figure: ascender median 6,257 (middle half 3,965 to 9,752, 45 games) against near-ascender 4,896 (2,549 to 9,317, 62 games): the middle halves overlap almost completely. Per-game turns pooled and quartiles recomputed: 107 games, median 5,669 (2,908 to 9,752), median Dlvl 5 and XL 7; 2 games lie past turn 30,000. Caption says "turn 5,700". The end-of-game share stays ascender-only because it is a real contrast (98% of ascenders against 74% of near-ascenders carry holy water at the end, events-progression.md).
 2026-12-27 ordinary comparison (data/ordinary-summary.md section 5, data/ordinary-firsts.json; tools/firsts_scan.py with FIRSTS_ORDINARY, v2_firsts_analyze.py with FIRSTS_KINDS, ordinary_firsts_km.py): same detector (altar prayer glow or dip into holy water) on games recorded from the start: 54 of 572 ordinary games (32 of 200 accounts) against 107 of 362 strong (57 of 161 accounts). Medians among games that made some: strong 5,669 (2,908 to 9,752), ordinary 4,018 (2,699 to 6,346; second strip in the figure). That median cannot be compared (ordinary games end at a median 7,959 turns), so the caption uses the Kaplan-Meier share made by turn 5,000: strong 20.1% (13.2 to 27.5), ordinary 9.0% (5.7 to 13.0); "one in eleven" = 9.0%. By 10,000: 44.1% against 18.5%. Share carrying holy water at the end: not available for ordinary games (no dumplogs), the 98% of ascenders stays ascender-only, the 74% of near-ascenders is not shown. The turn medians of Minetown, Sokoban and the Quest (dashed lines) are ascender medians as before.
 -->
+<!-- 2026-12-29 replaced the first-holy-water figure and caption (turn of first holy water) with production statistics from data/holywater-summary.md (tools/holywater_scan.py; 546 games, 212 accounts, lower bounds): prayer median 4 bottles (quartiles 2 to 8, 137 prayers), 98.5% success (129 of 131), per game median 6 (79 games), dips median 8 per stack (153 dips, 92 games), dip share about 67% gross of waters made holy (1,597 by dip against 790 by altar; altar side a lower bound), median 13 per game with a dip. The old line 'about five bottles' came from data/field/water.json (116 prayers, median 4.5). The figure file brief/figures/holy-water-firsts.svg is no longer used. -->
 <!-- 2026-12-26 rewritten for readers: cut detector caveats, ratios, batch counts, quartiles; 62% (20 of 32 well-covered ascender games) is the recorded-evidence making share, 98% carrying at the end is stated separately and not equated with making. -->
 
-{{figure:holy-water-firsts}}
+Making holy water is one of the key habits of strong players. The pipeline: dilute spare potions into plain water, make a pile of it on your god's altar, then pray. Once you have a few holy waters, you can dip stacks of plain water to bless them without praying again.
 
-*Holy water first shows up in strong players' games around turn 5,700 at Dlvl 5, near the time of the first altar offering. By turn 5,000 one in five strong players' games has made some, against one in eleven ordinary games. Ascenders spend it on potions and scrolls, and 98% carry some at the end.*
+A prayer over the pile blesses a median of 4 bottles, and one in eight blesses ten or more. The prayer works nearly every time you set it up: 98% of prayers with water on the altar made holy water. A player who made any this way blessed a median of 6 bottles over the game. About two thirds of all the holy water was made by dipping: the usual dipped stack is 8 bottles, and a game with a dip blessed a median of 13 that way.
 
 Your first bottle is the expensive one. Once you have it, you can make a dozen more without another prayer.
 
-### Make about five bottles; bless blanks first {#when-and-how-much}
+### Pray over a pile; bless blanks first {#when-and-how-much}
 
-How much water is worth a prayer? A typical batch is about five bottles. If a curse is holding you back, even one will do.
+How much water is worth a prayer? A typical prayer blesses four bottles. If a curse is holding you back, even one will do.
 
 **Bless the blanks before you [write](#the-marker).** Blessing a stack of ten uncursed blanks costs one bottle of holy water. Write ten different scrolls first and blessing them can cost ten bottles. The median stack of blanks winners blessed was ten. For [enchant armor](#armor-and-enchantment) scrolls it was two.
 

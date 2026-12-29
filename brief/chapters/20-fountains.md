@@ -16,6 +16,7 @@ Left out as unverified or not in the data: Excalibur by role (the recordings do 
 2026-12-27 ordinary comparison (data/ordinary-summary.md section 1, data/ordinary-fountains.json; tools/optional_fs.py with kind ordinary, ordinary_fountain_scan.py, ordinary_fs_tables.py): 2,805 ordinary fountain cells (199 accounts) and 358 sink cells from 656 ordinary games (233 accounts), same rules (glyph seen on 8 turns, same detector of walked, quaff, dip and result messages, resampling of players). Walked onto 46.4% (43.9 to 48.8) against 40.2% strong; used 9.5% (7.2 to 12.0) against 13.6%; dipped 7.1% (5.2 to 9.0) against 11.9% (8.9 to 14.8); quaffed 2.4% against 1.6%; sinks 5.9% against 6.1%. Strong players meet more fountains below Dlvl 10 (1,669 of 4,358 cells; 101 of 2,805 ordinary), where use is lower in both groups, so the depth-matched rows carry the sentence: Dlvl 1 to 4 dipped 14.0% (9.6 to 18.7) against 7.1% (5.2 to 9.4), Dlvl 5 to 9 14.1% (10.4 to 17.5) against 7.2% (4.8 to 9.8). Dip classes (distinct prompts per cell): potions 802 of 1,098 strong (73%) against 275 of 394 ordinary (70%); long sword 10% and 9%. First caption was "walked past, dipped into sometimes and almost never drunk from"; "walked onto" 40% against 46% is not a difference worth a sentence, the dip rate is. Ascender and near-ascender dipped rates (13.7, 10.4) are both above the ordinary rate.
 -->
 
+<!-- 2026-12-29 dip contents in "Dipping potions and scrolls": data/holywater-summary.md sections 2 and 3 (1,992 potion dips in 114 games; 332 scroll dips in 49 games; unidentified 19% of potion dips, 2% of scroll dips; 92% of first dilutions followed by a second within 300 turns; 72% of dips are one bottle; lower bounds, partial recordings). -->
 <!-- TODO-data: roles and XL of the seven ascender Excalibur games; dip-prompt counts by dip outcome (how many dips ended in blank scrolls vs water) -->
 
 {{figure:fountains-use}}
@@ -37,6 +38,8 @@ In two out of five potion dips the bottle is already diluted. Why dip it again?
 Dip ten identical potions once and you get ten diluted potions. Dip them again and you have ten bottles of uncursed water, ready for [the altar](#holy-water). Keep acid out of the mix. Water destroys it.
 
 Ten scrolls take just one dip. Now you have ten blanks for [the marker](#the-marker). Water can erase a spellbook just as easily.
+
+What strong players put in the water is mostly junk, but not only junk. Healing, fruit juice, object detection, invisibility and booze lead the diluted potions, and about one bottle in five is not identified yet. Nine in ten diluted stacks are dipped a second time to make plain water, and most dips are a single bottle. The scrolls that fade are the ones they do not want to read: create monster, light, teleportation, destroy armor, confuse monster and amnesia.
 
 Each dip then has a second roll, and that is where the risk is. When the dip changed something, half the time that is the end of it. Otherwise one dip in thirty each brings a water demon, a water nymph or a swarm of water moccasins, and one in thirty curses the item. About one in eight uncurses a cursed item. A dip that gets this far dries the fountain up one time in three. Plan on a few dips per fountain, so dip the stack, not the single item.
 
