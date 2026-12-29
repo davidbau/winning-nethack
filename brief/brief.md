@@ -3518,7 +3518,7 @@ At Minetown, do you press on for the luckstone or turn back for Sokoban?
 More than half of ascenders go back into the Mines after they have entered Sokoban. Practically all of them reach the bottom of the Mines at some point; almost nine in ten take the luckstone.
 
 
-### When the way is hidden {#searching}
+### When to stop searching {#searching}
 
 Each search finds a hidden door or passage next to you about one time in seven. Fifteen searches in one spot miss it 10% of the time and thirty miss 1%, so if thirty found nothing, go somewhere else. Bad Luck makes searching close to useless, and good Luck helps a lot.
 
