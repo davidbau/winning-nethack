@@ -9014,7 +9014,7 @@ Zapped at yourself it moves you to a random square, and half of ascenders have t
 
 Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after.
 
-Putting it on does not identify it. If you wear an unknown ring and your pet or a peaceful monster attacks you, or monsters beside you start fighting each other, it is conflict: take it off before you lose the pet. Each monster resists with chance (20 minus your Charisma, plus its level, minus your level) in 20, never below 1 in 20, so it works best at high level and high Charisma against weaker monsters. A guardian angel does not resist: it leaves, and 2 to 4 hostile Angels take its place.
+Putting it on does not identify it. If you wear an unknown ring and your pet or a peaceful monster attacks you, or monsters beside you start fighting each other, it is conflict: take it off before you lose the pet. Players who found it this way were hit by a shopkeeper or a priest within a turn or two of putting the ring on, and named it conflict as they took it off. Do not try unknown rings on in a shop or temple. Each monster resists with chance (20 minus your Charisma, plus its level, minus your level) in 20, never below 1 in 20, so it works best at high level and high Charisma against weaker monsters. A guardian angel does not resist: it leaves, and 2 to 4 hostile Angels take its place.
 
 ### Recharge the wand of death and the marker {#charging}
 
