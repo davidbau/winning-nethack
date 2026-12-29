@@ -155,7 +155,7 @@ var PriceId = (function () {
         function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha }); }
         function plainAsk(base) { return [{ price: ask(base, false), prob: 3 / 4 }, { price: ask(base, true), prob: 1 / 4 }]; }
         function push(nm, wt, spe, askv, offerv, look) {
-          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, ask: askv, offer: offerv, hint: hint, otyp: otyp });
+          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, otyp: otyp });
         }
         if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
           var offers = [0, 1, 2].map(function (k) { return { price: gemOffer(otyp, D.gems.firstReal, k, qty), prob: 1 / 3, text: '3 to 8 each' }; });
