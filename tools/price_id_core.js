@@ -158,6 +158,8 @@ var PriceId = (function () {
         function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha, angry: q.angry }); }
         function plainAsk(base) { return [{ price: ask(base, false), prob: 3 / 4 }, { price: ask(base, true), prob: 1 / 4 }]; }
         function push(nm, wt, spe, askv, offerv, look) {
+          /* a shopkeeper with no cash offers credit instead: nine tenths, at least 1 (shk.c sellobj) */
+          if (q.credit) offerv = offerv.map(function (v) { return { price: v.price > 0 ? Math.floor(v.price * 9 / 10) + (v.price <= 1 ? 1 : 0) : 0, prob: v.prob, text: v.text }; });
           out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, otyp: otyp });
         }
         if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
