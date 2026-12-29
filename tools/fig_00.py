@@ -89,7 +89,7 @@ top = TY - 22 - 32
 b += f'<text x="{TX - 10}" y="{top - 19}" font-size="{NOTE}" fill="{INK}" font-weight="700">Autopickup took the gold and the scroll, and left the armor</text>'
 b += f'<text x="{TX - 10}" y="{top}" font-size="{NOTE}" fill="{INK}">It takes $ " = / ? ! ( % but not chests, rocks, helmets, cloaks, gloves or boots</text>'
 b += f'<line x1="{px(24):.0f}" y1="{top + 7}" x2="{px(24):.0f}" y2="{py(0) - 6:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
-b += note('R', py(5), ['A cursed item you wear:', 'red and underlined'], px(X + 40) + 4, py(5))
+b += note('R', py(5), ['Cursed worn armor:', 'red and underlined'], px(X + 40) + 4, py(5))
 b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
 b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
 # left: the map
@@ -97,11 +97,12 @@ b += note('L', py(1.6), ['DECgraphics', 'walls drawn as', 'connected lines'], px
 b += note('L', py(5.2), ['Your pet', 'underlined'], px(2 + 1 + 5) - 4, py(4))
 b += note('L', py(8.6), ['A pile of objects', 'inverse video'], px(2 + 1 + 13) - 3, py(6.2))
 
-# below: the turn counter
-cx = px(47.5); ry = TY - 22 + 19 * LH + 10
-b += f'<line x1="{cx:.0f}" y1="{ry + 12:.0f}" x2="{cx:.0f}" y2="{py(17) + 9:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
+# below: experience points and the turn counter
+cx = px(43.5); ry = TY - 22 + 19 * LH + 10
+for col in (39.5, 47.0):
+    b += f'<line x1="{cx:.0f}" y1="{ry + 12:.0f}" x2="{px(col):.0f}" y2="{py(17) + 9:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
 b += f'<text x="{cx:.0f}" y="{ry + 30:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle" font-weight="700">time and showexp</text>'
-b += f'<text x="{cx:.0f}" y="{ry + 49:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle">T is the turn count; every turn number in this book is this one</text>'
+b += f'<text x="{cx:.0f}" y="{ry + 49:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle">Xp is experience level and points; T is the turn count</text>'
 
 body = b
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A game screen with the nethackrc applied" '
