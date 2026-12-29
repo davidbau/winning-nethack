@@ -1,0 +1,108 @@
+{
+ "all": {
+  "games": 544,
+  "deaths": 543,
+  "episodes": 294,
+  "hold:ward": 53,
+  "src:ranged": 262,
+  "hp_lost": 1643,
+  "deaths_30": 18,
+  "turns_held": 9914,
+  "src:unseen": 30,
+  "hold:both": 80,
+  "hold:rest": 161,
+  "deaths_30 hold:rest": 5,
+  "deaths_30 src:ranged": 13,
+  "deaths_30 hold:ward": 6,
+  "deaths_30 src:unseen": 5,
+  "src:ranged+unseen": 2,
+  "deaths_30 hold:both": 7
+ },
+ "arc": {
+  "games": 96,
+  "deaths": 96,
+  "episodes": 21,
+  "hold:ward": 5,
+  "src:ranged": 20,
+  "hp_lost": 82,
+  "deaths_30": 1,
+  "turns_held": 369,
+  "src:unseen": 1,
+  "hold:both": 6,
+  "hold:rest": 10,
+  "deaths_30 hold:rest": 1,
+  "deaths_30 src:ranged": 1
+ },
+ "val": {
+  "games": 256,
+  "deaths": 255,
+  "episodes": 163,
+  "hold:ward": 35,
+  "src:ranged": 146,
+  "hp_lost": 934,
+  "deaths_30": 8,
+  "turns_held": 6798,
+  "hold:rest": 91,
+  "hold:both": 37,
+  "deaths_30 hold:ward": 4,
+  "deaths_30 src:ranged": 6,
+  "src:unseen": 15,
+  "deaths_30 src:unseen": 2,
+  "deaths_30 hold:rest": 2,
+  "src:ranged+unseen": 2,
+  "deaths_30 hold:both": 2
+ },
+ "wiz": {
+  "episodes": 24,
+  "hold:rest": 8,
+  "src:ranged": 24,
+  "hp_lost": 166,
+  "deaths_30": 3,
+  "turns_held": 501,
+  "deaths_30 hold:rest": 1,
+  "deaths_30 src:ranged": 3,
+  "games": 96,
+  "deaths": 96,
+  "hold:ward": 3,
+  "deaths_30 hold:ward": 1,
+  "hold:both": 13,
+  "deaths_30 hold:both": 1
+ },
+ "mon": {
+  "games": 96,
+  "deaths": 96,
+  "episodes": 86,
+  "hold:rest": 52,
+  "src:ranged": 72,
+  "hp_lost": 461,
+  "deaths_30": 6,
+  "turns_held": 2246,
+  "hold:both": 24,
+  "src:unseen": 14,
+  "deaths_30 hold:both": 4,
+  "deaths_30 src:unseen": 3,
+  "hold:ward": 10,
+  "deaths_30 hold:ward": 1,
+  "deaths_30 src:ranged": 3,
+  "deaths_30 hold:rest": 1
+ }
+}
+sources [('blast of frost exhaled by a winter wolf cub', 72), ('a dart', 55), ('a crossbow bolt', 48), ('blast of fire exhaled by a red naga', 44), ('an elven arrow', 40), ('an arrow', 21), ('an orcish dagger', 19), ('an orcish arrow', 19), ('an elven dagger', 13), ('shattered potion', 11), ('a dagger', 10), ('blast of frost exhaled by a winter wolf', 10), ('a rock', 8), ('a knife', 7), ('thrown potion', 7), ('an elven spear', 5), ('ghost', 5), ('boiling potion', 5), ('horse', 5), ('a flint stone', 4), ('leocrotta', 4), ('mountain centaur', 4), ('kitten', 4), ('magic missile zapped by a forest centaur', 3), ('winged gargoyle', 3)]
+('arc', 1500000933, 4269, 4276, 4277, 'rest', 'ranged', 6, 'a flint stone')
+('val', 1500000028, 16411, 16412, 16421, 'ward', 'ranged', 6, 'sergeant')
+('val', 1500000037, 6276, 6289, 6304, 'ward', 'ranged', 3, 'hill orc')
+('val', 1500000062, 14933, 14934, 14943, 'ward', 'unseen', 13, 'pyrolisk')
+('val', 1500000118, 17429, 17430, 17431, 'rest', 'unseen', 4, 'invisible troll')
+('val', 1500000140, 3955, 3983, 4003, 'ward', 'ranged', 15, 'Mordor orc')
+('val', 1500000149, 12555, 12560, 12580, 'rest', 'ranged', 23, 'blast of fire exhaled by a red naga')
+('val', 1500000149, 12562, 12571, 12580, 'both', 'ranged', 21, 'blast of fire exhaled by a red naga')
+('val', 1500000224, 16028, 16035, 16035, 'both', 'ranged', 16, 'an elven arrow')
+('wiz', 1500000769, 5466, 5495, 5495, 'rest', 'ranged', 44, 'an orcish arrow')
+('wiz', 1500000772, 8613, 8617, 8641, 'ward', 'ranged', 9, 'blast of frost exhaled by a winter wolf cub')
+('wiz', 1500000857, 7429, 7453, 7457, 'both', 'ranged', 20, 'blast of frost exhaled by a winter wolf cub')
+('mon', 1500000964, 25383, 25385, 25390, 'both', 'unseen', 12, 'invisible mountain centaur')
+('mon', 1500000972, 8755, 8758, 8774, 'both', 'unseen', 11, 'kitten')
+('mon', 1500000978, 18721, 18763, 18792, 'ward', 'ranged', 6, 'blast of fire exhaled by a red naga')
+('mon', 1500000979, 20537, 20539, 20549, 'both', 'unseen', 39, 'minotaur')
+('mon', 1500001013, 15852, 15856, 15863, 'both', 'ranged', 17, 'shattered potion')
+('mon', 1500001056, 17594, 17596, 17626, 'rest', 'ranged', 4, 'shattered potion')
