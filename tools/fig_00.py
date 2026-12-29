@@ -94,8 +94,8 @@ b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wi
 b += note('R', py(15.3), ['statushilites', 'HP, hunger and load', 'change color as they', 'get worse'], px(66) + 4, py(17))
 # left: the map
 b += note('L', py(1.6), ['DECgraphics', 'walls drawn as', 'connected lines'], px(2) - 3, py(3.2))
-b += note('L', py(5.2), ['Your pet', 'underlined'], px(2 + 1 + 5) - 4, py(4))
-b += note('L', py(8.6), ['A pile of objects', 'inverse video'], px(2 + 1 + 13) - 3, py(6.2))
+b += note('L', py(5.2), ['hilite_pet', 'your pet is underlined'], px(2 + 1 + 5) - 4, py(4))
+b += note('L', py(8.6), ['hilite_pile', 'inverse video shows', 'object piles'], px(2 + 1 + 13) - 3, py(6.2))
 
 # below: experience points and the turn counter
 cx = px(43.5); ry = TY - 22 + 19 * LH + 10
