@@ -6861,7 +6861,7 @@ The fort allows no teleporting and no digging. You arrive in a small chamber on 
 <p class="tm-note"><span style="color:#e0554f">^</span> land mine, <span style="color:#5c5cff">^</span> spiked pit (gold lies under every treasury square), <span style="color:#c46fd8">^</span> magic portal, <span style="color:#f2e04a">+</span> secret door, <span style="color:#f2e04a">\</span> throne, <span style="color:#4fc0c0">;</span> giant eels in the moat, D dragons, @ soldiers. The sleeping zoo at left and the barracks at upper right are typical, not exact.</p>
 ```
 
-Inside are about 45,000 gold in the treasury, with a third of the squares trapped and some of those land mines. Croesus sits on a throne in the middle. Four dragons, sleeping monsters near the arrival chamber and a barracks of about 37 soldiers fill the rest. Each soldier carries a K-ration one time in three and a C-ration one time in two, so killing the barracks gives you a dozen K-rations and a score of C-rations. The Castle has as many, so you will not starve without Ludios.
+Inside are about 45,000 gold in the treasury, with a third of the squares trapped and some of those land mines. Croesus sits on a throne in the middle. Four dragons, sleeping monsters near the arrival chamber and a barracks of about 37 soldiers fill the rest. Each soldier carries a K-ration one time in three and a C-ration one time in two, so killing the barracks gives you a dozen K-rations and a score of C-rations. The Castle has a lot too.
 
 ## Altars
 
