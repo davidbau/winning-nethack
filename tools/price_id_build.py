@@ -11,7 +11,7 @@ usage: python3 tools/price_id_build.py [path to nethack-c/upstream]
 """
 import json, os, re, subprocess, sys, tempfile, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from price_id_hints import H as HINTS, CURSED, SINK
+from price_id_hints import H as HINTS, CURSED, SINK, VAPOR, CONFUSED
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream'
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -123,6 +123,8 @@ def main():
             return ', '.join(b for b in bits if b) + '.'
         h = HINTS.get(ck + ':' + o['name'], '')
         if ck == 'ring' and o['name'] in SINK: h = ('Sink: ' + SINK[o['name']] + ' ' + h).strip()
+        if ck == 'potion' and o['name'] in VAPOR: h = (h + ' Vapors, if it breaks next to you: ' + VAPOR[o['name']]).strip()
+        if ck == 'scroll' and o['name'] in CONFUSED: h = (h + ' Confused: ' + CONFUSED[o['name']]).strip()
         c = CURSED.get(ck + ':' + o['name'], '')
         return (h + ' ' + c).strip()
     classes = {}

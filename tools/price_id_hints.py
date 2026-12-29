@@ -159,7 +159,7 @@ add('tool', {
 })
 add('gem', {
     'luckstone': 'Carrying it keeps your luck from fading.',
-    'loadstone': 'Very heavy, and being cursed it cannot be dropped. Kick it to test.',
+    'loadstone': 'Very heavy, and being cursed it cannot be dropped. Kick it: "Thump!" and it does not move.',
     'touchstone': 'Rub gems on it to tell real ones from glass.',
     'flint': 'Light, and good sling ammunition.',
 })
@@ -209,4 +209,39 @@ SINK = {
     'warning': 'The sink glows white for a moment.',
     'teleport control': 'The sink looks like it is being beamed aboard somewhere.',
     'polymorph control': 'The sink momentarily looks like a regularly erupting geyser.',
+}
+
+# Smell or breath of a potion that breaks next to you (src/potion.c potionbreathe)
+VAPOR = {
+    'hallucination': 'You have a momentary vision.',
+    'confusion': 'You feel somewhat dizzy.',
+    'booze': 'You feel somewhat dizzy.',
+    'invisibility': "For an instant you couldn't see yourself!",
+    'paralysis': 'You stiffen momentarily, or something seems to be holding you.',
+    'sleeping': 'You yawn, or feel rather tired.',
+    'speed': 'Your knees seem more flexible now.',
+    'blindness': 'It suddenly gets dark.',
+    'gain ability': 'A cursed one: "Ulch! That potion smells terrible!"',
+    'restore ability': 'A cursed one: "Ulch! That potion smells terrible!"',
+}
+# What reading a scroll does while you are confused (src/read.c)
+CONFUSED = {
+    'enchant armor': 'your armor is covered by a shimmering golden shield and cannot rust.',
+    'destroy armor': 'your armor glows purple and loses any rustproofing.',
+    'enchant weapon': 'your weapon is covered by a shimmering golden shield and cannot rust.',
+    'confuse monster': 'your hands glow purple and you grow more confused.',
+    'remove curse': 'you feel in touch with the Universal Oneness; items change between cursed and uncursed at random.',
+    'create monster': 'acid blobs appear.',
+    'earth': 'rocks fall instead of boulders.',
+    'light': 'a yellow light appears and explodes, blinding you (a black light if cursed).',
+    'charging': 'you feel charged up: your magic energy is restored.',
+    'fire': 'a little water around you vaporizes, or you burn your hands.',
+    'genocide': 'you create monsters instead of wiping them out.',
+    'gold detection': 'traps are shown instead of gold.',
+    'identify': 'it identifies only itself.',
+    'magic mapping': '"Unfortunately, you can\'t grasp the details": the map is scrambled.',
+    'scare monster': 'you hear sad wailing and monsters nearby wake up.',
+    'taming': 'the effect reaches five squares around you.',
+    'teleportation': 'you are teleported to another level.',
+    'punishment': 'you feel guilty, and no ball and chain appear.',
 }
