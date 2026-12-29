@@ -185,10 +185,11 @@ var PriceId = (function () {
     });
     return out;
   }
-  function matches(e, sub) {
+  function matches(e, sub, byHint) {
     if (!sub) return true;
     var s = sub.toLowerCase();
     if (fullName(e.cls, e.name).toLowerCase().indexOf(s) >= 0) return true;
+    if (byHint && (e.hint || '').toLowerCase().indexOf(s) >= 0) return true;
     return e.looks.some(function (l) { return l.toLowerCase().indexOf(s) >= 0; });
   }
   /* q adds: price (0 or NaN for none), sub (appearance or name fragment).
@@ -196,7 +197,9 @@ var PriceId = (function () {
   function lookup(D, q) {
     var all = entries(D, q), sub = (q.sub || '').trim(), keys = q.mode === 'buy' ? ['ask'] : q.mode === 'sell' ? ['offer'] : ['ask', 'offer'], price = Math.round(+q.price) || 0, rows = [], sum = 0, res = {};
     function repOf(e) { var k = keys.filter(function (x) { return e[x].length; })[0]; return k ? e[k][0].price : null; }
-    var pool = all.filter(function (e) { return matches(e, sub); });
+    /* names and appearances first; the clue text only when they match nothing at all */
+    var byHint = !!sub && !all.some(function (e) { return matches(e, sub); }) ;
+    var pool = all.filter(function (e) { return matches(e, sub, byHint); });
     if (price > 0) {
       pool.forEach(function (e) {
         var hit = 0;
@@ -208,7 +211,7 @@ var PriceId = (function () {
       res.rows = rows;
       if (!rows.length && sub) {
         var seen = {}, near = [], every = entries(D, { mode: q.mode, cls: 'any', cha: q.cha, extra: q.extra, qty: q.qty, lev: 30 });
-        every.filter(function (e) { return matches(e, sub) && repOf(e) !== null; }).forEach(function (e) {
+        every.filter(function (e) { return matches(e, sub, byHint) && repOf(e) !== null; }).forEach(function (e) {
           var k = e.cls + '|' + e.name + '|' + e.spe; if (seen[k] || e.spe) return; seen[k] = 1; e.rep = repOf(e); near.push(e);
         });
         near.sort(function (a, b) { return Math.abs(a.rep - price) - Math.abs(b.rep - price) || b.rep - a.rep; });

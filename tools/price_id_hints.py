@@ -178,3 +178,35 @@ for k in ('adornment', 'gain strength', 'gain constitution', 'increase accuracy'
 CURSED['gem:loadstone'] = '(always cursed)'
 CURSED['tool:magic lamp'] = '(25% cursed)'
 CURSED['tool:crystal ball'] = '(25% cursed)'
+
+# What a ring does when dropped into a sink (src/do.c dosinkring); the clue most rings give.
+SINK = {
+    'searching': 'The ring comes back out: "You thought the ring got lost in the sink, but there it is!"',
+    'slow digestion': 'The ring comes back out: "The ring is regurgitated!"',
+    'levitation': 'The sink quivers upward for a moment.',
+    'poison resistance': 'You smell rotten fruit.',
+    'aggravate monster': 'Several flies buzz angrily around the sink.',
+    'shock resistance': 'Static electricity surrounds the sink.',
+    'conflict': 'You hear loud noises coming from the drain.',
+    'sustain ability': 'The water flow seems fixed.',
+    'gain strength': 'The water flow seems stronger now (weaker if the ring is negative).',
+    'gain constitution': 'The water flow seems greater now (less if negative).',
+    'increase accuracy': 'The water flow hits the drain (misses if negative).',
+    'increase damage': "The water's force seems greater now (smaller if negative).",
+    'hunger': 'Objects lying in the sink vanish.',
+    'teleportation': 'The sink momentarily vanishes.',
+    'polymorph': 'The sink transforms into something else.',
+    'adornment': 'The faucets flash brightly for a moment.',
+    'regeneration': 'The sink looks as good as new.',
+    'invisibility': "You don't see anything happen to the sink.",
+    'free action': 'The ring slides right down the drain.',
+    'see invisible': 'You see some air in the sink.',
+    'stealth': 'The sink seems to blend into the floor for a moment.',
+    'fire resistance': 'The hot water faucet flashes brightly for a moment.',
+    'cold resistance': 'The cold water faucet flashes brightly for a moment.',
+    'protection from shape changers': 'The sink looks nothing like a fountain.',
+    'protection': 'The sink glows silver for a moment (black if negative).',
+    'warning': 'The sink glows white for a moment.',
+    'teleport control': 'The sink looks like it is being beamed aboard somewhere.',
+    'polymorph control': 'The sink momentarily looks like a regularly erupting geyser.',
+}
