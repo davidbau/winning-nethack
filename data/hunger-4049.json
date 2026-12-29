@@ -1,0 +1,1295 @@
+{
+ "time": {
+  "strong|Arc|pre5k": {
+   "turns": 88041,
+   "satiated": 2.64,
+   "not_hungry": 92.83,
+   "hungry": 3.88,
+   "weak": 0.53,
+   "fainting": 0.11
+  },
+  "strong|Arc|5-15k": {
+   "turns": 73074,
+   "satiated": 8.02,
+   "not_hungry": 88.84,
+   "hungry": 2.88,
+   "weak": 0.16,
+   "fainting": 0.1
+  },
+  "strong|Arc|15k+": {
+   "turns": 145608,
+   "satiated": 15.63,
+   "not_hungry": 78.42,
+   "hungry": 5.56,
+   "weak": 0.34,
+   "fainting": 0.05
+  },
+  "strong|Arc|all": {
+   "turns": 306723,
+   "satiated": 10.09,
+   "not_hungry": 85.04,
+   "hungry": 4.44,
+   "weak": 0.35,
+   "fainting": 0.08
+  },
+  "strong|Val|pre5k": {
+   "turns": 204489,
+   "satiated": 2.84,
+   "not_hungry": 92.44,
+   "hungry": 4.35,
+   "weak": 0.34,
+   "fainting": 0.03
+  },
+  "strong|Val|5-15k": {
+   "turns": 166322,
+   "satiated": 16.67,
+   "not_hungry": 80.43,
+   "hungry": 2.53,
+   "weak": 0.32,
+   "fainting": 0.05
+  },
+  "strong|Val|15k+": {
+   "turns": 297999,
+   "satiated": 18.19,
+   "not_hungry": 80.13,
+   "hungry": 1.55,
+   "weak": 0.1,
+   "fainting": 0.04
+  },
+  "strong|Val|all": {
+   "turns": 668810,
+   "satiated": 13.12,
+   "not_hungry": 83.97,
+   "hungry": 2.65,
+   "weak": 0.23,
+   "fainting": 0.04
+  },
+  "strong|Wiz|pre5k": {
+   "turns": 194024,
+   "satiated": 7.99,
+   "not_hungry": 88.2,
+   "hungry": 3.23,
+   "weak": 0.48,
+   "fainting": 0.1
+  },
+  "strong|Wiz|5-15k": {
+   "turns": 147736,
+   "satiated": 22.78,
+   "not_hungry": 74.23,
+   "hungry": 2.79,
+   "weak": 0.19,
+   "fainting": 0.02
+  },
+  "strong|Wiz|15k+": {
+   "turns": 285606,
+   "satiated": 23.33,
+   "not_hungry": 74.13,
+   "hungry": 2.45,
+   "weak": 0.08,
+   "fainting": 0.0
+  },
+  "strong|Wiz|all": {
+   "turns": 627366,
+   "satiated": 18.45,
+   "not_hungry": 78.51,
+   "hungry": 2.77,
+   "weak": 0.23,
+   "fainting": 0.04
+  },
+  "strong|Mon|pre5k": {
+   "turns": 27508,
+   "satiated": 2.3,
+   "not_hungry": 93.25,
+   "hungry": 3.77,
+   "weak": 0.66,
+   "fainting": 0.01
+  },
+  "strong|Mon|5-15k": {
+   "turns": 30648,
+   "satiated": 6.03,
+   "not_hungry": 92.07,
+   "hungry": 1.79,
+   "weak": 0.1,
+   "fainting": 0.0
+  },
+  "strong|Mon|15k+": {
+   "turns": 102545,
+   "satiated": 18.54,
+   "not_hungry": 80.3,
+   "hungry": 1.15,
+   "weak": 0.01,
+   "fainting": 0.0
+  },
+  "strong|Mon|all": {
+   "turns": 160701,
+   "satiated": 13.37,
+   "not_hungry": 84.76,
+   "hungry": 1.72,
+   "weak": 0.14,
+   "fainting": 0.0
+  },
+  "strong|all|pre5k": {
+   "turns": 1004258,
+   "satiated": 5.03,
+   "not_hungry": 90.74,
+   "hungry": 3.74,
+   "weak": 0.43,
+   "fainting": 0.07
+  },
+  "strong|all|5-15k": {
+   "turns": 782694,
+   "satiated": 14.21,
+   "not_hungry": 82.53,
+   "hungry": 2.96,
+   "weak": 0.24,
+   "fainting": 0.07
+  },
+  "strong|all|15k+": {
+   "turns": 1663364,
+   "satiated": 17.21,
+   "not_hungry": 80.24,
+   "hungry": 2.42,
+   "weak": 0.11,
+   "fainting": 0.02
+  },
+  "strong|all|all": {
+   "turns": 3450316,
+   "satiated": 12.98,
+   "not_hungry": 83.82,
+   "hungry": 2.93,
+   "weak": 0.23,
+   "fainting": 0.04
+  },
+  "ordinary|Arc|pre5k": {
+   "turns": 262154,
+   "satiated": 3.75,
+   "not_hungry": 92.27,
+   "hungry": 3.62,
+   "weak": 0.33,
+   "fainting": 0.04
+  },
+  "ordinary|Arc|5-15k": {
+   "turns": 144001,
+   "satiated": 5.24,
+   "not_hungry": 85.87,
+   "hungry": 7.66,
+   "weak": 0.77,
+   "fainting": 0.47
+  },
+  "ordinary|Arc|15k+": {
+   "turns": 27619,
+   "satiated": 9.89,
+   "not_hungry": 84.03,
+   "hungry": 5.93,
+   "weak": 0.16,
+   "fainting": 0.0
+  },
+  "ordinary|Arc|all": {
+   "turns": 433774,
+   "satiated": 4.63,
+   "not_hungry": 89.62,
+   "hungry": 5.1,
+   "weak": 0.46,
+   "fainting": 0.18
+  },
+  "ordinary|Val|pre5k": {
+   "turns": 208098,
+   "satiated": 3.32,
+   "not_hungry": 92.12,
+   "hungry": 4.01,
+   "weak": 0.49,
+   "fainting": 0.06
+  },
+  "ordinary|Val|5-15k": {
+   "turns": 90546,
+   "satiated": 5.58,
+   "not_hungry": 88.59,
+   "hungry": 5.36,
+   "weak": 0.34,
+   "fainting": 0.14
+  },
+  "ordinary|Val|15k+": {
+   "turns": 9640,
+   "satiated": 38.58,
+   "not_hungry": 60.03,
+   "hungry": 1.29,
+   "weak": 0.1,
+   "fainting": 0.0
+  },
+  "ordinary|Val|all": {
+   "turns": 308284,
+   "satiated": 5.09,
+   "not_hungry": 90.08,
+   "hungry": 4.32,
+   "weak": 0.43,
+   "fainting": 0.08
+  },
+  "ordinary|Wiz|pre5k": {
+   "turns": 518502,
+   "satiated": 8.93,
+   "not_hungry": 85.6,
+   "hungry": 4.71,
+   "weak": 0.65,
+   "fainting": 0.11
+  },
+  "ordinary|Wiz|5-15k": {
+   "turns": 184711,
+   "satiated": 17.21,
+   "not_hungry": 78.3,
+   "hungry": 3.39,
+   "weak": 0.63,
+   "fainting": 0.48
+  },
+  "ordinary|Wiz|15k+": {
+   "turns": 30020,
+   "satiated": 12.88,
+   "not_hungry": 84.03,
+   "hungry": 3.01,
+   "weak": 0.07,
+   "fainting": 0.0
+  },
+  "ordinary|Wiz|all": {
+   "turns": 733233,
+   "satiated": 11.17,
+   "not_hungry": 83.7,
+   "hungry": 4.31,
+   "weak": 0.62,
+   "fainting": 0.2
+  },
+  "ordinary|Mon|pre5k": {
+   "turns": 52580,
+   "satiated": 0.43,
+   "not_hungry": 92.0,
+   "hungry": 6.12,
+   "weak": 1.07,
+   "fainting": 0.38
+  },
+  "ordinary|Mon|5-15k": {
+   "turns": 43967,
+   "satiated": 1.37,
+   "not_hungry": 85.34,
+   "hungry": 9.52,
+   "weak": 2.76,
+   "fainting": 1.01
+  },
+  "ordinary|Mon|all": {
+   "turns": 96547,
+   "satiated": 0.86,
+   "not_hungry": 88.97,
+   "hungry": 7.67,
+   "weak": 1.84,
+   "fainting": 0.67
+  },
+  "ordinary|all|pre5k": {
+   "turns": 1736457,
+   "satiated": 6.34,
+   "not_hungry": 88.18,
+   "hungry": 4.8,
+   "weak": 0.59,
+   "fainting": 0.09
+  },
+  "ordinary|all|5-15k": {
+   "turns": 793125,
+   "satiated": 9.09,
+   "not_hungry": 84.08,
+   "hungry": 5.62,
+   "weak": 0.75,
+   "fainting": 0.46
+  },
+  "ordinary|all|15k+": {
+   "turns": 130239,
+   "satiated": 10.92,
+   "not_hungry": 81.12,
+   "hungry": 7.7,
+   "weak": 0.26,
+   "fainting": 0.0
+  },
+  "ordinary|all|all": {
+   "turns": 2659821,
+   "satiated": 7.38,
+   "not_hungry": 86.61,
+   "hungry": 5.19,
+   "weak": 0.62,
+   "fainting": 0.19
+  },
+  "ybc|Arc|pre5k": {
+   "turns": 425391,
+   "satiated": 0.66,
+   "not_hungry": 94.66,
+   "hungry": 4.24,
+   "weak": 0.19,
+   "fainting": 0.25
+  },
+  "ybc|Arc|5-15k": {
+   "turns": 254547,
+   "satiated": 0.32,
+   "not_hungry": 86.02,
+   "hungry": 8.57,
+   "weak": 1.92,
+   "fainting": 3.16
+  },
+  "ybc|Arc|15k+": {
+   "turns": 12037,
+   "satiated": 0.0,
+   "not_hungry": 61.45,
+   "hungry": 10.66,
+   "weak": 4.45,
+   "fainting": 23.44
+  },
+  "ybc|Arc|all": {
+   "turns": 691975,
+   "satiated": 0.53,
+   "not_hungry": 90.91,
+   "hungry": 5.95,
+   "weak": 0.9,
+   "fainting": 1.72
+  },
+  "ybc|Val|pre5k": {
+   "turns": 1205274,
+   "satiated": 0.78,
+   "not_hungry": 92.36,
+   "hungry": 5.92,
+   "weak": 0.41,
+   "fainting": 0.53
+  },
+  "ybc|Val|5-15k": {
+   "turns": 1549857,
+   "satiated": 4.43,
+   "not_hungry": 86.69,
+   "hungry": 6.84,
+   "weak": 1.13,
+   "fainting": 0.91
+  },
+  "ybc|Val|15k+": {
+   "turns": 1490743,
+   "satiated": 11.42,
+   "not_hungry": 79.78,
+   "hungry": 6.09,
+   "weak": 1.21,
+   "fainting": 1.5
+  },
+  "ybc|Val|all": {
+   "turns": 4245874,
+   "satiated": 5.85,
+   "not_hungry": 85.87,
+   "hungry": 6.32,
+   "weak": 0.95,
+   "fainting": 1.01
+  },
+  "ybc|Wiz|pre5k": {
+   "turns": 427215,
+   "satiated": 6.99,
+   "not_hungry": 84.15,
+   "hungry": 6.43,
+   "weak": 0.9,
+   "fainting": 1.54
+  },
+  "ybc|Wiz|5-15k": {
+   "turns": 291652,
+   "satiated": 12.91,
+   "not_hungry": 76.04,
+   "hungry": 6.7,
+   "weak": 1.39,
+   "fainting": 2.96
+  },
+  "ybc|Wiz|15k+": {
+   "turns": 15210,
+   "satiated": 41.87,
+   "not_hungry": 47.26,
+   "hungry": 3.69,
+   "weak": 0.8,
+   "fainting": 6.37
+  },
+  "ybc|Wiz|all": {
+   "turns": 734077,
+   "satiated": 10.06,
+   "not_hungry": 80.16,
+   "hungry": 6.48,
+   "weak": 1.09,
+   "fainting": 2.2
+  },
+  "ybc|Mon|pre5k": {
+   "turns": 466053,
+   "satiated": 1.56,
+   "not_hungry": 94.19,
+   "hungry": 4.22,
+   "weak": 0.03,
+   "fainting": 0.0
+  },
+  "ybc|Mon|5-15k": {
+   "turns": 644498,
+   "satiated": 4.99,
+   "not_hungry": 89.0,
+   "hungry": 5.18,
+   "weak": 0.45,
+   "fainting": 0.38
+  },
+  "ybc|Mon|15k+": {
+   "turns": 288194,
+   "satiated": 16.13,
+   "not_hungry": 76.06,
+   "hungry": 6.36,
+   "weak": 0.94,
+   "fainting": 0.51
+  },
+  "ybc|Mon|all": {
+   "turns": 1398745,
+   "satiated": 6.14,
+   "not_hungry": 88.06,
+   "hungry": 5.1,
+   "weak": 0.41,
+   "fainting": 0.28
+  },
+  "ybc|all|pre5k": {
+   "turns": 2523933,
+   "satiated": 1.96,
+   "not_hungry": 91.7,
+   "hungry": 5.41,
+   "weak": 0.38,
+   "fainting": 0.56
+  },
+  "ybc|all|5-15k": {
+   "turns": 2740554,
+   "satiated": 5.08,
+   "not_hungry": 86.04,
+   "hungry": 6.6,
+   "weak": 1.07,
+   "fainting": 1.21
+  },
+  "ybc|all|15k+": {
+   "turns": 1806184,
+   "satiated": 12.35,
+   "not_hungry": 78.79,
+   "hungry": 6.14,
+   "weak": 1.19,
+   "fainting": 1.53
+  },
+  "ybc|all|all": {
+   "turns": 7070671,
+   "satiated": 5.82,
+   "not_hungry": 86.21,
+   "hungry": 6.06,
+   "weak": 0.86,
+   "fainting": 1.06
+  }
+ },
+ "eat": {
+  "strong|Arc|pre5k": {
+   "n": 338,
+   "s:not_hungry": 212,
+   "k:corpse": 218,
+   "s:hungry": 109,
+   "k:ration": 73,
+   "k:other": 47,
+   "s:satiated": 4,
+   "s:weak": 9,
+   "s:fainting": 4
+  },
+  "strong|Arc|5-15k": {
+   "n": 455,
+   "s:hungry": 78,
+   "k:ration": 47,
+   "s:not_hungry": 345,
+   "k:corpse": 308,
+   "k:other": 100,
+   "s:weak": 7,
+   "s:satiated": 22,
+   "s:fainting": 3
+  },
+  "strong|Arc|15k+": {
+   "n": 572,
+   "s:not_hungry": 337,
+   "k:corpse": 312,
+   "s:satiated": 35,
+   "k:other": 165,
+   "k:ration": 95,
+   "s:hungry": 153,
+   "s:weak": 39,
+   "s:fainting": 8
+  },
+  "strong|Arc|all": {
+   "n": 1365,
+   "s:not_hungry": 894,
+   "k:corpse": 838,
+   "s:satiated": 61,
+   "k:other": 312,
+   "k:ration": 215,
+   "s:hungry": 340,
+   "s:weak": 55,
+   "s:fainting": 15
+  },
+  "strong|Val|pre5k": {
+   "n": 937,
+   "s:hungry": 251,
+   "k:ration": 187,
+   "s:not_hungry": 630,
+   "k:corpse": 605,
+   "k:other": 145,
+   "s:fainting": 5,
+   "s:satiated": 14,
+   "s:weak": 37
+  },
+  "strong|Val|5-15k": {
+   "n": 819,
+   "s:not_hungry": 562,
+   "k:corpse": 552,
+   "s:hungry": 167,
+   "k:ration": 121,
+   "k:other": 146,
+   "s:satiated": 68,
+   "s:weak": 19,
+   "s:fainting": 3
+  },
+  "strong|Val|15k+": {
+   "n": 1090,
+   "s:not_hungry": 632,
+   "k:corpse": 512,
+   "s:satiated": 104,
+   "k:other": 377,
+   "s:hungry": 333,
+   "k:ration": 201,
+   "s:weak": 18,
+   "s:fainting": 3
+  },
+  "strong|Val|all": {
+   "n": 2846,
+   "s:hungry": 751,
+   "k:ration": 509,
+   "s:not_hungry": 1824,
+   "k:corpse": 1669,
+   "k:other": 668,
+   "s:fainting": 11,
+   "s:satiated": 186,
+   "s:weak": 74
+  },
+  "strong|Wiz|pre5k": {
+   "n": 1158,
+   "s:hungry": 182,
+   "k:other": 165,
+   "k:ration": 107,
+   "s:not_hungry": 884,
+   "k:corpse": 886,
+   "s:weak": 29,
+   "s:satiated": 56,
+   "s:fainting": 7
+  },
+  "strong|Wiz|5-15k": {
+   "n": 856,
+   "s:not_hungry": 560,
+   "k:corpse": 659,
+   "s:hungry": 110,
+   "k:other": 132,
+   "s:satiated": 172,
+   "k:ration": 65,
+   "s:weak": 12,
+   "s:fainting": 2
+  },
+  "strong|Wiz|15k+": {
+   "n": 1563,
+   "s:not_hungry": 1074,
+   "k:ration": 218,
+   "k:corpse": 990,
+   "k:other": 355,
+   "s:satiated": 201,
+   "s:hungry": 252,
+   "s:weak": 35,
+   "s:fainting": 1
+  },
+  "strong|Wiz|all": {
+   "n": 3577,
+   "s:not_hungry": 2518,
+   "k:ration": 390,
+   "s:hungry": 544,
+   "k:other": 652,
+   "k:corpse": 2535,
+   "s:satiated": 429,
+   "s:weak": 76,
+   "s:fainting": 10
+  },
+  "strong|Mon|pre5k": {
+   "n": 128,
+   "s:not_hungry": 89,
+   "k:corpse": 18,
+   "s:hungry": 27,
+   "k:ration": 23,
+   "k:other": 87,
+   "s:satiated": 1,
+   "s:weak": 10,
+   "s:fainting": 1
+  },
+  "strong|Mon|5-15k": {
+   "n": 78,
+   "s:hungry": 40,
+   "k:ration": 41,
+   "s:not_hungry": 34,
+   "k:other": 20,
+   "k:corpse": 17,
+   "s:weak": 3,
+   "s:satiated": 1
+  },
+  "strong|Mon|15k+": {
+   "n": 328,
+   "s:hungry": 98,
+   "k:other": 105,
+   "s:not_hungry": 196,
+   "s:satiated": 32,
+   "k:ration": 151,
+   "k:corpse": 72,
+   "s:weak": 2
+  },
+  "strong|Mon|all": {
+   "n": 534,
+   "s:not_hungry": 319,
+   "k:corpse": 107,
+   "s:hungry": 165,
+   "k:ration": 215,
+   "k:other": 212,
+   "s:satiated": 34,
+   "s:weak": 15,
+   "s:fainting": 1
+  },
+  "strong|all|pre5k": {
+   "n": 5124,
+   "s:not_hungry": 3576,
+   "k:corpse": 3474,
+   "s:hungry": 1169,
+   "k:ration": 736,
+   "k:other": 914,
+   "s:fainting": 34,
+   "s:weak": 158,
+   "s:satiated": 187
+  },
+  "strong|all|5-15k": {
+   "n": 3948,
+   "s:not_hungry": 2698,
+   "k:corpse": 2642,
+   "s:hungry": 797,
+   "k:ration": 545,
+   "k:other": 761,
+   "s:satiated": 354,
+   "s:fainting": 16,
+   "s:weak": 83
+  },
+  "strong|all|15k+": {
+   "n": 7912,
+   "s:not_hungry": 5091,
+   "k:corpse": 4135,
+   "s:satiated": 739,
+   "k:other": 2298,
+   "k:ration": 1479,
+   "s:hungry": 1899,
+   "s:weak": 166,
+   "s:fainting": 17
+  },
+  "strong|all|all": {
+   "n": 16984,
+   "s:not_hungry": 11365,
+   "k:corpse": 10251,
+   "s:hungry": 3865,
+   "k:ration": 2760,
+   "s:satiated": 1280,
+   "k:other": 3973,
+   "s:fainting": 67,
+   "s:weak": 407
+  },
+  "ordinary|Arc|pre5k": {
+   "n": 978,
+   "s:not_hungry": 602,
+   "k:ration": 229,
+   "s:satiated": 24,
+   "k:corpse": 596,
+   "k:other": 153,
+   "s:hungry": 291,
+   "s:weak": 55,
+   "s:fainting": 6
+  },
+  "ordinary|Arc|5-15k": {
+   "n": 712,
+   "s:not_hungry": 441,
+   "k:corpse": 501,
+   "s:hungry": 175,
+   "k:other": 131,
+   "s:weak": 48,
+   "k:ration": 80,
+   "s:fainting": 8,
+   "s:satiated": 40
+  },
+  "ordinary|Arc|15k+": {
+   "n": 125,
+   "s:hungry": 27,
+   "k:corpse": 105,
+   "k:ration": 15,
+   "s:not_hungry": 84,
+   "k:other": 5,
+   "s:satiated": 14
+  },
+  "ordinary|Arc|all": {
+   "n": 1815,
+   "s:not_hungry": 1127,
+   "k:ration": 324,
+   "s:satiated": 78,
+   "k:corpse": 1202,
+   "k:other": 289,
+   "s:hungry": 493,
+   "s:weak": 103,
+   "s:fainting": 14
+  },
+  "ordinary|Val|pre5k": {
+   "n": 1010,
+   "s:not_hungry": 679,
+   "k:corpse": 676,
+   "s:hungry": 257,
+   "k:other": 156,
+   "k:ration": 178,
+   "s:satiated": 23,
+   "s:weak": 47,
+   "s:fainting": 4
+  },
+  "ordinary|Val|5-15k": {
+   "n": 519,
+   "s:not_hungry": 381,
+   "k:other": 101,
+   "s:hungry": 106,
+   "k:ration": 64,
+   "k:corpse": 354,
+   "s:weak": 20,
+   "s:satiated": 11,
+   "s:fainting": 1
+  },
+  "ordinary|Val|15k+": {
+   "n": 63,
+   "s:not_hungry": 44,
+   "k:corpse": 57,
+   "s:satiated": 16,
+   "k:other": 4,
+   "s:hungry": 3,
+   "k:ration": 2
+  },
+  "ordinary|Val|all": {
+   "n": 1592,
+   "s:not_hungry": 1104,
+   "k:corpse": 1087,
+   "s:hungry": 366,
+   "k:other": 261,
+   "k:ration": 244,
+   "s:satiated": 50,
+   "s:weak": 67,
+   "s:fainting": 5
+  },
+  "ordinary|Wiz|pre5k": {
+   "n": 2668,
+   "s:not_hungry": 1935,
+   "k:corpse": 2027,
+   "k:other": 367,
+   "s:weak": 109,
+   "s:hungry": 467,
+   "k:ration": 274,
+   "s:fainting": 21,
+   "s:satiated": 136
+  },
+  "ordinary|Wiz|5-15k": {
+   "n": 937,
+   "s:hungry": 126,
+   "k:other": 144,
+   "s:not_hungry": 653,
+   "k:corpse": 709,
+   "s:weak": 31,
+   "k:ration": 84,
+   "s:satiated": 120,
+   "s:fainting": 7
+  },
+  "ordinary|Wiz|15k+": {
+   "n": 116,
+   "s:not_hungry": 65,
+   "k:other": 25,
+   "s:satiated": 29,
+   "s:hungry": 16,
+   "k:ration": 12,
+   "k:corpse": 79,
+   "s:weak": 6
+  },
+  "ordinary|Wiz|all": {
+   "n": 3721,
+   "s:not_hungry": 2653,
+   "k:corpse": 2815,
+   "k:other": 536,
+   "s:weak": 146,
+   "s:hungry": 609,
+   "k:ration": 370,
+   "s:fainting": 28,
+   "s:satiated": 285
+  },
+  "ordinary|Mon|pre5k": {
+   "n": 146,
+   "s:weak": 20,
+   "k:other": 52,
+   "s:hungry": 71,
+   "k:ration": 59,
+   "s:fainting": 9,
+   "s:not_hungry": 45,
+   "k:corpse": 35,
+   "s:satiated": 1
+  },
+  "ordinary|Mon|5-15k": {
+   "n": 149,
+   "s:weak": 33,
+   "k:other": 64,
+   "s:fainting": 9,
+   "k:ration": 45,
+   "s:hungry": 63,
+   "k:corpse": 40,
+   "s:not_hungry": 44
+  },
+  "ordinary|Mon|all": {
+   "n": 295,
+   "s:weak": 53,
+   "k:other": 116,
+   "s:hungry": 134,
+   "k:ration": 104,
+   "s:fainting": 18,
+   "s:not_hungry": 89,
+   "k:corpse": 75,
+   "s:satiated": 1
+  },
+  "ordinary|all|pre5k": {
+   "n": 8697,
+   "s:not_hungry": 5966,
+   "k:ration": 1142,
+   "s:satiated": 394,
+   "k:corpse": 6124,
+   "k:other": 1431,
+   "s:hungry": 1835,
+   "s:weak": 431,
+   "s:fainting": 71
+  },
+  "ordinary|all|5-15k": {
+   "n": 4155,
+   "s:hungry": 816,
+   "k:corpse": 2914,
+   "s:fainting": 44,
+   "k:ration": 483,
+   "s:not_hungry": 2795,
+   "s:weak": 224,
+   "k:other": 758,
+   "s:satiated": 276
+  },
+  "ordinary|all|15k+": {
+   "n": 446,
+   "s:not_hungry": 300,
+   "k:other": 51,
+   "s:satiated": 61,
+   "s:hungry": 65,
+   "k:ration": 48,
+   "k:corpse": 347,
+   "s:weak": 20
+  },
+  "ordinary|all|all": {
+   "n": 13298,
+   "s:not_hungry": 9061,
+   "k:ration": 1673,
+   "s:satiated": 731,
+   "k:corpse": 9385,
+   "k:other": 2240,
+   "s:hungry": 2716,
+   "s:weak": 675,
+   "s:fainting": 115
+  },
+  "ybc|Arc|pre5k": {
+   "n": 1171,
+   "s:not_hungry": 523,
+   "k:corpse": 773,
+   "s:hungry": 624,
+   "k:ration": 255,
+   "s:weak": 24,
+   "k:other": 42,
+   "k:unknown": 101
+  },
+  "ybc|Arc|5-15k": {
+   "n": 558,
+   "s:not_hungry": 303,
+   "k:corpse": 401,
+   "s:hungry": 220,
+   "k:ration": 96,
+   "s:weak": 30,
+   "k:other": 39,
+   "k:unknown": 22,
+   "s:fainting": 5
+  },
+  "ybc|Arc|15k+": {
+   "n": 6,
+   "s:weak": 3,
+   "k:ration": 1,
+   "s:hungry": 1,
+   "k:corpse": 5,
+   "s:not_hungry": 2
+  },
+  "ybc|Arc|all": {
+   "n": 1735,
+   "s:not_hungry": 828,
+   "k:corpse": 1179,
+   "s:hungry": 845,
+   "k:ration": 352,
+   "s:weak": 57,
+   "k:other": 81,
+   "k:unknown": 123,
+   "s:fainting": 5
+  },
+  "ybc|Val|pre5k": {
+   "n": 3737,
+   "s:not_hungry": 2284,
+   "k:corpse": 3018,
+   "s:hungry": 1398,
+   "k:ration": 384,
+   "k:other": 141,
+   "k:unknown": 194,
+   "s:weak": 47,
+   "s:fainting": 8
+  },
+  "ybc|Val|5-15k": {
+   "n": 5392,
+   "s:hungry": 1308,
+   "k:corpse": 4558,
+   "s:weak": 256,
+   "s:not_hungry": 3798,
+   "k:ration": 404,
+   "k:other": 307,
+   "k:unknown": 123,
+   "s:fainting": 20,
+   "s:satiated": 10
+  },
+  "ybc|Val|15k+": {
+   "n": 4532,
+   "s:hungry": 916,
+   "k:ration": 363,
+   "s:not_hungry": 3300,
+   "k:corpse": 3917,
+   "k:other": 186,
+   "k:unknown": 66,
+   "s:weak": 273,
+   "s:fainting": 27,
+   "s:satiated": 16
+  },
+  "ybc|Val|all": {
+   "n": 13661,
+   "s:not_hungry": 9382,
+   "k:corpse": 11493,
+   "s:hungry": 3622,
+   "k:ration": 1151,
+   "s:weak": 576,
+   "k:other": 634,
+   "k:unknown": 383,
+   "s:fainting": 55,
+   "s:satiated": 26
+  },
+  "ybc|Wiz|pre5k": {
+   "n": 1149,
+   "s:hungry": 396,
+   "k:corpse": 993,
+   "s:not_hungry": 733,
+   "s:weak": 14,
+   "k:unknown": 33,
+   "k:ration": 75,
+   "s:fainting": 5,
+   "k:other": 48,
+   "s:satiated": 1
+  },
+  "ybc|Wiz|5-15k": {
+   "n": 822,
+   "s:hungry": 214,
+   "k:unknown": 31,
+   "s:not_hungry": 556,
+   "k:corpse": 687,
+   "k:other": 41,
+   "s:weak": 45,
+   "k:ration": 63,
+   "s:satiated": 6,
+   "s:fainting": 1
+  },
+  "ybc|Wiz|15k+": {
+   "n": 19,
+   "s:hungry": 2,
+   "k:corpse": 19,
+   "s:not_hungry": 14,
+   "s:satiated": 1,
+   "s:weak": 1,
+   "s:fainting": 1
+  },
+  "ybc|Wiz|all": {
+   "n": 1990,
+   "s:hungry": 612,
+   "k:corpse": 1699,
+   "s:not_hungry": 1303,
+   "s:weak": 60,
+   "k:unknown": 64,
+   "k:ration": 138,
+   "s:fainting": 7,
+   "k:other": 89,
+   "s:satiated": 8
+  },
+  "ybc|Mon|pre5k": {
+   "n": 3012,
+   "s:not_hungry": 1125,
+   "k:corpse": 1406,
+   "s:hungry": 1867,
+   "k:other": 1324,
+   "k:ration": 206,
+   "k:unknown": 76,
+   "s:weak": 20
+  },
+  "ybc|Mon|5-15k": {
+   "n": 2419,
+   "s:hungry": 735,
+   "k:ration": 300,
+   "s:not_hungry": 1591,
+   "k:corpse": 1870,
+   "k:other": 176,
+   "s:weak": 85,
+   "s:fainting": 6,
+   "s:satiated": 2,
+   "k:unknown": 73
+  },
+  "ybc|Mon|15k+": {
+   "n": 786,
+   "s:not_hungry": 514,
+   "k:corpse": 672,
+   "s:hungry": 201,
+   "k:unknown": 20,
+   "k:other": 23,
+   "s:weak": 64,
+   "s:satiated": 5,
+   "k:ration": 71,
+   "s:fainting": 2
+  },
+  "ybc|Mon|all": {
+   "n": 6217,
+   "s:not_hungry": 3230,
+   "k:corpse": 3948,
+   "s:hungry": 2803,
+   "k:other": 1523,
+   "k:ration": 577,
+   "s:weak": 169,
+   "k:unknown": 169,
+   "s:fainting": 8,
+   "s:satiated": 7
+  },
+  "ybc|all|pre5k": {
+   "n": 9069,
+   "s:not_hungry": 4665,
+   "k:corpse": 6190,
+   "s:hungry": 4285,
+   "k:ration": 920,
+   "s:weak": 105,
+   "k:other": 1555,
+   "k:unknown": 404,
+   "s:fainting": 13,
+   "s:satiated": 1
+  },
+  "ybc|all|5-15k": {
+   "n": 9191,
+   "s:not_hungry": 6248,
+   "k:corpse": 7516,
+   "s:hungry": 2477,
+   "k:ration": 863,
+   "s:weak": 416,
+   "k:other": 563,
+   "k:unknown": 249,
+   "s:fainting": 32,
+   "s:satiated": 18
+  },
+  "ybc|all|15k+": {
+   "n": 5343,
+   "s:weak": 341,
+   "k:ration": 435,
+   "s:hungry": 1120,
+   "k:corpse": 4613,
+   "s:not_hungry": 3830,
+   "k:other": 209,
+   "k:unknown": 86,
+   "s:fainting": 30,
+   "s:satiated": 22
+  },
+  "ybc|all|all": {
+   "n": 23603,
+   "s:not_hungry": 14743,
+   "k:corpse": 18319,
+   "s:hungry": 7882,
+   "k:ration": 2218,
+   "s:weak": 862,
+   "k:other": 2327,
+   "k:unknown": 739,
+   "s:fainting": 75,
+   "s:satiated": 41
+  }
+ },
+ "pray": {
+  "strong|Arc": {
+   "games": 46,
+   "prayers": 89,
+   "hunger_prayers": 48,
+   "games_with_hunger_prayer": 9,
+   "too_soon_engine": 0,
+   "gap:first": 6,
+   "gap:2000+": 5,
+   "gap:500-999": 29,
+   "gap:1000-1999": 8
+  },
+  "strong|Val": {
+   "games": 112,
+   "prayers": 159,
+   "hunger_prayers": 12,
+   "games_with_hunger_prayer": 10,
+   "too_soon_engine": 0,
+   "gap:first": 6,
+   "gap:2000+": 3,
+   "gap:1000-1999": 1,
+   "gap:500-999": 1,
+   "gap:<500": 1
+  },
+  "strong|Wiz": {
+   "games": 106,
+   "prayers": 111,
+   "hunger_prayers": 18,
+   "games_with_hunger_prayer": 8,
+   "too_soon_engine": 0,
+   "gap:first": 8,
+   "gap:500-999": 4,
+   "gap:2000+": 2,
+   "gap:1000-1999": 4
+  },
+  "strong|Mon": {
+   "games": 30,
+   "prayers": 16,
+   "hunger_prayers": 0,
+   "games_with_hunger_prayer": 0,
+   "too_soon_engine": 0
+  },
+  "strong|all": {
+   "games": 559,
+   "prayers": 704,
+   "hunger_prayers": 184,
+   "games_with_hunger_prayer": 55,
+   "too_soon_engine": 0,
+   "gap:first": 38,
+   "gap:2000+": 24,
+   "gap:1000-1999": 31,
+   "gap:500-999": 88,
+   "gap:<500": 3
+  },
+  "ordinary|Arc": {
+   "games": 72,
+   "prayers": 148,
+   "hunger_prayers": 90,
+   "games_with_hunger_prayer": 22,
+   "too_soon_engine": 0,
+   "gap:<500": 7,
+   "gap:first": 12,
+   "gap:2000+": 8,
+   "gap:500-999": 49,
+   "gap:1000-1999": 14
+  },
+  "ordinary|Val": {
+   "games": 64,
+   "prayers": 83,
+   "hunger_prayers": 26,
+   "games_with_hunger_prayer": 10,
+   "too_soon_engine": 0,
+   "gap:first": 8,
+   "gap:500-999": 4,
+   "gap:2000+": 4,
+   "gap:1000-1999": 10
+  },
+  "ordinary|Wiz": {
+   "games": 156,
+   "prayers": 180,
+   "hunger_prayers": 76,
+   "games_with_hunger_prayer": 40,
+   "too_soon_engine": 0,
+   "gap:first": 35,
+   "gap:<500": 4,
+   "gap:500-999": 17,
+   "gap:1000-1999": 16,
+   "gap:2000+": 4
+  },
+  "ordinary|Mon": {
+   "games": 16,
+   "prayers": 10,
+   "hunger_prayers": 3,
+   "games_with_hunger_prayer": 1,
+   "too_soon_engine": 0,
+   "gap:2000+": 1,
+   "gap:500-999": 2
+  },
+  "ordinary|all": {
+   "games": 515,
+   "prayers": 754,
+   "hunger_prayers": 336,
+   "games_with_hunger_prayer": 115,
+   "too_soon_engine": 0,
+   "gap:first": 86,
+   "gap:1000-1999": 65,
+   "gap:2000+": 30,
+   "gap:500-999": 139,
+   "gap:<500": 16
+  },
+  "ybc|Arc": {
+   "games": 96,
+   "prayers": 380,
+   "hunger_prayers": 270,
+   "games_with_hunger_prayer": 77,
+   "too_soon_engine": 12,
+   "gap:first": 55,
+   "gap:1000-1999": 101,
+   "gap:2000+": 35,
+   "gap:500-999": 72,
+   "gap:<500": 7
+  },
+  "ybc|Val": {
+   "games": 256,
+   "prayers": 2215,
+   "hunger_prayers": 1939,
+   "games_with_hunger_prayer": 242,
+   "too_soon_engine": 50,
+   "gap:first": 229,
+   "gap:500-999": 388,
+   "gap:1000-1999": 893,
+   "gap:2000+": 416,
+   "gap:<500": 13
+  },
+  "ybc|Wiz": {
+   "games": 96,
+   "prayers": 445,
+   "hunger_prayers": 354,
+   "games_with_hunger_prayer": 80,
+   "too_soon_engine": 14,
+   "gap:first": 68,
+   "gap:1000-1999": 175,
+   "gap:500-999": 64,
+   "gap:2000+": 44,
+   "gap:<500": 3
+  },
+  "ybc|Mon": {
+   "games": 96,
+   "prayers": 467,
+   "hunger_prayers": 359,
+   "games_with_hunger_prayer": 82,
+   "too_soon_engine": 10,
+   "gap:first": 67,
+   "gap:<500": 3,
+   "gap:1000-1999": 117,
+   "gap:2000+": 117,
+   "gap:500-999": 55
+  },
+  "ybc|all": {
+   "games": 544,
+   "prayers": 3507,
+   "hunger_prayers": 2922,
+   "games_with_hunger_prayer": 481,
+   "too_soon_engine": 86,
+   "gap:first": 419,
+   "gap:1000-1999": 1286,
+   "gap:2000+": 612,
+   "gap:500-999": 579,
+   "gap:<500": 26
+  }
+ }
+}
