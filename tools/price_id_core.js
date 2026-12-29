@@ -152,15 +152,15 @@ var PriceId = (function () {
       C.items.forEach(function (it) {
         var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], pool = it[7], hint = it[8], hid = it[9] || [], w, own = lookStr(ck, desc, mat);
         if (gp) prob = gp[otyp];
-        if (!prob) return;
-        w = cw * prob / tot;
+        var never = !prob;   /* never stocked by a shop, but you can still sell or hold one */
+        w = never ? 0 : cw * prob / tot;
         var looks = pool ? D.pools[pool].map(function (d) { return lookStr(ck, d, mat); }) : [own];
         function ask(base, sucker) { return buyQuote(base, { sucker: sucker, extra: q.extra, cha: q.cha, angry: q.angry }); }
         function plainAsk(base) { return [{ price: ask(base, false), prob: 3 / 4 }, { price: ask(base, true), prob: 1 / 4 }]; }
         function push(nm, wt, spe, askv, offerv, look) {
           /* a shopkeeper with no cash offers credit instead: nine tenths, at least 1 (shk.c sellobj) */
           if (q.credit) offerv = offerv.map(function (v) { return { price: v.price > 0 ? Math.floor(v.price * 9 / 10) + (v.price <= 1 ? 1 : 0) : 0, prob: v.prob, text: v.text }; });
-          out.push({ cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, hid: hid, otyp: otyp });
+          out.push({ never: never, cls: ck, name: nm, look: look === undefined ? (pool || own === nm ? '' : own) : look, looks: looks, spe: spe, w: wt, minLev: (ck === 'gem' && mat === 'gem' && otyp - D.gems.firstReal < 9) ? 3 * (9 - (otyp - D.gems.firstReal)) : 1, ask: askv, offer: offerv, hint: hint, hid: hid, otyp: otyp });
         }
         if (ck === 'gem' && (mat === 'glass' || mat === 'gem')) {
           var offers = [0, 1, 2].map(function (k) { return { price: gemOffer(otyp, D.gems.firstReal, k, qty), prob: 1 / 3, text: '3 to 8 each' }; });
@@ -178,7 +178,7 @@ var PriceId = (function () {
             if (ck !== 'gem' && !known) offerv.push({ price: sellOffer(base, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 });
             if (!base) offerv = [];
             /* a type with no unidentified appearance is always known by name: no id surcharge, no three-quarters offer */
-            if (sp[1] > 0) push(name, w * sp[1], sp[0], known ? [{ price: ask(base, false), prob: 1 }] : plainAsk(base), offerv);
+            if (sp[1] > 0 && (!never || !sp[0])) push(name, w * sp[1], sp[0], known ? [{ price: ask(base, false), prob: 1 }] : plainAsk(base), offerv);
           });
         }
       });
@@ -212,7 +212,7 @@ var PriceId = (function () {
         keys.forEach(function (key) { var h = 0; e[key].forEach(function (v) { if (v.price === price) h += v.prob; }); hit = Math.max(hit, h); });
         if (hit > 0) { rows.push(e); e.p = e.w * hit; sum += e.p; }
       });
-      rows.forEach(function (e) { e.p /= sum; });
+      rows.forEach(function (e) { e.p = sum ? e.p / sum : 0; });
       rows.sort(function (a, b) { return b.p - a.p; });
       res.rows = rows;
       if (!rows.length && sub) {
@@ -228,7 +228,7 @@ var PriceId = (function () {
       pool.forEach(function (e) {
         var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || repOf(e) === null) return; seen2[k] = 1; e.rep = repOf(e); list.push(e);
       });
-      var ls = 0; list.forEach(function (e) { ls += e.w; }); list.forEach(function (e) { e.p = e.w / ls; });
+      var ls = 0; list.forEach(function (e) { ls += e.w; }); list.forEach(function (e) { e.p = ls ? e.w / ls : 0; });
       list.sort(function (a, b) { return b.p - a.p; });
       res.list = list;
     }

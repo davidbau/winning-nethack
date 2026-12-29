@@ -113,7 +113,7 @@
   function hintLine(e){var s=(st.sub||'').trim().toLowerCase(),o=e.hint||'',hit=(s&&!PriceId.identity(e,s))?(e.hid||[]).filter(function(x){return x.toLowerCase().indexOf(s)>=0;}):[];
     hit.forEach(function(x){o+=(o?' ':'')+'('+x+')';});return o?'<span class="pi-h">'+esc(o)+'</span>':'';}
   function row(e,price,chance){
-    return '<tr><td>'+nameOf(e)+(chance?' <span class="pi-note">('+pct(e.p)+')</span>':'')+hintLine(e)+'</td>'+
+    return '<tr><td>'+nameOf(e)+(chance?' <span class="pi-note">('+(e.never?'never stocked':pct(e.p))+')</span>':'')+hintLine(e)+'</td>'+
       '<td class="pi-n">'+cell(e.ask,'ask',st.mode!='sell'?price:-1)+'</td><td class="pi-n">'+cell(e.offer,'offer',st.mode!='buy'?price:-1)+'</td></tr>';}
   function render(){
     var s=settings(),price=Math.round(+st.price)||0,h='',R,f=PriceId.chaFactor(s.cha),fs=f[0]+'/'+f[1];
