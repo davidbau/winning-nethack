@@ -86,9 +86,9 @@ def note(side, cy, lines, tx, ty):
 
 # right: the pickup message, inventory and status
 top = TY - 22 - 32
-b += f'<text x="{TX - 10}" y="{top - 38}" font-size="{NOTE}" fill="{INK}" font-weight="700">Autopickup took the gold and the scroll, and left the known armor</text>'
-b += f'<text x="{TX - 10}" y="{top - 19}" font-size="{NOTE}" fill="{INK}">pickup_types takes $ " = / ? ! ( %</text>'
-b += f'<text x="{TX - 10}" y="{top}" font-size="{NOTE}" fill="{INK}">autopickup_exception adds helmets, cloaks, gloves and boots with unidentified looks (nearly all magic) and skips chests and rocks</text>'
+b += f'<text x="{TX - 10}" y="{top - 38}" font-size="{NOTE}" fill="{INK}" font-weight="700">Autopickup took the gold and scroll, not the armor</text>'
+b += f'<text x="{TX - 10}" y="{top - 19}" font-size="{NOTE}" fill="{INK}">pickup_types: $ " = / ? ! ( %</text>'
+b += f'<text x="{TX - 10}" y="{top}" font-size="{NOTE}" fill="{INK}">autopickup_exception: yes to unidentified helmets, cloaks, gloves, boots; no to chests, rocks</text>'
 b += f'<line x1="{px(24):.0f}" y1="{top + 7}" x2="{px(24):.0f}" y2="{py(0) - 6:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
 b += note('R', py(5), ['Cursed worn armor:', 'red and underlined'], px(X + 40) + 4, py(5))
 b += note('R', py(9.5), ['menucolors', 'blessed cyan, cursed red,', 'worn and wielded green,', 'artifacts yellow'], px(X + 34) + 4, py(7.2))
