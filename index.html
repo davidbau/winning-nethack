@@ -8383,7 +8383,8 @@ above 18.</p>
     var s=mk('input',{type:'text',placeholder:'appearance or name',autocomplete:'off',spellcheck:'false','aria-label':'Part of an appearance or name'});s.value=st.sub;s.oninput=function(){st.sub=s.value;st.more=false;render();};
     r1.appendChild(s);
     r2.appendChild(lab('Charisma',sel(CHA,'cha')));
-    r2.appendChild(lab('Markup',sel(LOOK,'look')));
+    var tb=mk('button',{type:'button',title:'A Tourist below XL 15, a dunce cap, or a shirt showing: any one adds a third, and they do not stack'},'Tourist');tb.setAttribute('aria-pressed',String(st.look!='none'));tb.onclick=function(){st.look=st.look=='none'?'tourist':'none';tb.setAttribute('aria-pressed',String(st.look!='none'));render();};
+    var tw=mk('span',{'class':'pi-seg pi-wrap'});tw.appendChild(tb);r2.appendChild(tw);
     var ab=mk('button',{type:'button'},'Angry');ab.setAttribute('aria-pressed',String(!!st.angry));ab.onclick=function(){st.angry=!st.angry;ab.setAttribute('aria-pressed',String(st.angry));render();};
     var aw=mk('span',{'class':'pi-seg pi-wrap'});aw.appendChild(ab);r2.appendChild(aw);
     if(st.mode!='buy')r2.appendChild(lab('Number sold',num('qty',1,1000)));
