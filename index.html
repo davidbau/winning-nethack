@@ -8105,14 +8105,15 @@ above 18.</p>
 .priceid input.pi-price::-webkit-outer-spin-button,.priceid input.pi-price::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .priceid .pi-ud{display:flex;flex-direction:column}
 .priceid .pi-ud button{font:inherit;font-size:9px;line-height:1;flex:1;padding:0 6px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
-.priceid .pi-ud button{position:relative}.priceid .pi-ud button:focus-visible,.priceid .pi-ud button:focus{z-index:1}
+.priceid .pi-ud button{position:relative}.priceid .pi-ud button:focus-visible{z-index:1}
 .priceid .pi-ud button:first-child{border-radius:0 3px 0 0}.priceid .pi-ud button:last-child{border-radius:0 0 3px 0;margin-top:-1px}
 .priceid .pi-seg{display:inline-flex}
 .priceid .pi-seg button{font:inherit;font-size:15px;padding:3px 10px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
 .priceid .pi-seg:not(.pi-wrap) button:first-child{margin:0;border-radius:3px 0 0 3px}
 .priceid .pi-seg:not(.pi-wrap) button:last-child{border-radius:0 3px 3px 0}
 .priceid .pi-wrap{max-width:100%;flex-wrap:wrap}.priceid .pi-wrap button{border-radius:3px;margin:0 3px 4px 0;padding:2px 8px}.priceid .pi-seg button[aria-pressed=true]{background:#6b2c2c;color:#fff;border-color:#6b2c2c}
-.priceid select:focus,.priceid input:focus,.priceid button:focus{outline:2px solid #6b2c2c;outline-offset:1px}
+.priceid select:focus,.priceid input:focus,.priceid button:focus-visible{outline:2px solid #6b2c2c;outline-offset:1px}
+.priceid button:focus:not(:focus-visible){outline:none}
 .priceid .pi-out{border-top:1px solid #d9ccb4;margin-top:10px;padding-top:8px}
 .priceid .pi-sum{margin:0 0 6px;color:#6b6358}
 .priceid table{border-collapse:collapse;width:100%;margin:0}
