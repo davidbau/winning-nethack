@@ -19,6 +19,10 @@ Before you press `>`, look beside you. A pet standing next to you comes along 95
 
 If you can see your pet coming, wait on the stairs with `s`. Even a pet beside you can be left behind if it’s eating, trapped, asleep or paralyzed. Leave it for a thousand turns or so and it may go wild.
 
+While you are hallucinating, confused or stunned, walking into your pet attacks it and nothing asks you first. Wait it out, or step with `m`, which only bumps.
+
+<!-- 2026-12-29 display.h/uhitm.c: hallucination, confusion and stun skip the Really attack prompt; data/ybccheck-pets.md: rare in human games (one melee pet kill while hallucinating in 1,202 games; 7 melee kills while confused or stunned). -->
+
 ### Use the pet to test for curses
 
 A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes, and a pet that stays away tells you nothing.

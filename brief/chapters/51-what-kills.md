@@ -23,6 +23,8 @@ Mechanics checked in 5.0 source (counters):
 
 Of every hundred heroes who enter the Mines, 46 die there. Among all games lasting at least 1,000 turns, 35% end in a Mines death.
 
+<!-- 2026-12-29 blue jelly (data/ybccheck-pets.md, tools/ybccheck_pets.py): strong games 0 deaths of 546; ordinary 6 of 656 (0.9%, about 1 in 110); all uncapped games of 1,000+ turns: 64 deaths of 17,498, Monks 15 of 744 (2.0%) against 0.37% overall (23% of blue-jelly deaths from 4% of games, about 5 times); passive AD_COLD d(level+1,6) fires 2 in 3 (uhitm.c passive); double punch needs Skilled+ bare hands and no shield; 85% of passive hits resisted by strong players. -->
+
 {{figure:killers-stage}}
 
 The dangers change as you descend. A hero dying below Medusa typically has 13 experience levels. One dying on the planes has 22.
@@ -40,5 +42,7 @@ The dangers change as you descend. A hero dying below Medusa typically has 13 ex
 **Medusa to the Castle: minotaur, eel, cockatrice, choking, Medusa.** Elbereth does nothing against a minotaur; a scroll of scare monster does. When the game says "You're having a hard time getting all of it down", stop eating: if you go on while Satiated, choking kills you 19 times in 20. See [Medusa](#medusa) and [the Castle](#castle).
 
 **Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance lets you survive falling into lava. See [Gehennom](#gehennom).
+
+**Any depth: blue jelly.** Never melee one unless you resist cold. Even a miss makes it freeze you for up to 5d6 or more two times in three, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong player here, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
 
 **The planes: Death, Famine, Pestilence.** See [the planes](#invocation-and-planes).

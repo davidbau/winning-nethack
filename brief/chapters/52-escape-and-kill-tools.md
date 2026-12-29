@@ -27,9 +27,13 @@ By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 7
 
 Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13.
 
+<!-- 2026-12-29 conflict recognition (data/ybccheck-pets.md): mondata.c resist_conflict (chance = min(19, Cha - mlev + ulev), resists if rnd(20) > chance), guardian angel not resisting (replaced by 2-4 hostile Angels); no distinctive message, ring not identified by wearing; 20% of strong recorded games show it worn, median 121 turns, 76% of episodes in Gehennom, planes or Astral. -->
+
 ### Ring of conflict
 
 Monsters fight each other, and peaceful monsters and your pet turn on you as well. Wear it among many weak monsters, and take it off after.
+
+Putting it on does not identify it. If you wear an unknown ring and your pet or a peaceful monster attacks you, or monsters beside you start fighting each other, it is conflict: take it off before you lose the pet. Each monster resists with chance (20 minus your Charisma, plus its level, minus your level) in 20, never below 1 in 20, so it works best at high level and high Charisma against weaker monsters. A guardian angel does not resist: it leaves, and 2 to 4 hostile Angels take its place.
 
 ### Recharge the wand of death and the marker {#charging}
 
