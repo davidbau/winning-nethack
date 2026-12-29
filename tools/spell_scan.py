@@ -7,7 +7,8 @@ analysis needs (teleport #3956, Wizard spells: strong humans vs ybc).
   {"k":"C","t","pw","pwm","drop","spells"}    a cast: the "Choose which spell to cast" menu appeared;
                                  pw/pwm = energy when the menu appeared; drop = the first fall of Pw within 3
                                  turns (0 = none: cancelled, or nothing spent); spells = {letter: name} as
-                                 the menu listed them, written only when the list differs from the last cast's
+                                 the menu listed them, written only when the list differs from the last cast's;
+                                 fb_fail = the Fail % the menu showed for force bolt
 
 usage: spell_scan.py OUTDIR file.ttyrec[.bz2] ...
        spell_scan.py --list LIST OUTDIR SHARD NSHARDS
@@ -22,7 +23,7 @@ SPLIT = re.compile(r'\s{2,}')
 MORE = re.compile(r'\s*--More--\s*')
 CASTMENU = 'Choose which spell to cast'
 PWM = re.compile(r'Pw:\s*(\d+)\s*\((\d+)\)')
-SPELLROW = re.compile(r'^\s*([a-zA-Z]) - ([a-z][a-z ]+?)\s{2,}\d+\*?\s')
+SPELLROW = re.compile(r'^\s*([a-zA-Z]) - ([a-z][a-z ]+?)\s{2,}\d+\*?\s+[a-z]+\s+(\d+)%')
 
 
 def process(path, outdir):
@@ -58,12 +59,12 @@ def process(path, outdir):
             else: here = menu_open
             if here and not menu_open:
                 text = '\n'.join(ctx.line(r) for r in range(rows))
-                spells = {}
+                spells = {}; fails = {}
                 for line in text.split('\n'):
-                    m = SPELLROW.match(line)
-                    if m: spells[m.group(1)] = m.group(2).strip()
+                    m = SPELLROW.search(line)
+                    if m: spells[m.group(1)] = m.group(2).strip(); fails[m.group(2).strip()] = int(m.group(3))
                 if cast: out.append(cast)
-                cast = {'k': 'C', 't': ctx.T, 'pw': getattr(ctx, 'pw', None), 'pwm': pwm, 'drop': 0}
+                cast = {'k': 'C', 't': ctx.T, 'pw': getattr(ctx, 'pw', None), 'pwm': pwm, 'drop': 0, 'fb_fail': fails.get('force bolt')}
                 if spells != last_spells: cast['spells'] = spells; last_spells = spells
             menu_open = here
         if cast and not menu_open:

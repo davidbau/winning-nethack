@@ -1,0 +1,142 @@
+{
+ "strong": {
+  "attempts": 904,
+  "failed": 13,
+  "by_shown_fail": {
+   "0%": {
+    "attempts": 815,
+    "failed": 0
+   },
+   "1-9%": {
+    "attempts": 54,
+    "failed": 2
+   },
+   "10-24%": {
+    "attempts": 27,
+    "failed": 6
+   },
+   "25-49%": {
+    "attempts": 5,
+    "failed": 3
+   },
+   "50%+": {
+    "attempts": 3,
+    "failed": 2
+   }
+  },
+  "shown_fail_share": {
+   "0%": 90.2,
+   "1-9%": 6.0,
+   "10-24%": 3.0,
+   "25-49%": 0.6,
+   "50%+": 0.3
+  },
+  "by_metal_worn": {}
+ },
+ "ordinary": {
+  "attempts": 2551,
+  "failed": 40,
+  "by_shown_fail": {
+   "0%": {
+    "attempts": 2331,
+    "failed": 2
+   },
+   "1-9%": {
+    "attempts": 117,
+    "failed": 0
+   },
+   "10-24%": {
+    "attempts": 62,
+    "failed": 14
+   },
+   "25-49%": {
+    "attempts": 21,
+    "failed": 7
+   },
+   "50%+": {
+    "attempts": 20,
+    "failed": 17
+   }
+  },
+  "shown_fail_share": {
+   "0%": 91.4,
+   "1-9%": 4.6,
+   "10-24%": 2.4,
+   "25-49%": 0.8,
+   "50%+": 0.8
+  },
+  "by_metal_worn": {}
+ },
+ "ybc": {
+  "attempts": 5124,
+  "failed": 354,
+  "by_shown_fail": {
+   "0%": {
+    "attempts": 2922,
+    "failed": 0
+   },
+   "10-24%": {
+    "attempts": 2202,
+    "failed": 354
+   }
+  },
+  "shown_fail_share": {
+   "0%": 57.0,
+   "10-24%": 43.0
+  },
+  "by_metal_worn": {
+   "none": {
+    "attempts": 2921,
+    "failed": 0
+   },
+   "body armor": {
+    "attempts": 2203,
+    "failed": 354
+   },
+   "item body armor:scale mail": {
+    "attempts": 420,
+    "failed": 74
+   },
+   "item body armor:chain mail": {
+    "attempts": 388,
+    "failed": 59
+   },
+   "item body armor:splint mail": {
+    "attempts": 310,
+    "failed": 58
+   },
+   "item body armor:plate mail": {
+    "attempts": 244,
+    "failed": 53
+   },
+   "item body armor:elven mithril-coat": {
+    "attempts": 221,
+    "failed": 25
+   },
+   "item body armor:ring mail": {
+    "attempts": 174,
+    "failed": 18
+   },
+   "item body armor:bronze plate mail": {
+    "attempts": 170,
+    "failed": 20
+   },
+   "item body armor:orcish chain mail": {
+    "attempts": 110,
+    "failed": 17
+   },
+   "item body armor:banded mail": {
+    "attempts": 61,
+    "failed": 9
+   },
+   "item body armor:dwarvish mithril-coat": {
+    "attempts": 59,
+    "failed": 5
+   },
+   "item body armor:orcish ring mail": {
+    "attempts": 46,
+    "failed": 16
+   }
+  }
+ }
+}
