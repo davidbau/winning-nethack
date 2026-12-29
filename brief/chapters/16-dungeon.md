@@ -9,7 +9,8 @@
 2026-12-26 new chapter.
 -->
 
-The Dungeons of Doom is a trunk of 25 to 29 levels with side branches, and strong players leave the trunk and return to it several times before Medusa.
+<!-- 2026-12-29 Gehennom 20 to 24 levels: dat/dungeon.lua name Gehennom base = 20, range = 5 (same form as the Dungeons of Doom base 25, range 5 = 25 to 29). -->
+The dungeon is a trunk of 25 to 29 levels with side branches, followed by 20 to 24 levels of Gehennom. Strong players leave the trunk and return to it several times while descending.
 
 {{figure:dungeon-map}}
 
