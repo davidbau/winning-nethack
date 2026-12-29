@@ -62,6 +62,11 @@ add('potion', {
     'water': 'Uncursed water does nothing. Holy water blesses what you dip into it.',
 })
 add('wand', {
+    'opening': 'Engraving shows nothing. Zap: unlocks doors and boxes, and frees you if you are held or stuck.',
+    'locking': 'Engraving shows nothing. Zap: locks doors and boxes.',
+    'probing': 'Engraving shows nothing. Zap: shows what a monster carries (zap yourself to see your inventory).',
+    'undead turning': 'Engraving shows nothing. Zap: undead flee or take damage, and corpses come back to life.',
+    'nothing': 'Engraving shows nothing. Zap: nothing happens.',
     'light': 'Engrave: the room lights up and the wand is identified.',
     'secret door detection': 'Engrave: hidden doors are revealed.',
     'enlightenment': 'Engrave: you are enlightened and the wand is identified.',
@@ -167,9 +172,9 @@ CURSED = {}
 for k in ('ring:teleportation', 'ring:polymorph', 'ring:aggravate monster', 'ring:hunger', 'amulet:amulet of strangulation',
           'amulet:amulet of change', 'amulet:amulet of restful sleep', 'armor:fumble boots', 'armor:levitation boots',
           'armor:helm of opposite alignment', 'armor:gauntlets of fumbling'):
-    CURSED[k] = 'Cursed 90% of the time.'
+    CURSED[k] = '(90% cursed)'
 for k in ('adornment', 'gain strength', 'gain constitution', 'increase accuracy', 'increase damage', 'protection'):
-    CURSED['ring:' + k] = 'Cursed 43% of the time.'
-CURSED['gem:loadstone'] = 'Always cursed.'
-CURSED['tool:magic lamp'] = 'Cursed 25% of the time.'
-CURSED['tool:crystal ball'] = 'Cursed 25% of the time.'
+    CURSED['ring:' + k] = '(43% cursed)'
+CURSED['gem:loadstone'] = '(always cursed)'
+CURSED['tool:magic lamp'] = '(25% cursed)'
+CURSED['tool:crystal ball'] = '(25% cursed)'
