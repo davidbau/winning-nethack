@@ -79,6 +79,7 @@ var PriceId = (function () {
       if (gp) { tot = 0; D.gems.items.forEach(function (it) { tot += gp[it[4]]; }); }
       C.items.forEach(function (it) {
         var name = it[0], desc = it[1], prob = it[2], cost = it[3], otyp = it[4], mat = it[5], w, quotes = [];
+        if (!desc) return;
         if (gp) prob = gp[otyp];
         if (!prob) return;
         if (q.color && ck === 'gem' && desc !== q.color) return;
@@ -170,9 +171,12 @@ var PriceId = (function () {
           push('holy or unholy water', w / 4, 0, plainAsk(cost), [{ price: sellOffer(cost, qty, { extra: q.extra, lowball: false }), prob: 3 / 4 }, { price: sellOffer(cost, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 }]);
         } else {
           spePmf(ck, name).forEach(function (sp) {
-            var base = cost + 10 * sp[0], offerv = [{ price: sellOffer(base, qty, { extra: q.extra, lowball: false }), prob: ck === 'gem' ? 1 : 3 / 4 }];
-            if (ck !== 'gem') offerv.push({ price: sellOffer(base, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 });
-            if (sp[1] > 0) push(name, w * sp[1], sp[0], plainAsk(base), offerv);
+            var base = cost + 10 * sp[0], known = !desc, plain = sellOffer(base, qty, { extra: q.extra, lowball: false }),
+                offerv = [{ price: plain, prob: (ck === 'gem' || known) ? 1 : 3 / 4 }];
+            if (ck !== 'gem' && !known) offerv.push({ price: sellOffer(base, qty, { extra: q.extra, lowball: true }), prob: 1 / 4 });
+            if (!base) offerv = [];
+            /* a type with no unidentified appearance is always known by name: no id surcharge, no three-quarters offer */
+            if (sp[1] > 0) push(name, w * sp[1], sp[0], known ? [{ price: ask(base, false), prob: 1 }] : plainAsk(base), offerv);
           });
         }
       });
