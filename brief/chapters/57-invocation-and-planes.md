@@ -61,11 +61,13 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
+<!-- 2026-12-29 Riders' cures: mhitm_ad_pest/diseasemu (make_sick, no Sick_resistance); potion.c peffect_healing cures sickness only if blessed, extra healing and full healing if not cursed; use_unicorn_horn; mhitm_ad_famn morehungry(rn1(40,40)) = 40 to 79 unless fainted; eat.c oc_delay K-ration 1, lembas 2. Prayer and holy water also cure sickness. -->
+
 ### About 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
-Death can drain maximum HP even through magic resistance. Pestilence makes you sick and Famine makes you hungry. Bring a cure and food you can reach.
+Death can drain maximum HP even through magic resistance. Each hit from Pestilence gives you a deadly illness. Apply a non-cursed unicorn horn, or quaff a non-cursed potion of extra healing or full healing. Each hit from Famine costs 40 to 79 nutrition. Keep a K-ration (one turn to eat) or a lembas wafer (two turns) where you can grab it.
 
 ### Find your altar and offer the Amulet {#one-last-look}
 
