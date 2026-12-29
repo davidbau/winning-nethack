@@ -43,7 +43,7 @@ A dust engraving "ad aerarium" ("to the treasury") on a room floor marks a close
 
 If the guard catches you, he asks your name. Say “Croesus” only if you have your own way out, such as a pick-axe or a wand of digging. He apologizes and leaves, and you keep the gold, but he leaves you stuck in the vault. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile. If you have no way out, give your real name. The guard tells you to drop the gold and follow him, and he digs a corridor out for you.
 
-{{scene:vault-guard}}
+{{scene:vault-closet}}
 
 ### Fort Ludios {#fort-ludios}
 

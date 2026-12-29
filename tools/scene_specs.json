@@ -76,7 +76,7 @@
   "key": "Takauji",
   "before": 3,
   "after": 12,
-  "max": 18,
+  "max": 40,
   "caption": "A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level.",
   "alt": "Animation of a Samurai fighting the Quest nemesis."
  },
@@ -141,23 +141,9 @@
   "key": "What type of scroll do you want to write",
   "before": 1,
   "after": 13,
-  "max": 18,
+  "max": 40,
   "caption": "The hero writes magic mapping on a blank scroll, then reads it. The map fills in.",
   "alt": "Writing and reading a scroll of magic mapping."
- },
- {
-  "id": "vault-guard",
-  "chapter": "05-vaults",
-  "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
-  "t_lo": 3090,
-  "t_hi": 3125,
-  "mode": "anim",
-  "key": "who are you",
-  "before": 9,
-  "after": 0,
-  "max": 14,
-  "caption": "A vault dug into with Elbereth underfoot: the guard arrives and asks who you are.",
-  "alt": "Animation of a vault guard arriving."
  },
  {
   "id": "elbereth",
@@ -294,5 +280,76 @@
   "d_end": 1.8,
   "caption": "On the Astral Plane the hero first looks at the high altar of Anu (lawful), the wrong one for a neutral. A few turns later the hero stands on the neutral altar of Ishtar, the right one, and offers the Amulet of Yendor.",
   "alt": "Animation of a neutral hero on the Astral Plane: the message says there is a high altar to Anu (lawful), then later the hero is on the high altar to Ishtar (neutral), offers the Amulet of Yendor, and an invisible choir sings."
+ },
+ {
+  "id": "vault-closet",
+  "chapter": "21-vaults",
+  "piece": "levoittiel-1783791977.ttyrec",
+  "mode": "range",
+  "ranges": [
+   [
+    1959,
+    1959
+   ],
+   [
+    1961,
+    1961
+   ],
+   [
+    2006,
+    2006
+   ],
+   [
+    2009,
+    2009
+   ],
+   [
+    2012,
+    2012
+   ],
+   [
+    2017,
+    2017
+   ],
+   [
+    2023,
+    2023
+   ],
+   [
+    2063,
+    2063
+   ],
+   [
+    2070,
+    2070
+   ],
+   [
+    2072,
+    2072
+   ],
+   [
+    2076,
+    2076
+   ],
+   [
+    2082,
+    2082
+   ],
+   [
+    2085,
+    2085
+   ],
+   [
+    2089,
+    2089
+   ]
+  ],
+  "max": 18,
+  "d_lead": 0.6,
+  "d_prompt": 1.4,
+  "d_walk": 0.3,
+  "d_end": 1.8,
+  "caption": "Read the engraving, search beside it, step on the trap, take the gold, then follow the guard out.",
+  "alt": "Animation of a hero reading the dust engraving ad aerarium, finding a hidden door, stepping on a teleportation trap into a closed vault, picking up and dropping the gold, then answering the guard and following him out through his temporary corridor."
  }
 ]

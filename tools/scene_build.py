@@ -56,7 +56,7 @@ def build_range(sp, path, name):
     chosen, delays = [], []
     for ent in kinds:
         walk = 0
-        lastp = max(j for j, e in enumerate(ent) if e[2] == 'prompt')
+        lastp = max((j for j, e in enumerate(ent) if e[2] == 'prompt'), default=-1)
         for j, (i, sn, kind) in enumerate(ent):
             if kind == 'walk':
                 walk += 1
