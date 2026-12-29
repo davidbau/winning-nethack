@@ -6581,9 +6581,11 @@ Hear “someone counting gold coins”? Get out your pick-axe. Strong players ar
 
 Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
 
-### Vault sounds: “counting gold” means gold {#hearing-the-vault}
+### Vault signs and sounds {#hearing-the-vault}
 
 Every turn on a level with a vault there is a one in two hundred chance of a vault sound, but only if you are outside the vault and no guard is on the level. Half the sounds are footsteps of a guard on patrol, which tell you only that a vault exists. The other half tell you about the gold: "someone counting gold coins" means gold is lying on the vault floor, and "someone searching" means no gold is lying there now. A monster may have carried it off, or you may have.
+
+A dust engraving "ad aerarium" ("to the treasury") on a room floor marks a closet with a vault teleporter. Search the wall beside the engraving for a hidden door. Behind it is one more hidden square holding a one-use teleportation trap that drops you inside the vault. This is the way in when you have no digging tool.
 
 ### The guard: leave within 30 turns, or say Croesus {#the-guard-and-why-a-heist-skips-him}
 
