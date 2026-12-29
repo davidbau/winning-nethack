@@ -41,3 +41,11 @@ At Minetown, do you press on for the luckstone or turn back for Sokoban?
 
 More than half of ascenders go back into the Mines after they have entered Sokoban. Practically all of them reach the bottom of the Mines at some point; almost nine in ten take the luckstone.
 
+
+### When the way is hidden {#searching}
+
+Each search finds a hidden door or passage next to you about one time in seven. Fifteen searches in one spot miss it 10% of the time and thirty miss 1%, so if thirty found nothing, go somewhere else. Bad Luck makes searching close to useless, and good Luck helps a lot.
+
+On Dlvl 1 and 2 the doors and corridors between the stairs are never hidden. Only dead-end closets are. A scuffed engraving reading "ad aerarium" marks a closet with a teleport trap into the vault: search there.
+
+<!-- 2026-12-29 data/ybccheck-search.md (tools/ybccheck_search.py; 546 strong games, 298 ordinary): dosearch0 chance 1/7 per hidden square at Luck 0 and +-1 (15 searches miss 9.9%, 30 miss 1.0%); Luck +2..+4 28%, +5..+7 42%, -2 or worse 0.4%; lenses 1/5; room doors secret only past depth 2 (1 in 8), corridor squares 1 in 100; closets/niches at any depth; strong players' successful searches found it within 15 counted turns 94% of the time (30 turns 98.5%); among spots that found nothing 43 to 47% of strong players' ran past 30 turns; 'ad aerarium' followed by a find within one square in 69% of sightings. Ordinary players put about 42 search turns per 1,000 into Dlvl 1-2, strong players about 13: not stated in prose. -->
