@@ -38,7 +38,7 @@ Cross-check: Companion 3b089ac, Provisions and Dining, lines 6217–6222. -->
 
 Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
 
-What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
+What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in identified gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
 
 A shopkeeper pays half the base price for something you have identified. For a gem you have not identified he pays 3 to 8 zorkmids whatever it is, so identify first, or keep it. Other unidentified goods fetch three quarters of the usual offer from one shopkeeper in four, so a low first offer may be the shopkeeper, not the item. He also pays only what he has: a shopkeeper short of cash offers what is left, and one with none offers credit at nine tenths of the price. Sell big items to a rich shop, or take the credit and spend it there.
 
