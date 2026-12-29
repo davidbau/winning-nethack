@@ -60,9 +60,9 @@ Any one visit pays off only 2 to 7% of the time, so treat it as a bonus.
 
 {{scene:pet-theft}}
 
-### Drop a bag of gold for shop credit {#the-credit-trick}
+### Credit default swap heists {#the-credit-trick}
 
-A few players use a stronger trick. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
+A few players use more devious thievery. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 
 The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 8 to 25 rounds early in the game, around Dlvl 2 to 7, and mint 6,000 to 77,000 credit.
 
