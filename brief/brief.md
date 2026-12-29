@@ -6594,12 +6594,81 @@ A dust engraving "ad aerarium" ("to the treasury") on a room floor marks a close
 If the guard catches you, he asks your name. Say “Croesus” only if you have your own way out, such as a pick-axe or a wand of digging. He apologizes and leaves, and you keep the gold, but he leaves you stuck in the vault. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile. If you have no way out, give your real name. The guard tells you to drop the gold and follow him, and he digs a corridor out for you.
 
 ```{=html}
-<div class="scene anim" id="scene-vault-closet" role="img" aria-label="Animation of a hero reading the dust engraving ad aerarium, finding a hidden door, stepping on a teleportation trap into a closed vault, picking up and dropping the gold, then answering the guard and following him out through his temporary corridor." data-delays='[1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8, 1.8]'><pre class="frame">Something is written here in the dust.  You read: &quot;ad ae?ar ?m&quot;.                
+<div class="scene anim" id="scene-vault-closet" role="img" aria-label="Animation of a hero reading the dust engraving ad aerarium, finding a hidden door, stepping on a teleportation trap into a closed vault, picking up and dropping the gold, then answering the guard and following him out through his temporary corridor." data-delays='[0.35, 1.6, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 2.5, 0.35, 0.35, 0.35, 1.6, 0.12, 2.5, 0.35, 1.6, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 2.5, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35, 1.6, 0.12, 0.12, 2.5, 1.6, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 2.5]'><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌───────┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···##<span style="color:#000000;background:#ffffff;font-weight:700">d</span>#####│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">··</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#9a9ab5;font-weight:700">···</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1394                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌───────┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1394                               </pre><pre class="frame paper">Something is written here in the dust.  You read: &quot;ad ae?ar ?m&quot;.                
                                                                                 
                                          ┌──────────┐                           
                    ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
   ┌───────┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
   │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···<span style="color:#000000;background:#ffffff;font-weight:700">d</span>#######│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1395                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">+</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
   │···<span style="color:#9a9ab5;font-weight:700">·</span>0···<span style="color:#000000;background:#ffffff;font-weight:700">d</span>#######│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
   │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
   │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
@@ -6640,7 +6709,950 @@ Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1395                               
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1396                               </pre><pre class="frame">Really step into that teleportation trap? [yn] (n) <span class="cur" style="color:#c8c8c8"> </span>                            
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1396                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">+</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1397                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">+</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1398                               </pre><pre class="frame">The door opens.                                                                 
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1398                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1399                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1400                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1401                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1402                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1403                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1404                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1405                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1406                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1407                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1408                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+                   ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1409                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1409                               </pre><pre class="frame">You find a hidden passage.                                                      
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1410                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#c060c0">x</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1411                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │··<span style="color:#c060c0">x</span><span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1412                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>·<span style="color:#c060c0">x</span>·0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1413                               </pre><pre class="frame">You find a teleportation trap.                                                  
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>··<span style="color:#c060c0">x</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1414                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#c060c0">x</span>·<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1415                               </pre><pre class="frame">Something is written here in the dust.  You read: &quot;? ae a?  r&quot;.                 
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#c060c0">x</span><span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1416                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#c060c0">x</span><span style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1416                               </pre><pre class="frame">You kill the grid bug!                                                          
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1417                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">··</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#9a9ab5;font-weight:700">···</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1418                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │······<span style="color:#9a9ab5;font-weight:700">·</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1419                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0<span style="color:#9a9ab5;font-weight:700">·</span>··########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span>···│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1420                               </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#ffffff;font-weight:700">@</span>··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1420                               </pre><pre class="frame">$ - 9 gold pieces (47 in total).                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1421                               </pre><pre class="frame">                       <span style="color:#000000;background:#c8c8c8">Drop what type of items?</span>                                 
+                                                                                
+                       A - Auto-select every relevant item                      
+        <span style="color:#c060c0">^</span>          ┌──     (ignored unless some other choices are also picked)  
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">··</span>                                                          
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">··</span> a - All types                                            
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">··</span> b - Coins    (&#x27;$&#x27;)                                       
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">··</span> c - Weapons  (&#x27;)&#x27;)                                       
+  │···<span style="color:#ffffff;font-weight:700">@</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">··</span> d - Armor    (&#x27;[&#x27;)                                       
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">··</span> e - Comestibles  (&#x27;%&#x27;)                                   
+  └──<span style="color:#c89a4f">■</span>────┘        └── f - Spellbooks  (&#x27;+&#x27;)                                    
+                       g - Potions  (&#x27;!&#x27;)                                       
+                       h - Tools    (&#x27;(&#x27;)                                       
+                       i - Gems/Stones  (&#x27;*&#x27;)                                   
+                                                                                
+                       B - Items known to be Blessed                            
+                       U - Items known to be Uncursed                           
+                       X - Items of unknown Bless/Curse status                  
+                       P - <span style="color:#f2e04a;font-weight:700">Just picked up: 47 gold pieces</span>                       
+                       (end) <span class="cur" style="color:#c8c8c8"> </span>                                                  
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1421                               </pre><pre class="frame">                       <span style="color:#000000;background:#c8c8c8">Drop what type of items?</span>                                 
+                                                                                
+                       A - Auto-select every relevant item                      
+        <span style="color:#c060c0">^</span>          ┌──     (ignored unless some other choices are also picked)  
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">··</span>                                                          
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">··</span> a - All types                                            
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">··</span> b + Coins    (&#x27;$&#x27;)                                       
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">··</span> c - Weapons  (&#x27;)&#x27;)                                       
+  │···<span style="color:#ffffff;font-weight:700">@</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">··</span> d - Armor    (&#x27;[&#x27;)                                       
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">··</span> e - Comestibles  (&#x27;%&#x27;)                                   
+  └──<span style="color:#c89a4f">■</span>────┘        └── f - Spellbooks  (&#x27;+&#x27;)                                    
+                       g - Potions  (&#x27;!&#x27;)                                       
+                       h - Tools    (&#x27;(&#x27;)                                       
+                       i - Gems/Stones  (&#x27;*&#x27;)                                   
+                                                                                
+                       B - Items known to be Blessed                            
+                       U - Items known to be Uncursed                           
+                       X - Items of unknown Bless/Curse status                  
+                       P - <span style="color:#f2e04a;font-weight:700">Just picked up: 47 gold pieces</span>                       
+                       (end) <span class="cur" style="color:#c8c8c8"> </span>                                                  
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1421                               </pre><pre class="frame">                                         <span style="color:#000000;background:#c8c8c8">What would you like to drop?</span>           
+                                                                                
+                                         <span style="color:#000000;background:#c8c8c8">Coins    (&#x27;$&#x27;)</span>                         
+        <span style="color:#c060c0">^</span>          ┌─────────┐########## $ - <span style="color:#f2e04a;font-weight:700">47 gold pieces</span>                     
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         (end) <span class="cur" style="color:#c8c8c8"> </span>                                
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#ffffff;font-weight:700">@</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1421                               </pre><pre class="frame">                                         <span style="color:#000000;background:#c8c8c8">What would you like to drop?</span>           
+                                                                                
+                                         <span style="color:#000000;background:#c8c8c8">Coins    (&#x27;$&#x27;)</span>                         
+        <span style="color:#c060c0">^</span>          ┌─────────┐########## $ <span style="color:#f2e04a;font-weight:700">+</span> <span style="color:#f2e04a;font-weight:700">47 gold pieces</span>                     
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         (end) <span class="cur" style="color:#c8c8c8"> </span>                                
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#ffffff;font-weight:700">@</span>·<span style="color:#000000;background:#ffffff;font-weight:700">d</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:47</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1421                               </pre><pre class="frame">You drop 47 gold pieces.                                                        
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1422                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·······│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1422                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0<span style="color:#9a9ab5;font-weight:700">·</span>··########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1423                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span class="cur" style="color:#ffffff;font-weight:700">@</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │··<span style="color:#000000;background:#ffffff;font-weight:700">d</span>···<span style="color:#9a9ab5;font-weight:700">·</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │·······│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1424                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │····<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │····0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │····<span style="color:#9a9ab5;font-weight:700">·</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#000000;background:#ffffff;font-weight:700">d</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">··</span>··        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#9a9ab5;font-weight:700">···</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1425                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1425                                </pre><pre class="frame">Something is written here in the dust.                                          
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1425                                </pre><pre class="frame">Something is written here in the dust.  You read: &quot;? ?? ?&quot;.                     
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │·····<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │···<span style="color:#9a9ab5;font-weight:700">·</span>0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │·<span style="color:#9a9ab5;font-weight:700">····</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span>····        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">····</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1426                                </pre><pre class="frame">                                                                                
                                                                                 
                                          ┌──────────┐                           
         <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6663,7 +7675,122 @@ Dlvl:4 $:38 HP:22(22) Pw:4(4) AC:6 Xp:2/31 T:1396                               
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                                </pre><pre class="frame">You materialize in a different location!  $ - 558 gold pieces.                  
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                                </pre><pre class="frame">You hear the footsteps of a guard on patrol.                                    
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span class="cur" style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                                </pre><pre class="frame">Really step into that teleportation trap? [yn] (n) <span class="cur" style="color:#c8c8c8"> </span>                            
+                                                                                
+                                         ┌──────────┐                           
+        <span style="color:#c060c0">^</span>          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#ffffff;font-weight:700">@</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">···</span>··<span style="color:#86a6ff;font-weight:700">ε</span>·│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·</span>···0···########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │···<span style="color:#9a9ab5;font-weight:700">··</span>··│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │···<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>···        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │··<span style="color:#9a9ab5;font-weight:700">··</span>···│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                                </pre><pre class="frame">Really step into that teleportation trap? [yn] (n)                              
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span><span style="color:#f2e04a;font-weight:700">$</span>│                                             
+                               │<span style="color:#f2e04a;font-weight:700">$$</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                                </pre><pre class="frame">You materialize in a different location!                                        
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span><span style="color:#f2e04a;font-weight:700">$</span>│                                             
+                               │<span style="color:#f2e04a;font-weight:700">$$</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:558</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1427                              </pre><pre class="frame paper">You materialize in a different location!  $ - 558 gold pieces.                  
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#f2e04a;font-weight:700">$</span>│                                             
+                               │<span style="color:#f2e04a;font-weight:700">$$</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:558</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1428                              </pre><pre class="frame">                                                                                
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6726,7 +7853,214 @@ Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:898</span> HP:22(22) Pw:4(4
                                                                                 
                                                                                 
                                ┌──┐                                             
+                               │··│                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1430</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1429                             </pre><pre class="frame">$ - 532 gold pieces (1430 in total).                                            
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │··│                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1430</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1430                             </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │··│                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1430                             </pre><pre class="frame">$ - 337 gold pieces (1767 in total).                                            
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │··│                                             
                                │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1431                             </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1432                             </pre><pre class="frame">                       <span style="color:#000000;background:#c8c8c8">Drop what type of items?</span>                                 
+                                                                                
+                       A - Auto-select every relevant item                      
+        #          ┌──     (ignored unless some other choices are also picked)  
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">··</span>                                                          
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">··</span> a - All types                                            
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">··</span> b - Coins    (&#x27;$&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">··</span> c - Weapons  (&#x27;)&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">··</span> d - Armor    (&#x27;[&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">··</span> e - Comestibles  (&#x27;%&#x27;)                                   
+  └──<span style="color:#c89a4f">■</span>────┘        └── f - Spellbooks  (&#x27;+&#x27;)                                    
+                       g - Potions  (&#x27;!&#x27;)                                       
+                       h - Tools    (&#x27;(&#x27;)                                       
+                       i - Gems/Stones  (&#x27;*&#x27;)                                   
+                                                                                
+                       B - Items known to be Blessed                            
+                       U - Items known to be Uncursed                           
+                       X - Items of unknown Bless/Curse status                  
+                       P - <span style="color:#f2e04a;font-weight:700">Just picked up: 1767 gold pieces</span>                     
+                       (end) <span class="cur" style="color:#c8c8c8"> </span>                                                  
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1432                             </pre><pre class="frame">                       <span style="color:#000000;background:#c8c8c8">Drop what type of items?</span>                                 
+                                                                                
+                       A - Auto-select every relevant item                      
+        #          ┌──     (ignored unless some other choices are also picked)  
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">··</span>                                                          
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">··</span> a - All types                                            
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">··</span> b + Coins    (&#x27;$&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">··</span> c - Weapons  (&#x27;)&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">··</span> d - Armor    (&#x27;[&#x27;)                                       
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">··</span> e - Comestibles  (&#x27;%&#x27;)                                   
+  └──<span style="color:#c89a4f">■</span>────┘        └── f - Spellbooks  (&#x27;+&#x27;)                                    
+                       g - Potions  (&#x27;!&#x27;)                                       
+                       h - Tools    (&#x27;(&#x27;)                                       
+                       i - Gems/Stones  (&#x27;*&#x27;)                                   
+                                                                                
+                       B - Items known to be Blessed                            
+                       U - Items known to be Uncursed                           
+                       X - Items of unknown Bless/Curse status                  
+                       P - <span style="color:#f2e04a;font-weight:700">Just picked up: 1767 gold pieces</span>                     
+                       (end) <span class="cur" style="color:#c8c8c8"> </span>                                                  
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1432                             </pre><pre class="frame">                                         <span style="color:#000000;background:#c8c8c8">What would you like to drop?</span>           
+                                                                                
+                                         <span style="color:#000000;background:#c8c8c8">Coins    (&#x27;$&#x27;)</span>                         
+        #          ┌─────────┐########## $ - <span style="color:#f2e04a;font-weight:700">1767 gold pieces</span>                   
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         (end) <span class="cur" style="color:#c8c8c8"> </span>                                
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1432                             </pre><pre class="frame">                                         <span style="color:#000000;background:#c8c8c8">What would you like to drop?</span>           
+                                                                                
+                                         <span style="color:#000000;background:#c8c8c8">Coins    (&#x27;$&#x27;)</span>                         
+        #          ┌─────────┐########## $ <span style="color:#f2e04a;font-weight:700">+</span> <span style="color:#f2e04a;font-weight:700">1767 gold pieces</span>                   
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         (end) <span class="cur" style="color:#c8c8c8"> </span>                                
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1432                             </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
                                │··│                                             
                                └──┘                                             
                                                                                 
@@ -6755,7 +8089,697 @@ Dlvl:4 <span style="color:#f2e04a;font-weight:700">$:1767</span> HP:22(22) Pw:4(
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">Suddenly one of the Vault&#x27;s guards enters!--More--<span class="cur" style="color:#c8c8c8"> </span>                             
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level?                                    
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level? v<span class="cur" style="color:#c8c8c8"> </span>                                 
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level? va<span class="cur" style="color:#c8c8c8"> </span>                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level? vau<span class="cur" style="color:#c8c8c8"> </span>                               
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level? vaul<span class="cur" style="color:#c8c8c8"> </span>                              
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">What do you want to call this dungeon level? vault<span class="cur" style="color:#c8c8c8"> </span>                             
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1433                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1434                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1435                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1436                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1437                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1438                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1439                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1440                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1441                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1442                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1443                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1444                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1445                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1446                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1447                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1448                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1449                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1450                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1451                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1452                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1453                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1454                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span class="cur" style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1455                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1456                                </pre><pre class="frame">Suddenly one of the Vault&#x27;s guards enters!--More--<span class="cur" style="color:#c8c8c8"> </span>                             
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6778,7 +8802,7 @@ Dlvl:4 <span style="color:#c89a4f">$:0</span> HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame paper">&quot;Hello stranger, who are you?&quot; - Emily<span class="cur" style="color:#c8c8c8"> </span>                                         
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">Suddenly one of the Vault&#x27;s guards enters!--More--<span class="cur" style="color:#c8c8c8"> </span>                             
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6801,7 +8825,168 @@ Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;I don&#x27;t know you.&quot;  &quot;Please follow me.&quot;                                        
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; -                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; - E<span class="cur" style="color:#c8c8c8"> </span>                                             
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; - Em<span class="cur" style="color:#c8c8c8"> </span>                                            
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; - Emi<span class="cur" style="color:#c8c8c8"> </span>                                           
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; - Emil<span class="cur" style="color:#c8c8c8"> </span>                                          
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;Hello stranger, who are you?&quot; - Emily<span class="cur" style="color:#c8c8c8"> </span>                                         
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame">&quot;I don&#x27;t know you.&quot;                                                             
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │·<span style="color:#ffffff;font-weight:700">@</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                </pre><pre class="frame paper">&quot;I don&#x27;t know you.&quot;  &quot;Please follow me.&quot;                                        
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6840,6 +9025,75 @@ Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                
                                                                                 
                                                                                 
                                                                                 
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1458                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               <span style="color:#5f84e8">@</span><span style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1458                                </pre><pre class="frame">You see here 1767 gold pieces.                                                  
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                              <span style="color:#5f84e8">@</span>·<span class="cur" style="color:#ffffff;font-weight:700">@</span>·│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1459                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
                               <span style="color:#5f84e8">@</span>┌──┐                                             
                               #<span class="cur" style="color:#ffffff;font-weight:700">@</span><span style="color:#f2e04a;font-weight:700">$</span>·│                                             
                                │··│                                             
@@ -6848,6 +9102,121 @@ Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1457                                
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
 Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1460                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                              <span style="color:#5f84e8">@</span>                                                 
+                              #┌──┐                                             
+                              <span class="cur" style="color:#ffffff;font-weight:700">@</span>·<span style="color:#f2e04a;font-weight:700">$</span>·│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">·</span>·│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1461                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                             <span style="color:#5f84e8">@</span>#                                                 
+                              <span class="cur" style="color:#ffffff;font-weight:700">@</span>┌──┐                                             
+                              #·<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │··│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1462                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                             <span style="color:#5f84e8">@</span>                                                  
+                             #<span class="cur" style="color:#ffffff;font-weight:700">@</span>                                                 
+                              #┌──┐                                             
+                              #│<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1463                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                                                                                
+                            <span style="color:#5f84e8">@</span>#                                                  
+                             <span class="cur" style="color:#ffffff;font-weight:700">@</span>#                                                 
+                              #┌──┐                                             
+                              #│<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1464                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                                                                                
+                            <span style="color:#5f84e8">@</span>                                                   
+                            #<span class="cur" style="color:#ffffff;font-weight:700">@</span>                                                  
+                             ##                                                 
+                              #┌──┐                                             
+                              #│<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1465                                </pre><pre class="frame">                                                                                
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6870,7 +9239,53 @@ Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1460                                
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1466                                </pre><pre class="frame">Suddenly, the guard disappears.                                                 
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1466                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                           <span style="color:#5f84e8">@</span>                                                    
+                           #<span class="cur" style="color:#ffffff;font-weight:700">@</span>                                                   
+                            ##                                                  
+                             ##                                                 
+                              #┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1467                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                                                                                
+                           #                                                    
+                           <span style="color:#ffffff;font-weight:700">@</span>#                                                   
+                            ##                                                  
+                             ##                                                 
+                              #┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1467                                </pre><pre class="frame">Suddenly, the guard disappears.                                                 
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
@@ -6893,7 +9308,53 @@ Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1466                                
                                                                                 
                                                                                 
 [<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
-Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1468                                </pre><pre class="frame">The corridor disappears.                                                        
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1468                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                          ###                                                   
+                           <span class="cur" style="color:#ffffff;font-weight:700">@</span>                                                    
+                           ##                                                   
+                            ##                                                  
+                             ##                                                 
+                              #┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1469                                </pre><pre class="frame">                                                                                
+                                                                                
+                                         ┌──────────┐                           
+        #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  ┌─────<span style="color:#c89a4f">■</span>─┐        │<span style="color:#9a9ab5;font-weight:700">·········</span>·##         │<span style="color:#9a9ab5;font-weight:700">········</span>&lt;<span style="color:#9a9ab5;font-weight:700">·</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">·····</span><span style="color:#86a6ff;font-weight:700">ε</span><span style="color:#9a9ab5;font-weight:700">·</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">··········</span>│                           
+  │<span style="color:#9a9ab5;font-weight:700">····</span>0<span style="color:#9a9ab5;font-weight:700">··</span>·########│<span style="color:#9a9ab5;font-weight:700">·········</span>│#          └─<span style="color:#c89a4f">+</span>────────┘                           
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│       #·<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">···</span><span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">···</span>·        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  │<span style="color:#9a9ab5;font-weight:700">·······</span>│        │<span style="color:#9a9ab5;font-weight:700">·········</span>│                                                  
+  └──<span style="color:#c89a4f">■</span>────┘        └──·──────┘                                                  
+                         #<span style="color:#ffffff;font-weight:700">@</span>##                                                   
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                               ┌──┐                                             
+                               │<span style="color:#f2e04a;font-weight:700">$</span><span style="color:#9a9ab5;font-weight:700">·</span>│                                             
+                               │<span style="color:#9a9ab5;font-weight:700">··</span>│                                             
+                               └──┘                                             
+                                                                                
+                                                                                
+[<span style="color:#000000;background:#c8c8c8">Levoittiel the Footpad        </span>] St:14 Dx:18 Co:14 In:10 Wi:8 Ch:11 Chaotic     
+Dlvl:4 $:0 HP:22(22) Pw:4(4) AC:6 Xp:2/32 T:1469                                </pre><pre class="frame paper">The corridor disappears.                                                        
                                                                                 
                                          ┌──────────┐                           
         #          ┌─────────┐###########<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">········</span><span style="color:#86a6ff;font-weight:700">^</span><span style="color:#9a9ab5;font-weight:700">·</span>│                           

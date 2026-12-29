@@ -18,7 +18,7 @@ paper = {
     'pet-theft': [(0, 'The kitten picks up'), (15, 'A - a scroll labeled')],
     'credit-cloning': [(3, 'established 730 zorkmids credit'), (31, 'cat drops a bag')],
     'excalibur': [(1, 'long sword into the fountain?'), (2, 'a hand reaches up')],
-    'vault-closet': [(1, 'You find a hidden door'), (8, 'who are you')],
+    'vault-closet': [(2, 'You read: "ad ae'), (4, 'You find a hidden door'), (51, 'You materialize'), (104, 'Please follow me'), (120, 'The corridor disappears')],
     'altar-conversion': [(5, 'Your sacrifice is consumed'), (6, 'The altar glows white.')],
     'holy-water-altar': [(0, '9 uncursed clear potions'), (8, 'glow light blue')],
     'marker-write': [(10, 'write? magic mapping'), (13, 'A map coalesces')],
