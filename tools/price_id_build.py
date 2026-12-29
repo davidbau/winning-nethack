@@ -106,7 +106,17 @@ def main():
         pk = pool_of.get((o['cls'], o['name']))
         if pk and o['desc'] and not o['name'].startswith('generic'): pools.setdefault(pk, []).append(o['desc'])
     def skillname_id(n): return [k for k, v in skillname.items() if v == n][0]
-    def hint(o):
+    LINE = 75   # characters that fit on one line of the widget
+    def vapor_parts(o):
+        v = VAPOR[o['name']]
+        label = 'Vapors'
+        if v.startswith('A cursed one: '): label, v = 'Cursed vapors', v[len('A cursed one: '):]
+        alts = [x.strip().rstrip('.') for x in re.split(r', or |, ', v) if x.strip()] if ' or ' in v and '"' not in v else [v.rstrip('.')]
+        return label, [a[0].upper() + a[1:] for a in alts]
+    def vapor_text(o):
+        label, alts = vapor_parts(o)
+        return label + ': ' + ', or '.join(a[0].lower() + a[1:] if i else a for i, a in enumerate(alts)) + '.'
+    def hint(o, with_vapor=True):
         ck = o['cls']
         if ck == 'spellbook' and o['name'] in [x['name'] for x in objs if x['cls'] == 'spellbook']:
             sc = school.get(abs(o['skill']))
@@ -123,14 +133,18 @@ def main():
             return ', '.join(b for b in bits if b) + '.'
         h = HINTS.get(ck + ':' + o['name'], '')
         if ck == 'ring' and o['name'] in SINK: h = ('Sink: ' + SINK[o['name']] + ' ' + h).strip()
-        if ck == 'potion' and o['name'] in VAPOR:
-            v = VAPOR[o['name']]
-            h = (h + (' Cursed vapors: ' + v[len('A cursed one: '):] if v.startswith('A cursed one: ') else ' Vapors: ' + v)).strip()
+        if with_vapor and ck == 'potion' and o['name'] in VAPOR and not vapor_hidden(o, h):
+            h = (h + ' ' + vapor_text(o)).strip()
         c = CURSED.get(ck + ':' + o['name'], '')
         return (h + ' ' + c).strip()
+    def vapor_hidden(o, h):
+        return len((h + ' ' + vapor_text(o)).strip()) > LINE
     def split_hint(o):
         """scroll effects (Read:, Confused:) are not listed by default; a search that matches one shows it"""
         h = hint(o)
+        if o['cls'] == 'potion' and o['name'] in VAPOR and vapor_hidden(o, hint(o, False)):
+            label, alts = vapor_parts(o)
+            return h, [label + ': ' + a for a in alts]
         if o['cls'] != 'scroll': return h, []
         hid = []
         if o['name'] in READ: hid.append('Read: ' + READ[o['name']])

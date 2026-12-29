@@ -199,7 +199,7 @@ VAPOR = {
     'booze': 'You feel somewhat dizzy.',
     'invisibility': "For an instant you couldn't see yourself!",
     'paralysis': 'You stiffen momentarily, or something seems to be holding you.',
-    'sleeping': 'You yawn, or feel rather tired.',
+    'sleeping': 'You yawn, or you feel rather tired.',
     'speed': 'Your knees seem more flexible now.',
     'blindness': 'It suddenly gets dark.',
     'gain ability': 'A cursed one: "Ulch! That potion smells terrible!"',
