@@ -88,6 +88,6 @@ Three layouts; the luckstone is in a different place in each:
 
 {{html:end-maps}}
 
-[Kick a gray stone](#gray-stones-kick-first) across open floor before you risk picking it up.
+Kick a gray stone across open floor before you risk picking it up.
 
 <!-- 2026-12-27 revision: data/protbuy-spotcheck.txt lines 12–22 and priest.c 632–712. Two actual transactions at XL 11. -->

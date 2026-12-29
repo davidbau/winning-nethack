@@ -188,7 +188,7 @@ def print_table(D):
     for ck, label in [('scroll', 'Scroll'), ('potion', 'Potion'), ('wand', 'Wand'), ('ring', 'Ring'), ('amulet', 'Amulet')]:
         C = D['classes'][ck]; byp = collections.defaultdict(list)
         for it in C['items']:
-            byp[it[3]].append((it[2], it[0]))
+            if it[2]: byp[it[3]].append((it[2], it[0]))
         tot = sum(p for v in byp.values() for p, _ in v)
         for cost in sorted(byp):
             v = sorted(byp[cost], reverse=True); share = 100 * sum(p for p, _ in v) / tot
