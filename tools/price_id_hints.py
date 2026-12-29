@@ -13,7 +13,7 @@ add('scroll', {
     'enchant armor': 'Read: a worn piece of armor glows silver.',
     'destroy armor': 'Read: a piece of your armor crumbles to dust.',
     'confuse monster': 'Read: your hands begin to glow red.',
-    'scare monster': 'Monsters will not attack you in melee while you stand on it. It turns to dust if you pick it up a second time.',
+    'scare monster': 'Monsters flee if you stand on it. It can turn to dust when picked up.',
     'remove curse': 'Read: you feel like someone is helping you.',
     'enchant weapon': 'Read: your wielded weapon glows blue.',
     'create monster': 'Read: a monster appears next to you.',
