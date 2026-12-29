@@ -7308,6 +7308,7 @@ Ascenders buy little armor and keep few of the pieces. They sell more: orcish he
 
 ## Weapons, skills and spells {#weapons-skills-and-spells}
 
+<!-- 2026-12-29 Monk martial arts at the end (data/kitskills-dump.json): ascended 19 = 16 Grand Master, 1 Expert, 2 Skilled (84% Grand Master, 89% Expert or better counts 17 of 19 as 16+1... Expert or better 17 of 19 = 89%); near 48 = 43 Grand Master (90%), 2 Master, 1 Expert, 2 Skilled. Two-weapon column = share of the role's ascender dumplogs whose status shows 'two weapons' (near-ascenders in brackets): Knight 19 of 22 (86%) against 11 of 32 (34%). -->
 <!-- audit
 2026-12-28 off-hand rewrite: chart rows are saber 107, katana 20, other 20 of 147 (tools/field_reduce.py offhand from weapons-dump.json). Other = long sword 6, silver spear 5, dagger 4 (elven, plain, silver), silver mace 2, crysknife 2, lance 1. Katana partners by main hand: Excalibur 8, Grayswandir 5, Snickersnee 4, Vorpal Blade, Frost Brand, Magicbane 1 each; 10 of the katana users were Samurai. Katana d10/d12, +1 to hit, long sword skill; long sword d8/d12 (objects.h). Silver spear and mace are an inference from silver damage, not measured as a reason.
 2026-12-27 new chapter. All numbers: data/weapons-summary.md (tools/weapons_dump.py over 383 ascender and 571 near-ascender dumplogs, data/weapons-dump.json; tools/weapons_scan.py, data/weapons-acq.jsonl for the timing check; data/kitskills-tables.md, data/cmds-summary.md). End-state numbers are complete for the games they cover; the dumplog lists the hero's items and spell failure rates at death, with whatever was worn then.
@@ -7324,14 +7325,14 @@ Nine in ten strong heroes reach Expert in something. Let’s take a look at the 
 
 At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. Among heroes whose final weapon shows its enchantment, 92% of winners finish at +6 or +7, against half of near-ascenders.
 
-| Role | Expert or better in | Two weapons (others) |
+| Role | Expert or better in | Two weapons, winners (others) |
 |---|---|---|
 | Archeologist | saber 68% | 68% (22%) |
 | Barbarian | axe 67% | 37% (21%) |
 | Caveman | mace 94% | cannot |
 | Healer | quarterstaff 86% | cannot |
 | Knight | long sword 82% | 86% (34%) |
-| Monk | martial arts 89% | cannot |
+| Monk | martial arts 89% (Grand Master 84%) | cannot |
 | Priest | mace 78% | cannot |
 | Ranger | bow 79% | cannot |
 | Rogue | dagger 100% | 78% (55%) |
@@ -7339,6 +7340,8 @@ At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop th
 | Tourist | dagger 38% | 80% (35%) |
 | Valkyrie | hammer 50% | 54% (19%) |
 | Wizard | dagger 89% | cannot |
+
+The two-weapon column shows the share of winners who ended the game fighting with two weapons. In brackets is the same share for heroes who got deep and died.
 
 ### Pair your artifact with a silver saber {#two-weapons-1}
 
