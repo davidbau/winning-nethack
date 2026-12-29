@@ -7149,7 +7149,7 @@ show()});
 ```
 
 
-Players enchant the armor they know they will keep. That is why the T-shirt and the Hawaiian shirt share the top of the chart with silver and gray dragon scale mail. The other reason is armor whose plus turns into attributes. Each point on a helm of brilliance or gauntlets of dexterity is a point of Intelligence and Wisdom, or of Dexterity, so both end up enchanted about 90% of the time. Speed boots, a cloak of magic resistance and gauntlets of power follow, at 80% or more.
+Players enchant the armor they know they will keep. That is why the T-shirt and the Hawaiian shirt share the top of the chart with silver and gray dragon scale mail. The other reason is armor whose plus turns into attributes. Each point on a helm of brilliance or gauntlets of dexterity is a point of Intelligence and Wisdom, or of Dexterity, so both end up enchanted about 90% of the time.
 
 
 ### Where the +4 comes from
