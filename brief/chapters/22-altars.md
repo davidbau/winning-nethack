@@ -46,7 +46,7 @@ Nine in ten winners who made offerings received an artifact. The average was jus
 
 The corpse must be fresh, killed in the last 50 turns, and the altar must be yours. You cannot offer while confused or stunned, and only corpses and amulets do anything. What an offering does depends on your state, in this order:
 
-1. It softens an angry god.
+1. It placates an angry god.
 2. With a negative alignment record it partly absolves you.
 3. It lowers a running prayer timeout, by about 12 turns per point of the monster's difficulty (about 21 for chaotics).
 4. Only when the timeout is zero do you get the part ascenders camp for: a chance of an artifact, one in six for the first if you are XL 3 or better with Luck 0 or more, and rarer for each later one. A gift puts the timeout back up.
