@@ -7356,7 +7356,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 .priceid .pi-it span{color:#6b6358}
 .priceid input[type=text]{font:inherit;font-size:15px;padding:2px 6px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px;flex:1 1 10em;min-width:8em}
 .priceid .pi-more{font:inherit;font-size:14px;padding:2px 8px;border:1px solid #c4a882;background:#f5f0e8;color:#6b2c2c;cursor:pointer;border-radius:3px}
-.priceid #pi-r2{flex-wrap:nowrap;gap:3px}.priceid #pi-r2 .pi-lab{margin-right:3px;white-space:nowrap}.priceid #pi-r2 .pi-cls{width:auto}.priceid #pi-r2 .pi-g7{flex:7 1 0}.priceid #pi-r2 .pi-g1{flex:2.2 1 0}.priceid .pi-cls button:disabled{opacity:.4;cursor:default}
+.priceid #pi-r2{flex-wrap:nowrap;gap:3px}.priceid #pi-r2 .pi-lab{margin-right:3px;white-space:nowrap}.priceid #pi-r2 .pi-cls{width:auto}.priceid #pi-r2 .pi-g7{flex:7 1 0}.priceid #pi-r2 .pi-g1{flex:2.2 1 0}.priceid #pi-r2 .pi-lead{margin-left:8px}.priceid .pi-cls button:disabled{opacity:.4;cursor:default}
 .priceid #pi-r0{display:flex}.priceid .pi-cls{display:flex;flex-wrap:nowrap;width:100%;gap:3px}
 .priceid .pi-cls button{flex:1 1 auto;font-size:13px;padding:3px 0;margin:0;border-radius:3px;white-space:nowrap}
 .priceid #pi-r1 .pi-wrap button{margin-bottom:0}
@@ -7622,15 +7622,16 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
     var s=mk('input',{type:'text',placeholder:'appearance or name',autocomplete:'off',spellcheck:'false','aria-label':'Part of an appearance or name'});s.value=st.sub;s.oninput=function(){st.sub=s.value;st.more=false;render();};
     r1.appendChild(s);
     r2.appendChild(mk('span',{'class':'pi-lab'},'Charisma'));var chs=sel(CHA,'cha');chs.className='pi-seg pi-cls pi-g7';r2.appendChild(chs);
-    var tb=mk('button',{type:'button',title:'A Tourist below XL 15, a dunce cap, or a shirt showing: any one adds a third, and they do not stack'},'Tourist');tb.setAttribute('aria-pressed',String(st.look!='none'));tb.onclick=function(){st.look=st.look=='none'?'tourist':'none';tb.setAttribute('aria-pressed',String(st.look!='none'));render();};
-    var tw=mk('span',{'class':'pi-seg pi-cls pi-g1'});tw.appendChild(tb);r2.appendChild(tw);
-    var ab=mk('button',{type:'button'},'Angry');ab.setAttribute('aria-pressed',String(!!st.angry));ab.onclick=function(){st.angry=!st.angry;ab.setAttribute('aria-pressed',String(st.angry));render();};
+    var tb=mk('button',{type:'button',title:'A Tourist below XL 15, a dunce cap, or a shirt showing: any one adds a third, and they do not stack'},'Tourist');tick(tb,'Tourist',st.look!='none');tb.onclick=function(){st.look=st.look=='none'?'tourist':'none';tick(tb,'Tourist',st.look!='none');render();};
+    var tw=mk('span',{'class':'pi-seg pi-cls pi-g1 pi-lead'});tw.appendChild(tb);r2.appendChild(tw);
+    var ab=mk('button',{type:'button'},'Angry');tick(ab,'Angry',st.angry);ab.onclick=function(){st.angry=!st.angry;tick(ab,'Angry',st.angry);render();};
     var aw=mk('span',{'class':'pi-seg pi-cls pi-g1'});aw.appendChild(ab);r2.appendChild(aw);
-    {var cb=mk('button',{type:'button',title:'A shopkeeper with no cash offers credit instead of gold: nine tenths of the offer'},'Credit');cb.setAttribute('aria-pressed',String(!!st.credit));cb.onclick=function(){st.credit=!st.credit;cb.setAttribute('aria-pressed',String(st.credit));render();};
+    {var cb=mk('button',{type:'button',title:'A shopkeeper with no cash offers credit instead of gold: nine tenths of the offer'},'Credit');tick(cb,'Credit',st.credit);cb.onclick=function(){st.credit=!st.credit;tick(cb,'Credit',st.credit);render();};
       cb.disabled=st.mode=='buy';var cw=mk('span',{'class':'pi-seg pi-cls pi-g1'});cw.appendChild(cb);r2.appendChild(cw);}
     
     render();
   }
+  function tick(b,label,on){b.textContent=(on?'\u2713 ':'')+label;b.setAttribute('aria-pressed',String(!!on));}
   function pct(p){var v=100*p;return v>=10?Math.round(v)+'%':v>=1?(Math.round(v*10)/10)+'%':v>0?'<1%':'0%';}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
   var FR={0.25:'1/4',0.75:'3/4'};
