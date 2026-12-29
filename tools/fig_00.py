@@ -101,7 +101,7 @@ b += note('L', py(8.6), ['A pile of objects', 'inverse video'], px(2 + 1 + 13) -
 cx = px(43.5); ry = TY - 22 + 19 * LH + 10
 for col in (39.5, 47.0):
     b += f'<line x1="{cx:.0f}" y1="{ry + 12:.0f}" x2="{px(col):.0f}" y2="{py(17) + 9:.0f}" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#ra)"/>'
-b += f'<text x="{cx:.0f}" y="{ry + 30:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle" font-weight="700">time and showexp</text>'
+b += f'<text x="{cx:.0f}" y="{ry + 30:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle" font-weight="700">showexp and time</text>'
 b += f'<text x="{cx:.0f}" y="{ry + 49:.0f}" font-size="{NOTE}" fill="{INK}" text-anchor="middle">Xp is experience level and points; T is the turn count</text>'
 
 body = b
