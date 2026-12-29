@@ -27,7 +27,7 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 *Above, the share of games still going. Below, when winners reached each milestone. The filled part of a circle shows how many did it. A bar spans the middle half of the times.*
 :::
 
-Winning is rare: 1.9% of games that last past turn 1,000 end in an ascension. But the strongest players win far more often. The six strongest players online have won more than 40% of the games they played.
+Winning is rare: 1.9% of games that last past turn 1,000 end in an ascension. But the strongest players win far more often. The six strongest players online win more than 40% of the games they play.
 
 This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
 
