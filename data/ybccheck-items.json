@@ -1,0 +1,1368 @@
+{
+ "cohort": {
+  "ascended": {
+   "games": 231,
+   "accounts": 93,
+   "median_turns": 57555
+  },
+  "near": {
+   "games": 232,
+   "accounts": 144,
+   "median_turns": 32625.5
+  },
+  "strong (both)": {
+   "games": 463,
+   "accounts": 200,
+   "median_turns": 46907
+  },
+  "ordinary": {
+   "games": 298,
+   "accounts": 178,
+   "median_turns": 7882.0
+  }
+ },
+ "excluded": {
+  "capped account": 318,
+  "legacy or failed status piece": 126,
+  "under 1000 turns": 1,
+  "ord capped account": 390
+ },
+ "capped_accounts": 79,
+ "leprechaun": {
+  "ascended": {
+   "games": 231,
+   "games_put_gold_into_container": 128,
+   "pct_games_put_gold": 55.4,
+   "games_with_leprechaun_hit": 53,
+   "pct_games_with_hit": 22.9,
+   "hits": 187,
+   "hits_per_hit_game_quartiles": [
+    1.0,
+    2.0,
+    5.0
+   ],
+   "hits_with_gold_carried": 104,
+   "pct_hits_with_gold": 55.6,
+   "thefts": 99,
+   "pct_theft_of_hits_with_gold": 95.2,
+   "games_with_theft": 43,
+   "thefts_per_theft_game_quartiles": [
+    1.0,
+    1.0,
+    3.0
+   ],
+   "carried_at_theft_quartiles": [
+    88.8,
+    292.0,
+    735.8
+   ],
+   "loss_per_theft_quartiles": [
+    44.8,
+    116.0,
+    498.5
+   ],
+   "loss_share_of_carried_quartiles": [
+    0.4,
+    0.6,
+    0.9
+   ],
+   "gold_lost_per_theft_game_quartiles": [
+    67.5,
+    229.0,
+    888.0
+   ],
+   "total_gold_lost": 52137,
+   "hit_games_that_had_stashed_before_first_hit": 28,
+   "hit_games": 53,
+   "hall_games": 15,
+   "hall": {
+    "hall_entries": 24,
+    "entered_after_stash": 23,
+    "entered_with_gold": 8
+   },
+   "by_stash": {
+    "no stash yet": {
+     "hits": 50,
+     "hits_with_gold": 38,
+     "thefts": 34,
+     "pct_hits_with_gold": 76.0,
+     "carried_quartiles": [
+      118.2,
+      392.0,
+      755.8
+     ],
+     "loss_quartiles": [
+      32.0,
+      115.5,
+      333.5
+     ],
+     "loss_share_quartiles": [
+      0.3,
+      0.4,
+      0.8
+     ]
+    },
+    "after first stash": {
+     "hits": 137,
+     "hits_with_gold": 66,
+     "thefts": 65,
+     "pct_hits_with_gold": 48.2,
+     "carried_quartiles": [
+      79.0,
+      274.0,
+      720.0
+     ],
+     "loss_quartiles": [
+      52.2,
+      117.0,
+      499.5
+     ],
+     "loss_share_quartiles": [
+      0.4,
+      0.7,
+      0.9
+     ]
+    }
+   }
+  },
+  "near": {
+   "games": 232,
+   "games_put_gold_into_container": 103,
+   "pct_games_put_gold": 44.4,
+   "games_with_leprechaun_hit": 43,
+   "pct_games_with_hit": 18.5,
+   "hits": 138,
+   "hits_per_hit_game_quartiles": [
+    1.0,
+    2.0,
+    3.5
+   ],
+   "hits_with_gold_carried": 86,
+   "pct_hits_with_gold": 62.3,
+   "thefts": 81,
+   "pct_theft_of_hits_with_gold": 94.2,
+   "games_with_theft": 33,
+   "thefts_per_theft_game_quartiles": [
+    1.0,
+    2.0,
+    3.0
+   ],
+   "carried_at_theft_quartiles": [
+    98.8,
+    263.5,
+    943.0
+   ],
+   "loss_per_theft_quartiles": [
+    40.0,
+    146.0,
+    591.0
+   ],
+   "loss_share_of_carried_quartiles": [
+    0.3,
+    0.6,
+    0.8
+   ],
+   "gold_lost_per_theft_game_quartiles": [
+    74.0,
+    305.0,
+    1047.0
+   ],
+   "total_gold_lost": 58166,
+   "hit_games_that_had_stashed_before_first_hit": 17,
+   "hit_games": 43,
+   "hall_games": 13,
+   "hall": {
+    "hall_entries": 19,
+    "entered_with_gold": 11,
+    "entered_after_stash": 10
+   },
+   "by_stash": {
+    "no stash yet": {
+     "hits": 79,
+     "hits_with_gold": 51,
+     "thefts": 48,
+     "pct_hits_with_gold": 64.6,
+     "carried_quartiles": [
+      126.5,
+      382.0,
+      1151.5
+     ],
+     "loss_quartiles": [
+      37.2,
+      203.0,
+      826.0
+     ],
+     "loss_share_quartiles": [
+      0.3,
+      0.6,
+      0.8
+     ]
+    },
+    "after first stash": {
+     "hits": 59,
+     "hits_with_gold": 35,
+     "thefts": 33,
+     "pct_hits_with_gold": 59.3,
+     "carried_quartiles": [
+      81.5,
+      191.0,
+      414.5
+     ],
+     "loss_quartiles": [
+      40.5,
+      81.0,
+      226.5
+     ],
+     "loss_share_quartiles": [
+      0.4,
+      0.6,
+      0.8
+     ]
+    }
+   }
+  },
+  "strong (both)": {
+   "games": 463,
+   "games_put_gold_into_container": 231,
+   "pct_games_put_gold": 49.9,
+   "games_with_leprechaun_hit": 96,
+   "pct_games_with_hit": 20.7,
+   "hits": 325,
+   "hits_per_hit_game_quartiles": [
+    1.0,
+    2.0,
+    5.0
+   ],
+   "hits_with_gold_carried": 190,
+   "pct_hits_with_gold": 58.5,
+   "thefts": 180,
+   "pct_theft_of_hits_with_gold": 94.7,
+   "games_with_theft": 76,
+   "thefts_per_theft_game_quartiles": [
+    1.0,
+    2.0,
+    3.0
+   ],
+   "carried_at_theft_quartiles": [
+    91.2,
+    290.5,
+    912.5
+   ],
+   "loss_per_theft_quartiles": [
+    41.0,
+    122.0,
+    500.0
+   ],
+   "loss_share_of_carried_quartiles": [
+    0.4,
+    0.6,
+    0.9
+   ],
+   "gold_lost_per_theft_game_quartiles": [
+    71.5,
+    253.0,
+    1024.5
+   ],
+   "total_gold_lost": 110303,
+   "hit_games_that_had_stashed_before_first_hit": 45,
+   "hit_games": 96,
+   "hall_games": 28,
+   "hall": {
+    "hall_entries": 43,
+    "entered_with_gold": 19,
+    "entered_after_stash": 33
+   },
+   "by_stash": {
+    "no stash yet": {
+     "hits": 129,
+     "hits_with_gold": 89,
+     "thefts": 82,
+     "pct_hits_with_gold": 69.0,
+     "carried_quartiles": [
+      122.0,
+      382.0,
+      1127.0
+     ],
+     "loss_quartiles": [
+      34.0,
+      152.5,
+      678.5
+     ],
+     "loss_share_quartiles": [
+      0.3,
+      0.5,
+      0.8
+     ]
+    },
+    "after first stash": {
+     "hits": 196,
+     "hits_with_gold": 101,
+     "thefts": 98,
+     "pct_hits_with_gold": 51.5,
+     "carried_quartiles": [
+      77.0,
+      254.0,
+      579.0
+     ],
+     "loss_quartiles": [
+      49.0,
+      110.0,
+      414.0
+     ],
+     "loss_share_quartiles": [
+      0.4,
+      0.6,
+      0.9
+     ]
+    }
+   }
+  },
+  "ordinary": {
+   "games": 298,
+   "games_put_gold_into_container": 87,
+   "pct_games_put_gold": 29.2,
+   "games_with_leprechaun_hit": 66,
+   "pct_games_with_hit": 22.1,
+   "hits": 229,
+   "hits_per_hit_game_quartiles": [
+    1.0,
+    2.0,
+    3.0
+   ],
+   "hits_with_gold_carried": 110,
+   "pct_hits_with_gold": 48.0,
+   "thefts": 106,
+   "pct_theft_of_hits_with_gold": 96.4,
+   "games_with_theft": 57,
+   "thefts_per_theft_game_quartiles": [
+    1.0,
+    1.0,
+    3.0
+   ],
+   "carried_at_theft_quartiles": [
+    72.5,
+    258.5,
+    553.5
+   ],
+   "loss_per_theft_quartiles": [
+    45.0,
+    121.0,
+    267.0
+   ],
+   "loss_share_of_carried_quartiles": [
+    0.4,
+    0.6,
+    0.9
+   ],
+   "gold_lost_per_theft_game_quartiles": [
+    69.0,
+    183.0,
+    472.0
+   ],
+   "total_gold_lost": 27308,
+   "hit_games_that_had_stashed_before_first_hit": 8,
+   "hit_games": 66,
+   "hall_games": 5,
+   "hall": {
+    "hall_entries": 5,
+    "entered_with_gold": 3
+   },
+   "by_stash": {
+    "no stash yet": {
+     "hits": 200,
+     "hits_with_gold": 102,
+     "thefts": 99,
+     "pct_hits_with_gold": 51.0,
+     "carried_quartiles": [
+      75.8,
+      280.0,
+      553.5
+     ],
+     "loss_quartiles": [
+      44.2,
+      121.0,
+      266.8
+     ],
+     "loss_share_quartiles": [
+      0.4,
+      0.6,
+      0.8
+     ]
+    },
+    "after first stash": {
+     "hits": 29,
+     "hits_with_gold": 8,
+     "thefts": 7,
+     "pct_hits_with_gold": 27.6,
+     "carried_quartiles": [
+      43.8,
+      208.5,
+      705.2
+     ],
+     "loss_quartiles": [
+      83.0,
+      122.0,
+      1098.5
+     ],
+     "loss_share_quartiles": [
+      0.7,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "leprechaun_examples": {
+  "ascended": [
+   "The leprechaun hits! | Your purse feels lighter. (gold 17 then 0, turn 8245)",
+   "The leprechaun hits! | Your purse feels lighter. (gold 61 then 36, turn 43719)"
+  ],
+  "near": [
+   "The leprechaun hits! | Your purse feels lighter. (gold 213 then 33, turn 4056)",
+   "The leprechaun hits! | Your purse feels lighter. (gold 33 then 0, turn 4057)"
+  ],
+  "strong (both)": [
+   "The leprechaun hits! | Your purse feels lighter. (gold 17 then 0, turn 8245)",
+   "The leprechaun hits! | Your purse feels lighter. (gold 213 then 33, turn 4056)"
+  ],
+  "ordinary": [
+   "The leprechaun hits! | Your purse feels lighter. (gold 1351 then 189, turn 4718)",
+   "The leprechaun hits! | Your purse feels lighter. (gold 231 then 114, turn 5064)"
+  ]
+ },
+ "dumplog_gold": {
+  "ascended": {
+   "games_with_dumplog": 231,
+   "containers_with_gold": 127,
+   "pct_containers_with_gold": 55.0,
+   "container_gold_ge_1000": 96,
+   "pct_ge_1000": 41.6,
+   "carried_quartiles": [
+    0.0,
+    0.0,
+    28.0
+   ],
+   "container_quartiles": [
+    0.0,
+    193.0,
+    4745.0
+   ],
+   "share_of_final_gold_in_containers_quartiles": [
+    0.9,
+    1.0,
+    1.0
+   ],
+   "games_ending_with_gold": 149,
+   "pct_end_gold_all_in_containers": 47.0
+  },
+  "near": {
+   "games_with_dumplog": 143,
+   "containers_with_gold": 75,
+   "pct_containers_with_gold": 52.4,
+   "container_gold_ge_1000": 66,
+   "pct_ge_1000": 46.2,
+   "carried_quartiles": [
+    0.0,
+    0.0,
+    409.0
+   ],
+   "container_quartiles": [
+    0.0,
+    227.0,
+    5957.0
+   ],
+   "share_of_final_gold_in_containers_quartiles": [
+    0.4,
+    1.0,
+    1.0
+   ],
+   "games_ending_with_gold": 99,
+   "pct_end_gold_all_in_containers": 45.5
+  },
+  "strong (both)": {
+   "games_with_dumplog": 374,
+   "containers_with_gold": 202,
+   "pct_containers_with_gold": 54.0,
+   "container_gold_ge_1000": 162,
+   "pct_ge_1000": 43.3,
+   "carried_quartiles": [
+    0.0,
+    0.0,
+    84.0
+   ],
+   "container_quartiles": [
+    0.0,
+    205.0,
+    5055.5
+   ],
+   "share_of_final_gold_in_containers_quartiles": [
+    0.8,
+    1.0,
+    1.0
+   ],
+   "games_ending_with_gold": 248,
+   "pct_end_gold_all_in_containers": 46.4
+  }
+ },
+ "were": {
+  "ascended": {
+   "games": 231,
+   "games_with_fever": 12,
+   "pct_games_with_fever": 5.2,
+   "fever_episodes": 13,
+   "games_turned_into_were_form": 5,
+   "games_fought_werecreature": 97,
+   "pct_games_fought_werecreature": 42.0,
+   "cures": {
+    "prayer": 12,
+    "sprig of wolfsbane": 1
+   },
+   "cure_prayer_no_later_prayer_seen": 4,
+   "fever_episodes_with_no_cure_message_after": 0,
+   "turns_fever_to_cure_quartiles": {
+    "prayer": [
+     7.8,
+     37.0,
+     355.8
+    ],
+    "sprig of wolfsbane": [
+     2.0,
+     2.0,
+     2.0
+    ],
+    "holy water": null
+   },
+   "next_prayer_after_cure_prayer": [
+    {
+     "game": "BaeHund-1780276322",
+     "gap": 835,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Jobair-1781359556",
+     "gap": 2835,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "MrSnide-1784049158",
+     "gap": 1930,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Prowler-1780267208",
+     "gap": 691,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Smello-1790478059",
+     "gap": 2140,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "recuerdo-1780507155",
+     "gap": 1124,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "relapseVIII-1779642880",
+     "gap": 611,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "rschaff-1783832013",
+     "gap": 1282,
+     "bad": [],
+     "good": true
+    }
+   ],
+   "cure_examples": [
+    "You feel feverish. / You begin praying to Quetzalcoatl. / You are surrounded by a shimmering light. / You feel that Quetzalcoatl is well-pleased. / You feel purified.",
+    "You feel feverish. / You begin praying to Quetzalcoatl. / You are surrounded by a shimmering light. / You feel that Quetzalcoatl is well-pleased. / You feel purified."
+   ]
+  },
+  "near": {
+   "games": 232,
+   "games_with_fever": 8,
+   "pct_games_with_fever": 3.4,
+   "fever_episodes": 9,
+   "games_turned_into_were_form": 4,
+   "games_fought_werecreature": 90,
+   "pct_games_fought_werecreature": 38.8,
+   "cures": {
+    "sprig of wolfsbane": 1,
+    "prayer": 10
+   },
+   "cure_prayer_no_later_prayer_seen": 6,
+   "fever_episodes_with_no_cure_message_after": 0,
+   "turns_fever_to_cure_quartiles": {
+    "prayer": [
+     4.0,
+     6.0,
+     98.0
+    ],
+    "sprig of wolfsbane": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "holy water": null
+   },
+   "next_prayer_after_cure_prayer": [
+    {
+     "game": "Foxykid-1789249681",
+     "gap": 804,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Hugbox-1788792950",
+     "gap": 2800,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Rohain-1790636777",
+     "gap": 9075,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "mvanity-1785707132",
+     "gap": 904,
+     "bad": [],
+     "good": true
+    }
+   ],
+   "cure_examples": [
+    "You feel much better. / You turn into a werewolf! / You begin praying to Tyr. / You are surrounded by a shimmering light. / You feel that Tyr is well-pleased. / You feel purified.",
+    "You feel feverish. / You begin praying to Tyr. / You are surrounded by a shimmering light. / You feel that Tyr is well-pleased. / You feel purified."
+   ]
+  },
+  "strong (both)": {
+   "games": 463,
+   "games_with_fever": 20,
+   "pct_games_with_fever": 4.3,
+   "fever_episodes": 22,
+   "games_turned_into_were_form": 9,
+   "games_fought_werecreature": 187,
+   "pct_games_fought_werecreature": 40.4,
+   "cures": {
+    "prayer": 22,
+    "sprig of wolfsbane": 2
+   },
+   "cure_prayer_no_later_prayer_seen": 10,
+   "fever_episodes_with_no_cure_message_after": 0,
+   "turns_fever_to_cure_quartiles": {
+    "prayer": [
+     5.0,
+     16.0,
+     157.0
+    ],
+    "sprig of wolfsbane": [
+     1.2,
+     1.5,
+     1.8
+    ],
+    "holy water": null
+   },
+   "next_prayer_after_cure_prayer": [
+    {
+     "game": "BaeHund-1780276322",
+     "gap": 835,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Foxykid-1789249681",
+     "gap": 804,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Hugbox-1788792950",
+     "gap": 2800,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Jobair-1781359556",
+     "gap": 2835,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "MrSnide-1784049158",
+     "gap": 1930,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Prowler-1780267208",
+     "gap": 691,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Rohain-1790636777",
+     "gap": 9075,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Smello-1790478059",
+     "gap": 2140,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "mvanity-1785707132",
+     "gap": 904,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "recuerdo-1780507155",
+     "gap": 1124,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "relapseVIII-1779642880",
+     "gap": 611,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "rschaff-1783832013",
+     "gap": 1282,
+     "bad": [],
+     "good": true
+    }
+   ],
+   "cure_examples": [
+    "You feel feverish. / You begin praying to Quetzalcoatl. / You are surrounded by a shimmering light. / You feel that Quetzalcoatl is well-pleased. / You feel purified.",
+    "You feel much better. / You turn into a werewolf! / You begin praying to Tyr. / You are surrounded by a shimmering light. / You feel that Tyr is well-pleased. / You feel purified."
+   ]
+  },
+  "ordinary": {
+   "games": 298,
+   "games_with_fever": 21,
+   "pct_games_with_fever": 7.0,
+   "fever_episodes": 24,
+   "games_turned_into_were_form": 15,
+   "games_fought_werecreature": 132,
+   "pct_games_fought_werecreature": 44.3,
+   "cures": {
+    "holy water": 1,
+    "prayer": 18,
+    "sprig of wolfsbane": 1
+   },
+   "cure_prayer_no_later_prayer_seen": 7,
+   "fever_episodes_with_no_cure_message_after": 6,
+   "turns_fever_to_cure_quartiles": {
+    "prayer": [
+     7.8,
+     20.5,
+     85.8
+    ],
+    "sprig of wolfsbane": [
+     16.0,
+     16.0,
+     16.0
+    ],
+    "holy water": [
+     2200.0,
+     2200.0,
+     2200.0
+    ]
+   },
+   "next_prayer_after_cure_prayer": [
+    {
+     "game": "Foxykid-1795635393",
+     "gap": 2306,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "Marceline-1796768897",
+     "gap": 1696,
+     "bad": [],
+     "good": false
+    },
+    {
+     "game": "TTT5-1793028585",
+     "gap": 1832,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "TheGame20-1793069755",
+     "gap": 993,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "TheGame20-1793069755",
+     "gap": 1264,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "baika-1785374227",
+     "gap": 1395,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "badday-1784057369",
+     "gap": 302,
+     "bad": [
+      "pray_displeased"
+     ],
+     "good": false
+    },
+    {
+     "game": "emmmm-1788126459",
+     "gap": 5301,
+     "bad": [],
+     "good": false
+    },
+    {
+     "game": "mariposa-1787350456",
+     "gap": 1029,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "nh7-1795606254",
+     "gap": 2546,
+     "bad": [],
+     "good": true
+    },
+    {
+     "game": "trythisone-1792274568",
+     "gap": 1735,
+     "bad": [],
+     "good": true
+    }
+   ],
+   "cure_examples": [
+    "You feel feverish. / You turn into a werejackal! / You begin praying to Tyr. / You are surrounded by a shimmering light. / You feel that Tyr is well-pleased. / You feel purified.",
+    "You turn into a werejackal! / You begin praying to Hermes. / You are surrounded by a shimmering light. / You feel that Hermes is well-pleased. / You feel purified."
+   ]
+  }
+ },
+ "prayer_gaps": {
+  "ascended": {
+   "prayers": 262,
+   "buckets": {
+    "0-500": {
+     "n": 28,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "500-800": {
+     "n": 12,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "800-1200": {
+     "n": 17,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "1200-up": {
+     "n": 122,
+     "bad": 2,
+     "pct_bad": 1.6
+    }
+   },
+   "bad_messages": {
+    "pray_displeased": 2
+   }
+  },
+  "near": {
+   "prayers": 180,
+   "buckets": {
+    "0-500": {
+     "n": 23,
+     "bad": 1,
+     "pct_bad": 4.3
+    },
+    "500-800": {
+     "n": 6,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "800-1200": {
+     "n": 16,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "1200-up": {
+     "n": 49,
+     "bad": 0,
+     "pct_bad": 0.0
+    }
+   },
+   "bad_messages": {
+    "pray_displeased": 4
+   }
+  },
+  "strong (both)": {
+   "prayers": 442,
+   "buckets": {
+    "0-500": {
+     "n": 51,
+     "bad": 1,
+     "pct_bad": 2.0
+    },
+    "500-800": {
+     "n": 18,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "800-1200": {
+     "n": 33,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "1200-up": {
+     "n": 171,
+     "bad": 2,
+     "pct_bad": 1.2
+    }
+   },
+   "bad_messages": {
+    "pray_displeased": 6
+   }
+  },
+  "ordinary": {
+   "prayers": 289,
+   "buckets": {
+    "0-500": {
+     "n": 38,
+     "bad": 10,
+     "pct_bad": 26.3
+    },
+    "500-800": {
+     "n": 10,
+     "bad": 0,
+     "pct_bad": 0.0
+    },
+    "800-1200": {
+     "n": 26,
+     "bad": 1,
+     "pct_bad": 3.8
+    },
+    "1200-up": {
+     "n": 77,
+     "bad": 2,
+     "pct_bad": 2.6
+    }
+   },
+   "bad_messages": {
+    "pray_displeased": 12,
+    "pray_arrogant": 6,
+    "pray_relearn": 6,
+    "pray_durst": 2
+   }
+  }
+ },
+ "mkobj": {
+  "armor_types": 64,
+  "total_prob": 1000,
+  "always_cursed_types": [
+   "fumble boots",
+   "levitation boots",
+   "helm of opposite alignment",
+   "gauntlets of fumbling"
+  ],
+  "always_cursed_prob_share": 0.042,
+  "normal_type": {
+   "curse_branch": 0.0818,
+   "cursed_total": 0.1231
+  },
+  "always_type": {
+   "curse_branch": 0.9,
+   "cursed_total": 0.9045
+  },
+  "all_random_armor": {
+   "curse_branch_negative": 0.1162,
+   "cursed_total": 0.156
+  },
+  "boots_only": {
+   "always_bad_share_of_boots": 0.1875,
+   "cursed_total": 0.2696
+  },
+  "cursed_that_are_negative": 0.745
+ },
+ "armor_ledger": {
+  "ascended": {
+   "untested": {
+    "n": 404,
+    "ench_shown": 399,
+    "negative": 12,
+    "labeled_cursed": 11,
+    "negative_or_labeled_cursed": 19,
+    "pct_negative": 3.0,
+    "pct_labeled_cursed": 2.7,
+    "pct_negative_or_labeled_cursed": 4.7
+   },
+   "untested | gloves": {
+    "n": 30,
+    "ench_shown": 30,
+    "negative": 2,
+    "labeled_cursed": 3,
+    "negative_or_labeled_cursed": 4,
+    "pct_negative": 6.7,
+    "pct_labeled_cursed": 10.0,
+    "pct_negative_or_labeled_cursed": 13.3
+   },
+   "untested | boots": {
+    "n": 138,
+    "ench_shown": 136,
+    "negative": 4,
+    "labeled_cursed": 2,
+    "negative_or_labeled_cursed": 6,
+    "pct_negative": 2.9,
+    "pct_labeled_cursed": 1.4,
+    "pct_negative_or_labeled_cursed": 4.3
+   },
+   "tested": {
+    "n": 198,
+    "ench_shown": 198,
+    "negative": 1,
+    "labeled_cursed": 2,
+    "negative_or_labeled_cursed": 3,
+    "pct_negative": 0.5,
+    "pct_labeled_cursed": 1.0,
+    "pct_negative_or_labeled_cursed": 1.5
+   },
+   "tested | boots": {
+    "n": 58,
+    "ench_shown": 58,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | cloak": {
+    "n": 22,
+    "ench_shown": 22,
+    "negative": 0,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 4.5,
+    "pct_negative_or_labeled_cursed": 4.5
+   },
+   "untested | cloak": {
+    "n": 72,
+    "ench_shown": 71,
+    "negative": 4,
+    "labeled_cursed": 2,
+    "negative_or_labeled_cursed": 5,
+    "pct_negative": 5.6,
+    "pct_labeled_cursed": 2.8,
+    "pct_negative_or_labeled_cursed": 6.9
+   },
+   "untested | helm": {
+    "n": 86,
+    "ench_shown": 85,
+    "negative": 2,
+    "labeled_cursed": 3,
+    "negative_or_labeled_cursed": 3,
+    "pct_negative": 2.3,
+    "pct_labeled_cursed": 3.5,
+    "pct_negative_or_labeled_cursed": 3.5
+   },
+   "untested | shield": {
+    "n": 30,
+    "ench_shown": 30,
+    "negative": 0,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 3.3,
+    "pct_negative_or_labeled_cursed": 3.3
+   },
+   "untested | shirt": {
+    "n": 9,
+    "ench_shown": 9,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "untested | body": {
+    "n": 39,
+    "ench_shown": 38,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | gloves": {
+    "n": 30,
+    "ench_shown": 30,
+    "negative": 1,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 3.3,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 3.3
+   },
+   "tested | shield": {
+    "n": 17,
+    "ench_shown": 17,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | helm": {
+    "n": 44,
+    "ench_shown": 44,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | body": {
+    "n": 20,
+    "ench_shown": 20,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | shirt": {
+    "n": 7,
+    "ench_shown": 7,
+    "negative": 0,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 14.3,
+    "pct_negative_or_labeled_cursed": 14.3
+   }
+  },
+  "near": {
+   "untested": {
+    "n": 384,
+    "ench_shown": 383,
+    "negative": 21,
+    "labeled_cursed": 12,
+    "negative_or_labeled_cursed": 26,
+    "pct_negative": 5.5,
+    "pct_labeled_cursed": 3.1,
+    "pct_negative_or_labeled_cursed": 6.8
+   },
+   "untested | cloak": {
+    "n": 78,
+    "ench_shown": 77,
+    "negative": 6,
+    "labeled_cursed": 3,
+    "negative_or_labeled_cursed": 7,
+    "pct_negative": 7.7,
+    "pct_labeled_cursed": 3.8,
+    "pct_negative_or_labeled_cursed": 9.0
+   },
+   "untested | helm": {
+    "n": 62,
+    "ench_shown": 62,
+    "negative": 2,
+    "labeled_cursed": 2,
+    "negative_or_labeled_cursed": 3,
+    "pct_negative": 3.2,
+    "pct_labeled_cursed": 3.2,
+    "pct_negative_or_labeled_cursed": 4.8
+   },
+   "tested": {
+    "n": 273,
+    "ench_shown": 272,
+    "negative": 3,
+    "labeled_cursed": 5,
+    "negative_or_labeled_cursed": 7,
+    "pct_negative": 1.1,
+    "pct_labeled_cursed": 1.8,
+    "pct_negative_or_labeled_cursed": 2.6
+   },
+   "tested | helm": {
+    "n": 66,
+    "ench_shown": 66,
+    "negative": 1,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 2,
+    "pct_negative": 1.5,
+    "pct_labeled_cursed": 1.5,
+    "pct_negative_or_labeled_cursed": 3.0
+   },
+   "tested | boots": {
+    "n": 76,
+    "ench_shown": 75,
+    "negative": 1,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 1.3,
+    "pct_labeled_cursed": 1.3,
+    "pct_negative_or_labeled_cursed": 1.3
+   },
+   "tested | cloak": {
+    "n": 59,
+    "ench_shown": 59,
+    "negative": 1,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 1.7,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 1.7
+   },
+   "untested | body": {
+    "n": 79,
+    "ench_shown": 79,
+    "negative": 0,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 1,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 1.3,
+    "pct_negative_or_labeled_cursed": 1.3
+   },
+   "untested | shirt": {
+    "n": 4,
+    "ench_shown": 4,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "untested | boots": {
+    "n": 96,
+    "ench_shown": 96,
+    "negative": 8,
+    "labeled_cursed": 1,
+    "negative_or_labeled_cursed": 8,
+    "pct_negative": 8.3,
+    "pct_labeled_cursed": 1.0,
+    "pct_negative_or_labeled_cursed": 8.3
+   },
+   "tested | body": {
+    "n": 30,
+    "ench_shown": 30,
+    "negative": 0,
+    "labeled_cursed": 3,
+    "negative_or_labeled_cursed": 3,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 10.0,
+    "pct_negative_or_labeled_cursed": 10.0
+   },
+   "untested | gloves": {
+    "n": 43,
+    "ench_shown": 43,
+    "negative": 5,
+    "labeled_cursed": 5,
+    "negative_or_labeled_cursed": 7,
+    "pct_negative": 11.6,
+    "pct_labeled_cursed": 11.6,
+    "pct_negative_or_labeled_cursed": 16.3
+   },
+   "tested | gloves": {
+    "n": 32,
+    "ench_shown": 32,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | shirt": {
+    "n": 4,
+    "ench_shown": 4,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "untested | shield": {
+    "n": 22,
+    "ench_shown": 22,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   },
+   "tested | shield": {
+    "n": 6,
+    "ench_shown": 6,
+    "negative": 0,
+    "labeled_cursed": 0,
+    "negative_or_labeled_cursed": 0,
+    "pct_negative": 0.0,
+    "pct_labeled_cursed": 0.0,
+    "pct_negative_or_labeled_cursed": 0.0
+   }
+  }
+ },
+ "armor_negative_examples": {
+  "ascended": [
+   "a cursed -1 helm of opposite alignment (being worn)",
+   "an uncursed -2 oilskin cloak (being worn)",
+   "an uncursed -2 oilskin cloak (being worn)"
+  ],
+  "near": [
+   "a -1 pair of old gloves (being worn)",
+   "a cursed -1 pair of fencing gloves (being worn)",
+   "a cursed -2 pair of levitation boots named p164 (being worn)"
+  ]
+ },
+ "stuck_cursed_games": {
+  "ascended": {
+   "games": 231,
+   "games_with_message": 28,
+   "pct": 12.1
+  },
+  "near": {
+   "games": 232,
+   "games_with_message": 22,
+   "pct": 9.5
+  },
+  "strong (both)": {
+   "games": 463,
+   "games_with_message": 50,
+   "pct": 10.8
+  },
+  "ordinary": {
+   "games": 298,
+   "games_with_message": 19,
+   "pct": 6.4
+  }
+ }
+}
