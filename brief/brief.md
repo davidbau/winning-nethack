@@ -7335,6 +7335,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
 .priceid input.pi-price::-webkit-outer-spin-button,.priceid input.pi-price::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .priceid .pi-ud{display:flex;flex-direction:column}
 .priceid .pi-ud button{font:inherit;font-size:9px;line-height:1;flex:1;padding:0 6px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
+.priceid .pi-ud button{position:relative}.priceid .pi-ud button:focus-visible,.priceid .pi-ud button:focus{z-index:1}
 .priceid .pi-ud button:first-child{border-radius:0 3px 0 0}.priceid .pi-ud button:last-child{border-radius:0 0 3px 0;margin-top:-1px}
 .priceid .pi-seg{display:inline-flex}
 .priceid .pi-seg button{font:inherit;font-size:15px;padding:3px 10px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
