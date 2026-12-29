@@ -3382,6 +3382,8 @@ Nine in ten ascenders end with a blessed luck item in the pack, usually the luck
 
 The stone works only in the main pack, not in a bag. A luckstone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
+<!-- 2026-12-29 data/luckevents-summary.md (tools/luckevents_scan.py; 463 strong games, 279 ordinary, lower bounds): unicorn gems dothrow.c 2331-2364 (identified +5 co-aligned, named +2, unknown +1, glass none; 37 strong games threw an identified gem gratefully = 30% of the 125 strong games that met a co-aligned unicorn; ordinary 1 of 24), pet kill -1 (mon.c 3665), prayer too soon -3 (pray.c 2320), Friday the 13th -1 (allmain.c 67; 0.5% of games), full moon +1 (allmain.c 60; 12.0% of games by the start clock, 8 in 1 is 12.5%), fedora do_wear.c 439, throne sit.c 106 (Luck + rn2(5) < 0 raises Luck by 1 instead of a wish: never at Luck 0 or better, always at -5 or worse) and 141 (curse costs Luck only if Luck > 0): throne sitting 14.3% strong games, 2.2% ordinary. Not listed: mirror (already), elf iron (#if 0), new moon (no Luck effect). Monk meat: alignment -1 only (eat.c violated_vegetarian), not Luck. -->
+
 ### What changes Luck {#what-changes-luck}
 
 Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)).
@@ -3389,17 +3391,24 @@ Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth))
 Up:
 
 - Sacrificing at a co-aligned altar. This is important for ascenders: see [Altars](#altars).
-- Throwing a known gemstone to a co-aligned unicorn: +5. Ascenders seldom bother.
+- Throwing a known gemstone to a co-aligned unicorn: +5. A gem you only named: +2. An unknown one: +1. Glass: nothing. Ascenders do it in 3 of every 10 games where they meet one.
+- A full moon when the game starts: +1. About 1 game in 8.
+- Archeologists: wearing a fedora, +1 while it is on.
 
 Down:
 
 - Killing a unicorn of your own alignment: -5.
+- Killing your pet: -1.
+- Praying too soon: -3.
+- Friday the 13th: -1 for the whole game, and prayer fails until you raise it. About 1 game in 200.
 - Killing a peaceful: -1 half of the time. Killing a peaceful human as a lawful or neutral hero is murder: -2 more, and you lose telepathy ("You murderer!").
 - Breaking a mirror: -2.
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
 - Breaking a Sokoban rule: -1 each time. That means squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one.
 
 Bad Luck wears off by one point every 600 turns, unless you carry a luckstone that is not blessed.
+
+Sitting on a throne is a gamble. It can grant a wish or a genocide, but a curse costs 1 or 2 Luck when your Luck is positive, and at Luck -5 or worse it never grants a wish. About 1 strong game in 7 sits on a throne, against 1 ordinary game in 45.
 
 ### Knowing your Luck {#knowing-your-luck}
 
