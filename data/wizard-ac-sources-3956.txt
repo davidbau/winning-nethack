@@ -1,0 +1,67 @@
+== turn 5000: 66 Wizards alive, mean AC 4.82
+  source       mean AC    games  most worn
+  body armor      3.14    40/66  elven mithril-coat 8, scale mail 6, dwarvish mithril-coat 5, splint mail 4
+  cloak           1.45    60/66  cloak of magic resistance 62, mummy wrapping 1, dwarvish cloak 1
+  helm            0.11     4/66  elven leather helm 3, helm of brilliance 1
+  boots           0.21     9/66  low boots 4, elven boots 3, water walking boots 2, jumping boots 1
+  gloves          0.00     0/66  
+  shield          0.00     0/66  
+  shirt           0.00     0/66  Hawaiian shirt 1
+  rings           0.15     6/66  protection 6
+  intrinsic       0.12     3/66  
+  carried, not worn: {'not metal': 4, 'metal': 2}
+  not-metal pieces carried, not worn: {'boots: speed boots': 1, 'boots: elven boots': 1, 'cloak: cloak of invisibility': 1, 'gloves: gauntlets of fumbling': 1}
+== turn 10000: 26 Wizards alive, mean AC 5.19
+  source       mean AC    games  most worn
+  body armor      3.19    16/26  elven mithril-coat 6, dwarvish mithril-coat 3, leather armor 2, plate mail 2
+  cloak           1.00    19/26  cloak of magic resistance 21
+  helm            0.00     0/26  
+  boots           0.27     3/26  elven boots 2, low boots 2
+  gloves          0.00     0/26  
+  shield          0.00     0/26  
+  shirt           0.00     0/26  Hawaiian shirt 1
+  rings           0.35     5/26  protection 5
+  intrinsic       0.00     0/26  
+  carried, not worn: {'not metal': 5, 'metal': 4}
+  not-metal pieces carried, not worn: {'boots: speed boots': 1, 'boots: elven boots': 1, 'gloves: leather gloves': 1, 'cloak: dwarvish cloak': 1, 'gloves: gauntlets of fumbling': 1}
+Not-metal armor stood on (one per game, level and kind), by slot and outcome:
+  slot      worn  carried  for sale   left
+  ARMOR       28        0        16     17   (left in 17 games)
+  BOOTS       14        8        11     10   (left in 9 games)
+  CLOAK       28        4        13    156   (left in 65 games)
+  GLOVES       0        1         9      1   (left in 1 games)
+  HELM         8        0         3      0   (left in 0 games)
+  left: hooded cloak 86, mummy wrapping 52, leather armor 8, studded leather armor 6, jackboots 4, coarse mantelet 4, slippery cloak 4, apron 3, snow boots 3, leather jacket 2, leather cloak 2, faded pall 2, buckled boots 1, jungle boots 1
+  carried: buckled boots 3, mud boots 2, combat boots 2, hooded cloak 2, cloak of magic resistance 1, riding boots 1, mummy wrapping 1, riding gloves 1
+  for sale: leather armor 6, crystal plate mail 5, studded leather armor 4, old gloves 4, mud boots 3, faded pall 2, elven cloak 2, fencing gloves 2, hooded cloak 2, coarse mantelet 2, jackboots 2, padded gloves 2, leather hat 2, leather cloak 2
+  worn: leather armor 14, hooded cloak 8, studded leather armor 8, leather hat 7, piece of cloth 5, walking shoes 5, tattered cape 4, opera cloak 4, elven boots 4, leather jacket 4, cloak of magic resistance 3, mud boots 2, ornamental cope 2, buckled boots 2
+Left on the floor, by what the slot held then:
+  ARMOR   slot empty                                                 4  e.g. 1500010120 T4672 a studded leather armor; 1500010143 T11966 a leather armor; 1500010152 T906 a leather armor
+  ARMOR   slot held, worn piece AC 10 >= this (base 2)               1  e.g. 1500010118 T12475 a leather armor
+  ARMOR   slot held, worn piece AC 3 >= this (base 3)                1  e.g. 1500010129 T4868 a studded leather armor
+  ARMOR   slot held, worn piece AC 4 >= this (base 2)                1  e.g. 1500010187 T3681 a leather armor
+  ARMOR   slot held, worn piece AC 4 >= this (base 3)                1  e.g. 1500010154 T2354 a +0 studded leather armor
+  ARMOR   slot held, worn piece AC 5 >= this (base 1)                2  e.g. 1500010116 T2631 a leather jacket; 1500010126 T2715 a leather jacket
+  ARMOR   slot held, worn piece AC 5 >= this (base 3)                2  e.g. 1500010110 T5944 a studded leather armor; 1500010169 T14448 a studded leather armor
+  ARMOR   slot held, worn piece AC 6 >= this (base 2)                4  e.g. 1500010125 T5207 a +0 leather armor; 1500010165 T4050 an uncursed +0 leather armor; 1500010166 T8009 a leather armor
+  ARMOR   slot held, worn piece AC 7 >= this (base 3)                1  e.g. 1500010176 T4606 a burnt +0 studded leather armor
+  BOOTS   slot empty                                                 8  e.g. 1500010113 T6551 a pair of snow boots; 1500010113 T7852 a pair of snow boots; 1500010125 T1802 a pair of jackboots
+  BOOTS   slot held, worn piece AC 1 >= this (base 1)                2  e.g. 1500010137 T3029 a pair of jungle boots; 1500010139 T8840 a pair of riding boots
+  CLOAK   slot empty                                                 5  e.g. 1500010129 T13515 a coarse mantelet; 1500010129 T13910 a mummy wrapping; 1500010153 T11028 a faded pall
+  CLOAK   slot held, worn piece AC -2 < this (base 0)                2  e.g. 1500010143 T6305 a mummy wrapping; 1500010143 T9394 a hooded cloak
+  CLOAK   slot held, worn piece AC 0 >= this (base 0)                6  e.g. 1500010137 T6417 a hooded cloak; 1500010162 T9058 a hooded cloak; 1500010162 T10473 a mummy wrapping
+  CLOAK   slot held, worn piece AC 1 < this (base 2)                 1  e.g. 1500010178 T3785 a robe
+  CLOAK   slot held, worn piece AC 1 < this (base 3)                 1  e.g. 1500010155 T12338 a piece of cloth
+  CLOAK   slot held, worn piece AC 1 >= this (base 0)               82  e.g. 1500010098 T5265 a very rotted mummy wrapping; 1500010099 T2986 a hooded cloak; 1500010100 T3055 a hooded cloak
+  CLOAK   slot held, worn piece AC 1 >= this (base 1)                8  e.g. 1500010107 T1712 an apron; 1500010127 T6222 a leather cloak; 1500010129 T185 an apron
+  CLOAK   slot held, worn piece AC 2 >= this (base 0)               22  e.g. 1500010106 T8186 a mummy wrapping; 1500010115 T6669 a hooded cloak; 1500010115 T8231 a mummy wrapping
+  CLOAK   slot held, worn piece AC 3 >= this (base 0)               20  e.g. 1500010108 T7537 a hooded cloak; 1500010123 T6163 a hooded cloak; 1500010128 T6511 a mummy wrapping
+  CLOAK   slot held, worn piece AC 3 >= this (base 1)                2  e.g. 1500010128 T5372 a faded pall; 1500010189 T1814 a slippery cloak
+  CLOAK   slot held, worn piece AC 4 >= this (base 0)                7  e.g. 1500010144 T6934 a hooded cloak; 1500010144 T10669 a hooded cloak; 1500010144 T12390 a mummy wrapping
+  GLOVES  slot empty                                                 1  e.g. 1500010153 T15894 an uncursed pair of old gloves
+  shields stood on: 62 (any shield charges spells)
+  temple 1500010139: priest met T12037 Dlvl 7; samples after 16, gold enough: certain 0, possible 0, 3.6 rule 0; max gold 93 at peak XL 7; end T12379
+  temple 1500010165: priest met T4654 Dlvl 7; samples after 302, gold enough: certain 0, possible 0, 3.6 rule 0; max gold 63 at peak XL 8; end T11184
+  temple 1500010166: priest met T5923 Dlvl 5; samples after 145, gold enough: certain 0, possible 0, 3.6 rule 0; max gold 130 at peak XL 7; end T9116
+Temple priest met (an "intones:" greeting) in 3 of 96 games; with the gold for certain protection afterwards in 0, possible in 0, by the 3.6 rule in 0
+  donation dialogue lines: {}
