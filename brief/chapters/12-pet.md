@@ -25,7 +25,7 @@ While you are hallucinating, confused or stunned, walking into your pet attacks 
 
 ### Use the pet to test for curses
 
-A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes, and a pet that stays away tells you nothing.
+A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes.
 
 ### Use the pet to steal from a shop
 

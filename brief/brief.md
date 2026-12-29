@@ -1063,7 +1063,7 @@ While you are hallucinating, confused or stunned, walking into your pet attacks 
 
 ### Use the pet to test for curses
 
-A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes, and a pet that stays away tells you nothing.
+A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes.
 
 ### Use the pet to steal from a shop
 
@@ -6360,7 +6360,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3158                                
 
 Strong players bought a couple of hundred armor pieces in all. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
 
-The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and almost never steps onto one while it has an uncursed square to go to. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though it names the top item of the pile. A pet that stays away tells you nothing. For armor, the altar is still the main test.
+The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and almost never steps onto one while it has an uncursed square to go to. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though the cursed item is not necessarily the item on top of the pile that the pet is seen stepping on. Dropping armor on an altar is a faster test.
 
 ## Fountains and sinks {#fountains-and-sinks}
 
