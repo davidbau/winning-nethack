@@ -63,7 +63,9 @@ For [weapons](#the-weapon) the last safe starting point is +5.
 
 Wear dragon scales alone and read a non-cursed scroll of enchant armor to turn them into mail. A blessed scroll adds a point too.
 
-To rustproof a favorite piece of iron armor, read a non-cursed scroll of enchant armor while confused. A cursed scroll strips the protection.
+To rustproof armor, read a non-cursed scroll of enchant armor while confused, or a cursed scroll of destroy armor while confused. The game picks one worn piece at random, so take off everything else first if you care which one it is.
+
+<!-- 2026-12-29 read.c seffect_enchant_armor (confused: new_erodeproof = !scursed) and seffect_destroy_armor (confused: new_erodeproof = scursed), both on otmp = some_armor(): outermost of cloak/body armor/shirt, each of helmet, gloves, boots, shield replaces it 1 time in 4 (do_wear.c some_armor). A non-cursed destroy armor or a cursed enchant armor, read confused, removes the protection. -->
 
 ### Test cheap armor before you wear it
 
