@@ -27,6 +27,8 @@ int main(void){ int i; objects_globals_init();
           objects[i].oc_cost, objects[i].oc_material, objects[i].oc_name_known);
  for (i = 0; i < NUM_OBJECTS; i++)
    printf("X|%d|%d|%d|%d|%d\n", i, objects[i].oc_magic, objects[i].oc_unique, objects[i].oc_level, objects[i].oc_skill);
+ for (i = 0; i < NUM_OBJECTS; i++)
+   printf("W|%d|%d|%d|%d|%d|%d|%d\n", i, objects[i].oc_wsdam, objects[i].oc_wldam, objects[i].oc_hitbon, objects[i].oc_dir, objects[i].oc_skill, objects[i].oc_bimanual);
  printf("S|%d|%d|%d|%d|%d|%d|%d\n", P_ATTACK_SPELL, P_HEALING_SPELL, P_DIVINATION_SPELL, P_ENCHANTMENT_SPELL, P_CLERIC_SPELL, P_ESCAPE_SPELL, P_MATTER_SPELL);
  printf("C|%d|%d|%d|%d|%d|%d|%d|%d|%d|%d\n", WEAPON_CLASS, ARMOR_CLASS, RING_CLASS, AMULET_CLASS, TOOL_CLASS,
         FOOD_CLASS, POTION_CLASS, SCROLL_CLASS, SPBOOK_CLASS, WAND_CLASS);
@@ -59,6 +61,11 @@ def main():
         if l.startswith('X|'):
             i, mg, un, lv, sk = map(int, l.split("|")[1:])
             objs[i].update(magic=mg, unique=un, level=lv, skill=sk)
+    for l in lines:
+        if l.startswith('W|'):
+            i, sd, ld, hb, dr, sk, bi = map(int, l.split('|')[1:])
+            objs[i].update(sdam=sd, ldam=ld, hitbon=hb, strike=dr, wskill=sk, bimanual=bi)
+    skillname = {int(n): m.lower().replace('_', ' ') for m, n in re.findall(r'P_(\w+)\s*=\s*(\d+)', open(SRC + '/include/skills.h').read().split('P_NUM_SKILLS')[0])}
     SK = list(map(int, [l for l in lines if l.startswith('S|')][0].split('|')[1:]))
     school = dict(zip(SK, ['attack', 'healing', 'divination', 'enchantment', 'clerical', 'escape', 'matter']))
     # the class mix of a general store: mkobj.c mkobjprobs
@@ -98,11 +105,22 @@ def main():
     for o in objs:
         pk = pool_of.get((o['cls'], o['name']))
         if pk and o['desc'] and not o['name'].startswith('generic'): pools.setdefault(pk, []).append(o['desc'])
+    def skillname_id(n): return [k for k, v in skillname.items() if v == n][0]
     def hint(o):
         ck = o['cls']
         if ck == 'spellbook' and o['name'] in [x['name'] for x in objs if x['cls'] == 'spellbook']:
             sc = school.get(abs(o['skill']))
             if sc and o['magic']: return 'Level %d %s spell.' % (o['level'], sc)
+        if ck == 'weapon':
+            d = 'd%d' % o['sdam'] if o['sdam'] == o['ldam'] else 'd%d (d%d vs large)' % (o['sdam'], o['ldam'])
+            modes = [n for b, n in ((1, 'piercing'), (2, 'slashing'), (4, 'blunt')) if o['strike'] & b]
+            sk = o['wskill']; s = skillname.get(abs(sk), '')
+            bits = [d + ' damage', ' or '.join(modes)]
+            if sk < 0: bits.append('thrown or fired' + (' (ammunition)' if abs(sk) in (skillname_id('bow'), skillname_id('sling'), skillname_id('crossbow')) else ''))
+            if s: bits.append(s + ' skill')
+            if o['bimanual']: bits.append('two-handed')
+            if o['hitbon']: bits.append('%+d to hit' % o['hitbon'])
+            return ', '.join(b for b in bits if b) + '.'
         return HINTS.get(ck + ':' + o['name'], '')
     classes = {}
     for ck in ['scroll', 'potion', 'wand', 'ring', 'amulet', 'spellbook', 'armor', 'tool', 'gem', 'weapon', 'food']:
