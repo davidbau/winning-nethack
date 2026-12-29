@@ -7559,7 +7559,8 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
       pool.forEach(function (e) {
         var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || !e[key].length) return; seen2[k] = 1; e.rep = e[key][0].price; list.push(e);
       });
-      list.sort(function (a, b) { return b.rep - a.rep; });
+      var ls = 0; list.forEach(function (e) { ls += e.w; }); list.forEach(function (e) { e.p = e.w / ls; });
+      list.sort(function (a, b) { return b.p - a.p; });
       res.list = list;
     }
     return res;
@@ -7644,7 +7645,7 @@ Enter a quote, or a shopkeeper's offer, and the tool lists the base prices that 
     if(!price&&!s.sub){h='<p class="pi-sum">Enter a price, or part of an appearance or name.</p>';}
     else if(!price){
       if(!R.list.length)h='<p class="pi-sum">Nothing has a name or appearance containing \u201c'+esc(s.sub)+'\u201d.</p>';
-      else{h='<p class="pi-sum">Every item whose name or appearance contains \u201c'+esc(s.sub)+'\u201d, dearest first.</p>'+more(R.list,false,3);}
+      else{h='<p class="pi-sum">Every item whose name or appearance contains \u201c'+esc(s.sub)+'\u201d, most common first.</p>'+more(R.list,true,3);}
     } else if(R.rows.length){
       var rows=R.rows;
       h+='<p class="pi-sum">'+(st.mode=='buy'?(f[0]==f[1]?'Charisma '+s.cha+' leaves the base as it is':'Charisma '+s.cha+' scales the base by '+fs)+(s.extra?', and the extra third applies':'')+'.':'He pays half the base'+(s.extra?' (a third for you)':'')+'.')+'</p>';

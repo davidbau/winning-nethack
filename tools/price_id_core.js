@@ -211,7 +211,8 @@ var PriceId = (function () {
       pool.forEach(function (e) {
         var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || !e[key].length) return; seen2[k] = 1; e.rep = e[key][0].price; list.push(e);
       });
-      list.sort(function (a, b) { return b.rep - a.rep; });
+      var ls = 0; list.forEach(function (e) { ls += e.w; }); list.forEach(function (e) { e.p = e.w / ls; });
+      list.sort(function (a, b) { return b.p - a.p; });
       res.list = list;
     }
     return res;
