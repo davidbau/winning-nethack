@@ -1,0 +1,57 @@
+{
+ "games": 17558,
+ "ascensions": 335,
+ "accounts": 1410,
+ "overall_pct": 1.91,
+ "never_won_accounts": 1296,
+ "after_kth_ascension": {
+  "1": {
+   "accounts": 114,
+   "later_games": 1986,
+   "ascended": 221,
+   "pct": 11.1
+  },
+  "2": {
+   "accounts": 55,
+   "later_games": 950,
+   "ascended": 166,
+   "pct": 17.5
+  },
+  "3": {
+   "accounts": 31,
+   "later_games": 585,
+   "ascended": 135,
+   "pct": 23.1
+  }
+ },
+ "by_total_ascensions": {
+  "1": {
+   "accounts": 114,
+   "games": 3274,
+   "ascended": 335,
+   "pct": 10.2,
+   "note": "selected on their own wins, so biased upward"
+  },
+  "3": {
+   "accounts": 31,
+   "games": 1313,
+   "ascended": 228,
+   "pct": 17.4,
+   "note": "selected on their own wins, so biased upward"
+  },
+  "5": {
+   "accounts": 18,
+   "games": 761,
+   "ascended": 185,
+   "pct": 24.3,
+   "note": "selected on their own wins, so biased upward"
+  },
+  "10": {
+   "accounts": 6,
+   "games": 256,
+   "ascended": 114,
+   "pct": 44.5,
+   "note": "selected on their own wins, so biased upward"
+  }
+ }
+}

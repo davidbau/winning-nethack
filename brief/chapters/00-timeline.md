@@ -18,6 +18,7 @@
 -->
 <!-- TODO-data: IQR and n for the shop, Elbereth, artifact and gift medians; share of ascenders who make an altar offering (first-offering counts only games recorded from the start); Dlvl and XL at each milestone (only XL at the Quest gate is in the data). -->
 
+<!-- 2026-12-29 win rates by player: data/winrate-by-player.json (tools/winrate_by_player.py; cohort_util: 17,558 games of 1,000+ turns, 335 ascensions = 1.9%; 1,410 accounts, 114 with a win). After their first/second/third win, share of later games ascended: 11.1% (114 accounts, 1,986 games), 17.5% (55, 950), 23.1% (31, 585). Accounts with 10 or more wins (6 accounts, 256 games): 44.5% of all their games, a selected group so biased upward; two accounts have ascended about nine games in ten (13 of 14, 29 of 32): not stated in prose. -->
 Of games that last past turn 100, half are over by turn 1,800. Half the winners play more than 56,000 turns. What do they do with all that time?
 
 ::: {.timeline-plate}
@@ -25,6 +26,8 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 
 *Above, the share of games still going. Below, when winners reached each milestone. The filled part of a circle shows how many did it. A bar spans the middle half of the times.*
 :::
+
+Winning is rare: 1.9% of games that last past turn 1,000 end in an ascension. But the strongest players win far more often. Once a player has won, 11% of their later games are wins. After a second win it is 17%, and after a third, 23%. A handful of the best win about half of everything they play.
 
 This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
 
