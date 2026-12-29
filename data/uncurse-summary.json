@@ -1,0 +1,2421 @@
+{
+ "cohorts": {
+  "ascended": {
+   "label": "ascended",
+   "games": 231,
+   "accounts": 93,
+   "reads": {
+    "any": {
+     "k": 104,
+     "n": 231,
+     "accounts": 45
+    },
+    "games": 104,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 30,
+    "total": 349
+   },
+   "reads_unconf": {
+    "any": {
+     "k": 102,
+     "n": 231,
+     "accounts": 44
+    },
+    "games": 102,
+    "median": 2.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 28,
+    "total": 332
+   },
+   "reads_conf": {
+    "any": {
+     "k": 13,
+     "n": 231,
+     "accounts": 8
+    },
+    "games": 13,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 2,
+    "total": 17
+   },
+   "reads_cursed": {
+    "any": {
+     "k": 0,
+     "n": 231,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "reads_scrollmsg": {
+    "any": {
+     "k": 73,
+     "n": 231,
+     "accounts": 33
+    },
+    "games": 73,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 12,
+    "total": 170
+   },
+   "blessed_named": {
+    "any": {
+     "k": 40,
+     "n": 231,
+     "accounts": 16
+    },
+    "games": 40,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.25
+    ],
+    "max": 18,
+    "total": 163
+   },
+   "blessed_any": {
+    "any": {
+     "k": 65,
+     "n": 231,
+     "accounts": 32
+    },
+    "games": 65,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 16,
+    "total": 159
+   },
+   "worn_ac": {
+    "any": {
+     "k": 103,
+     "n": 231,
+     "accounts": 45
+    },
+    "games": 103,
+    "median": 2,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 30,
+    "total": 345
+   },
+   "ac10": {
+    "any": {
+     "k": 2,
+     "n": 231,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 2.0,
+    "q": [
+     1.5,
+     2.5
+    ],
+    "max": 3,
+    "total": 4
+   },
+   "stripped": {
+    "any": {
+     "k": 26,
+     "n": 231,
+     "accounts": 16
+    },
+    "games": 26,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 4,
+    "total": 39
+   },
+   "stripall": {
+    "any": {
+     "k": 8,
+     "n": 231,
+     "accounts": 5
+    },
+    "games": 8,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 9
+   },
+   "after_stuck": {
+    "any": {
+     "k": 11,
+     "n": 231,
+     "accounts": 10
+    },
+    "games": 11,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 14
+   },
+   "dip_armor_amber": {
+    "any": {
+     "k": 13,
+     "n": 231,
+     "accounts": 9
+    },
+    "games": 13,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 15
+   },
+   "dip_armor_blue": {
+    "any": {
+     "k": 25,
+     "n": 231,
+     "accounts": 17
+    },
+    "games": 25,
+    "median": 1,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 8,
+    "total": 50
+   },
+   "dip_other_amber": {
+    "any": {
+     "k": 61,
+     "n": 231,
+     "accounts": 37
+    },
+    "games": 61,
+    "median": 2,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 12,
+    "total": 150
+   },
+   "dip_other_blue": {
+    "any": {
+     "k": 145,
+     "n": 231,
+     "accounts": 64
+    },
+    "games": 145,
+    "median": 7,
+    "q": [
+     3.0,
+     15.0
+    ],
+    "max": 93,
+    "total": 1841
+   },
+   "dip_blue_scroll_rc": {
+    "any": {
+     "k": 47,
+     "n": 231,
+     "accounts": 21
+    },
+    "games": 47,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 7,
+    "total": 78
+   },
+   "dip_blue_scroll": {
+    "any": {
+     "k": 105,
+     "n": 231,
+     "accounts": 47
+    },
+    "games": 105,
+    "median": 3,
+    "q": [
+     1.0,
+     6.0
+    ],
+    "max": 39,
+    "total": 572
+   },
+   "pray_fix_armor": {
+    "any": {
+     "k": 3,
+     "n": 231,
+     "accounts": 3
+    },
+    "games": 3,
+    "median": 1,
+    "q": [
+     1.0,
+     1.5
+    ],
+    "max": 2,
+    "total": 4
+   },
+   "pray_fix_other": {
+    "any": {
+     "k": 14,
+     "n": 231,
+     "accounts": 11
+    },
+    "games": 14,
+    "median": 1.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 6,
+    "total": 29
+   },
+   "stuck": {
+    "any": {
+     "k": 28,
+     "n": 231,
+     "accounts": 23
+    },
+    "games": 28,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 8,
+    "total": 37
+   },
+   "stuck_plural": {
+    "any": {
+     "k": 2,
+     "n": 231,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 2.0,
+    "q": [
+     1.5,
+     2.5
+    ],
+    "max": 3,
+    "total": 4
+   },
+   "flash_black_armor": {
+    "any": {
+     "k": 69,
+     "n": 231,
+     "accounts": 31
+    },
+    "games": 69,
+    "median": 2,
+    "q": [
+     1.0,
+     5.0
+    ],
+    "max": 23,
+    "total": 245
+   },
+   "flash_black_any": {
+    "any": {
+     "k": 137,
+     "n": 231,
+     "accounts": 58
+    },
+    "games": 137,
+    "median": 5,
+    "q": [
+     2.0,
+     18.0
+    ],
+    "max": 112,
+    "total": 2047
+   },
+   "reluct": {
+    "any": {
+     "k": 69,
+     "n": 231,
+     "accounts": 40
+    },
+    "games": 69,
+    "median": 2,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 76,
+    "total": 344
+   },
+   "cancel_self": {
+    "any": {
+     "k": 0,
+     "n": 231,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "cursed_worn_msg": {
+    "any": {
+     "k": 3,
+     "n": 231,
+     "accounts": 3
+    },
+    "games": 3,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 3
+   },
+   "cursed_inv_armor": {
+    "any": {
+     "k": 90,
+     "n": 231,
+     "accounts": 34
+    },
+    "games": 90,
+    "median": 4.0,
+    "q": [
+     1.0,
+     9.75
+    ],
+    "max": 80,
+    "total": 718
+   },
+   "prayers": {
+    "any": {
+     "k": 83,
+     "n": 231,
+     "accounts": 36
+    },
+    "games": 83,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 38,
+    "total": 262
+   },
+   "prayers_with_fix": {
+    "any": {
+     "k": 15,
+     "n": 231,
+     "accounts": 11
+    },
+    "games": 15,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 5,
+    "total": 21
+   },
+   "wear_armor_msgs": {
+    "any": {
+     "k": 154,
+     "n": 231,
+     "accounts": 65
+    },
+    "games": 154,
+    "median": 6.0,
+    "q": [
+     2.25,
+     14.0
+    ],
+    "max": 380,
+    "total": 2002
+   },
+   "enchant_armor_reads": {
+    "any": {
+     "k": 68,
+     "n": 231,
+     "accounts": 37
+    },
+    "games": 68,
+    "median": 4.0,
+    "q": [
+     2.0,
+     7.25
+    ],
+    "max": 19,
+    "total": 367
+   },
+   "discovered": {
+    "k": 42,
+    "n": 231,
+    "accounts": 31
+   },
+   "discovered_armor": {
+    "k": 21,
+    "n": 231,
+    "accounts": 15
+   },
+   "cures": {
+    "no cure seen": 8,
+    "remove curse scroll read": 10,
+    "holy water dip on armor": 13,
+    "prayer fix on armor": 3,
+    "holy water dip on non-armor": 2,
+    "enchant armor read (side effect: uncurses)": 2,
+    "remove curse scroll read (blessed first)": 4
+   },
+   "cures3000": {
+    "no cure seen within 3000 turns": 13,
+    "remove curse scroll read": 10,
+    "holy water dip on armor": 13,
+    "prayer fix on armor": 3,
+    "enchant armor read (side effect: uncurses)": 1,
+    "remove curse scroll read (blessed first)": 2
+   },
+   "strip_games": [
+    "Arakanox-64519",
+    "Prowler-57237",
+    "Prowler-75542",
+    "Prowler-38111",
+    "Prowler-57606",
+    "beginnerplayer-67505",
+    "antsy-84911",
+    "appleslushie-40994"
+   ]
+  },
+  "near-ascended": {
+   "label": "near-ascended",
+   "games": 232,
+   "accounts": 144,
+   "reads": {
+    "any": {
+     "k": 50,
+     "n": 232,
+     "accounts": 41
+    },
+    "games": 50,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 10,
+    "total": 100
+   },
+   "reads_unconf": {
+    "any": {
+     "k": 49,
+     "n": 232,
+     "accounts": 41
+    },
+    "games": 49,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 10,
+    "total": 99
+   },
+   "reads_conf": {
+    "any": {
+     "k": 1,
+     "n": 232,
+     "accounts": 1
+    },
+    "games": 1,
+    "median": 1,
+    "q": [
+     1,
+     1
+    ],
+    "max": 1,
+    "total": 1
+   },
+   "reads_cursed": {
+    "any": {
+     "k": 2,
+     "n": 232,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 2
+   },
+   "reads_scrollmsg": {
+    "any": {
+     "k": 34,
+     "n": 232,
+     "accounts": 27
+    },
+    "games": 34,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 4,
+    "total": 49
+   },
+   "blessed_named": {
+    "any": {
+     "k": 9,
+     "n": 232,
+     "accounts": 9
+    },
+    "games": 9,
+    "median": 2,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 5,
+    "total": 18
+   },
+   "blessed_any": {
+    "any": {
+     "k": 19,
+     "n": 232,
+     "accounts": 18
+    },
+    "games": 19,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 4,
+    "total": 30
+   },
+   "worn_ac": {
+    "any": {
+     "k": 50,
+     "n": 232,
+     "accounts": 41
+    },
+    "games": 50,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 10,
+    "total": 100
+   },
+   "ac10": {
+    "any": {
+     "k": 0,
+     "n": 232,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "stripped": {
+    "any": {
+     "k": 10,
+     "n": 232,
+     "accounts": 8
+    },
+    "games": 10,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.75
+    ],
+    "max": 3,
+    "total": 14
+   },
+   "stripall": {
+    "any": {
+     "k": 5,
+     "n": 232,
+     "accounts": 4
+    },
+    "games": 5,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 6
+   },
+   "after_stuck": {
+    "any": {
+     "k": 7,
+     "n": 232,
+     "accounts": 7
+    },
+    "games": 7,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 9
+   },
+   "dip_armor_amber": {
+    "any": {
+     "k": 2,
+     "n": 232,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 2
+   },
+   "dip_armor_blue": {
+    "any": {
+     "k": 6,
+     "n": 232,
+     "accounts": 6
+    },
+    "games": 6,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 6
+   },
+   "dip_other_amber": {
+    "any": {
+     "k": 22,
+     "n": 232,
+     "accounts": 21
+    },
+    "games": 22,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 5,
+    "total": 40
+   },
+   "dip_other_blue": {
+    "any": {
+     "k": 68,
+     "n": 232,
+     "accounts": 53
+    },
+    "games": 68,
+    "median": 3.0,
+    "q": [
+     1.75,
+     5.0
+    ],
+    "max": 25,
+    "total": 350
+   },
+   "dip_blue_scroll_rc": {
+    "any": {
+     "k": 11,
+     "n": 232,
+     "accounts": 11
+    },
+    "games": 11,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 12
+   },
+   "dip_blue_scroll": {
+    "any": {
+     "k": 48,
+     "n": 232,
+     "accounts": 41
+    },
+    "games": 48,
+    "median": 2.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 14,
+    "total": 129
+   },
+   "pray_fix_armor": {
+    "any": {
+     "k": 4,
+     "n": 232,
+     "accounts": 4
+    },
+    "games": 4,
+    "median": 1.5,
+    "q": [
+     1.0,
+     2.25
+    ],
+    "max": 3,
+    "total": 7
+   },
+   "pray_fix_other": {
+    "any": {
+     "k": 9,
+     "n": 232,
+     "accounts": 9
+    },
+    "games": 9,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 10
+   },
+   "stuck": {
+    "any": {
+     "k": 22,
+     "n": 232,
+     "accounts": 18
+    },
+    "games": 22,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.75
+    ],
+    "max": 4,
+    "total": 33
+   },
+   "stuck_plural": {
+    "any": {
+     "k": 6,
+     "n": 232,
+     "accounts": 6
+    },
+    "games": 6,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 6
+   },
+   "flash_black_armor": {
+    "any": {
+     "k": 40,
+     "n": 232,
+     "accounts": 36
+    },
+    "games": 40,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 20,
+    "total": 114
+   },
+   "flash_black_any": {
+    "any": {
+     "k": 94,
+     "n": 232,
+     "accounts": 70
+    },
+    "games": 94,
+    "median": 4.0,
+    "q": [
+     1.0,
+     9.0
+    ],
+    "max": 137,
+    "total": 825
+   },
+   "reluct": {
+    "any": {
+     "k": 49,
+     "n": 232,
+     "accounts": 41
+    },
+    "games": 49,
+    "median": 2,
+    "q": [
+     1.0,
+     6.0
+    ],
+    "max": 69,
+    "total": 266
+   },
+   "cancel_self": {
+    "any": {
+     "k": 0,
+     "n": 232,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "cursed_worn_msg": {
+    "any": {
+     "k": 2,
+     "n": 232,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 1.5,
+    "q": [
+     1.25,
+     1.75
+    ],
+    "max": 2,
+    "total": 3
+   },
+   "cursed_inv_armor": {
+    "any": {
+     "k": 49,
+     "n": 232,
+     "accounts": 44
+    },
+    "games": 49,
+    "median": 2,
+    "q": [
+     1.0,
+     5.0
+    ],
+    "max": 40,
+    "total": 229
+   },
+   "prayers": {
+    "any": {
+     "k": 86,
+     "n": 232,
+     "accounts": 68
+    },
+    "games": 86,
+    "median": 1.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 13,
+    "total": 180
+   },
+   "prayers_with_fix": {
+    "any": {
+     "k": 11,
+     "n": 232,
+     "accounts": 11
+    },
+    "games": 11,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 11
+   },
+   "wear_armor_msgs": {
+    "any": {
+     "k": 130,
+     "n": 232,
+     "accounts": 93
+    },
+    "games": 130,
+    "median": 3.0,
+    "q": [
+     1.25,
+     8.0
+    ],
+    "max": 42,
+    "total": 737
+   },
+   "enchant_armor_reads": {
+    "any": {
+     "k": 38,
+     "n": 232,
+     "accounts": 33
+    },
+    "games": 38,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 7,
+    "total": 104
+   },
+   "discovered": {
+    "k": 25,
+    "n": 232,
+    "accounts": 20
+   },
+   "discovered_armor": {
+    "k": 12,
+    "n": 232,
+    "accounts": 11
+   },
+   "cures": {
+    "no cure seen": 10,
+    "prayer fix on armor": 3,
+    "remove curse scroll read": 8,
+    "holy water dip on non-armor": 2,
+    "prayer fix on non-armor": 1,
+    "holy water dip on armor": 1
+   },
+   "cures3000": {
+    "no cure seen within 3000 turns": 13,
+    "prayer fix on armor": 2,
+    "remove curse scroll read": 6,
+    "holy water dip on non-armor": 2,
+    "prayer fix on non-armor": 1,
+    "holy water dip on armor": 1
+   },
+   "strip_games": [
+    "mvanity-13701",
+    "mvanity-20927",
+    "jdjenk-30341",
+    "pakka-13504",
+    "vonNeumann-26574"
+   ]
+  },
+  "strong": {
+   "label": "strong",
+   "games": 463,
+   "accounts": 200,
+   "reads": {
+    "any": {
+     "k": 154,
+     "n": 463,
+     "accounts": 76
+    },
+    "games": 154,
+    "median": 2.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 30,
+    "total": 449
+   },
+   "reads_unconf": {
+    "any": {
+     "k": 151,
+     "n": 463,
+     "accounts": 75
+    },
+    "games": 151,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 28,
+    "total": 431
+   },
+   "reads_conf": {
+    "any": {
+     "k": 14,
+     "n": 463,
+     "accounts": 9
+    },
+    "games": 14,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.75
+    ],
+    "max": 2,
+    "total": 18
+   },
+   "reads_cursed": {
+    "any": {
+     "k": 2,
+     "n": 463,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 2
+   },
+   "reads_scrollmsg": {
+    "any": {
+     "k": 107,
+     "n": 463,
+     "accounts": 56
+    },
+    "games": 107,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 12,
+    "total": 219
+   },
+   "blessed_named": {
+    "any": {
+     "k": 49,
+     "n": 463,
+     "accounts": 24
+    },
+    "games": 49,
+    "median": 2,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 18,
+    "total": 181
+   },
+   "blessed_any": {
+    "any": {
+     "k": 84,
+     "n": 463,
+     "accounts": 46
+    },
+    "games": 84,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 16,
+    "total": 189
+   },
+   "worn_ac": {
+    "any": {
+     "k": 153,
+     "n": 463,
+     "accounts": 76
+    },
+    "games": 153,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 30,
+    "total": 445
+   },
+   "ac10": {
+    "any": {
+     "k": 2,
+     "n": 463,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 2.0,
+    "q": [
+     1.5,
+     2.5
+    ],
+    "max": 3,
+    "total": 4
+   },
+   "stripped": {
+    "any": {
+     "k": 36,
+     "n": 463,
+     "accounts": 23
+    },
+    "games": 36,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 4,
+    "total": 53
+   },
+   "stripall": {
+    "any": {
+     "k": 13,
+     "n": 463,
+     "accounts": 9
+    },
+    "games": 13,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 15
+   },
+   "after_stuck": {
+    "any": {
+     "k": 18,
+     "n": 463,
+     "accounts": 16
+    },
+    "games": 18,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 23
+   },
+   "dip_armor_amber": {
+    "any": {
+     "k": 15,
+     "n": 463,
+     "accounts": 11
+    },
+    "games": 15,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 17
+   },
+   "dip_armor_blue": {
+    "any": {
+     "k": 31,
+     "n": 463,
+     "accounts": 22
+    },
+    "games": 31,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 8,
+    "total": 56
+   },
+   "dip_other_amber": {
+    "any": {
+     "k": 83,
+     "n": 463,
+     "accounts": 54
+    },
+    "games": 83,
+    "median": 2,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 12,
+    "total": 190
+   },
+   "dip_other_blue": {
+    "any": {
+     "k": 213,
+     "n": 463,
+     "accounts": 101
+    },
+    "games": 213,
+    "median": 5,
+    "q": [
+     2.0,
+     11.0
+    ],
+    "max": 93,
+    "total": 2191
+   },
+   "dip_blue_scroll_rc": {
+    "any": {
+     "k": 58,
+     "n": 463,
+     "accounts": 31
+    },
+    "games": 58,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 7,
+    "total": 90
+   },
+   "dip_blue_scroll": {
+    "any": {
+     "k": 153,
+     "n": 463,
+     "accounts": 77
+    },
+    "games": 153,
+    "median": 2,
+    "q": [
+     1.0,
+     5.0
+    ],
+    "max": 39,
+    "total": 701
+   },
+   "pray_fix_armor": {
+    "any": {
+     "k": 7,
+     "n": 463,
+     "accounts": 7
+    },
+    "games": 7,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 3,
+    "total": 11
+   },
+   "pray_fix_other": {
+    "any": {
+     "k": 23,
+     "n": 463,
+     "accounts": 20
+    },
+    "games": 23,
+    "median": 1,
+    "q": [
+     1.0,
+     1.5
+    ],
+    "max": 6,
+    "total": 39
+   },
+   "stuck": {
+    "any": {
+     "k": 50,
+     "n": 463,
+     "accounts": 39
+    },
+    "games": 50,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 8,
+    "total": 70
+   },
+   "stuck_plural": {
+    "any": {
+     "k": 8,
+     "n": 463,
+     "accounts": 7
+    },
+    "games": 8,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 10
+   },
+   "flash_black_armor": {
+    "any": {
+     "k": 109,
+     "n": 463,
+     "accounts": 62
+    },
+    "games": 109,
+    "median": 2,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 23,
+    "total": 359
+   },
+   "flash_black_any": {
+    "any": {
+     "k": 231,
+     "n": 463,
+     "accounts": 119
+    },
+    "games": 231,
+    "median": 5,
+    "q": [
+     2.0,
+     12.0
+    ],
+    "max": 137,
+    "total": 2872
+   },
+   "reluct": {
+    "any": {
+     "k": 118,
+     "n": 463,
+     "accounts": 75
+    },
+    "games": 118,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.0
+    ],
+    "max": 76,
+    "total": 610
+   },
+   "cancel_self": {
+    "any": {
+     "k": 0,
+     "n": 463,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "cursed_worn_msg": {
+    "any": {
+     "k": 5,
+     "n": 463,
+     "accounts": 5
+    },
+    "games": 5,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 6
+   },
+   "cursed_inv_armor": {
+    "any": {
+     "k": 139,
+     "n": 463,
+     "accounts": 70
+    },
+    "games": 139,
+    "median": 3,
+    "q": [
+     1.0,
+     8.0
+    ],
+    "max": 80,
+    "total": 947
+   },
+   "prayers": {
+    "any": {
+     "k": 169,
+     "n": 463,
+     "accounts": 97
+    },
+    "games": 169,
+    "median": 2,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 38,
+    "total": 442
+   },
+   "prayers_with_fix": {
+    "any": {
+     "k": 26,
+     "n": 463,
+     "accounts": 22
+    },
+    "games": 26,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 5,
+    "total": 32
+   },
+   "wear_armor_msgs": {
+    "any": {
+     "k": 284,
+     "n": 463,
+     "accounts": 138
+    },
+    "games": 284,
+    "median": 4.0,
+    "q": [
+     2.0,
+     10.0
+    ],
+    "max": 380,
+    "total": 2739
+   },
+   "enchant_armor_reads": {
+    "any": {
+     "k": 106,
+     "n": 463,
+     "accounts": 66
+    },
+    "games": 106,
+    "median": 3.0,
+    "q": [
+     2.0,
+     6.0
+    ],
+    "max": 19,
+    "total": 471
+   },
+   "discovered": {
+    "k": 67,
+    "n": 463,
+    "accounts": 49
+   },
+   "discovered_armor": {
+    "k": 33,
+    "n": 463,
+    "accounts": 25
+   },
+   "cures": {
+    "no cure seen": 18,
+    "remove curse scroll read": 18,
+    "prayer fix on armor": 6,
+    "holy water dip on non-armor": 4,
+    "holy water dip on armor": 14,
+    "prayer fix on non-armor": 1,
+    "enchant armor read (side effect: uncurses)": 2,
+    "remove curse scroll read (blessed first)": 4
+   },
+   "cures3000": {
+    "no cure seen within 3000 turns": 26,
+    "remove curse scroll read": 16,
+    "prayer fix on armor": 5,
+    "holy water dip on non-armor": 2,
+    "holy water dip on armor": 14,
+    "prayer fix on non-armor": 1,
+    "enchant armor read (side effect: uncurses)": 1,
+    "remove curse scroll read (blessed first)": 2
+   },
+   "strip_games": [
+    "Arakanox-64519",
+    "Prowler-57237",
+    "Prowler-75542",
+    "Prowler-38111",
+    "Prowler-57606",
+    "beginnerplayer-67505",
+    "antsy-84911",
+    "mvanity-13701",
+    "mvanity-20927",
+    "jdjenk-30341"
+   ]
+  },
+  "ordinary": {
+   "label": "ordinary",
+   "games": 298,
+   "accounts": 178,
+   "reads": {
+    "any": {
+     "k": 22,
+     "n": 298,
+     "accounts": 21
+    },
+    "games": 22,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 22
+   },
+   "reads_unconf": {
+    "any": {
+     "k": 22,
+     "n": 298,
+     "accounts": 21
+    },
+    "games": 22,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 22
+   },
+   "reads_conf": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "reads_cursed": {
+    "any": {
+     "k": 1,
+     "n": 298,
+     "accounts": 1
+    },
+    "games": 1,
+    "median": 1,
+    "q": [
+     1,
+     1
+    ],
+    "max": 1,
+    "total": 1
+   },
+   "reads_scrollmsg": {
+    "any": {
+     "k": 16,
+     "n": 298,
+     "accounts": 16
+    },
+    "games": 16,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 16
+   },
+   "blessed_named": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "blessed_any": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "worn_ac": {
+    "any": {
+     "k": 21,
+     "n": 298,
+     "accounts": 20
+    },
+    "games": 21,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 21
+   },
+   "ac10": {
+    "any": {
+     "k": 1,
+     "n": 298,
+     "accounts": 1
+    },
+    "games": 1,
+    "median": 1,
+    "q": [
+     1,
+     1
+    ],
+    "max": 1,
+    "total": 1
+   },
+   "stripped": {
+    "any": {
+     "k": 4,
+     "n": 298,
+     "accounts": 4
+    },
+    "games": 4,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 4
+   },
+   "stripall": {
+    "any": {
+     "k": 1,
+     "n": 298,
+     "accounts": 1
+    },
+    "games": 1,
+    "median": 1,
+    "q": [
+     1,
+     1
+    ],
+    "max": 1,
+    "total": 1
+   },
+   "after_stuck": {
+    "any": {
+     "k": 3,
+     "n": 298,
+     "accounts": 3
+    },
+    "games": 3,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 3
+   },
+   "dip_armor_amber": {
+    "any": {
+     "k": 6,
+     "n": 298,
+     "accounts": 5
+    },
+    "games": 6,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 6
+   },
+   "dip_armor_blue": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "dip_other_amber": {
+    "any": {
+     "k": 2,
+     "n": 298,
+     "accounts": 2
+    },
+    "games": 2,
+    "median": 3.0,
+    "q": [
+     2.0,
+     4.0
+    ],
+    "max": 5,
+    "total": 6
+   },
+   "dip_other_blue": {
+    "any": {
+     "k": 27,
+     "n": 298,
+     "accounts": 25
+    },
+    "games": 27,
+    "median": 2,
+    "q": [
+     1.0,
+     2.5
+    ],
+    "max": 6,
+    "total": 56
+   },
+   "dip_blue_scroll_rc": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "dip_blue_scroll": {
+    "any": {
+     "k": 10,
+     "n": 298,
+     "accounts": 10
+    },
+    "games": 10,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.75
+    ],
+    "max": 2,
+    "total": 13
+   },
+   "pray_fix_armor": {
+    "any": {
+     "k": 3,
+     "n": 298,
+     "accounts": 3
+    },
+    "games": 3,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 3
+   },
+   "pray_fix_other": {
+    "any": {
+     "k": 4,
+     "n": 298,
+     "accounts": 4
+    },
+    "games": 4,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 4
+   },
+   "stuck": {
+    "any": {
+     "k": 19,
+     "n": 298,
+     "accounts": 16
+    },
+    "games": 19,
+    "median": 1,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 3,
+    "total": 27
+   },
+   "stuck_plural": {
+    "any": {
+     "k": 5,
+     "n": 298,
+     "accounts": 4
+    },
+    "games": 5,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 2,
+    "total": 6
+   },
+   "flash_black_armor": {
+    "any": {
+     "k": 52,
+     "n": 298,
+     "accounts": 42
+    },
+    "games": 52,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.0
+    ],
+    "max": 8,
+    "total": 105
+   },
+   "flash_black_any": {
+    "any": {
+     "k": 121,
+     "n": 298,
+     "accounts": 88
+    },
+    "games": 121,
+    "median": 4,
+    "q": [
+     2.0,
+     8.0
+    ],
+    "max": 65,
+    "total": 825
+   },
+   "reluct": {
+    "any": {
+     "k": 116,
+     "n": 298,
+     "accounts": 86
+    },
+    "games": 116,
+    "median": 2.0,
+    "q": [
+     1.0,
+     4.25
+    ],
+    "max": 37,
+    "total": 503
+   },
+   "cancel_self": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "cursed_worn_msg": {
+    "any": {
+     "k": 0,
+     "n": 298,
+     "accounts": 0
+    },
+    "games": 0,
+    "median": null,
+    "q": [
+     null,
+     null
+    ],
+    "max": null,
+    "total": 0
+   },
+   "cursed_inv_armor": {
+    "any": {
+     "k": 58,
+     "n": 298,
+     "accounts": 46
+    },
+    "games": 58,
+    "median": 1.0,
+    "q": [
+     1.0,
+     2.75
+    ],
+    "max": 23,
+    "total": 129
+   },
+   "prayers": {
+    "any": {
+     "k": 138,
+     "n": 298,
+     "accounts": 94
+    },
+    "games": 138,
+    "median": 2.0,
+    "q": [
+     1.0,
+     3.0
+    ],
+    "max": 8,
+    "total": 289
+   },
+   "prayers_with_fix": {
+    "any": {
+     "k": 7,
+     "n": 298,
+     "accounts": 7
+    },
+    "games": 7,
+    "median": 1,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 1,
+    "total": 7
+   },
+   "wear_armor_msgs": {
+    "any": {
+     "k": 166,
+     "n": 298,
+     "accounts": 112
+    },
+    "games": 166,
+    "median": 3.0,
+    "q": [
+     1.0,
+     5.0
+    ],
+    "max": 22,
+    "total": 654
+   },
+   "enchant_armor_reads": {
+    "any": {
+     "k": 34,
+     "n": 298,
+     "accounts": 31
+    },
+    "games": 34,
+    "median": 1.0,
+    "q": [
+     1.0,
+     1.0
+    ],
+    "max": 3,
+    "total": 43
+   },
+   "discovered": {
+    "k": 23,
+    "n": 298,
+    "accounts": 19
+   },
+   "discovered_armor": {
+    "k": 12,
+    "n": 298,
+    "accounts": 10
+   },
+   "cures": {
+    "no cure seen": 11,
+    "remove curse scroll read": 4,
+    "holy water dip on armor": 4,
+    "enchant armor read (side effect: uncurses)": 2,
+    "prayer fix on armor": 2
+   },
+   "cures3000": {
+    "no cure seen within 3000 turns": 13,
+    "remove curse scroll read": 3,
+    "holy water dip on armor": 4,
+    "enchant armor read (side effect: uncurses)": 1,
+    "prayer fix on armor": 2
+   },
+   "strip_games": [
+    "JEJ-16857"
+   ]
+  }
+ },
+ "reads": {
+  "ascended": {
+   "reads": 349,
+   "unconf": 332,
+   "conf": 17,
+   "cursed": 0,
+   "blessed_named": 153,
+   "blessed_any": 152,
+   "worn": 331,
+   "ac_known": 332,
+   "ac_naked": 1,
+   "off20": 27,
+   "off3": 4,
+   "ac_strip": 14,
+   "ac_redress": 14,
+   "after_stuck": 14
+  },
+  "near-ascended": {
+   "reads": 100,
+   "unconf": 97,
+   "conf": 1,
+   "cursed": 2,
+   "blessed_named": 18,
+   "blessed_any": 30,
+   "worn": 97,
+   "ac_known": 97,
+   "ac_naked": 0,
+   "off20": 13,
+   "off3": 6,
+   "ac_strip": 5,
+   "ac_redress": 5,
+   "after_stuck": 8
+  },
+  "strong": {
+   "reads": 449,
+   "unconf": 429,
+   "conf": 18,
+   "cursed": 2,
+   "blessed_named": 171,
+   "blessed_any": 182,
+   "worn": 428,
+   "ac_known": 429,
+   "ac_naked": 1,
+   "off20": 40,
+   "off3": 10,
+   "ac_strip": 19,
+   "ac_redress": 19,
+   "after_stuck": 22
+  },
+  "ordinary": {
+   "reads": 22,
+   "unconf": 21,
+   "conf": 0,
+   "cursed": 1,
+   "blessed_named": 0,
+   "blessed_any": 0,
+   "worn": 20,
+   "ac_known": 21,
+   "ac_naked": 1,
+   "off20": 3,
+   "off3": 1,
+   "ac_strip": 3,
+   "ac_redress": 2,
+   "after_stuck": 3
+  }
+ },
+ "dump": {
+  "ascended": {
+   "games": 231,
+   "cursed_worn_any": 38,
+   "cursed_worn_armor": 33,
+   "cursed_worn_armor_nohoopa": 24,
+   "slots": {
+    "shirt": 7,
+    "cloak": 5,
+    "shield": 2,
+    "gloves": 3,
+    "body": 4,
+    "boots": 5,
+    "helm": 2
+   },
+   "cursed_carried_armor": 3
+  },
+  "near-ascended": {
+   "games": 143,
+   "cursed_worn_any": 15,
+   "cursed_worn_armor": 11,
+   "cursed_worn_armor_nohoopa": 11,
+   "slots": {
+    "boots": 2,
+    "cloak": 1,
+    "body": 2,
+    "shield": 4,
+    "helm": 1,
+    "gloves": 1,
+    "shirt": 2
+   },
+   "cursed_carried_armor": 5
+  },
+  "strong": {
+   "games": 374,
+   "cursed_worn_any": 53,
+   "cursed_worn_armor": 44,
+   "cursed_worn_armor_nohoopa": 35,
+   "slots": {
+    "shirt": 9,
+    "cloak": 6,
+    "shield": 6,
+    "boots": 7,
+    "body": 6,
+    "gloves": 4,
+    "helm": 3
+   },
+   "cursed_carried_armor": 8
+  }
+ },
+ "examples": {
+  "rc": [
+   "Chickenmagic-1791666111 turn 36084: You feel like someone is helping you.",
+   "DrabEmordnilap-1792088589 turn 34380: You feel like someone is helping you.",
+   "Burrrrp-1789135928 turn 77750: You feel like someone is helping you.",
+   "CyberFan-1781664560 turn 5935: You feel like someone is helping you.",
+   "CyberFan-1781884649 turn 15783: You feel like someone is helping you.",
+   "DeathOnAStick-1788480937 turn 74368: You feel like someone is helping you."
+  ],
+  "conf": [
+   "Burrrrp-1790612466 turn 41677: You feel like you need some help.",
+   "Prowler-1779748768 turn 15312: You feel like you need some help.",
+   "Arakanox-1797819077 turn 45444: You feel like you need some help."
+  ],
+  "disint": [
+   "dutu-1785119811 turn 140: The scroll disintegrates.",
+   "pakka-1786476650 turn 3902: The scroll disintegrates.",
+   "woody2-1786243396 turn 3656: The scroll disintegrates."
+  ],
+  "stuck": [
+   "Arakanox-1794332898 turn 2580: It is cursed.",
+   "BaeHund-1781228197 turn 5576: It is cursed.",
+   "Arakanox-1794874283 turn 6292: It is cursed.",
+   "Arakanox-1795615133 turn 2819: It is cursed.",
+   "DrabEmordnilap-1790085435 turn 659: It is cursed.",
+   "CyberFan-1781664560 turn 5917: It is cursed."
+  ],
+  "dip_armor": [
+   "Dragonsploder-1792816315 turn 4808: Your dwarvish mithril-coat glows amber.",
+   "Eol01-1794597557 turn 42139: Your pair of leather gloves glows amber.",
+   "Kinoko-1794027806 turn 38232: Your gray dragon scale mail glows amber.",
+   "KnightLite-1783995100 turn 54186: Your Hawaiian shirt glows amber.",
+   "SlipperyJim-1780167992 turn 17181: Your dwarvish mithril-coat glows amber.",
+   "Rohain-1790636777 turn 26318: Your polished silver shield glows amber."
+  ],
+  "dip_blue_scroll": [
+   "DrabEmordnilap-1783623795 turn 43817: Your 5 scrolls of remove curse glow with a light blue aura.",
+   "Arakanox-1795874333 turn 42890: Your 2 scrolls of remove curse glow with a light blue aura.",
+   "Coineanach-1795985666 turn 44093: Your scroll of remove curse glows with a light blue aura.",
+   "Jamcb-1792767447 turn 64154: Your 3 scrolls of remove curse glow with a light blue aura.",
+   "Jinnora-1784239012 turn 65341: Your 11 scrolls of remove curse glow with a light blue aura.",
+   "Katti-1796582249 turn 6652: Your scroll of remove curse glows with a light blue aura."
+  ],
+  "pray_fix": [
+   "Prowler-1780006637 turn 5187: Your cloak called magic resistance softly glows amber.",
+   "Rohain-1790636777 turn 10583: Your helmet softly glows amber.",
+   "Spelric-1782400127 turn 71526: Your elven shield softly glows amber.",
+   "jdjenk-1797990336 turn 8768: Your wooden shield softly glows amber.",
+   "samic-1790730631 turn 10054: Your pair of gauntlets of dexterity softly glows amber."
+  ],
+  "black_flash": [
+   "BaeHund-1782153043 turn 2479: There is a black flash as a tattered cape hits the altar.",
+   "BaeHund-1780276322 turn 6811: There is a black flash as a leather hat hits the altar.",
+   "BaeHund-1780530579 turn 1048: There is a black flash as a pair of buckled boots hits the altar.",
+   "BaeHund-1781228197 turn 6307: There is a black flash as a dwarvish iron helm hits the altar.",
+   "Dragonsploder-1792816315 turn 2695: There is a black flash as an orcish helm hits the altar.",
+   "DrabEmordnilap-1797614503 turn 9544: There is a black flash as an apron hits the altar."
+  ],
+  "cursed_worn": [
+   "Arakanox-1795615133 turn 5010: B - a cursed -1 cloak of displacement (being worn).",
+   "Corncycle-1779828313 turn 12058: I - a cursed +0 dwarvish iron helm (being worn).",
+   "PawnOfGerald-1797854293 turn 19841: T - a cursed greased rusty +0 orcish helm (being worn).",
+   "Prowler-1784030302 turn 17975: z - a cursed +0 gray dragon scale mail (being worn).",
+   "appleslushie-1792755373 turn 33653: b - a cursed greased +0 helm of brilliance (being worn)."
+  ],
+  "pet": [
+   "Airwolf-1782708291 turn 824015: Your owlbear steps reluctantly onto a giant beetle corpse.",
+   "BaeHund-1782153043 turn 941: Hachi steps reluctantly onto a dwarvish roundshield.",
+   "Arakanox-1794332898 turn 1335: Sirius steps reluctantly onto a sling."
+  ],
+  "strip_then_read": [
+   "KnightLite-1783995100 turn 15831 (ascended): You finish taking off your shoes. | You were wearing a blessed fireproof +4 cloak of protection. then You feel like someone is helping you.",
+   "MrSnide-1783779138 turn 35715 (ascended): You were wearing a blessed +5 Hawaiian shirt named fixed. | You were wearing a blessed +2 robe named fixed. then You feel like someone is helping you.",
+   "Prowler-1784623595 turn 6595 (ascended): You were wearing a blessed +4 dwarvish cloak. | You were wearing an uncursed +0 large round shield. then You feel like someone is helping you.",
+   "Prowler-1783672302 turn 5449 (ascended): You were wearing an uncursed +0 dwarvish cloak. | You were wearing an uncursed +0 piece of cloth. | You were wearing an uncursed +0 cloak of invisibility. then You feel like someone is helping you."
+  ]
+ },
+ "excluded": {
+  "capped account": 318,
+  "legacy or failed status piece": 126,
+  "under 1000 turns": 1,
+  "ord capped account": 390
+ },
+ "capped_accounts": 79,
+ "sizes": {
+  "ascended": {
+   "games": 231,
+   "accounts": 93,
+   "observed_median_share": 0.06206370290817624
+  },
+  "near-ascended": {
+   "games": 232,
+   "accounts": 144,
+   "observed_median_share": 0.06720278176027314
+  },
+  "strong": {
+   "games": 463,
+   "accounts": 200,
+   "observed_median_share": 0.06586473548545477
+  },
+  "ordinary": {
+   "games": 298,
+   "accounts": 178,
+   "observed_median_share": 0.40745507141863513
+  }
+ },
+ "boots": {
+  "strong": {
+   "reads": [
+    0.2829736211031175,
+    0.3778705636743215
+   ],
+   "dip_armor_amber": [
+    0.014893617021276596,
+    0.05263157894736842
+   ],
+   "pray_fix_armor": [
+    0.006696428571428571,
+    0.02391304347826087
+   ],
+   "stuck": [
+    0.08061002178649238,
+    0.1362530413625304
+   ],
+   "reads_conf": [
+    0.01256281407035176,
+    0.04938271604938271
+   ],
+   "stripall": [
+    0.01282051282051282,
+    0.04504504504504504
+   ],
+   "blessed_named": [
+    0.06651376146788991,
+    0.14396887159533073
+   ],
+   "flash_black_armor": [
+    0.18036529680365296,
+    0.2920353982300885
+   ],
+   "discovered": [
+    0.11395348837209303,
+    0.17148014440433212
+   ]
+  },
+  "ordinary": {
+   "reads": [
+    0.04844290657439446,
+    0.1
+   ],
+   "dip_armor_amber": [
+    0.006711409395973154,
+    0.03571428571428571
+   ],
+   "pray_fix_armor": [
+    0.003067484662576687,
+    0.020202020202020204
+   ],
+   "stuck": [
+    0.03821656050955414,
+    0.09032258064516129
+   ],
+   "reads_conf": [
+    0.0,
+    0.0
+   ],
+   "stripall": [
+    0.0,
+    0.009771986970684038
+   ],
+   "blessed_named": [
+    0.0,
+    0.0
+   ],
+   "flash_black_armor": [
+    0.1366906474820144,
+    0.21316614420062696
+   ],
+   "discovered": [
+    0.04950495049504951,
+    0.10596026490066225
+   ]
+  },
+  "ascended": {
+   "reads": [
+    0.37373737373737376,
+    0.5150214592274678
+   ],
+   "dip_armor_amber": [
+    0.025210084033613446,
+    0.09433962264150944
+   ],
+   "pray_fix_armor": [
+    0.0,
+    0.022435897435897436
+   ],
+   "stuck": [
+    0.08582089552238806,
+    0.16595744680851063
+   ],
+   "reads_conf": [
+    0.02252252252252252,
+    0.09230769230769231
+   ],
+   "stripall": [
+    0.009478672985781991,
+    0.06198347107438017
+   ],
+   "blessed_named": [
+    0.10160427807486631,
+    0.22955974842767296
+   ],
+   "flash_black_armor": [
+    0.2073732718894009,
+    0.38076923076923075
+   ],
+   "discovered": [
+    0.1444866920152091,
+    0.22641509433962265
+   ]
+  }
+ }
+}
