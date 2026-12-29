@@ -81,6 +81,8 @@ The Lady was her goddess. Brudee offered the Amulet and ascended.
 
 Your altar may not be where you expect. The three alignments change places each game. Step next to a high altar and look with `;`. If you see only “aligned high altar,” you still do not know whose it is.
 
+{{scene:astral-altars}}
+
 **Offer the Amulet only on your own god’s high altar.** Another god’s altar on Astral ends the game as an escape, not an ascension. Offering it to Moloch in the Sanctum can kill you.
 
 One in six heroes who reached Astral still missed ascension. Take one last look. When you’re sure, stand on your altar, type `#offer` and choose the Amulet of Yendor.

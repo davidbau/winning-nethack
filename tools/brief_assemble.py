@@ -23,6 +23,7 @@ paper = {
     'holy-water-altar': [(0, '9 uncursed clear potions'), (8, 'glow light blue')],
     'marker-write': [(10, 'write? magic mapping'), (13, 'A map coalesces')],
     'polypile': [(4, 'wand called polymorph'), (8, 'shuddering vibrations')],
+    'astral-altars': [(1, 'high altar to Anu (lawful)'), (5, 'high altar to Ishtar (neutral)')],
     'takauji': [(3, 'Ashikaga Takauji picks up'), (5, 'You kill Ashikaga Takauji!')],
 }
 
