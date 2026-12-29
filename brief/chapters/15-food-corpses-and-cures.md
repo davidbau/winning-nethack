@@ -15,7 +15,7 @@
 
 Ascenders do not eat better than other players in any obvious way. What separates them is that they rarely let hunger get past Hungry.
 
-### Eat before Hungry turns into Weak {#hungry-and-weak}
+### Eat before Weakness {#hungry-and-weak}
 
 With 900 nutrition at the start and about one spent per turn, you can expect to be Hungry around turn 750. That leaves about a hundred turns until Weak. In the first 30,000 turns, ascenders let one bout of hunger in ten get that far. Other players let one in three.
 
