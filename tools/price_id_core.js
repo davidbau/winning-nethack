@@ -186,12 +186,13 @@ var PriceId = (function () {
   /* q adds: price (0 or NaN for none), sub (appearance or name fragment).
      returns {rows (fit the price, chance p each), near (closest items when nothing fits), list (price empty: everything matching)} */
   function lookup(D, q) {
-    var all = entries(D, q), sub = (q.sub || '').trim(), key = q.mode === 'buy' ? 'ask' : 'offer', price = Math.round(+q.price) || 0, rows = [], sum = 0, res = {};
+    var all = entries(D, q), sub = (q.sub || '').trim(), keys = q.mode === 'buy' ? ['ask'] : q.mode === 'sell' ? ['offer'] : ['ask', 'offer'], price = Math.round(+q.price) || 0, rows = [], sum = 0, res = {};
+    function repOf(e) { var k = keys.filter(function (x) { return e[x].length; })[0]; return k ? e[k][0].price : null; }
     var pool = all.filter(function (e) { return matches(e, sub); });
     if (price > 0) {
       pool.forEach(function (e) {
         var hit = 0;
-        e[key].forEach(function (v) { if (v.price === price) { hit += v.prob; v.hit = true; } });
+        keys.forEach(function (key) { var h = 0; e[key].forEach(function (v) { if (v.price === price) h += v.prob; }); hit = Math.max(hit, h); });
         if (hit > 0) { rows.push(e); e.p = e.w * hit; sum += e.p; }
       });
       rows.forEach(function (e) { e.p /= sum; });
@@ -199,17 +200,16 @@ var PriceId = (function () {
       res.rows = rows;
       if (!rows.length && sub) {
         var seen = {}, near = [], every = entries(D, { mode: q.mode, cls: 'any', cha: q.cha, extra: q.extra, qty: q.qty, lev: 30 });
-        every.filter(function (e) { return matches(e, sub) && e[key].length; }).forEach(function (e) {
-          var k = e.cls + '|' + e.name + '|' + e.spe; if (seen[k] || e.spe) return; seen[k] = 1; e.rep = e[key][0].price; near.push(e);
+        every.filter(function (e) { return matches(e, sub) && repOf(e) !== null; }).forEach(function (e) {
+          var k = e.cls + '|' + e.name + '|' + e.spe; if (seen[k] || e.spe) return; seen[k] = 1; e.rep = repOf(e); near.push(e);
         });
         near.sort(function (a, b) { return Math.abs(a.rep - price) - Math.abs(b.rep - price) || b.rep - a.rep; });
         res.near = near.slice(0, 3); res.nearTotal = near.length;
       }
-      if (q.cls === 'gem' || q.cls === 'any') res.gemLevels = gemLevels(D, q, sub, price, rows);
     } else if (sub) {
       var seen2 = {}, list = [];
       pool.forEach(function (e) {
-        var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || !e[key].length) return; seen2[k] = 1; e.rep = e[key][0].price; list.push(e);
+        var k = e.cls + '|' + e.name + '|' + e.spe; if (seen2[k] || e.spe || repOf(e) === null) return; seen2[k] = 1; e.rep = repOf(e); list.push(e);
       });
       var ls = 0; list.forEach(function (e) { ls += e.w; }); list.forEach(function (e) { e.p = e.w / ls; });
       list.sort(function (a, b) { return b.p - a.p; });
