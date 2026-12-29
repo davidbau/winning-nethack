@@ -7,6 +7,12 @@
 .priceid select,.priceid input[type=number]{font:inherit;font-size:15px;padding:2px 4px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;border-radius:3px}
 .priceid input[type=number]{width:5.2em}
 .priceid input.pi-cha{width:3.8em}
+.priceid .pi-step{display:inline-flex;align-items:stretch}
+.priceid input.pi-price{-moz-appearance:textfield;appearance:textfield;border-radius:3px 0 0 3px}
+.priceid input.pi-price::-webkit-outer-spin-button,.priceid input.pi-price::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.priceid .pi-ud{display:flex;flex-direction:column}
+.priceid .pi-ud button{font:inherit;font-size:9px;line-height:1;flex:1;padding:0 6px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
+.priceid .pi-ud button:first-child{border-radius:0 3px 0 0}.priceid .pi-ud button:last-child{border-radius:0 0 3px 0;margin-top:-1px}
 .priceid .pi-seg{display:inline-flex}
 .priceid .pi-seg button{font:inherit;font-size:15px;padding:3px 10px;margin:0 0 0 -1px;border:1px solid #c4a882;background:#f5f0e8;color:#1a1a1a;cursor:pointer;border-radius:0}
 .priceid .pi-seg:not(.pi-wrap) button:first-child{margin:0;border-radius:3px 0 0 3px}
@@ -45,6 +51,14 @@
       b.setAttribute('aria-pressed',String(String(o[0])==String(st[key])));d.appendChild(b);bs.push([o[0],b]);});return d;}
   function num(key,min,max,cls){var i=mk('input',{type:'number',min:min,max:max,inputmode:'numeric'});if(cls)i.className=cls;i.value=st[key];
     i.oninput=function(){st[key]=i.value;render();};return i;}
+  function validPrice(p){var cha=Math.max(3,Math.min(25,Math.round(+st.cha)||12));
+    return PriceId.candidates(D,{mode:st.mode,cls:st.cls,price:p,cha:cha,extra:st.look!='none',spe:+st.spe,qty:Math.max(1,Math.round(+st.qty)||1),lev:Math.max(1,Math.round(+st.lev)||1),color:st.color}).groups.length>0;}
+  function priceCtl(){var w=mk('span',{'class':'pi-step'}),i=num('price',1,100000,'pi-price'),
+      mkb=function(t,d,l){var b=mk('button',{type:'button','aria-label':l,title:l},t);b.onclick=function(){go(d);};return b;};
+    function go(d){var p=Math.round(+st.price)||0;for(p+=d;p>=1&&p<=20000;p+=d){if(validPrice(p)){st.price=p;i.value=p;render();return;}}}
+    i.onkeydown=function(e){if(e.key=='ArrowUp'||e.key=='ArrowDown'){e.preventDefault();go(e.key=='ArrowUp'?1:-1);}};
+    var c=mk('span',{'class':'pi-ud'});c.appendChild(mkb('\u25B2',1,'Next higher price that fits these settings'));c.appendChild(mkb('\u25BC',-1,'Next lower price that fits these settings'));
+    w.appendChild(i);w.appendChild(c);return w;}
   var MODES=[['buy','Buying (quote)'],['sell','Selling (offer)'],['item','Look up an item']],mb={};
   var mseg=document.getElementById('pi-mode');
   MODES.forEach(function(m){var b=mk('button',{type:'button'},m[1]);b.onclick=function(){st.mode=m[0];build();};mseg.appendChild(b);mb[m[0]]=b;});
@@ -56,7 +70,7 @@
     if(st.mode=='item'&&st.cls=='any')st.cls='scroll';
     r1.appendChild(lab('Class',sel(opts(),'cls',function(){st.item=0;build();})));
     if(st.mode!='item'){
-      r1.appendChild(lab(st.mode=='buy'?'Quote':'Offer',num('price',1,100000)));
+      r1.appendChild(lab(st.mode=='buy'?'Quote':'Offer',priceCtl()));
       if(st.mode=='sell')r1.appendChild(lab('Number sold',num('qty',1,1000)));
     } else {
       var C=D.classes[st.cls].items.filter(function(it){return it[2]||st.cls=='gem';}),s=mk('select',{});
