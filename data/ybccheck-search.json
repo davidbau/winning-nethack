@@ -1,0 +1,2985 @@
+{
+ "mechanics": [
+  {
+   "label": "Luck 0",
+   "per_search": 0.1429,
+   "per_search_trap": 0.125,
+   "miss15": 0.099,
+   "miss30": 0.0098,
+   "median_searches": 5,
+   "n90": 15,
+   "n99": 30
+  },
+  {
+   "label": "Luck -1",
+   "per_search": 0.1429,
+   "per_search_trap": 0.125,
+   "miss15": 0.099,
+   "miss30": 0.0098,
+   "median_searches": 5,
+   "n90": 15,
+   "n99": 30
+  },
+  {
+   "label": "Luck -2..-4",
+   "per_search": 0.0038,
+   "per_search_trap": 0.0033,
+   "miss15": 0.9451,
+   "miss30": 0.8932,
+   "median_searches": 185,
+   "n90": 612,
+   "n99": 1223
+  },
+  {
+   "label": "Luck +1",
+   "per_search": 0.1429,
+   "per_search_trap": 0.125,
+   "miss15": 0.099,
+   "miss30": 0.0098,
+   "median_searches": 5,
+   "n90": 15,
+   "n99": 30
+  },
+  {
+   "label": "Luck +2..+4",
+   "per_search": 0.282,
+   "per_search_trap": 0.2467,
+   "miss15": 0.007,
+   "miss30": 0.0,
+   "median_searches": 3,
+   "n90": 7,
+   "n99": 14
+  },
+  {
+   "label": "Luck +5..+7",
+   "per_search": 0.4212,
+   "per_search_trap": 0.3686,
+   "miss15": 0.0003,
+   "miss30": 0.0,
+   "median_searches": 2,
+   "n90": 5,
+   "n99": 9
+  },
+  {
+   "label": "Luck +8..+10",
+   "per_search": 0.5607,
+   "per_search_trap": 0.4906,
+   "miss15": 0.0,
+   "miss30": 0.0,
+   "median_searches": 1,
+   "n90": 3,
+   "n99": 6
+  },
+  {
+   "label": "Luck +11..+13",
+   "per_search": 0.7003,
+   "per_search_trap": 0.6128,
+   "miss15": 0.0,
+   "miss30": 0.0,
+   "median_searches": 1,
+   "n90": 2,
+   "n99": 4
+  },
+  {
+   "label": "lenses, Luck 0",
+   "per_search": 0.2,
+   "per_search_trap": 0.125,
+   "miss15": 0.0352,
+   "miss30": 0.0012,
+   "median_searches": 4,
+   "n90": 11,
+   "n99": 21
+  },
+  {
+   "label": "lenses, Luck +3",
+   "per_search": 0.3947,
+   "per_search_trap": 0.2467,
+   "miss15": 0.0005,
+   "miss30": 0.0,
+   "median_searches": 2,
+   "n90": 5,
+   "n99": 10
+  },
+  {
+   "label": "lenses, Luck -3",
+   "per_search": 0.0053,
+   "per_search_trap": 0.0033,
+   "miss15": 0.9239,
+   "miss30": 0.8536,
+   "median_searches": 132,
+   "n90": 437,
+   "n99": 873
+  }
+ ],
+ "excluded": {
+  "capped account": 318,
+  "under 1000 turns": 1,
+  "no xlog row": 181,
+  "ord capped account": 390
+ },
+ "capped_accounts": 79,
+ "ascended": {
+  "games": 281,
+  "accounts": 104,
+  "turns_observed": 1849409,
+  "turns_by_band": {
+   "5-9": 572289,
+   "10+": 806577,
+   "3-4": 269215,
+   "1-2": 201328
+  },
+  "finds": {
+   "1-2": {
+    "finds": 77,
+    "doors": 63,
+    "passages": 14,
+    "games_with": 40,
+    "pct_games": 14.2,
+    "accounts_with": 25,
+    "pct_accounts": 24.0,
+    "per_1000_turns": 0.38
+   },
+   "3-4": {
+    "finds": 467,
+    "doors": 306,
+    "passages": 161,
+    "games_with": 106,
+    "pct_games": 37.7,
+    "accounts_with": 49,
+    "pct_accounts": 47.1,
+    "per_1000_turns": 1.73
+   },
+   "5-9": {
+    "finds": 606,
+    "doors": 329,
+    "passages": 277,
+    "games_with": 82,
+    "pct_games": 29.2,
+    "accounts_with": 41,
+    "pct_accounts": 39.4,
+    "per_1000_turns": 1.06
+   },
+   "10+": {
+    "finds": 2602,
+    "doors": 2351,
+    "passages": 251,
+    "games_with": 108,
+    "pct_games": 38.4,
+    "accounts_with": 54,
+    "pct_accounts": 51.9,
+    "per_1000_turns": 3.23
+   }
+  },
+  "level1_with_find": {
+   "levels": 238,
+   "with_find": 25,
+   "pct": 10.5
+  },
+  "level2_with_find": {
+   "levels": 218,
+   "with_find": 26,
+   "pct": 11.9
+  },
+  "dlvl12_find_by_role": {
+   "autosearch_roles": {
+    "levels": 53,
+    "with_find": 14,
+    "pct": 26.4,
+    "games": 29
+   },
+   "other_roles": {
+    "levels": 403,
+    "with_find": 37,
+    "pct": 9.2,
+    "games": 252
+   }
+  },
+  "finds_with_counted_search": {
+   "dlvl12": 7.8,
+   "dlvl3plus": 13.4,
+   "n12": 77,
+   "n3": 3675
+  },
+  "count_episodes": {
+   "all": 5534,
+   "stationary": 4167,
+   "pct_stationary": 75.3
+  },
+  "count_N_top": [
+   [
+    50,
+    1307
+   ],
+   [
+    10,
+    781
+   ],
+   [
+    333,
+    510
+   ],
+   [
+    100,
+    386
+   ],
+   [
+    20,
+    365
+   ],
+   [
+    33,
+    163
+   ],
+   [
+    40,
+    102
+   ],
+   [
+    55,
+    82
+   ],
+   [
+    500,
+    67
+   ],
+   [
+    30,
+    65
+   ]
+  ],
+  "count_N_dist": {
+   "n": 4167,
+   "median": 50,
+   "q1": 20.0,
+   "q3": 100.0,
+   "max": 5000,
+   "mean": 101.78
+  },
+  "stationary_hp_full_pct": 70.9,
+  "stationary_per_1000_turns": 2.25,
+  "stationary_per_1000_turns_acct_median": {
+   "median": 0.62,
+   "accounts": 59
+  },
+  "spots": 1688,
+  "spot_stats": {
+   "1-2/all": {
+    "spots": 198,
+    "found": 6,
+    "pct_found": 3.0,
+    "effort_found": {
+     "n": 6,
+     "median": 12.5,
+     "q1": 8.0,
+     "q3": 14.0,
+     "max": 22,
+     "mean": 11.83
+    },
+    "effort_notfound": {
+     "n": 192,
+     "median": 8.0,
+     "q1": 2.75,
+     "q3": 19.25,
+     "max": 626,
+     "mean": 27.29
+    },
+    "effort_all": {
+     "n": 198,
+     "median": 8.0,
+     "q1": 3.0,
+     "q3": 18.75,
+     "max": 626,
+     "mean": 26.82
+    },
+    "effort_found_hi": {
+     "n": 6,
+     "median": 12.5,
+     "q1": 8.0,
+     "q3": 14.0,
+     "max": 58,
+     "mean": 17.83
+    },
+    "effort_notfound_hi": {
+     "n": 192,
+     "median": 11.5,
+     "q1": 7.0,
+     "q3": 36.25,
+     "max": 1598,
+     "mean": 68.12
+    },
+    "pct_notfound_hi_15plus": 45.3,
+    "pct_notfound_hi_30plus": 32.3,
+    "pct_notfound_15plus": 29.2,
+    "pct_notfound_30plus": 18.8,
+    "found_within": {
+     "5": 16.7,
+     "7": 33.3,
+     "10": 33.3,
+     "15": 83.3,
+     "20": 83.3,
+     "30": 83.3
+    }
+   },
+   "1-2/hp_full": {
+    "spots": 121,
+    "found": 5,
+    "pct_found": 4.1,
+    "effort_found": {
+     "n": 5,
+     "median": 11,
+     "q1": 7.0,
+     "q3": 14.0,
+     "max": 14,
+     "mean": 9.8
+    },
+    "effort_notfound": {
+     "n": 116,
+     "median": 8.0,
+     "q1": 2.0,
+     "q3": 18.25,
+     "max": 424,
+     "mean": 23.4
+    },
+    "effort_all": {
+     "n": 121,
+     "median": 8,
+     "q1": 2.0,
+     "q3": 18.0,
+     "max": 424,
+     "mean": 22.83
+    },
+    "effort_found_hi": {
+     "n": 5,
+     "median": 11,
+     "q1": 7.0,
+     "q3": 14.0,
+     "max": 14,
+     "mean": 9.8
+    },
+    "effort_notfound_hi": {
+     "n": 116,
+     "median": 14.0,
+     "q1": 8.0,
+     "q3": 36.25,
+     "max": 1598,
+     "mean": 73.2
+    },
+    "pct_notfound_hi_15plus": 48.3,
+    "pct_notfound_hi_30plus": 31.9,
+    "pct_notfound_15plus": 29.3,
+    "pct_notfound_30plus": 16.4,
+    "found_within": {
+     "5": 20.0,
+     "7": 40.0,
+     "10": 40.0,
+     "15": 100.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "3-4/all": {
+    "spots": 361,
+    "found": 131,
+    "pct_found": 36.3,
+    "effort_found": {
+     "n": 131,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 91,
+     "mean": 6.83
+    },
+    "effort_notfound": {
+     "n": 230,
+     "median": 13.5,
+     "q1": 5.0,
+     "q3": 45.75,
+     "max": 531,
+     "mean": 37.13
+    },
+    "effort_all": {
+     "n": 361,
+     "median": 8,
+     "q1": 3.0,
+     "q3": 20.0,
+     "max": 531,
+     "mean": 26.14
+    },
+    "effort_found_hi": {
+     "n": 131,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 148,
+     "mean": 8.08
+    },
+    "effort_notfound_hi": {
+     "n": 230,
+     "median": 20.0,
+     "q1": 10.0,
+     "q3": 66.75,
+     "max": 2075,
+     "mean": 66.4
+    },
+    "pct_notfound_hi_15plus": 61.3,
+    "pct_notfound_hi_30plus": 41.3,
+    "pct_notfound_15plus": 47.4,
+    "pct_notfound_30plus": 30.0,
+    "found_within": {
+     "5": 64.1,
+     "7": 77.1,
+     "10": 89.3,
+     "15": 92.4,
+     "20": 93.9,
+     "30": 96.2
+    }
+   },
+   "3-4/hp_full": {
+    "spots": 261,
+    "found": 120,
+    "pct_found": 46.0,
+    "effort_found": {
+     "n": 120,
+     "median": 3.5,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 91,
+     "mean": 6.72
+    },
+    "effort_notfound": {
+     "n": 141,
+     "median": 12,
+     "q1": 5.0,
+     "q3": 48.0,
+     "max": 354,
+     "mean": 36.91
+    },
+    "effort_all": {
+     "n": 261,
+     "median": 7,
+     "q1": 3.0,
+     "q3": 17.0,
+     "max": 354,
+     "mean": 23.03
+    },
+    "effort_found_hi": {
+     "n": 120,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 148,
+     "mean": 7.84
+    },
+    "effort_notfound_hi": {
+     "n": 141,
+     "median": 20,
+     "q1": 10.0,
+     "q3": 78.0,
+     "max": 2075,
+     "mean": 72.76
+    },
+    "pct_notfound_hi_15plus": 58.2,
+    "pct_notfound_hi_30plus": 39.7,
+    "pct_notfound_15plus": 44.7,
+    "pct_notfound_30plus": 30.5,
+    "found_within": {
+     "5": 63.3,
+     "7": 76.7,
+     "10": 90.0,
+     "15": 93.3,
+     "20": 95.0,
+     "30": 97.5
+    }
+   },
+   "5-9/all": {
+    "spots": 654,
+    "found": 148,
+    "pct_found": 22.6,
+    "effort_found": {
+     "n": 148,
+     "median": 3.0,
+     "q1": 1.0,
+     "q3": 5.25,
+     "max": 25,
+     "mean": 4.64
+    },
+    "effort_notfound": {
+     "n": 506,
+     "median": 12.0,
+     "q1": 4.0,
+     "q3": 46.5,
+     "max": 3887,
+     "mean": 83.39
+    },
+    "effort_all": {
+     "n": 654,
+     "median": 9.0,
+     "q1": 3.0,
+     "q3": 31.0,
+     "max": 3887,
+     "mean": 65.57
+    },
+    "effort_found_hi": {
+     "n": 148,
+     "median": 3.0,
+     "q1": 1.0,
+     "q3": 6.0,
+     "max": 52,
+     "mean": 4.98
+    },
+    "effort_notfound_hi": {
+     "n": 506,
+     "median": 27.0,
+     "q1": 10.0,
+     "q3": 97.0,
+     "max": 4292,
+     "mean": 126.3
+    },
+    "pct_notfound_hi_15plus": 63.6,
+    "pct_notfound_hi_30plus": 48.2,
+    "pct_notfound_15plus": 46.4,
+    "pct_notfound_30plus": 33.0,
+    "found_within": {
+     "5": 74.3,
+     "7": 79.1,
+     "10": 89.9,
+     "15": 93.9,
+     "20": 98.0,
+     "30": 98.6
+    }
+   },
+   "5-9/hp_full": {
+    "spots": 400,
+    "found": 122,
+    "pct_found": 30.5,
+    "effort_found": {
+     "n": 122,
+     "median": 2.5,
+     "q1": 1.0,
+     "q3": 5.0,
+     "max": 25,
+     "mean": 4.4
+    },
+    "effort_notfound": {
+     "n": 278,
+     "median": 11.5,
+     "q1": 4.0,
+     "q3": 51.0,
+     "max": 3887,
+     "mean": 119.15
+    },
+    "effort_all": {
+     "n": 400,
+     "median": 7.0,
+     "q1": 2.0,
+     "q3": 21.5,
+     "max": 3887,
+     "mean": 84.15
+    },
+    "effort_found_hi": {
+     "n": 122,
+     "median": 2.5,
+     "q1": 1.0,
+     "q3": 5.0,
+     "max": 37,
+     "mean": 4.51
+    },
+    "effort_notfound_hi": {
+     "n": 278,
+     "median": 26.5,
+     "q1": 10.0,
+     "q3": 110.0,
+     "max": 4292,
+     "mean": 177.99
+    },
+    "pct_notfound_hi_15plus": 64.7,
+    "pct_notfound_hi_30plus": 48.6,
+    "pct_notfound_15plus": 44.6,
+    "pct_notfound_30plus": 30.9,
+    "found_within": {
+     "5": 76.2,
+     "7": 78.7,
+     "10": 91.0,
+     "15": 95.9,
+     "20": 99.2,
+     "30": 99.2
+    }
+   },
+   "10+/all": {
+    "spots": 475,
+    "found": 138,
+    "pct_found": 29.1,
+    "effort_found": {
+     "n": 138,
+     "median": 2.0,
+     "q1": 1.0,
+     "q3": 3.0,
+     "max": 76,
+     "mean": 3.68
+    },
+    "effort_notfound": {
+     "n": 337,
+     "median": 10,
+     "q1": 3.0,
+     "q3": 37.0,
+     "max": 3452,
+     "mean": 47.35
+    },
+    "effort_all": {
+     "n": 475,
+     "median": 5,
+     "q1": 1.0,
+     "q3": 22.0,
+     "max": 3452,
+     "mean": 34.67
+    },
+    "effort_found_hi": {
+     "n": 138,
+     "median": 2.0,
+     "q1": 1.0,
+     "q3": 3.0,
+     "max": 76,
+     "mean": 4.22
+    },
+    "effort_notfound_hi": {
+     "n": 337,
+     "median": 17,
+     "q1": 5.0,
+     "q3": 59.0,
+     "max": 3997,
+     "mean": 60.67
+    },
+    "pct_notfound_hi_15plus": 53.1,
+    "pct_notfound_hi_30plus": 37.1,
+    "pct_notfound_15plus": 42.7,
+    "pct_notfound_30plus": 27.6,
+    "found_within": {
+     "5": 88.4,
+     "7": 93.5,
+     "10": 95.7,
+     "15": 96.4,
+     "20": 96.4,
+     "30": 97.1
+    }
+   },
+   "10+/hp_full": {
+    "spots": 260,
+    "found": 104,
+    "pct_found": 40.0,
+    "effort_found": {
+     "n": 104,
+     "median": 1.0,
+     "q1": 1.0,
+     "q3": 2.0,
+     "max": 41,
+     "mean": 2.7
+    },
+    "effort_notfound": {
+     "n": 156,
+     "median": 8.0,
+     "q1": 2.0,
+     "q3": 26.75,
+     "max": 3452,
+     "mean": 59.47
+    },
+    "effort_all": {
+     "n": 260,
+     "median": 2.5,
+     "q1": 1.0,
+     "q3": 12.0,
+     "max": 3452,
+     "mean": 36.77
+    },
+    "effort_found_hi": {
+     "n": 104,
+     "median": 1.0,
+     "q1": 1.0,
+     "q3": 2.0,
+     "max": 66,
+     "mean": 3.01
+    },
+    "effort_notfound_hi": {
+     "n": 156,
+     "median": 11.0,
+     "q1": 4.0,
+     "q3": 45.5,
+     "max": 3997,
+     "mean": 71.9
+    },
+    "pct_notfound_hi_15plus": 46.2,
+    "pct_notfound_hi_30plus": 29.5,
+    "pct_notfound_15plus": 34.0,
+    "pct_notfound_30plus": 23.1,
+    "found_within": {
+     "5": 92.3,
+     "7": 96.2,
+     "10": 97.1,
+     "15": 98.1,
+     "20": 98.1,
+     "30": 98.1
+    }
+   }
+  },
+  "accounts_with_dlvl12_spot": {
+   "accounts": 104,
+   "with_spot": 33,
+   "pct": 31.7,
+   "median_share_of_own_games": 0.0
+  },
+  "games_with_dlvl12_counted_spot": {
+   "any": 72,
+   "pct_any": 25.6,
+   "hp_full": 57,
+   "pct_hp_full": 20.3
+  },
+  "effort_rate": {
+   "1-2": {
+    "effort_turns": 5311,
+    "effort_turns_hp_full": 2763,
+    "per_1000_turns": 26.4,
+    "per_1000_turns_hp_full": 13.7,
+    "spots_per_1000_turns_hp_full": 0.6
+   },
+   "3-4": {
+    "effort_turns": 9436,
+    "effort_turns_hp_full": 6011,
+    "per_1000_turns": 35.1,
+    "per_1000_turns_hp_full": 22.3,
+    "spots_per_1000_turns_hp_full": 0.97
+   },
+   "5-9": {
+    "effort_turns": 42880,
+    "effort_turns_hp_full": 33661,
+    "per_1000_turns": 74.9,
+    "per_1000_turns_hp_full": 58.8,
+    "spots_per_1000_turns_hp_full": 0.7
+   },
+   "10+": {
+    "effort_turns": 16466,
+    "effort_turns_hp_full": 9559,
+    "per_1000_turns": 20.4,
+    "per_1000_turns_hp_full": 11.9,
+    "spots_per_1000_turns_hp_full": 0.32
+   }
+  },
+  "effort_rate_note": "low estimate of search turns",
+  "dlvl12_effort_per_game_with_spot": {
+   "n": 57,
+   "median": 10,
+   "q1": 4.0,
+   "q3": 20.0,
+   "max": 1128,
+   "mean": 48.47
+  },
+  "dlvl12_effort_per_game_with_spot_hi": {
+   "n": 57,
+   "median": 12,
+   "q1": 9.0,
+   "q3": 33.0,
+   "max": 6098,
+   "mean": 149.82
+  },
+  "stuck_stays_60plus": {
+   "stays": 190,
+   "found_after": 21.1,
+   "kick_find": 0.0,
+   "dug_wall": 3.7,
+   "fell_through": 4.2,
+   "kick_hurt": 0.0,
+   "none_of_these": 73.7,
+   "left_deeper": 72.2,
+   "left_shallower": 27.8,
+   "effort": {
+    "n": 190,
+    "median": 119.0,
+    "q1": 81.25,
+    "q3": 238.75,
+    "max": 5282,
+    "mean": 314.69
+   },
+   "turns_in_stay": {
+    "n": 190,
+    "median": 452.0,
+    "q1": 244.25,
+    "q3": 824.75,
+    "max": 9345,
+    "mean": 806.7
+   },
+   "stays_hp_full_60plus": 99,
+   "hp_full_found_after": 22.2,
+   "hp_full_dug_or_fell": 6.1,
+   "hp_full_none": 71.7
+  },
+  "marker_engravings": {
+   "ad aerarium, Dlvl 1-14 (teleporter closet beside a vault)": {
+    "engravings": 28,
+    "games": 25,
+    "found_next_to": 71.4,
+    "counted_search_there": 10.7
+   },
+   "ad aerarium, Dlvl 15+ (level-teleporter closet)": {
+    "engravings": 27,
+    "games": 16,
+    "found_next_to": 74.1,
+    "counted_search_there": 22.2
+   },
+   "Vlad was here (trap door closet)": {
+    "engravings": 71,
+    "games": 36,
+    "found_next_to": 45.1,
+    "counted_search_there": 16.9
+   }
+  },
+  "kickfinds": 3,
+  "kick_hurt_messages": 83,
+  "games_with_kickfind": 1.1
+ },
+ "near": {
+  "games": 265,
+  "accounts": 155,
+  "turns_observed": 890853,
+  "turns_by_band": {
+   "10+": 382055,
+   "1-2": 91782,
+   "3-4": 137314,
+   "5-9": 279702
+  },
+  "finds": {
+   "1-2": {
+    "finds": 44,
+    "doors": 29,
+    "passages": 15,
+    "games_with": 16,
+    "pct_games": 6.0,
+    "accounts_with": 14,
+    "pct_accounts": 9.0,
+    "per_1000_turns": 0.48
+   },
+   "3-4": {
+    "finds": 317,
+    "doors": 186,
+    "passages": 131,
+    "games_with": 79,
+    "pct_games": 29.8,
+    "accounts_with": 57,
+    "pct_accounts": 36.8,
+    "per_1000_turns": 2.31
+   },
+   "5-9": {
+    "finds": 496,
+    "doors": 277,
+    "passages": 219,
+    "games_with": 65,
+    "pct_games": 24.5,
+    "accounts_with": 49,
+    "pct_accounts": 31.6,
+    "per_1000_turns": 1.77
+   },
+   "10+": {
+    "finds": 1001,
+    "doors": 751,
+    "passages": 250,
+    "games_with": 97,
+    "pct_games": 36.6,
+    "accounts_with": 73,
+    "pct_accounts": 47.1,
+    "per_1000_turns": 2.62
+   }
+  },
+  "level1_with_find": {
+   "levels": 115,
+   "with_find": 7,
+   "pct": 6.1
+  },
+  "level2_with_find": {
+   "levels": 108,
+   "with_find": 12,
+   "pct": 11.1
+  },
+  "dlvl12_find_by_role": {
+   "autosearch_roles": {
+    "levels": 21,
+    "with_find": 7,
+    "pct": 33.3,
+    "games": 22
+   },
+   "other_roles": {
+    "levels": 202,
+    "with_find": 12,
+    "pct": 5.9,
+    "games": 243
+   }
+  },
+  "finds_with_counted_search": {
+   "dlvl12": 6.8,
+   "dlvl3plus": 21.7,
+   "n12": 44,
+   "n3": 1814
+  },
+  "count_episodes": {
+   "all": 2469,
+   "stationary": 1975,
+   "pct_stationary": 80.0
+  },
+  "count_N_top": [
+   [
+    20,
+    651
+   ],
+   [
+    50,
+    309
+   ],
+   [
+    10,
+    174
+   ],
+   [
+    15,
+    141
+   ],
+   [
+    100,
+    132
+   ],
+   [
+    99,
+    83
+   ],
+   [
+    200,
+    78
+   ],
+   [
+    66,
+    67
+   ],
+   [
+    2000,
+    52
+   ],
+   [
+    32767,
+    41
+   ]
+  ],
+  "count_N_dist": {
+   "n": 1975,
+   "median": 20,
+   "q1": 20.0,
+   "q3": 66.0,
+   "max": 32767,
+   "mean": 919.33
+  },
+  "stationary_hp_full_pct": 46.0,
+  "stationary_per_1000_turns": 2.22,
+  "stationary_per_1000_turns_acct_median": {
+   "median": 0.82,
+   "accounts": 66
+  },
+  "spots": 1167,
+  "spot_stats": {
+   "1-2/all": {
+    "spots": 71,
+    "found": 2,
+    "pct_found": 2.8,
+    "effort_found": {
+     "n": 2,
+     "median": 10.0,
+     "q1": 5.5,
+     "q3": 14.5,
+     "max": 19,
+     "mean": 10.0
+    },
+    "effort_notfound": {
+     "n": 69,
+     "median": 16,
+     "q1": 8.0,
+     "q3": 28.0,
+     "max": 162,
+     "mean": 27.14
+    },
+    "effort_all": {
+     "n": 71,
+     "median": 16,
+     "q1": 7.5,
+     "q3": 26.5,
+     "max": 162,
+     "mean": 26.66
+    },
+    "effort_found_hi": {
+     "n": 2,
+     "median": 10.0,
+     "q1": 5.5,
+     "q3": 14.5,
+     "max": 19,
+     "mean": 10.0
+    },
+    "effort_notfound_hi": {
+     "n": 69,
+     "median": 20,
+     "q1": 10.0,
+     "q3": 39.0,
+     "max": 389,
+     "mean": 43.96
+    },
+    "pct_notfound_hi_15plus": 71.0,
+    "pct_notfound_hi_30plus": 30.4,
+    "pct_notfound_15plus": 53.6,
+    "pct_notfound_30plus": 24.6,
+    "found_within": {
+     "5": 50.0,
+     "7": 50.0,
+     "10": 50.0,
+     "15": 50.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "1-2/hp_full": {
+    "spots": 42,
+    "found": 2,
+    "pct_found": 4.8,
+    "effort_found": {
+     "n": 2,
+     "median": 10.0,
+     "q1": 5.5,
+     "q3": 14.5,
+     "max": 19,
+     "mean": 10.0
+    },
+    "effort_notfound": {
+     "n": 40,
+     "median": 16.0,
+     "q1": 7.75,
+     "q3": 20.0,
+     "max": 127,
+     "mean": 22.65
+    },
+    "effort_all": {
+     "n": 42,
+     "median": 16.0,
+     "q1": 7.25,
+     "q3": 20.0,
+     "max": 127,
+     "mean": 22.05
+    },
+    "effort_found_hi": {
+     "n": 2,
+     "median": 10.0,
+     "q1": 5.5,
+     "q3": 14.5,
+     "max": 19,
+     "mean": 10.0
+    },
+    "effort_notfound_hi": {
+     "n": 40,
+     "median": 20.0,
+     "q1": 14.25,
+     "q3": 20.5,
+     "max": 294,
+     "mean": 37.4
+    },
+    "pct_notfound_hi_15plus": 75.0,
+    "pct_notfound_hi_30plus": 20.0,
+    "pct_notfound_15plus": 55.0,
+    "pct_notfound_30plus": 17.5,
+    "found_within": {
+     "5": 50.0,
+     "7": 50.0,
+     "10": 50.0,
+     "15": 50.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "3-4/all": {
+    "spots": 212,
+    "found": 87,
+    "pct_found": 41.0,
+    "effort_found": {
+     "n": 87,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 25,
+     "mean": 4.71
+    },
+    "effort_notfound": {
+     "n": 125,
+     "median": 18,
+     "q1": 7.0,
+     "q3": 40.0,
+     "max": 218,
+     "mean": 36.38
+    },
+    "effort_all": {
+     "n": 212,
+     "median": 8.0,
+     "q1": 2.75,
+     "q3": 23.0,
+     "max": 218,
+     "mean": 23.39
+    },
+    "effort_found_hi": {
+     "n": 87,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 25,
+     "mean": 4.78
+    },
+    "effort_notfound_hi": {
+     "n": 125,
+     "median": 20,
+     "q1": 14.0,
+     "q3": 73.0,
+     "max": 247,
+     "mean": 49.36
+    },
+    "pct_notfound_hi_15plus": 74.4,
+    "pct_notfound_hi_30plus": 45.6,
+    "pct_notfound_15plus": 60.0,
+    "pct_notfound_30plus": 36.0,
+    "found_within": {
+     "5": 71.3,
+     "7": 81.6,
+     "10": 89.7,
+     "15": 95.4,
+     "20": 98.9,
+     "30": 100.0
+    }
+   },
+   "3-4/hp_full": {
+    "spots": 132,
+    "found": 78,
+    "pct_found": 59.1,
+    "effort_found": {
+     "n": 78,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 25,
+     "mean": 4.55
+    },
+    "effort_notfound": {
+     "n": 54,
+     "median": 15.0,
+     "q1": 7.0,
+     "q3": 29.25,
+     "max": 113,
+     "mean": 21.96
+    },
+    "effort_all": {
+     "n": 132,
+     "median": 5.0,
+     "q1": 2.0,
+     "q3": 13.25,
+     "max": 113,
+     "mean": 11.67
+    },
+    "effort_found_hi": {
+     "n": 78,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 25,
+     "mean": 4.56
+    },
+    "effort_notfound_hi": {
+     "n": 54,
+     "median": 20.0,
+     "q1": 13.25,
+     "q3": 37.75,
+     "max": 154,
+     "mean": 31.31
+    },
+    "pct_notfound_hi_15plus": 72.2,
+    "pct_notfound_hi_30plus": 33.3,
+    "pct_notfound_15plus": 51.9,
+    "pct_notfound_30plus": 25.9,
+    "found_within": {
+     "5": 73.1,
+     "7": 83.3,
+     "10": 92.3,
+     "15": 96.2,
+     "20": 98.7,
+     "30": 100.0
+    }
+   },
+   "5-9/all": {
+    "spots": 353,
+    "found": 119,
+    "pct_found": 33.7,
+    "effort_found": {
+     "n": 119,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 59,
+     "mean": 5.66
+    },
+    "effort_notfound": {
+     "n": 234,
+     "median": 16.0,
+     "q1": 6.0,
+     "q3": 41.75,
+     "max": 258,
+     "mean": 32.86
+    },
+    "effort_all": {
+     "n": 353,
+     "median": 8,
+     "q1": 3.0,
+     "q3": 26.0,
+     "max": 258,
+     "mean": 23.69
+    },
+    "effort_found_hi": {
+     "n": 119,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 60,
+     "mean": 5.81
+    },
+    "effort_notfound_hi": {
+     "n": 234,
+     "median": 22.0,
+     "q1": 11.25,
+     "q3": 61.0,
+     "max": 363,
+     "mean": 50.6
+    },
+    "pct_notfound_hi_15plus": 69.2,
+    "pct_notfound_hi_30plus": 45.7,
+    "pct_notfound_15plus": 52.1,
+    "pct_notfound_30plus": 33.3,
+    "found_within": {
+     "5": 72.3,
+     "7": 80.7,
+     "10": 87.4,
+     "15": 93.3,
+     "20": 96.6,
+     "30": 98.3
+    }
+   },
+   "5-9/hp_full": {
+    "spots": 188,
+    "found": 88,
+    "pct_found": 46.8,
+    "effort_found": {
+     "n": 88,
+     "median": 3.5,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 59,
+     "mean": 6.1
+    },
+    "effort_notfound": {
+     "n": 100,
+     "median": 11.0,
+     "q1": 5.0,
+     "q3": 22.25,
+     "max": 174,
+     "mean": 20.34
+    },
+    "effort_all": {
+     "n": 188,
+     "median": 6.0,
+     "q1": 2.0,
+     "q3": 14.0,
+     "max": 174,
+     "mean": 13.68
+    },
+    "effort_found_hi": {
+     "n": 88,
+     "median": 3.5,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 60,
+     "mean": 6.3
+    },
+    "effort_notfound_hi": {
+     "n": 100,
+     "median": 17.0,
+     "q1": 7.0,
+     "q3": 32.25,
+     "max": 326,
+     "mean": 30.95
+    },
+    "pct_notfound_hi_15plus": 57.0,
+    "pct_notfound_hi_30plus": 27.0,
+    "pct_notfound_15plus": 38.0,
+    "pct_notfound_30plus": 22.0,
+    "found_within": {
+     "5": 70.5,
+     "7": 79.5,
+     "10": 85.2,
+     "15": 92.0,
+     "20": 95.5,
+     "30": 97.7
+    }
+   },
+   "10+/all": {
+    "spots": 531,
+    "found": 145,
+    "pct_found": 27.3,
+    "effort_found": {
+     "n": 145,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 5.0,
+     "max": 53,
+     "mean": 4.58
+    },
+    "effort_notfound": {
+     "n": 386,
+     "median": 17.0,
+     "q1": 5.0,
+     "q3": 41.75,
+     "max": 489,
+     "mean": 39.6
+    },
+    "effort_all": {
+     "n": 531,
+     "median": 10,
+     "q1": 3.0,
+     "q3": 31.0,
+     "max": 489,
+     "mean": 30.04
+    },
+    "effort_found_hi": {
+     "n": 145,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 5.0,
+     "max": 73,
+     "mean": 4.89
+    },
+    "effort_notfound_hi": {
+     "n": 386,
+     "median": 22.5,
+     "q1": 10.0,
+     "q3": 77.0,
+     "max": 785,
+     "mean": 60.16
+    },
+    "pct_notfound_hi_15plus": 66.6,
+    "pct_notfound_hi_30plus": 45.1,
+    "pct_notfound_15plus": 54.7,
+    "pct_notfound_30plus": 35.2,
+    "found_within": {
+     "5": 80.7,
+     "7": 84.1,
+     "10": 91.0,
+     "15": 94.5,
+     "20": 96.6,
+     "30": 97.9
+    }
+   },
+   "10+/hp_full": {
+    "spots": 233,
+    "found": 93,
+    "pct_found": 39.9,
+    "effort_found": {
+     "n": 93,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 4.0,
+     "max": 33,
+     "mean": 4.13
+    },
+    "effort_notfound": {
+     "n": 140,
+     "median": 13.0,
+     "q1": 5.0,
+     "q3": 32.25,
+     "max": 314,
+     "mean": 30.94
+    },
+    "effort_all": {
+     "n": 233,
+     "median": 6,
+     "q1": 2.0,
+     "q3": 18.0,
+     "max": 314,
+     "mean": 20.24
+    },
+    "effort_found_hi": {
+     "n": 93,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 5.0,
+     "max": 37,
+     "mean": 4.28
+    },
+    "effort_notfound_hi": {
+     "n": 140,
+     "median": 18.5,
+     "q1": 6.0,
+     "q3": 42.25,
+     "max": 606,
+     "mean": 48.63
+    },
+    "pct_notfound_hi_15plus": 59.3,
+    "pct_notfound_hi_30plus": 37.1,
+    "pct_notfound_15plus": 48.6,
+    "pct_notfound_30plus": 28.6,
+    "found_within": {
+     "5": 79.6,
+     "7": 84.9,
+     "10": 91.4,
+     "15": 95.7,
+     "20": 97.8,
+     "30": 98.9
+    }
+   }
+  },
+  "accounts_with_dlvl12_spot": {
+   "accounts": 155,
+   "with_spot": 22,
+   "pct": 14.2,
+   "median_share_of_own_games": 0.0
+  },
+  "games_with_dlvl12_counted_spot": {
+   "any": 41,
+   "pct_any": 15.5,
+   "hp_full": 28,
+   "pct_hp_full": 10.6
+  },
+  "effort_rate": {
+   "1-2": {
+    "effort_turns": 1893,
+    "effort_turns_hp_full": 926,
+    "per_1000_turns": 20.6,
+    "per_1000_turns_hp_full": 10.1,
+    "spots_per_1000_turns_hp_full": 0.46
+   },
+   "3-4": {
+    "effort_turns": 4958,
+    "effort_turns_hp_full": 1541,
+    "per_1000_turns": 36.1,
+    "per_1000_turns_hp_full": 11.2,
+    "spots_per_1000_turns_hp_full": 0.96
+   },
+   "5-9": {
+    "effort_turns": 8363,
+    "effort_turns_hp_full": 2571,
+    "per_1000_turns": 29.9,
+    "per_1000_turns_hp_full": 9.2,
+    "spots_per_1000_turns_hp_full": 0.67
+   },
+   "10+": {
+    "effort_turns": 15950,
+    "effort_turns_hp_full": 4715,
+    "per_1000_turns": 41.7,
+    "per_1000_turns_hp_full": 12.3,
+    "spots_per_1000_turns_hp_full": 0.61
+   }
+  },
+  "effort_rate_note": "low estimate of search turns",
+  "dlvl12_effort_per_game_with_spot": {
+   "n": 28,
+   "median": 20.0,
+   "q1": 15.5,
+   "q3": 37.0,
+   "max": 127,
+   "mean": 33.07
+  },
+  "dlvl12_effort_per_game_with_spot_hi": {
+   "n": 28,
+   "median": 20.0,
+   "q1": 18.5,
+   "q3": 48.0,
+   "max": 294,
+   "mean": 54.14
+  },
+  "stuck_stays_60plus": {
+   "stays": 141,
+   "found_after": 20.6,
+   "kick_find": 0.7,
+   "dug_wall": 7.1,
+   "fell_through": 3.5,
+   "kick_hurt": 1.4,
+   "none_of_these": 73.8,
+   "left_deeper": 66.7,
+   "left_shallower": 33.3,
+   "effort": {
+    "n": 141,
+    "median": 121,
+    "q1": 84.0,
+    "q3": 167.0,
+    "max": 1124,
+    "mean": 154.18
+   },
+   "turns_in_stay": {
+    "n": 141,
+    "median": 361,
+    "q1": 185.0,
+    "q3": 639.0,
+    "max": 2805,
+    "mean": 495.71
+   },
+   "stays_hp_full_60plus": 29,
+   "hp_full_found_after": 44.8,
+   "hp_full_dug_or_fell": 17.2,
+   "hp_full_none": 48.3
+  },
+  "marker_engravings": {
+   "ad aerarium, Dlvl 1-14 (teleporter closet beside a vault)": {
+    "engravings": 23,
+    "games": 17,
+    "found_next_to": 65.2,
+    "counted_search_there": 8.7
+   },
+   "ad aerarium, Dlvl 15+ (level-teleporter closet)": {
+    "engravings": 26,
+    "games": 18,
+    "found_next_to": 38.5,
+    "counted_search_there": 7.7
+   },
+   "Vlad was here (trap door closet)": {
+    "engravings": 77,
+    "games": 36,
+    "found_next_to": 31.2,
+    "counted_search_there": 0.0
+   }
+  },
+  "kickfinds": 9,
+  "kick_hurt_messages": 120,
+  "games_with_kickfind": 1.5
+ },
+ "strong": {
+  "games": 546,
+  "accounts": 212,
+  "turns_observed": 2740262,
+  "turns_by_band": {
+   "5-9": 851991,
+   "10+": 1188632,
+   "3-4": 406529,
+   "1-2": 293110
+  },
+  "finds": {
+   "1-2": {
+    "finds": 121,
+    "doors": 92,
+    "passages": 29,
+    "games_with": 56,
+    "pct_games": 10.3,
+    "accounts_with": 36,
+    "pct_accounts": 17.0,
+    "per_1000_turns": 0.41
+   },
+   "3-4": {
+    "finds": 784,
+    "doors": 492,
+    "passages": 292,
+    "games_with": 185,
+    "pct_games": 33.9,
+    "accounts_with": 96,
+    "pct_accounts": 45.3,
+    "per_1000_turns": 1.93
+   },
+   "5-9": {
+    "finds": 1102,
+    "doors": 606,
+    "passages": 496,
+    "games_with": 147,
+    "pct_games": 26.9,
+    "accounts_with": 83,
+    "pct_accounts": 39.2,
+    "per_1000_turns": 1.29
+   },
+   "10+": {
+    "finds": 3603,
+    "doors": 3102,
+    "passages": 501,
+    "games_with": 205,
+    "pct_games": 37.5,
+    "accounts_with": 112,
+    "pct_accounts": 52.8,
+    "per_1000_turns": 3.03
+   }
+  },
+  "level1_with_find": {
+   "levels": 353,
+   "with_find": 32,
+   "pct": 9.1
+  },
+  "level2_with_find": {
+   "levels": 326,
+   "with_find": 38,
+   "pct": 11.7
+  },
+  "dlvl12_find_by_role": {
+   "autosearch_roles": {
+    "levels": 74,
+    "with_find": 21,
+    "pct": 28.4,
+    "games": 51
+   },
+   "other_roles": {
+    "levels": 605,
+    "with_find": 49,
+    "pct": 8.1,
+    "games": 495
+   }
+  },
+  "finds_with_counted_search": {
+   "dlvl12": 7.4,
+   "dlvl3plus": 16.2,
+   "n12": 121,
+   "n3": 5489
+  },
+  "count_episodes": {
+   "all": 8003,
+   "stationary": 6142,
+   "pct_stationary": 76.7
+  },
+  "count_N_top": [
+   [
+    50,
+    1616
+   ],
+   [
+    20,
+    1016
+   ],
+   [
+    10,
+    955
+   ],
+   [
+    100,
+    518
+   ],
+   [
+    333,
+    510
+   ],
+   [
+    33,
+    172
+   ],
+   [
+    15,
+    146
+   ],
+   [
+    200,
+    129
+   ],
+   [
+    55,
+    111
+   ],
+   [
+    40,
+    110
+   ]
+  ],
+  "count_N_dist": {
+   "n": 6142,
+   "median": 50.0,
+   "q1": 20.0,
+   "q3": 99.0,
+   "max": 32767,
+   "mean": 364.67
+  },
+  "stationary_hp_full_pct": 62.9,
+  "stationary_per_1000_turns": 2.24,
+  "stationary_per_1000_turns_acct_median": {
+   "median": 0.87,
+   "accounts": 114
+  },
+  "spots": 2855,
+  "spot_stats": {
+   "1-2/all": {
+    "spots": 269,
+    "found": 8,
+    "pct_found": 3.0,
+    "effort_found": {
+     "n": 8,
+     "median": 12.5,
+     "q1": 6.0,
+     "q3": 15.25,
+     "max": 22,
+     "mean": 11.38
+    },
+    "effort_notfound": {
+     "n": 261,
+     "median": 10,
+     "q1": 4.0,
+     "q3": 20.0,
+     "max": 626,
+     "mean": 27.25
+    },
+    "effort_all": {
+     "n": 269,
+     "median": 10,
+     "q1": 4.0,
+     "q3": 20.0,
+     "max": 626,
+     "mean": 26.78
+    },
+    "effort_found_hi": {
+     "n": 8,
+     "median": 12.5,
+     "q1": 6.0,
+     "q3": 15.25,
+     "max": 58,
+     "mean": 15.88
+    },
+    "effort_notfound_hi": {
+     "n": 261,
+     "median": 15,
+     "q1": 8.0,
+     "q3": 39.0,
+     "max": 1598,
+     "mean": 61.74
+    },
+    "pct_notfound_hi_15plus": 52.1,
+    "pct_notfound_hi_30plus": 31.8,
+    "pct_notfound_15plus": 35.6,
+    "pct_notfound_30plus": 20.3,
+    "found_within": {
+     "5": 25.0,
+     "7": 37.5,
+     "10": 37.5,
+     "15": 75.0,
+     "20": 87.5,
+     "30": 87.5
+    }
+   },
+   "1-2/hp_full": {
+    "spots": 163,
+    "found": 7,
+    "pct_found": 4.3,
+    "effort_found": {
+     "n": 7,
+     "median": 11,
+     "q1": 5.0,
+     "q3": 14.0,
+     "max": 19,
+     "mean": 9.86
+    },
+    "effort_notfound": {
+     "n": 156,
+     "median": 10.0,
+     "q1": 3.0,
+     "q3": 20.0,
+     "max": 424,
+     "mean": 23.21
+    },
+    "effort_all": {
+     "n": 163,
+     "median": 10,
+     "q1": 3.0,
+     "q3": 20.0,
+     "max": 424,
+     "mean": 22.63
+    },
+    "effort_found_hi": {
+     "n": 7,
+     "median": 11,
+     "q1": 5.0,
+     "q3": 14.0,
+     "max": 19,
+     "mean": 9.86
+    },
+    "effort_notfound_hi": {
+     "n": 156,
+     "median": 17.0,
+     "q1": 9.75,
+     "q3": 33.0,
+     "max": 1598,
+     "mean": 64.02
+    },
+    "pct_notfound_hi_15plus": 55.1,
+    "pct_notfound_hi_30plus": 28.8,
+    "pct_notfound_15plus": 35.9,
+    "pct_notfound_30plus": 16.7,
+    "found_within": {
+     "5": 28.6,
+     "7": 42.9,
+     "10": 42.9,
+     "15": 85.7,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "3-4/all": {
+    "spots": 573,
+    "found": 218,
+    "pct_found": 38.0,
+    "effort_found": {
+     "n": 218,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 91,
+     "mean": 5.99
+    },
+    "effort_notfound": {
+     "n": 355,
+     "median": 15,
+     "q1": 6.0,
+     "q3": 44.5,
+     "max": 531,
+     "mean": 36.87
+    },
+    "effort_all": {
+     "n": 573,
+     "median": 8,
+     "q1": 3.0,
+     "q3": 21.0,
+     "max": 531,
+     "mean": 25.12
+    },
+    "effort_found_hi": {
+     "n": 218,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 148,
+     "mean": 6.77
+    },
+    "effort_notfound_hi": {
+     "n": 355,
+     "median": 20,
+     "q1": 10.0,
+     "q3": 68.0,
+     "max": 2075,
+     "mean": 60.4
+    },
+    "pct_notfound_hi_15plus": 65.9,
+    "pct_notfound_hi_30plus": 42.8,
+    "pct_notfound_15plus": 51.8,
+    "pct_notfound_30plus": 32.1,
+    "found_within": {
+     "5": 67.0,
+     "7": 78.9,
+     "10": 89.4,
+     "15": 93.6,
+     "20": 95.9,
+     "30": 97.7
+    }
+   },
+   "3-4/hp_full": {
+    "spots": 393,
+    "found": 198,
+    "pct_found": 50.4,
+    "effort_found": {
+     "n": 198,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 91,
+     "mean": 5.87
+    },
+    "effort_notfound": {
+     "n": 195,
+     "median": 13,
+     "q1": 6.0,
+     "q3": 40.0,
+     "max": 354,
+     "mean": 32.77
+    },
+    "effort_all": {
+     "n": 393,
+     "median": 6,
+     "q1": 2.0,
+     "q3": 15.0,
+     "max": 354,
+     "mean": 19.22
+    },
+    "effort_found_hi": {
+     "n": 198,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 7.0,
+     "max": 148,
+     "mean": 6.55
+    },
+    "effort_notfound_hi": {
+     "n": 195,
+     "median": 20,
+     "q1": 10.0,
+     "q3": 55.5,
+     "max": 2075,
+     "mean": 61.28
+    },
+    "pct_notfound_hi_15plus": 62.1,
+    "pct_notfound_hi_30plus": 37.9,
+    "pct_notfound_15plus": 46.7,
+    "pct_notfound_30plus": 29.2,
+    "found_within": {
+     "5": 67.2,
+     "7": 79.3,
+     "10": 90.9,
+     "15": 94.4,
+     "20": 96.5,
+     "30": 98.5
+    }
+   },
+   "5-9/all": {
+    "spots": 1007,
+    "found": 267,
+    "pct_found": 26.5,
+    "effort_found": {
+     "n": 267,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 59,
+     "mean": 5.1
+    },
+    "effort_notfound": {
+     "n": 740,
+     "median": 13.0,
+     "q1": 5.0,
+     "q3": 45.0,
+     "max": 3887,
+     "mean": 67.41
+    },
+    "effort_all": {
+     "n": 1007,
+     "median": 9,
+     "q1": 3.0,
+     "q3": 28.0,
+     "max": 3887,
+     "mean": 50.89
+    },
+    "effort_found_hi": {
+     "n": 267,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 60,
+     "mean": 5.35
+    },
+    "effort_notfound_hi": {
+     "n": 740,
+     "median": 26.0,
+     "q1": 10.0,
+     "q3": 84.25,
+     "max": 4292,
+     "mean": 102.36
+    },
+    "pct_notfound_hi_15plus": 65.4,
+    "pct_notfound_hi_30plus": 47.4,
+    "pct_notfound_15plus": 48.2,
+    "pct_notfound_30plus": 33.1,
+    "found_within": {
+     "5": 73.4,
+     "7": 79.8,
+     "10": 88.8,
+     "15": 93.6,
+     "20": 97.4,
+     "30": 98.5
+    }
+   },
+   "5-9/hp_full": {
+    "spots": 588,
+    "found": 210,
+    "pct_found": 35.7,
+    "effort_found": {
+     "n": 210,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 59,
+     "mean": 5.11
+    },
+    "effort_notfound": {
+     "n": 378,
+     "median": 11.0,
+     "q1": 4.0,
+     "q3": 37.0,
+     "max": 3887,
+     "mean": 93.01
+    },
+    "effort_all": {
+     "n": 588,
+     "median": 7.0,
+     "q1": 2.0,
+     "q3": 20.0,
+     "max": 3887,
+     "mean": 61.62
+    },
+    "effort_found_hi": {
+     "n": 210,
+     "median": 3.0,
+     "q1": 2.0,
+     "q3": 6.0,
+     "max": 60,
+     "mean": 5.26
+    },
+    "effort_notfound_hi": {
+     "n": 378,
+     "median": 20.0,
+     "q1": 10.0,
+     "q3": 83.5,
+     "max": 4292,
+     "mean": 139.09
+    },
+    "pct_notfound_hi_15plus": 62.7,
+    "pct_notfound_hi_30plus": 42.9,
+    "pct_notfound_15plus": 42.9,
+    "pct_notfound_30plus": 28.6,
+    "found_within": {
+     "5": 73.8,
+     "7": 79.0,
+     "10": 88.6,
+     "15": 94.3,
+     "20": 97.6,
+     "30": 98.6
+    }
+   },
+   "10+/all": {
+    "spots": 1006,
+    "found": 283,
+    "pct_found": 28.1,
+    "effort_found": {
+     "n": 283,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 4.0,
+     "max": 76,
+     "mean": 4.14
+    },
+    "effort_notfound": {
+     "n": 723,
+     "median": 14,
+     "q1": 4.0,
+     "q3": 40.5,
+     "max": 3452,
+     "mean": 43.21
+    },
+    "effort_all": {
+     "n": 1006,
+     "median": 7.0,
+     "q1": 2.0,
+     "q3": 27.0,
+     "max": 3452,
+     "mean": 32.22
+    },
+    "effort_found_hi": {
+     "n": 283,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 4.0,
+     "max": 76,
+     "mean": 4.56
+    },
+    "effort_notfound_hi": {
+     "n": 723,
+     "median": 20,
+     "q1": 8.0,
+     "q3": 66.5,
+     "max": 3997,
+     "mean": 60.39
+    },
+    "pct_notfound_hi_15plus": 60.3,
+    "pct_notfound_hi_30plus": 41.4,
+    "pct_notfound_15plus": 49.1,
+    "pct_notfound_30plus": 31.7,
+    "found_within": {
+     "5": 84.5,
+     "7": 88.7,
+     "10": 93.3,
+     "15": 95.4,
+     "20": 96.5,
+     "30": 97.5
+    }
+   },
+   "10+/hp_full": {
+    "spots": 493,
+    "found": 197,
+    "pct_found": 40.0,
+    "effort_found": {
+     "n": 197,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 3.0,
+     "max": 41,
+     "mean": 3.38
+    },
+    "effort_notfound": {
+     "n": 296,
+     "median": 10.0,
+     "q1": 3.0,
+     "q3": 30.25,
+     "max": 3452,
+     "mean": 45.98
+    },
+    "effort_all": {
+     "n": 493,
+     "median": 4,
+     "q1": 1.0,
+     "q3": 15.0,
+     "max": 3452,
+     "mean": 28.95
+    },
+    "effort_found_hi": {
+     "n": 197,
+     "median": 2,
+     "q1": 1.0,
+     "q3": 4.0,
+     "max": 66,
+     "mean": 3.61
+    },
+    "effort_notfound_hi": {
+     "n": 296,
+     "median": 15.0,
+     "q1": 5.0,
+     "q3": 43.25,
+     "max": 3997,
+     "mean": 60.89
+    },
+    "pct_notfound_hi_15plus": 52.4,
+    "pct_notfound_hi_30plus": 33.1,
+    "pct_notfound_15plus": 40.9,
+    "pct_notfound_30plus": 25.7,
+    "found_within": {
+     "5": 86.3,
+     "7": 90.9,
+     "10": 94.4,
+     "15": 97.0,
+     "20": 98.0,
+     "30": 98.5
+    }
+   }
+  },
+  "accounts_with_dlvl12_spot": {
+   "accounts": 212,
+   "with_spot": 52,
+   "pct": 24.5,
+   "median_share_of_own_games": 0.0
+  },
+  "games_with_dlvl12_counted_spot": {
+   "any": 113,
+   "pct_any": 20.7,
+   "hp_full": 85,
+   "pct_hp_full": 15.6
+  },
+  "effort_rate": {
+   "1-2": {
+    "effort_turns": 7204,
+    "effort_turns_hp_full": 3689,
+    "per_1000_turns": 24.6,
+    "per_1000_turns_hp_full": 12.6,
+    "spots_per_1000_turns_hp_full": 0.56
+   },
+   "3-4": {
+    "effort_turns": 14394,
+    "effort_turns_hp_full": 7552,
+    "per_1000_turns": 35.4,
+    "per_1000_turns_hp_full": 18.6,
+    "spots_per_1000_turns_hp_full": 0.97
+   },
+   "5-9": {
+    "effort_turns": 51243,
+    "effort_turns_hp_full": 36232,
+    "per_1000_turns": 60.1,
+    "per_1000_turns_hp_full": 42.5,
+    "spots_per_1000_turns_hp_full": 0.69
+   },
+   "10+": {
+    "effort_turns": 32416,
+    "effort_turns_hp_full": 14274,
+    "per_1000_turns": 27.3,
+    "per_1000_turns_hp_full": 12.0,
+    "spots_per_1000_turns_hp_full": 0.41
+   }
+  },
+  "effort_rate_note": "low estimate of search turns",
+  "dlvl12_effort_per_game_with_spot": {
+   "n": 85,
+   "median": 14,
+   "q1": 6.0,
+   "q3": 24.0,
+   "max": 1128,
+   "mean": 43.4
+  },
+  "dlvl12_effort_per_game_with_spot_hi": {
+   "n": 85,
+   "median": 17,
+   "q1": 10.0,
+   "q3": 40.0,
+   "max": 6098,
+   "mean": 118.31
+  },
+  "stuck_stays_60plus": {
+   "stays": 331,
+   "found_after": 20.8,
+   "kick_find": 0.3,
+   "dug_wall": 5.1,
+   "fell_through": 3.9,
+   "kick_hurt": 0.6,
+   "none_of_these": 73.7,
+   "left_deeper": 69.8,
+   "left_shallower": 30.2,
+   "effort": {
+    "n": 331,
+    "median": 120,
+    "q1": 82.5,
+    "q3": 197.5,
+    "max": 5282,
+    "mean": 246.31
+   },
+   "turns_in_stay": {
+    "n": 331,
+    "median": 418,
+    "q1": 216.0,
+    "q3": 750.0,
+    "max": 9345,
+    "mean": 674.22
+   },
+   "stays_hp_full_60plus": 128,
+   "hp_full_found_after": 27.3,
+   "hp_full_dug_or_fell": 8.6,
+   "hp_full_none": 66.4
+  },
+  "marker_engravings": {
+   "ad aerarium, Dlvl 1-14 (teleporter closet beside a vault)": {
+    "engravings": 51,
+    "games": 42,
+    "found_next_to": 68.6,
+    "counted_search_there": 9.8
+   },
+   "ad aerarium, Dlvl 15+ (level-teleporter closet)": {
+    "engravings": 53,
+    "games": 34,
+    "found_next_to": 56.6,
+    "counted_search_there": 15.1
+   },
+   "Vlad was here (trap door closet)": {
+    "engravings": 148,
+    "games": 72,
+    "found_next_to": 37.8,
+    "counted_search_there": 8.1
+   }
+  },
+  "kickfinds": 12,
+  "kick_hurt_messages": 203,
+  "games_with_kickfind": 1.3
+ },
+ "ordinary": {
+  "games": 298,
+  "accounts": 178,
+  "turns_observed": 1183646,
+  "turns_by_band": {
+   "1-2": 293360,
+   "3-4": 386410,
+   "5-9": 457455,
+   "10+": 46421
+  },
+  "finds": {
+   "1-2": {
+    "finds": 100,
+    "doors": 77,
+    "passages": 23,
+    "games_with": 51,
+    "pct_games": 17.1,
+    "accounts_with": 41,
+    "pct_accounts": 23.0,
+    "per_1000_turns": 0.34
+   },
+   "3-4": {
+    "finds": 914,
+    "doors": 565,
+    "passages": 349,
+    "games_with": 181,
+    "pct_games": 60.7,
+    "accounts_with": 114,
+    "pct_accounts": 64.0,
+    "per_1000_turns": 2.37
+   },
+   "5-9": {
+    "finds": 676,
+    "doors": 395,
+    "passages": 281,
+    "games_with": 125,
+    "pct_games": 41.9,
+    "accounts_with": 91,
+    "pct_accounts": 51.1,
+    "per_1000_turns": 1.48
+   },
+   "10+": {
+    "finds": 110,
+    "doors": 76,
+    "passages": 34,
+    "games_with": 22,
+    "pct_games": 7.4,
+    "accounts_with": 21,
+    "pct_accounts": 11.8,
+    "per_1000_turns": 2.37
+   }
+  },
+  "level1_with_find": {
+   "levels": 241,
+   "with_find": 35,
+   "pct": 14.5
+  },
+  "level2_with_find": {
+   "levels": 232,
+   "with_find": 23,
+   "pct": 9.9
+  },
+  "dlvl12_find_by_role": {
+   "autosearch_roles": {
+    "levels": 52,
+    "with_find": 25,
+    "pct": 48.1,
+    "games": 33
+   },
+   "other_roles": {
+    "levels": 421,
+    "with_find": 33,
+    "pct": 7.8,
+    "games": 265
+   }
+  },
+  "finds_with_counted_search": {
+   "dlvl12": 6.0,
+   "dlvl3plus": 26.2,
+   "n12": 100,
+   "n3": 1700
+  },
+  "count_episodes": {
+   "all": 4370,
+   "stationary": 3663,
+   "pct_stationary": 83.8
+  },
+  "count_N_top": [
+   [
+    20,
+    997
+   ],
+   [
+    10,
+    411
+   ],
+   [
+    50,
+    363
+   ],
+   [
+    100,
+    325
+   ],
+   [
+    30,
+    248
+   ],
+   [
+    22,
+    216
+   ],
+   [
+    99,
+    151
+   ],
+   [
+    200,
+    101
+   ],
+   [
+    12,
+    101
+   ],
+   [
+    11,
+    80
+   ]
+  ],
+  "count_N_dist": {
+   "n": 3663,
+   "median": 22,
+   "q1": 20.0,
+   "q3": 99.0,
+   "max": 32767,
+   "mean": 639.38
+  },
+  "stationary_hp_full_pct": 58.0,
+  "stationary_per_1000_turns": 3.09,
+  "stationary_per_1000_turns_acct_median": {
+   "median": 1.45,
+   "accounts": 108
+  },
+  "spots": 1842,
+  "spot_stats": {
+   "1-2/all": {
+    "spots": 304,
+    "found": 6,
+    "pct_found": 2.0,
+    "effort_found": {
+     "n": 6,
+     "median": 5.5,
+     "q1": 2.25,
+     "q3": 13.25,
+     "max": 70,
+     "mean": 16.5
+    },
+    "effort_notfound": {
+     "n": 298,
+     "median": 20.0,
+     "q1": 10.0,
+     "q3": 48.0,
+     "max": 3239,
+     "mean": 60.63
+    },
+    "effort_all": {
+     "n": 304,
+     "median": 20.0,
+     "q1": 9.0,
+     "q3": 48.0,
+     "max": 3239,
+     "mean": 59.76
+    },
+    "effort_found_hi": {
+     "n": 6,
+     "median": 5.5,
+     "q1": 2.25,
+     "q3": 14.0,
+     "max": 70,
+     "mean": 16.67
+    },
+    "effort_notfound_hi": {
+     "n": 298,
+     "median": 32.5,
+     "q1": 16.25,
+     "q3": 76.0,
+     "max": 17124,
+     "mean": 129.77
+    },
+    "pct_notfound_hi_15plus": 76.8,
+    "pct_notfound_hi_30plus": 53.4,
+    "pct_notfound_15plus": 62.8,
+    "pct_notfound_30plus": 39.9,
+    "found_within": {
+     "5": 50.0,
+     "7": 50.0,
+     "10": 66.7,
+     "15": 66.7,
+     "20": 83.3,
+     "30": 83.3
+    }
+   },
+   "1-2/hp_full": {
+    "spots": 172,
+    "found": 5,
+    "pct_found": 2.9,
+    "effort_found": {
+     "n": 5,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 8.0,
+     "max": 15,
+     "mean": 5.8
+    },
+    "effort_notfound": {
+     "n": 167,
+     "median": 20,
+     "q1": 10.0,
+     "q3": 42.0,
+     "max": 3239,
+     "mean": 74.24
+    },
+    "effort_all": {
+     "n": 172,
+     "median": 20.0,
+     "q1": 10.0,
+     "q3": 41.0,
+     "max": 3239,
+     "mean": 72.25
+    },
+    "effort_found_hi": {
+     "n": 5,
+     "median": 3,
+     "q1": 2.0,
+     "q3": 8.0,
+     "max": 16,
+     "mean": 6.0
+    },
+    "effort_notfound_hi": {
+     "n": 167,
+     "median": 22,
+     "q1": 15.5,
+     "q3": 65.5,
+     "max": 17124,
+     "mean": 178.75
+    },
+    "pct_notfound_hi_15plus": 76.6,
+    "pct_notfound_hi_30plus": 45.5,
+    "pct_notfound_15plus": 64.1,
+    "pct_notfound_30plus": 34.7,
+    "found_within": {
+     "5": 60.0,
+     "7": 60.0,
+     "10": 80.0,
+     "15": 80.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "3-4/all": {
+    "spots": 731,
+    "found": 225,
+    "pct_found": 30.8,
+    "effort_found": {
+     "n": 225,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 8.0,
+     "max": 323,
+     "mean": 7.8
+    },
+    "effort_notfound": {
+     "n": 506,
+     "median": 19.0,
+     "q1": 8.0,
+     "q3": 42.0,
+     "max": 2901,
+     "mean": 53.27
+    },
+    "effort_all": {
+     "n": 731,
+     "median": 11,
+     "q1": 4.0,
+     "q3": 27.5,
+     "max": 2901,
+     "mean": 39.28
+    },
+    "effort_found_hi": {
+     "n": 225,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 9.0,
+     "max": 515,
+     "mean": 9.27
+    },
+    "effort_notfound_hi": {
+     "n": 506,
+     "median": 22.0,
+     "q1": 14.0,
+     "q3": 61.75,
+     "max": 11243,
+     "mean": 102.26
+    },
+    "pct_notfound_hi_15plus": 73.9,
+    "pct_notfound_hi_30plus": 43.1,
+    "pct_notfound_15plus": 58.9,
+    "pct_notfound_30plus": 33.8,
+    "found_within": {
+     "5": 58.7,
+     "7": 69.8,
+     "10": 83.1,
+     "15": 92.4,
+     "20": 95.6,
+     "30": 98.2
+    }
+   },
+   "3-4/hp_full": {
+    "spots": 482,
+    "found": 197,
+    "pct_found": 40.9,
+    "effort_found": {
+     "n": 197,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 8.0,
+     "max": 323,
+     "mean": 7.77
+    },
+    "effort_notfound": {
+     "n": 285,
+     "median": 17,
+     "q1": 8.0,
+     "q3": 28.0,
+     "max": 2901,
+     "mean": 53.61
+    },
+    "effort_all": {
+     "n": 482,
+     "median": 10.0,
+     "q1": 4.0,
+     "q3": 20.0,
+     "max": 2901,
+     "mean": 34.87
+    },
+    "effort_found_hi": {
+     "n": 197,
+     "median": 4,
+     "q1": 2.0,
+     "q3": 8.0,
+     "max": 515,
+     "mean": 9.42
+    },
+    "effort_notfound_hi": {
+     "n": 285,
+     "median": 20,
+     "q1": 12.0,
+     "q3": 37.0,
+     "max": 11243,
+     "mean": 103.77
+    },
+    "pct_notfound_hi_15plus": 71.6,
+    "pct_notfound_hi_30plus": 30.9,
+    "pct_notfound_15plus": 56.1,
+    "pct_notfound_30plus": 23.9,
+    "found_within": {
+     "5": 58.4,
+     "7": 70.1,
+     "10": 83.8,
+     "15": 93.9,
+     "20": 96.4,
+     "30": 98.5
+    }
+   },
+   "5-9/all": {
+    "spots": 706,
+    "found": 164,
+    "pct_found": 23.2,
+    "effort_found": {
+     "n": 164,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 9.25,
+     "max": 152,
+     "mean": 8.61
+    },
+    "effort_notfound": {
+     "n": 542,
+     "median": 15.0,
+     "q1": 6.0,
+     "q3": 36.75,
+     "max": 342,
+     "mean": 31.09
+    },
+    "effort_all": {
+     "n": 706,
+     "median": 11.0,
+     "q1": 4.0,
+     "q3": 28.75,
+     "max": 342,
+     "mean": 25.87
+    },
+    "effort_found_hi": {
+     "n": 164,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 10.0,
+     "max": 179,
+     "mean": 9.77
+    },
+    "effort_notfound_hi": {
+     "n": 542,
+     "median": 20.0,
+     "q1": 11.0,
+     "q3": 60.75,
+     "max": 387,
+     "mean": 46.87
+    },
+    "pct_notfound_hi_15plus": 68.3,
+    "pct_notfound_hi_30plus": 41.7,
+    "pct_notfound_15plus": 51.7,
+    "pct_notfound_30plus": 30.8,
+    "found_within": {
+     "5": 61.0,
+     "7": 68.3,
+     "10": 79.3,
+     "15": 87.8,
+     "20": 92.1,
+     "30": 95.1
+    }
+   },
+   "5-9/hp_full": {
+    "spots": 352,
+    "found": 124,
+    "pct_found": 35.2,
+    "effort_found": {
+     "n": 124,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 10.0,
+     "max": 152,
+     "mean": 9.52
+    },
+    "effort_notfound": {
+     "n": 228,
+     "median": 12.5,
+     "q1": 6.0,
+     "q3": 26.0,
+     "max": 256,
+     "mean": 23.33
+    },
+    "effort_all": {
+     "n": 352,
+     "median": 10.0,
+     "q1": 3.0,
+     "q3": 20.0,
+     "max": 256,
+     "mean": 18.47
+    },
+    "effort_found_hi": {
+     "n": 124,
+     "median": 4.0,
+     "q1": 2.0,
+     "q3": 10.0,
+     "max": 179,
+     "mean": 10.59
+    },
+    "effort_notfound_hi": {
+     "n": 228,
+     "median": 20.0,
+     "q1": 10.0,
+     "q3": 32.0,
+     "max": 343,
+     "mean": 33.48
+    },
+    "pct_notfound_hi_15plus": 61.0,
+    "pct_notfound_hi_30plus": 28.1,
+    "pct_notfound_15plus": 46.1,
+    "pct_notfound_30plus": 22.4,
+    "found_within": {
+     "5": 58.1,
+     "7": 66.1,
+     "10": 77.4,
+     "15": 87.9,
+     "20": 91.9,
+     "30": 95.2
+    }
+   },
+   "10+/all": {
+    "spots": 101,
+    "found": 20,
+    "pct_found": 19.8,
+    "effort_found": {
+     "n": 20,
+     "median": 3.5,
+     "q1": 1.75,
+     "q3": 6.25,
+     "max": 16,
+     "mean": 4.65
+    },
+    "effort_notfound": {
+     "n": 81,
+     "median": 26,
+     "q1": 8.0,
+     "q3": 70.0,
+     "max": 154,
+     "mean": 42.44
+    },
+    "effort_all": {
+     "n": 101,
+     "median": 18,
+     "q1": 6.0,
+     "q3": 57.0,
+     "max": 154,
+     "mean": 34.96
+    },
+    "effort_found_hi": {
+     "n": 20,
+     "median": 3.5,
+     "q1": 1.75,
+     "q3": 6.25,
+     "max": 16,
+     "mean": 4.8
+    },
+    "effort_notfound_hi": {
+     "n": 81,
+     "median": 42,
+     "q1": 17.0,
+     "q3": 85.0,
+     "max": 365,
+     "mean": 62.42
+    },
+    "pct_notfound_hi_15plus": 75.3,
+    "pct_notfound_hi_30plus": 63.0,
+    "pct_notfound_15plus": 65.4,
+    "pct_notfound_30plus": 46.9,
+    "found_within": {
+     "5": 65.0,
+     "7": 80.0,
+     "10": 85.0,
+     "15": 95.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   },
+   "10+/hp_full": {
+    "spots": 30,
+    "found": 14,
+    "pct_found": 46.7,
+    "effort_found": {
+     "n": 14,
+     "median": 3.0,
+     "q1": 1.25,
+     "q3": 4.75,
+     "max": 8,
+     "mean": 3.43
+    },
+    "effort_notfound": {
+     "n": 16,
+     "median": 8.0,
+     "q1": 6.75,
+     "q3": 28.5,
+     "max": 99,
+     "mean": 20.38
+    },
+    "effort_all": {
+     "n": 30,
+     "median": 6.0,
+     "q1": 2.25,
+     "q3": 8.0,
+     "max": 99,
+     "mean": 12.47
+    },
+    "effort_found_hi": {
+     "n": 14,
+     "median": 3.0,
+     "q1": 1.25,
+     "q3": 4.75,
+     "max": 11,
+     "mean": 3.64
+    },
+    "effort_notfound_hi": {
+     "n": 16,
+     "median": 12.5,
+     "q1": 8.0,
+     "q3": 39.75,
+     "max": 247,
+     "mean": 38.0
+    },
+    "pct_notfound_hi_15plus": 43.8,
+    "pct_notfound_hi_30plus": 37.5,
+    "pct_notfound_15plus": 37.5,
+    "pct_notfound_30plus": 25.0,
+    "found_within": {
+     "5": 78.6,
+     "7": 92.9,
+     "10": 92.9,
+     "15": 100.0,
+     "20": 100.0,
+     "30": 100.0
+    }
+   }
+  },
+  "accounts_with_dlvl12_spot": {
+   "accounts": 178,
+   "with_spot": 50,
+   "pct": 28.1,
+   "median_share_of_own_games": 0.0
+  },
+  "games_with_dlvl12_counted_spot": {
+   "any": 92,
+   "pct_any": 30.9,
+   "hp_full": 70,
+   "pct_hp_full": 23.5
+  },
+  "effort_rate": {
+   "1-2": {
+    "effort_turns": 18166,
+    "effort_turns_hp_full": 12427,
+    "per_1000_turns": 61.9,
+    "per_1000_turns_hp_full": 42.4,
+    "spots_per_1000_turns_hp_full": 0.59
+   },
+   "3-4": {
+    "effort_turns": 28712,
+    "effort_turns_hp_full": 16809,
+    "per_1000_turns": 74.3,
+    "per_1000_turns_hp_full": 43.5,
+    "spots_per_1000_turns_hp_full": 1.25
+   },
+   "5-9": {
+    "effort_turns": 18263,
+    "effort_turns_hp_full": 6500,
+    "per_1000_turns": 39.9,
+    "per_1000_turns_hp_full": 14.2,
+    "spots_per_1000_turns_hp_full": 0.77
+   },
+   "10+": {
+    "effort_turns": 3531,
+    "effort_turns_hp_full": 374,
+    "per_1000_turns": 76.1,
+    "per_1000_turns_hp_full": 8.1,
+    "spots_per_1000_turns_hp_full": 0.65
+   }
+  },
+  "effort_rate_note": "low estimate of search turns",
+  "dlvl12_effort_per_game_with_spot": {
+   "n": 70,
+   "median": 34.0,
+   "q1": 17.0,
+   "q3": 102.0,
+   "max": 3264,
+   "mean": 177.53
+  },
+  "dlvl12_effort_per_game_with_spot_hi": {
+   "n": 70,
+   "median": 43.0,
+   "q1": 20.5,
+   "q3": 167.25,
+   "max": 17177,
+   "mean": 426.89
+  },
+  "stuck_stays_60plus": {
+   "stays": 223,
+   "found_after": 29.6,
+   "kick_find": 0.4,
+   "dug_wall": 5.4,
+   "fell_through": 4.0,
+   "kick_hurt": 0.4,
+   "none_of_these": 65.9,
+   "left_deeper": 57.7,
+   "left_shallower": 42.3,
+   "effort": {
+    "n": 223,
+    "median": 114,
+    "q1": 76.0,
+    "q3": 178.0,
+    "max": 3735,
+    "mean": 181.01
+   },
+   "turns_in_stay": {
+    "n": 223,
+    "median": 454,
+    "q1": 244.5,
+    "q3": 735.0,
+    "max": 18671,
+    "mean": 675.73
+   },
+   "stays_hp_full_60plus": 73,
+   "hp_full_found_after": 52.1,
+   "hp_full_dug_or_fell": 6.8,
+   "hp_full_none": 42.5
+  },
+  "marker_engravings": {
+   "ad aerarium, Dlvl 1-14 (teleporter closet beside a vault)": {
+    "engravings": 53,
+    "games": 46,
+    "found_next_to": 71.7,
+    "counted_search_there": 15.1
+   },
+   "ad aerarium, Dlvl 15+ (level-teleporter closet)": {
+    "engravings": 1,
+    "games": 1,
+    "found_next_to": 0.0,
+    "counted_search_there": 0.0
+   },
+   "Vlad was here (trap door closet)": {
+    "engravings": 37,
+    "games": 24,
+    "found_next_to": 37.8,
+    "counted_search_there": 2.7
+   }
+  },
+  "kickfinds": 1,
+  "kick_hurt_messages": 37,
+  "games_with_kickfind": 0.3
+ }
+}
