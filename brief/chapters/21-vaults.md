@@ -25,7 +25,7 @@ Left out as unverified: how the guard's corridor and "follow me" behave (not rea
 
 A vault deep in the dungeon may also hold the way to [Fort Ludios](#fort-ludios).
 
-Hear “someone counting gold coins”? Get out your pick-axe. Ordinary players go for shallow vaults as often as strong players do. The difference is Dlvl 5 to 9, where strong players go for more than one vault in three and ordinary players for fewer than one in four. About a tenth of the gold ascenders paid priests came from vaults. Shop sales contributed less.
+Hear “someone counting gold coins”? Get out your pick-axe. Strong players are especially attracted to vaults deeper than Dlvl 5, where the amounts of gold rise, averaging 1,200 or more. On Dlvl 5 to 9 they go for more than one vault in three and ordinary players for fewer than one in four. About a tenth of the gold ascenders paid priests came from vaults. Shop sales contributed less.
 
 ### A vault holds 1,200 to 3,200 gold {#how-much-it-pays}
 
