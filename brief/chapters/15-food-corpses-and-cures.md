@@ -29,7 +29,7 @@ If you’re Weak and out of food, check [when you last prayed](#prayer-and-elber
 
 ### Carry lembas or K-rations {#what-they-carry}
 
-At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. One soldier in three carries a K-ration.
+At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. Ascenders who carry K-rations carry a stack: four in five have two or more, and the median is three. One soldier in three carries a K-ration.
 
 ### Eat corpses within 30 turns {#corpses}
 

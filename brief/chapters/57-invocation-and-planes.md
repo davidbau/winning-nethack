@@ -61,13 +61,13 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
-<!-- 2026-12-29 Riders' cures: mhitm_ad_pest/diseasemu (make_sick, no Sick_resistance); potion.c peffect_healing cures sickness only if blessed, extra healing and full healing if not cursed; use_unicorn_horn; mhitm_ad_famn morehungry(rn1(40,40)) = 40 to 79 unless fainted; eat.c oc_delay K-ration 1, lembas 2. Prayer and holy water also cure sickness. -->
+<!-- 2026-12-29 Riders' cures: mhitm_ad_pest/diseasemu (make_sick, no Sick_resistance); potion.c peffect_healing cures sickness only if blessed, extra healing and full healing if not cursed; use_unicorn_horn; mhitm_ad_famn morehungry(rn1(40,40)) = 40 to 79 unless fainted; eat.c oc_delay K-ration 1, lembas 2. Prayer and holy water also cure sickness. Stack sizes at the end of the game, 408 ascender dumplogs: K-rations carried by 96, median 3 (quartiles 2 to 4, max 11), 80% carry two or more; lembas carried by 105, median 1 (quartiles 1 to 2), 32% two or more; scan run 2026-12-29 over data/dumplogs on the analysis machine (inventory lines). -->
 
 ### About 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 
-Death can drain maximum HP even through magic resistance. Each hit from Pestilence gives you a deadly illness. Apply a non-cursed unicorn horn, or quaff a non-cursed potion of extra healing or full healing. Each hit from Famine costs 40 to 79 nutrition. Keep a K-ration (one turn to eat) or a lembas wafer (two turns) where you can grab it.
+Death can drain maximum HP even through magic resistance. Each hit from Pestilence gives you a deadly illness. Apply a non-cursed unicorn horn, or quaff a non-cursed potion of extra healing or full healing. Each hit from Famine costs 40 to 79 nutrition. Keep a stack of K-rations (one turn each to eat) or lembas wafers (two turns) where you can grab them.
 
 ### Find your altar and offer the Amulet {#one-last-look}
 
