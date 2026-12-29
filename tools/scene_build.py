@@ -10,6 +10,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import scene_render as S
 out = sys.argv[1]; only = set(sys.argv[2:])
+REAL = os.environ.get('SCENE_REAL_NAMES') == '1'   # keep the player's own name on screen (the book now shows real names)
 specs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scene_specs.json')))
 os.makedirs(out, exist_ok=True)
 CACHE = os.path.expanduser('~/nao/ttyrec-cache')
@@ -64,7 +65,7 @@ def build_range(sp, path, name):
             chosen.append((i, sn))
             delays.append(sp.get('d_end', 1.2) if kind == 'end' else sp.get('d_prompt', 1.0) if j == lastp
                           else sp.get('d_walk', 0.09) if kind == 'walk' else sp.get('d_lead', 0.4))
-    snaps = [S.redact(sn, [name]) for _, sn in chosen]
+    snaps = [sn if REAL else S.redact(sn, [name]) for _, sn in chosen]
     frames = [S.render_frame(sn) for sn in snaps]
     cap = sp['caption']
     h = (f'<div class="scene anim" id="scene-{sp["id"]}" role="img" aria-label="{H.escape(sp["alt"], quote=True)}" '
@@ -143,7 +144,7 @@ for sp in specs:
         chosen = seq[:sp.get('max', 40)]
     if not chosen:
         continue
-    snaps = [S.redact(sn, [name]) for _, _, sn in chosen]
+    snaps = [sn if REAL else S.redact(sn, [name]) for _, _, sn in chosen]
     crop = tuple(sp['crop']) if sp.get('crop') else None
     frames = [S.render_frame(sn, crop=crop) for sn in snaps]
     cols = max(S.extents(sn)[1] for sn in snaps)

@@ -19,7 +19,7 @@ do, why it works, and what to do differently tomorrow. Each chapter is rewritten
   common wisdom (then say so in one sentence).
 - Source identifiers in visible prose: function names, file names, line numbers, internal tool names. Mechanics are
   described in game terms (audit comment may keep the source reference).
-- Account names, "recorded games", "dumplog", "xlog", "livelog", "NAO" in prose. Say "ascenders", "near-ascenders" only
+- Account names, (scene screenshots now show the real hero names, 2026-12-29) "recorded games", "dumplog", "xlog", "livelog", "NAO" in prose. Say "ascenders", "near-ascenders" only
   where the contrast helps; prefer "strong players" or just the behaviour.
 - Labels such as (GOOD)/(BAD), em-dashes (use a colon or a period), stock words ("load-bearing", "notably", "crucially").
 

@@ -122,7 +122,7 @@ A hobbit’s stack of sling stones is usually flint. A blessed touchstone identi
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  </pre><pre class="frame">(For instructions type a &#x27;?&#x27;)  Move cursor to the desired destination:          
                                                                                 
  ┌──────┐                                                                       
@@ -145,7 +145,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -168,7 +168,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  
  │<span style="color:#9a9ab5">····</span><span class="cur" style="color:#c8c8c8">&lt;</span><span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -191,7 +191,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1038                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1039                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -214,7 +214,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1039                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1040                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -237,7 +237,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1040                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1041                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -260,7 +260,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1041                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1042                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -283,7 +283,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1042                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -306,7 +306,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -329,7 +329,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1043                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1045                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -352,7 +352,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1045                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1046                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -375,7 +375,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1046                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -398,7 +398,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -421,7 +421,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1047                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -444,7 +444,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -467,7 +467,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1050                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1052                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -490,7 +490,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1052                                  
  │···<span style="color:#9a9ab5">·</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1053                                  </pre><pre class="frame">staircase up                                                                    
                                                                                 
  ┌──────┐                                                                       
@@ -513,7 +513,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1053                                  
  │····&lt;·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1054                                  </pre><pre class="frame">                                                                                
                                                                                 
  ┌──────┐                                                                       
@@ -536,7 +536,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1054                                  
  │····&lt;·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                                  </pre><pre class="frame">                                                                                
                                                                                 
  ┌──────┐                                                                       
@@ -559,7 +559,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                                  
  │····<span style="color:#ffffff">@</span>·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                                  </pre><pre class="frame">Where do you want to travel to?  (For instructions type a &#x27;?&#x27;)                  
                                                                                 
  ┌──────┐                                                                       
@@ -582,7 +582,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1055                                  
  │····<span class="cur" style="color:#ffffff">@</span>·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  </pre><pre class="frame">Where do you want to travel to?  (For instructions type a &#x27;?&#x27;)                  
                                                                                 
  ┌──────┐                                                                       
@@ -605,7 +605,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  
  │····<span style="color:#ffffff">@</span>·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  </pre><pre class="frame paper">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -628,7 +628,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  
  │····<span style="color:#ffffff">@</span>·│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  </pre><pre class="frame">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -651,7 +651,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1110                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                                  </pre><pre class="frame">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -674,7 +674,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                                  </pre><pre class="frame">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -697,7 +697,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1113                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  </pre><pre class="frame">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -720,7 +720,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  </pre><pre class="frame">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -743,7 +743,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  </pre><pre class="frame paper">staircase down                                                                  
                                                                                 
  ┌──────┐                                                                       
@@ -766,7 +766,7 @@ Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1120                                  
  │<span style="color:#9a9ab5">····</span>&lt;<span style="color:#9a9ab5">·</span>│                                                                       
  └─────<span style="color:#4fc0c0">≠</span>┘                                                                       
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero      the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Drastanta the Hatamoto        </span>] St:15 Dx:17 Co:18 In:11 Wi:8 Ch:6 Lawful       
 Dlvl:2 $:51 HP:24(24) Pw:4(4) AC:1 Xp:2 T:1127                                  </pre><p class="cap">To travel to the downstairs, type _ then &gt; then a period. The hero gets there in 17 turns.</p></div>
 ```
 
@@ -1067,7 +1067,7 @@ A pet in a shop picks things up and carries them out, most readily when you stan
 A nymph is coming down the corridor. Your dog is right behind you. Step back into the dog’s square and you trade places. Now the nymph has to get past the dog to steal your armor.
 
 ```{=html}
-<div class="scenegroup"><div class="scene anim" id="scene-pet-wait" data-title="Wait at the stairs" role="img" aria-label="Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog." data-delays='[0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1.5]'><pre class="frame">You hear a C note squeak in the distance.                                       
+<div class="scenegroup"><div class="scene anim" id="scene-pet-wait" role="img" aria-label="Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog." data-delays='[0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1.5]'><pre class="frame">You hear a C note squeak in the distance.                                       
                                                                                 
       ┌───────────┐                                                             
       │<span style="color:#9a9ab5;font-weight:700">···········</span>│            ┌────────────┐                                   
@@ -1089,7 +1089,7 @@ A nymph is coming down the corridor. Your dog is right behind you. Step back int
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:376                                   </pre><pre class="frame">You hear a C note squeak in the distance.                                       
                                                                                 
       ┌───────────┐                                                             
@@ -1112,7 +1112,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:376                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:377                                   </pre><pre class="frame">You hear a C note squeak in the distance.                                       
                                                                                 
       ┌───────────┐                                                             
@@ -1135,7 +1135,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:377                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:378                                   </pre><pre class="frame">You hear a C note squeak in the distance.                                       
                                                                                 
       ┌───────────┐                                                             
@@ -1158,7 +1158,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:378                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:378                                   </pre><pre class="frame">You hear a C note squeak in the distance.                                       
                                                                                 
       ┌───────────┐                                                             
@@ -1181,7 +1181,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:378                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:382                                   </pre><pre class="frame">                                                                                
                                                                                 
       ┌───────────┐                                                             
@@ -1204,7 +1204,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:382                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:383                                   </pre><pre class="frame">                                                                                
                                                                                 
       ┌───────────┐                                                             
@@ -1227,7 +1227,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:383                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:384                                   </pre><pre class="frame">                                                                                
                                                                                 
       ┌───────────┐                                                             
@@ -1250,7 +1250,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:384                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:385                                   </pre><pre class="frame">                                                                                
                                                                                 
       ┌───────────┐                                                             
@@ -1273,7 +1273,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:385                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   </pre><pre class="frame">You descend the stairs.--More--<span class="cur" style="color:#c8c8c8"> </span>                                                
                                                                                 
       ┌───────────┐                                                             
@@ -1296,7 +1296,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   
    │<span style="color:#9a9ab5;font-weight:700">·······</span>│     │<span style="color:#9a9ab5;font-weight:700">·············</span><span style="color:#c89a4f">■</span>#                               #####<span style="color:#c89a4f">■</span><span style="color:#9a9ab5;font-weight:700">····</span>│     
    └───────┘     └─────────────┘                                     └────┘     
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1319,7 +1319,7 @@ Dlvl:1 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   
                                          │··<span style="color:#ffffff;font-weight:700">@</span>·│                                 
                                          └────┘                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1342,7 +1342,7 @@ Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:386                                   
                                          │··<span style="color:#ffffff;font-weight:700">@</span><span style="color:#000000;background:#ffffff;font-weight:700">d</span>│                                 
                                          └────┘                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
 Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:387                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1365,8 +1365,8 @@ Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:387                                   
                                          │····│                                 
                                          └────┘                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
-Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:388                                   </pre><p class="cap">The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.</p></div><div class="scene anim" id="scene-pet-buc" data-title="Curse test" role="img" aria-label="Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet." data-delays='[0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5, 0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5]'><pre class="frame">You drop a chain mail.                                                          
+[<span style="color:#000000;background:#c8c8c8">Nestorix the Troglodyte       </span>] St:18/03 Dx:10 Co:18 In:9 Wi:8 Ch:9 Neutral    
+Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:388                                   </pre><p class="cap">The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.</p></div><div class="scene anim" id="scene-pet-buc" role="img" aria-label="Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet." data-delays='[0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5, 0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5]'><pre class="frame">You drop a chain mail.                                                          
                                                                                 
                                                                                 
                                                                                 
@@ -1388,7 +1388,7 @@ Dlvl:2 $:13 HP:16(16) Pw:2(2) AC:8 Xp:1 T:388                                   
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero          the Stripling </span>  ] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#4fb85a">Dragonsploder the Stripling </span>  ] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 <span style="color:#4fb85a">HP:17</span>(18) Pw:1(1) AC:6 Xp:1/5 T:121 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1411,7 +1411,7 @@ Dlvl:1 $:9 <span style="color:#4fb85a">HP:17</span>(18) Pw:1(1) AC:6 Xp:1/5 T:12
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:122 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1434,7 +1434,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:122 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:123 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1457,7 +1457,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:123 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:124 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1480,7 +1480,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:124 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:125 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1503,7 +1503,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:125 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:126 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1526,7 +1526,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:126 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:127 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1549,7 +1549,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:127 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:128 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1572,7 +1572,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:128 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:129 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1595,7 +1595,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:129 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:130 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1618,7 +1618,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:130 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:131 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">Your little dog steps reluctantly onto a chain mail.                            
                                                                                 
                                                                                 
@@ -1641,7 +1641,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:131 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:132 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1664,7 +1664,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:132 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:133 <span style="color:#f2e04a;font-weight:700">Satiated</span>                         </pre><pre class="frame">There is a doorway here.  You see here a crystal helmet.                        
                                                                                 
                                                                                 
@@ -1687,7 +1687,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/5 T:133 <span style="color:#f2e04a;font-w
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:180                                  </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1710,7 +1710,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:180                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:181                                  </pre><pre class="frame">The little dog picks up a crystal helmet.                                       
                                                                                 
                                                                                 
@@ -1733,7 +1733,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:181                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:182                                  </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1756,7 +1756,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:182                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:183                                  </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1779,7 +1779,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:183                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:184                                  </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1802,7 +1802,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:184                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
 Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:184                                  </pre><pre class="frame">The little dog drops a crystal helmet.                                          
                                                                                 
                                                                                 
@@ -1825,8 +1825,8 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:184                                  
                   |<span style="color:#9a9ab5;font-weight:700">........</span>|                                                    
                   ----------                                                    
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero          the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
-Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:185                                  </pre><p class="cap">A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.</p></div><div class="scene anim" id="scene-pet-steal" data-title="Shop theft" role="img" aria-label="Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero, then repeats with a spellbook." data-delays='[0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5]'><pre class="frame">The kitten picks up a scroll labeled HAPAX LEGOMENON.                           
+[<span style="color:#000000;background:#c8c8c8">Dragonsploder the Stripling   </span>] St:17 Dx:15 Co:16 In:7 Wi:10 Ch:10 Lawful      
+Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:185                                  </pre><p class="cap">A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.</p></div><div class="scene anim" id="scene-pet-steal" role="img" aria-label="Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero, then repeats with a spellbook." data-delays='[0.7, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 0.45, 1.5]'><pre class="frame">The kitten picks up a scroll labeled HAPAX LEGOMENON.                           
                                                                                 
                                                                                 
                                                                                 
@@ -1848,7 +1848,7 @@ Dlvl:1 $:9 HP:18(18) Pw:1(1) AC:6 Xp:1/7 T:185                                  
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:517                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1871,7 +1871,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:517                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:518                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1894,7 +1894,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:518                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:519                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1917,7 +1917,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:519                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:520                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -1940,7 +1940,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:520                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:521                                   </pre><pre class="frame">The kitten drops a scroll labeled HAPAX LEGOMENON.                              
                                                                                 
                                                                                 
@@ -1963,7 +1963,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:521                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:522                                   </pre><pre class="frame">The kitten picks up a scroll labeled HAPAX LEGOMENON.                           
                                                                                 
                                                                                 
@@ -1986,7 +1986,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:522                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:523                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2009,7 +2009,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:523                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:524                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2032,7 +2032,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:524                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:525                                   </pre><pre class="frame">You hear someone cursing shoplifters.                                           
                                                                                 
                                                                                 
@@ -2055,7 +2055,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:525                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:526                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2078,7 +2078,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:526                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:527                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2101,7 +2101,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:527                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:528                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2124,7 +2124,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:528                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:529                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2147,7 +2147,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:529                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:530                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2170,7 +2170,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:530                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:531                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2193,7 +2193,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:531                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:532                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2216,7 +2216,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:532                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:533                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2239,7 +2239,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:533                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:534                                   </pre><pre class="frame">You kill the grid bug!  The kitten drops a scroll labeled HAPAX LEGOMENON.      
                                                                                 
                                                                                 
@@ -2262,7 +2262,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:534                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:535                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2285,7 +2285,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:535                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:536                                   </pre><pre class="frame">You see here a scroll labeled HAPAX LEGOMENON.                                  
                                                                                 
                                                                                 
@@ -2308,7 +2308,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:536                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:537                                   </pre><pre class="frame">A - a scroll labeled HAPAX LEGOMENON.                                           
                                                                                 
                                                                                 
@@ -2331,7 +2331,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:537                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2354,7 +2354,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2377,8 +2377,8 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
-Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:539                                   </pre><pre class="frame">&quot;Hello, Hero   !  Welcome again to Kinnegad&#x27;s second-hand bookstore!&quot;           
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:539                                   </pre><pre class="frame">&quot;Hello, LJY0408!  Welcome again to Kinnegad&#x27;s second-hand bookstore!&quot;           
                                                                                 
                                                                                 
                                                                                 
@@ -2400,7 +2400,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:539                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:540                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2423,7 +2423,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:540                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:541                                   </pre><pre class="frame">The kitten picks up a spellbook of healing.                                     
                                                                                 
                                                                                 
@@ -2446,7 +2446,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:541                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:542                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2469,7 +2469,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:542                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:543                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2492,7 +2492,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:543                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:544                                   </pre><pre class="frame">The kitten drops a spellbook of healing.                                        
                                                                                 
                                                                                 
@@ -2515,7 +2515,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:544                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:545                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2538,8 +2538,8 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:545                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
-Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:546                                   </pre><pre class="frame">&quot;Hello, Hero   !  Welcome again to Kinnegad&#x27;s second-hand bookstore!&quot;  There is 
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:546                                   </pre><pre class="frame">&quot;Hello, LJY0408!  Welcome again to Kinnegad&#x27;s second-hand bookstore!&quot;  There is 
 an open door here.  You see here a spellbook of healing.                        
                                                                                 
                                                                                 
@@ -2561,7 +2561,7 @@ an open door here.  You see here a spellbook of healing.
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:547                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2584,7 +2584,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:547                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:547                                   </pre><pre class="frame">y - a spellbook of healing.                                                     
                                                                                 
                                                                                 
@@ -2607,8 +2607,8 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:547                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
-Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:548                                   </pre><p class="cap">The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.</p></div><div class="scene anim" id="scene-pet-between" data-title="Pet in between" role="img" aria-label="Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph." data-delays='[0.7, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1.5]'><pre class="frame">                                                                                
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:548                                   </pre><p class="cap">The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.</p></div><div class="scene anim" id="scene-pet-between" role="img" aria-label="Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph." data-delays='[0.7, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 1.5]'><pre class="frame">                                                                                
                                                                                 
                                                                                 
                                                                                 
@@ -2630,7 +2630,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:548                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:605                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2653,7 +2653,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:605                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:606                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2676,7 +2676,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:606                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:607                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2699,7 +2699,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:607                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:608                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2722,7 +2722,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:608                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:609                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2745,7 +2745,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:609                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:610                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2768,7 +2768,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:610                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2791,7 +2791,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   </pre><pre class="frame paper">You swap places with Sirius.                                                    
                                                                                 
                                                                                 
@@ -2814,7 +2814,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   </pre><pre class="frame">You swap places with Sirius.  The wood nymph smiles at Sirius seductively.      
                                                                                 
                                                                                 
@@ -2837,7 +2837,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   </pre><pre class="frame">You swap places with Sirius.  The wood nymph smiles at Sirius seductively.  The<span class="cur" style="color:#c8c8c8"> </span>
 wood nymph pretends to be friendly to Sirius.--More--                           
                                                                                 
@@ -2860,7 +2860,7 @@ wood nymph pretends to be friendly to Sirius.--More--
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   </pre><pre class="frame">Sirius misses the wood nymph.                                                   
                                                                                 
                                                                                 
@@ -2883,7 +2883,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:611                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:612                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2906,7 +2906,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:612                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:612                                   </pre><pre class="frame paper">Sirius bites the wood nymph.  The wood nymph smiles at Sirius seductively.      
                                                                                 
                                                                                 
@@ -2929,7 +2929,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:612                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:612                                   </pre><pre class="frame">Sirius bites the wood nymph.  The wood nymph smiles at Sirius seductively.  The 
 wood nymph pretends to be friendly to Sirius.                                   
                                                                                 
@@ -2952,7 +2952,7 @@ wood nymph pretends to be friendly to Sirius.
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -2975,7 +2975,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   </pre><pre class="frame">Sirius bites it.                                                                
                                                                                 
                                                                                 
@@ -2998,7 +2998,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   </pre><pre class="frame">Sirius bites it.  Sirius misses the wood nymph.                                 
                                                                                 
                                                                                 
@@ -3021,7 +3021,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:613                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:614                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -3044,7 +3044,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:614                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:614                                   </pre><pre class="frame">Sirius misses the wood nymph.                                                   
                                                                                 
                                                                                 
@@ -3067,7 +3067,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:614                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:615                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -3090,7 +3090,7 @@ Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:615                                   
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero     the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Arakanox the Tenderfoot       </span>] St:16 Dx:11 Co:14 In:13 Wi:14 Ch:8 Neutral     
 Dlvl:3 $:96 HP:17(17) Pw:6(6) AC:6 Xp:2 T:616                                   </pre><p class="cap">The hero meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.</p></div></div>
 ```
 
@@ -3151,7 +3151,7 @@ st with your fingertip.--More--
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? <span class="cur" style="color:#c8c8c8"> </span>                                   
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3174,7 +3174,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? E<span class="cur" style="color:#c8c8c8"> </span>                                  
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3197,7 +3197,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? El<span class="cur" style="color:#c8c8c8"> </span>                                 
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3220,7 +3220,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? Elbe<span class="cur" style="color:#c8c8c8"> </span>                               
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3243,7 +3243,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? Elber<span class="cur" style="color:#c8c8c8"> </span>                              
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3266,7 +3266,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame">What do you want to write in the dust here? Elberet<span class="cur" style="color:#c8c8c8"> </span>                            
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3289,7 +3289,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame paper">What do you want to write in the dust here? Elbereth<span class="cur" style="color:#c8c8c8"> </span>                           
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3312,7 +3312,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3092                             </pre><pre class="frame paper key">The kobold turns to flee.                                                       
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -3335,7 +3335,7 @@ Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#c8c8c8">Hero  the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Walls the Rambler             </span>] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2285</span> HP:23(23) Pw:7(7) AC:5 Xp:2/23 T:3093                             </pre><p class="cap">The hero writes Elbereth in the dust. The kobold turns to flee.</p></div>
 ```
 
@@ -4813,7 +4813,7 @@ Any one visit pays off only 2 to 7% of the time, so treat it as a bonus.
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:523                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4836,7 +4836,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:523                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:524                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4859,7 +4859,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:524                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:525                                   </pre><pre class="frame">You hear someone cursing shoplifters.                                           
                                                                                 
                                                                                 
@@ -4882,7 +4882,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:525                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:526                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4905,7 +4905,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:526                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:527                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4928,7 +4928,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:527                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:528                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4951,7 +4951,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:528                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:529                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4974,7 +4974,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:529                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:530                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -4997,7 +4997,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:530                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:531                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5020,7 +5020,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:531                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:532                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5043,7 +5043,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:532                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:533                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5066,7 +5066,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:533                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:534                                   </pre><pre class="frame">You kill the grid bug!  The kitten drops a scroll labeled HAPAX LEGOMENON.      
                                                                                 
                                                                                 
@@ -5089,7 +5089,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:534                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:535                                   </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5112,7 +5112,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:535                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:536                                   </pre><pre class="frame">You see here a scroll labeled HAPAX LEGOMENON.                                  
                                                                                 
                                                                                 
@@ -5135,7 +5135,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:536                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:537                                   </pre><pre class="frame paper key">A - a scroll labeled HAPAX LEGOMENON.                                           
                                                                                 
                                                                                 
@@ -5158,7 +5158,7 @@ Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:537                                   
                                                 ---------------                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
+[<span style="color:#000000;background:#c8c8c8">LJY0408 the Evoker            </span>] St:11 Dx:16 Co:12 In:17 Wi:7 Ch:12 Chaotic     
 Dlvl:2 $:17 HP:11(11) Pw:8(8) AC:9 Xp:1 T:538                                   </pre><p class="cap">The hero stands at the door; the kitten carries a scroll out of the shop and drops it.</p></div>
 ```
 
@@ -5193,7 +5193,7 @@ It is rare among winners, and it takes dozens of turns of the same keystrokes. D
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3121                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5216,7 +5216,7 @@ Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3122                                </pre><pre class="frame">What do you want to drop? [abd-fhjln-puvxCEGIJV-X or ?*] <span class="cur" style="color:#c8c8c8"> </span>                      
                                                                                 
                                                                                 
@@ -5239,7 +5239,7 @@ Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3122                                </pre><pre class="frame paper">You drop a bag containing 1 item.  You have established 730 zorkmids credit.--M<span class="cur" style="color:#c8c8c8">o</span>
 re--                                                                            
                                                                                 
@@ -5262,7 +5262,7 @@ re--
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3122                                </pre><pre class="frame">Abitibi offers 1 gold piece for your bag.  Sell it? [ynaq] (n) <span class="cur" style="color:#c8c8c8"> </span>                
                                                                                 
                                                                                 
@@ -5285,7 +5285,7 @@ Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3122                                </pre><pre class="frame">Abitibi offers 1 gold piece for your bag.  Sell it? [ynaq] (n)                  
                                                                                 
                                                                                 
@@ -5308,7 +5308,7 @@ Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3123                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5331,7 +5331,7 @@ Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 <span style="color:#c89a4f">$:0</span> HP:48(48) Pw:17(17) AC:10 Xp:5 T:3124                                </pre><pre class="frame">You do not owe Abitibi anything.  Moreover, you have no gold.  The large cat dro
 ps a key.                                                                       
                                                                                 
@@ -5354,7 +5354,7 @@ ps a key.
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3125                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5377,7 +5377,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3125                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3126                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5400,7 +5400,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3126                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3127                                </pre><pre class="frame">You see here a key (for sale, 18 zorkmids).                                     
                                                                                 
                                                                                 
@@ -5423,7 +5423,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3127                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3128                                </pre><pre class="frame">&quot;For you, honored lady; only 18 zorkmids for this key.&quot;  D - a key (unpaid, 18 z
 orkmids).                                                                       
                                                                                 
@@ -5446,7 +5446,7 @@ orkmids).
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3129                                </pre><pre class="frame">There are many objects here.                                                    
                                                                                 
                                                                                 
@@ -5469,7 +5469,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3129                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3130                                </pre><pre class="frame">What do you want to drop? [abd-fhjln-puxC-EGIJV-X or ?*] <span class="cur" style="color:#c8c8c8"> </span>                      
                                                                                 
                                                                                 
@@ -5492,7 +5492,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3130                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3130                                </pre><pre class="frame">You drop a key (unpaid, 18 zorkmids).                                           
                                                                                 
                                                                                 
@@ -5515,7 +5515,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3130                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3131                                </pre><pre class="frame">You see here a bag containing 1 item (no charge).                               
                                                                                 
                                                                                 
@@ -5538,7 +5538,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3131                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3132                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5561,7 +5561,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3132                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3133                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5584,7 +5584,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3133                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3134                                </pre><pre class="frame">You stop.  Your large cat is in the way!                                        
                                                                                 
                                                                                 
@@ -5607,7 +5607,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3134                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3135                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5630,7 +5630,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3135                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3136                                </pre><pre class="frame">The large cat picks up a bag containing 1 item.                                 
                                                                                 
                                                                                 
@@ -5653,7 +5653,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3136                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3137                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5676,7 +5676,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3137                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3138                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5699,7 +5699,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3138                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3139                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5722,7 +5722,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3139                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3140                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5745,7 +5745,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3140                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3141                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5768,7 +5768,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3141                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3142                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5791,7 +5791,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3142                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3143                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5814,7 +5814,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3143                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3144                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5837,7 +5837,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3144                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3145                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5860,7 +5860,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3145                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3146                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5883,7 +5883,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3146                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3147                                </pre><pre class="frame paper">The large cat drops a bag containing 1 item.                                    
                                                                                 
                                                                                 
@@ -5906,7 +5906,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3147                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3148                                </pre><pre class="frame">You see here a bag containing 1 item.                                           
                                                                                 
                                                                                 
@@ -5929,7 +5929,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3148                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3149                                </pre><pre class="frame">v - a bag containing 1 item.                                                    
                                                                                 
                                                                                 
@@ -5952,7 +5952,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3149                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3150                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -5975,8 +5975,8 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3150                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
-Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3151                                </pre><pre class="frame">&quot;Aloha, Hero          !  Welcome again to Abitibi&#x27;s general store!&quot;  The large <span class="cur" style="color:#c8c8c8">c</span>
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3151                                </pre><pre class="frame">&quot;Aloha, beginnerplayer!  Welcome again to Abitibi&#x27;s general store!&quot;  The large <span class="cur" style="color:#c8c8c8">c</span>
 at bites the watchman.--More--                                                  
                                                                                 
                         <span style="color:#c89a4f">┌────</span>        <span style="color:#c89a4f">────</span>          <span style="color:#c89a4f">────┐</span>                        
@@ -5998,7 +5998,7 @@ at bites the watchman.--More--
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3151                                </pre><pre class="frame">The watchman thrusts her spear at the large cat.  The watchman misses the large 
 cat.                                                                            
                                                                                 
@@ -6021,7 +6021,7 @@ cat.
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3152                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -6044,7 +6044,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3152                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3153                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -6067,7 +6067,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3153                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3154                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -6090,7 +6090,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3154                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3155                                </pre><pre class="frame">There are many objects here.                                                    
                                                                                 
                                                                                 
@@ -6113,7 +6113,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3155                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -6136,7 +6136,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                </pre><pre class="frame">&quot;For you, esteemed lady; only 89 zorkmids for this potion called 50 oran.&quot;  Z -<span class="cur" style="color:#c8c8c8"> </span>
 an uncursed potion called 50 oran (unpaid, 89 zorkmids).--More--                
                                                                                 
@@ -6159,7 +6159,7 @@ an uncursed potion called 50 oran (unpaid, 89 zorkmids).--More--
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                </pre><pre class="frame">&quot;For you, honored lady; only 267 zorkmids for this potion called 150 swirl.&quot;--M<span class="cur" style="color:#c8c8c8">o</span>
 re--                                                                            
                                                                                 
@@ -6182,7 +6182,7 @@ re--
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -6205,7 +6205,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3156                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                </pre><pre class="frame">Your wallet is empty, but you have 730 zorkmids stashed away in your pack.  You<span class="cur" style="color:#c8c8c8"> </span>
 have 730 zorkmids credit at Abitibi&#x27;s general store.--More--                    
                                                                                 
@@ -6228,7 +6228,7 @@ have 730 zorkmids credit at Abitibi&#x27;s general store.--More--
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                </pre><pre class="frame">You owe Abitibi 756 zorkmids.                                                   
                                                                                 
                                                                                 
@@ -6251,7 +6251,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                </pre><pre class="frame">What do you want to drop? [abd-hjln-puvxCEG-KV-XZ or ?*] <span class="cur" style="color:#c8c8c8"> </span>                      
                                                                                 
                                                                                 
@@ -6274,7 +6274,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                </pre><pre class="frame">You drop an uncursed potion called 50 oran (unpaid, 89 zorkmids).               
                                                                                 
                                                                                 
@@ -6297,7 +6297,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3157                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3158                                </pre><pre class="frame key">The price is deducted from your credit.  You bought a wand called 1520 curv for<span class="cur" style="color:#c8c8c8"> </span>
 267 gold pieces.  The price is deducted from your credit.--More--               
                                                                                 
@@ -6320,7 +6320,7 @@ Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3158                                
                         <span style="color:#c89a4f">└──</span>         <span style="color:#c89a4f">───</span>          <span style="color:#c89a4f">──────┘</span>      <span style="color:#c89a4f">└──────┘</span>          
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero           the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
+[<span style="color:#000000;background:#c8c8c8">Beginnerplayer the Sightseer  </span>] St:10 Dx:10 Co:17 In:16 Wi:9 Ch:13 Neutral     
 Dlvl:5 $:0 HP:48(48) Pw:17(17) AC:10 Xp:5 T:3158                                </pre><p class="cap">A bag with gold in it counts as credit in a shop, and a pet can carry the bag out and back.</p></div>
 ```
 
@@ -6409,7 +6409,7 @@ Dipping rusts an ordinary long sword a little each time, but Excalibur comes bac
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
+[<span style="color:#000000;background:#c8c8c8">Rschaff the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8252                           </pre><pre class="frame paper">Dip an uncursed very rusty long sword into the fountain? [yn] (n) <span class="cur" style="color:#c8c8c8"> </span>             
                                                                                 
                                                                                 
@@ -6432,7 +6432,7 @@ Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8252                           
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
+[<span style="color:#000000;background:#c8c8c8">Rschaff the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8252                           </pre><pre class="frame paper">From the murky depths, a hand reaches up to bless the sword.  As the hand retrea
 ts, the fountain disappears!                                                    
                                                                                 
@@ -6455,7 +6455,7 @@ ts, the fountain disappears!
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
+[<span style="color:#000000;background:#c8c8c8">Rschaff the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           </pre><pre class="frame">There is nothing here to pick up.                                               
                                                                                 
                                                                                 
@@ -6478,7 +6478,7 @@ Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
+[<span style="color:#000000;background:#c8c8c8">Rschaff the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           </pre><pre class="frame key">                                                                                
                                                                                 
                                                                                 
@@ -6501,7 +6501,7 @@ Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero    the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
+[<span style="color:#000000;background:#c8c8c8">Rschaff the Fighter           </span>] St:25 Dx:14 Co:18 In:7 Wi:11 Ch:8 Lawful S:1029
 Dlvl:9 $:0 HP:81(81) Pw:40(40) AC:-5 Xp:8/2428 T:8253                           </pre><p class="cap">A lawful hero of level 5 or more dips a long sword in a fountain.</p></div>
 ```
 
@@ -6579,7 +6579,7 @@ If the guard catches you, he asks your name. Say “Croesus” only if you have 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? E<span class="cur" style="color:#c8c8c8"> </span>                                  
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6602,7 +6602,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? El<span class="cur" style="color:#c8c8c8"> </span>                                 
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6625,7 +6625,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? Elbe<span class="cur" style="color:#c8c8c8"> </span>                               
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6648,7 +6648,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? Elber<span class="cur" style="color:#c8c8c8"> </span>                              
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6671,7 +6671,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? Elberet<span class="cur" style="color:#c8c8c8"> </span>                            
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6694,7 +6694,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">What do you want to write in the dust here? Elbereth<span class="cur" style="color:#c8c8c8"> </span>                           
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6717,7 +6717,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3098                             </pre><pre class="frame">                                                                                
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6740,7 +6740,7 @@ Dlvl:3 <span style="color:#ffff00">$:2800</span> <span style="color:#00cd00">HP:
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler        </span>     ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 $:2800 <span style="color:#00cd00">HP:20</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3099                             </pre><pre class="frame">You continue digging.  You hit the rock with all your might.  The kobold turns <span class="cur" style="color:#c8c8c8">t</span>
 o flee.  Suddenly one of the Vault&#x27;s guards enters!  You stop digging.--More--  
              ┌──────────┐                ┌─────┐                                
@@ -6763,7 +6763,7 @@ o flee.  Suddenly one of the Vault&#x27;s guards enters!  You stop digging.--Mor
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler          </span>   ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler          </span>   ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 $:2800 <span style="color:#00cd00">HP:21</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3103                             </pre><pre class="frame paper key">&quot;Hello stranger, who are you?&quot; - <span class="cur" style="color:#c8c8c8"> </span>                                              
                                                                                 
              ┌──────────┐                ┌─────┐                                
@@ -6786,7 +6786,7 @@ Dlvl:3 $:2800 <span style="color:#00cd00">HP:21</span>(23) Pw:7(7) AC:5 Xp:2/23 
   └──┘                                   │<span style="color:#7f7f7f">··</span><span style="color:#5c5cff">`</span><span style="color:#7f7f7f">··</span>·#####           │<span style="color:#7f7f7f">·</span>)<span style="color:#00cdcd">)</span><span style="color:#cdcd00">[</span><span style="color:#00cdcd">))</span><span style="color:#cdcd00">)</span>│       
                                          └──<span style="color:#cdcd00">#</span>──┘                 ───────┘       
                                            ##                                   
-[<span style="color:#000000;background:#00cd00">Hero  the Rambler          </span>   ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
+[<span style="color:#000000;background:#00cd00">Walls the Rambler          </span>   ] St:11 Dx:10 Co:18 In:12 Wi:8 Ch:14 Neutral     
 Dlvl:3 $:2800 <span style="color:#00cd00">HP:21</span>(23) Pw:7(7) AC:5 Xp:2/23 T:3103                             </pre><p class="cap">A vault dug into with Elbereth underfoot: the guard arrives and asks who you are.</p></div>
 ```
 
@@ -6914,7 +6914,7 @@ Offering a fresh corpse on another god's altar starts a contest instead. You win
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame"># <span class="cur" style="color:#c8c8c8"> </span>                                                                             
                                                                                 
                                                          ----------             
@@ -6937,7 +6937,7 @@ Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame"># o<span class="cur" style="color:#c8c8c8"> </span>                                                                            
                                                                                 
                                                          ----------             
@@ -6960,7 +6960,7 @@ Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame"># of<span class="cur" style="color:#c8c8c8">f</span>er                                                                         
                                                                                 
                                                          ----------             
@@ -6983,7 +6983,7 @@ Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame">What do you want to sacrifice? [Z or ?*] <span class="cur" style="color:#c8c8c8"> </span>                                      
                                                                                 
                                                          ----------             
@@ -7006,7 +7006,7 @@ Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame paper">Your sacrifice is consumed in a flash of light!  You sense a conflict between T<span class="cur" style="color:#c8c8c8">y</span>
 r and Loki.--More--                                                             
                                                          ----------             
@@ -7029,7 +7029,7 @@ r and Loki.--More--
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837 <span style="color:#f2e04a">Burdened</span>                     </pre><pre class="frame paper key">You feel the power of Tyr increase.  The altar glows white.  Your movements are<span class="cur" style="color:#c8c8c8"> </span>
 now unencumbered.--More--                                                       
                                                          ----------             
@@ -7052,7 +7052,7 @@ now unencumbered.--More--
    |<span style="color:#9a9ab5">...</span>.#    |.............|        |<span style="color:#9a9ab5">..........</span>|                                
    -----     ---------------        ------------                                
                                                                                 
-[<span style="color:#000000;background:#4fb85a">Hero   the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
+[<span style="color:#000000;background:#4fb85a">Hugbox the Fighter  </span>          ] St:13 Dx:17 Co:16 In:10 Wi:9 Ch:9 Lawful       
 Dlvl:9 $:388 <span style="color:#4fb85a">HP:48</span>(69) Pw:11(11) AC:-1 Xp:7 T:5837                              </pre><p class="cap">Offering a corpse on a cross-aligned altar and winning the conflict: the god&#x27;s power increases and the altar glows white, a change of ownership.</p></div>
 ```
 
@@ -7832,7 +7832,7 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame">                                                                                
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7855,7 +7855,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame">What do you want to use or apply? [bklvBU or ?*] <span class="cur" style="color:#c8c8c8"> </span>                              
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7878,7 +7878,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame">                                                                                
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7901,7 +7901,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame"># <span class="cur" style="color:#c8c8c8"> </span>                                                                             
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7924,7 +7924,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame"># p<span class="cur" style="color:#c8c8c8">r</span>ay                                                                          
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7947,7 +7947,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame">Are you sure you want to pray? [yn] (n) <span class="cur" style="color:#c8c8c8"> </span>                                       
                                                                                 
                            ┌─────┐           ┌────────┐                         
@@ -7970,7 +7970,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        </pre><pre class="frame">You begin praying to Tyr.  You are surrounded by a shimmering light.  You finis<span class="cur" style="color:#c8c8c8">h</span>
  your prayer.--More--                                                           
                            ┌─────┐           ┌────────┐                         
@@ -7993,7 +7993,7 @@ Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11705                        
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11708                        </pre><pre class="frame paper key">The potions on the altar glow light blue for a moment.  You feel that Tyr is wel
 l-pleased.  You feel in good health again.                                      
                            ┌─────┐           ┌────────┐                         
@@ -8016,7 +8016,7 @@ l-pleased.  You feel in good health again.
                            ##########0 0#####################                   
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Fighter             </span>] St:25 Dx:14 Co:18 In:8 Wi:13 Ch:7 Lawful       
 Dlvl:5 $:102 HP:94(94) Pw:24(24) AC:-3 Xp:9/4778 T:11708                        </pre><p class="cap">Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.</p></div>
 ```
 
@@ -8113,7 +8113,7 @@ Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of c
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? <span class="cur" style="color:#c8c8c8"> </span>                                     
                                                                                 
                                                                                 
@@ -8136,7 +8136,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? ma<span class="cur" style="color:#c8c8c8"> </span>                                   
                                                                                 
                                                                                 
@@ -8159,7 +8159,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magi<span class="cur" style="color:#c8c8c8"> </span>                                 
                                                                                 
                                                                                 
@@ -8182,7 +8182,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic<span class="cur" style="color:#c8c8c8"> </span>                                
                                                                                 
                                                                                 
@@ -8205,7 +8205,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic ma<span class="cur" style="color:#c8c8c8"> </span>                             
                                                                                 
                                                                                 
@@ -8228,7 +8228,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic map<span class="cur" style="color:#c8c8c8"> </span>                            
                                                                                 
                                                                                 
@@ -8251,7 +8251,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic mapp<span class="cur" style="color:#c8c8c8"> </span>                           
                                                                                 
                                                                                 
@@ -8274,7 +8274,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic mappi<span class="cur" style="color:#c8c8c8"> </span>                          
                                                                                 
                                                                                 
@@ -8297,7 +8297,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What type of scroll do you want to write? magic mappin<span class="cur" style="color:#c8c8c8"> </span>                         
                                                                                 
                                                                                 
@@ -8320,7 +8320,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame paper">What type of scroll do you want to write? magic mapping<span class="cur" style="color:#c8c8c8"> </span>                        
                                                                                 
                                                                                 
@@ -8343,7 +8343,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">i - an uncursed scroll of magic mapping.                                        
                                                                                 
                                                                                 
@@ -8366,7 +8366,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame">What do you want to read? [adi or ?*] <span class="cur" style="color:#c8c8c8"> </span>                                         
                                                                                 
                                                                                 
@@ -8389,7 +8389,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               </pre><pre class="frame paper key">As you read the scroll, it disappears.  A map coalesces in your mind!           
                                                                                 
                                                                                 
@@ -8412,7 +8412,7 @@ Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40244 Fly               
  <span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│}─</span><span style="color:#9a9ab5">···</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">···</span><span style="color:#e0554f">│}}└───┘</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">└────────────────────┘</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">──────┴─────┘</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span>  
  <span style="color:#e0554f">│</span><span style="color:#9a9ab5">·······</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">···</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">···</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">··</span><span style="color:#e0554f">}</span><span style="color:#9a9ab5">··</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">········</span><span style="color:#e0554f">}</span><span style="color:#9a9ab5">········································</span><span style="color:#e0554f">│</span><span style="color:#9a9ab5">·</span><span style="color:#e0554f">│</span>  
  <span style="color:#e0554f">└───────┴───┴───┴─┴─────┴─────────────────────────────────────────────────┴─┘</span>  
-[<span style="color:#000000;background:#c8c8c8">Hero  the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
+[<span style="color:#000000;background:#c8c8c8">Eol01 the Traveler            </span>] St:18/01 Dx:18 Co:18 In:18 Wi:18 Ch:18 Neutral 
 Dlvl:41 $:0 HP:165(165) Pw:71(71) AC:-33 Xp:17/672396 T:40245 Fly               </pre><p class="cap">The hero writes magic mapping on a blank scroll, then reads it. The map fills in.</p></div>
 ```
 
@@ -8528,7 +8528,7 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24378                  </pre><pre class="frame">                                                                                
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8551,7 +8551,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24378                  </pre><pre class="frame">                                                                                
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8574,7 +8574,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24379                  </pre><pre class="frame">You see here an uncursed unlocked chest containing 95 items.                    
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8597,7 +8597,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24380                  </pre><pre class="frame paper">f - an uncursed wand called polymorph.                                          
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8620,7 +8620,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24380                  </pre><pre class="frame">                                                                                
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8643,7 +8643,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24381                  </pre><pre class="frame">What do you want to zap? [fgwxJKRTZ or ?*] <span class="cur" style="color:#c8c8c8"> </span>                                    
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8666,7 +8666,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24381                  </pre><pre class="frame">In what direction? <span class="cur" style="color:#c8c8c8"> </span>                                                            
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8689,7 +8689,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24381                  </pre><pre class="frame paper">You feel shuddering vibrations.                                                 
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8712,7 +8712,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24381                  </pre><pre class="frame">                                                                                
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8735,7 +8735,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24382                  </pre><pre class="frame key">                                                                                
                                                                                 
                            <span style="color:#ffff00">$</span>           ┌─────────┐     ┌──────┐        ┌──┐     
@@ -8758,7 +8758,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
   <span style="color:#00cd00">*</span>                               │<span style="color:#7f7f7f">···</span>│#     │<span style="color:#7f7f7f">·</span>&lt;<span style="color:#7f7f7f">··</span>│         │<span style="color:#00cd00">%</span><span style="color:#7f7f7f">·········</span>│        
           <span style="color:#00cd00">*</span>                       └───┘      └────┘   <span style="color:#ffff00">$</span>     └───────<span style="color:#cdcd00">+</span>──┘        
                                                                                 
-[<span style="color:#000000;background:#00ff00">Hero    the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
+[<span style="color:#000000;background:#00ff00">MrSnide the Priestess         </span>] <span style="color:#5c5cff">St:25</span> <span style="color:#00cdcd">Dx:17</span> <span style="color:#00cdcd">Co:17</span> <span style="color:#ff0000">In:8</span> <span style="color:#00cdcd">Wi:18</span> <span style="color:#00cd00">Ch:16</span> Lawful S:929
 Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:128</span><span style="color:#00cd00">(128)</span> <span style="color:#00ffff">Pw:166</span><span style="color:#00cdcd">(166)</span> AC:-9 <span style="color:#00cdcd">Xp:12</span>/21677 T:24382                  </pre><p class="cap">Items dropped in a pile, then a wand of polymorph zapped down at them.</p></div>
 ```
 
@@ -9078,7 +9078,7 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32908 Fly                       </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -9101,7 +9101,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32908 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       </pre><pre class="frame">The door opens.                                                                 
                                                                                 
                                                                                 
@@ -9124,7 +9124,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       </pre><pre class="frame paper">A lit field surrounds you!  Ashikaga Takauji picks up a tsurugi named the Tsurug
 i of Muramasa.                                                                  
                                                                                 
@@ -9147,7 +9147,7 @@ i of Muramasa.
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       </pre><pre class="frame">In what direction? <span class="cur" style="color:#c8c8c8"> </span>                                                            
                                                                                 
                                                                                 
@@ -9170,7 +9170,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       </pre><pre class="frame paper">You kill Ashikaga Takauji!--More--<span class="cur" style="color:#c8c8c8"> </span>                                             
                                                                                 
                                                                                 
@@ -9193,7 +9193,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       </pre><pre class="frame">The kunoichi zaps a wand of fire!  The bolt of fire whizzes by you!  The bolt of
  fire bounces!                                                                  
                                                                                 
@@ -9216,7 +9216,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32909 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32910 Fly                       </pre><pre class="frame">The kunoichi picks up a tsurugi named the Tsurugi of Muramasa.                  
                                                                                 
                                                                                 
@@ -9239,7 +9239,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32910 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32910 Fly                       </pre><pre class="frame">                                                                                
                                                                                 
                                                                                 
@@ -9262,7 +9262,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32910 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       </pre><pre class="frame">You hit the kunoichi!  You hit the kunoichi!--More--<span class="cur" style="color:#c8c8c8"> </span>                           
                                                                                 
                                                                                 
@@ -9285,7 +9285,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       </pre><pre class="frame">The kunoichi tries to wield a tsurugi named the Tsurugi of Muramasa.--More--<span class="cur" style="color:#c8c8c8"> </span>   
                                                                                 
                                                                                 
@@ -9308,7 +9308,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       </pre><pre class="frame key">The kunoichi&#x27;s katana is welded to her hand!                                    
                                                                                 
                                                                                 
@@ -9331,7 +9331,7 @@ Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32911 Fly                       
                                                                                 
                                                                                 
                                                                                 
-[<span style="color:#000000;background:#c8c8c8">Hero       the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
+[<span style="color:#000000;background:#c8c8c8">KnightLite the Ryoshu         </span>] St:18 Dx:18 Co:18 In:9 Wi:13 Ch:8 Lawful       
 Home 5 $:0 HP:178(178) Pw:56(56) AC:-18 Xp:15 T:32912 Fly                       </pre><p class="cap">A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level.</p></div>
 ```
 
