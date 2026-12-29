@@ -59,7 +59,7 @@ add('potion', {
     'fruit juice': 'Quaff: tastes like fruit juice.',
     'acid': 'Quaff: "This burns!" It also cures stoning.',
     'oil': 'Apply it lit to throw as a fire bomb, or to fuel a lamp.',
-    'water': 'A clear potion. Uncursed water does nothing. Holy water blesses what you dip into it.',
+    'water': 'Uncursed water does nothing. Holy water blesses what you dip into it.',
 })
 add('wand', {
     'light': 'Engrave: the room lights up and the wand is identified.',
@@ -110,8 +110,8 @@ add('amulet', {
     'amulet of flying': 'Put on: you can fly.',
 })
 add('armor', {
-    'cornuthaum': 'A conical hat. Helps a Wizard see further; others lose Charisma.',
-    'dunce cap': 'A conical hat. It sticks to your head and sets Intelligence and Wisdom to 6.',
+    'cornuthaum': 'Helps a Wizard see further; others lose Charisma.',
+    'dunce cap': 'It sticks to your head and sets Intelligence and Wisdom to 6.',
     'helm of brilliance': 'Worn: Intelligence and Wisdom change by its enchantment.',
     'helm of opposite alignment': 'Worn: "Your mind oscillates briefly." It curses itself and flips your alignment.',
     'helm of telepathy': 'Blind, you sense monsters.',
@@ -153,9 +153,9 @@ add('tool', {
     'drum of earthquake': 'Apply it: the ground shakes.',
 })
 add('gem', {
-    'luckstone': 'A gray stone. Carrying it keeps your luck from fading.',
-    'loadstone': 'A gray stone. Very heavy, and a cursed one cannot be dropped. Kick it to test.',
-    'touchstone': 'A gray stone. Rub gems on it to tell real ones from glass.',
-    'flint': 'A gray stone. Light, and good sling ammunition.',
+    'luckstone': 'Carrying it keeps your luck from fading.',
+    'loadstone': 'Very heavy, and a cursed one cannot be dropped. Kick it to test.',
+    'touchstone': 'Rub gems on it to tell real ones from glass.',
+    'flint': 'Light, and good sling ammunition.',
 })
 SCHOOLS = {}  # filled by the build from the C constants
