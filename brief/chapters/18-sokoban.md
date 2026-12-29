@@ -49,7 +49,7 @@ Cross-check: Companion 3b089ac, lines 7140–7179. -->
   topten.c:446) — affects the "Sokoban completion" achievement
 -->
 
-Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#sokoban-costs-luck)), and flying or levitating does not carry you over a pit.
+Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#what-changes-luck)), and flying or levitating does not carry you over a pit.
 
 > *Solutions originally compiled by Boudewijn Waijers, with
 > contributions by Jukka Lahtinen and others, for the steelypips.org

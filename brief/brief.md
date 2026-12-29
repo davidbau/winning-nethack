@@ -3397,10 +3397,9 @@ Down:
 - Killing a peaceful: -1 half of the time. Killing a peaceful human as a lawful or neutral hero is murder: -2 more, and you lose telepathy ("You murderer!").
 - Breaking a mirror: -2.
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
+- Breaking a Sokoban rule: -1 each time. That means squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one.
 
-### Sokoban costs Luck {#sokoban-costs-luck}
-
-Each breach of the rules costs 1 Luck: squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one. Each point wears off in 600 turns, unless you carry a luckstone that is not blessed.
+Bad Luck wears off by one point every 600 turns, unless you carry a luckstone that is not blessed.
 
 ### Knowing your Luck {#knowing-your-luck}
 
@@ -3894,7 +3893,7 @@ Cross-check: Companion 3b089ac, lines 7140–7179. -->
   topten.c:446) — affects the "Sokoban completion" achievement
 -->
 
-Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#sokoban-costs-luck)), and flying or levitating does not carry you over a pit.
+Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#what-changes-luck)), and flying or levitating does not carry you over a pit.
 
 > *Solutions originally compiled by Boudewijn Waijers, with
 > contributions by Jukka Lahtinen and others, for the steelypips.org
