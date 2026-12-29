@@ -1,0 +1,649 @@
+{
+ "cohort": {
+  "strong": {
+   "games": 546,
+   "accounts": 212,
+   "observed_turns": 3760514,
+   "median_game_turns": 48005.0,
+   "ascended": 281,
+   "near": 265
+  },
+  "ordinary": {
+   "games": 656,
+   "accounts": 233,
+   "observed_turns": 3371218,
+   "median_game_turns": 7959.0,
+   "ascended": 0,
+   "near": 0
+  }
+ },
+ "hallu": {
+  "strong": {
+   "games": 546,
+   "games_hallu": 155,
+   "pct_hallu": 28.4,
+   "accounts_hallu": 86,
+   "hallu_turns_per_game": {
+    "n": 155,
+    "q1": 2.0,
+    "median": 4,
+    "q3": 9.0,
+    "max": 60,
+    "sum": 1100
+   },
+   "hallu_runs_per_game": {
+    "n": 155,
+    "q1": 1.0,
+    "median": 1,
+    "q3": 2.5,
+    "max": 16,
+    "sum": 367
+   },
+   "hallu_turns": 1100,
+   "stun_turns": 4381,
+   "conf_turns": 4889,
+   "obs_turns": 3760514,
+   "pet_kills_by_state": {
+    "Conf/Stun": 11,
+    "none": 29
+   },
+   "pet_kills_no_ranged_context": {
+    "Conf/Stun": 6,
+    "none": 7
+   },
+   "pet_kill_games": 30,
+   "really_prompts": {
+    "none": 6
+   },
+   "yelp_after_hit": {
+    "none": 155,
+    "Conf/Stun": 4
+   },
+   "sad_feelings": 272,
+   "examples": [
+    {
+     "x": "You kill the poor little dog!",
+     "ctx": [
+      "The little dog growls!"
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder...",
+      "You feel incredibly sick."
+     ],
+     "fl": [
+      "Conf",
+      "Stun"
+     ]
+    },
+    {
+     "x": "You kill the poor gremlin!",
+     "ctx": [
+      "The magic-absorbing blade scares the gremlin!",
+      "The vampire bat misses the gremlin.",
+      "The vampire bat bites the gremlin."
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder...",
+      "You activated a magic portal!"
+     ],
+     "fl": [
+      "Stun"
+     ]
+    },
+    {
+     "x": "You kill the poor owlbear!",
+     "ctx": [
+      "The owlbear roars!"
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder...",
+      "What do you want to use or apply? [bh-lvwIJNZ or ?*]"
+     ],
+     "fl": [
+      "Conf"
+     ]
+    },
+    {
+     "x": "You kill poor invisible Flump!",
+     "ctx": [
+      "The invisible Flump yowls!",
+      "You hit the invisible Flump!",
+      "The invisible Flump yowls!"
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder...",
+      "What do you want to use or apply? [flmozXY or ?*]"
+     ],
+     "fl": [
+      "Stun"
+     ]
+    },
+    {
+     "x": "You kill the poor giant beetle!",
+     "ctx": [
+      "Lightning strikes the giant beetle!",
+      "The massive hammer hits!",
+      "peaceful invisible pit fiend"
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder...",
+      "The warg misses the fire ant."
+     ],
+     "fl": [
+      "Conf"
+     ]
+    },
+    {
+     "x": "You kill the poor little dog!",
+     "ctx": [
+      "The little dog yelps!",
+      "You stagger...",
+      "You miss the yellow mold."
+     ],
+     "nxt": [
+      "Welcome to experience level 2.",
+      "You hear the rumble of distant thunder..."
+     ],
+     "fl": [
+      "Stun"
+     ]
+    }
+   ],
+   "thunder_applause_hallu_msg": 0
+  },
+  "ordinary": {
+   "games": 656,
+   "games_hallu": 107,
+   "pct_hallu": 16.3,
+   "accounts_hallu": 66,
+   "hallu_turns_per_game": {
+    "n": 107,
+    "q1": 4.0,
+    "median": 11,
+    "q3": 26.0,
+    "max": 198,
+    "sum": 2395
+   },
+   "hallu_runs_per_game": {
+    "n": 107,
+    "q1": 1.0,
+    "median": 1,
+    "q3": 2.0,
+    "max": 7,
+    "sum": 189
+   },
+   "hallu_turns": 2395,
+   "stun_turns": 985,
+   "conf_turns": 1550,
+   "obs_turns": 3371218,
+   "pet_kills_by_state": {
+    "none": 12,
+    "Conf/Stun": 1,
+    "Hallu": 1
+   },
+   "pet_kills_no_ranged_context": {
+    "Conf/Stun": 1,
+    "Hallu": 1
+   },
+   "pet_kill_games": 13,
+   "really_prompts": {
+    "none": 9
+   },
+   "yelp_after_hit": {
+    "none": 132,
+    "Hallu": 3,
+    "Conf/Stun": 7
+   },
+   "sad_feelings": 44,
+   "examples": [
+    {
+     "x": "You kill the poor kitten!",
+     "ctx": [
+      "The kitten yowls!"
+     ],
+     "nxt": [
+      "You hear the rumble of distant thunder..."
+     ],
+     "fl": [
+      "Stun"
+     ]
+    },
+    {
+     "x": "You kill the poor Totoro!",
+     "ctx": [
+      "The rock troll oinks!"
+     ],
+     "nxt": [
+      "You hear the studio audience applaud!"
+     ],
+     "fl": [
+      "Hallu"
+     ]
+    }
+   ],
+   "thunder_applause_hallu_msg": 2
+  }
+ },
+ "conflict": {
+  "final_inventory": {
+   "ascended": {
+    "n": 281,
+    "accounts": 104,
+    "conflict": 203,
+    "pct": 72.2,
+    "worn": 105,
+    "pct_worn": 37.4
+   },
+   "near": {
+    "n": 166,
+    "accounts": 108,
+    "conflict": 53,
+    "pct": 31.9,
+    "worn": 26,
+    "pct_worn": 15.7
+   },
+   "strong": {
+    "n": 447,
+    "conflict": 256,
+    "pct": 57.3,
+    "worn": 131,
+    "pct_worn": 29.3
+   }
+  },
+  "recorded_use": {
+   "strong": {
+    "games": 546,
+    "games_with_episode": 111,
+    "pct_games": 20.3,
+    "accounts": 60,
+    "episodes": 334,
+    "episodes_per_game": {
+     "n": 111,
+     "q1": 1.0,
+     "median": 2,
+     "q3": 4.0,
+     "max": 13,
+     "sum": 334
+    },
+    "duration": {
+     "n": 334,
+     "q1": 40.0,
+     "median": 121.0,
+     "q3": 294.75,
+     "max": 10703,
+     "sum": 102427
+    },
+    "pct_le_100": 44.9,
+    "pct_ge_1000": 4.5,
+    "still_worn_at_end": 56,
+    "where": {
+     "Dlvl 25-60": 157,
+     "Elemental Planes (status reads Dlvl 1, XL 15+)": 52,
+     "Astral Plane": 45,
+     "Dlvl 11-24": 29,
+     "Dlvl 2-10": 14,
+     "Fort Ludios": 13,
+     "unknown": 12,
+     "Home 1": 4,
+     "Home 5": 3,
+     "Home 6": 2,
+     "Home 3": 2,
+     "Home 4": 1
+    },
+    "mvm_inside": 70550,
+    "turns_inside": 102427,
+    "mvm_per_100_inside": 68.88,
+    "mvm_per_100_outside": 2.49,
+    "pct_episodes_ge5_fights": 91.6,
+    "pct_episodes_zero_fights": 5.4,
+    "pet_kill_msgs_inside": 4,
+    "sad_feelings_inside": 57,
+    "form": {
+     "of": 316,
+     "called": 18
+    },
+    "samples": [
+     "The baluchitherium hits the red dragon.",
+     "The silver dragon bites the gremlin.",
+     "The genetic engineer misses the disenchanter.",
+     "The steam vortex misses the fog cloud.",
+     "The steam vortex misses the djinni."
+    ],
+    "unidentified_wears": {
+     "n": 58,
+     "duration": {
+      "n": 58,
+      "q1": 1.0,
+      "median": 40.0,
+      "q3": 275.5,
+      "max": 14563,
+      "sum": 52194
+     },
+     "pct_le_20": 43.1,
+     "short_with_fights": 5,
+     "labelled_with_price": 1
+    },
+    "first_seen_form": {
+     "of": 172,
+     "called": 11
+    },
+    "call_conflict": [
+     "conflict",
+     "Conflict?",
+     "conflict",
+     "conflict",
+     "conflict",
+     "conflict?",
+     "conflict",
+     "conflict",
+     "conflict"
+    ],
+    "call_conflict_negated": [],
+    "call_conflict_games": 9,
+    "sad_per_100_inside": 0.056,
+    "sad_per_100_outside": 0.0059
+   },
+   "ordinary": {
+    "games": 656,
+    "games_with_episode": 8,
+    "pct_games": 1.2,
+    "accounts": 7,
+    "episodes": 11,
+    "episodes_per_game": {
+     "n": 8,
+     "q1": 1.0,
+     "median": 1.0,
+     "q3": 1.25,
+     "max": 3,
+     "sum": 11
+    },
+    "duration": {
+     "n": 11,
+     "q1": 8.0,
+     "median": 24,
+     "q3": 356.0,
+     "max": 4222,
+     "sum": 6176
+    },
+    "pct_le_100": 54.5,
+    "pct_ge_1000": 9.1,
+    "still_worn_at_end": 1,
+    "where": {
+     "Dlvl 2-10": 11
+    },
+    "mvm_inside": 171,
+    "turns_inside": 6176,
+    "mvm_per_100_inside": 2.77,
+    "mvm_per_100_outside": 1.578,
+    "pct_episodes_ge5_fights": 45.5,
+    "pct_episodes_zero_fights": 45.5,
+    "pet_kill_msgs_inside": 0,
+    "sad_feelings_inside": 0,
+    "form": {
+     "of": 9,
+     "called": 2
+    },
+    "samples": [
+     "The sleep ray hits the gnome.",
+     "The gnome misses the kobold shaman.",
+     "The gnome misses the gnome.",
+     "The jackal misses the jackal.",
+     "The water moccasin misses the water moccasin."
+    ],
+    "unidentified_wears": {
+     "n": 24,
+     "duration": {
+      "n": 24,
+      "q1": 2.0,
+      "median": 273.0,
+      "q3": 1157.75,
+      "max": 7195,
+      "sum": 22776
+     },
+     "pct_le_20": 45.8,
+     "short_with_fights": 0,
+     "labelled_with_price": 7
+    },
+    "first_seen_form": {
+     "of": 16,
+     "called": 3
+    },
+    "call_conflict": [
+     "conflict?",
+     "conflict?",
+     "conflict"
+    ],
+    "call_conflict_negated": [
+     "agate 300 !conflict",
+     "pearl 300 !conflict",
+     "pearl 300 !conflict"
+    ],
+    "call_conflict_games": 1,
+    "sad_per_100_inside": 0.0,
+    "sad_per_100_outside": 0.0013
+   }
+  }
+ },
+ "jelly": {
+  "strong": {
+   "games": 546,
+   "blue_jelly_deaths": 0,
+   "pct_deaths": 0.0,
+   "jelly_family_deaths": 0,
+   "death_roles": {},
+   "death_xl": [],
+   "cold_hits": 19,
+   "cold_games": 12,
+   "chill_hits": 105,
+   "chill_games": 48,
+   "cold_per_10k_turns": 0.05,
+   "chill_per_10k_turns": 0.28,
+   "cold_hit_roles": {
+    "Hea": 1,
+    "Bar": 1,
+    "Ran": 2,
+    "Wiz": 3,
+    "Sam": 1,
+    "Kni": 4,
+    "Mon": 2,
+    "Pri": 3,
+    "Arc": 2
+   },
+   "pct_cold_after_you_hit_or_miss": 89.5,
+   "pct_cold_after_miss": 5.3,
+   "hp_loss": {
+    "n": 6,
+    "q1": 14.0,
+    "median": 21.0,
+    "q3": 26.5,
+    "max": 27,
+    "sum": 117
+   },
+   "mon_games": 32,
+   "games_by_role": {
+    "Wiz": 87,
+    "Mon": 32,
+    "Rog": 37,
+    "Bar": 44,
+    "Ran": 24,
+    "Hea": 22,
+    "Sam": 39,
+    "Cav": 21,
+    "Arc": 27,
+    "Val": 109,
+    "Kni": 30,
+    "Tou": 44,
+    "Pri": 30
+   },
+   "cold_pct_of_passive_hits": 15.3,
+   "death_texts": []
+  },
+  "ordinary": {
+   "games": 656,
+   "blue_jelly_deaths": 6,
+   "pct_deaths": 0.9,
+   "jelly_family_deaths": 15,
+   "death_roles": {
+    "Bar": 1,
+    "Arc": 3,
+    "Mon": 1,
+    "Tou": 1
+   },
+   "death_xl": [
+    "7",
+    "8",
+    "14",
+    "8",
+    "7",
+    "5"
+   ],
+   "cold_hits": 94,
+   "cold_games": 24,
+   "chill_hits": 45,
+   "chill_games": 19,
+   "cold_per_10k_turns": 0.28,
+   "chill_per_10k_turns": 0.13,
+   "cold_hit_roles": {
+    "Arc": 30,
+    "Sam": 19,
+    "Rog": 19,
+    "Pri": 7,
+    "Hea": 3,
+    "Wiz": 3,
+    "Mon": 12,
+    "Ran": 1
+   },
+   "pct_cold_after_you_hit_or_miss": 85.1,
+   "pct_cold_after_miss": 8.5,
+   "hp_loss": {
+    "n": 43,
+    "q1": 14.5,
+    "median": 18,
+    "q3": 21.5,
+    "max": 49,
+    "sum": 787
+   },
+   "mon_games": 23,
+   "games_by_role": {
+    "Arc": 79,
+    "Wiz": 170,
+    "Pri": 60,
+    "Rog": 47,
+    "Tou": 63,
+    "Bar": 39,
+    "Sam": 28,
+    "Ran": 26,
+    "Val": 94,
+    "Cav": 5,
+    "Mon": 23,
+    "Hea": 12,
+    "Kni": 10
+   },
+   "cold_pct_of_passive_hits": 67.6,
+   "death_texts": [
+    "killed by a blue jelly",
+    "killed by a blue jelly",
+    "killed by a blue jelly",
+    "killed by a blue jelly",
+    "killed by a blue jelly",
+    "killed by a blue jelly"
+   ]
+  },
+  "strong_dumplog_blue_jelly_kills": {
+   "n": 448,
+   "games_with_kill": 431,
+   "pct": 96.2,
+   "kills": {
+    "n": 431,
+    "q1": 3.0,
+    "median": 5,
+    "q3": 8.0,
+    "max": 108,
+    "sum": 2902
+   }
+  },
+  "all_xlog": {
+   "games": 17498,
+   "accounts": 1409,
+   "blue_jelly_deaths": 64,
+   "accounts_dead": 57,
+   "pct": 0.4,
+   "texts": {
+    "killed by a blue jelly": 62,
+    "killed by a hallucinogen-distorted blue jelly": 2
+   },
+   "by_role": {
+    "Arc": {
+     "games": 1434,
+     "deaths": 2,
+     "pct": 0.1
+    },
+    "Bar": {
+     "games": 1165,
+     "deaths": 10,
+     "pct": 0.9
+    },
+    "Cav": {
+     "games": 317,
+     "deaths": 2,
+     "pct": 0.6
+    },
+    "Hea": {
+     "games": 613,
+     "deaths": 3,
+     "pct": 0.5
+    },
+    "Kni": {
+     "games": 853,
+     "deaths": 4,
+     "pct": 0.5
+    },
+    "Mon": {
+     "games": 744,
+     "deaths": 15,
+     "pct": 2.0
+    },
+    "Pri": {
+     "games": 920,
+     "deaths": 7,
+     "pct": 0.8
+    },
+    "Ran": {
+     "games": 580,
+     "deaths": 2,
+     "pct": 0.3
+    },
+    "Rog": {
+     "games": 1041,
+     "deaths": 1,
+     "pct": 0.1
+    },
+    "Sam": {
+     "games": 792,
+     "deaths": 3,
+     "pct": 0.4
+    },
+    "Tou": {
+     "games": 995,
+     "deaths": 2,
+     "pct": 0.2
+    },
+    "Val": {
+     "games": 3199,
+     "deaths": 0,
+     "pct": 0.0
+    },
+    "Wiz": {
+     "games": 4845,
+     "deaths": 13,
+     "pct": 0.3
+    }
+   }
+  }
+ },
+ "excluded": {
+  "capped account": 318,
+  "under 1000 turns": 1,
+  "no xlog row": 181
+ }
+}
