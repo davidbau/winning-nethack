@@ -23,6 +23,8 @@ LEFT OUT as unverified: whether the near-ascenders who dug down later came back 
 
 Put on a blindfold before you reach her island and cross by levitation or flying. Almost everyone who gets this far kills Medusa, at about turn 30,000, and few die on her level. What matters is how you cross.
 
+{{scene:medusa-blindfold}}
+
 ### Cross the water and block the gaze {#what-the-game-does-to-you}
 
 Medusa is generated asleep on the down stairs, in all four versions of the level, and a statue of Perseus stands there too. The level does not allow teleporting. You arrive on the up-stairs island and she is across the water. She is level 20 with a weapon, claws, a poisonous bite and the gaze.
