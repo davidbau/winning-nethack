@@ -77,7 +77,7 @@ Metal and heavy piles carry a risk the message does not mention. Each object los
 
 Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
-Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
+Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Leave the spare rings, amulets, wands and books in the pile for the zap. Pick out what you want before the next zap.
 
 ### Wraiths and nurses make you stronger {#holy-water-wraiths-trolls-and-nurses}
 

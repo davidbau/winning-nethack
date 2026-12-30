@@ -34,7 +34,7 @@ Only the Archeologist starts with a pick-axe, but more than a third of the dwarv
 - dig through walls to shortcut a level;
 - break into a closed [vault](#vaults).
 
-Digging is slow, but far faster for dwarves.
+Digging is slow, but dwarvish heroes dig twice as fast.
 
 You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower, Vlad's Tower, the Valley, the Sanctum, the Planes, the Castle or Mines' End. Sokoban walls are undiggable on every level, and so are the Castle's.
 

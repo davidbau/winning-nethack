@@ -43,6 +43,6 @@ The dangers change as you descend. Heroes who die below Medusa are typically exp
 
 **Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance lets you survive falling into lava. See [Gehennom](#gehennom).
 
-**Any depth: blue jelly.** Never melee one unless you resist cold. Even a miss makes it freeze you for up to 5d6 or more two times in three, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
+**Any depth: blue jelly.** Never melee one unless you resist cold. Even when you miss, two times in three it freezes you for about 5d6 damage, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
 
 **The planes: Death, Famine, Pestilence.** See [the planes](#invocation-and-planes).

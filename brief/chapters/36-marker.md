@@ -32,7 +32,7 @@ A marker is the most popular [second, third and fourth wish](#wishes-and-genocid
 
 ### What to write: charging, enchant armor, gold detection {#enchant-armor-charging-and-genocide}
 
-If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners asked for enchant armor most often. Charging turned up in the most games.
+If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners write enchant armor most often, but charging shows up in the most games.
 
 {{field:ink}}
 

@@ -953,7 +953,7 @@ Only the Archeologist starts with a pick-axe, but more than a third of the dwarv
 - dig through walls to shortcut a level;
 - break into a closed [vault](#vaults).
 
-Digging is slow, but far faster for dwarves.
+Digging is slow, but dwarvish heroes dig twice as fast.
 
 You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower, Vlad's Tower, the Valley, the Sanctum, the Planes, the Castle or Mines' End. Sokoban walls are undiggable on every level, and so are the Castle's.
 
@@ -2713,7 +2713,7 @@ Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visi
 
 ### Camp at one altar for four to ten offerings {#camps}
 
-Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one placed altar over a whole game is 70, and a few hundred at unplaced ones. Typical heavy camps:
+Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one altar over a whole game is 70. Typical heavy camps:
 
 - A plain altar in the main dungeon: most of them, about 11 offerings, begun late (turn 22,200, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
 - The Minetown temple: about 10 offerings, begun early (turn 4,600, XL 7) and finished in about 4,400 turns.
@@ -3699,7 +3699,7 @@ A marker is the most popular [second, third and fourth wish](#wishes-and-genocid
 
 ### What to write: charging, enchant armor, gold detection {#enchant-armor-charging-and-genocide}
 
-If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners asked for enchant armor most often. Charging turned up in the most games.
+If you have to write your own scroll of charging, **write it while you still have 15 charges**. Then spend the remaining ink on [enchant armor](#armor-and-enchantment) and other scrolls before you recharge. Winners write enchant armor most often, but charging shows up in the most games.
 
 ```{=html}
 <details class="wn" id="wn-ink"><summary><span class="title">Which scrolls do winners try to write?<small></small></span><span class="row"><span>enchant armor</span><span class="track"><i style="width:100.00%"></i></span><b>286</b></span><span class="row"><span>charging</span><span class="track"><i style="width:70.98%"></i></span><b>203</b></span><span class="row"><span>identify</span><span class="track"><i style="width:46.50%"></i></span><b>133</b></span><span class="key">Requests · Some fail or are cancelled.</span></summary><div class="panel">Enable JavaScript to explore individual items.</div></details>
@@ -3962,7 +3962,7 @@ Dlvl:12 <span style="color:#ffff00">$:25</span> <span style="color:#00ff00">HP:1
 
 Just before sorting out her healing potions, Nowis dropped potions of hallucination and paralysis on neighboring squares. After the zap she picked up gain energy and blessed it.
 
-Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Try the spare rings, amulets, wands and books. Pick out what you want before the next zap.
+Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread. Leave the spare rings, amulets, wands and books in the pile for the zap. Pick out what you want before the next zap.
 
 ### Wraiths and nurses make you stronger {#holy-water-wraiths-trolls-and-nurses}
 
@@ -4146,7 +4146,7 @@ The dangers change as you descend. Heroes who die below Medusa are typically exp
 
 **Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance lets you survive falling into lava. See [Gehennom](#gehennom).
 
-**Any depth: blue jelly.** Never melee one unless you resist cold. Even a miss makes it freeze you for up to 5d6 or more two times in three, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
+**Any depth: blue jelly.** Never melee one unless you resist cold. Even when you miss, two times in three it freezes you for about 5d6 damage, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
 
 **The planes: Death, Famine, Pestilence.** See [the planes](#invocation-and-planes).
 
@@ -4500,7 +4500,7 @@ Five trap doors lie in a hall at the east end of the castle, behind a locked doo
 
 Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs also fill the maze levels between Medusa and the Castle.
 
-Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you rely on [remove curse](#spells), go back to your books while the trip is short. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
+Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you cast [remove curse](#spells), reread its spellbook before you go: a spell fades from memory after 20,000 turns. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
 
 ### Leave by trap door within 100 turns {#what-the-numbers-say}
 

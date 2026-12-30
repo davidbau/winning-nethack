@@ -40,7 +40,7 @@ Five trap doors lie in a hall at the east end of the castle, behind a locked doo
 
 Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs also fill the maze levels between Medusa and the Castle.
 
-Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you rely on [remove curse](#spells), go back to your books while the trip is short. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
+Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you cast [remove curse](#spells), reread its spellbook before you go: a spell fades from memory after 20,000 turns. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
 
 ### Leave by trap door within 100 turns {#what-the-numbers-say}
 

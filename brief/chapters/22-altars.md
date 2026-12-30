@@ -30,7 +30,7 @@ Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visi
 
 ### Camp at one altar for four to ten offerings {#camps}
 
-Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one placed altar over a whole game is 70, and a few hundred at unplaced ones. Typical heavy camps:
+Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one altar over a whole game is 70. Typical heavy camps:
 
 - A plain altar in the main dungeon: most of them, about 11 offerings, begun late (turn 22,200, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
 - The Minetown temple: about 10 offerings, begun early (turn 4,600, XL 7) and finished in about 4,400 turns.
