@@ -827,7 +827,9 @@ If you’re Weak and out of food, check [when you last prayed](#prayer-and-elber
 
 ### Carry lembas or K-rations {#what-they-carry}
 
-At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. Ascenders who carry K-rations carry a stack: four in five have two or more, and the median is three. One soldier in three carries a K-ration.
+At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. Ascenders who carry K-rations carry a stack: four in five have two or more, and the median is three. One soldier in three carries a K-ration. Fort Ludios and the Castle barracks are real ration farms: they supply well over half of what ascenders pick up from dead soldiers.
+
+<!-- 2026-12-30 data/soldier-summary.md (tools/soldier_scan.py; 463 strong games, 279 ordinary): ascender K-/C-ration pickups after soldier kills 58% at Ludios or the Castle, 13% Gehennom, 17% elsewhere. Strong players do not seek soldiers out beyond those fixed garrisons (barracks entered in the main dungeon in 4% of strong games). -->
 
 ### Eat corpses within 30 turns {#corpses}
 
