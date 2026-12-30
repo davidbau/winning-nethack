@@ -1,0 +1,772 @@
+#!/usr/bin/env python3
+"""Analysis half of tools/theft_scan.py: incidents, aftermath, techniques, prevention, recovery against the final inventory.
+
+    python3 tools/theft_scan.py analyze OUT.json data/theft-summary.json data/theft-summary.md
+"""
+import re, json, collections, statistics, random, math, os, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from luckevents_scan import boot_share, boot_rate, pct   # same cohort statistics as the luck chapter
+
+AFTER = 300          # turns after a theft that count as aftermath
+RECOVER = 50         # turns after the thief's death in which the item must be picked up again
+GAVE_UP = 100        # level change within this many turns, no kill: gave up
+GAP = 10             # thefts by one thief type within this many turns on one level are one incident
+BOOT = 1000
+
+
+# ------------------------------------------------------------------ items
+def cat_slot(item):
+    s = item.lower()
+    if re.search(r'spellbook', s): return 'spellbook', None
+    if re.search(r'\bscrolls?\b', s): return 'scroll', None
+    if re.search(r'\bpotions?\b', s): return 'potion', None
+    if re.search(r'\bwands?\b', s): return 'wand', None
+    if re.search(r'\bamulets?\b', s): return 'amulet', None
+    if re.search(r'\b(?:cloak|robe|mantle|cape|apron|alchemy smock|opera cloak)\b', s): return 'armor', 'cloak'
+    if re.search(r'\b(?:helm|helmet|hat|cap|crown|cornuthaum|fedora|dunce cap)\b', s): return 'armor', 'helmet'
+    if re.search(r'\b(?:gloves|gauntlets)\b', s): return 'armor', 'gloves'
+    if re.search(r'\b(?:boots|shoes)\b', s): return 'armor', 'boots'
+    if re.search(r'\b(?:shield|buckler)\b', s): return 'armor', 'shield'
+    if re.search(r'\bshirt\b', s): return 'armor', 'shirt'
+    if re.search(r'\b(?:mail|armor|plate|jacket|scales|brigandine)\b', s): return 'armor', 'body armor'
+    if re.search(r'\brings?\b', s): return 'ring', None
+    if re.search(r'\b(?:ration|cram|lembas|tin|egg|apple|orange|corpse|candy|pancake|wafer|slime mold|banana|melon|carrot|cookie|tripe|meatball|sandwich|garlic|wolfsbane|fortune|pear|lump of royal jelly|eucalyptus|kelp|sprig|food)\b', s): return 'food', None
+    if re.search(r'\b(?:key|lamp|lantern|bag|sack|pick-axe|candle|unicorn horn|towel|blindfold|lenses|stethoscope|mirror|looking glass|horn|flute|harp|whistle|drum|bell|camera|marker|tinning kit|saddle|leash|grappling hook|crystal ball|lock pick|credit card|candelabrum|chest|box|figurine|bugle|magic lamp|oil lamp|holding|bandelier|iron hook)\b', s): return 'tool', None
+    if re.search(r'\b(?:gems?|stones?|rocks?|diamond|ruby|sapphire|emerald|amethyst|jade|opal|agate|jacinth|citrine|topaz|turquoise|aquamarine|garnet|glass|worthless)\b', s): return 'gem', None
+    if re.search(r'\b(?:dagger|sword|axe|bow|arrows?|spear|mace|club|darts?|knife|scimitar|saber|katana|pick|whip|flail|hammer|lance|halberd|polearm|javelin|trident|quarterstaff|staff|crossbow|bolts?|sling|shuriken|boomerang|bardiche|pike|fork|glaive|partisan|voulge|spetum|ranseur|lucern|bec de corbin|fauchard|guisarme|morning star|rapier|broadsword|dwarvish mattock|aklys|bullwhip|orcish|elven|dwarvish|runed|crude|stiletto|cleaver|battle-axe|dirk|kukri|tsurugi|yumi|ya|unicorn)\b', s): return 'weapon', None
+    return 'other', None
+
+
+def core(item):
+    s = item.lower()
+    s = re.sub(r'\s*\{.*?\}', '', s)
+    s = re.sub(r'\s*\(.*?\)', '', s)
+    s = re.sub(r'\bcontaining \d+ items?\b', '', s)
+    s = re.sub(r'\b(?:uncursed|cursed|blessed|unholy|holy)\b', '', s)
+    s = re.sub(r'(?<![\w-])[+-]\d+\b', '', s)
+    s = re.sub(r'\b(?:very|thoroughly|rusty|corroded|burnt|rotted|rustproof|fireproof|corrodeproof|rotproof|fixed|greased|poisoned|partly used|partly eaten|empty|lit|diluted|unlabeled)\b', '', s)
+    s = re.sub(r'\bpairs? of\b', '', s)
+    s = re.sub(r'^\s*(?:an?|the|\d+)\s+', '', s)
+    toks = []
+    for w in s.replace('.', ' ').split():
+        if len(w) > 3 and w.endswith('ies'): w = w[:-3] + 'y'
+        elif w.endswith('s') and not w.endswith('ss') and len(w) > 3: w = w[:-1]
+        toks.append(w)
+    return ' '.join(toks)
+
+
+GENERIC = {'wand', 'ring', 'amulet', 'scroll', 'potion', 'spellbook', 'gem', 'stone'}
+
+
+def same_item(a, b):
+    ca, cb = core(a), core(b)
+    if not ca or not cb or ca in GENERIC or cb in GENERIC:
+        return False
+    if ca == cb:
+        return True
+    ta, tb = set(ca.split()), set(cb.split())
+    small = ta if len(ta) <= len(tb) else tb
+    big = tb if small is ta else ta
+    return len(small) >= 2 and small <= big
+
+
+VALUE = re.compile(r'life saving|reflection|magic resistance|bag of holding|bag called holding|speed boots|boots of speed|gauntlets of power|free action|conflict|cloak of (?:protection|displacement|invisibility)|'
+                   r'helm of (?:brilliance|telepathy|opposite)|wand of (?:death|wishing|digging|sleep|cold|fire|lightning|teleportation|polymorph|cancellation|create monster)|'
+                   r'magic marker|unicorn horn|magic lamp|crystal plate|dragon scale|Excalibur|Orcrist|Sting|Magicbane|Mjollnir|Cleaver|Stormbringer|Frost Brand|Fire Brand|Grayswandir|'
+                   r'amulet of (?:reflection|magical breathing|ESP|guarding|flying)|ring of (?:free action|conflict|levitation|regeneration|teleport control|polymorph control|slow digestion|protection)', re.I)
+
+
+# ------------------------------------------------------------------ incidents
+def thief_type(t):
+    if t['kind'] in ('purse', 'snatch'): return 'leprechaun'
+    th = t['thief']
+    if 'nymph' in th: return 'nymph'
+    if th in ('monkey', 'ape'): return 'monkey'
+    if th in ('incubus', 'succubus'): return 'foocubus'
+    return 'unknown'
+
+
+def build(g):
+    th = sorted(g['thefts'], key=lambda t: (t['t'], t['i']))
+    ded = []
+    for t in th:
+        if any(u['kind'] == t['kind'] and u['thief'] == t['thief'] and u['item'] == t['item'] and abs(u['t'] - t['t']) <= 2 for u in ded):
+            continue
+        ded.append(t)
+    inc = []
+    for t in ded:
+        ty = thief_type(t)
+        if ty == 'foocubus':
+            continue
+        for c in inc:
+            if c['type'] == ty and c['d'] == t['d'] and t['t'] - c['tl'] <= GAP:
+                c['items'].append(t['item']); c['tl'] = t['t']; c['n'] += 1
+                if t['kind'] in ('steals',): c['steals'] += 1
+                break
+        else:
+            inc.append(dict(type=ty, t0=t['t'], tl=t['t'], d=t['d'], xl=t['xl'], thief=t['thief'], items=[t['item']] if t['item'] else [], n=1, steals=1 if t['kind'] == 'steals' else 0,
+                            w=t['w'], x=t['x'][:140], blind0=t['blind0'], kind=t['kind']))
+    for c in inc:
+        outcome(g, c)
+        c['again'] = any(u is not c and u['type'] == c['type'] and u['d'] == c['d'] and 0 < u['t0'] - c['t0'] <= AFTER for u in inc)
+    return inc
+
+
+def name_rx(c):
+    th = c['thief']
+    if c['type'] == 'leprechaun': return r'leprechaun'
+    if c['type'] == 'monkey': return r'(?:monkey|ape)'
+    if th in ('water nymph', 'wood nymph', 'mountain nymph'): return th
+    return r'(?:water |wood |mountain )?nymph'
+
+
+PICK = re.compile(r'^([A-Za-z$]) - (.+?)\.?$')
+MENU_HDR = re.compile(r'^(?:Weapons|Armor|Comestibles|Scrolls|Potions|Rings|Wands|Tools|Gems/Stones|Amulets|Spellbooks|Coins|Iron balls|Chains|Boulders/Statues|Inventory|Other|Gems|Boulders|Statues)\b')
+RANGED_PRE = re.compile(r'^You (?:throw|toss|shoot|fire) ')
+
+
+def outcome(g, c):
+    w = c['w']
+    nm = name_rx(c)
+    t0 = c['t0']
+    # position of the theft in the window
+    p = 0
+    for i, s in enumerate(w):
+        if s[0] == t0 and s[4][:100] == c['x'][:100]:
+            p = i; break
+    post = [s for s in w[p:] if s[0] - t0 <= AFTER]
+    d0 = c['d']
+    hk = re.compile(r'^You (?:kill|destroy) (?:the )?(?:invisible |peaceful )?' + nm + r'[.!]')
+    ok = re.compile(r'^(?:The )?(?:invisible )?' + nm + r' (?:is killed|is destroyed|dies)[.!]')
+    tk = tk_kind = None
+    tc = None
+    fights = False
+    pet_hits = ranged_hits = ray_hits = 0
+    thrown_idx = []
+    atk = re.compile(r'^You (?!kill|destroy)(?:[a-z]+ )?(?:hit|miss|bite|kick|smite|strike|stab|thrust|slash|whip|hack|bash|pound|zap|swing at|punch|jab|lunge|pierce|pummel|slice|wrap|claw|butt|bash|impale|poke|scratch|slap|knock)\w* (?:at )?(?:the )?(?:invisible )?' + nm)
+    hit_obj = re.compile(r'^The (?:\d+(?:st|nd|rd|th) )?([\w\- ,\']+?) (hits|misses) (?:the )?(?:invisible )?' + nm)
+    pet_atk = re.compile(r'^(?!You\b)(?!The ' + nm + r'\b)(?:The |Your )?[\w\-\' ]+? (?:bites|hits|kicks|butts|claws|touches|stings|gores|nips|tramples|bashes|slashes|misses|just misses|thrusts|swings) (?:at )?(?:the )?(?:invisible )?' + nm)
+    for k, s in enumerate(post):
+        if tc is None and s[1] != d0 and s[0] > t0:
+            tc = s[0]
+        if s[1] != d0 and tk is None:
+            continue
+        x = s[4]
+        if k > 0 and s[0] - t0 <= 2 and atk.match(x): fights = True
+        if tk is None:
+            if hk.match(x):
+                tk = s[0]; tk_kind = 'hero'
+                pre = post[max(0, k - 3):k]
+                ranged = any(hit_obj.match(q[4]) and not re.search(r'\b(?:fist|foot|hand)\b', q[4]) and q[0] >= s[0] - 1 for q in pre) or any(RANGED_PRE.match(q[4]) for q in pre if q[0] >= s[0] - 1)
+                c['kill_method'] = 'ranged' if ranged else 'melee'
+            elif ok.match(x):
+                tk = s[0]; tk_kind = 'other'
+                c['kill_method'] = 'other'
+            else:
+                m = hit_obj.match(x)
+                if m:
+                    if any(RANGED_PRE.match(q[4]) for q in post[max(0, k - 4):k] if q[0] >= s[0] - 1):
+                        thrown_idx.append(s[0]); ranged_hits += 1
+                    elif re.search(r'bolt|ray|blast|missile|beam|lightning|breath|spell|cone', m.group(1)):
+                        ray_hits += 1
+                elif pet_atk.match(x) and 'throws' not in x and 'shoots' not in x:
+                    pet_hits += 1
+    c['killed'] = tk_kind
+    c['tk'] = tk
+    c['fights_on'] = fights
+    c['left_level'] = (tc is not None and tc - t0 <= GAVE_UP)
+    c['gave_up'] = (tk is None and c['left_level'])
+    c['pet_hits'] = pet_hits
+    c['ranged_hits'] = ranged_hits
+    c['ray_hits'] = ray_hits
+    # no teleport / vanish
+    first = [s[4] for s in post[:12] if s[0] - t0 <= 3]
+    c['no_tele'] = any('mysterious force prevents' in x for x in first)
+    c['vanished'] = any(re.search(r'vanishes|appears close by|disappears', x) for x in first)
+    # techniques before the kill (or all of the window if the thief lived)
+    lim = tk if tk is not None else t0 + AFTER
+    pre = [s for s in post if s[0] <= lim]
+    tech = {}
+    tech['blindfold_on'] = any(re.match(r'^You are now wearing (?:a|an|the) [\w ]*?(?:blindfold|towel)', s[4]) for s in pre)
+    tech['blind_status'] = any(s[3] for s in pre[1:]) and not c['blind0']
+    tech['elbereth'] = any(re.match(r'^What do you want to (?:write|engrave|burn|scribble|scratch|add to the (?:writing|engraving)).*Elbereth', s[4]) for s in pre)
+    tech['detect_mon'] = any(s[4].startswith('You sense the presence of monsters') for s in pre)
+    tech['detect_obj'] = any(re.match(r'^You (?:detect|sense) the presence of objects', s[4]) for s in pre)
+    tech['throw_hit'] = ranged_hits > 0
+    tech['ray_zap'] = ray_hits > 0
+    tech['pet_hit'] = pet_hits > 0
+    tech['dig'] = any(re.match(r'^You (?:start|continue) digging|^You dig a (?:hole|pit)', s[4]) for s in pre)
+    tech['zap_prompt'] = any(s[4].startswith('What do you want to zap?') for s in pre)
+    tech['read_prompt'] = any(s[4].startswith('What do you want to read?') for s in pre)
+    tech['spell_menu'] = any(s[4].startswith('Choose which spell to cast') for s in pre)
+    tech['left_level'] = c['left_level']
+    c['tech'] = tech
+    # thief uses what she took
+    c['thief_zaps'] = any(re.search(r'^(?:The )?' + nm + r' zaps ', s[4]) for s in post)
+    # recovery
+    rec = []
+    seen_only = []
+    if tk is not None:
+        picks = []
+        for k, s in enumerate(w):
+            if s[0] < tk or s[0] > tk + RECOVER or s[1] != d0:
+                continue
+            m = PICK.match(s[4])
+            if m and '(being worn)' not in s[4]:
+                prev = w[max(0, k - 8):k]
+                same = [q for q in w if q[0] == s[0] and PICK.match(q[4])]
+                if any(MENU_HDR.match(q[4]) for q in prev if q[0] == s[0]):
+                    continue
+                picks.append(m.group(2))
+            elif s[4].startswith('You see here '):
+                seen_only.append(s[4][13:].rstrip('.'))
+        c['picks'] = picks[:12]
+        # weapons the hero threw or fired are picked up again from the floor: no credit for those
+        threw = any(RANGED_PRE.match(q[4]) or q[4].startswith('What do you want to throw') for q in w if t0 <= q[0] <= tk + RECOVER)
+        picks_w = [q for q in picks if not re.search(r'at the ready|in quiver|alternate weapon', q)]
+        if c['type'] == 'leprechaun':
+            if any(re.match(r'^\$ - \d+ gold piece', s[4]) for s in w if tk <= s[0] <= tk + RECOVER and s[1] == d0):
+                rec.append('gold')
+        else:
+            for it in c['items']:
+                if cat_slot(it)[0] == 'weapon':
+                    if not threw and any(same_item(it, q) for q in picks_w):
+                        rec.append(it)
+                elif any(same_item(it, q) for q in picks):
+                    rec.append(it)
+        c['seen_only'] = [it for it in c['items'] if any(same_item(it, q) for q in seen_only)] if c['type'] != 'leprechaun' else []
+    c['kill_delay'] = None if tk is None else ('<=3' if tk - t0 <= 3 else '4-30' if tk - t0 <= 30 else '31-100' if tk - t0 <= 100 else '101-300')
+    c['recovered_items'] = rec
+    c['recovered'] = bool(rec)
+    del c['w']
+
+
+# ------------------------------------------------------------------ statistics helpers
+def boot_ratio(items, n=BOOT, seed=3):
+    """items: list of (account, num, den); share = sum num / sum den, 5th-95th percentile over account resamples"""
+    by = collections.defaultdict(lambda: [0, 0])
+    for a, x, y in items:
+        by[a][0] += x; by[a][1] += y
+    accts = list(by)
+    tot = sum(v[1] for v in by.values())
+    if not tot:
+        return dict(num=0, den=0, pct=None, ci=None, accounts=0)
+    pt = 100.0 * sum(v[0] for v in by.values()) / tot
+    rnd = random.Random(seed)
+    vals = []
+    for _ in range(n):
+        h = t = 0
+        for _ in accts:
+            v = by[accts[rnd.randrange(len(accts))]]
+            h += v[0]; t += v[1]
+        vals.append(100.0 * h / t if t else 0.0)
+    vals.sort()
+    return dict(num=sum(v[0] for v in by.values()), den=tot, pct=round(pt, 1), ci=[round(vals[int(n * .05)], 1), round(vals[int(n * .95)], 1)], accounts=len(accts))
+
+
+def verdict(a, b):
+    if a['ci'] is None or b['ci'] is None: return 'no data'
+    if a['ci'][1] < b['ci'][0]: return 'strong lower'
+    if b['ci'][1] < a['ci'][0]: return 'strong higher'
+    return 'NOT DIFFERENT'
+
+
+def fmt(r):
+    if r['ci'] is None: return 'n/a (0)'
+    return '%.1f%% (%.1f to %.1f); %d of %d' % (r['pct'], r['ci'][0], r['ci'][1], r['num'], r['den'])
+
+
+def game_share(games, fn):
+    items = [(g['name'], g) for g in games]
+    flag = {id(g): bool(fn(g)) for g in games}
+    n = sum(flag.values())
+    r = boot_share(items, lambda g: flag[id(g)]) if games else None
+    return dict(num=n, den=len(games), pct=pct(n, len(games)), ci=r)
+
+
+def share_fmt(r):
+    return '%s%% (%s to %s); %d of %d games' % (r['pct'], r['ci'][0], r['ci'][1], r['num'], r['den']) if r['ci'] else '%d of %d' % (r['num'], r['den'])
+
+
+def verdict_share(a, b):
+    if not a['ci'] or not b['ci']: return 'no data'
+    if a['ci'][1] < b['ci'][0]: return 'strong lower'
+    if b['ci'][1] < a['ci'][0]: return 'strong higher'
+    return 'NOT DIFFERENT'
+
+
+def med(xs):
+    return statistics.median(xs) if xs else None
+
+
+def median_among(games, fn):
+    v = [fn(g) for g in games]
+    v = [x for x in v if x]
+    return med(v), len(v)
+
+
+# ------------------------------------------------------------------ analysis
+def analyze(inf, outj, outm):
+    D = json.load(open(inf))
+    games = [g for g in D['games'] if g['kind'] == 'strong' or not g['capped']]
+    for g in games:
+        g['inc'] = build(g)
+    C = collections.OrderedDict([('strong', [g for g in games if g['kind'] == 'strong']), ('ordinary', [g for g in games if g['kind'] == 'ordinary'])])
+    R = collections.OrderedDict()
+    cohort_info = {c: dict(games=len(gs), accounts=len({g['name'] for g in gs}), recorded_turns=sum(g['observed'] for g in gs), game_turns=sum(g['turns'] for g in gs),
+                           median_game_turns=med([g['turns'] for g in gs])) for c, gs in C.items()}
+    R['cohorts'] = cohort_info
+    R['excluded'] = D['excluded']
+    TYPES = [('nymph', 'nymph (water, wood, mountain)'), ('monkey', 'monkey or ape'), ('leprechaun', 'leprechaun (gold)'), ('unknown', 'unseen thief ("It"/"Something")')]
+
+    # ---------------- Q1: theft per game by type
+    q1 = {}
+    for ty, label in TYPES:
+        row = {}
+        for c, gs in C.items():
+            cnt_inc = lambda g, ty=ty: sum(1 for i in g['inc'] if i['type'] == ty)
+            cnt_items = lambda g, ty=ty: sum(i['n'] for i in g['inc'] if i['type'] == ty)
+            sh = game_share(gs, lambda g: cnt_inc(g) > 0)
+            m, k = median_among(gs, cnt_inc)
+            mi, _ = median_among(gs, cnt_items)
+            obs = sum(g['observed'] for g in gs)
+            rate = boot_rate(gs, [cnt_inc(g) for g in gs])
+            row[c] = dict(share=sh, median_incidents_among_with=m, median_items_among_with=mi, incidents=sum(cnt_inc(g) for g in gs), theft_lines=sum(cnt_items(g) for g in gs),
+                          per_10k_recorded_turns=rate, max_incidents=max(cnt_inc(g) for g in gs))
+        row['verdict_share'] = verdict_share(row['strong']['share'], row['ordinary']['share'])
+        r1, r2 = row['strong']['per_10k_recorded_turns'], row['ordinary']['per_10k_recorded_turns']
+        row['verdict_rate'] = 'no data' if not r1 or not r2 else ('strong lower' if r1[2] < r2[1] else 'strong higher' if r2[2] < r1[1] else 'NOT DIFFERENT')
+        q1[ty] = row
+    anyt = {}
+    for c, gs in C.items():
+        anyt[c] = dict(share=game_share(gs, lambda g: any(i['type'] in ('nymph', 'monkey', 'leprechaun') for i in g['inc'])),
+                       median_incidents=median_among(gs, lambda g: sum(1 for i in g['inc']))[0])
+    q1['any'] = anyt
+    q1['any']['verdict_share'] = verdict_share(anyt['strong']['share'], anyt['ordinary']['share'])
+    R['q1_per_game'] = q1
+
+    # what is taken: item theft lines of nymphs and monkeys
+    taken = {}
+    for c, gs in C.items():
+        cnt = collections.Counter(); slot = collections.Counter(); val = []; cursed = bk = 0; total = 0
+        names = collections.Counter(); byty = collections.defaultdict(collections.Counter)
+        for g in gs:
+            for i in g['inc']:
+                if i['type'] not in ('nymph', 'monkey', 'unknown'): continue
+                for it in i['items']:
+                    ca, sl = cat_slot(it)
+                    cnt[ca] += 1; byty[i['type']][ca] += 1
+                    if sl: slot[sl] += 1
+                    total += 1
+                    if re.search(r'\bcursed\b', it) and 'uncursed' not in it: cursed += 1
+                    if re.search(r'\b(?:uncursed|blessed|cursed)\b', it): bk += 1
+                    if VALUE.search(it): val.append(it)
+                    names[core(it) or it] += 1
+        taken[c] = dict(items=total, by_category=dict(cnt.most_common()), by_category_by_thief={k: dict(v.most_common()) for k, v in byty.items()}, armor_by_slot=dict(slot.most_common()),
+                        with_known_buc=bk, cursed=cursed, valuable_named=len(val), valuable_examples=val[:25], most_common_items=names.most_common(25))
+    R['q1_taken'] = taken
+    # leprechaun
+    # armor removal by seduction (the line before 'stole'/'steals')
+    sed = {}
+    for c, gs in C.items():
+        n_sed = n_gl = 0
+        slots = collections.Counter()
+        for g in gs:
+            for t, d, b, x in g['mentions']:
+                m = re.search(r'(?:seduces you and (?:you )?(?:take off|start taking off|continue taking off|helps you to take off)|You gladly (?:hand over|start removing|continue removing|let her take)) your (.+?)\.?$', x)
+                if m:
+                    n_sed += 1; slots[m.group(1)] += 1
+                elif re.search(r'seduces you|charms you', x):
+                    n_gl += 1
+        sed[c] = dict(armor_removals=n_sed, seduction_lines=n_gl, slots=dict(slots.most_common(12)))
+    R['q1_seduction'] = sed
+    # foocubi
+    foo = {}
+    for c, gs in C.items():
+        enc = lambda g: sum(1 for t, d, b, x in g['mentions'] if 'very attracted' in x)
+        foo[c] = dict(share=game_share(gs, lambda g: enc(g) > 0), encounters=sum(enc(g) for g in gs),
+                      time_stands_still=sum(1 for g in gs for t, d, b, x in g['mentions'] if 'Time stands still' in x),
+                      gold_taken=sum(1 for g in gs for t, d, b, x in g['mentions'] if 'services rendered' in x),
+                      ring_taken=sum(1 for g in gs for t, d, b, x in g['mentions'] if 'and takes it' in x),
+                      undress=sum(1 for g in gs for t, d, b, x in g['mentions'] if 'helping you undress' in x))
+    R['q1_foocubus'] = foo
+
+    # ---------------- Q2: aftermath
+    q2 = {}
+    for ty, label in TYPES[:3]:
+        row = {}
+        for c, gs in C.items():
+            items = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] == ty]
+            def rr(f):
+                return boot_ratio([(a, 1 if f(i) else 0, 1) for a, i in items])
+            r = dict(incidents=len(items))
+            r['killed_by_hero'] = rr(lambda i: i['killed'] == 'hero')
+            r['killed_by_other'] = rr(lambda i: i['killed'] == 'other')
+            r['killed_any'] = rr(lambda i: i['killed'] is not None)
+            r['escaped_or_unresolved'] = rr(lambda i: i['killed'] is None)
+            r['gave_up_left_level_100'] = rr(lambda i: i['gave_up'])
+            r['fights_on_within_2_turns'] = rr(lambda i: i['fights_on'])
+            r['recovered_of_all'] = rr(lambda i: i['recovered'])
+            killed = [(a, i) for a, i in items if i['killed'] is not None]
+            r['recovered_of_killed'] = boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in killed])
+            r['kill_method'] = dict(collections.Counter(i.get('kill_method') for a, i in killed))
+            tks = [i['tk'] - i['t0'] for a, i in killed]
+            r['median_turns_to_kill'] = med(tks)
+            r['kill_delay'] = {b: rr(lambda i, b=b: i['kill_delay'] == b) for b in ('<=3', '4-30', '31-100', '101-300')}
+            r['stolen_from_again_same_level'] = rr(lambda i: i['again'])
+            r['no_teleport_message'] = rr(lambda i: i['no_tele'])
+            r['seen_to_vanish'] = rr(lambda i: i['vanished'])
+            r['thief_zaps_stolen_wand'] = rr(lambda i: i['thief_zaps'])
+            row[c] = r
+        q2[ty] = row
+        q2[ty]['verdict'] = {k: verdict(row['strong'][k], row['ordinary'][k]) for k in ('killed_any', 'killed_by_hero', 'gave_up_left_level_100', 'fights_on_within_2_turns', 'recovered_of_all', 'recovered_of_killed')}
+    R['q2_aftermath'] = q2
+    # nymph kill split by whether she could teleport
+    nt = {}
+    for c, gs in C.items():
+        its = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] == 'nymph']
+        nt[c] = dict(no_tele=boot_ratio([(a, 1 if i['killed'] else 0, 1) for a, i in its if i['no_tele']]), teleports=boot_ratio([(a, 1 if i['killed'] else 0, 1) for a, i in its if not i['no_tele']]),
+                     recovered_no_tele=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in its if i['no_tele']]), recovered_teleports=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in its if not i['no_tele']]))
+    R['q2_nymph_by_teleport'] = nt
+    # by item taken: recovery of valuable stolen items
+    # ---------------- Q3: techniques
+    techs = [('blindfold_on', 'put on a blindfold or towel'), ('blind_status', 'blind at any point (Blind status, not blind when she stole)'), ('detect_mon', 'monster detection ("You sense the presence of monsters")'),
+             ('detect_obj', 'object detection ("You detect the presence of objects")'), ('throw_hit', 'threw or fired something that hit or missed her'), ('ray_zap', 'ray or bolt hit or missed her'),
+             ('pet_hit', 'a pet or other monster attacked her ("The kitten bites the nymph")'), ('spell_menu', 'opened the spell menu'), ('zap_prompt', 'zap prompt'), ('read_prompt', 'read prompt'),
+             ('elbereth', 'engraved Elbereth'), ('dig', 'dug'), ('left_level', 'left the level within 100 turns')]
+    q3 = {}
+    for ty in ('nymph', 'monkey', 'leprechaun'):
+        t3 = {}
+        for tk, label in techs:
+            row = {}
+            for c, gs in C.items():
+                its = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] == ty]
+                gs_with = [g for g in gs if any(i['type'] == ty for i in g['inc'])]
+                row[c] = dict(share_of_incidents=boot_ratio([(a, 1 if i['tech'][tk] else 0, 1) for a, i in its]),
+                              share_of_games_with_theft=game_share(gs_with, lambda g, tk=tk: any(i['tech'][tk] for i in g['inc'] if i['type'] == ty)),
+                              recovered_given_tech=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in its if i['tech'][tk]]),
+                              recovered_given_no_tech=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in its if not i['tech'][tk]]),
+                              killed_given_tech=boot_ratio([(a, 1 if i['killed'] else 0, 1) for a, i in its if i['tech'][tk]]),
+                              share_of_recoveries=boot_ratio([(a, 1 if i['tech'][tk] else 0, 1) for a, i in its if i['recovered']]))
+            t3[tk] = row
+        q3[ty] = t3
+    R['q3_techniques'] = q3
+    R['q3_labels'] = dict(techs)
+    # control: share of recorded 300-turn bins (40+ messages) holding the technique, in the same games
+    exp = {}
+    for c, gs in C.items():
+        e = {}
+        for k, name in (('blindfold_on', 'blindfold_on'), ('blind_on', 'blind_status'), ('elbereth', 'elbereth'), ('throw', 'throw_hit'), ('zap', 'zap_prompt'), ('read', 'read_prompt'),
+                        ('spell', 'spell_menu'), ('detect_mon', 'detect_mon'), ('detect_obj', 'detect_obj'), ('dig', 'dig')):
+            e[name] = boot_ratio([(g['name'], g['ctrl']['tbins'].get(k, 0), g['ctrl']['bins']) for g in gs])
+        exp[c] = e
+    R['q3_base_rates'] = exp
+    # recovery by kill method (all thief types except leprechaun)
+    km = {}
+    for c, gs in C.items():
+        its = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] in ('nymph', 'monkey') and i['killed']]
+        km[c] = {m: boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in its if i.get('kill_method') == m]) for m in ('melee', 'ranged', 'other')}
+    R['q3_recovery_by_kill_method'] = km
+    # all cohorts pooled: what share of recoveries followed which technique
+    pooled = {}
+    for ty in ('nymph', 'monkey', 'leprechaun'):
+        its = [i for g in games for i in g['inc'] if i['type'] == ty]
+        rec = [i for i in its if i['recovered']]
+        pooled[ty] = dict(incidents=len(its), recoveries=len(rec), killed=sum(1 for i in its if i['killed']),
+                          recoveries_by_kill_method=dict(collections.Counter(i.get('kill_method') for i in rec)),
+                          recoveries_with_technique={tk: sum(1 for i in rec if i['tech'][tk]) for tk, _ in techs},
+                          recoveries_with_no_listed_technique=sum(1 for i in rec if not any(i['tech'][tk] for tk, _ in techs if tk != 'left_level')))
+    R['q3_pooled_recoveries'] = pooled
+
+    rk = {}
+    for ty in ('nymph', 'monkey', 'both'):
+        its = [i for g in games for i in g['inc'] if (i['type'] in ('nymph', 'monkey') if ty == 'both' else i['type'] == ty)]
+        base = [i for i in its if i['killed'] is not None]
+        rows = []
+        for tk, label in techs:
+            u = [i for i in its if i['tech'][tk]]
+            n_ = [i for i in its if not i['tech'][tk]]
+            rows.append(dict(tech=tk, label=label, used=len(u), recovered_used=sum(1 for i in u if i['recovered']), killed_used=sum(1 for i in u if i['killed']),
+                             recovered_not_used=sum(1 for i in n_ if i['recovered']), not_used=len(n_),
+                             pct_recovered_used=pct(sum(1 for i in u if i['recovered']), len(u)), pct_recovered_not_used=pct(sum(1 for i in n_ if i['recovered']), len(n_)),
+                             pct_of_recoveries=pct(sum(1 for i in its if i['recovered'] and i['tech'][tk]), sum(1 for i in its if i['recovered']))))
+        none = [i for i in its if i['recovered'] and not any(i['tech'][tk] for tk, _ in techs if tk not in ('left_level', 'pet_hit'))]
+        rk[ty] = dict(incidents=len(its), recoveries=sum(1 for i in its if i['recovered']), rows=sorted(rows, key=lambda r: -(r['pct_recovered_used'] or 0)),
+                      recoveries_by_kill_method=dict(collections.Counter(i.get('kill_method') for i in its if i['recovered'])),
+                      recoveries_plain_melee_no_technique=len(none))
+    R['q3_ranked_pooled'] = rk
+
+    # ---------------- Q4: prevention (encounters from the mention lists)
+    NY = re.compile(r'nymph')
+    BAD = re.compile(r'corpse|statue|figurine|egg|tin of|for sale|mirror|potion|called|named')
+    enc = {}
+    for c, gs in C.items():
+        rows = []
+        for g in gs:
+            by = collections.defaultdict(list)
+            for t, d, b, x in g['mentions']:
+                if NY.search(x) and not BAD.search(x):
+                    by[d].append((t, x))
+            for d, ls in by.items():
+                ls.sort()
+                cl = []
+                for t, x in ls:
+                    if cl and t - cl[-1][-1][0] <= 100: cl[-1].append((t, x))
+                    else: cl.append([(t, x)])
+                for k in cl:
+                    th = [t for t, x in k if re.search(r' stole | steals ', x) and ' from ' not in x]
+                    hk = [t for t, x in k if re.match(r'^You (?:kill|destroy) ', x)]
+                    ok_ = [t for t, x in k if re.search(r'is killed|is destroyed|dies', x)]
+                    hit = [t for t, x in k if re.match(r'^The [\w\- ,\']+ (?:hits|misses) the .*nymph', x) and ' nymph ' not in x.split(' hits ')[0] + ' ']
+                    seduced = any(re.search(r'seduces you|charms you', x) for t, x in k)
+                    woke = any('wakes up' in x for t, x in k)
+                    rows.append(dict(name=g['name'], t0=k[0][0], theft=min(th) if th else None, hk=min(hk) if hk else None, ok=min(ok_) if ok_ else None, hit=hit, woke=woke, n=len(k),
+                                     seduced=seduced, first_line=k[0][1][:80]))
+        # classify
+        cls = collections.Counter()
+        for r in rows:
+            kill = min([t for t in (r['hk'], r['ok']) if t is not None], default=None)
+            if r['theft'] is None:
+                r['cls'] = 'killed_no_theft_hero' if r['hk'] is not None else 'killed_no_theft_other' if r['ok'] is not None else 'no_theft_no_kill'
+            else:
+                r['cls'] = 'theft_then_killed' if kill is not None and kill >= r['theft'] else 'theft_not_killed' if kill is None else 'killed_then_theft'
+            cls[r['cls']] += 1
+        enc[c] = dict(encounters=len(rows), classes=dict(cls), rows=rows)
+    R['q4_encounters'] = {c: {k: v for k, v in e.items() if k != 'rows'} for c, e in enc.items()}
+    q4 = {}
+    for c, e in enc.items():
+        rows = e['rows']
+        r = {}
+        r['theft'] = boot_ratio([(x['name'], 1 if x['theft'] is not None else 0, 1) for x in rows])
+        r['hero_killed_no_theft'] = boot_ratio([(x['name'], 1 if x['cls'] == 'killed_no_theft_hero' else 0, 1) for x in rows])
+        r['other_killed_no_theft'] = boot_ratio([(x['name'], 1 if x['cls'] == 'killed_no_theft_other' else 0, 1) for x in rows])
+        r['no_theft_no_kill'] = boot_ratio([(x['name'], 1 if x['cls'] == 'no_theft_no_kill' else 0, 1) for x in rows])
+        r['theft_then_killed'] = boot_ratio([(x['name'], 1 if x['cls'] == 'theft_then_killed' else 0, 1) for x in rows])
+        r['theft_not_killed'] = boot_ratio([(x['name'], 1 if x['cls'] == 'theft_not_killed' else 0, 1) for x in rows])
+        hk = [x for x in rows if x['cls'] == 'killed_no_theft_hero']
+        r['hero_kill_ranged_first'] = boot_ratio([(x['name'], 1 if x['hit'] else 0, 1) for x in hk])
+        r['hero_kill_no_wake_line'] = boot_ratio([(x['name'], 1 if not x['woke'] else 0, 1) for x in hk])
+        r['hero_kill_one_line'] = boot_ratio([(x['name'], 1 if x['n'] <= 2 else 0, 1) for x in hk])
+        q4[c] = r
+    R['q4_prevention'] = q4
+    R['q4_prevention_verdict'] = {k: verdict(q4['strong'][k], q4['ordinary'][k]) for k in q4['strong']}
+    # leprechaun hits without a purse line
+    lep = {}
+    for c, gs in C.items():
+        hits = purse = 0
+        gs_nohit = 0
+        per = []
+        for g in gs:
+            m = [(t, x) for t, d, b, x in g['mentions'] if 'leprechaun' in x or 'purse feels lighter' in x or 'snatches some gold' in x]
+            h = p = 0
+            for k, (t, x) in enumerate(m):
+                if re.search(r'leprechaun (?:hits|bites)\b', x) and not re.search(r'purse', x) or re.search(r'leprechaun hits!\s*$', x):
+                    h += 1
+                    if any(('purse feels lighter' in y or 'snatches' in y) and 0 <= u - t <= 1 for u, y in m[k:k + 3]):
+                        p += 1
+            hits += h; purse += p
+            per.append((g['name'], p, h))
+        lep[c] = dict(hits=hits, hits_followed_by_purse_line=purse, hits_with_no_purse_line=hits - purse, share_with_no_purse=boot_ratio([(a, h - p, h) for a, p, h in per]))
+        lep[c]['games_with_hit'] = sum(1 for a, p, h in per if h)
+    R['q4_leprechaun_hits'] = lep
+    # first theft timing
+    ft = {}
+    for c, gs in C.items():
+        row = {}
+        for ty in ('any', 'nymph', 'monkey', 'leprechaun'):
+            firsts = []
+            for g in gs:
+                its = [i for i in g['inc'] if (ty == 'any' and i['type'] in ('nymph', 'monkey', 'leprechaun')) or i['type'] == ty]
+                if its:
+                    f = min(its, key=lambda i: i['t0'])
+                    firsts.append(f)
+            dl = [f['d'] for f in firsts if f['d'] is not None]; xl = [f['xl'] for f in firsts if f['xl'] is not None]; tt = [f['t0'] for f in firsts]
+            q = lambda v, p_: sorted(v)[int(p_ * (len(v) - 1))] if v else None
+            row[ty] = dict(games=len(firsts), dlvl_median=med(dl), dlvl_q1_q3=[q(dl, .25), q(dl, .75)], xl_median=med(xl), xl_q1_q3=[q(xl, .25), q(xl, .75)], turn_median=med(tt), turn_q1_q3=[q(tt, .25), q(tt, .75)])
+        ft[c] = row
+    R['q4_first_theft'] = ft
+
+    # ---------------- Q5: does recovering matter (ascender dumplogs)
+    asc = [g for g in C['strong'] if g['group'] == 'ascended' and g.get('inv')]
+    rows = []
+    for g in asc:
+        inv = g['inv']
+        for i in g['inc']:
+            if i['type'] not in ('nymph', 'monkey'): continue
+            for it in i['items']:
+                ca, sl = cat_slot(it)
+                if ca in ('food', 'scroll', 'potion', 'gem', 'other'): continue
+                if core(it) in GENERIC: continue
+                have = any(same_item(it, l[4:] if re.match(r'^[A-Za-z] - ', l) else l) for l in inv)
+                rows.append(dict(item=it[:70], cat=ca, slot=sl, recovered=(it in i['recovered_items']), killed=bool(i['killed']), in_final=have, valuable=bool(VALUE.search(it))))
+    def share(rs, f):
+        return dict(num=sum(1 for r in rs if f(r)), den=len(rs))
+    q5 = dict(ascender_games_with_dumplog=len(asc), stolen_items_considered=len(rows),
+              recovered=dict(n=sum(1 for r in rows if r['recovered']), in_final=share([r for r in rows if r['recovered']], lambda r: r['in_final'])),
+              not_recovered=dict(n=sum(1 for r in rows if not r['recovered']), in_final=share([r for r in rows if not r['recovered']], lambda r: r['in_final'])),
+              valuable_recovered=share([r for r in rows if r['valuable'] and r['recovered']], lambda r: r['in_final']),
+              valuable_not_recovered=share([r for r in rows if r['valuable'] and not r['recovered']], lambda r: r['in_final']),
+              by_category={ca: dict(items=sum(1 for r in rows if r['cat'] == ca), recovered=sum(1 for r in rows if r['cat'] == ca and r['recovered']),
+                                    in_final_recovered=sum(1 for r in rows if r['cat'] == ca and r['recovered'] and r['in_final']), in_final_not_recovered=sum(1 for r in rows if r['cat'] == ca and not r['recovered'] and r['in_final']))
+                           for ca in sorted({r['cat'] for r in rows})},
+              examples_not_recovered_in_final=[r['item'] for r in rows if not r['recovered'] and r['in_final']][:12],
+              examples_valuable_lost=[r['item'] for r in rows if r['valuable'] and not r['recovered'] and not r['in_final']][:12])
+    # gold: ascenders who had a leprechaun theft, final gold in dumplog? (not parsed) -> not answered
+    R['q5_final_inventory'] = q5
+
+    # ---------------- verbatim examples
+    ex = collections.OrderedDict()
+    for ty in ('nymph', 'monkey', 'leprechaun'):
+        ex[ty] = dict(steal=[], kill=[])
+    seen = set()
+    for g in games:
+        for t in g['thefts']:
+            ty = thief_type(t)
+            if ty in ex and len(ex[ty]['steal']) < 6 and t['x'] not in seen:
+                seen.add(t['x']); ex[ty]['steal'].append(t['x'])
+    R['examples'] = ex
+    json.dump(R, open(outj, 'w'), indent=1, default=str)
+    write_md(R, outm)
+    print('wrote', outj, outm)
+
+
+# ------------------------------------------------------------------ markdown
+def write_md(R, outm):
+    L = []
+    P = L.append
+    ci = R['cohorts']
+    P('# Theft: nymphs, monkeys, leprechauns and foocubi, strong against ordinary players\n')
+    P('Tool: `tools/theft_scan.py` (scan on minisforum, `analyze` here; analysis in `tools/theft_analysis.py`). Cohorts, de-duplication and message reading as `tools/luckevents_scan.py`: strong = ascended and near-ascended games of 1,000+ turns, ordinary = the ordinary cohort, accounts over the book caps left out, curses re-displays within 30 turns dropped. Recordings are partial, so every count is a lower bound; a message window may show a line a few turns late. Intervals are 5th to 95th percentile of account resamples; NOT DIFFERENT where they overlap.\n')
+    for c, v in ci.items():
+        P('- %s: %d games, %d accounts, %d recorded turns of %d, median game %d turns' % (c, v['games'], v['accounts'], v['recorded_turns'], v['game_turns'], v['median_game_turns']))
+    P('\nExcluded while building the cohort: %s.\n' % R['excluded'])
+    P('Definitions. Theft line: "X stole Y." or "X steals Y!" (nymph, monkey, ape; "She stole" resolved to the nymph named just before), "Your purse feels lighter." (leprechaun). Incident: theft lines by one thief type on one level within %d turns of each other. Aftermath window: %d turns from the first theft line, same level for kills. Thief killed: "You kill/destroy the <thief>" (hero) or "The <thief> is killed" (a pet or another monster). Recovered: after her death an item with the same name is picked up (a "x - item" line outside an inventory menu) within %d turns. Gave up: left the level within %d turns with no kill. Fights on: hero attack message on her within 2 turns after the theft line.\n' % (GAP, AFTER, RECOVER, GAVE_UP))
+    # Q1
+    P('## 1. Theft per game, by thief\n')
+    P('| thief | strong: games with a theft incident | ordinary | verdict | strong median incidents among games with any (theft lines) | ordinary median | per 10,000 recorded turns strong [point, lo, hi] | ordinary | verdict |')
+    P('|---|---|---|---|---|---|---|---|---|')
+    lab = dict(nymph='nymph', monkey='monkey or ape', leprechaun='leprechaun gold', unknown='unseen thief')
+    for ty in ('nymph', 'monkey', 'leprechaun', 'unknown'):
+        r = R['q1_per_game'][ty]
+        s, o = r['strong'], r['ordinary']
+        P('| %s | %s | %s | %s | %s (%s) | %s (%s) | %s | %s | %s |' % (lab[ty], share_fmt(s['share']), share_fmt(o['share']), r['verdict_share'], s['median_incidents_among_with'], s['median_items_among_with'],
+                                                                o['median_incidents_among_with'], o['median_items_among_with'], s['per_10k_recorded_turns'], o['per_10k_recorded_turns'], r['verdict_rate']))
+    a = R['q1_per_game']['any']
+    P('| any of the three | %s | %s | %s | | | | | |' % (share_fmt(a['strong']['share']), share_fmt(a['ordinary']['share']), a['verdict_share']))
+    P('\nIncidents and theft lines: ' + '; '.join('%s %s: %d incidents, %d lines' % (c, ty, R['q1_per_game'][ty][c]['incidents'], R['q1_per_game'][ty][c]['theft_lines']) for ty in ('nymph', 'monkey', 'leprechaun') for c in ('strong', 'ordinary')) + '.\n')
+    P('### What is taken (nymph, monkey and unseen thief theft lines)\n')
+    P('| | strong | ordinary |')
+    P('|---|---|---|')
+    T = R['q1_taken']
+    P('| items stolen | %d | %d |' % (T['strong']['items'], T['ordinary']['items']))
+    cats = sorted({k for c in T for k in T[c]['by_category']}, key=lambda k: -T['strong']['by_category'].get(k, 0))
+    for k in cats:
+        P('| %s | %d (%.1f%%) | %d (%.1f%%) |' % (k, T['strong']['by_category'].get(k, 0), 100.0 * T['strong']['by_category'].get(k, 0) / max(1, T['strong']['items']),
+                                               T['ordinary']['by_category'].get(k, 0), 100.0 * T['ordinary']['by_category'].get(k, 0) / max(1, T['ordinary']['items'])))
+    slots = sorted({k for c in T for k in T[c]['armor_by_slot']})
+    for k in slots:
+        P('| armor: %s | %d | %d |' % (k, T['strong']['armor_by_slot'].get(k, 0), T['ordinary']['armor_by_slot'].get(k, 0)))
+    P('| name shows a curse or blessing status | %d | %d |' % (T['strong']['with_known_buc'], T['ordinary']['with_known_buc']))
+    P('| named cursed | %d | %d |' % (T['strong']['cursed'], T['ordinary']['cursed']))
+    P('| valuable by name (life saving, reflection, magic resistance, holding, speed, free action, attack wands, artifacts...) | %d | %d |' % (T['strong']['valuable_named'], T['ordinary']['valuable_named']))
+    P('\nBy thief and category (strong): %s. Ordinary: %s.\n' % (T['strong']['by_category_by_thief'], T['ordinary']['by_category_by_thief']))
+    P('Valuable examples (strong): ' + '; '.join(T['strong']['valuable_examples'][:15]) + '\n')
+    P('Most common stolen items (strong): ' + '; '.join('%s %d' % kv for kv in T['strong']['most_common_items'][:15]) + '\n')
+    P('Armor taken by seduction (the removal line before the theft): ' + '; '.join('%s: %d removal lines, slots %s' % (c, v['armor_removals'], v['slots']) for c, v in R['q1_seduction'].items()) + '\n')
+    P('Foocubi (very attracted lines; their armor removal is voluntary and they steal only a ring or gold): ' + '; '.join('%s: %s, time stands still %d, gold taken %d, ring taken %d' % (c, share_fmt(v['share']), v['time_stands_still'], v['gold_taken'], v['ring_taken']) for c, v in R['q1_foocubus'].items()) + '\n')
+    # Q2
+    P('## 2. Aftermath\n')
+    P('| thief | measure | strong | ordinary | verdict |')
+    P('|---|---|---|---|---|')
+    Q = R['q2_aftermath']
+    for ty in ('nymph', 'monkey', 'leprechaun'):
+        for k, name in (('killed_any', 'thief killed within 300 turns (hero, pet or other)'), ('killed_by_hero', 'killed by the hero'), ('killed_by_other', 'killed by a pet or another monster'),
+                        ('escaped_or_unresolved', 'no kill seen'), ('gave_up_left_level_100', 'gave up: left the level within 100 turns, no kill'), ('fights_on_within_2_turns', 'hero attacks her within 2 turns after the theft'),
+                        ('recovered_of_all', 'item (or gold) recovered, of all incidents'), ('recovered_of_killed', 'item recovered, of incidents where she died'),
+                        ('no_teleport_message', 'thief could not teleport (no-teleport level)'), ('thief_zaps_stolen_wand', 'thief zaps a wand afterwards')):
+            s, o = Q[ty]['strong'][k], Q[ty]['ordinary'][k]
+            vd = verdict(s, o)
+            P('| %s | %s | %s | %s | %s |' % (ty, name, fmt(s), fmt(o), vd))
+        P('| %s | median turns from theft to her death | %s | %s | |' % (ty, Q[ty]['strong']['median_turns_to_kill'], Q[ty]['ordinary']['median_turns_to_kill']))
+        for b in ('<=3', '4-30', '31-100', '101-300'):
+            s, o = Q[ty]['strong']['kill_delay'][b], Q[ty]['ordinary']['kill_delay'][b]
+            P('| %s | she died %s turns after the theft | %s | %s | %s |' % (ty, b, fmt(s), fmt(o), verdict(s, o)))
+        s, o = Q[ty]['strong']['stolen_from_again_same_level'], Q[ty]['ordinary']['stolen_from_again_same_level']
+        P('| %s | a further theft by the same kind on the same level within 300 turns | %s | %s | %s |' % (ty, fmt(s), fmt(o), verdict(s, o)))
+        s, o = Q[ty]['strong']['seen_to_vanish'], Q[ty]['ordinary']['seen_to_vanish']
+        P('| %s | "vanishes" / "appears close by" line within 3 turns | %s | %s | %s |' % (ty, fmt(s), fmt(o), verdict(s, o)))
+        P('| %s | how the hero killed her | %s | %s | |' % (ty, Q[ty]['strong']['kill_method'], Q[ty]['ordinary']['kill_method']))
+    P('\nNymph death by whether she could teleport: ' + '; '.join('%s no-teleport killed %s, teleporting killed %s; recovered %s against %s' % (c, fmt(v['no_tele']), fmt(v['teleports']), fmt(v['recovered_no_tele']), fmt(v['recovered_teleports'])) for c, v in R['q2_nymph_by_teleport'].items()) + '\n')
+    # Q3
+    P('## 3. Techniques in the 300 turns after a theft (before the thief died, or the whole window if she lived)\n')
+    L_ = R['q3_labels']
+    for ty in ('nymph', 'monkey', 'leprechaun'):
+        P('### %s\n' % ty)
+        P('| technique | strong: share of incidents | ordinary | recovered when used (strong) | recovered when not used (strong) | share of strong recoveries that used it |')
+        P('|---|---|---|---|---|---|')
+        for tk, label in L_.items():
+            r = R['q3_techniques'][ty][tk]
+            s, o = r['strong'], r['ordinary']
+            P('| %s | %s | %s | %s | %s | %s |' % (label, fmt(s['share_of_incidents']), fmt(o['share_of_incidents']), fmt(s['recovered_given_tech']), fmt(s['recovered_given_no_tech']), fmt(s['share_of_recoveries'])))
+        P('')
+    P('Control: share of ordinary 300-turn stretches (aligned bins with 40 or more recorded messages) in the same games that hold the technique, for comparison with the incident shares above (the throw row counts any throw or shot, the zap, read and spell rows the prompt):\n')
+    P('| technique | strong | ordinary |')
+    P('|---|---|---|')
+    for k in R['q3_base_rates']['strong']:
+        P('| %s | %s | %s |' % (k, fmt(R['q3_base_rates']['strong'][k]), fmt(R['q3_base_rates']['ordinary'][k])))
+    P('')
+    P('Recovery by how she died (nymph and monkey incidents where she died): ' + '; '.join('%s %s' % (c, {m: fmt(v) for m, v in e.items()}) for c, e in R['q3_recovery_by_kill_method'].items()) + '\n')
+    P('### Techniques ranked by recovery (strong and ordinary pooled; techniques seen before she died; a quick melee kill leaves no time for any technique, so "not used" is flattered)\n')
+    for ty in ('nymph', 'monkey', 'both'):
+        r = R['q3_ranked_pooled'][ty]
+        P('%s: %d incidents, %d recoveries; recoveries by kill method %s; recoveries with none of the listed techniques (plain melee) %d.\n' % (ty, r['incidents'], r['recoveries'], r['recoveries_by_kill_method'], r['recoveries_plain_melee_no_technique']))
+        P('| technique | incidents using it | recovered when used | recovered when not used | share of all recoveries that used it |')
+        P('|---|---|---|---|---|')
+        for x in r['rows']:
+            P('| %s | %d | %s%% (%d of %d) | %s%% (%d of %d) | %s%% |' % (x['label'], x['used'], x['pct_recovered_used'], x['recovered_used'], x['used'], x['pct_recovered_not_used'], x['recovered_not_used'], x['not_used'], x['pct_of_recoveries']))
+        P('')
+    # Q4
+    P('## 4. Prevention\n')
+    P('Nymph encounters = runs of nymph lines on a level with no more than 100 turns between lines (statues, corpses, shop stock left out).\n')
+    P('| outcome of the encounter | strong | ordinary | verdict |')
+    P('|---|---|---|---|')
+    Q4 = R['q4_prevention']
+    for k, name in (('theft', 'any theft'), ('theft_then_killed', 'theft, then she died'), ('theft_not_killed', 'theft, no kill seen'), ('hero_killed_no_theft', 'hero killed her, no theft first'), ('other_killed_no_theft', 'pet or other killed her, no theft'),
+                    ('no_theft_no_kill', 'no theft, no kill (avoided or left)'), ('hero_kill_ranged_first', 'of hero kills before any theft: a missile or ray line first'), ('hero_kill_no_wake_line', 'of hero kills before any theft: no "wakes up" line'),
+                    ('hero_kill_one_line', 'of hero kills before any theft: two lines or fewer in the encounter')):
+        P('| %s | %s | %s | %s |' % (name, fmt(Q4['strong'][k]), fmt(Q4['ordinary'][k]), R['q4_prevention_verdict'][k]))
+    P('\nEncounters: %s.\n' % {c: (v['encounters'], v['classes']) for c, v in R['q4_encounters'].items()})
+    P('Leprechaun hits and the purse line: ' + '; '.join('%s: %d hits in %d games, %d followed by the purse line, %d with none (no loose gold to take): %s' % (c, v['hits'], v['games_with_hit'], v['hits_followed_by_purse_line'], v['hits_with_no_purse_line'], fmt(v['share_with_no_purse'])) for c, v in R['q4_leprechaun_hits'].items()) + '\n')
+    P('First theft (median, quartiles): \n')
+    P('| thief | cohort | games | Dlvl | XL | turn |')
+    P('|---|---|---|---|---|---|')
+    for ty in ('any', 'nymph', 'monkey', 'leprechaun'):
+        for c in ('strong', 'ordinary'):
+            f = R['q4_first_theft'][c][ty]
+            P('| %s | %s | %d | %s %s | %s %s | %s %s |' % (ty, c, f['games'], f['dlvl_median'], f['dlvl_q1_q3'], f['xl_median'], f['xl_q1_q3'], f['turn_median'], f['turn_q1_q3']))
+    # Q5
+    P('\n## 5. Does recovering matter? Final inventory of ascenders\n')
+    q = R['q5_final_inventory']
+    P('Ascender games with a final inventory: %d; stolen armor, weapons, tools, rings, amulets, wands and spellbooks with a specific name: %d. Generic names (an unidentified "wand", "ring") cannot be matched and are left out; items can also be sold, used up or replaced, so this is a rough guide.\n' % (q['ascender_games_with_dumplog'], q['stolen_items_considered']))
+    P('- recovered after the thief died: %d items, %d of them in the final inventory' % (q['recovered']['n'], q['recovered']['in_final']['num']))
+    P('- not recovered: %d items, %d of them in the final inventory (found again, bought or the same name)' % (q['not_recovered']['n'], q['not_recovered']['in_final']['num']))
+    P('- valuable by name, recovered: %d of %d in the final inventory; not recovered: %d of %d' % (q['valuable_recovered']['num'], q['valuable_recovered']['den'], q['valuable_not_recovered']['num'], q['valuable_not_recovered']['den']))
+    P('- by category: %s' % q['by_category'])
+    P('- stolen, not recovered, yet in the final inventory (same name): %s' % q['examples_not_recovered_in_final'])
+    P('- valuable stolen and never seen again: %s\n' % q['examples_valuable_lost'])
+    P('## What the data cannot answer\n')
+    P('- Intent. A kill after a theft may be the hero chasing her, the nymph returning to steal again, or an unrelated fight; the messages do not say which. "Killed within 300 turns" credits any nymph of the same kind on the same level, not necessarily the thief.')
+    P('- Telepathy. Telepathy shows monsters on the map, not as a message; only the blindfold line and the Blind status are visible, and the data cannot show that a blinded hero saw her. Intrinsic telepathy while blind from other causes counts the same.')
+    P('- Teleporting, scroll of teleportation, magic mapping, crystal ball and similar leave no recognizable message on success, so they are not counted. Spells show only the spell menu, not the spell chosen.')
+    P('- Whether a hero removed armor or wore no cloak before the nymph arrived (a take-off line before the first nymph line is not kept), and whether a leprechaun found no gold because it was in a container: a hit with no purse line only shows that no loose gold was taken.')
+    P('- Recordings are partial (strong games are recorded for about 16%% of their turns, ordinary about 46%%), so every count is a lower bound, and a recovery that happened out of sight is missed. A pick-up line after her death is matched to the stolen item by name within %d turns; a different object of the same name can match.' % RECOVER)
+    P('- The final inventory (ascender dumplogs) comes thousands of turns after the theft and items are sold, used, dropped or replaced, so a missing item is weak evidence either way.\n')
+    P('## Verbatim steal lines\n')
+    for ty, e in R['examples'].items():
+        P('- %s: %s' % (ty, ' | '.join(e['steal'])))
+    open(outm, 'w').write('\n'.join(L) + '\n')
+
+
+if __name__ == '__main__':
+    analyze(*sys.argv[1:4])

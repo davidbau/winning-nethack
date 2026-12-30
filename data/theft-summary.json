@@ -1,0 +1,8027 @@
+{
+ "cohorts": {
+  "strong": {
+   "games": 463,
+   "accounts": 200,
+   "recorded_turns": 3725786,
+   "game_turns": 23395118,
+   "median_game_turns": 46907
+  },
+  "ordinary": {
+   "games": 279,
+   "accounts": 169,
+   "recorded_turns": 1233277,
+   "game_turns": 2691285,
+   "median_game_turns": 7885
+  }
+ },
+ "excluded": {
+  "capped account": 318,
+  "legacy or failed status piece": 128,
+  "under 1000 turns": 1,
+  "no xlog row": 181
+ },
+ "q1_per_game": {
+  "nymph": {
+   "strong": {
+    "share": {
+     "num": 86,
+     "den": 463,
+     "pct": 18.6,
+     "ci": [
+      14.2,
+      22.9
+     ]
+    },
+    "median_incidents_among_with": 1.0,
+    "median_items_among_with": 2.0,
+    "incidents": 186,
+    "theft_lines": 231,
+    "per_10k_recorded_turns": [
+     0.5,
+     0.33,
+     0.7
+    ],
+    "max_incidents": 9
+   },
+   "ordinary": {
+    "share": {
+     "num": 74,
+     "den": 279,
+     "pct": 26.5,
+     "ci": [
+      22.1,
+      30.4
+     ]
+    },
+    "median_incidents_among_with": 1.0,
+    "median_items_among_with": 1.0,
+    "incidents": 157,
+    "theft_lines": 214,
+    "per_10k_recorded_turns": [
+     1.27,
+     1.0,
+     1.64
+    ],
+    "max_incidents": 14
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "strong lower"
+  },
+  "monkey": {
+   "strong": {
+    "share": {
+     "num": 51,
+     "den": 463,
+     "pct": 11.0,
+     "ci": [
+      8.1,
+      13.9
+     ]
+    },
+    "median_incidents_among_with": 1,
+    "median_items_among_with": 1,
+    "incidents": 78,
+    "theft_lines": 80,
+    "per_10k_recorded_turns": [
+     0.21,
+     0.14,
+     0.32
+    ],
+    "max_incidents": 6
+   },
+   "ordinary": {
+    "share": {
+     "num": 39,
+     "den": 279,
+     "pct": 14.0,
+     "ci": [
+      11.0,
+      17.3
+     ]
+    },
+    "median_incidents_among_with": 1,
+    "median_items_among_with": 1,
+    "incidents": 52,
+    "theft_lines": 59,
+    "per_10k_recorded_turns": [
+     0.42,
+     0.31,
+     0.55
+    ],
+    "max_incidents": 4
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "leprechaun": {
+   "strong": {
+    "share": {
+     "num": 83,
+     "den": 463,
+     "pct": 17.9,
+     "ci": [
+      14.0,
+      22.0
+     ]
+    },
+    "median_incidents_among_with": 1,
+    "median_items_among_with": 1,
+    "incidents": 185,
+    "theft_lines": 192,
+    "per_10k_recorded_turns": [
+     0.5,
+     0.34,
+     0.72
+    ],
+    "max_incidents": 9
+   },
+   "ordinary": {
+    "share": {
+     "num": 64,
+     "den": 279,
+     "pct": 22.9,
+     "ci": [
+      18.2,
+      27.3
+     ]
+    },
+    "median_incidents_among_with": 1.0,
+    "median_items_among_with": 1.0,
+    "incidents": 109,
+    "theft_lines": 115,
+    "per_10k_recorded_turns": [
+     0.88,
+     0.69,
+     1.1
+    ],
+    "max_incidents": 7
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "unknown": {
+   "strong": {
+    "share": {
+     "num": 7,
+     "den": 463,
+     "pct": 1.5,
+     "ci": [
+      0.7,
+      2.4
+     ]
+    },
+    "median_incidents_among_with": 1,
+    "median_items_among_with": 1,
+    "incidents": 8,
+    "theft_lines": 8,
+    "per_10k_recorded_turns": [
+     0.02,
+     0.01,
+     0.04
+    ],
+    "max_incidents": 2
+   },
+   "ordinary": {
+    "share": {
+     "num": 3,
+     "den": 279,
+     "pct": 1.1,
+     "ci": [
+      0.0,
+      2.2
+     ]
+    },
+    "median_incidents_among_with": 1,
+    "median_items_among_with": 1,
+    "incidents": 4,
+    "theft_lines": 4,
+    "per_10k_recorded_turns": [
+     0.03,
+     0.0,
+     0.07
+    ],
+    "max_incidents": 2
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "any": {
+   "strong": {
+    "share": {
+     "num": 142,
+     "den": 463,
+     "pct": 30.7,
+     "ci": [
+      24.9,
+      36.4
+     ]
+    },
+    "median_incidents": 2
+   },
+   "ordinary": {
+    "share": {
+     "num": 126,
+     "den": 279,
+     "pct": 45.2,
+     "ci": [
+      39.7,
+      49.8
+     ]
+    },
+    "median_incidents": 2.0
+   },
+   "verdict_share": "strong lower"
+  }
+ },
+ "q1_taken": {
+  "strong": {
+   "items": 319,
+   "by_category": {
+    "armor": 89,
+    "tool": 46,
+    "weapon": 37,
+    "other": 34,
+    "scroll": 24,
+    "wand": 23,
+    "food": 16,
+    "ring": 15,
+    "potion": 15,
+    "amulet": 11,
+    "gem": 7,
+    "spellbook": 2
+   },
+   "by_category_by_thief": {
+    "nymph": {
+     "armor": 69,
+     "tool": 34,
+     "weapon": 26,
+     "wand": 18,
+     "other": 17,
+     "food": 14,
+     "potion": 14,
+     "scroll": 12,
+     "amulet": 11,
+     "ring": 10,
+     "gem": 4,
+     "spellbook": 2
+    },
+    "monkey": {
+     "armor": 18,
+     "other": 15,
+     "tool": 12,
+     "weapon": 10,
+     "scroll": 10,
+     "wand": 5,
+     "ring": 4,
+     "gem": 3,
+     "food": 2,
+     "potion": 1
+    },
+    "unknown": {
+     "armor": 2,
+     "other": 2,
+     "scroll": 2,
+     "weapon": 1,
+     "ring": 1
+    }
+   },
+   "armor_by_slot": {
+    "cloak": 32,
+    "helmet": 25,
+    "shield": 15,
+    "boots": 15,
+    "gloves": 1,
+    "body armor": 1
+   },
+   "with_known_buc": 189,
+   "cursed": 5,
+   "valuable_named": 66,
+   "valuable_examples": [
+    "an uncursed +2 cloak of displacement",
+    "a cursed -1 cloak of displacement",
+    "an uncursed burnt +2 cloak of displacement",
+    "a wand of digging",
+    "an uncursed bag called holding containing 36 items",
+    "an uncursed wand of digging",
+    "a wand of create monster",
+    "an uncursed amulet of guarding",
+    "a +0 shield of reflection",
+    "an uncursed +1 pair of speed boots",
+    "a +0 cloak of protection",
+    "the blessed rustproof +0 Mjollnir",
+    "an uncursed wand of create monster",
+    "an uncursed ring of teleport control",
+    "a blessed bag called Holding containing 55 items",
+    "a blessed +2 ring of protection",
+    "an uncursed bag called Holding containing 13 items",
+    "a blessed fireproof +4 cloak of protection",
+    "a wand of teleportation (0:3)",
+    "an uncursed +0 pair of speed boots",
+    "a blessed +2 shield of reflection",
+    "a wand of digging named 1",
+    "a blessed burnt +4 cloak of protection",
+    "an uncursed +0 cloak of displacement",
+    "an uncursed amulet of life saving"
+   ],
+   "most_common_items": [
+    [
+     "zorkmid worth of merchandise",
+     12
+    ],
+    [
+     "small shield",
+     9
+    ],
+    [
+     "cloak of displacement",
+     8
+    ],
+    [
+     "dwarvish iron helm",
+     7
+    ],
+    [
+     "hooded cloak",
+     6
+    ],
+    [
+     "dagger",
+     6
+    ],
+    [
+     "broad short sword",
+     5
+    ],
+    [
+     "cloak of protection",
+     5
+    ],
+    [
+     "magic whistle",
+     5
+    ],
+    [
+     "unicorn horn",
+     5
+    ],
+    [
+     "elven leather helm",
+     5
+    ],
+    [
+     "candle",
+     4
+    ],
+    [
+     "iron skull cap",
+     4
+    ],
+    [
+     "speed boot",
+     4
+    ],
+    [
+     "key",
+     4
+    ],
+    [
+     "dwarvish cloak",
+     4
+    ],
+    [
+     "food ration",
+     4
+    ],
+    [
+     "athame named magicbane",
+     4
+    ],
+    [
+     "lemba wafer",
+     3
+    ],
+    [
+     "wand of digging",
+     3
+    ],
+    [
+     "bag called holding",
+     3
+    ],
+    [
+     "expensive camera",
+     3
+    ],
+    [
+     "apron",
+     3
+    ],
+    [
+     "mjollnir",
+     3
+    ],
+    [
+     "wand of striking",
+     3
+    ]
+   ]
+  },
+  "ordinary": {
+   "items": 277,
+   "by_category": {
+    "armor": 65,
+    "scroll": 37,
+    "weapon": 34,
+    "tool": 27,
+    "wand": 22,
+    "other": 21,
+    "potion": 20,
+    "food": 16,
+    "ring": 14,
+    "gem": 12,
+    "amulet": 6,
+    "spellbook": 3
+   },
+   "by_category_by_thief": {
+    "monkey": {
+     "armor": 10,
+     "tool": 9,
+     "weapon": 7,
+     "other": 7,
+     "scroll": 6,
+     "potion": 5,
+     "wand": 4,
+     "food": 3,
+     "gem": 3,
+     "ring": 3,
+     "amulet": 2
+    },
+    "nymph": {
+     "armor": 55,
+     "scroll": 30,
+     "weapon": 27,
+     "wand": 18,
+     "tool": 16,
+     "potion": 15,
+     "other": 14,
+     "food": 13,
+     "ring": 10,
+     "gem": 9,
+     "amulet": 4,
+     "spellbook": 3
+    },
+    "unknown": {
+     "tool": 2,
+     "ring": 1,
+     "scroll": 1
+    }
+   },
+   "armor_by_slot": {
+    "cloak": 25,
+    "helmet": 19,
+    "shield": 9,
+    "boots": 7,
+    "gloves": 5
+   },
+   "with_known_buc": 129,
+   "cursed": 8,
+   "valuable_named": 31,
+   "valuable_examples": [
+    "an uncursed +0 cloak of magic resistance",
+    "an uncursed +0 cloak of magic resistance",
+    "a war hammer named Mjollnir",
+    "an uncursed athame named Magicbane",
+    "a magic marker",
+    "an uncursed wand of sleep",
+    "an uncursed amulet of magical breathing",
+    "a magic marker",
+    "a +0 cloak of displacement",
+    "a wand of sleep (0:2)",
+    "a wand of digging (0:5)",
+    "an uncursed +0 cloak of magic resistance",
+    "a wand of sleep (0:5)",
+    "a unicorn horn",
+    "an uncursed ring of regeneration",
+    "a burnt +0 pair of speed boots",
+    "a wand of sleep (0:6)",
+    "a +0 cloak of protection",
+    "a ring of regeneration",
+    "a wand of cancellation (0:7)",
+    "a blessed +2 cloak of displacement",
+    "an uncursed ring of free action",
+    "a blessed +1 shield of reflection",
+    "a wand of sleep (0:7)",
+    "an uncursed ring of slow digestion"
+   ],
+   "most_common_items": [
+    [
+     "dagger",
+     12
+    ],
+    [
+     "small shield",
+     7
+    ],
+    [
+     "food ration",
+     6
+    ],
+    [
+     "cloak of magic resistance",
+     5
+    ],
+    [
+     "dart",
+     5
+    ],
+    [
+     "wand of sleep",
+     5
+    ],
+    [
+     "hooded cloak",
+     5
+    ],
+    [
+     "dwarvish cloak",
+     5
+    ],
+    [
+     "orcish helm",
+     5
+    ],
+    [
+     "zorkmid worth of merchandise",
+     4
+    ],
+    [
+     "leather glove",
+     4
+    ],
+    [
+     "fedora",
+     4
+    ],
+    [
+     "lock pick",
+     4
+    ],
+    [
+     "clear potion",
+     3
+    ],
+    [
+     "zinc wand",
+     3
+    ],
+    [
+     "arrow",
+     3
+    ],
+    [
+     "lemba wafer",
+     3
+    ],
+    [
+     "scroll of create monster",
+     3
+    ],
+    [
+     "hard hat",
+     3
+    ],
+    [
+     "elven boot",
+     3
+    ],
+    [
+     "pyramidal amulet",
+     2
+    ],
+    [
+     "candy bar",
+     2
+    ],
+    [
+     "tiger eye ring",
+     2
+    ],
+    [
+     "magic marker",
+     2
+    ],
+    [
+     "cloak of displacement",
+     2
+    ]
+   ]
+  }
+ },
+ "q1_seduction": {
+  "strong": {
+   "armor_removals": 39,
+   "seduction_lines": 37,
+   "slots": {
+    "cloak": 10,
+    "boots": 7,
+    "helm": 5,
+    "hat": 5,
+    "shoes": 5,
+    "shield": 2,
+    "wrapping": 2,
+    "silver shield": 1,
+    "apron": 1,
+    "robe": 1
+   }
+  },
+  "ordinary": {
+   "armor_removals": 31,
+   "seduction_lines": 39,
+   "slots": {
+    "cloak": 9,
+    "helm": 6,
+    "boots": 6,
+    "hat": 2,
+    "suit": 2,
+    "shoes": 2,
+    "gloves": 1,
+    "silver shield": 1,
+    "dragon": 1,
+    "robe": 1
+   }
+  }
+ },
+ "q1_foocubus": {
+  "strong": {
+   "share": {
+    "num": 40,
+    "den": 463,
+    "pct": 8.6,
+    "ci": [
+     6.0,
+     11.3
+    ]
+   },
+   "encounters": 232,
+   "time_stands_still": 180,
+   "gold_taken": 8,
+   "ring_taken": 0,
+   "undress": 225
+  },
+  "ordinary": {
+   "share": {
+    "num": 6,
+    "den": 279,
+    "pct": 2.2,
+    "ci": [
+     0.8,
+     3.7
+    ]
+   },
+   "encounters": 9,
+   "time_stands_still": 6,
+   "gold_taken": 1,
+   "ring_taken": 0,
+   "undress": 9
+  }
+ },
+ "q2_aftermath": {
+  "nymph": {
+   "strong": {
+    "incidents": 186,
+    "killed_by_hero": {
+     "num": 115,
+     "den": 186,
+     "pct": 61.8,
+     "ci": [
+      55.5,
+      68.1
+     ],
+     "accounts": 54
+    },
+    "killed_by_other": {
+     "num": 7,
+     "den": 186,
+     "pct": 3.8,
+     "ci": [
+      1.6,
+      6.7
+     ],
+     "accounts": 54
+    },
+    "killed_any": {
+     "num": 122,
+     "den": 186,
+     "pct": 65.6,
+     "ci": [
+      59.7,
+      71.5
+     ],
+     "accounts": 54
+    },
+    "escaped_or_unresolved": {
+     "num": 64,
+     "den": 186,
+     "pct": 34.4,
+     "ci": [
+      28.5,
+      40.3
+     ],
+     "accounts": 54
+    },
+    "gave_up_left_level_100": {
+     "num": 26,
+     "den": 186,
+     "pct": 14.0,
+     "ci": [
+      10.1,
+      18.9
+     ],
+     "accounts": 54
+    },
+    "fights_on_within_2_turns": {
+     "num": 13,
+     "den": 186,
+     "pct": 7.0,
+     "ci": [
+      4.3,
+      9.9
+     ],
+     "accounts": 54
+    },
+    "recovered_of_all": {
+     "num": 94,
+     "den": 186,
+     "pct": 50.5,
+     "ci": [
+      45.0,
+      56.3
+     ],
+     "accounts": 54
+    },
+    "recovered_of_killed": {
+     "num": 94,
+     "den": 122,
+     "pct": 77.0,
+     "ci": [
+      70.6,
+      83.8
+     ],
+     "accounts": 46
+    },
+    "kill_method": {
+     "melee": 86,
+     "ranged": 29,
+     "other": 7
+    },
+    "median_turns_to_kill": 35.0,
+    "kill_delay": {
+     "<=3": {
+      "num": 27,
+      "den": 186,
+      "pct": 14.5,
+      "ci": [
+       10.1,
+       18.7
+      ],
+      "accounts": 54
+     },
+     "4-30": {
+      "num": 31,
+      "den": 186,
+      "pct": 16.7,
+      "ci": [
+       11.8,
+       21.1
+      ],
+      "accounts": 54
+     },
+     "31-100": {
+      "num": 35,
+      "den": 186,
+      "pct": 18.8,
+      "ci": [
+       14.7,
+       23.8
+      ],
+      "accounts": 54
+     },
+     "101-300": {
+      "num": 29,
+      "den": 186,
+      "pct": 15.6,
+      "ci": [
+       10.8,
+       20.6
+      ],
+      "accounts": 54
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 38,
+     "den": 186,
+     "pct": 20.4,
+     "ci": [
+      14.7,
+      25.1
+     ],
+     "accounts": 54
+    },
+    "no_teleport_message": {
+     "num": 30,
+     "den": 186,
+     "pct": 16.1,
+     "ci": [
+      11.0,
+      21.8
+     ],
+     "accounts": 54
+    },
+    "seen_to_vanish": {
+     "num": 137,
+     "den": 186,
+     "pct": 73.7,
+     "ci": [
+      66.3,
+      79.6
+     ],
+     "accounts": 54
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 8,
+     "den": 186,
+     "pct": 4.3,
+     "ci": [
+      1.7,
+      7.4
+     ],
+     "accounts": 54
+    }
+   },
+   "ordinary": {
+    "incidents": 157,
+    "killed_by_hero": {
+     "num": 43,
+     "den": 157,
+     "pct": 27.4,
+     "ci": [
+      20.2,
+      36.4
+     ],
+     "accounts": 60
+    },
+    "killed_by_other": {
+     "num": 13,
+     "den": 157,
+     "pct": 8.3,
+     "ci": [
+      2.2,
+      15.9
+     ],
+     "accounts": 60
+    },
+    "killed_any": {
+     "num": 56,
+     "den": 157,
+     "pct": 35.7,
+     "ci": [
+      26.2,
+      47.2
+     ],
+     "accounts": 60
+    },
+    "escaped_or_unresolved": {
+     "num": 101,
+     "den": 157,
+     "pct": 64.3,
+     "ci": [
+      52.9,
+      73.9
+     ],
+     "accounts": 60
+    },
+    "gave_up_left_level_100": {
+     "num": 31,
+     "den": 157,
+     "pct": 19.7,
+     "ci": [
+      13.1,
+      26.7
+     ],
+     "accounts": 60
+    },
+    "fights_on_within_2_turns": {
+     "num": 6,
+     "den": 157,
+     "pct": 3.8,
+     "ci": [
+      1.2,
+      6.6
+     ],
+     "accounts": 60
+    },
+    "recovered_of_all": {
+     "num": 41,
+     "den": 157,
+     "pct": 26.1,
+     "ci": [
+      17.9,
+      35.6
+     ],
+     "accounts": 60
+    },
+    "recovered_of_killed": {
+     "num": 41,
+     "den": 56,
+     "pct": 73.2,
+     "ci": [
+      62.3,
+      82.6
+     ],
+     "accounts": 35
+    },
+    "kill_method": {
+     "melee": 31,
+     "other": 13,
+     "ranged": 12
+    },
+    "median_turns_to_kill": 72.0,
+    "kill_delay": {
+     "<=3": {
+      "num": 5,
+      "den": 157,
+      "pct": 3.2,
+      "ci": [
+       1.2,
+       5.7
+      ],
+      "accounts": 60
+     },
+     "4-30": {
+      "num": 12,
+      "den": 157,
+      "pct": 7.6,
+      "ci": [
+       4.0,
+       11.8
+      ],
+      "accounts": 60
+     },
+     "31-100": {
+      "num": 17,
+      "den": 157,
+      "pct": 10.8,
+      "ci": [
+       7.1,
+       15.5
+      ],
+      "accounts": 60
+     },
+     "101-300": {
+      "num": 22,
+      "den": 157,
+      "pct": 14.0,
+      "ci": [
+       8.9,
+       20.0
+      ],
+      "accounts": 60
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 54,
+     "den": 157,
+     "pct": 34.4,
+     "ci": [
+      24.7,
+      43.3
+     ],
+     "accounts": 60
+    },
+    "no_teleport_message": {
+     "num": 11,
+     "den": 157,
+     "pct": 7.0,
+     "ci": [
+      3.6,
+      11.4
+     ],
+     "accounts": 60
+    },
+    "seen_to_vanish": {
+     "num": 127,
+     "den": 157,
+     "pct": 80.9,
+     "ci": [
+      73.9,
+      87.9
+     ],
+     "accounts": 60
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 10,
+     "den": 157,
+     "pct": 6.4,
+     "ci": [
+      2.1,
+      12.0
+     ],
+     "accounts": 60
+    }
+   },
+   "verdict": {
+    "killed_any": "strong higher",
+    "killed_by_hero": "strong higher",
+    "gave_up_left_level_100": "NOT DIFFERENT",
+    "fights_on_within_2_turns": "NOT DIFFERENT",
+    "recovered_of_all": "strong higher",
+    "recovered_of_killed": "NOT DIFFERENT"
+   }
+  },
+  "monkey": {
+   "strong": {
+    "incidents": 78,
+    "killed_by_hero": {
+     "num": 57,
+     "den": 78,
+     "pct": 73.1,
+     "ci": [
+      60.7,
+      84.2
+     ],
+     "accounts": 35
+    },
+    "killed_by_other": {
+     "num": 5,
+     "den": 78,
+     "pct": 6.4,
+     "ci": [
+      2.6,
+      10.4
+     ],
+     "accounts": 35
+    },
+    "killed_any": {
+     "num": 62,
+     "den": 78,
+     "pct": 79.5,
+     "ci": [
+      66.2,
+      91.0
+     ],
+     "accounts": 35
+    },
+    "escaped_or_unresolved": {
+     "num": 16,
+     "den": 78,
+     "pct": 20.5,
+     "ci": [
+      9.0,
+      33.8
+     ],
+     "accounts": 35
+    },
+    "gave_up_left_level_100": {
+     "num": 13,
+     "den": 78,
+     "pct": 16.7,
+     "ci": [
+      5.7,
+      30.1
+     ],
+     "accounts": 35
+    },
+    "fights_on_within_2_turns": {
+     "num": 28,
+     "den": 78,
+     "pct": 35.9,
+     "ci": [
+      25.0,
+      45.8
+     ],
+     "accounts": 35
+    },
+    "recovered_of_all": {
+     "num": 47,
+     "den": 78,
+     "pct": 60.3,
+     "ci": [
+      47.1,
+      72.5
+     ],
+     "accounts": 35
+    },
+    "recovered_of_killed": {
+     "num": 47,
+     "den": 62,
+     "pct": 75.8,
+     "ci": [
+      64.2,
+      85.5
+     ],
+     "accounts": 31
+    },
+    "kill_method": {
+     "melee": 50,
+     "other": 5,
+     "ranged": 7
+    },
+    "median_turns_to_kill": 2.0,
+    "kill_delay": {
+     "<=3": {
+      "num": 38,
+      "den": 78,
+      "pct": 48.7,
+      "ci": [
+       40.0,
+       57.0
+      ],
+      "accounts": 35
+     },
+     "4-30": {
+      "num": 18,
+      "den": 78,
+      "pct": 23.1,
+      "ci": [
+       15.6,
+       29.3
+      ],
+      "accounts": 35
+     },
+     "31-100": {
+      "num": 5,
+      "den": 78,
+      "pct": 6.4,
+      "ci": [
+       1.7,
+       11.8
+      ],
+      "accounts": 35
+     },
+     "101-300": {
+      "num": 1,
+      "den": 78,
+      "pct": 1.3,
+      "ci": [
+       0.0,
+       3.8
+      ],
+      "accounts": 35
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 16,
+     "den": 78,
+     "pct": 20.5,
+     "ci": [
+      9.2,
+      31.2
+     ],
+     "accounts": 35
+    },
+    "no_teleport_message": {
+     "num": 0,
+     "den": 78,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 35
+    },
+    "seen_to_vanish": {
+     "num": 0,
+     "den": 78,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 35
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 0,
+     "den": 78,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 35
+    }
+   },
+   "ordinary": {
+    "incidents": 52,
+    "killed_by_hero": {
+     "num": 32,
+     "den": 52,
+     "pct": 61.5,
+     "ci": [
+      46.4,
+      77.5
+     ],
+     "accounts": 37
+    },
+    "killed_by_other": {
+     "num": 8,
+     "den": 52,
+     "pct": 15.4,
+     "ci": [
+      6.5,
+      24.1
+     ],
+     "accounts": 37
+    },
+    "killed_any": {
+     "num": 40,
+     "den": 52,
+     "pct": 76.9,
+     "ci": [
+      65.9,
+      88.1
+     ],
+     "accounts": 37
+    },
+    "escaped_or_unresolved": {
+     "num": 12,
+     "den": 52,
+     "pct": 23.1,
+     "ci": [
+      11.9,
+      34.1
+     ],
+     "accounts": 37
+    },
+    "gave_up_left_level_100": {
+     "num": 5,
+     "den": 52,
+     "pct": 9.6,
+     "ci": [
+      2.0,
+      18.6
+     ],
+     "accounts": 37
+    },
+    "fights_on_within_2_turns": {
+     "num": 16,
+     "den": 52,
+     "pct": 30.8,
+     "ci": [
+      21.7,
+      42.9
+     ],
+     "accounts": 37
+    },
+    "recovered_of_all": {
+     "num": 27,
+     "den": 52,
+     "pct": 51.9,
+     "ci": [
+      41.7,
+      63.3
+     ],
+     "accounts": 37
+    },
+    "recovered_of_killed": {
+     "num": 27,
+     "den": 40,
+     "pct": 67.5,
+     "ci": [
+      56.8,
+      79.1
+     ],
+     "accounts": 30
+    },
+    "kill_method": {
+     "melee": 20,
+     "other": 8,
+     "ranged": 12
+    },
+    "median_turns_to_kill": 6.0,
+    "kill_delay": {
+     "<=3": {
+      "num": 16,
+      "den": 52,
+      "pct": 30.8,
+      "ci": [
+       20.7,
+       42.2
+      ],
+      "accounts": 37
+     },
+     "4-30": {
+      "num": 18,
+      "den": 52,
+      "pct": 34.6,
+      "ci": [
+       24.2,
+       45.7
+      ],
+      "accounts": 37
+     },
+     "31-100": {
+      "num": 5,
+      "den": 52,
+      "pct": 9.6,
+      "ci": [
+       3.8,
+       16.7
+      ],
+      "accounts": 37
+     },
+     "101-300": {
+      "num": 1,
+      "den": 52,
+      "pct": 1.9,
+      "ci": [
+       0.0,
+       5.6
+      ],
+      "accounts": 37
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 10,
+     "den": 52,
+     "pct": 19.2,
+     "ci": [
+      7.0,
+      29.7
+     ],
+     "accounts": 37
+    },
+    "no_teleport_message": {
+     "num": 0,
+     "den": 52,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 37
+    },
+    "seen_to_vanish": {
+     "num": 2,
+     "den": 52,
+     "pct": 3.8,
+     "ci": [
+      0.0,
+      8.7
+     ],
+     "accounts": 37
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 0,
+     "den": 52,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 37
+    }
+   },
+   "verdict": {
+    "killed_any": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "gave_up_left_level_100": "NOT DIFFERENT",
+    "fights_on_within_2_turns": "NOT DIFFERENT",
+    "recovered_of_all": "NOT DIFFERENT",
+    "recovered_of_killed": "NOT DIFFERENT"
+   }
+  },
+  "leprechaun": {
+   "strong": {
+    "incidents": 185,
+    "killed_by_hero": {
+     "num": 86,
+     "den": 185,
+     "pct": 46.5,
+     "ci": [
+      36.6,
+      55.7
+     ],
+     "accounts": 50
+    },
+    "killed_by_other": {
+     "num": 8,
+     "den": 185,
+     "pct": 4.3,
+     "ci": [
+      1.2,
+      7.6
+     ],
+     "accounts": 50
+    },
+    "killed_any": {
+     "num": 94,
+     "den": 185,
+     "pct": 50.8,
+     "ci": [
+      40.7,
+      60.1
+     ],
+     "accounts": 50
+    },
+    "escaped_or_unresolved": {
+     "num": 91,
+     "den": 185,
+     "pct": 49.2,
+     "ci": [
+      39.9,
+      59.4
+     ],
+     "accounts": 50
+    },
+    "gave_up_left_level_100": {
+     "num": 48,
+     "den": 185,
+     "pct": 25.9,
+     "ci": [
+      19.4,
+      34.2
+     ],
+     "accounts": 50
+    },
+    "fights_on_within_2_turns": {
+     "num": 12,
+     "den": 185,
+     "pct": 6.5,
+     "ci": [
+      2.8,
+      11.3
+     ],
+     "accounts": 50
+    },
+    "recovered_of_all": {
+     "num": 52,
+     "den": 185,
+     "pct": 28.1,
+     "ci": [
+      20.3,
+      35.4
+     ],
+     "accounts": 50
+    },
+    "recovered_of_killed": {
+     "num": 52,
+     "den": 94,
+     "pct": 55.3,
+     "ci": [
+      47.2,
+      63.2
+     ],
+     "accounts": 33
+    },
+    "kill_method": {
+     "melee": 77,
+     "other": 8,
+     "ranged": 9
+    },
+    "median_turns_to_kill": 46.5,
+    "kill_delay": {
+     "<=3": {
+      "num": 19,
+      "den": 185,
+      "pct": 10.3,
+      "ci": [
+       6.6,
+       13.9
+      ],
+      "accounts": 50
+     },
+     "4-30": {
+      "num": 24,
+      "den": 185,
+      "pct": 13.0,
+      "ci": [
+       8.9,
+       17.3
+      ],
+      "accounts": 50
+     },
+     "31-100": {
+      "num": 33,
+      "den": 185,
+      "pct": 17.8,
+      "ci": [
+       12.4,
+       23.2
+      ],
+      "accounts": 50
+     },
+     "101-300": {
+      "num": 18,
+      "den": 185,
+      "pct": 9.7,
+      "ci": [
+       6.6,
+       13.2
+      ],
+      "accounts": 50
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 35,
+     "den": 185,
+     "pct": 18.9,
+     "ci": [
+      14.1,
+      24.1
+     ],
+     "accounts": 50
+    },
+    "no_teleport_message": {
+     "num": 17,
+     "den": 185,
+     "pct": 9.2,
+     "ci": [
+      4.4,
+      14.4
+     ],
+     "accounts": 50
+    },
+    "seen_to_vanish": {
+     "num": 138,
+     "den": 185,
+     "pct": 74.6,
+     "ci": [
+      66.2,
+      82.8
+     ],
+     "accounts": 50
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 3,
+     "den": 185,
+     "pct": 1.6,
+     "ci": [
+      0.0,
+      3.5
+     ],
+     "accounts": 50
+    }
+   },
+   "ordinary": {
+    "incidents": 109,
+    "killed_by_hero": {
+     "num": 37,
+     "den": 109,
+     "pct": 33.9,
+     "ci": [
+      22.3,
+      45.7
+     ],
+     "accounts": 52
+    },
+    "killed_by_other": {
+     "num": 5,
+     "den": 109,
+     "pct": 4.6,
+     "ci": [
+      1.0,
+      9.0
+     ],
+     "accounts": 52
+    },
+    "killed_any": {
+     "num": 42,
+     "den": 109,
+     "pct": 38.5,
+     "ci": [
+      26.4,
+      51.0
+     ],
+     "accounts": 52
+    },
+    "escaped_or_unresolved": {
+     "num": 67,
+     "den": 109,
+     "pct": 61.5,
+     "ci": [
+      49.0,
+      73.6
+     ],
+     "accounts": 52
+    },
+    "gave_up_left_level_100": {
+     "num": 20,
+     "den": 109,
+     "pct": 18.3,
+     "ci": [
+      11.6,
+      25.5
+     ],
+     "accounts": 52
+    },
+    "fights_on_within_2_turns": {
+     "num": 5,
+     "den": 109,
+     "pct": 4.6,
+     "ci": [
+      1.0,
+      8.7
+     ],
+     "accounts": 52
+    },
+    "recovered_of_all": {
+     "num": 29,
+     "den": 109,
+     "pct": 26.6,
+     "ci": [
+      17.8,
+      35.3
+     ],
+     "accounts": 52
+    },
+    "recovered_of_killed": {
+     "num": 29,
+     "den": 42,
+     "pct": 69.0,
+     "ci": [
+      61.0,
+      78.0
+     ],
+     "accounts": 23
+    },
+    "kill_method": {
+     "melee": 21,
+     "ranged": 16,
+     "other": 5
+    },
+    "median_turns_to_kill": 105.0,
+    "kill_delay": {
+     "<=3": {
+      "num": 3,
+      "den": 109,
+      "pct": 2.8,
+      "ci": [
+       0.8,
+       5.9
+      ],
+      "accounts": 52
+     },
+     "4-30": {
+      "num": 10,
+      "den": 109,
+      "pct": 9.2,
+      "ci": [
+       3.9,
+       14.7
+      ],
+      "accounts": 52
+     },
+     "31-100": {
+      "num": 8,
+      "den": 109,
+      "pct": 7.3,
+      "ci": [
+       3.6,
+       11.3
+      ],
+      "accounts": 52
+     },
+     "101-300": {
+      "num": 21,
+      "den": 109,
+      "pct": 19.3,
+      "ci": [
+       12.5,
+       26.3
+      ],
+      "accounts": 52
+     }
+    },
+    "stolen_from_again_same_level": {
+     "num": 22,
+     "den": 109,
+     "pct": 20.2,
+     "ci": [
+      13.3,
+      26.5
+     ],
+     "accounts": 52
+    },
+    "no_teleport_message": {
+     "num": 12,
+     "den": 109,
+     "pct": 11.0,
+     "ci": [
+      5.0,
+      17.2
+     ],
+     "accounts": 52
+    },
+    "seen_to_vanish": {
+     "num": 81,
+     "den": 109,
+     "pct": 74.3,
+     "ci": [
+      65.0,
+      82.7
+     ],
+     "accounts": 52
+    },
+    "thief_zaps_stolen_wand": {
+     "num": 3,
+     "den": 109,
+     "pct": 2.8,
+     "ci": [
+      0.0,
+      7.8
+     ],
+     "accounts": 52
+    }
+   },
+   "verdict": {
+    "killed_any": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "gave_up_left_level_100": "NOT DIFFERENT",
+    "fights_on_within_2_turns": "NOT DIFFERENT",
+    "recovered_of_all": "NOT DIFFERENT",
+    "recovered_of_killed": "NOT DIFFERENT"
+   }
+  }
+ },
+ "q2_nymph_by_teleport": {
+  "strong": {
+   "no_tele": {
+    "num": 27,
+    "den": 30,
+    "pct": 90.0,
+    "ci": [
+     81.8,
+     97.0
+    ],
+    "accounts": 14
+   },
+   "teleports": {
+    "num": 95,
+    "den": 156,
+    "pct": 60.9,
+    "ci": [
+     53.6,
+     67.9
+    ],
+    "accounts": 49
+   },
+   "recovered_no_tele": {
+    "num": 19,
+    "den": 30,
+    "pct": 63.3,
+    "ci": [
+     50.0,
+     77.3
+    ],
+    "accounts": 14
+   },
+   "recovered_teleports": {
+    "num": 75,
+    "den": 156,
+    "pct": 48.1,
+    "ci": [
+     41.3,
+     55.4
+    ],
+    "accounts": 49
+   }
+  },
+  "ordinary": {
+   "no_tele": {
+    "num": 10,
+    "den": 11,
+    "pct": 90.9,
+    "ci": [
+     72.7,
+     100.0
+    ],
+    "accounts": 10
+   },
+   "teleports": {
+    "num": 46,
+    "den": 146,
+    "pct": 31.5,
+    "ci": [
+     21.9,
+     42.7
+    ],
+    "accounts": 52
+   },
+   "recovered_no_tele": {
+    "num": 7,
+    "den": 11,
+    "pct": 63.6,
+    "ci": [
+     40.0,
+     85.7
+    ],
+    "accounts": 10
+   },
+   "recovered_teleports": {
+    "num": 34,
+    "den": 146,
+    "pct": 23.3,
+    "ci": [
+     15.1,
+     32.7
+    ],
+    "accounts": 52
+   }
+  }
+ },
+ "q3_techniques": {
+  "nymph": {
+   "blindfold_on": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 42,
+      "den": 186,
+      "pct": 22.6,
+      "ci": [
+       14.6,
+       29.9
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 25,
+      "den": 86,
+      "pct": 29.1,
+      "ci": [
+       19.2,
+       37.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 22,
+      "den": 42,
+      "pct": 52.4,
+      "ci": [
+       40.9,
+       68.8
+      ],
+      "accounts": 18
+     },
+     "recovered_given_no_tech": {
+      "num": 72,
+      "den": 144,
+      "pct": 50.0,
+      "ci": [
+       43.1,
+       56.3
+      ],
+      "accounts": 48
+     },
+     "killed_given_tech": {
+      "num": 27,
+      "den": 42,
+      "pct": 64.3,
+      "ci": [
+       51.8,
+       82.1
+      ],
+      "accounts": 18
+     },
+     "share_of_recoveries": {
+      "num": 22,
+      "den": 94,
+      "pct": 23.4,
+      "ci": [
+       15.2,
+       31.2
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 17,
+      "den": 157,
+      "pct": 10.8,
+      "ci": [
+       5.8,
+       15.7
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 14,
+      "den": 74,
+      "pct": 18.9,
+      "ci": [
+       10.0,
+       26.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 8,
+      "den": 17,
+      "pct": 47.1,
+      "ci": [
+       28.6,
+       69.2
+      ],
+      "accounts": 11
+     },
+     "recovered_given_no_tech": {
+      "num": 33,
+      "den": 140,
+      "pct": 23.6,
+      "ci": [
+       16.0,
+       32.6
+      ],
+      "accounts": 58
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 17,
+      "pct": 52.9,
+      "ci": [
+       33.3,
+       78.6
+      ],
+      "accounts": 11
+     },
+     "share_of_recoveries": {
+      "num": 8,
+      "den": 41,
+      "pct": 19.5,
+      "ci": [
+       9.5,
+       30.8
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "blind_status": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 57,
+      "den": 186,
+      "pct": 30.6,
+      "ci": [
+       24.2,
+       36.8
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 38,
+      "den": 86,
+      "pct": 44.2,
+      "ci": [
+       34.4,
+       52.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 23,
+      "den": 57,
+      "pct": 40.4,
+      "ci": [
+       29.3,
+       52.1
+      ],
+      "accounts": 27
+     },
+     "recovered_given_no_tech": {
+      "num": 71,
+      "den": 129,
+      "pct": 55.0,
+      "ci": [
+       48.3,
+       61.5
+      ],
+      "accounts": 47
+     },
+     "killed_given_tech": {
+      "num": 30,
+      "den": 57,
+      "pct": 52.6,
+      "ci": [
+       40.6,
+       65.6
+      ],
+      "accounts": 27
+     },
+     "share_of_recoveries": {
+      "num": 23,
+      "den": 94,
+      "pct": 24.5,
+      "ci": [
+       15.7,
+       32.4
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 32,
+      "den": 157,
+      "pct": 20.4,
+      "ci": [
+       14.6,
+       26.7
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 25,
+      "den": 74,
+      "pct": 33.8,
+      "ci": [
+       23.9,
+       43.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 9,
+      "den": 32,
+      "pct": 28.1,
+      "ci": [
+       15.2,
+       41.2
+      ],
+      "accounts": 21
+     },
+     "recovered_given_no_tech": {
+      "num": 32,
+      "den": 125,
+      "pct": 25.6,
+      "ci": [
+       17.2,
+       36.4
+      ],
+      "accounts": 54
+     },
+     "killed_given_tech": {
+      "num": 11,
+      "den": 32,
+      "pct": 34.4,
+      "ci": [
+       20.0,
+       50.0
+      ],
+      "accounts": 21
+     },
+     "share_of_recoveries": {
+      "num": 9,
+      "den": 41,
+      "pct": 22.0,
+      "ci": [
+       11.9,
+       34.1
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "detect_mon": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 186,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 86,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 94,
+      "den": 186,
+      "pct": 50.5,
+      "ci": [
+       45.0,
+       56.3
+      ],
+      "accounts": 54
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 94,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 4,
+      "den": 157,
+      "pct": 2.5,
+      "ci": [
+       0.6,
+       5.5
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 74,
+      "pct": 4.1,
+      "ci": [
+       1.2,
+       8.2
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 40,
+      "den": 153,
+      "pct": 26.1,
+      "ci": [
+       18.0,
+       35.7
+      ],
+      "accounts": 57
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 4,
+      "pct": 50.0,
+      "ci": [
+       20.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 41,
+      "pct": 2.4,
+      "ci": [
+       0.0,
+       7.3
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "detect_obj": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 1,
+      "den": 186,
+      "pct": 0.5,
+      "ci": [
+       0.0,
+       1.6
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 1,
+      "den": 86,
+      "pct": 1.2,
+      "ci": [
+       0.0,
+       3.7
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "recovered_given_no_tech": {
+      "num": 94,
+      "den": 185,
+      "pct": 50.8,
+      "ci": [
+       45.2,
+       56.7
+      ],
+      "accounts": 54
+     },
+     "killed_given_tech": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 94,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 1,
+      "den": 157,
+      "pct": 0.6,
+      "ci": [
+       0.0,
+       1.8
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 1,
+      "den": 74,
+      "pct": 1.4,
+      "ci": [
+       0.0,
+       4.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "recovered_given_no_tech": {
+      "num": 41,
+      "den": 156,
+      "pct": 26.3,
+      "ci": [
+       17.9,
+       35.8
+      ],
+      "accounts": 60
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 41,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "throw_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 19,
+      "den": 186,
+      "pct": 10.2,
+      "ci": [
+       5.1,
+       15.5
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 12,
+      "den": 86,
+      "pct": 14.0,
+      "ci": [
+       7.9,
+       20.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 11,
+      "den": 19,
+      "pct": 57.9,
+      "ci": [
+       33.3,
+       87.5
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 83,
+      "den": 167,
+      "pct": 49.7,
+      "ci": [
+       43.6,
+       55.1
+      ],
+      "accounts": 51
+     },
+     "killed_given_tech": {
+      "num": 17,
+      "den": 19,
+      "pct": 89.5,
+      "ci": [
+       77.8,
+       100.0
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 11,
+      "den": 94,
+      "pct": 11.7,
+      "ci": [
+       5.1,
+       20.5
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 5,
+      "den": 157,
+      "pct": 3.2,
+      "ci": [
+       0.6,
+       7.5
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 74,
+      "pct": 4.1,
+      "ci": [
+       1.3,
+       7.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 5,
+      "pct": 40.0,
+      "ci": [
+       20.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 39,
+      "den": 152,
+      "pct": 25.7,
+      "ci": [
+       17.5,
+       35.3
+      ],
+      "accounts": 60
+     },
+     "killed_given_tech": {
+      "num": 4,
+      "den": 5,
+      "pct": 80.0,
+      "ci": [
+       33.3,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 41,
+      "pct": 4.9,
+      "ci": [
+       0.0,
+       10.2
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "ray_zap": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 20,
+      "den": 186,
+      "pct": 10.8,
+      "ci": [
+       6.1,
+       15.4
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 14,
+      "den": 86,
+      "pct": 16.3,
+      "ci": [
+       9.9,
+       22.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 15,
+      "den": 20,
+      "pct": 75.0,
+      "ci": [
+       47.4,
+       95.8
+      ],
+      "accounts": 11
+     },
+     "recovered_given_no_tech": {
+      "num": 79,
+      "den": 166,
+      "pct": 47.6,
+      "ci": [
+       42.0,
+       54.2
+      ],
+      "accounts": 51
+     },
+     "killed_given_tech": {
+      "num": 17,
+      "den": 20,
+      "pct": 85.0,
+      "ci": [
+       60.9,
+       100.0
+      ],
+      "accounts": 11
+     },
+     "share_of_recoveries": {
+      "num": 15,
+      "den": 94,
+      "pct": 16.0,
+      "ci": [
+       7.7,
+       22.7
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 11,
+      "den": 157,
+      "pct": 7.0,
+      "ci": [
+       3.7,
+       10.9
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 10,
+      "den": 74,
+      "pct": 13.5,
+      "ci": [
+       7.4,
+       20.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 7,
+      "den": 11,
+      "pct": 63.6,
+      "ci": [
+       36.4,
+       90.0
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 34,
+      "den": 146,
+      "pct": 23.3,
+      "ci": [
+       15.8,
+       32.4
+      ],
+      "accounts": 56
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 11,
+      "pct": 81.8,
+      "ci": [
+       60.0,
+       100.0
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 7,
+      "den": 41,
+      "pct": 17.1,
+      "ci": [
+       7.5,
+       27.8
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "pet_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 17,
+      "den": 186,
+      "pct": 9.1,
+      "ci": [
+       5.6,
+       13.9
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 12,
+      "den": 86,
+      "pct": 14.0,
+      "ci": [
+       7.9,
+       21.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 11,
+      "den": 17,
+      "pct": 64.7,
+      "ci": [
+       50.0,
+       81.2
+      ],
+      "accounts": 11
+     },
+     "recovered_given_no_tech": {
+      "num": 83,
+      "den": 169,
+      "pct": 49.1,
+      "ci": [
+       42.5,
+       55.3
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 13,
+      "den": 17,
+      "pct": 76.5,
+      "ci": [
+       61.9,
+       93.8
+      ],
+      "accounts": 11
+     },
+     "share_of_recoveries": {
+      "num": 11,
+      "den": 94,
+      "pct": 11.7,
+      "ci": [
+       6.5,
+       18.8
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 22,
+      "den": 157,
+      "pct": 14.0,
+      "ci": [
+       7.1,
+       22.0
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 11,
+      "den": 74,
+      "pct": 14.9,
+      "ci": [
+       8.0,
+       22.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 12,
+      "den": 22,
+      "pct": 54.5,
+      "ci": [
+       33.3,
+       69.6
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 29,
+      "den": 135,
+      "pct": 21.5,
+      "ci": [
+       14.5,
+       31.1
+      ],
+      "accounts": 57
+     },
+     "killed_given_tech": {
+      "num": 17,
+      "den": 22,
+      "pct": 77.3,
+      "ci": [
+       52.6,
+       92.9
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 12,
+      "den": 41,
+      "pct": 29.3,
+      "ci": [
+       11.8,
+       44.9
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "spell_menu": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 14,
+      "den": 186,
+      "pct": 7.5,
+      "ci": [
+       3.4,
+       13.1
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 11,
+      "den": 86,
+      "pct": 12.8,
+      "ci": [
+       7.0,
+       21.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 14,
+      "pct": 35.7,
+      "ci": [
+       9.1,
+       57.1
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 89,
+      "den": 172,
+      "pct": 51.7,
+      "ci": [
+       46.1,
+       58.2
+      ],
+      "accounts": 52
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 14,
+      "pct": 64.3,
+      "ci": [
+       33.3,
+       89.5
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 94,
+      "pct": 5.3,
+      "ci": [
+       0.8,
+       12.0
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 33,
+      "den": 157,
+      "pct": 21.0,
+      "ci": [
+       12.4,
+       31.2
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 16,
+      "den": 74,
+      "pct": 21.6,
+      "ci": [
+       13.7,
+       30.7
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 10,
+      "den": 33,
+      "pct": 30.3,
+      "ci": [
+       14.3,
+       50.0
+      ],
+      "accounts": 14
+     },
+     "recovered_given_no_tech": {
+      "num": 31,
+      "den": 124,
+      "pct": 25.0,
+      "ci": [
+       16.5,
+       35.3
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 15,
+      "den": 33,
+      "pct": 45.5,
+      "ci": [
+       29.4,
+       67.7
+      ],
+      "accounts": 14
+     },
+     "share_of_recoveries": {
+      "num": 10,
+      "den": 41,
+      "pct": 24.4,
+      "ci": [
+       12.1,
+       37.5
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "zap_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 51,
+      "den": 186,
+      "pct": 27.4,
+      "ci": [
+       20.1,
+       33.7
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 28,
+      "den": 86,
+      "pct": 32.6,
+      "ci": [
+       24.3,
+       39.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 20,
+      "den": 51,
+      "pct": 39.2,
+      "ci": [
+       18.4,
+       56.8
+      ],
+      "accounts": 20
+     },
+     "recovered_given_no_tech": {
+      "num": 74,
+      "den": 135,
+      "pct": 54.8,
+      "ci": [
+       46.7,
+       64.1
+      ],
+      "accounts": 48
+     },
+     "killed_given_tech": {
+      "num": 25,
+      "den": 51,
+      "pct": 49.0,
+      "ci": [
+       28.6,
+       66.1
+      ],
+      "accounts": 20
+     },
+     "share_of_recoveries": {
+      "num": 20,
+      "den": 94,
+      "pct": 21.3,
+      "ci": [
+       9.5,
+       30.8
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 24,
+      "den": 157,
+      "pct": 15.3,
+      "ci": [
+       8.8,
+       23.1
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 14,
+      "den": 74,
+      "pct": 18.9,
+      "ci": [
+       11.1,
+       26.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 7,
+      "den": 24,
+      "pct": 29.2,
+      "ci": [
+       15.4,
+       48.0
+      ],
+      "accounts": 13
+     },
+     "recovered_given_no_tech": {
+      "num": 34,
+      "den": 133,
+      "pct": 25.6,
+      "ci": [
+       17.6,
+       35.5
+      ],
+      "accounts": 54
+     },
+     "killed_given_tech": {
+      "num": 8,
+      "den": 24,
+      "pct": 33.3,
+      "ci": [
+       17.4,
+       52.6
+      ],
+      "accounts": 13
+     },
+     "share_of_recoveries": {
+      "num": 7,
+      "den": 41,
+      "pct": 17.1,
+      "ci": [
+       7.0,
+       28.1
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "read_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 15,
+      "den": 186,
+      "pct": 8.1,
+      "ci": [
+       4.1,
+       13.0
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 12,
+      "den": 86,
+      "pct": 14.0,
+      "ci": [
+       7.5,
+       21.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 6,
+      "den": 15,
+      "pct": 40.0,
+      "ci": [
+       18.8,
+       64.3
+      ],
+      "accounts": 11
+     },
+     "recovered_given_no_tech": {
+      "num": 88,
+      "den": 171,
+      "pct": 51.5,
+      "ci": [
+       45.4,
+       58.3
+      ],
+      "accounts": 52
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 15,
+      "pct": 46.7,
+      "ci": [
+       25.0,
+       69.2
+      ],
+      "accounts": 11
+     },
+     "share_of_recoveries": {
+      "num": 6,
+      "den": 94,
+      "pct": 6.4,
+      "ci": [
+       2.1,
+       12.5
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 15,
+      "den": 157,
+      "pct": 9.6,
+      "ci": [
+       4.9,
+       14.9
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 12,
+      "den": 74,
+      "pct": 16.2,
+      "ci": [
+       8.7,
+       24.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 15,
+      "pct": 13.3,
+      "ci": [
+       0.0,
+       30.8
+      ],
+      "accounts": 11
+     },
+     "recovered_given_no_tech": {
+      "num": 39,
+      "den": 142,
+      "pct": 27.5,
+      "ci": [
+       18.7,
+       37.9
+      ],
+      "accounts": 55
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 15,
+      "pct": 13.3,
+      "ci": [
+       0.0,
+       30.8
+      ],
+      "accounts": 11
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 41,
+      "pct": 4.9,
+      "ci": [
+       0.0,
+       11.6
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "elbereth": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 27,
+      "den": 186,
+      "pct": 14.5,
+      "ci": [
+       7.8,
+       22.1
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 13,
+      "den": 86,
+      "pct": 15.1,
+      "ci": [
+       8.6,
+       21.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 9,
+      "den": 27,
+      "pct": 33.3,
+      "ci": [
+       13.8,
+       54.2
+      ],
+      "accounts": 9
+     },
+     "recovered_given_no_tech": {
+      "num": 85,
+      "den": 159,
+      "pct": 53.5,
+      "ci": [
+       46.6,
+       61.5
+      ],
+      "accounts": 52
+     },
+     "killed_given_tech": {
+      "num": 10,
+      "den": 27,
+      "pct": 37.0,
+      "ci": [
+       15.8,
+       55.2
+      ],
+      "accounts": 9
+     },
+     "share_of_recoveries": {
+      "num": 9,
+      "den": 94,
+      "pct": 9.6,
+      "ci": [
+       2.4,
+       16.0
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 10,
+      "den": 157,
+      "pct": 6.4,
+      "ci": [
+       2.6,
+       11.3
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 8,
+      "den": 74,
+      "pct": 10.8,
+      "ci": [
+       4.3,
+       17.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 10,
+      "pct": 20.0,
+      "ci": [
+       0.0,
+       50.0
+      ],
+      "accounts": 7
+     },
+     "recovered_given_no_tech": {
+      "num": 39,
+      "den": 147,
+      "pct": 26.5,
+      "ci": [
+       18.2,
+       37.5
+      ],
+      "accounts": 59
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 10,
+      "pct": 30.0,
+      "ci": [
+       8.3,
+       71.4
+      ],
+      "accounts": 7
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 41,
+      "pct": 4.9,
+      "ci": [
+       0.0,
+       10.9
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "dig": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 10,
+      "den": 186,
+      "pct": 5.4,
+      "ci": [
+       1.4,
+       9.0
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 5,
+      "den": 86,
+      "pct": 5.8,
+      "ci": [
+       2.4,
+       10.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 6,
+      "den": 10,
+      "pct": 60.0,
+      "ci": [
+       33.3,
+       84.6
+      ],
+      "accounts": 5
+     },
+     "recovered_given_no_tech": {
+      "num": 88,
+      "den": 176,
+      "pct": 50.0,
+      "ci": [
+       43.8,
+       56.0
+      ],
+      "accounts": 53
+     },
+     "killed_given_tech": {
+      "num": 6,
+      "den": 10,
+      "pct": 60.0,
+      "ci": [
+       33.3,
+       84.6
+      ],
+      "accounts": 5
+     },
+     "share_of_recoveries": {
+      "num": 6,
+      "den": 94,
+      "pct": 6.4,
+      "ci": [
+       1.1,
+       12.0
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 4,
+      "den": 157,
+      "pct": 2.5,
+      "ci": [
+       0.0,
+       5.6
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 74,
+      "pct": 4.1,
+      "ci": [
+       1.2,
+       8.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 4,
+      "pct": 50.0,
+      "ci": [
+       20.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 39,
+      "den": 153,
+      "pct": 25.5,
+      "ci": [
+       17.0,
+       35.5
+      ],
+      "accounts": 59
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 4,
+      "pct": 50.0,
+      "ci": [
+       20.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 41,
+      "pct": 4.9,
+      "ci": [
+       0.0,
+       11.1
+      ],
+      "accounts": 27
+     }
+    }
+   },
+   "left_level": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 62,
+      "den": 186,
+      "pct": 33.3,
+      "ci": [
+       26.7,
+       40.0
+      ],
+      "accounts": 54
+     },
+     "share_of_games_with_theft": {
+      "num": 41,
+      "den": 86,
+      "pct": 47.7,
+      "ci": [
+       39.5,
+       55.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 28,
+      "den": 62,
+      "pct": 45.2,
+      "ci": [
+       32.1,
+       55.7
+      ],
+      "accounts": 28
+     },
+     "recovered_given_no_tech": {
+      "num": 66,
+      "den": 124,
+      "pct": 53.2,
+      "ci": [
+       45.7,
+       62.4
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 36,
+      "den": 62,
+      "pct": 58.1,
+      "ci": [
+       45.3,
+       68.0
+      ],
+      "accounts": 28
+     },
+     "share_of_recoveries": {
+      "num": 28,
+      "den": 94,
+      "pct": 29.8,
+      "ci": [
+       19.2,
+       37.6
+      ],
+      "accounts": 37
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 36,
+      "den": 157,
+      "pct": 22.9,
+      "ci": [
+       16.1,
+       30.5
+      ],
+      "accounts": 60
+     },
+     "share_of_games_with_theft": {
+      "num": 27,
+      "den": 74,
+      "pct": 36.5,
+      "ci": [
+       27.6,
+       45.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 36,
+      "pct": 5.6,
+      "ci": [
+       0.0,
+       15.0
+      ],
+      "accounts": 25
+     },
+     "recovered_given_no_tech": {
+      "num": 39,
+      "den": 121,
+      "pct": 32.2,
+      "ci": [
+       22.6,
+       44.8
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 5,
+      "den": 36,
+      "pct": 13.9,
+      "ci": [
+       2.3,
+       28.6
+      ],
+      "accounts": 25
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 41,
+      "pct": 4.9,
+      "ci": [
+       0.0,
+       12.8
+      ],
+      "accounts": 27
+     }
+    }
+   }
+  },
+  "monkey": {
+   "blindfold_on": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 78,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 51,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 78,
+      "pct": 60.3,
+      "ci": [
+       47.1,
+       72.5
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 1,
+      "den": 52,
+      "pct": 1.9,
+      "ci": [
+       0.0,
+       6.0
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 1,
+      "den": 39,
+      "pct": 2.6,
+      "ci": [
+       0.0,
+       7.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 51,
+      "pct": 52.9,
+      "ci": [
+       42.6,
+       65.4
+      ],
+      "accounts": 36
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "blind_status": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 78,
+      "pct": 3.8,
+      "ci": [
+       0.9,
+       8.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 51,
+      "pct": 5.9,
+      "ci": [
+       1.6,
+       11.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 75,
+      "pct": 62.7,
+      "ci": [
+       50.0,
+       75.0
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 2,
+      "den": 52,
+      "pct": 3.8,
+      "ci": [
+       0.0,
+       8.3
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 39,
+      "pct": 5.1,
+      "ci": [
+       0.0,
+       11.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 50,
+      "pct": 54.0,
+      "ci": [
+       43.8,
+       66.0
+      ],
+      "accounts": 36
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "detect_mon": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 78,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 51,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 78,
+      "pct": 60.3,
+      "ci": [
+       47.1,
+       72.5
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 39,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 52,
+      "pct": 51.9,
+      "ci": [
+       41.7,
+       63.3
+      ],
+      "accounts": 37
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "detect_obj": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 78,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 51,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 78,
+      "pct": 60.3,
+      "ci": [
+       47.1,
+       72.5
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 39,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 52,
+      "pct": 51.9,
+      "ci": [
+       41.7,
+       63.3
+      ],
+      "accounts": 37
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "throw_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 78,
+      "pct": 3.8,
+      "ci": [
+       1.1,
+       7.4
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 51,
+      "pct": 5.9,
+      "ci": [
+       1.9,
+       11.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 3,
+      "pct": 66.7,
+      "ci": [
+       33.3,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 45,
+      "den": 75,
+      "pct": 60.0,
+      "ci": [
+       46.2,
+       72.7
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 3,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 47,
+      "pct": 4.3,
+      "ci": [
+       0.0,
+       10.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 5,
+      "den": 52,
+      "pct": 9.6,
+      "ci": [
+       0.0,
+       22.6
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 39,
+      "pct": 5.1,
+      "ci": [
+       0.0,
+       10.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 3,
+      "den": 5,
+      "pct": 60.0,
+      "ci": [
+       50.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 24,
+      "den": 47,
+      "pct": 51.1,
+      "ci": [
+       40.0,
+       64.3
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 5,
+      "den": 5,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 3,
+      "den": 27,
+      "pct": 11.1,
+      "ci": [
+       0.0,
+       25.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "ray_zap": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 5,
+      "den": 78,
+      "pct": 6.4,
+      "ci": [
+       0.0,
+       13.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 51,
+      "pct": 5.9,
+      "ci": [
+       1.6,
+       11.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 5,
+      "pct": 20.0,
+      "ci": [
+       0.0,
+       50.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 46,
+      "den": 73,
+      "pct": 63.0,
+      "ci": [
+       50.0,
+       74.5
+      ],
+      "accounts": 34
+     },
+     "killed_given_tech": {
+      "num": 5,
+      "den": 5,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 47,
+      "pct": 2.1,
+      "ci": [
+       0.0,
+       6.5
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 7,
+      "den": 52,
+      "pct": 13.5,
+      "ci": [
+       4.5,
+       23.9
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 5,
+      "den": 39,
+      "pct": 12.8,
+      "ci": [
+       4.9,
+       21.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 7,
+      "pct": 71.4,
+      "ci": [
+       55.6,
+       100.0
+      ],
+      "accounts": 5
+     },
+     "recovered_given_no_tech": {
+      "num": 22,
+      "den": 45,
+      "pct": 48.9,
+      "ci": [
+       37.8,
+       61.5
+      ],
+      "accounts": 32
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 7,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 5
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 27,
+      "pct": 18.5,
+      "ci": [
+       7.1,
+       32.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "pet_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 7,
+      "den": 78,
+      "pct": 9.0,
+      "ci": [
+       3.9,
+       14.9
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 7,
+      "den": 51,
+      "pct": 13.7,
+      "ci": [
+       6.0,
+       22.2
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 4,
+      "den": 7,
+      "pct": 57.1,
+      "ci": [
+       16.7,
+       87.5
+      ],
+      "accounts": 6
+     },
+     "recovered_given_no_tech": {
+      "num": 43,
+      "den": 71,
+      "pct": 60.6,
+      "ci": [
+       47.6,
+       72.3
+      ],
+      "accounts": 34
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 7,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 6
+     },
+     "share_of_recoveries": {
+      "num": 4,
+      "den": 47,
+      "pct": 8.5,
+      "ci": [
+       1.9,
+       17.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 10,
+      "den": 52,
+      "pct": 19.2,
+      "ci": [
+       8.8,
+       29.5
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 7,
+      "den": 39,
+      "pct": 17.9,
+      "ci": [
+       7.9,
+       28.2
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 4,
+      "den": 10,
+      "pct": 40.0,
+      "ci": [
+       20.0,
+       62.5
+      ],
+      "accounts": 7
+     },
+     "recovered_given_no_tech": {
+      "num": 23,
+      "den": 42,
+      "pct": 54.8,
+      "ci": [
+       43.2,
+       67.4
+      ],
+      "accounts": 33
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 10,
+      "pct": 90.0,
+      "ci": [
+       78.6,
+       100.0
+      ],
+      "accounts": 7
+     },
+     "share_of_recoveries": {
+      "num": 4,
+      "den": 27,
+      "pct": 14.8,
+      "ci": [
+       3.8,
+       26.9
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "spell_menu": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 8,
+      "den": 78,
+      "pct": 10.3,
+      "ci": [
+       2.9,
+       19.2
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 6,
+      "den": 51,
+      "pct": 11.8,
+      "ci": [
+       3.8,
+       20.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 8,
+      "pct": 12.5,
+      "ci": [
+       0.0,
+       30.0
+      ],
+      "accounts": 5
+     },
+     "recovered_given_no_tech": {
+      "num": 46,
+      "den": 70,
+      "pct": 65.7,
+      "ci": [
+       52.6,
+       78.2
+      ],
+      "accounts": 32
+     },
+     "killed_given_tech": {
+      "num": 5,
+      "den": 8,
+      "pct": 62.5,
+      "ci": [
+       33.3,
+       88.9
+      ],
+      "accounts": 5
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 47,
+      "pct": 2.1,
+      "ci": [
+       0.0,
+       6.5
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 7,
+      "den": 52,
+      "pct": 13.5,
+      "ci": [
+       5.0,
+       23.1
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 6,
+      "den": 39,
+      "pct": 15.4,
+      "ci": [
+       5.3,
+       25.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 7,
+      "pct": 71.4,
+      "ci": [
+       50.0,
+       100.0
+      ],
+      "accounts": 6
+     },
+     "recovered_given_no_tech": {
+      "num": 22,
+      "den": 45,
+      "pct": 48.9,
+      "ci": [
+       38.3,
+       61.9
+      ],
+      "accounts": 31
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 7,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 6
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 27,
+      "pct": 18.5,
+      "ci": [
+       7.1,
+       32.1
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "zap_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 11,
+      "den": 78,
+      "pct": 14.1,
+      "ci": [
+       3.8,
+       26.5
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 6,
+      "den": 51,
+      "pct": 11.8,
+      "ci": [
+       3.8,
+       20.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 11,
+      "pct": 9.1,
+      "ci": [
+       0.0,
+       33.3
+      ],
+      "accounts": 5
+     },
+     "recovered_given_no_tech": {
+      "num": 46,
+      "den": 67,
+      "pct": 68.7,
+      "ci": [
+       57.4,
+       79.7
+      ],
+      "accounts": 32
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 11,
+      "pct": 27.3,
+      "ci": [
+       0.0,
+       75.0
+      ],
+      "accounts": 5
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 47,
+      "pct": 2.1,
+      "ci": [
+       0.0,
+       6.5
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 52,
+      "pct": 5.8,
+      "ci": [
+       0.0,
+       13.5
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 39,
+      "pct": 5.1,
+      "ci": [
+       0.0,
+       10.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 3,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       50.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 26,
+      "den": 49,
+      "pct": 53.1,
+      "ci": [
+       42.2,
+       64.4
+      ],
+      "accounts": 36
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 3,
+      "pct": 66.7,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 27,
+      "pct": 3.7,
+      "ci": [
+       0.0,
+       11.1
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "read_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 5,
+      "den": 78,
+      "pct": 6.4,
+      "ci": [
+       0.0,
+       14.8
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 51,
+      "pct": 5.9,
+      "ci": [
+       0.0,
+       13.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 5,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 73,
+      "pct": 64.4,
+      "ci": [
+       51.9,
+       75.9
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 5,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 52,
+      "pct": 5.8,
+      "ci": [
+       1.4,
+       11.9
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 39,
+      "pct": 7.7,
+      "ci": [
+       2.4,
+       15.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 49,
+      "pct": 55.1,
+      "ci": [
+       44.4,
+       67.4
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "elbereth": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 2,
+      "den": 78,
+      "pct": 2.6,
+      "ci": [
+       0.0,
+       6.2
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 51,
+      "pct": 3.9,
+      "ci": [
+       0.0,
+       8.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 76,
+      "pct": 61.8,
+      "ci": [
+       49.3,
+       73.2
+      ],
+      "accounts": 34
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 52,
+      "pct": 5.8,
+      "ci": [
+       0.0,
+       11.5
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 39,
+      "pct": 5.1,
+      "ci": [
+       0.0,
+       11.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 49,
+      "pct": 55.1,
+      "ci": [
+       44.4,
+       66.7
+      ],
+      "accounts": 37
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 27,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "dig": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 78,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 51,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 47,
+      "den": 78,
+      "pct": 60.3,
+      "ci": [
+       47.1,
+       72.5
+      ],
+      "accounts": 35
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 47,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 2,
+      "den": 52,
+      "pct": 3.8,
+      "ci": [
+       0.0,
+       8.3
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 39,
+      "pct": 5.1,
+      "ci": [
+       0.0,
+       11.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 26,
+      "den": 50,
+      "pct": 52.0,
+      "ci": [
+       40.9,
+       63.8
+      ],
+      "accounts": 36
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 27,
+      "pct": 3.7,
+      "ci": [
+       0.0,
+       11.1
+      ],
+      "accounts": 24
+     }
+    }
+   },
+   "left_level": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 28,
+      "den": 78,
+      "pct": 35.9,
+      "ci": [
+       24.5,
+       49.4
+      ],
+      "accounts": 35
+     },
+     "share_of_games_with_theft": {
+      "num": 20,
+      "den": 51,
+      "pct": 39.2,
+      "ci": [
+       27.5,
+       51.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 14,
+      "den": 28,
+      "pct": 50.0,
+      "ci": [
+       32.1,
+       75.0
+      ],
+      "accounts": 15
+     },
+     "recovered_given_no_tech": {
+      "num": 33,
+      "den": 50,
+      "pct": 66.0,
+      "ci": [
+       50.0,
+       79.6
+      ],
+      "accounts": 26
+     },
+     "killed_given_tech": {
+      "num": 15,
+      "den": 28,
+      "pct": 53.6,
+      "ci": [
+       34.1,
+       79.2
+      ],
+      "accounts": 15
+     },
+     "share_of_recoveries": {
+      "num": 14,
+      "den": 47,
+      "pct": 29.8,
+      "ci": [
+       17.8,
+       43.9
+      ],
+      "accounts": 26
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 12,
+      "den": 52,
+      "pct": 23.1,
+      "ci": [
+       11.8,
+       35.3
+      ],
+      "accounts": 37
+     },
+     "share_of_games_with_theft": {
+      "num": 11,
+      "den": 39,
+      "pct": 28.2,
+      "ci": [
+       15.4,
+       41.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 12,
+      "pct": 41.7,
+      "ci": [
+       16.7,
+       64.3
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 22,
+      "den": 40,
+      "pct": 55.0,
+      "ci": [
+       42.4,
+       69.0
+      ],
+      "accounts": 28
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 12,
+      "pct": 58.3,
+      "ci": [
+       27.3,
+       83.3
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 27,
+      "pct": 18.5,
+      "ci": [
+       7.1,
+       32.1
+      ],
+      "accounts": 24
+     }
+    }
+   }
+  },
+  "leprechaun": {
+   "blindfold_on": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 33,
+      "den": 185,
+      "pct": 17.8,
+      "ci": [
+       9.5,
+       26.1
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 19,
+      "den": 83,
+      "pct": 22.9,
+      "ci": [
+       13.8,
+       30.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 8,
+      "den": 33,
+      "pct": 24.2,
+      "ci": [
+       9.1,
+       37.0
+      ],
+      "accounts": 14
+     },
+     "recovered_given_no_tech": {
+      "num": 44,
+      "den": 152,
+      "pct": 28.9,
+      "ci": [
+       21.3,
+       37.0
+      ],
+      "accounts": 47
+     },
+     "killed_given_tech": {
+      "num": 17,
+      "den": 33,
+      "pct": 51.5,
+      "ci": [
+       26.2,
+       73.9
+      ],
+      "accounts": 14
+     },
+     "share_of_recoveries": {
+      "num": 8,
+      "den": 52,
+      "pct": 15.4,
+      "ci": [
+       5.0,
+       23.1
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 12,
+      "den": 109,
+      "pct": 11.0,
+      "ci": [
+       5.5,
+       17.1
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 9,
+      "den": 64,
+      "pct": 14.1,
+      "ci": [
+       7.9,
+       20.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 12,
+      "pct": 41.7,
+      "ci": [
+       10.0,
+       70.6
+      ],
+      "accounts": 9
+     },
+     "recovered_given_no_tech": {
+      "num": 24,
+      "den": 97,
+      "pct": 24.7,
+      "ci": [
+       17.0,
+       33.7
+      ],
+      "accounts": 48
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 12,
+      "pct": 75.0,
+      "ci": [
+       53.8,
+       92.3
+      ],
+      "accounts": 9
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 29,
+      "pct": 17.2,
+      "ci": [
+       3.7,
+       31.4
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "blind_status": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 41,
+      "den": 185,
+      "pct": 22.2,
+      "ci": [
+       13.7,
+       30.5
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 25,
+      "den": 83,
+      "pct": 30.1,
+      "ci": [
+       20.0,
+       38.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 7,
+      "den": 41,
+      "pct": 17.1,
+      "ci": [
+       5.6,
+       26.9
+      ],
+      "accounts": 18
+     },
+     "recovered_given_no_tech": {
+      "num": 45,
+      "den": 144,
+      "pct": 31.2,
+      "ci": [
+       23.0,
+       39.3
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 18,
+      "den": 41,
+      "pct": 43.9,
+      "ci": [
+       22.0,
+       61.1
+      ],
+      "accounts": 18
+     },
+     "share_of_recoveries": {
+      "num": 7,
+      "den": 52,
+      "pct": 13.5,
+      "ci": [
+       4.0,
+       21.2
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 20,
+      "den": 109,
+      "pct": 18.3,
+      "ci": [
+       11.9,
+       26.2
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 15,
+      "den": 64,
+      "pct": 23.4,
+      "ci": [
+       15.2,
+       32.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 3,
+      "den": 20,
+      "pct": 15.0,
+      "ci": [
+       4.3,
+       30.0
+      ],
+      "accounts": 14
+     },
+     "recovered_given_no_tech": {
+      "num": 26,
+      "den": 89,
+      "pct": 29.2,
+      "ci": [
+       19.6,
+       38.6
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 20,
+      "pct": 45.0,
+      "ci": [
+       27.3,
+       64.7
+      ],
+      "accounts": 14
+     },
+     "share_of_recoveries": {
+      "num": 3,
+      "den": 29,
+      "pct": 10.3,
+      "ci": [
+       3.2,
+       20.0
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "detect_mon": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 2,
+      "den": 185,
+      "pct": 1.1,
+      "ci": [
+       0.0,
+       2.4
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 2,
+      "den": 83,
+      "pct": 2.4,
+      "ci": [
+       0.0,
+       5.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "recovered_given_no_tech": {
+      "num": 52,
+      "den": 183,
+      "pct": 28.4,
+      "ci": [
+       20.7,
+       35.0
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 1,
+      "den": 109,
+      "pct": 0.9,
+      "ci": [
+       0.0,
+       2.7
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 1,
+      "den": 64,
+      "pct": 1.6,
+      "ci": [
+       0.0,
+       4.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "recovered_given_no_tech": {
+      "num": 29,
+      "den": 108,
+      "pct": 26.9,
+      "ci": [
+       17.9,
+       35.5
+      ],
+      "accounts": 52
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 29,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "detect_obj": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 1,
+      "den": 185,
+      "pct": 0.5,
+      "ci": [
+       0.0,
+       1.5
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 1,
+      "den": 83,
+      "pct": 1.2,
+      "ci": [
+       0.0,
+       3.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "recovered_given_no_tech": {
+      "num": 52,
+      "den": 184,
+      "pct": 28.3,
+      "ci": [
+       20.4,
+       35.5
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 0,
+      "den": 109,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 0,
+      "den": 64,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "recovered_given_no_tech": {
+      "num": 29,
+      "den": 109,
+      "pct": 26.6,
+      "ci": [
+       17.8,
+       35.3
+      ],
+      "accounts": 52
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 29,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "throw_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 9,
+      "den": 185,
+      "pct": 4.9,
+      "ci": [
+       1.2,
+       9.2
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 4,
+      "den": 83,
+      "pct": 4.8,
+      "ci": [
+       1.3,
+       8.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 6,
+      "den": 9,
+      "pct": 66.7,
+      "ci": [
+       50.0,
+       100.0
+      ],
+      "accounts": 4
+     },
+     "recovered_given_no_tech": {
+      "num": 46,
+      "den": 176,
+      "pct": 26.1,
+      "ci": [
+       18.8,
+       32.9
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 9,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 4
+     },
+     "share_of_recoveries": {
+      "num": 6,
+      "den": 52,
+      "pct": 11.5,
+      "ci": [
+       3.0,
+       19.4
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 7,
+      "den": 109,
+      "pct": 6.4,
+      "ci": [
+       0.9,
+       14.3
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 4,
+      "den": 64,
+      "pct": 6.2,
+      "ci": [
+       1.5,
+       12.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 6,
+      "den": 7,
+      "pct": 85.7,
+      "ci": [
+       81.8,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 23,
+      "den": 102,
+      "pct": 22.5,
+      "ci": [
+       15.0,
+       31.0
+      ],
+      "accounts": 51
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 7,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 6,
+      "den": 29,
+      "pct": 20.7,
+      "ci": [
+       3.0,
+       38.9
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "ray_zap": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 3,
+      "den": 185,
+      "pct": 1.6,
+      "ci": [
+       0.4,
+       3.2
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 3,
+      "den": 83,
+      "pct": 3.6,
+      "ci": [
+       1.1,
+       7.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 3,
+      "pct": 66.7,
+      "ci": [
+       33.3,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "recovered_given_no_tech": {
+      "num": 50,
+      "den": 182,
+      "pct": 27.5,
+      "ci": [
+       20.1,
+       33.8
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 3,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 52,
+      "pct": 3.8,
+      "ci": [
+       0.0,
+       7.5
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 12,
+      "den": 109,
+      "pct": 11.0,
+      "ci": [
+       5.2,
+       18.2
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 9,
+      "den": 64,
+      "pct": 14.1,
+      "ci": [
+       7.2,
+       22.6
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 12,
+      "pct": 41.7,
+      "ci": [
+       18.2,
+       64.7
+      ],
+      "accounts": 9
+     },
+     "recovered_given_no_tech": {
+      "num": 24,
+      "den": 97,
+      "pct": 24.7,
+      "ci": [
+       14.9,
+       34.4
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 11,
+      "den": 12,
+      "pct": 91.7,
+      "ci": [
+       72.7,
+       100.0
+      ],
+      "accounts": 9
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 29,
+      "pct": 17.2,
+      "ci": [
+       4.3,
+       34.8
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "pet_hit": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 15,
+      "den": 185,
+      "pct": 8.1,
+      "ci": [
+       4.4,
+       12.7
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 10,
+      "den": 83,
+      "pct": 12.0,
+      "ci": [
+       6.9,
+       18.8
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 4,
+      "den": 15,
+      "pct": 26.7,
+      "ci": [
+       11.8,
+       50.0
+      ],
+      "accounts": 10
+     },
+     "recovered_given_no_tech": {
+      "num": 48,
+      "den": 170,
+      "pct": 28.2,
+      "ci": [
+       19.6,
+       35.7
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 15,
+      "pct": 46.7,
+      "ci": [
+       25.0,
+       72.7
+      ],
+      "accounts": 10
+     },
+     "share_of_recoveries": {
+      "num": 4,
+      "den": 52,
+      "pct": 7.7,
+      "ci": [
+       2.0,
+       16.3
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 11,
+      "den": 109,
+      "pct": 10.1,
+      "ci": [
+       4.0,
+       17.7
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 8,
+      "den": 64,
+      "pct": 12.5,
+      "ci": [
+       6.2,
+       20.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 11,
+      "pct": 45.5,
+      "ci": [
+       12.5,
+       64.7
+      ],
+      "accounts": 8
+     },
+     "recovered_given_no_tech": {
+      "num": 24,
+      "den": 98,
+      "pct": 24.5,
+      "ci": [
+       15.7,
+       33.6
+      ],
+      "accounts": 47
+     },
+     "killed_given_tech": {
+      "num": 7,
+      "den": 11,
+      "pct": 63.6,
+      "ci": [
+       25.0,
+       85.7
+      ],
+      "accounts": 8
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 29,
+      "pct": 17.2,
+      "ci": [
+       2.8,
+       35.1
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "spell_menu": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 18,
+      "den": 185,
+      "pct": 9.7,
+      "ci": [
+       3.7,
+       16.7
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 9,
+      "den": 83,
+      "pct": 10.8,
+      "ci": [
+       5.7,
+       17.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 18,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 9
+     },
+     "recovered_given_no_tech": {
+      "num": 52,
+      "den": 167,
+      "pct": 31.1,
+      "ci": [
+       23.8,
+       38.3
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 18,
+      "pct": 16.7,
+      "ci": [
+       5.0,
+       33.3
+      ],
+      "accounts": 9
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 25,
+      "den": 109,
+      "pct": 22.9,
+      "ci": [
+       13.2,
+       34.4
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 17,
+      "den": 64,
+      "pct": 26.6,
+      "ci": [
+       17.2,
+       37.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 5,
+      "den": 25,
+      "pct": 20.0,
+      "ci": [
+       5.6,
+       35.0
+      ],
+      "accounts": 15
+     },
+     "recovered_given_no_tech": {
+      "num": 24,
+      "den": 84,
+      "pct": 28.6,
+      "ci": [
+       18.0,
+       39.0
+      ],
+      "accounts": 42
+     },
+     "killed_given_tech": {
+      "num": 11,
+      "den": 25,
+      "pct": 44.0,
+      "ci": [
+       23.1,
+       63.6
+      ],
+      "accounts": 15
+     },
+     "share_of_recoveries": {
+      "num": 5,
+      "den": 29,
+      "pct": 17.2,
+      "ci": [
+       4.3,
+       34.8
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "zap_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 34,
+      "den": 185,
+      "pct": 18.4,
+      "ci": [
+       12.9,
+       24.4
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 21,
+      "den": 83,
+      "pct": 25.3,
+      "ci": [
+       17.9,
+       33.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 6,
+      "den": 34,
+      "pct": 17.6,
+      "ci": [
+       6.5,
+       31.2
+      ],
+      "accounts": 17
+     },
+     "recovered_given_no_tech": {
+      "num": 46,
+      "den": 151,
+      "pct": 30.5,
+      "ci": [
+       21.8,
+       38.8
+      ],
+      "accounts": 46
+     },
+     "killed_given_tech": {
+      "num": 9,
+      "den": 34,
+      "pct": 26.5,
+      "ci": [
+       13.5,
+       40.6
+      ],
+      "accounts": 17
+     },
+     "share_of_recoveries": {
+      "num": 6,
+      "den": 52,
+      "pct": 11.5,
+      "ci": [
+       3.8,
+       21.8
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 9,
+      "den": 109,
+      "pct": 8.3,
+      "ci": [
+       4.2,
+       13.3
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 9,
+      "den": 64,
+      "pct": 14.1,
+      "ci": [
+       7.6,
+       22.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 9,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 9
+     },
+     "recovered_given_no_tech": {
+      "num": 29,
+      "den": 100,
+      "pct": 29.0,
+      "ci": [
+       19.5,
+       37.9
+      ],
+      "accounts": 49
+     },
+     "killed_given_tech": {
+      "num": 1,
+      "den": 9,
+      "pct": 11.1,
+      "ci": [
+       0.0,
+       33.3
+      ],
+      "accounts": 9
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 29,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "read_prompt": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 19,
+      "den": 185,
+      "pct": 10.3,
+      "ci": [
+       6.2,
+       14.6
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 16,
+      "den": 83,
+      "pct": 19.3,
+      "ci": [
+       12.9,
+       26.5
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 19,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 14
+     },
+     "recovered_given_no_tech": {
+      "num": 52,
+      "den": 166,
+      "pct": 31.3,
+      "ci": [
+       22.8,
+       39.0
+      ],
+      "accounts": 45
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 19,
+      "pct": 10.5,
+      "ci": [
+       0.0,
+       24.0
+      ],
+      "accounts": 14
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 11,
+      "den": 109,
+      "pct": 10.1,
+      "ci": [
+       4.9,
+       16.4
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 8,
+      "den": 64,
+      "pct": 12.5,
+      "ci": [
+       6.0,
+       20.3
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 11,
+      "pct": 9.1,
+      "ci": [
+       0.0,
+       27.3
+      ],
+      "accounts": 8
+     },
+     "recovered_given_no_tech": {
+      "num": 28,
+      "den": 98,
+      "pct": 28.6,
+      "ci": [
+       19.5,
+       37.9
+      ],
+      "accounts": 48
+     },
+     "killed_given_tech": {
+      "num": 1,
+      "den": 11,
+      "pct": 9.1,
+      "ci": [
+       0.0,
+       27.3
+      ],
+      "accounts": 8
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 29,
+      "pct": 3.4,
+      "ci": [
+       0.0,
+       10.3
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "elbereth": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 6,
+      "den": 185,
+      "pct": 3.2,
+      "ci": [
+       0.7,
+       5.5
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 5,
+      "den": 83,
+      "pct": 6.0,
+      "ci": [
+       1.4,
+       10.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 6,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 4
+     },
+     "recovered_given_no_tech": {
+      "num": 52,
+      "den": 179,
+      "pct": 29.1,
+      "ci": [
+       20.7,
+       36.8
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 6,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 4
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 52,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 6,
+      "den": 109,
+      "pct": 5.5,
+      "ci": [
+       2.4,
+       9.7
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 6,
+      "den": 64,
+      "pct": 9.4,
+      "ci": [
+       3.4,
+       16.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 6,
+      "pct": 16.7,
+      "ci": [
+       0.0,
+       50.0
+      ],
+      "accounts": 6
+     },
+     "recovered_given_no_tech": {
+      "num": 28,
+      "den": 103,
+      "pct": 27.2,
+      "ci": [
+       17.9,
+       36.0
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 1,
+      "den": 6,
+      "pct": 16.7,
+      "ci": [
+       0.0,
+       50.0
+      ],
+      "accounts": 6
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 29,
+      "pct": 3.4,
+      "ci": [
+       0.0,
+       10.7
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "dig": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 11,
+      "den": 185,
+      "pct": 5.9,
+      "ci": [
+       2.5,
+       10.8
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 9,
+      "den": 83,
+      "pct": 10.8,
+      "ci": [
+       5.3,
+       17.9
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 1,
+      "den": 11,
+      "pct": 9.1,
+      "ci": [
+       0.0,
+       27.3
+      ],
+      "accounts": 8
+     },
+     "recovered_given_no_tech": {
+      "num": 51,
+      "den": 174,
+      "pct": 29.3,
+      "ci": [
+       21.2,
+       37.0
+      ],
+      "accounts": 47
+     },
+     "killed_given_tech": {
+      "num": 2,
+      "den": 11,
+      "pct": 18.2,
+      "ci": [
+       0.0,
+       44.4
+      ],
+      "accounts": 8
+     },
+     "share_of_recoveries": {
+      "num": 1,
+      "den": 52,
+      "pct": 1.9,
+      "ci": [
+       0.0,
+       5.9
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 5,
+      "den": 109,
+      "pct": 4.6,
+      "ci": [
+       1.7,
+       8.0
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 5,
+      "den": 64,
+      "pct": 7.8,
+      "ci": [
+       3.0,
+       13.1
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 0,
+      "den": 5,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 5
+     },
+     "recovered_given_no_tech": {
+      "num": 29,
+      "den": 104,
+      "pct": 27.9,
+      "ci": [
+       18.8,
+       36.8
+      ],
+      "accounts": 50
+     },
+     "killed_given_tech": {
+      "num": 0,
+      "den": 5,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 5
+     },
+     "share_of_recoveries": {
+      "num": 0,
+      "den": 29,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 19
+     }
+    }
+   },
+   "left_level": {
+    "strong": {
+     "share_of_incidents": {
+      "num": 71,
+      "den": 185,
+      "pct": 38.4,
+      "ci": [
+       32.2,
+       46.6
+      ],
+      "accounts": 50
+     },
+     "share_of_games_with_theft": {
+      "num": 47,
+      "den": 83,
+      "pct": 56.6,
+      "ci": [
+       48.4,
+       66.2
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 16,
+      "den": 71,
+      "pct": 22.5,
+      "ci": [
+       12.8,
+       34.2
+      ],
+      "accounts": 37
+     },
+     "recovered_given_no_tech": {
+      "num": 36,
+      "den": 114,
+      "pct": 31.6,
+      "ci": [
+       22.9,
+       40.4
+      ],
+      "accounts": 37
+     },
+     "killed_given_tech": {
+      "num": 23,
+      "den": 71,
+      "pct": 32.4,
+      "ci": [
+       21.7,
+       45.0
+      ],
+      "accounts": 37
+     },
+     "share_of_recoveries": {
+      "num": 16,
+      "den": 52,
+      "pct": 30.8,
+      "ci": [
+       19.3,
+       44.4
+      ],
+      "accounts": 24
+     }
+    },
+    "ordinary": {
+     "share_of_incidents": {
+      "num": 23,
+      "den": 109,
+      "pct": 21.1,
+      "ci": [
+       13.7,
+       29.4
+      ],
+      "accounts": 52
+     },
+     "share_of_games_with_theft": {
+      "num": 16,
+      "den": 64,
+      "pct": 25.0,
+      "ci": [
+       16.7,
+       34.4
+      ]
+     },
+     "recovered_given_tech": {
+      "num": 2,
+      "den": 23,
+      "pct": 8.7,
+      "ci": [
+       0.0,
+       20.0
+      ],
+      "accounts": 15
+     },
+     "recovered_given_no_tech": {
+      "num": 27,
+      "den": 86,
+      "pct": 31.4,
+      "ci": [
+       21.7,
+       41.0
+      ],
+      "accounts": 44
+     },
+     "killed_given_tech": {
+      "num": 3,
+      "den": 23,
+      "pct": 13.0,
+      "ci": [
+       4.0,
+       25.0
+      ],
+      "accounts": 15
+     },
+     "share_of_recoveries": {
+      "num": 2,
+      "den": 29,
+      "pct": 6.9,
+      "ci": [
+       0.0,
+       16.0
+      ],
+      "accounts": 19
+     }
+    }
+   }
+  }
+ },
+ "q3_labels": {
+  "blindfold_on": "put on a blindfold or towel",
+  "blind_status": "blind at any point (Blind status, not blind when she stole)",
+  "detect_mon": "monster detection (\"You sense the presence of monsters\")",
+  "detect_obj": "object detection (\"You detect the presence of objects\")",
+  "throw_hit": "threw or fired something that hit or missed her",
+  "ray_zap": "ray or bolt hit or missed her",
+  "pet_hit": "a pet or other monster attacked her (\"The kitten bites the nymph\")",
+  "spell_menu": "opened the spell menu",
+  "zap_prompt": "zap prompt",
+  "read_prompt": "read prompt",
+  "elbereth": "engraved Elbereth",
+  "dig": "dug",
+  "left_level": "left the level within 100 turns"
+ },
+ "q3_base_rates": {
+  "strong": {
+   "blindfold_on": {
+    "num": 2175,
+    "den": 10075,
+    "pct": 21.6,
+    "ci": [
+     15.9,
+     27.2
+    ],
+    "accounts": 200
+   },
+   "blind_status": {
+    "num": 3639,
+    "den": 10075,
+    "pct": 36.1,
+    "ci": [
+     31.4,
+     40.6
+    ],
+    "accounts": 200
+   },
+   "elbereth": {
+    "num": 908,
+    "den": 10075,
+    "pct": 9.0,
+    "ci": [
+     6.7,
+     10.9
+    ],
+    "accounts": 200
+   },
+   "throw_hit": {
+    "num": 1060,
+    "den": 10075,
+    "pct": 10.5,
+    "ci": [
+     8.1,
+     13.3
+    ],
+    "accounts": 200
+   },
+   "zap_prompt": {
+    "num": 2835,
+    "den": 10075,
+    "pct": 28.1,
+    "ci": [
+     23.8,
+     32.5
+    ],
+    "accounts": 200
+   },
+   "read_prompt": {
+    "num": 2405,
+    "den": 10075,
+    "pct": 23.9,
+    "ci": [
+     20.7,
+     27.2
+    ],
+    "accounts": 200
+   },
+   "spell_menu": {
+    "num": 1916,
+    "den": 10075,
+    "pct": 19.0,
+    "ci": [
+     13.3,
+     25.3
+    ],
+    "accounts": 200
+   },
+   "detect_mon": {
+    "num": 182,
+    "den": 10075,
+    "pct": 1.8,
+    "ci": [
+     1.0,
+     2.8
+    ],
+    "accounts": 200
+   },
+   "detect_obj": {
+    "num": 310,
+    "den": 10075,
+    "pct": 3.1,
+    "ci": [
+     2.0,
+     4.3
+    ],
+    "accounts": 200
+   },
+   "dig": {
+    "num": 1082,
+    "den": 10075,
+    "pct": 10.7,
+    "ci": [
+     8.5,
+     14.0
+    ],
+    "accounts": 200
+   }
+  },
+  "ordinary": {
+   "blindfold_on": {
+    "num": 246,
+    "den": 3933,
+    "pct": 6.3,
+    "ci": [
+     4.2,
+     8.6
+    ],
+    "accounts": 169
+   },
+   "blind_status": {
+    "num": 638,
+    "den": 3933,
+    "pct": 16.2,
+    "ci": [
+     14.2,
+     18.4
+    ],
+    "accounts": 169
+   },
+   "elbereth": {
+    "num": 456,
+    "den": 3933,
+    "pct": 11.6,
+    "ci": [
+     9.3,
+     13.9
+    ],
+    "accounts": 169
+   },
+   "throw_hit": {
+    "num": 353,
+    "den": 3933,
+    "pct": 9.0,
+    "ci": [
+     6.0,
+     12.6
+    ],
+    "accounts": 169
+   },
+   "zap_prompt": {
+    "num": 395,
+    "den": 3933,
+    "pct": 10.0,
+    "ci": [
+     8.4,
+     11.6
+    ],
+    "accounts": 169
+   },
+   "read_prompt": {
+    "num": 548,
+    "den": 3933,
+    "pct": 13.9,
+    "ci": [
+     12.0,
+     15.9
+    ],
+    "accounts": 169
+   },
+   "spell_menu": {
+    "num": 1081,
+    "den": 3933,
+    "pct": 27.5,
+    "ci": [
+     21.1,
+     33.8
+    ],
+    "accounts": 169
+   },
+   "detect_mon": {
+    "num": 69,
+    "den": 3933,
+    "pct": 1.8,
+    "ci": [
+     1.0,
+     2.8
+    ],
+    "accounts": 169
+   },
+   "detect_obj": {
+    "num": 27,
+    "den": 3933,
+    "pct": 0.7,
+    "ci": [
+     0.4,
+     1.0
+    ],
+    "accounts": 169
+   },
+   "dig": {
+    "num": 314,
+    "den": 3933,
+    "pct": 8.0,
+    "ci": [
+     5.9,
+     10.4
+    ],
+    "accounts": 169
+   }
+  }
+ },
+ "q3_recovery_by_kill_method": {
+  "strong": {
+   "melee": {
+    "num": 107,
+    "den": 136,
+    "pct": 78.7,
+    "ci": [
+     72.4,
+     84.5
+    ],
+    "accounts": 48
+   },
+   "ranged": {
+    "num": 24,
+    "den": 36,
+    "pct": 66.7,
+    "ci": [
+     52.4,
+     80.6
+    ],
+    "accounts": 19
+   },
+   "other": {
+    "num": 10,
+    "den": 12,
+    "pct": 83.3,
+    "ci": [
+     66.7,
+     100.0
+    ],
+    "accounts": 10
+   }
+  },
+  "ordinary": {
+   "melee": {
+    "num": 38,
+    "den": 51,
+    "pct": 74.5,
+    "ci": [
+     63.6,
+     84.1
+    ],
+    "accounts": 40
+   },
+   "ranged": {
+    "num": 16,
+    "den": 24,
+    "pct": 66.7,
+    "ci": [
+     53.8,
+     82.1
+    ],
+    "accounts": 14
+   },
+   "other": {
+    "num": 14,
+    "den": 21,
+    "pct": 66.7,
+    "ci": [
+     52.6,
+     80.0
+    ],
+    "accounts": 9
+   }
+  }
+ },
+ "q3_pooled_recoveries": {
+  "nymph": {
+   "incidents": 343,
+   "recoveries": 135,
+   "killed": 178,
+   "recoveries_by_kill_method": {
+    "melee": 89,
+    "ranged": 30,
+    "other": 16
+   },
+   "recoveries_with_technique": {
+    "blindfold_on": 30,
+    "blind_status": 32,
+    "detect_mon": 1,
+    "detect_obj": 0,
+    "throw_hit": 13,
+    "ray_zap": 22,
+    "pet_hit": 23,
+    "spell_menu": 15,
+    "zap_prompt": 27,
+    "read_prompt": 8,
+    "elbereth": 11,
+    "dig": 8,
+    "left_level": 30
+   },
+   "recoveries_with_no_listed_technique": 50
+  },
+  "monkey": {
+   "incidents": 130,
+   "recoveries": 74,
+   "killed": 102,
+   "recoveries_by_kill_method": {
+    "melee": 56,
+    "other": 8,
+    "ranged": 10
+   },
+   "recoveries_with_technique": {
+    "blindfold_on": 0,
+    "blind_status": 0,
+    "detect_mon": 0,
+    "detect_obj": 0,
+    "throw_hit": 5,
+    "ray_zap": 6,
+    "pet_hit": 8,
+    "spell_menu": 6,
+    "zap_prompt": 2,
+    "read_prompt": 0,
+    "elbereth": 0,
+    "dig": 1,
+    "left_level": 19
+   },
+   "recoveries_with_no_listed_technique": 52
+  },
+  "leprechaun": {
+   "incidents": 294,
+   "recoveries": 81,
+   "killed": 136,
+   "recoveries_by_kill_method": {
+    "melee": 59,
+    "ranged": 16,
+    "other": 6
+   },
+   "recoveries_with_technique": {
+    "blindfold_on": 13,
+    "blind_status": 10,
+    "detect_mon": 0,
+    "detect_obj": 0,
+    "throw_hit": 12,
+    "ray_zap": 7,
+    "pet_hit": 9,
+    "spell_menu": 5,
+    "zap_prompt": 6,
+    "read_prompt": 1,
+    "elbereth": 1,
+    "dig": 1,
+    "left_level": 18
+   },
+   "recoveries_with_no_listed_technique": 45
+  }
+ },
+ "q3_ranked_pooled": {
+  "nymph": {
+   "incidents": 343,
+   "recoveries": 135,
+   "rows": [
+    {
+     "tech": "ray_zap",
+     "label": "ray or bolt hit or missed her",
+     "used": 31,
+     "recovered_used": 22,
+     "killed_used": 26,
+     "recovered_not_used": 113,
+     "not_used": 312,
+     "pct_recovered_used": 71.0,
+     "pct_recovered_not_used": 36.2,
+     "pct_of_recoveries": 16.3
+    },
+    {
+     "tech": "pet_hit",
+     "label": "a pet or other monster attacked her (\"The kitten bites the nymph\")",
+     "used": 39,
+     "recovered_used": 23,
+     "killed_used": 30,
+     "recovered_not_used": 112,
+     "not_used": 304,
+     "pct_recovered_used": 59.0,
+     "pct_recovered_not_used": 36.8,
+     "pct_of_recoveries": 17.0
+    },
+    {
+     "tech": "dig",
+     "label": "dug",
+     "used": 14,
+     "recovered_used": 8,
+     "killed_used": 8,
+     "recovered_not_used": 127,
+     "not_used": 329,
+     "pct_recovered_used": 57.1,
+     "pct_recovered_not_used": 38.6,
+     "pct_of_recoveries": 5.9
+    },
+    {
+     "tech": "throw_hit",
+     "label": "threw or fired something that hit or missed her",
+     "used": 24,
+     "recovered_used": 13,
+     "killed_used": 21,
+     "recovered_not_used": 122,
+     "not_used": 319,
+     "pct_recovered_used": 54.2,
+     "pct_recovered_not_used": 38.2,
+     "pct_of_recoveries": 9.6
+    },
+    {
+     "tech": "blindfold_on",
+     "label": "put on a blindfold or towel",
+     "used": 59,
+     "recovered_used": 30,
+     "killed_used": 36,
+     "recovered_not_used": 105,
+     "not_used": 284,
+     "pct_recovered_used": 50.8,
+     "pct_recovered_not_used": 37.0,
+     "pct_of_recoveries": 22.2
+    },
+    {
+     "tech": "blind_status",
+     "label": "blind at any point (Blind status, not blind when she stole)",
+     "used": 89,
+     "recovered_used": 32,
+     "killed_used": 41,
+     "recovered_not_used": 103,
+     "not_used": 254,
+     "pct_recovered_used": 36.0,
+     "pct_recovered_not_used": 40.6,
+     "pct_of_recoveries": 23.7
+    },
+    {
+     "tech": "zap_prompt",
+     "label": "zap prompt",
+     "used": 75,
+     "recovered_used": 27,
+     "killed_used": 33,
+     "recovered_not_used": 108,
+     "not_used": 268,
+     "pct_recovered_used": 36.0,
+     "pct_recovered_not_used": 40.3,
+     "pct_of_recoveries": 20.0
+    },
+    {
+     "tech": "spell_menu",
+     "label": "opened the spell menu",
+     "used": 47,
+     "recovered_used": 15,
+     "killed_used": 24,
+     "recovered_not_used": 120,
+     "not_used": 296,
+     "pct_recovered_used": 31.9,
+     "pct_recovered_not_used": 40.5,
+     "pct_of_recoveries": 11.1
+    },
+    {
+     "tech": "left_level",
+     "label": "left the level within 100 turns",
+     "used": 98,
+     "recovered_used": 30,
+     "killed_used": 41,
+     "recovered_not_used": 105,
+     "not_used": 245,
+     "pct_recovered_used": 30.6,
+     "pct_recovered_not_used": 42.9,
+     "pct_of_recoveries": 22.2
+    },
+    {
+     "tech": "elbereth",
+     "label": "engraved Elbereth",
+     "used": 37,
+     "recovered_used": 11,
+     "killed_used": 13,
+     "recovered_not_used": 124,
+     "not_used": 306,
+     "pct_recovered_used": 29.7,
+     "pct_recovered_not_used": 40.5,
+     "pct_of_recoveries": 8.1
+    },
+    {
+     "tech": "read_prompt",
+     "label": "read prompt",
+     "used": 30,
+     "recovered_used": 8,
+     "killed_used": 9,
+     "recovered_not_used": 127,
+     "not_used": 313,
+     "pct_recovered_used": 26.7,
+     "pct_recovered_not_used": 40.6,
+     "pct_of_recoveries": 5.9
+    },
+    {
+     "tech": "detect_mon",
+     "label": "monster detection (\"You sense the presence of monsters\")",
+     "used": 4,
+     "recovered_used": 1,
+     "killed_used": 2,
+     "recovered_not_used": 134,
+     "not_used": 339,
+     "pct_recovered_used": 25.0,
+     "pct_recovered_not_used": 39.5,
+     "pct_of_recoveries": 0.7
+    },
+    {
+     "tech": "detect_obj",
+     "label": "object detection (\"You detect the presence of objects\")",
+     "used": 2,
+     "recovered_used": 0,
+     "killed_used": 1,
+     "recovered_not_used": 135,
+     "not_used": 341,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 39.6,
+     "pct_of_recoveries": 0.0
+    }
+   ],
+   "recoveries_by_kill_method": {
+    "melee": 89,
+    "ranged": 30,
+    "other": 16
+   },
+   "recoveries_plain_melee_no_technique": 61
+  },
+  "monkey": {
+   "incidents": 130,
+   "recoveries": 74,
+   "rows": [
+    {
+     "tech": "throw_hit",
+     "label": "threw or fired something that hit or missed her",
+     "used": 8,
+     "recovered_used": 5,
+     "killed_used": 8,
+     "recovered_not_used": 69,
+     "not_used": 122,
+     "pct_recovered_used": 62.5,
+     "pct_recovered_not_used": 56.6,
+     "pct_of_recoveries": 6.8
+    },
+    {
+     "tech": "ray_zap",
+     "label": "ray or bolt hit or missed her",
+     "used": 12,
+     "recovered_used": 6,
+     "killed_used": 12,
+     "recovered_not_used": 68,
+     "not_used": 118,
+     "pct_recovered_used": 50.0,
+     "pct_recovered_not_used": 57.6,
+     "pct_of_recoveries": 8.1
+    },
+    {
+     "tech": "dig",
+     "label": "dug",
+     "used": 2,
+     "recovered_used": 1,
+     "killed_used": 2,
+     "recovered_not_used": 73,
+     "not_used": 128,
+     "pct_recovered_used": 50.0,
+     "pct_recovered_not_used": 57.0,
+     "pct_of_recoveries": 1.4
+    },
+    {
+     "tech": "left_level",
+     "label": "left the level within 100 turns",
+     "used": 40,
+     "recovered_used": 19,
+     "killed_used": 22,
+     "recovered_not_used": 55,
+     "not_used": 90,
+     "pct_recovered_used": 47.5,
+     "pct_recovered_not_used": 61.1,
+     "pct_of_recoveries": 25.7
+    },
+    {
+     "tech": "pet_hit",
+     "label": "a pet or other monster attacked her (\"The kitten bites the nymph\")",
+     "used": 17,
+     "recovered_used": 8,
+     "killed_used": 16,
+     "recovered_not_used": 66,
+     "not_used": 113,
+     "pct_recovered_used": 47.1,
+     "pct_recovered_not_used": 58.4,
+     "pct_of_recoveries": 10.8
+    },
+    {
+     "tech": "spell_menu",
+     "label": "opened the spell menu",
+     "used": 15,
+     "recovered_used": 6,
+     "killed_used": 12,
+     "recovered_not_used": 68,
+     "not_used": 115,
+     "pct_recovered_used": 40.0,
+     "pct_recovered_not_used": 59.1,
+     "pct_of_recoveries": 8.1
+    },
+    {
+     "tech": "zap_prompt",
+     "label": "zap prompt",
+     "used": 14,
+     "recovered_used": 2,
+     "killed_used": 5,
+     "recovered_not_used": 72,
+     "not_used": 116,
+     "pct_recovered_used": 14.3,
+     "pct_recovered_not_used": 62.1,
+     "pct_of_recoveries": 2.7
+    },
+    {
+     "tech": "blindfold_on",
+     "label": "put on a blindfold or towel",
+     "used": 1,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 129,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 57.4,
+     "pct_of_recoveries": 0.0
+    },
+    {
+     "tech": "blind_status",
+     "label": "blind at any point (Blind status, not blind when she stole)",
+     "used": 5,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 125,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 59.2,
+     "pct_of_recoveries": 0.0
+    },
+    {
+     "tech": "detect_mon",
+     "label": "monster detection (\"You sense the presence of monsters\")",
+     "used": 0,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 130,
+     "pct_recovered_used": null,
+     "pct_recovered_not_used": 56.9,
+     "pct_of_recoveries": 0.0
+    },
+    {
+     "tech": "detect_obj",
+     "label": "object detection (\"You detect the presence of objects\")",
+     "used": 0,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 130,
+     "pct_recovered_used": null,
+     "pct_recovered_not_used": 56.9,
+     "pct_of_recoveries": 0.0
+    },
+    {
+     "tech": "read_prompt",
+     "label": "read prompt",
+     "used": 8,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 122,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 60.7,
+     "pct_of_recoveries": 0.0
+    },
+    {
+     "tech": "elbereth",
+     "label": "engraved Elbereth",
+     "used": 5,
+     "recovered_used": 0,
+     "killed_used": 0,
+     "recovered_not_used": 74,
+     "not_used": 125,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 59.2,
+     "pct_of_recoveries": 0.0
+    }
+   ],
+   "recoveries_by_kill_method": {
+    "melee": 56,
+    "other": 8,
+    "ranged": 10
+   },
+   "recoveries_plain_melee_no_technique": 60
+  },
+  "both": {
+   "incidents": 473,
+   "recoveries": 209,
+   "rows": [
+    {
+     "tech": "ray_zap",
+     "label": "ray or bolt hit or missed her",
+     "used": 43,
+     "recovered_used": 28,
+     "killed_used": 38,
+     "recovered_not_used": 181,
+     "not_used": 430,
+     "pct_recovered_used": 65.1,
+     "pct_recovered_not_used": 42.1,
+     "pct_of_recoveries": 13.4
+    },
+    {
+     "tech": "throw_hit",
+     "label": "threw or fired something that hit or missed her",
+     "used": 32,
+     "recovered_used": 18,
+     "killed_used": 29,
+     "recovered_not_used": 191,
+     "not_used": 441,
+     "pct_recovered_used": 56.2,
+     "pct_recovered_not_used": 43.3,
+     "pct_of_recoveries": 8.6
+    },
+    {
+     "tech": "dig",
+     "label": "dug",
+     "used": 16,
+     "recovered_used": 9,
+     "killed_used": 10,
+     "recovered_not_used": 200,
+     "not_used": 457,
+     "pct_recovered_used": 56.2,
+     "pct_recovered_not_used": 43.8,
+     "pct_of_recoveries": 4.3
+    },
+    {
+     "tech": "pet_hit",
+     "label": "a pet or other monster attacked her (\"The kitten bites the nymph\")",
+     "used": 56,
+     "recovered_used": 31,
+     "killed_used": 46,
+     "recovered_not_used": 178,
+     "not_used": 417,
+     "pct_recovered_used": 55.4,
+     "pct_recovered_not_used": 42.7,
+     "pct_of_recoveries": 14.8
+    },
+    {
+     "tech": "blindfold_on",
+     "label": "put on a blindfold or towel",
+     "used": 60,
+     "recovered_used": 30,
+     "killed_used": 36,
+     "recovered_not_used": 179,
+     "not_used": 413,
+     "pct_recovered_used": 50.0,
+     "pct_recovered_not_used": 43.3,
+     "pct_of_recoveries": 14.4
+    },
+    {
+     "tech": "left_level",
+     "label": "left the level within 100 turns",
+     "used": 138,
+     "recovered_used": 49,
+     "killed_used": 63,
+     "recovered_not_used": 160,
+     "not_used": 335,
+     "pct_recovered_used": 35.5,
+     "pct_recovered_not_used": 47.8,
+     "pct_of_recoveries": 23.4
+    },
+    {
+     "tech": "blind_status",
+     "label": "blind at any point (Blind status, not blind when she stole)",
+     "used": 94,
+     "recovered_used": 32,
+     "killed_used": 41,
+     "recovered_not_used": 177,
+     "not_used": 379,
+     "pct_recovered_used": 34.0,
+     "pct_recovered_not_used": 46.7,
+     "pct_of_recoveries": 15.3
+    },
+    {
+     "tech": "spell_menu",
+     "label": "opened the spell menu",
+     "used": 62,
+     "recovered_used": 21,
+     "killed_used": 36,
+     "recovered_not_used": 188,
+     "not_used": 411,
+     "pct_recovered_used": 33.9,
+     "pct_recovered_not_used": 45.7,
+     "pct_of_recoveries": 10.0
+    },
+    {
+     "tech": "zap_prompt",
+     "label": "zap prompt",
+     "used": 89,
+     "recovered_used": 29,
+     "killed_used": 38,
+     "recovered_not_used": 180,
+     "not_used": 384,
+     "pct_recovered_used": 32.6,
+     "pct_recovered_not_used": 46.9,
+     "pct_of_recoveries": 13.9
+    },
+    {
+     "tech": "elbereth",
+     "label": "engraved Elbereth",
+     "used": 42,
+     "recovered_used": 11,
+     "killed_used": 13,
+     "recovered_not_used": 198,
+     "not_used": 431,
+     "pct_recovered_used": 26.2,
+     "pct_recovered_not_used": 45.9,
+     "pct_of_recoveries": 5.3
+    },
+    {
+     "tech": "detect_mon",
+     "label": "monster detection (\"You sense the presence of monsters\")",
+     "used": 4,
+     "recovered_used": 1,
+     "killed_used": 2,
+     "recovered_not_used": 208,
+     "not_used": 469,
+     "pct_recovered_used": 25.0,
+     "pct_recovered_not_used": 44.3,
+     "pct_of_recoveries": 0.5
+    },
+    {
+     "tech": "read_prompt",
+     "label": "read prompt",
+     "used": 38,
+     "recovered_used": 8,
+     "killed_used": 9,
+     "recovered_not_used": 201,
+     "not_used": 435,
+     "pct_recovered_used": 21.1,
+     "pct_recovered_not_used": 46.2,
+     "pct_of_recoveries": 3.8
+    },
+    {
+     "tech": "detect_obj",
+     "label": "object detection (\"You detect the presence of objects\")",
+     "used": 2,
+     "recovered_used": 0,
+     "killed_used": 1,
+     "recovered_not_used": 209,
+     "not_used": 471,
+     "pct_recovered_used": 0.0,
+     "pct_recovered_not_used": 44.4,
+     "pct_of_recoveries": 0.0
+    }
+   ],
+   "recoveries_by_kill_method": {
+    "melee": 145,
+    "ranged": 40,
+    "other": 24
+   },
+   "recoveries_plain_melee_no_technique": 121
+  }
+ },
+ "q4_encounters": {
+  "strong": {
+   "encounters": 914,
+   "classes": {
+    "no_theft_no_kill": 178,
+    "killed_then_theft": 8,
+    "theft_not_killed": 38,
+    "killed_no_theft_hero": 584,
+    "theft_then_killed": 52,
+    "killed_no_theft_other": 54
+   }
+  },
+  "ordinary": {
+   "encounters": 289,
+   "classes": {
+    "killed_no_theft_other": 16,
+    "killed_no_theft_hero": 109,
+    "theft_then_killed": 28,
+    "theft_not_killed": 54,
+    "no_theft_no_kill": 81,
+    "killed_then_theft": 1
+   }
+  }
+ },
+ "q4_prevention": {
+  "strong": {
+   "theft": {
+    "num": 98,
+    "den": 914,
+    "pct": 10.7,
+    "ci": [
+     8.7,
+     13.4
+    ],
+    "accounts": 111
+   },
+   "hero_killed_no_theft": {
+    "num": 584,
+    "den": 914,
+    "pct": 63.9,
+    "ci": [
+     59.9,
+     67.4
+    ],
+    "accounts": 111
+   },
+   "other_killed_no_theft": {
+    "num": 54,
+    "den": 914,
+    "pct": 5.9,
+    "ci": [
+     4.0,
+     8.1
+    ],
+    "accounts": 111
+   },
+   "no_theft_no_kill": {
+    "num": 178,
+    "den": 914,
+    "pct": 19.5,
+    "ci": [
+     16.4,
+     22.7
+    ],
+    "accounts": 111
+   },
+   "theft_then_killed": {
+    "num": 52,
+    "den": 914,
+    "pct": 5.7,
+    "ci": [
+     4.2,
+     7.5
+    ],
+    "accounts": 111
+   },
+   "theft_not_killed": {
+    "num": 38,
+    "den": 914,
+    "pct": 4.2,
+    "ci": [
+     3.2,
+     5.4
+    ],
+    "accounts": 111
+   },
+   "hero_kill_ranged_first": {
+    "num": 235,
+    "den": 584,
+    "pct": 40.2,
+    "ci": [
+     32.5,
+     45.5
+    ],
+    "accounts": 95
+   },
+   "hero_kill_no_wake_line": {
+    "num": 415,
+    "den": 584,
+    "pct": 71.1,
+    "ci": [
+     68.0,
+     74.7
+    ],
+    "accounts": 95
+   },
+   "hero_kill_one_line": {
+    "num": 189,
+    "den": 584,
+    "pct": 32.4,
+    "ci": [
+     28.6,
+     37.1
+    ],
+    "accounts": 95
+   }
+  },
+  "ordinary": {
+   "theft": {
+    "num": 83,
+    "den": 289,
+    "pct": 28.7,
+    "ci": [
+     23.5,
+     33.9
+    ],
+    "accounts": 91
+   },
+   "hero_killed_no_theft": {
+    "num": 109,
+    "den": 289,
+    "pct": 37.7,
+    "ci": [
+     31.4,
+     44.2
+    ],
+    "accounts": 91
+   },
+   "other_killed_no_theft": {
+    "num": 16,
+    "den": 289,
+    "pct": 5.5,
+    "ci": [
+     2.8,
+     8.8
+    ],
+    "accounts": 91
+   },
+   "no_theft_no_kill": {
+    "num": 81,
+    "den": 289,
+    "pct": 28.0,
+    "ci": [
+     23.4,
+     32.9
+    ],
+    "accounts": 91
+   },
+   "theft_then_killed": {
+    "num": 28,
+    "den": 289,
+    "pct": 9.7,
+    "ci": [
+     6.8,
+     12.7
+    ],
+    "accounts": 91
+   },
+   "theft_not_killed": {
+    "num": 54,
+    "den": 289,
+    "pct": 18.7,
+    "ci": [
+     13.4,
+     24.5
+    ],
+    "accounts": 91
+   },
+   "hero_kill_ranged_first": {
+    "num": 64,
+    "den": 109,
+    "pct": 58.7,
+    "ci": [
+     49.0,
+     69.0
+    ],
+    "accounts": 58
+   },
+   "hero_kill_no_wake_line": {
+    "num": 72,
+    "den": 109,
+    "pct": 66.1,
+    "ci": [
+     56.3,
+     75.4
+    ],
+    "accounts": 58
+   },
+   "hero_kill_one_line": {
+    "num": 33,
+    "den": 109,
+    "pct": 30.3,
+    "ci": [
+     22.4,
+     38.5
+    ],
+    "accounts": 58
+   }
+  }
+ },
+ "q4_prevention_verdict": {
+  "theft": "strong lower",
+  "hero_killed_no_theft": "strong higher",
+  "other_killed_no_theft": "NOT DIFFERENT",
+  "no_theft_no_kill": "strong lower",
+  "theft_then_killed": "NOT DIFFERENT",
+  "theft_not_killed": "strong lower",
+  "hero_kill_ranged_first": "strong lower",
+  "hero_kill_no_wake_line": "NOT DIFFERENT",
+  "hero_kill_one_line": "NOT DIFFERENT"
+ },
+ "q4_leprechaun_hits": {
+  "strong": {
+   "hits": 450,
+   "hits_followed_by_purse_line": 192,
+   "hits_with_no_purse_line": 258,
+   "share_with_no_purse": {
+    "num": 258,
+    "den": 450,
+    "pct": 57.3,
+    "ci": [
+     48.3,
+     64.5
+    ],
+    "accounts": 200
+   },
+   "games_with_hit": 105
+  },
+  "ordinary": {
+   "hits": 221,
+   "hits_followed_by_purse_line": 104,
+   "hits_with_no_purse_line": 117,
+   "share_with_no_purse": {
+    "num": 117,
+    "den": 221,
+    "pct": 52.9,
+    "ci": [
+     41.3,
+     62.6
+    ],
+    "accounts": 169
+   },
+   "games_with_hit": 77
+  }
+ },
+ "q4_first_theft": {
+  "strong": {
+   "any": {
+    "games": 142,
+    "dlvl_median": 6.0,
+    "dlvl_q1_q3": [
+     5,
+     7
+    ],
+    "xl_median": 7.0,
+    "xl_q1_q3": [
+     5,
+     10
+    ],
+    "turn_median": 4540.0,
+    "turn_q1_q3": [
+     2464,
+     13639
+    ]
+   },
+   "nymph": {
+    "games": 86,
+    "dlvl_median": 6.0,
+    "dlvl_q1_q3": [
+     5,
+     8
+    ],
+    "xl_median": 8.0,
+    "xl_q1_q3": [
+     6,
+     10
+    ],
+    "turn_median": 6760.5,
+    "turn_q1_q3": [
+     3872,
+     12025
+    ]
+   },
+   "monkey": {
+    "games": 51,
+    "dlvl_median": 6,
+    "dlvl_q1_q3": [
+     5,
+     7
+    ],
+    "xl_median": 6,
+    "xl_q1_q3": [
+     5,
+     8
+    ],
+    "turn_median": 4179,
+    "turn_q1_q3": [
+     2155,
+     8241
+    ]
+   },
+   "leprechaun": {
+    "games": 83,
+    "dlvl_median": 6,
+    "dlvl_q1_q3": [
+     5,
+     9
+    ],
+    "xl_median": 8,
+    "xl_q1_q3": [
+     5,
+     11
+    ],
+    "turn_median": 6624,
+    "turn_q1_q3": [
+     3555,
+     15827
+    ]
+   }
+  },
+  "ordinary": {
+   "any": {
+    "games": 126,
+    "dlvl_median": 5.0,
+    "dlvl_q1_q3": [
+     4,
+     6
+    ],
+    "xl_median": 6.0,
+    "xl_q1_q3": [
+     5,
+     7
+    ],
+    "turn_median": 4220.0,
+    "turn_q1_q3": [
+     2688,
+     5577
+    ]
+   },
+   "nymph": {
+    "games": 74,
+    "dlvl_median": 6.0,
+    "dlvl_q1_q3": [
+     4,
+     7
+    ],
+    "xl_median": 7.0,
+    "xl_q1_q3": [
+     5,
+     8
+    ],
+    "turn_median": 4976.5,
+    "turn_q1_q3": [
+     3270,
+     6062
+    ]
+   },
+   "monkey": {
+    "games": 39,
+    "dlvl_median": 5,
+    "dlvl_q1_q3": [
+     4,
+     6
+    ],
+    "xl_median": 6,
+    "xl_q1_q3": [
+     4,
+     7
+    ],
+    "turn_median": 3896,
+    "turn_q1_q3": [
+     2400,
+     5162
+    ]
+   },
+   "leprechaun": {
+    "games": 64,
+    "dlvl_median": 5.0,
+    "dlvl_q1_q3": [
+     4,
+     6
+    ],
+    "xl_median": 6.0,
+    "xl_q1_q3": [
+     5,
+     7
+    ],
+    "turn_median": 5051.5,
+    "turn_q1_q3": [
+     3193,
+     6555
+    ]
+   }
+  }
+ },
+ "q5_final_inventory": {
+  "ascender_games_with_dumplog": 231,
+  "stolen_items_considered": 132,
+  "recovered": {
+   "n": 74,
+   "in_final": {
+    "num": 17,
+    "den": 74
+   }
+  },
+  "not_recovered": {
+   "n": 58,
+   "in_final": {
+    "num": 12,
+    "den": 58
+   }
+  },
+  "valuable_recovered": {
+   "num": 7,
+   "den": 19
+  },
+  "valuable_not_recovered": {
+   "num": 7,
+   "den": 16
+  },
+  "by_category": {
+   "amulet": {
+    "items": 4,
+    "recovered": 4,
+    "in_final_recovered": 0,
+    "in_final_not_recovered": 0
+   },
+   "armor": {
+    "items": 51,
+    "recovered": 26,
+    "in_final_recovered": 5,
+    "in_final_not_recovered": 4
+   },
+   "ring": {
+    "items": 6,
+    "recovered": 4,
+    "in_final_recovered": 0,
+    "in_final_not_recovered": 0
+   },
+   "tool": {
+    "items": 32,
+    "recovered": 23,
+    "in_final_recovered": 7,
+    "in_final_not_recovered": 1
+   },
+   "wand": {
+    "items": 19,
+    "recovered": 10,
+    "in_final_recovered": 4,
+    "in_final_not_recovered": 3
+   },
+   "weapon": {
+    "items": 20,
+    "recovered": 7,
+    "in_final_recovered": 1,
+    "in_final_not_recovered": 4
+   }
+  },
+  "examples_not_recovered_in_final": [
+   "a wand of digging",
+   "an uncursed elven dagger",
+   "an uncursed +1 pair of speed boots",
+   "a wand of teleportation (0:3)",
+   "an uncursed +0 pair of speed boots",
+   "an uncursed wand of digging named -1",
+   "an uncursed unicorn horn",
+   "a +0 cloak of protection",
+   "a +6 dagger named mh",
+   "a +6 dagger named oh",
+   "a blessed rustproof +6 dagger named mh",
+   "a blessed +6 elven leather helm"
+  ],
+  "examples_valuable_lost": [
+   "an uncursed burnt +2 cloak of displacement",
+   "a +0 shield of reflection",
+   "a blessed +2 ring of protection",
+   "a blessed +2 shield of reflection",
+   "a wand of digging named 1",
+   "an uncursed +0 cloak of displacement",
+   "a wand of lightning",
+   "a +0 cloak of displacement",
+   "a +0 cloak of displacement"
+  ]
+ },
+ "examples": {
+  "nymph": {
+   "steal": [
+    "The wood nymph stole a scroll labeled VERR YED HORRE.",
+    "She stole a +1 crossbow.",
+    "The wood nymph steals an uncursed +2 cloak of displacement!",
+    "The wood nymph stole a yellowish brown gem.",
+    "The wood nymph stole a steel ring.",
+    "The wood nymph stole a fortune cookie."
+   ],
+   "kill": []
+  },
+  "monkey": {
+   "steal": [
+    "The monkey stole a +2 iron skull cap.",
+    "The monkey stole a broad short sword.",
+    "The monkey stole a burnt runed dagger.",
+    "The monkey stole a partly used candle.",
+    "The monkey stole a +0 short sword.",
+    "The monkey stole a tiger eye ring named ok."
+   ],
+   "kill": []
+  },
+  "leprechaun": {
+   "steal": [
+    "Your purse feels lighter.",
+    "The leprechaun quickly snatches some gold from between your feet!"
+   ],
+   "kill": []
+  }
+ }
+}
