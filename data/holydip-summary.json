@@ -1,0 +1,5701 @@
+{
+ "cohort": {
+  "games": 546,
+  "accounts": 212,
+  "ascended": 281,
+  "near": 265
+ },
+ "totals": {
+  "glow_dips": 2499,
+  "holy_dips": 2379,
+  "unholy_dips": 120,
+  "holy_games": 220,
+  "holy_accounts": 105,
+  "effects": {
+   "blessed": 2155,
+   "uncursed": 224,
+   "cursed": 107,
+   "unblessed": 13
+  },
+  "per_game": {
+   "n": 220,
+   "median": 5.5,
+   "q1": 2.0,
+   "q3": 11.0,
+   "max": 118,
+   "mean": 10.81,
+   "sum": 2379
+  },
+  "interesting_no_change": {
+   "events": 191,
+   "games": 55
+  }
+ },
+ "classes": {
+  "scroll": {
+   "dips": 749,
+   "games": 153,
+   "accounts": 80,
+   "pct_games": 28.0,
+   "per_game": {
+    "n": 153,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 5.0,
+    "max": 40,
+    "mean": 4.9,
+    "sum": 749
+   },
+   "units": 2194,
+   "stack": {
+    "n": 749,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 40,
+    "mean": 2.93,
+    "sum": 2194
+   },
+   "stack_bins": {
+    "1": {
+     "n": 323,
+     "pct": 43.1
+    },
+    "2-4": {
+     "n": 311,
+     "pct": 41.5
+    },
+    "5-9": {
+     "n": 83,
+     "pct": 11.1
+    },
+    "10+": {
+     "n": 32,
+     "pct": 4.3
+    }
+   },
+   "effects": {
+    "uncursed": 70,
+    "blessed": 679
+   },
+   "share_dips": 31.5,
+   "top_types": [
+    {
+     "type": "identify",
+     "dips": 211,
+     "games": 78,
+     "accounts": 44,
+     "pct_games": 14.3,
+     "units": 480,
+     "stack": {
+      "n": 211,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 18,
+      "mean": 2.27,
+      "sum": 480
+     },
+     "effects": {
+      "uncursed": 22,
+      "blessed": 189
+     },
+     "share_dips": 8.9
+    },
+    {
+     "type": "enchant weapon",
+     "dips": 105,
+     "games": 60,
+     "accounts": 34,
+     "pct_games": 11.0,
+     "units": 266,
+     "stack": {
+      "n": 105,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 18,
+      "mean": 2.53,
+      "sum": 266
+     },
+     "effects": {
+      "blessed": 92,
+      "uncursed": 13
+     },
+     "share_dips": 4.4
+    },
+    {
+     "type": "enchant armor",
+     "dips": 105,
+     "games": 63,
+     "accounts": 37,
+     "pct_games": 11.5,
+     "units": 250,
+     "stack": {
+      "n": 105,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 10,
+      "mean": 2.38,
+      "sum": 250
+     },
+     "effects": {
+      "blessed": 97,
+      "uncursed": 8
+     },
+     "share_dips": 4.4
+    },
+    {
+     "type": "remove curse",
+     "dips": 95,
+     "games": 56,
+     "accounts": 29,
+     "pct_games": 10.3,
+     "units": 251,
+     "stack": {
+      "n": 95,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 4.0,
+      "max": 13,
+      "mean": 2.64,
+      "sum": 251
+     },
+     "effects": {
+      "blessed": 88,
+      "uncursed": 7
+     },
+     "share_dips": 4.0
+    },
+    {
+     "type": "blank paper",
+     "dips": 45,
+     "games": 27,
+     "accounts": 12,
+     "pct_games": 4.9,
+     "units": 507,
+     "stack": {
+      "n": 45,
+      "median": 8,
+      "q1": 5.0,
+      "q3": 12.0,
+      "max": 40,
+      "mean": 11.27,
+      "sum": 507
+     },
+     "effects": {
+      "blessed": 43,
+      "uncursed": 2
+     },
+     "share_dips": 1.9
+    },
+    {
+     "type": "charging",
+     "dips": 41,
+     "games": 34,
+     "accounts": 19,
+     "pct_games": 6.2,
+     "units": 99,
+     "stack": {
+      "n": 41,
+      "median": 2,
+      "q1": 1.0,
+      "q3": 3.0,
+      "max": 8,
+      "mean": 2.41,
+      "sum": 99
+     },
+     "effects": {
+      "blessed": 41
+     },
+     "share_dips": 1.7
+    },
+    {
+     "type": "genocide",
+     "dips": 40,
+     "games": 33,
+     "accounts": 23,
+     "pct_games": 6.0,
+     "units": 52,
+     "stack": {
+      "n": 40,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 4,
+      "mean": 1.3,
+      "sum": 52
+     },
+     "effects": {
+      "blessed": 39,
+      "uncursed": 1
+     },
+     "share_dips": 1.7
+    },
+    {
+     "type": "taming",
+     "dips": 26,
+     "games": 23,
+     "accounts": 10,
+     "pct_games": 4.2,
+     "units": 80,
+     "stack": {
+      "n": 26,
+      "median": 2.5,
+      "q1": 1.0,
+      "q3": 4.0,
+      "max": 10,
+      "mean": 3.08,
+      "sum": 80
+     },
+     "effects": {
+      "blessed": 24,
+      "uncursed": 2
+     },
+     "share_dips": 1.1
+    },
+    {
+     "type": "scare monster",
+     "dips": 24,
+     "games": 15,
+     "accounts": 8,
+     "pct_games": 2.7,
+     "units": 34,
+     "stack": {
+      "n": 24,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 4,
+      "mean": 1.42,
+      "sum": 34
+     },
+     "effects": {
+      "blessed": 24
+     },
+     "share_dips": 1.0
+    },
+    {
+     "type": "magic mapping",
+     "dips": 8,
+     "games": 7,
+     "accounts": 6,
+     "pct_games": 1.3,
+     "units": 31,
+     "stack": {
+      "n": 8,
+      "median": 2.5,
+      "q1": 1.75,
+      "q3": 4.5,
+      "max": 12,
+      "mean": 3.88,
+      "sum": 31
+     },
+     "effects": {
+      "blessed": 5,
+      "uncursed": 3
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "unidentified",
+     "dips": 8,
+     "games": 7,
+     "accounts": 7,
+     "pct_games": 1.3,
+     "units": 17,
+     "stack": {
+      "n": 8,
+      "median": 1.5,
+      "q1": 1.0,
+      "q3": 2.25,
+      "max": 6,
+      "mean": 2.12,
+      "sum": 17
+     },
+     "effects": {
+      "blessed": 7,
+      "uncursed": 1
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "teleportation",
+     "dips": 8,
+     "games": 7,
+     "accounts": 5,
+     "pct_games": 1.3,
+     "units": 30,
+     "stack": {
+      "n": 8,
+      "median": 2.0,
+      "q1": 1.75,
+      "q3": 4.25,
+      "max": 11,
+      "mean": 3.75,
+      "sum": 30
+     },
+     "effects": {
+      "blessed": 2,
+      "uncursed": 6
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "blank paper (unlabeled)",
+     "dips": 7,
+     "games": 7,
+     "accounts": 5,
+     "pct_games": 1.3,
+     "units": 37,
+     "stack": {
+      "n": 7,
+      "median": 4,
+      "q1": 2.5,
+      "q3": 7.5,
+      "max": 11,
+      "mean": 5.29,
+      "sum": 37
+     },
+     "effects": {
+      "blessed": 7
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "scare",
+     "dips": 6,
+     "games": 4,
+     "accounts": 2,
+     "pct_games": 0.7,
+     "units": 6,
+     "stack": {
+      "n": 6,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 6
+     },
+     "effects": {
+      "blessed": 6
+     },
+     "share_dips": 0.3
+    }
+   ],
+   "examples": [
+    "Prowler-1787919973 turn 64670: \"What do you want to dip 40 uncursed scrolls of blank paper into? [p or ?*]\" then \"Your 40 scrolls of blank paper glow with a light blue aura.\"",
+    "antsy-1797268281 turn 57483: \"What do you want to dip 30 uncursed scrolls of blank paper into? [m or ?*]\" then \"Your 30 scrolls of blank paper glow with a light blue aura.\"",
+    "PawnOfGerald-1797854293 turn 34577: \"What do you want to dip 20 uncursed scrolls of blank paper into? [imO or ?*]\" then \"Your 20 scrolls of blank paper glow with a light blue aura.\""
+   ]
+  },
+  "other potion": {
+   "dips": 566,
+   "games": 130,
+   "accounts": 55,
+   "pct_games": 23.8,
+   "per_game": {
+    "n": 130,
+    "median": 3.0,
+    "q1": 1.0,
+    "q3": 5.0,
+    "max": 26,
+    "mean": 4.35,
+    "sum": 566
+   },
+   "units": 1816,
+   "stack": {
+    "n": 566,
+    "median": 2.0,
+    "q1": 1.0,
+    "q3": 4.0,
+    "max": 26,
+    "mean": 3.21,
+    "sum": 1816
+   },
+   "stack_bins": {
+    "1": {
+     "n": 245,
+     "pct": 43.3
+    },
+    "2-4": {
+     "n": 202,
+     "pct": 35.7
+    },
+    "5-9": {
+     "n": 86,
+     "pct": 15.2
+    },
+    "10+": {
+     "n": 33,
+     "pct": 5.8
+    }
+   },
+   "effects": {
+    "blessed": 527,
+    "uncursed": 39
+   },
+   "share_dips": 23.8,
+   "top_types": [
+    {
+     "type": "extra healing",
+     "dips": 141,
+     "games": 75,
+     "accounts": 37,
+     "pct_games": 13.7,
+     "units": 687,
+     "stack": {
+      "n": 141,
+      "median": 3,
+      "q1": 1.0,
+      "q3": 6.0,
+      "max": 24,
+      "mean": 4.87,
+      "sum": 687
+     },
+     "effects": {
+      "blessed": 132,
+      "uncursed": 9
+     },
+     "share_dips": 5.9
+    },
+    {
+     "type": "full healing",
+     "dips": 132,
+     "games": 79,
+     "accounts": 33,
+     "pct_games": 14.5,
+     "units": 526,
+     "stack": {
+      "n": 132,
+      "median": 3.0,
+      "q1": 2.0,
+      "q3": 5.0,
+      "max": 17,
+      "mean": 3.98,
+      "sum": 526
+     },
+     "effects": {
+      "blessed": 129,
+      "uncursed": 3
+     },
+     "share_dips": 5.5
+    },
+    {
+     "type": "gain ability",
+     "dips": 87,
+     "games": 48,
+     "accounts": 24,
+     "pct_games": 8.8,
+     "units": 152,
+     "stack": {
+      "n": 87,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 6,
+      "mean": 1.75,
+      "sum": 152
+     },
+     "effects": {
+      "blessed": 84,
+      "uncursed": 3
+     },
+     "share_dips": 3.7
+    },
+    {
+     "type": "restore ability",
+     "dips": 36,
+     "games": 25,
+     "accounts": 15,
+     "pct_games": 4.6,
+     "units": 56,
+     "stack": {
+      "n": 36,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 7,
+      "mean": 1.56,
+      "sum": 56
+     },
+     "effects": {
+      "blessed": 33,
+      "uncursed": 3
+     },
+     "share_dips": 1.5
+    },
+    {
+     "type": "gain level",
+     "dips": 34,
+     "games": 22,
+     "accounts": 14,
+     "pct_games": 4.0,
+     "units": 59,
+     "stack": {
+      "n": 34,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.75,
+      "max": 7,
+      "mean": 1.74,
+      "sum": 59
+     },
+     "effects": {
+      "blessed": 28,
+      "uncursed": 6
+     },
+     "share_dips": 1.4
+    },
+    {
+     "type": "healing",
+     "dips": 33,
+     "games": 21,
+     "accounts": 13,
+     "pct_games": 3.8,
+     "units": 151,
+     "stack": {
+      "n": 33,
+      "median": 4,
+      "q1": 1.0,
+      "q3": 5.0,
+      "max": 26,
+      "mean": 4.58,
+      "sum": 151
+     },
+     "effects": {
+      "blessed": 24,
+      "uncursed": 9
+     },
+     "share_dips": 1.4
+    },
+    {
+     "type": "gain energy",
+     "dips": 24,
+     "games": 21,
+     "accounts": 16,
+     "pct_games": 3.8,
+     "units": 38,
+     "stack": {
+      "n": 24,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "max": 5,
+      "mean": 1.58,
+      "sum": 38
+     },
+     "effects": {
+      "blessed": 23,
+      "uncursed": 1
+     },
+     "share_dips": 1.0
+    },
+    {
+     "type": "object detection",
+     "dips": 16,
+     "games": 7,
+     "accounts": 5,
+     "pct_games": 1.3,
+     "units": 42,
+     "stack": {
+      "n": 16,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 2.25,
+      "max": 13,
+      "mean": 2.62,
+      "sum": 42
+     },
+     "effects": {
+      "blessed": 14,
+      "uncursed": 2
+     },
+     "share_dips": 0.7
+    },
+    {
+     "type": "enlightenment",
+     "dips": 15,
+     "games": 11,
+     "accounts": 6,
+     "pct_games": 2.0,
+     "units": 17,
+     "stack": {
+      "n": 15,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 2,
+      "mean": 1.13,
+      "sum": 17
+     },
+     "effects": {
+      "blessed": 15
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "see invisible",
+     "dips": 9,
+     "games": 9,
+     "accounts": 5,
+     "pct_games": 1.6,
+     "units": 10,
+     "stack": {
+      "n": 9,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 2,
+      "mean": 1.11,
+      "sum": 10
+     },
+     "effects": {
+      "blessed": 9
+     },
+     "share_dips": 0.4
+    },
+    {
+     "type": "monster detection",
+     "dips": 6,
+     "games": 6,
+     "accounts": 2,
+     "pct_games": 1.1,
+     "units": 11,
+     "stack": {
+      "n": 6,
+      "median": 1.5,
+      "q1": 1.0,
+      "q3": 2.75,
+      "max": 3,
+      "mean": 1.83,
+      "sum": 11
+     },
+     "effects": {
+      "blessed": 6
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "speed",
+     "dips": 6,
+     "games": 6,
+     "accounts": 4,
+     "pct_games": 1.1,
+     "units": 11,
+     "stack": {
+      "n": 6,
+      "median": 1.5,
+      "q1": 1.0,
+      "q3": 2.75,
+      "max": 3,
+      "mean": 1.83,
+      "sum": 11
+     },
+     "effects": {
+      "blessed": 6
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "acid",
+     "dips": 4,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 5,
+     "stack": {
+      "n": 4,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.25,
+      "max": 2,
+      "mean": 1.25,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 3,
+      "uncursed": 1
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "levitation",
+     "dips": 4,
+     "games": 4,
+     "accounts": 2,
+     "pct_games": 0.7,
+     "units": 9,
+     "stack": {
+      "n": 4,
+      "median": 2.0,
+      "q1": 1.0,
+      "q3": 3.25,
+      "max": 4,
+      "mean": 2.25,
+      "sum": 9
+     },
+     "effects": {
+      "blessed": 4
+     },
+     "share_dips": 0.2
+    }
+   ],
+   "examples": [
+    "Jinnora-1784239012 turn 58917: \"What do you want to dip 26 uncursed potions of healing into? [BEY or ?*]\" then \"Your 26 potions of healing glow with a light blue aura.\"",
+    "Prowler-1789727886 turn 64913: \"What do you want to dip 24 diluted potions of extra healing into? [aX or ?*]\" then \"Your 24 diluted potions of extra healing glow with a light blue aura.\"",
+    "bonnien-1788192416 turn 82729: \"What do you want to dip 23 uncursed potions of extra healing into? [XY or ?*]\" then \"Your 23 potions of extra healing glow with a light blue aura.\""
+   ]
+  },
+  "tool": {
+   "dips": 339,
+   "games": 127,
+   "accounts": 69,
+   "pct_games": 23.3,
+   "per_game": {
+    "n": 127,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 23,
+    "mean": 2.67,
+    "sum": 339
+   },
+   "units": 359,
+   "stack": {
+    "n": 339,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 12,
+    "mean": 1.06,
+    "sum": 359
+   },
+   "stack_bins": {
+    "1": {
+     "n": 337,
+     "pct": 99.4
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 2,
+     "pct": 0.6
+    }
+   },
+   "effects": {
+    "blessed": 307,
+    "uncursed": 32
+   },
+   "share_dips": 14.2,
+   "top_types": [
+    {
+     "type": "lamp or magic lamp",
+     "dips": 74,
+     "games": 49,
+     "accounts": 29,
+     "pct_games": 9.0,
+     "units": 74,
+     "stack": {
+      "n": 74,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 74
+     },
+     "effects": {
+      "blessed": 63,
+      "uncursed": 11
+     },
+     "share_dips": 3.1
+    },
+    {
+     "type": "unicorn horn",
+     "dips": 58,
+     "games": 52,
+     "accounts": 34,
+     "pct_games": 9.5,
+     "units": 58,
+     "stack": {
+      "n": 58,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 58
+     },
+     "effects": {
+      "blessed": 58
+     },
+     "share_dips": 2.4
+    },
+    {
+     "type": "bag of holding",
+     "dips": 50,
+     "games": 41,
+     "accounts": 25,
+     "pct_games": 7.5,
+     "units": 50,
+     "stack": {
+      "n": 50,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 50
+     },
+     "effects": {
+      "blessed": 46,
+      "uncursed": 4
+     },
+     "share_dips": 2.1
+    },
+    {
+     "type": "magic marker",
+     "dips": 23,
+     "games": 14,
+     "accounts": 13,
+     "pct_games": 2.6,
+     "units": 23,
+     "stack": {
+      "n": 23,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 23
+     },
+     "effects": {
+      "blessed": 20,
+      "uncursed": 3
+     },
+     "share_dips": 1.0
+    },
+    {
+     "type": "stethoscope",
+     "dips": 15,
+     "games": 11,
+     "accounts": 6,
+     "pct_games": 2.0,
+     "units": 15,
+     "stack": {
+      "n": 15,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 15
+     },
+     "effects": {
+      "blessed": 13,
+      "uncursed": 2
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "towel",
+     "dips": 15,
+     "games": 12,
+     "accounts": 4,
+     "pct_games": 2.2,
+     "units": 15,
+     "stack": {
+      "n": 15,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 15
+     },
+     "effects": {
+      "blessed": 15
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "tinning kit",
+     "dips": 14,
+     "games": 10,
+     "accounts": 4,
+     "pct_games": 1.8,
+     "units": 14,
+     "stack": {
+      "n": 14,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 14
+     },
+     "effects": {
+      "blessed": 14
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "blindfold",
+     "dips": 10,
+     "games": 10,
+     "accounts": 10,
+     "pct_games": 1.8,
+     "units": 10,
+     "stack": {
+      "n": 10,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 10
+     },
+     "effects": {
+      "blessed": 7,
+      "uncursed": 3
+     },
+     "share_dips": 0.4
+    },
+    {
+     "type": "expensive camera",
+     "dips": 8,
+     "games": 5,
+     "accounts": 5,
+     "pct_games": 0.9,
+     "units": 8,
+     "stack": {
+      "n": 8,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 8
+     },
+     "effects": {
+      "blessed": 7,
+      "uncursed": 1
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "oilskin sack",
+     "dips": 7,
+     "games": 5,
+     "accounts": 3,
+     "pct_games": 0.9,
+     "units": 7,
+     "stack": {
+      "n": 7,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 7
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "skeleton key",
+     "dips": 5,
+     "games": 5,
+     "accounts": 5,
+     "pct_games": 0.9,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 3,
+      "uncursed": 2
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "magic whistle",
+     "dips": 4,
+     "games": 4,
+     "accounts": 4,
+     "pct_games": 0.7,
+     "units": 4,
+     "stack": {
+      "n": 4,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 4
+     },
+     "effects": {
+      "blessed": 3,
+      "uncursed": 1
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "crystal ball",
+     "dips": 3,
+     "games": 3,
+     "accounts": 2,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "bag",
+     "dips": 3,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "uncursed": 1,
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    }
+   ],
+   "examples": [
+    "Arakanox-1797819077 turn 63259: \"What do you want to dip 12 uncursed wax candles into? [fl or ?*]\" then \"Your 12 wax candles glow with a light blue aura.\"",
+    "MrSnide-1783779138 turn 33392: \"What do you want to dip 10 uncursed tallow candles into? [L or ?*]\" then \"Your 10 tallow candles glow with a light blue aura.\"",
+    "BaeHund-1780276322 turn 3671: \"What do you want to dip an uncursed lamp (lit) into? [jP or ?*]\" then \"Your lamp glows with a light blue aura.\""
+   ]
+  },
+  "potion of water": {
+   "dips": 147,
+   "games": 89,
+   "accounts": 50,
+   "pct_games": 16.3,
+   "per_game": {
+    "n": 89,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 10,
+    "mean": 1.65,
+    "sum": 147
+   },
+   "units": 1515,
+   "stack": {
+    "n": 147,
+    "median": 8,
+    "q1": 5.0,
+    "q3": 13.0,
+    "max": 52,
+    "mean": 10.31,
+    "sum": 1515
+   },
+   "stack_bins": {
+    "1": {
+     "n": 1,
+     "pct": 0.7
+    },
+    "2-4": {
+     "n": 26,
+     "pct": 17.7
+    },
+    "5-9": {
+     "n": 64,
+     "pct": 43.5
+    },
+    "10+": {
+     "n": 56,
+     "pct": 38.1
+    }
+   },
+   "effects": {
+    "blessed": 147
+   },
+   "share_dips": 6.2,
+   "top_types": [
+    {
+     "type": "water",
+     "dips": 147,
+     "games": 89,
+     "accounts": 50,
+     "pct_games": 16.3,
+     "units": 1515,
+     "stack": {
+      "n": 147,
+      "median": 8,
+      "q1": 5.0,
+      "q3": 13.0,
+      "max": 52,
+      "mean": 10.31,
+      "sum": 1515
+     },
+     "effects": {
+      "blessed": 147
+     },
+     "share_dips": 6.2
+    }
+   ],
+   "examples": [
+    "Prowler-1784030302 turn 54483: \"What do you want to dip 52 uncursed potions of water into? [gl or ?*]\" then \"Your 52 potions of water glow with a light blue aura.\"",
+    "aeroX-1782219652 turn 104319: \"What do you want to dip 39 uncursed potions of water into? [go or ?*]\" then \"Your 39 potions of water glow with a light blue aura.\"",
+    "Arakanox-1797819077 turn 45501: \"What do you want to dip 35 uncursed potions of water into? [fhiqBM-QST or ?*]\" then \"Your 35 potions of water glow with a light blue aura.\""
+   ]
+  },
+  "ring": {
+   "dips": 133,
+   "games": 45,
+   "accounts": 26,
+   "pct_games": 8.2,
+   "per_game": {
+    "n": 45,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 4.0,
+    "max": 11,
+    "mean": 2.96,
+    "sum": 133
+   },
+   "units": 133,
+   "stack": {
+    "n": 133,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 133
+   },
+   "stack_bins": {
+    "1": {
+     "n": 133,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "uncursed": 12,
+    "blessed": 121
+   },
+   "share_dips": 5.6,
+   "top_types": [
+    {
+     "type": "levitation",
+     "dips": 25,
+     "games": 23,
+     "accounts": 13,
+     "pct_games": 4.2,
+     "units": 25,
+     "stack": {
+      "n": 25,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 25
+     },
+     "effects": {
+      "uncursed": 4,
+      "blessed": 21
+     },
+     "share_dips": 1.1
+    },
+    {
+     "type": "conflict",
+     "dips": 24,
+     "games": 22,
+     "accounts": 13,
+     "pct_games": 4.0,
+     "units": 24,
+     "stack": {
+      "n": 24,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 24
+     },
+     "effects": {
+      "blessed": 22,
+      "uncursed": 2
+     },
+     "share_dips": 1.0
+    },
+    {
+     "type": "free action",
+     "dips": 23,
+     "games": 20,
+     "accounts": 13,
+     "pct_games": 3.7,
+     "units": 23,
+     "stack": {
+      "n": 23,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 23
+     },
+     "effects": {
+      "blessed": 20,
+      "uncursed": 3
+     },
+     "share_dips": 1.0
+    },
+    {
+     "type": "regeneration",
+     "dips": 14,
+     "games": 12,
+     "accounts": 9,
+     "pct_games": 2.2,
+     "units": 14,
+     "stack": {
+      "n": 14,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 14
+     },
+     "effects": {
+      "blessed": 13,
+      "uncursed": 1
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "slow digestion",
+     "dips": 10,
+     "games": 10,
+     "accounts": 5,
+     "pct_games": 1.8,
+     "units": 10,
+     "stack": {
+      "n": 10,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 10
+     },
+     "effects": {
+      "blessed": 10
+     },
+     "share_dips": 0.4
+    },
+    {
+     "type": "teleport control",
+     "dips": 7,
+     "games": 7,
+     "accounts": 3,
+     "pct_games": 1.3,
+     "units": 7,
+     "stack": {
+      "n": 7,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 7
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "sustain ability",
+     "dips": 6,
+     "games": 5,
+     "accounts": 2,
+     "pct_games": 0.9,
+     "units": 6,
+     "stack": {
+      "n": 6,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 6
+     },
+     "effects": {
+      "blessed": 6
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "protection",
+     "dips": 3,
+     "games": 3,
+     "accounts": 2,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "polymorph control",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "increase damage named <brightblue>",
+     "dips": 2,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "increase damage",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "teleportation",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "protection from shape changers",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "polymorph",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1795761802 turn 45036: \"What do you want to dip a cursed ring of levitation into? [z or ?*]\" then \"Your ring of levitation glows amber.\"",
+    "Burrrrp-1790612466 turn 39018: \"What do you want to dip a cursed ring of conflict into? [B or ?*]\" then \"Your ring of conflict glows amber.\"",
+    "DeathOnAStick-1788480937 turn 76568: \"What do you want to dip an uncursed ring of levitation into? [i or ?*]\" then \"Your ring of levitation glows with a light blue aura.\""
+   ]
+  },
+  "armor": {
+   "dips": 78,
+   "games": 38,
+   "accounts": 26,
+   "pct_games": 7.0,
+   "per_game": {
+    "n": 38,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.75,
+    "max": 11,
+    "mean": 2.05,
+    "sum": 78
+   },
+   "units": 78,
+   "stack": {
+    "n": 78,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 78
+   },
+   "stack_bins": {
+    "1": {
+     "n": 78,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 57,
+    "uncursed": 21
+   },
+   "share_dips": 3.3,
+   "top_types": [
+    {
+     "type": "pair of gauntlets of power",
+     "dips": 13,
+     "games": 10,
+     "accounts": 8,
+     "pct_games": 1.8,
+     "units": 13,
+     "stack": {
+      "n": 13,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 13
+     },
+     "effects": {
+      "blessed": 13
+     },
+     "share_dips": 0.5
+    },
+    {
+     "type": "pair of leather gloves",
+     "dips": 7,
+     "games": 7,
+     "accounts": 7,
+     "pct_games": 1.3,
+     "units": 7,
+     "stack": {
+      "n": 7,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 5,
+      "uncursed": 2
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "pair of speed boots",
+     "dips": 6,
+     "games": 5,
+     "accounts": 5,
+     "pct_games": 0.9,
+     "units": 6,
+     "stack": {
+      "n": 6,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 6
+     },
+     "effects": {
+      "blessed": 5,
+      "uncursed": 1
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "cloak of magic resistance",
+     "dips": 6,
+     "games": 6,
+     "accounts": 5,
+     "pct_games": 1.1,
+     "units": 6,
+     "stack": {
+      "n": 6,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 6
+     },
+     "effects": {
+      "blessed": 4,
+      "uncursed": 2
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "pair of gauntlets of dexterity",
+     "dips": 5,
+     "games": 4,
+     "accounts": 2,
+     "pct_games": 0.7,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 4,
+      "uncursed": 1
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "robe",
+     "dips": 5,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 4,
+      "uncursed": 1
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "helm of brilliance",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "Hawaiian shirt",
+     "dips": 3,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 2,
+      "uncursed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "gray dragon scale mail",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "uncursed": 2,
+      "blessed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "polished silver shield",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "uncursed": 2,
+      "blessed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "dwarvish mithril-coat",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "uncursed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "elven leather helm",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "shield of shock resistance",
+     "dips": 2,
+     "games": 2,
+     "accounts": 1,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "shield of reflection",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    }
+   ],
+   "examples": [
+    "Arakanox-1795761802 turn 46120: \"What do you want to dip a +3 pair of speed boots (being worn) into? [dkpT or ?*]\" then \"Your pair of speed boots glows with a light blue aura.\"",
+    "Dragonsploder-1792816315 turn 4808: \"What do you want to dip a cursed dwarvish mithril-coat into? [fkoqzCER or ?*]\" then \"Your dwarvish mithril-coat glows amber.\"",
+    "Eol01-1794597557 turn 42139: \"What do you want to dip a +3 pair of leather gloves (being worn) into? [K or ?*]\" then \"Your pair of leather gloves glows amber.\""
+   ]
+  },
+  "gem or stone": {
+   "dips": 77,
+   "games": 60,
+   "accounts": 36,
+   "pct_games": 11.0,
+   "per_game": {
+    "n": 60,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 4,
+    "mean": 1.28,
+    "sum": 77
+   },
+   "units": 91,
+   "stack": {
+    "n": 77,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 4,
+    "mean": 1.18,
+    "sum": 91
+   },
+   "stack_bins": {
+    "1": {
+     "n": 69,
+     "pct": 89.6
+    },
+    "2-4": {
+     "n": 8,
+     "pct": 10.4
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 73,
+    "uncursed": 4
+   },
+   "share_dips": 3.2,
+   "top_types": [
+    {
+     "type": "luckstone",
+     "dips": 50,
+     "games": 49,
+     "accounts": 31,
+     "pct_games": 9.0,
+     "units": 64,
+     "stack": {
+      "n": 50,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 4,
+      "mean": 1.28,
+      "sum": 64
+     },
+     "effects": {
+      "blessed": 50
+     },
+     "share_dips": 2.1
+    },
+    {
+     "type": "touchstone",
+     "dips": 13,
+     "games": 12,
+     "accounts": 7,
+     "pct_games": 2.2,
+     "units": 13,
+     "stack": {
+      "n": 13,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 13
+     },
+     "effects": {
+      "blessed": 12,
+      "uncursed": 1
+     },
+     "share_dips": 0.5
+    },
+    {
+     "type": "gray stone (unidentified)",
+     "dips": 9,
+     "games": 8,
+     "accounts": 5,
+     "pct_games": 1.5,
+     "units": 9,
+     "stack": {
+      "n": 9,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 9
+     },
+     "effects": {
+      "blessed": 8,
+      "uncursed": 1
+     },
+     "share_dips": 0.4
+    },
+    {
+     "type": "stone called likely lucky stone",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "stone called likely touchstone",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "stone called LOADSTONE",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "stone called Luck",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "stone called loadstone",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1797819077 turn 46179: \"What do you want to dip 4 uncursed luckstones into? [z or ?*]\" then \"Your 4 luckstones glow with a light blue aura.\"",
+    "Jinnora-1784239012 turn 64458: \"What do you want to dip 4 uncursed luckstones into? [Y or ?*]\" then \"Your 4 luckstones glow with a light blue aura.\"",
+    "Spelric-1792427475 turn 74867: \"What do you want to dip 3 uncursed luckstones into? [h or ?*]\" then \"Your 3 luckstones glow with a light blue aura.\""
+   ]
+  },
+  "weapon": {
+   "dips": 59,
+   "games": 36,
+   "accounts": 22,
+   "pct_games": 6.6,
+   "per_game": {
+    "n": 36,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 7,
+    "mean": 1.64,
+    "sum": 59
+   },
+   "units": 1215,
+   "stack": {
+    "n": 59,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 19.5,
+    "max": 330,
+    "mean": 20.59,
+    "sum": 1215
+   },
+   "stack_bins": {
+    "1": {
+     "n": 33,
+     "pct": 55.9
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 1,
+     "pct": 1.7
+    },
+    "10+": {
+     "n": 25,
+     "pct": 42.4
+    }
+   },
+   "effects": {
+    "blessed": 55,
+    "uncursed": 4
+   },
+   "share_dips": 2.5,
+   "top_types": [
+    {
+     "type": "silver saber",
+     "dips": 13,
+     "games": 11,
+     "accounts": 9,
+     "pct_games": 2.0,
+     "units": 13,
+     "stack": {
+      "n": 13,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 13
+     },
+     "effects": {
+      "blessed": 12,
+      "uncursed": 1
+     },
+     "share_dips": 0.5
+    },
+    {
+     "type": "shuriken",
+     "dips": 11,
+     "games": 8,
+     "accounts": 4,
+     "pct_games": 1.5,
+     "units": 322,
+     "stack": {
+      "n": 11,
+      "median": 18,
+      "q1": 14.5,
+      "q3": 20.5,
+      "max": 152,
+      "mean": 29.27,
+      "sum": 322
+     },
+     "effects": {
+      "blessed": 10,
+      "uncursed": 1
+     },
+     "share_dips": 0.5
+    },
+    {
+     "type": "katana",
+     "dips": 5,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 5
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "dagger",
+     "dips": 4,
+     "games": 4,
+     "accounts": 4,
+     "pct_games": 0.7,
+     "units": 80,
+     "stack": {
+      "n": 4,
+      "median": 20.5,
+      "q1": 11.25,
+      "q3": 29.25,
+      "max": 33,
+      "mean": 20.0,
+      "sum": 80
+     },
+     "effects": {
+      "blessed": 4
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "dart",
+     "dips": 4,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 193,
+     "stack": {
+      "n": 4,
+      "median": 33.5,
+      "q1": 28.0,
+      "q3": 53.75,
+      "max": 104,
+      "mean": 48.25,
+      "sum": 193
+     },
+     "effects": {
+      "blessed": 4
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "elven dagger",
+     "dips": 3,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 49,
+     "stack": {
+      "n": 3,
+      "median": 14,
+      "q1": 14.0,
+      "q3": 17.5,
+      "max": 21,
+      "mean": 16.33,
+      "sum": 49
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "athame named arch lich's",
+     "dips": 2,
+     "games": 2,
+     "accounts": 1,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "arrow",
+     "dips": 2,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 456,
+     "stack": {
+      "n": 2,
+      "median": 228.0,
+      "q1": 177.0,
+      "q3": 279.0,
+      "max": 330,
+      "mean": 228.0,
+      "sum": 456
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "long sword",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "uncursed": 1,
+      "blessed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "spear",
+     "dips": 2,
+     "games": 2,
+     "accounts": 1,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "athame named master lich's",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "poisoned shuriken",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 52,
+     "stack": {
+      "n": 1,
+      "median": 52,
+      "q1": 52,
+      "q3": 52,
+      "max": 52,
+      "mean": 52.0,
+      "sum": 52
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "katana named Snickersnee",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "silver saber named Greyswandir",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1797819077 turn 46040: \"What do you want to dip 330 +1 arrows (wielded) into? [Z or ?*]\" then \"Your 330 arrows glow with a light blue aura.\"",
+    "rschaff-1783466588 turn 36457: \"What do you want to dip 152 rustproof +6 shuriken (wielded) into? [hA or ?*]\" then \"Your 152 shuriken glow with a light blue aura.\"",
+    "Prowler-1784189499 turn 27745: \"What do you want to dip 104 uncursed +0 darts into? [f or ?*]\" then \"Your 104 darts glow with a light blue aura.\""
+   ]
+  },
+  "quest artifact (invocation)": {
+   "dips": 58,
+   "games": 26,
+   "accounts": 18,
+   "pct_games": 4.8,
+   "per_game": {
+    "n": 26,
+    "median": 2.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 8,
+    "mean": 2.23,
+    "sum": 58
+   },
+   "units": 58,
+   "stack": {
+    "n": 58,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 58
+   },
+   "stack_bins": {
+    "1": {
+     "n": 58,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 47,
+    "uncursed": 11
+   },
+   "share_dips": 2.4,
+   "top_types": [
+    {
+     "type": "Amulet of Yendor",
+     "dips": 18,
+     "games": 13,
+     "accounts": 10,
+     "pct_games": 2.4,
+     "units": 18,
+     "stack": {
+      "n": 18,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 18
+     },
+     "effects": {
+      "blessed": 14,
+      "uncursed": 4
+     },
+     "share_dips": 0.8
+    },
+    {
+     "type": "Book of the Dead",
+     "dips": 15,
+     "games": 11,
+     "accounts": 9,
+     "pct_games": 2.0,
+     "units": 15,
+     "stack": {
+      "n": 15,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 15
+     },
+     "effects": {
+      "blessed": 12,
+      "uncursed": 3
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "Candelabrum",
+     "dips": 14,
+     "games": 13,
+     "accounts": 8,
+     "pct_games": 2.4,
+     "units": 14,
+     "stack": {
+      "n": 14,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 14
+     },
+     "effects": {
+      "blessed": 12,
+      "uncursed": 2
+     },
+     "share_dips": 0.6
+    },
+    {
+     "type": "Bell",
+     "dips": 11,
+     "games": 10,
+     "accounts": 6,
+     "pct_games": 1.8,
+     "units": 11,
+     "stack": {
+      "n": 11,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 11
+     },
+     "effects": {
+      "uncursed": 2,
+      "blessed": 9
+     },
+     "share_dips": 0.5
+    }
+   ],
+   "examples": [
+    "Airwolf-1782708291 turn 824015: \"What do you want to dip the uncursed Book of the Dead into? [M or ?*]\" then \"Your Book of the Dead glows with a light blue aura.\"",
+    "Arakanox-1795874333 turn 40649: \"What do you want to dip the cursed Bell of Opening (0:3) into? [i or ?*]\" then \"Your Bell of Opening glows amber.\"",
+    "Burrrrp-1789135928 turn 77939: \"What do you want to dip the Book of the Dead into? [S or ?*]\" then \"Your Book of the Dead glows amber.\""
+   ]
+  },
+  "spellbook": {
+   "dips": 50,
+   "games": 16,
+   "accounts": 13,
+   "pct_games": 2.9,
+   "per_game": {
+    "n": 16,
+    "median": 1.5,
+    "q1": 1.0,
+    "q3": 4.0,
+    "max": 15,
+    "mean": 3.12,
+    "sum": 50
+   },
+   "units": 50,
+   "stack": {
+    "n": 50,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 50
+   },
+   "stack_bins": {
+    "1": {
+     "n": 50,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 49,
+    "uncursed": 1
+   },
+   "share_dips": 2.1,
+   "top_types": [
+    {
+     "type": "unidentified",
+     "dips": 19,
+     "games": 8,
+     "accounts": 6,
+     "pct_games": 1.5,
+     "units": 19,
+     "stack": {
+      "n": 19,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 19
+     },
+     "effects": {
+      "blessed": 19
+     },
+     "share_dips": 0.8
+    },
+    {
+     "type": "extra healing",
+     "dips": 5,
+     "games": 4,
+     "accounts": 4,
+     "pct_games": 0.7,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 5
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "identify",
+     "dips": 3,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "charm monster",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "cancellation",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "dig",
+     "dips": 3,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "magic mapping",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "cure sickness",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "polymorph",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "cone of cold",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "healing",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "fireball",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "wizard lock",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "jumping",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Burrrrp-1790612466 turn 43827: \"What do you want to dip a papyrus spellbook into? [B or ?*]\" then \"Your papyrus spellbook glows with a light blue aura.\"",
+    "DrabEmordnilap-1797614503 turn 17118: \"What do you want to dip an uncursed spellbook of identify into? [K or ?*]\" then \"Your spellbook of identify glows with a light blue aura.\"",
+    "IceCreamJones-1783304550 turn 43310: \"What do you want to dip an indigo spellbook into? [M or ?*]\" then \"Your indigo spellbook glows with a light blue aura.\""
+   ]
+  },
+  "amulet": {
+   "dips": 48,
+   "games": 27,
+   "accounts": 16,
+   "pct_games": 4.9,
+   "per_game": {
+    "n": 27,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 6,
+    "mean": 1.78,
+    "sum": 48
+   },
+   "units": 48,
+   "stack": {
+    "n": 48,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 48
+   },
+   "stack_bins": {
+    "1": {
+     "n": 48,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 40,
+    "uncursed": 8
+   },
+   "share_dips": 2.0,
+   "top_types": [
+    {
+     "type": "life saving",
+     "dips": 18,
+     "games": 14,
+     "accounts": 8,
+     "pct_games": 2.6,
+     "units": 18,
+     "stack": {
+      "n": 18,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 18
+     },
+     "effects": {
+      "blessed": 18
+     },
+     "share_dips": 0.8
+    },
+    {
+     "type": "magical breathing",
+     "dips": 8,
+     "games": 8,
+     "accounts": 3,
+     "pct_games": 1.5,
+     "units": 8,
+     "stack": {
+      "n": 8,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 8
+     },
+     "effects": {
+      "blessed": 8
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "flying",
+     "dips": 8,
+     "games": 6,
+     "accounts": 5,
+     "pct_games": 1.1,
+     "units": 8,
+     "stack": {
+      "n": 8,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 8
+     },
+     "effects": {
+      "blessed": 5,
+      "uncursed": 3
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "reflection",
+     "dips": 7,
+     "games": 6,
+     "accounts": 3,
+     "pct_games": 1.1,
+     "units": 7,
+     "stack": {
+      "n": 7,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 6,
+      "uncursed": 1
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "unidentified",
+     "dips": 4,
+     "games": 3,
+     "accounts": 2,
+     "pct_games": 0.5,
+     "units": 4,
+     "stack": {
+      "n": 4,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 4
+     },
+     "effects": {
+      "uncursed": 2,
+      "blessed": 2
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "guarding",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 1,
+      "uncursed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "strangulation",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1795761802 turn 46121: \"What do you want to dip an uncursed amulet of reflection (being worn) into? [dkpT or ?*]\" then \"Your amulet of reflection glows with a light blue aura.\"",
+    "Kinoko-1794027806 turn 38257: \"What do you want to dip a cursed amulet of reflection into? [p or ?*]\" then \"Your amulet of reflection glows amber.\"",
+    "Messron-1788983633 turn 85298: \"What do you want to dip an amulet of life saving into? [gN or ?*]\" then \"Your amulet of life saving glows with a light blue aura.\""
+   ]
+  },
+  "wand": {
+   "dips": 47,
+   "games": 30,
+   "accounts": 14,
+   "pct_games": 5.5,
+   "per_game": {
+    "n": 30,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.75,
+    "max": 8,
+    "mean": 1.57,
+    "sum": 47
+   },
+   "units": 47,
+   "stack": {
+    "n": 47,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 47
+   },
+   "stack_bins": {
+    "1": {
+     "n": 47,
+     "pct": 100.0
+    },
+    "2-4": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "5-9": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "blessed": 32,
+    "uncursed": 15
+   },
+   "share_dips": 2.0,
+   "top_types": [
+    {
+     "type": "death",
+     "dips": 21,
+     "games": 19,
+     "accounts": 12,
+     "pct_games": 3.5,
+     "units": 21,
+     "stack": {
+      "n": 21,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 21
+     },
+     "effects": {
+      "blessed": 13,
+      "uncursed": 8
+     },
+     "share_dips": 0.9
+    },
+    {
+     "type": "teleportation",
+     "dips": 7,
+     "games": 6,
+     "accounts": 4,
+     "pct_games": 1.1,
+     "units": 7,
+     "stack": {
+      "n": 7,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 6,
+      "uncursed": 1
+     },
+     "share_dips": 0.3
+    },
+    {
+     "type": "cold",
+     "dips": 5,
+     "games": 5,
+     "accounts": 3,
+     "pct_games": 0.9,
+     "units": 5,
+     "stack": {
+      "n": 5,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 2,
+      "uncursed": 3
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "fire",
+     "dips": 3,
+     "games": 3,
+     "accounts": 3,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 2,
+      "uncursed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "polymorph",
+     "dips": 3,
+     "games": 3,
+     "accounts": 1,
+     "pct_games": 0.5,
+     "units": 3,
+     "stack": {
+      "n": 3,
+      "median": 1,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 3
+     },
+     "effects": {
+      "blessed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "stasis",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "cancellation",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 1,
+      "uncursed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "death named Rodney killer",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "unidentified",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "make invisible",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "striking",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1795874333 turn 41999: \"What do you want to dip a wand of death named Rodney killer (1:7) into? [iwPUV or ?*]\" then \"Your wand of death named Rodney killer glows with a light blue aura.\"",
+    "KraJa-1787682010 turn 96010: \"What do you want to dip an uncursed wand of teleportation into? [I or ?*]\" then \"Your wand of teleportation glows with a light blue aura.\"",
+    "Messron-1788983633 turn 85572: \"What do you want to dip a cursed wand of death into? [N or ?*]\" then \"Your wand of death glows amber.\""
+   ]
+  },
+  "food": {
+   "dips": 19,
+   "games": 14,
+   "accounts": 10,
+   "pct_games": 2.6,
+   "per_game": {
+    "n": 14,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 3,
+    "mean": 1.36,
+    "sum": 19
+   },
+   "units": 176,
+   "stack": {
+    "n": 19,
+    "median": 3,
+    "q1": 1.0,
+    "q3": 9.0,
+    "max": 57,
+    "mean": 9.26,
+    "sum": 176
+   },
+   "stack_bins": {
+    "1": {
+     "n": 7,
+     "pct": 36.8
+    },
+    "2-4": {
+     "n": 5,
+     "pct": 26.3
+    },
+    "5-9": {
+     "n": 2,
+     "pct": 10.5
+    },
+    "10+": {
+     "n": 5,
+     "pct": 26.3
+    }
+   },
+   "effects": {
+    "blessed": 15,
+    "uncursed": 4
+   },
+   "share_dips": 0.8,
+   "top_types": [
+    {
+     "type": "lembas wafer",
+     "dips": 4,
+     "games": 4,
+     "accounts": 2,
+     "pct_games": 0.7,
+     "units": 29,
+     "stack": {
+      "n": 4,
+      "median": 5.0,
+      "q1": 3.0,
+      "q3": 9.25,
+      "max": 16,
+      "mean": 7.25,
+      "sum": 29
+     },
+     "effects": {
+      "blessed": 4
+     },
+     "share_dips": 0.2
+    },
+    {
+     "type": "food ration",
+     "dips": 3,
+     "games": 3,
+     "accounts": 2,
+     "pct_games": 0.5,
+     "units": 17,
+     "stack": {
+      "n": 3,
+      "median": 4,
+      "q1": 3.0,
+      "q3": 7.5,
+      "max": 11,
+      "mean": 5.67,
+      "sum": 17
+     },
+     "effects": {
+      "uncursed": 3
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "lizard corpse",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "eucalyptus leaves",
+     "dips": 2,
+     "games": 2,
+     "accounts": 1,
+     "pct_games": 0.4,
+     "units": 15,
+     "stack": {
+      "n": 2,
+      "median": 7.5,
+      "q1": 5.25,
+      "q3": 9.75,
+      "max": 12,
+      "mean": 7.5,
+      "sum": 15
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "tin of displacer beast meat",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 2,
+     "stack": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 1,
+      "uncursed": 1
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "K-ration",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 46,
+     "stack": {
+      "n": 1,
+      "median": 46,
+      "q1": 46,
+      "q3": 46,
+      "max": 46,
+      "mean": 46.0,
+      "sum": 46
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "C-ration",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 57,
+     "stack": {
+      "n": 1,
+      "median": 57,
+      "q1": 57,
+      "q3": 57,
+      "max": 57,
+      "mean": 57.0,
+      "sum": 57
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "wraith corpse",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "cockatrice corpse",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "cram ration",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 5,
+     "stack": {
+      "n": 1,
+      "median": 5,
+      "q1": 5,
+      "q3": 5,
+      "max": 5,
+      "mean": 5.0,
+      "sum": 5
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "eucalyptus leaf",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Arakanox-1797819077 turn 56970: \"What do you want to dip 57 uncursed C-rations into? [b or ?*]\" then \"Your 57 C-rations glow with a light blue aura.\"",
+    "antsy-1795604187 turn 61242: \"What do you want to dip 16 uncursed lembas wafers into? [z or ?*]\" then \"Your 16 lembas wafers glow with a light blue aura.\"",
+    "Burrrrp-1790612466 turn 45729: \"What do you want to dip 11 cursed food rations into? [G or ?*]\" then \"Your 11 food rations glow amber.\""
+   ]
+  },
+  "other": {
+   "dips": 9,
+   "games": 9,
+   "accounts": 9,
+   "pct_games": 1.6,
+   "per_game": {
+    "n": 9,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 9
+   },
+   "units": 21,
+   "stack": {
+    "n": 9,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 6,
+    "mean": 2.33,
+    "sum": 21
+   },
+   "stack_bins": {
+    "1": {
+     "n": 4,
+     "pct": 44.4
+    },
+    "2-4": {
+     "n": 3,
+     "pct": 33.3
+    },
+    "5-9": {
+     "n": 2,
+     "pct": 22.2
+    },
+    "10+": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "effects": {
+    "uncursed": 3,
+    "blessed": 6
+   },
+   "share_dips": 0.4,
+   "top_types": [
+    {
+     "type": "tins of nurse meat",
+     "dips": 2,
+     "games": 2,
+     "accounts": 2,
+     "pct_games": 0.4,
+     "units": 7,
+     "stack": {
+      "n": 2,
+      "median": 3.5,
+      "q1": 2.75,
+      "q3": 4.25,
+      "max": 5,
+      "mean": 3.5,
+      "sum": 7
+     },
+     "effects": {
+      "blessed": 2
+     },
+     "share_dips": 0.1
+    },
+    {
+     "type": "lumps of royal jelly",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 6,
+     "stack": {
+      "n": 1,
+      "median": 6,
+      "q1": 6,
+      "q3": 6,
+      "max": 6,
+      "mean": 6.0,
+      "sum": 6
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "tins",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 2,
+     "stack": {
+      "n": 1,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "max": 2,
+      "mean": 2.0,
+      "sum": 2
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "potio\u250c\u2500\u2510of full healing",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 2,
+     "stack": {
+      "n": 1,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "max": 2,
+      "mean": 2.0,
+      "sum": 2
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "crysknife",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "Orb of Fate",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "Eye of the Aethiopica",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "blessed": 1
+     },
+     "share_dips": 0.0
+    },
+    {
+     "type": "worm tooth",
+     "dips": 1,
+     "games": 1,
+     "accounts": 1,
+     "pct_games": 0.2,
+     "units": 1,
+     "stack": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "max": 1,
+      "mean": 1.0,
+      "sum": 1
+     },
+     "effects": {
+      "uncursed": 1
+     },
+     "share_dips": 0.0
+    }
+   ],
+   "examples": [
+    "Burrrrp-1791097687 turn 45734: \"What do you want to dip 6 lumps of royal jelly into? [R or ?*]\" then \"Your 6 lumps of royal jelly glow amber.\"",
+    "jmst-1792846689 turn 66065: \"What do you want to dip 5 uncursed tins of nurse meat into? [D or ?*]\" then \"Your 5 tins of nurse meat glow with a light blue aura.\"",
+    "Eesui-1778725712 turn 4731: \"What do you want to dip 2 cursed tins into? [Y or ?*]\" then \"Your 2 tins glow amber.\""
+   ]
+  }
+ },
+ "types": [
+  {
+   "cls": "scroll",
+   "type": "identify",
+   "dips": 211,
+   "games": 78,
+   "accounts": 44,
+   "pct_games": 14.3,
+   "units": 480,
+   "stack": {
+    "n": 211,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 18,
+    "mean": 2.27,
+    "sum": 480
+   },
+   "effects": {
+    "uncursed": 22,
+    "blessed": 189
+   },
+   "share_dips": 8.9
+  },
+  {
+   "cls": "potion of water",
+   "type": "water",
+   "dips": 147,
+   "games": 89,
+   "accounts": 50,
+   "pct_games": 16.3,
+   "units": 1515,
+   "stack": {
+    "n": 147,
+    "median": 8,
+    "q1": 5.0,
+    "q3": 13.0,
+    "max": 52,
+    "mean": 10.31,
+    "sum": 1515
+   },
+   "effects": {
+    "blessed": 147
+   },
+   "share_dips": 6.2
+  },
+  {
+   "cls": "other potion",
+   "type": "extra healing",
+   "dips": 141,
+   "games": 75,
+   "accounts": 37,
+   "pct_games": 13.7,
+   "units": 687,
+   "stack": {
+    "n": 141,
+    "median": 3,
+    "q1": 1.0,
+    "q3": 6.0,
+    "max": 24,
+    "mean": 4.87,
+    "sum": 687
+   },
+   "effects": {
+    "blessed": 132,
+    "uncursed": 9
+   },
+   "share_dips": 5.9
+  },
+  {
+   "cls": "other potion",
+   "type": "full healing",
+   "dips": 132,
+   "games": 79,
+   "accounts": 33,
+   "pct_games": 14.5,
+   "units": 526,
+   "stack": {
+    "n": 132,
+    "median": 3.0,
+    "q1": 2.0,
+    "q3": 5.0,
+    "max": 17,
+    "mean": 3.98,
+    "sum": 526
+   },
+   "effects": {
+    "blessed": 129,
+    "uncursed": 3
+   },
+   "share_dips": 5.5
+  },
+  {
+   "cls": "scroll",
+   "type": "enchant weapon",
+   "dips": 105,
+   "games": 60,
+   "accounts": 34,
+   "pct_games": 11.0,
+   "units": 266,
+   "stack": {
+    "n": 105,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 18,
+    "mean": 2.53,
+    "sum": 266
+   },
+   "effects": {
+    "blessed": 92,
+    "uncursed": 13
+   },
+   "share_dips": 4.4
+  },
+  {
+   "cls": "scroll",
+   "type": "enchant armor",
+   "dips": 105,
+   "games": 63,
+   "accounts": 37,
+   "pct_games": 11.5,
+   "units": 250,
+   "stack": {
+    "n": 105,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 10,
+    "mean": 2.38,
+    "sum": 250
+   },
+   "effects": {
+    "blessed": 97,
+    "uncursed": 8
+   },
+   "share_dips": 4.4
+  },
+  {
+   "cls": "scroll",
+   "type": "remove curse",
+   "dips": 95,
+   "games": 56,
+   "accounts": 29,
+   "pct_games": 10.3,
+   "units": 251,
+   "stack": {
+    "n": 95,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 4.0,
+    "max": 13,
+    "mean": 2.64,
+    "sum": 251
+   },
+   "effects": {
+    "blessed": 88,
+    "uncursed": 7
+   },
+   "share_dips": 4.0
+  },
+  {
+   "cls": "other potion",
+   "type": "gain ability",
+   "dips": 87,
+   "games": 48,
+   "accounts": 24,
+   "pct_games": 8.8,
+   "units": 152,
+   "stack": {
+    "n": 87,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 6,
+    "mean": 1.75,
+    "sum": 152
+   },
+   "effects": {
+    "blessed": 84,
+    "uncursed": 3
+   },
+   "share_dips": 3.7
+  },
+  {
+   "cls": "tool",
+   "type": "lamp or magic lamp",
+   "dips": 74,
+   "games": 49,
+   "accounts": 29,
+   "pct_games": 9.0,
+   "units": 74,
+   "stack": {
+    "n": 74,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 74
+   },
+   "effects": {
+    "blessed": 63,
+    "uncursed": 11
+   },
+   "share_dips": 3.1
+  },
+  {
+   "cls": "tool",
+   "type": "unicorn horn",
+   "dips": 58,
+   "games": 52,
+   "accounts": 34,
+   "pct_games": 9.5,
+   "units": 58,
+   "stack": {
+    "n": 58,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 58
+   },
+   "effects": {
+    "blessed": 58
+   },
+   "share_dips": 2.4
+  },
+  {
+   "cls": "gem or stone",
+   "type": "luckstone",
+   "dips": 50,
+   "games": 49,
+   "accounts": 31,
+   "pct_games": 9.0,
+   "units": 64,
+   "stack": {
+    "n": 50,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 4,
+    "mean": 1.28,
+    "sum": 64
+   },
+   "effects": {
+    "blessed": 50
+   },
+   "share_dips": 2.1
+  },
+  {
+   "cls": "tool",
+   "type": "bag of holding",
+   "dips": 50,
+   "games": 41,
+   "accounts": 25,
+   "pct_games": 7.5,
+   "units": 50,
+   "stack": {
+    "n": 50,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 50
+   },
+   "effects": {
+    "blessed": 46,
+    "uncursed": 4
+   },
+   "share_dips": 2.1
+  },
+  {
+   "cls": "scroll",
+   "type": "blank paper",
+   "dips": 45,
+   "games": 27,
+   "accounts": 12,
+   "pct_games": 4.9,
+   "units": 507,
+   "stack": {
+    "n": 45,
+    "median": 8,
+    "q1": 5.0,
+    "q3": 12.0,
+    "max": 40,
+    "mean": 11.27,
+    "sum": 507
+   },
+   "effects": {
+    "blessed": 43,
+    "uncursed": 2
+   },
+   "share_dips": 1.9
+  },
+  {
+   "cls": "scroll",
+   "type": "charging",
+   "dips": 41,
+   "games": 34,
+   "accounts": 19,
+   "pct_games": 6.2,
+   "units": 99,
+   "stack": {
+    "n": 41,
+    "median": 2,
+    "q1": 1.0,
+    "q3": 3.0,
+    "max": 8,
+    "mean": 2.41,
+    "sum": 99
+   },
+   "effects": {
+    "blessed": 41
+   },
+   "share_dips": 1.7
+  },
+  {
+   "cls": "scroll",
+   "type": "genocide",
+   "dips": 40,
+   "games": 33,
+   "accounts": 23,
+   "pct_games": 6.0,
+   "units": 52,
+   "stack": {
+    "n": 40,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 4,
+    "mean": 1.3,
+    "sum": 52
+   },
+   "effects": {
+    "blessed": 39,
+    "uncursed": 1
+   },
+   "share_dips": 1.7
+  },
+  {
+   "cls": "other potion",
+   "type": "restore ability",
+   "dips": 36,
+   "games": 25,
+   "accounts": 15,
+   "pct_games": 4.6,
+   "units": 56,
+   "stack": {
+    "n": 36,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 7,
+    "mean": 1.56,
+    "sum": 56
+   },
+   "effects": {
+    "blessed": 33,
+    "uncursed": 3
+   },
+   "share_dips": 1.5
+  },
+  {
+   "cls": "other potion",
+   "type": "gain level",
+   "dips": 34,
+   "games": 22,
+   "accounts": 14,
+   "pct_games": 4.0,
+   "units": 59,
+   "stack": {
+    "n": 34,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.75,
+    "max": 7,
+    "mean": 1.74,
+    "sum": 59
+   },
+   "effects": {
+    "blessed": 28,
+    "uncursed": 6
+   },
+   "share_dips": 1.4
+  },
+  {
+   "cls": "other potion",
+   "type": "healing",
+   "dips": 33,
+   "games": 21,
+   "accounts": 13,
+   "pct_games": 3.8,
+   "units": 151,
+   "stack": {
+    "n": 33,
+    "median": 4,
+    "q1": 1.0,
+    "q3": 5.0,
+    "max": 26,
+    "mean": 4.58,
+    "sum": 151
+   },
+   "effects": {
+    "blessed": 24,
+    "uncursed": 9
+   },
+   "share_dips": 1.4
+  },
+  {
+   "cls": "scroll",
+   "type": "taming",
+   "dips": 26,
+   "games": 23,
+   "accounts": 10,
+   "pct_games": 4.2,
+   "units": 80,
+   "stack": {
+    "n": 26,
+    "median": 2.5,
+    "q1": 1.0,
+    "q3": 4.0,
+    "max": 10,
+    "mean": 3.08,
+    "sum": 80
+   },
+   "effects": {
+    "blessed": 24,
+    "uncursed": 2
+   },
+   "share_dips": 1.1
+  },
+  {
+   "cls": "ring",
+   "type": "levitation",
+   "dips": 25,
+   "games": 23,
+   "accounts": 13,
+   "pct_games": 4.2,
+   "units": 25,
+   "stack": {
+    "n": 25,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 25
+   },
+   "effects": {
+    "uncursed": 4,
+    "blessed": 21
+   },
+   "share_dips": 1.1
+  },
+  {
+   "cls": "ring",
+   "type": "conflict",
+   "dips": 24,
+   "games": 22,
+   "accounts": 13,
+   "pct_games": 4.0,
+   "units": 24,
+   "stack": {
+    "n": 24,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 24
+   },
+   "effects": {
+    "blessed": 22,
+    "uncursed": 2
+   },
+   "share_dips": 1.0
+  },
+  {
+   "cls": "other potion",
+   "type": "gain energy",
+   "dips": 24,
+   "games": 21,
+   "accounts": 16,
+   "pct_games": 3.8,
+   "units": 38,
+   "stack": {
+    "n": 24,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 5,
+    "mean": 1.58,
+    "sum": 38
+   },
+   "effects": {
+    "blessed": 23,
+    "uncursed": 1
+   },
+   "share_dips": 1.0
+  },
+  {
+   "cls": "scroll",
+   "type": "scare monster",
+   "dips": 24,
+   "games": 15,
+   "accounts": 8,
+   "pct_games": 2.7,
+   "units": 34,
+   "stack": {
+    "n": 24,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 2.0,
+    "max": 4,
+    "mean": 1.42,
+    "sum": 34
+   },
+   "effects": {
+    "blessed": 24
+   },
+   "share_dips": 1.0
+  },
+  {
+   "cls": "ring",
+   "type": "free action",
+   "dips": 23,
+   "games": 20,
+   "accounts": 13,
+   "pct_games": 3.7,
+   "units": 23,
+   "stack": {
+    "n": 23,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 23
+   },
+   "effects": {
+    "blessed": 20,
+    "uncursed": 3
+   },
+   "share_dips": 1.0
+  },
+  {
+   "cls": "tool",
+   "type": "magic marker",
+   "dips": 23,
+   "games": 14,
+   "accounts": 13,
+   "pct_games": 2.6,
+   "units": 23,
+   "stack": {
+    "n": 23,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 23
+   },
+   "effects": {
+    "blessed": 20,
+    "uncursed": 3
+   },
+   "share_dips": 1.0
+  },
+  {
+   "cls": "wand",
+   "type": "death",
+   "dips": 21,
+   "games": 19,
+   "accounts": 12,
+   "pct_games": 3.5,
+   "units": 21,
+   "stack": {
+    "n": 21,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 21
+   },
+   "effects": {
+    "blessed": 13,
+    "uncursed": 8
+   },
+   "share_dips": 0.9
+  },
+  {
+   "cls": "spellbook",
+   "type": "unidentified",
+   "dips": 19,
+   "games": 8,
+   "accounts": 6,
+   "pct_games": 1.5,
+   "units": 19,
+   "stack": {
+    "n": 19,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 19
+   },
+   "effects": {
+    "blessed": 19
+   },
+   "share_dips": 0.8
+  },
+  {
+   "cls": "quest artifact (invocation)",
+   "type": "Amulet of Yendor",
+   "dips": 18,
+   "games": 13,
+   "accounts": 10,
+   "pct_games": 2.4,
+   "units": 18,
+   "stack": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 18
+   },
+   "effects": {
+    "blessed": 14,
+    "uncursed": 4
+   },
+   "share_dips": 0.8
+  },
+  {
+   "cls": "amulet",
+   "type": "life saving",
+   "dips": 18,
+   "games": 14,
+   "accounts": 8,
+   "pct_games": 2.6,
+   "units": 18,
+   "stack": {
+    "n": 18,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 18
+   },
+   "effects": {
+    "blessed": 18
+   },
+   "share_dips": 0.8
+  },
+  {
+   "cls": "other potion",
+   "type": "object detection",
+   "dips": 16,
+   "games": 7,
+   "accounts": 5,
+   "pct_games": 1.3,
+   "units": 42,
+   "stack": {
+    "n": 16,
+    "median": 2.0,
+    "q1": 1.0,
+    "q3": 2.25,
+    "max": 13,
+    "mean": 2.62,
+    "sum": 42
+   },
+   "effects": {
+    "blessed": 14,
+    "uncursed": 2
+   },
+   "share_dips": 0.7
+  },
+  {
+   "cls": "quest artifact (invocation)",
+   "type": "Book of the Dead",
+   "dips": 15,
+   "games": 11,
+   "accounts": 9,
+   "pct_games": 2.0,
+   "units": 15,
+   "stack": {
+    "n": 15,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 15
+   },
+   "effects": {
+    "blessed": 12,
+    "uncursed": 3
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "tool",
+   "type": "stethoscope",
+   "dips": 15,
+   "games": 11,
+   "accounts": 6,
+   "pct_games": 2.0,
+   "units": 15,
+   "stack": {
+    "n": 15,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 15
+   },
+   "effects": {
+    "blessed": 13,
+    "uncursed": 2
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "other potion",
+   "type": "enlightenment",
+   "dips": 15,
+   "games": 11,
+   "accounts": 6,
+   "pct_games": 2.0,
+   "units": 17,
+   "stack": {
+    "n": 15,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 2,
+    "mean": 1.13,
+    "sum": 17
+   },
+   "effects": {
+    "blessed": 15
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "tool",
+   "type": "towel",
+   "dips": 15,
+   "games": 12,
+   "accounts": 4,
+   "pct_games": 2.2,
+   "units": 15,
+   "stack": {
+    "n": 15,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 15
+   },
+   "effects": {
+    "blessed": 15
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "ring",
+   "type": "regeneration",
+   "dips": 14,
+   "games": 12,
+   "accounts": 9,
+   "pct_games": 2.2,
+   "units": 14,
+   "stack": {
+    "n": 14,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 14
+   },
+   "effects": {
+    "blessed": 13,
+    "uncursed": 1
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "quest artifact (invocation)",
+   "type": "Candelabrum",
+   "dips": 14,
+   "games": 13,
+   "accounts": 8,
+   "pct_games": 2.4,
+   "units": 14,
+   "stack": {
+    "n": 14,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 14
+   },
+   "effects": {
+    "blessed": 12,
+    "uncursed": 2
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "tool",
+   "type": "tinning kit",
+   "dips": 14,
+   "games": 10,
+   "accounts": 4,
+   "pct_games": 1.8,
+   "units": 14,
+   "stack": {
+    "n": 14,
+    "median": 1.0,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 14
+   },
+   "effects": {
+    "blessed": 14
+   },
+   "share_dips": 0.6
+  },
+  {
+   "cls": "gem or stone",
+   "type": "touchstone",
+   "dips": 13,
+   "games": 12,
+   "accounts": 7,
+   "pct_games": 2.2,
+   "units": 13,
+   "stack": {
+    "n": 13,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 13
+   },
+   "effects": {
+    "blessed": 12,
+    "uncursed": 1
+   },
+   "share_dips": 0.5
+  },
+  {
+   "cls": "armor",
+   "type": "pair of gauntlets of power",
+   "dips": 13,
+   "games": 10,
+   "accounts": 8,
+   "pct_games": 1.8,
+   "units": 13,
+   "stack": {
+    "n": 13,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 13
+   },
+   "effects": {
+    "blessed": 13
+   },
+   "share_dips": 0.5
+  },
+  {
+   "cls": "weapon",
+   "type": "silver saber",
+   "dips": 13,
+   "games": 11,
+   "accounts": 9,
+   "pct_games": 2.0,
+   "units": 13,
+   "stack": {
+    "n": 13,
+    "median": 1,
+    "q1": 1.0,
+    "q3": 1.0,
+    "max": 1,
+    "mean": 1.0,
+    "sum": 13
+   },
+   "effects": {
+    "blessed": 12,
+    "uncursed": 1
+   },
+   "share_dips": 0.5
+  }
+ ],
+ "worn": {
+  "armor": {
+   "dips": 78,
+   "marked": {
+    "being worn": 54
+   }
+  },
+  "ring": {
+   "dips": 133,
+   "marked": {}
+  },
+  "amulet": {
+   "dips": 48,
+   "marked": {
+    "being worn": 21
+   }
+  },
+  "weapon": {
+   "dips": 59,
+   "marked": {
+    "wielded": 9,
+    "in quiver": 1,
+    "alternate weapon; not wielded": 2
+   }
+  },
+  "tool": {
+   "dips": 339,
+   "marked": {
+    "lit": 28,
+    "being worn": 4
+   }
+  }
+ },
+ "unholy": {
+  "dips": 120,
+  "games": 53,
+  "accounts": 25,
+  "pct_games": 9.7,
+  "per_game": {
+   "n": 53,
+   "median": 2,
+   "q1": 1.0,
+   "q3": 3.0,
+   "max": 10,
+   "mean": 2.26,
+   "sum": 120
+  },
+  "units": 444,
+  "stack": {
+   "n": 120,
+   "median": 3.0,
+   "q1": 1.0,
+   "q3": 5.0,
+   "max": 17,
+   "mean": 3.7,
+   "sum": 444
+  },
+  "stack_bins": {
+   "1": {
+    "n": 31,
+    "pct": 25.8
+   },
+   "2-4": {
+    "n": 56,
+    "pct": 46.7
+   },
+   "5-9": {
+    "n": 26,
+    "pct": 21.7
+   },
+   "10+": {
+    "n": 7,
+    "pct": 5.8
+   }
+  },
+  "effects": {
+   "cursed": 107,
+   "unblessed": 13
+  },
+  "share_dips": 5.0,
+  "examples": [
+   "Prowler-1789727886 turn 64702: \"What do you want to dip 17 uncursed scrolls of teleportation into? [j or ?*]\" then \"Your 17 scrolls of teleportation glow with a black aura.\"",
+   "antsy-1797268281 turn 52967: \"What do you want to dip 17 uncursed scrolls of teleportation into? [i or ?*]\" then \"Your 17 scrolls of teleportation glow with a black aura.\"",
+   "Silvie-1794570390 turn 19036: \"What do you want to dip 11 uncursed scrolls of teleportation into? [i or ?*]\" then \"Your 11 scrolls of teleportation glow with a black aura.\"",
+   "rschaff-1783832013 turn 47207: \"What do you want to dip 10 uncursed scrolls of blank paper into? [V or ?*]\" then \"Your 10 scrolls of blank paper glow with a black aura.\""
+  ],
+  "by_class": {
+   "potion of water": 18,
+   "scroll": 75,
+   "other potion": 24,
+   "other": 1,
+   "tool": 2
+  },
+  "top": [
+   [
+    "scroll: teleportation",
+    22
+   ],
+   [
+    "scroll: destroy armor",
+    21
+   ],
+   [
+    "potion of water: water",
+    18
+   ],
+   [
+    "other potion: gain level",
+    16
+   ],
+   [
+    "scroll: genocide",
+    13
+   ],
+   [
+    "scroll: gold detection",
+    7
+   ],
+   [
+    "other potion: invisibility",
+    6
+   ],
+   [
+    "scroll: confuse monster",
+    5
+   ],
+   [
+    "scroll: blank paper",
+    5
+   ],
+   [
+    "tool: unicorn horn",
+    2
+   ],
+   [
+    "other: scrol\u250c\u2500\u2510of gold detection",
+    1
+   ],
+   [
+    "scroll: gold\u250c\u2500\u2510tection",
+    1
+   ]
+  ]
+ },
+ "first": {
+  "all_games": {
+   "games": 220,
+   "by_class": [
+    [
+     "scroll",
+     77,
+     35.0
+    ],
+    [
+     "other potion",
+     37,
+     16.8
+    ],
+    [
+     "tool",
+     35,
+     15.9
+    ],
+    [
+     "potion of water",
+     30,
+     13.6
+    ],
+    [
+     "gem or stone",
+     10,
+     4.5
+    ],
+    [
+     "quest artifact (invocation)",
+     8,
+     3.6
+    ],
+    [
+     "armor",
+     5,
+     2.3
+    ],
+    [
+     "weapon",
+     5,
+     2.3
+    ],
+    [
+     "ring",
+     4,
+     1.8
+    ],
+    [
+     "spellbook",
+     4,
+     1.8
+    ],
+    [
+     "food",
+     3,
+     1.4
+    ],
+    [
+     "other",
+     1,
+     0.5
+    ],
+    [
+     "amulet",
+     1,
+     0.5
+    ]
+   ],
+   "by_type": [
+    [
+     "scroll: identify",
+     30,
+     13.6
+    ],
+    [
+     "potion of water: water",
+     30,
+     13.6
+    ],
+    [
+     "scroll: enchant armor",
+     14,
+     6.4
+    ],
+    [
+     "other potion: extra healing",
+     12,
+     5.5
+    ],
+    [
+     "tool: lamp or magic lamp",
+     11,
+     5.0
+    ],
+    [
+     "tool: bag of holding",
+     10,
+     4.5
+    ],
+    [
+     "tool: unicorn horn",
+     9,
+     4.1
+    ],
+    [
+     "other potion: full healing",
+     8,
+     3.6
+    ],
+    [
+     "gem or stone: luckstone",
+     7,
+     3.2
+    ],
+    [
+     "scroll: enchant weapon",
+     6,
+     2.7
+    ],
+    [
+     "other potion: gain ability",
+     6,
+     2.7
+    ],
+    [
+     "scroll: blank paper",
+     5,
+     2.3
+    ],
+    [
+     "scroll: charging",
+     5,
+     2.3
+    ],
+    [
+     "scroll: remove curse",
+     5,
+     2.3
+    ],
+    [
+     "quest artifact (invocation): Book of the Dead",
+     4,
+     1.8
+    ]
+   ]
+  },
+  "from_start": {
+   "games": 69,
+   "by_class": [
+    [
+     "scroll",
+     31,
+     44.9
+    ],
+    [
+     "tool",
+     16,
+     23.2
+    ],
+    [
+     "potion of water",
+     9,
+     13.0
+    ],
+    [
+     "gem or stone",
+     6,
+     8.7
+    ],
+    [
+     "armor",
+     2,
+     2.9
+    ],
+    [
+     "other potion",
+     2,
+     2.9
+    ],
+    [
+     "other",
+     1,
+     1.4
+    ],
+    [
+     "spellbook",
+     1,
+     1.4
+    ],
+    [
+     "weapon",
+     1,
+     1.4
+    ]
+   ],
+   "by_type": [
+    [
+     "scroll: identify",
+     18,
+     26.1
+    ],
+    [
+     "potion of water: water",
+     9,
+     13.0
+    ],
+    [
+     "tool: lamp or magic lamp",
+     6,
+     8.7
+    ],
+    [
+     "tool: bag of holding",
+     6,
+     8.7
+    ],
+    [
+     "scroll: enchant armor",
+     4,
+     5.8
+    ],
+    [
+     "gem or stone: touchstone",
+     3,
+     4.3
+    ],
+    [
+     "gem or stone: luckstone",
+     3,
+     4.3
+    ],
+    [
+     "tool: unicorn horn",
+     2,
+     2.9
+    ],
+    [
+     "scroll: enchant weapon",
+     2,
+     2.9
+    ],
+    [
+     "armor: dwarvish mithril-coat",
+     1,
+     1.4
+    ],
+    [
+     "other: tins",
+     1,
+     1.4
+    ],
+    [
+     "scroll: Identify",
+     1,
+     1.4
+    ],
+    [
+     "scroll: id",
+     1,
+     1.4
+    ],
+    [
+     "scroll: remove curse",
+     1,
+     1.4
+    ],
+    [
+     "spellbook: unidentified",
+     1,
+     1.4
+    ]
+   ]
+  }
+ },
+ "first_turn": [
+  {
+   "key": "scroll: identify",
+   "games": 42,
+   "median_turn": 8858.5,
+   "q1": 5316.0,
+   "q3": 13059.0
+  },
+  {
+   "key": "scroll: unidentified",
+   "games": 6,
+   "median_turn": 10368.5,
+   "q1": 7786.5,
+   "q3": 13024.0
+  },
+  {
+   "key": "tool",
+   "games": 44,
+   "median_turn": 10589.5,
+   "q1": 5039.75,
+   "q3": 14803.5
+  },
+  {
+   "key": "gem or stone",
+   "games": 40,
+   "median_turn": 11228.5,
+   "q1": 7623.25,
+   "q3": 14668.75
+  },
+  {
+   "key": "potion of water",
+   "games": 27,
+   "median_turn": 12055,
+   "q1": 7924.0,
+   "q3": 26873.0
+  },
+  {
+   "key": "scroll: blank paper (unlabeled)",
+   "games": 7,
+   "median_turn": 13223,
+   "q1": 8988.0,
+   "q3": 15838.0
+  },
+  {
+   "key": "scroll: remove curse",
+   "games": 26,
+   "median_turn": 13495.0,
+   "q1": 7057.5,
+   "q3": 23547.0
+  },
+  {
+   "key": "scroll: enchant weapon",
+   "games": 30,
+   "median_turn": 14539.0,
+   "q1": 8015.25,
+   "q3": 20336.0
+  },
+  {
+   "key": "scroll: enchant armor",
+   "games": 28,
+   "median_turn": 14775.5,
+   "q1": 7987.0,
+   "q3": 23091.0
+  },
+  {
+   "key": "other potion: gain ability",
+   "games": 26,
+   "median_turn": 16716.5,
+   "q1": 12097.25,
+   "q3": 23183.75
+  },
+  {
+   "key": "spellbook",
+   "games": 9,
+   "median_turn": 18309,
+   "q1": 14570.0,
+   "q3": 22023.0
+  },
+  {
+   "key": "scroll: scare monster",
+   "games": 8,
+   "median_turn": 18823.5,
+   "q1": 7637.0,
+   "q3": 21974.5
+  },
+  {
+   "key": "scroll: genocide",
+   "games": 16,
+   "median_turn": 18936.0,
+   "q1": 15050.0,
+   "q3": 28923.25
+  },
+  {
+   "key": "other potion: see invisible",
+   "games": 5,
+   "median_turn": 20745,
+   "q1": 18812.0,
+   "q3": 31861.0
+  },
+  {
+   "key": "weapon",
+   "games": 12,
+   "median_turn": 21025.5,
+   "q1": 11094.0,
+   "q3": 27810.0
+  },
+  {
+   "key": "armor",
+   "games": 13,
+   "median_turn": 21731,
+   "q1": 7415.0,
+   "q3": 26822.0
+  },
+  {
+   "key": "other potion: extra healing",
+   "games": 18,
+   "median_turn": 24193.0,
+   "q1": 14052.5,
+   "q3": 34405.0
+  },
+  {
+   "key": "other potion: enlightenment",
+   "games": 5,
+   "median_turn": 24742,
+   "q1": 19240.0,
+   "q3": 35447.0
+  },
+  {
+   "key": "other potion: restore ability",
+   "games": 8,
+   "median_turn": 27520.0,
+   "q1": 17934.25,
+   "q3": 34121.5
+  },
+  {
+   "key": "other potion: full healing",
+   "games": 14,
+   "median_turn": 27916.0,
+   "q1": 21593.5,
+   "q3": 39807.75
+  },
+  {
+   "key": "other potion: gain level",
+   "games": 8,
+   "median_turn": 28282.0,
+   "q1": 22895.5,
+   "q3": 42653.5
+  },
+  {
+   "key": "scroll: blank paper",
+   "games": 9,
+   "median_turn": 34577,
+   "q1": 19619.0,
+   "q3": 42491.0
+  },
+  {
+   "key": "other potion: healing",
+   "games": 8,
+   "median_turn": 35145.5,
+   "q1": 26992.0,
+   "q3": 47681.5
+  },
+  {
+   "key": "scroll: charging",
+   "games": 10,
+   "median_turn": 36515.5,
+   "q1": 26794.0,
+   "q3": 47987.0
+  },
+  {
+   "key": "ring",
+   "games": 10,
+   "median_turn": 43585.5,
+   "q1": 34743.25,
+   "q3": 52267.5
+  },
+  {
+   "key": "amulet",
+   "games": 6,
+   "median_turn": 43650.0,
+   "q1": 36565.0,
+   "q3": 52376.0
+  },
+  {
+   "key": "other potion: gain energy",
+   "games": 7,
+   "median_turn": 45952,
+   "q1": 39405.0,
+   "q3": 56977.5
+  },
+  {
+   "key": "scroll: taming",
+   "games": 5,
+   "median_turn": 47268,
+   "q1": 46433.0,
+   "q3": 55167.0
+  },
+  {
+   "key": "quest artifact (invocation)",
+   "games": 6,
+   "median_turn": 47592.5,
+   "q1": 39587.75,
+   "q3": 53121.5
+  },
+  {
+   "key": "wand",
+   "games": 6,
+   "median_turn": 53943.5,
+   "q1": 49702.5,
+   "q3": 58401.25
+  }
+ ],
+ "bottles_per_game": {
+  "n": 220,
+  "median": 5.5,
+  "q1": 2.0,
+  "q3": 11.0,
+  "max": 118,
+  "mean": 10.81,
+  "sum": 2379
+ },
+ "bottles_per_game_all_games": {
+  "n": 546,
+  "median": 0.0,
+  "q1": 0.0,
+  "q3": 3.75,
+  "max": 118,
+  "mean": 4.36,
+  "sum": 2379
+ },
+ "bottles_per_game_from_start": {
+  "n": 236,
+  "median": 0.0,
+  "q1": 0.0,
+  "q3": 1.0,
+  "max": 118,
+  "mean": 4.87,
+  "sum": 1149
+ },
+ "water_net": {
+  "dips": 147,
+  "made": 1515,
+  "net": 1368
+ },
+ "unit_share": {
+  "quest artifact (invocation)": 0.7,
+  "scroll": 28.1,
+  "potion of water": 19.4,
+  "ring": 1.7,
+  "armor": 1.0,
+  "amulet": 0.6,
+  "tool": 4.6,
+  "other potion": 23.3,
+  "wand": 0.6,
+  "weapon": 15.6,
+  "gem or stone": 1.2,
+  "food": 2.3,
+  "spellbook": 0.6,
+  "other": 0.3
+ },
+ "bottle_share_net": null,
+ "drink": {
+  "purified_other_source": {
+   "events": 24,
+   "games": 21,
+   "accounts": 20,
+   "examples": [
+    "Arakanox-1794874283 turn 8160: \"You feel purified.\"",
+    "BaeHund-1780276322 turn 1175: \"You feel purified.\""
+   ]
+  },
+  "awe": {
+   "events": 5,
+   "games": 4,
+   "accounts": 4,
+   "examples": [
+    "Spelric-1783706748 turn 83070: \"You feel full of awe.\"",
+    "bwv-1783649348 turn 30864: \"You feel full of awe.\""
+   ]
+  },
+  "tastes": {
+   "events": 2,
+   "games": 2,
+   "accounts": 2,
+   "examples": [
+    "eddiesitnik18-1797145650 turn 40906: \"This tastes like water.\"",
+    "travolaola-1793712468 turn 4062: \"This tastes like water.\""
+   ]
+  },
+  "burns": {
+   "events": 2,
+   "games": 2,
+   "accounts": 2,
+   "examples": [
+    "pugman-1779031988 turn 2401: \"This burns like acid!\"",
+    "samic-1786047082 turn 37073: \"This burns like acid!\""
+   ]
+  }
+ },
+ "concentration": {
+  "top5": [
+   [
+    "rschaff",
+    384
+   ],
+   [
+    "Prowler",
+    320
+   ],
+   [
+    "MrSnide",
+    173
+   ],
+   [
+    "Arakanox",
+    162
+   ],
+   [
+    "antsy",
+    132
+   ]
+  ],
+  "top5_share": 49.2
+ },
+ "noncurses": {
+  "holy_dips": 1517,
+  "by_class": {
+   "scroll": 451,
+   "other potion": 391,
+   "tool": 218,
+   "potion of water": 94,
+   "ring": 84,
+   "armor": 56,
+   "gem or stone": 45,
+   "weapon": 43,
+   "quest artifact (invocation)": 33,
+   "spellbook": 30,
+   "wand": 28,
+   "amulet": 27,
+   "food": 12,
+   "other": 5
+  }
+ },
+ "groups": {
+  "ascended": {
+   "games": 281,
+   "dips": 2042,
+   "games_with": 149
+  },
+  "near": {
+   "games": 265,
+   "dips": 337,
+   "games_with": 71
+  }
+ },
+ "classes_per_game": {
+  "n": 220,
+  "median": 3.0,
+  "q1": 2.0,
+  "q3": 5.0,
+  "max": 12,
+  "mean": 3.64,
+  "sum": 800
+ },
+ "other_audit": [
+  [
+   "tins of nurse meat",
+   2
+  ],
+  [
+   "lumps of royal jelly",
+   1
+  ],
+  [
+   "tins",
+   1
+  ],
+  [
+   "potio\u250c\u2500\u2510of full healing",
+   1
+  ],
+  [
+   "crysknife",
+   1
+  ],
+  [
+   "Orb of Fate",
+   1
+  ],
+  [
+   "Eye of the Aethiopica",
+   1
+  ],
+  [
+   "worm tooth",
+   1
+  ]
+ ]
+}
