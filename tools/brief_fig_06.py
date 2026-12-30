@@ -9,7 +9,7 @@ from brief_svgkit_altars import *
 from brief_pool import pool_kn, pool_pct, POOLED
 ROOT = os.path.dirname(HERE)
 d = json.load(open(os.path.join(ROOT, 'data/v2/group1/altar2-analysis.json')))
-W = 760; b = title(W, 'Altars: where the heavy offering happens, and who converts one',
+W = 760; b = title(W, 'Where strong players sacrifice, and who converts altars',
                    'Strong players are ascenders and near-ascenders pooled. Recordings are partial: every count is a floor.')
 # ---- panel A
 b += panel_label(24, 70, 'A. Altars with 4 or more offerings, one dot each')
