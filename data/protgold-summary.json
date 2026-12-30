@@ -1,0 +1,6192 @@
+{
+ "strong": {
+  "n_games_first_purchase_in_unbroken_recording": 51,
+  "n_credit_loop_games_left_out": 9,
+  "n_games": 42,
+  "n_accounts": 24,
+  "gain_total": {
+   "n": 42,
+   "med": 8051.0,
+   "q1": 4926.5,
+   "q3": 13222.0,
+   "lo": 780,
+   "hi": 79017
+  },
+  "offer": {
+   "n": 42,
+   "med": 3320.0,
+   "q1": 2736.25,
+   "q3": 4394.5,
+   "lo": 384,
+   "hi": 7524
+  },
+  "gold_on_hand_at_prompt": {
+   "n": 42,
+   "med": 5027.5,
+   "q1": 4103.75,
+   "q3": 7316.5,
+   "lo": 376,
+   "hi": 15368
+  },
+  "stash_known_at_prompt": {
+   "n": 42,
+   "med": 100.5,
+   "q1": 0.0,
+   "q3": 1651.0,
+   "lo": 0,
+   "hi": 52027
+  },
+  "turn": {
+   "n": 42,
+   "med": 8962.0,
+   "q1": 4698.5,
+   "q3": 16238.75,
+   "lo": 1097,
+   "hi": 43752
+  },
+  "xl": {
+   "n": 42,
+   "med": 9.0,
+   "q1": 7.0,
+   "q3": 11.0,
+   "lo": 1,
+   "hi": 18
+  },
+  "dlvl": {
+   "n": 42,
+   "med": 6.0,
+   "q1": 6.0,
+   "q3": 7.0,
+   "lo": 5,
+   "hi": 27
+  },
+  "price_s2": {
+   "n": 42,
+   "med": 3267.0,
+   "q1": 2724.0,
+   "q3": 4394.5,
+   "lo": 384,
+   "hi": 7524
+  },
+  "pooled_share": {
+   "floor gold, Dlvl 1-4": {
+    "share": 0.08477660445471888,
+    "lo": 0.05343625919668715,
+    "hi": 0.11188999778488276
+   },
+   "floor gold, Dlvl 5+": {
+    "share": 0.18571868305828992,
+    "lo": 0.11328115679841268,
+    "hi": 0.21618735310301573
+   },
+   "floor gold, Mines": {
+    "share": 0.10024269150956631,
+    "lo": 0.018709867152187303,
+    "hi": 0.15000580473990094
+   },
+   "monster drops, Mines": {
+    "share": 0.01805423809733207,
+    "lo": 0.002123256882712703,
+    "hi": 0.02993679887623382
+   },
+   "monster drops, Dlvl 1-4": {
+    "share": 0.039071448464175255,
+    "lo": 0.020116701817957553,
+    "hi": 0.07375012798097622
+   },
+   "monster drops, Dlvl 5+": {
+    "share": 0.1610160796212421,
+    "lo": 0.0746141996523409,
+    "hi": 0.2792148169236352
+   },
+   "vault": {
+    "share": 0.1454222601929387,
+    "lo": 0.07377456963006884,
+    "hi": 0.2942383906587624
+   },
+   "dug out of rock": {
+    "share": 0.009368436702327032,
+    "lo": 0.0006628719608255425,
+    "hi": 0.0253608366470946
+   },
+   "loot of a floor chest or box": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.018165218684105276,
+    "lo": 0.006716710808371352,
+    "hi": 0.028914460472321813
+   },
+   "sold: gems": {
+    "share": 0.08126710514468309,
+    "lo": 0.006820128958491003,
+    "hi": 0.13223008190257238
+   },
+   "sold: other items": {
+    "share": 0.053710416051562,
+    "lo": 0.031573059081642534,
+    "hi": 0.09606659867158696
+   },
+   "sold: contents of a container": {
+    "share": 2.093973335343548e-06,
+    "lo": 0.0,
+    "hi": 8.179073412821062e-06
+   },
+   "taken from a stash whose filling was not seen": {
+    "share": 0.04211817966710012,
+    "lo": 0.017550230386303132,
+    "hi": 0.07885436599531802
+   },
+   "cause not found": {
+    "share": 0.06106654437862388,
+    "lo": 0.022822851038830083,
+    "hi": 0.11895206402773506
+   }
+  },
+  "grouped_share": {
+   "floor gold": 0.3707379790225751,
+   "monster drops": 0.2181417661827494,
+   "vault": 0.1454222601929387,
+   "selling": 0.13497961516958043,
+   "starting gold": 0.018165218684105276,
+   "digging and chests": 0.009368436702327032,
+   "unseen (stash origin, no message)": 0.103184724045724
+  },
+  "grouped_ci": {
+   "floor gold": {
+    "share": 0.3707379790225751,
+    "lo": 0.2365218883105807,
+    "hi": 0.44501538227783327
+   },
+   "monster drops": {
+    "share": 0.21814176618274944,
+    "lo": 0.13946557799061532,
+    "hi": 0.3262630903558461
+   },
+   "vault": {
+    "share": 0.1454222601929387,
+    "lo": 0.07286075874839522,
+    "hi": 0.28753492999597935
+   },
+   "selling": {
+    "share": 0.13497961516958043,
+    "lo": 0.05164558134652063,
+    "hi": 0.2000180171212865
+   },
+   "starting gold": {
+    "share": 0.018165218684105276,
+    "lo": 0.0070426680196345294,
+    "hi": 0.029284285469097036
+   },
+   "digging and chests": {
+    "share": 0.009368436702327032,
+    "lo": 0.000581838352803299,
+    "hi": 0.025411836884514552
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.103184724045724,
+    "lo": 0.06434387898112226,
+    "hi": 0.17037126303975522
+   }
+  },
+  "no_vault_games": 27,
+  "no_vault_grouped": {
+   "floor gold": {
+    "share": 0.4596091218132559,
+    "lo": 0.27890465475932635,
+    "hi": 0.5396620011572111
+   },
+   "monster drops": {
+    "share": 0.16397129699046803,
+    "lo": 0.1257021639687246,
+    "hi": 0.2694509001071363
+   },
+   "vault": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "selling": {
+    "share": 0.21442766532195684,
+    "lo": 0.10646959914548623,
+    "hi": 0.28729392472517196
+   },
+   "starting gold": {
+    "share": 0.031943799856405615,
+    "lo": 0.017115140778815104,
+    "hi": 0.05458334029475819
+   },
+   "digging and chests": {
+    "share": 0.012447490866683326,
+    "lo": 0.0001821030382231095,
+    "hi": 0.046736669724656725
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.11760062515123026,
+    "lo": 0.05268778739157355,
+    "hi": 0.23771002584500947
+   }
+  },
+  "place_share": {
+   "Mines (floor gold and monster drops)": {
+    "share": 0.11829692960689839,
+    "lo": 0.02748893395991099,
+    "hi": 0.17690207803672003
+   },
+   "Dlvl 1-4 main dungeon (floor gold and monster drops)": {
+    "share": 0.12384805291889413,
+    "lo": 0.08981771325623257,
+    "hi": 0.17496070053448373
+   },
+   "Dlvl 5 and deeper main dungeon (floor gold and monster drops)": {
+    "share": 0.346734762679532,
+    "lo": 0.18962583173728084,
+    "hi": 0.4728674006098107
+   },
+   "vault": {
+    "share": 0.1454222601929387,
+    "lo": 0.07377676281670681,
+    "hi": 0.29823393516852015
+   },
+   "sold to shopkeepers": {
+    "share": 0.13497961516958043,
+    "lo": 0.05298938902242177,
+    "hi": 0.19954460423525505
+   },
+   "everything else": {
+    "share": 0.1307183794321563,
+    "lo": 0.08029866041888496,
+    "hi": 0.20998352189855213
+   }
+  },
+  "spending_before_purchase": {
+   "shop purchase": 20207,
+   "unlabelled fall": 76834,
+   "priest donation": 7083,
+   "dropped": 44187,
+   "theft (leprechaun/nymph)": 16424
+  },
+  "internal_moves": {
+   "take-out of own container": 275461,
+   "own dropped gold re-picked": 29645,
+   "gold recovered from a thief": 9245
+  },
+  "per_game": {
+   "floor gold, Dlvl 1-4": {
+    "median_share": 0.026266788319716076,
+    "games_ge_10pct": 11,
+    "games_any": 42
+   },
+   "floor gold, Dlvl 5+": {
+    "median_share": 0.037173066254612544,
+    "games_ge_10pct": 14,
+    "games_any": 36
+   },
+   "floor gold, Mines": {
+    "median_share": 0.0010188126161544933,
+    "games_ge_10pct": 10,
+    "games_any": 22
+   },
+   "monster drops, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 2,
+    "games_any": 12
+   },
+   "monster drops, Dlvl 1-4": {
+    "median_share": 0.0027543942315604174,
+    "games_ge_10pct": 6,
+    "games_any": 31
+   },
+   "monster drops, Dlvl 5+": {
+    "median_share": 0.02948078933804779,
+    "games_ge_10pct": 11,
+    "games_any": 28
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 12,
+    "games_any": 15
+   },
+   "dug out of rock": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 8
+   },
+   "loot of a floor chest or box": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 5,
+    "games_any": 10
+   },
+   "sold: gems": {
+    "median_share": 0.0,
+    "games_ge_10pct": 11,
+    "games_any": 12
+   },
+   "sold: other items": {
+    "median_share": 0.015950812592133736,
+    "games_ge_10pct": 12,
+    "games_any": 31
+   },
+   "sold: contents of a container": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   },
+   "taken from a stash whose filling was not seen": {
+    "median_share": 0.0,
+    "games_ge_10pct": 7,
+    "games_any": 18
+   },
+   "cause not found": {
+    "median_share": 0.0,
+    "games_ge_10pct": 3,
+    "games_any": 18
+   }
+  },
+  "per_game_grouped": {
+   "floor gold": {
+    "median_share": 0.2771921927537858,
+    "games_ge_10pct": 29,
+    "games_any": 42,
+    "games_largest": 13
+   },
+   "monster drops": {
+    "median_share": 0.08494719108943247,
+    "games_ge_10pct": 18,
+    "games_any": 36,
+    "games_largest": 5
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 12,
+    "games_any": 15,
+    "games_largest": 9
+   },
+   "selling": {
+    "median_share": 0.06944504708113795,
+    "games_ge_10pct": 19,
+    "games_any": 34,
+    "games_largest": 9
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 5,
+    "games_any": 10,
+    "games_largest": 2
+   },
+   "digging and chests": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 8,
+    "games_largest": 0
+   },
+   "unseen (stash origin, no message)": {
+    "median_share": 0.011419746545731965,
+    "games_ge_10pct": 10,
+    "games_any": 30,
+    "games_largest": 4
+   }
+  },
+  "pooled_gold": {
+   "floor gold, Dlvl 1-4": 40486,
+   "floor gold, Dlvl 5+": 88692,
+   "floor gold, Mines": 47872,
+   "monster drops, Mines": 8622,
+   "monster drops, Dlvl 1-4": 18659,
+   "monster drops, Dlvl 5+": 76895,
+   "vault": 69448,
+   "dug out of rock": 4474,
+   "loot of a floor chest or box": 0,
+   "starting gold": 8675,
+   "sold: gems": 38810,
+   "sold: other items": 25650,
+   "sold: contents of a container": 1,
+   "taken from a stash whose filling was not seen": 20114,
+   "cause not found": 29163
+  },
+  "n_games_with_dumplog": 38,
+  "ledger_vs_wealth": {
+   "n": 42,
+   "median_ratio_model_to_wealth": 0.9988147200882128,
+   "within_20pct": 36
+  },
+  "unobserved_turns_before_purchase": {
+   "n": 42,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "lo": 0,
+   "hi": 0
+  },
+  "stash_games": {
+   "any_put": 34,
+   "with_stash_gold_at_prompt": 22
+  },
+  "games_with_vault": 14,
+  "games_vault_label": 15,
+  "milestones_carried": {
+   "Dlvl 2 arrival": {
+    "n": 42,
+    "med": 12.0,
+    "q1": 8.0,
+    "q3": 83.25,
+    "lo": 0,
+    "hi": 1863
+   },
+   "Mines entry": {
+    "n": 42,
+    "med": 51.5,
+    "q1": 22.25,
+    "q3": 451.0,
+    "lo": 0,
+    "hi": 5055
+   },
+   "Minetown arrival": {
+    "n": 36,
+    "med": 95.5,
+    "q1": 31.5,
+    "q3": 898.25,
+    "lo": 0,
+    "hi": 5081
+   },
+   "first purchase prompt": {
+    "n": 42,
+    "med": 5027.5,
+    "q1": 4103.75,
+    "q3": 7316.5,
+    "lo": 376,
+    "hi": 15368
+   }
+  },
+  "milestones_wealth": {
+   "Dlvl 2 arrival": {
+    "n": 42,
+    "med": 12.0,
+    "q1": 8.0,
+    "q3": 83.25,
+    "lo": 0,
+    "hi": 1863
+   },
+   "Mines entry": {
+    "n": 42,
+    "med": 59.5,
+    "q1": 24.75,
+    "q3": 451.0,
+    "lo": 3,
+    "hi": 5055
+   },
+   "Minetown arrival": {
+    "n": 36,
+    "med": 316.0,
+    "q1": 63.25,
+    "q3": 1890.75,
+    "lo": 17,
+    "hi": 5081
+   },
+   "first purchase prompt": {
+    "n": 42,
+    "med": 6203.5,
+    "q1": 4240.25,
+    "q3": 10389.75,
+    "lo": 494,
+    "hi": 61309
+   }
+  },
+  "price_rows": [
+   {
+    "game": "Hamfist|1788067153",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 3753,
+    "unit2": 338.0,
+    "xl_purchase": 7,
+    "ready_from": 3499,
+    "xl_ready": 7,
+    "d_ready": 5,
+    "minetown_T": 2681,
+    "leave": 2836,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.059664694280079,
+    "ratio_max_first_visit": 1.1572978303747534,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "Katti|1796582249",
+    "role": "Arc",
+    "group": "near",
+    "t_prompt": 3944,
+    "unit2": 438.0,
+    "xl_purchase": 7,
+    "ready_from": 3919,
+    "xl_ready": 7,
+    "d_ready": 6,
+    "minetown_T": 1529,
+    "leave": 1541,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.1849315068493151,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 4,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "group": "ascended",
+    "t_prompt": 14913,
+    "unit2": 336.0,
+    "xl_purchase": 10,
+    "ready_from": 9139,
+    "xl_ready": 9,
+    "d_ready": 5,
+    "minetown_T": 1770,
+    "leave": 2218,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.011904761904761904,
+    "ratio_max_first_visit": 0.1377551020408163,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "LemurUNC|1795635381",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 2309,
+    "unit2": 392.0,
+    "xl_purchase": 5,
+    "ready_from": 425,
+    "xl_ready": 2,
+    "d_ready": 3,
+    "minetown_T": 2014,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 2.579081632653061,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 5,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "LemurUNC|1797976046",
+    "role": "Sam",
+    "group": "near",
+    "t_prompt": 5914,
+    "unit2": 400.0,
+    "xl_purchase": 8,
+    "ready_from": 5913,
+    "xl_ready": 8,
+    "d_ready": 10
+   },
+   {
+    "game": "MalcolmMasher|1780142971",
+    "role": "Ran",
+    "group": "ascended",
+    "t_prompt": 11904,
+    "unit2": 304.0,
+    "xl_purchase": 9,
+    "ready_from": 11045,
+    "xl_ready": 9,
+    "d_ready": 2,
+    "minetown_T": 7492,
+    "leave": 7858,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.47944078947368424,
+    "ratio_max_first_visit": 0.5419407894736842,
+    "xl_arrival": 8,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "MrSnide|1784049158",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 5285,
+    "unit2": 342.0,
+    "xl_purchase": 8,
+    "ready_from": 4771,
+    "xl_ready": 7,
+    "d_ready": 8,
+    "minetown_T": 5232,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.910609857978279,
+    "ratio_max_first_visit": 1.9022556390977443,
+    "xl_arrival": 7,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "Prowler|1779122191",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 13244,
+    "unit2": 360.0,
+    "xl_purchase": 9,
+    "ready_from": 12922,
+    "xl_ready": 9,
+    "d_ready": 6,
+    "minetown_T": 2341,
+    "leave": 2653,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.2961111111111111,
+    "ratio_max_first_visit": 0.24675925925925926,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779219028",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 2351,
+    "unit2": 488.0,
+    "xl_purchase": 3,
+    "ready_from": 2348,
+    "xl_ready": 3,
+    "d_ready": 5,
+    "minetown_T": 2211,
+    "leave": 2221,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.6564207650273224,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 3,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "group": "ascended",
+    "t_prompt": 8109,
+    "unit2": 304.0,
+    "xl_purchase": 9,
+    "ready_from": 7972,
+    "xl_ready": 9,
+    "d_ready": 3,
+    "minetown_T": 2328,
+    "leave": 2508,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.04824561403508772,
+    "ratio_max_first_visit": 0.00712719298245614,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779657795",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 18772,
+    "unit2": 368.0,
+    "xl_purchase": 11,
+    "ready_from": 18769,
+    "xl_ready": 11,
+    "d_ready": 11
+   },
+   {
+    "game": "Prowler|1779748768",
+    "role": "Sam",
+    "group": "ascended",
+    "t_prompt": 12057,
+    "unit2": 346.0,
+    "xl_purchase": 11,
+    "ready_from": 12056,
+    "xl_ready": 11,
+    "d_ready": 6,
+    "minetown_T": 2138,
+    "leave": 2863,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.018497109826589597,
+    "ratio_max_first_visit": 0.2056151940545004,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780006637",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 15626,
+    "unit2": 494.0,
+    "xl_purchase": 9,
+    "ready_from": 15346,
+    "xl_ready": 9,
+    "d_ready": 6,
+    "minetown_T": 1860,
+    "leave": 2604,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.011470985155195682,
+    "ratio_max_first_visit": 0.6730769230769231,
+    "xl_arrival": 3,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780155020",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 19087,
+    "unit2": 496.0,
+    "xl_purchase": 11,
+    "ready_from": 18082,
+    "xl_ready": 11,
+    "d_ready": 4,
+    "minetown_T": 4379,
+    "leave": 4956,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.07325268817204302,
+    "ratio_max_first_visit": 0.06418010752688172,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780267208",
+    "role": "Rog",
+    "group": "ascended",
+    "t_prompt": 20056,
+    "unit2": 356.0,
+    "xl_purchase": 11,
+    "ready_from": 15762,
+    "xl_ready": 10,
+    "d_ready": 7,
+    "minetown_T": 2109,
+    "leave": 2537,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.03089887640449438,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 4,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1783672302",
+    "role": "Kni",
+    "group": "ascended",
+    "t_prompt": 6075,
+    "unit2": 340.0,
+    "xl_purchase": 8,
+    "ready_from": 5727,
+    "xl_ready": 8,
+    "d_ready": 2,
+    "minetown_T": 2819,
+    "leave": 2851,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.03823529411764706,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 18179,
+    "unit2": 414.0,
+    "xl_purchase": 11,
+    "ready_from": 17139,
+    "xl_ready": 11,
+    "d_ready": 8,
+    "minetown_T": 2846,
+    "leave": 3182,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.028019323671497585,
+    "ratio_max_first_visit": 0.03140096618357488,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784189499",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 25052,
+    "unit2": 312.0,
+    "xl_purchase": 11,
+    "ready_from": 23979,
+    "xl_ready": 11,
+    "d_ready": 8,
+    "minetown_T": 4801,
+    "leave": 5974,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.19177350427350429,
+    "ratio_max_first_visit": 0.3189102564102564,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784742733",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 10117,
+    "unit2": 402.0,
+    "xl_purchase": 8,
+    "ready_from": null,
+    "xl_ready": null,
+    "d_ready": null,
+    "minetown_T": 4426,
+    "leave": 5037,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.35883084577114427,
+    "ratio_max_first_visit": 0.654228855721393,
+    "xl_arrival": 4,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1785153179",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 3577,
+    "unit2": 760.0,
+    "xl_purchase": 1,
+    "ready_from": 2,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 3513,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.7828947368421053,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Rohain|1788836085",
+    "role": "Hea",
+    "group": "near",
+    "t_prompt": 2394,
+    "unit2": 972.0,
+    "xl_purchase": 1,
+    "ready_from": 27,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 2284,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.881687242798354,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "group": "near",
+    "t_prompt": 17842,
+    "unit2": 684.0,
+    "xl_purchase": 11,
+    "ready_from": 17841,
+    "xl_ready": 11,
+    "d_ready": 7,
+    "minetown_T": 3942,
+    "leave": 4196,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.06262183235867447,
+    "ratio_max_first_visit": 0.055311890838206625,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "SlipperyJim|1780167992",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 7615,
+    "unit2": 470.0,
+    "xl_purchase": 6,
+    "ready_from": 5125,
+    "xl_ready": 5,
+    "d_ready": 4,
+    "minetown_T": 7581,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.80177304964539,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Supper|1784217834",
+    "role": "Cav",
+    "group": "near",
+    "t_prompt": 7258,
+    "unit2": 366.0,
+    "xl_purchase": 9,
+    "ready_from": 6541,
+    "xl_ready": 8,
+    "d_ready": 10
+   },
+   {
+    "game": "Yurla|1783195263",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 18167,
+    "unit2": 408.0,
+    "xl_purchase": 15,
+    "ready_from": 12483,
+    "xl_ready": 10,
+    "d_ready": 3
+   },
+   {
+    "game": "Yurla|1783871445",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 17626,
+    "unit2": 476.0,
+    "xl_purchase": 10,
+    "ready_from": 12583,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 2808,
+    "leave": 2813,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.09558823529411764,
+    "ratio_max_first_visit": 0.09558823529411764,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "ais523|1777932977",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 2764,
+    "unit2": 306.0,
+    "xl_purchase": 6,
+    "ready_from": 1463,
+    "xl_ready": 4,
+    "d_ready": 5,
+    "minetown_T": 2537,
+    "leave": 2545,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 2.19880174291939,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "booboo90|1778529268",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 3818,
+    "unit2": 828.0,
+    "xl_purchase": 2,
+    "ready_from": 5,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 3782,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 2.236111111111111,
+    "ratio_max_first_visit": 2.236111111111111,
+    "xl_arrival": 2,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "bwv|1783649348",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 21329,
+    "unit2": 418.0,
+    "xl_purchase": 12,
+    "ready_from": 21020,
+    "xl_ready": 12,
+    "d_ready": 13,
+    "minetown_T": 5518,
+    "leave": 6098,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.030758714969241284,
+    "ratio_max_first_visit": 0.039986329460013674,
+    "xl_arrival": 7,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "group": "near",
+    "t_prompt": 15517,
+    "unit2": 420.0,
+    "xl_purchase": 10,
+    "ready_from": 13590,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 5848,
+    "leave": 6478,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.14727891156462586,
+    "ratio_max_first_visit": 0.16101190476190477,
+    "xl_arrival": 7,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "jdjenk|1795870228",
+    "role": "Kni",
+    "group": "near",
+    "t_prompt": 7561,
+    "unit2": 644.0,
+    "xl_purchase": 9,
+    "ready_from": 7434,
+    "xl_ready": 9,
+    "d_ready": 7,
+    "minetown_T": 7082,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.026397515527950312,
+    "ratio_max_first_visit": 1.9535886818495514,
+    "xl_arrival": 9,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "jdjenk|1797990336",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 15120,
+    "unit2": 322.0,
+    "xl_purchase": 11,
+    "ready_from": 12051,
+    "xl_ready": 10,
+    "d_ready": 9
+   },
+   {
+    "game": "mvanity|1784233452",
+    "role": "Val",
+    "group": "near",
+    "t_prompt": 8335,
+    "unit2": 424.0,
+    "xl_purchase": 10,
+    "ready_from": 7657,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 1833,
+    "leave": 2069,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.01179245283018868,
+    "ratio_max_first_visit": 0.06502695417789757,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "nnnet|1785161421",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 1694,
+    "unit2": 384.0,
+    "xl_purchase": 1,
+    "ready_from": 1420,
+    "xl_ready": 1,
+    "d_ready": 7,
+    "minetown_T": 879,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.0859375,
+    "ratio_max_first_visit": 1.2864583333333333,
+    "xl_arrival": 1,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "racquetabuse|1788197512",
+    "role": "Mon",
+    "group": "near",
+    "t_prompt": 1097,
+    "unit2": 492.0,
+    "xl_purchase": 6,
+    "ready_from": 1080,
+    "xl_ready": 6,
+    "d_ready": 5,
+    "minetown_T": 807,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.6028455284552846,
+    "ratio_max_first_visit": 1.1951219512195121,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 7214,
+    "unit2": 388.0,
+    "xl_purchase": 7,
+    "ready_from": 3003,
+    "xl_ready": 3,
+    "d_ready": 2,
+    "minetown_T": 6896,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.9600515463917525,
+    "ratio_max_first_visit": 1.9441580756013745,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "rschaff|1783832013",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 12972,
+    "unit2": 462.0,
+    "xl_purchase": 10,
+    "ready_from": 12895,
+    "xl_ready": 10,
+    "d_ready": 5,
+    "minetown_T": 1931,
+    "leave": 2582,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.009523809523809525,
+    "ratio_max_first_visit": 0.007936507936507936,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "rschaff|1797057246",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 9589,
+    "unit2": 346.0,
+    "xl_purchase": 9,
+    "ready_from": 8593,
+    "xl_ready": 9,
+    "d_ready": 5,
+    "minetown_T": 2726,
+    "leave": 3356,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.07109826589595376,
+    "ratio_max_first_visit": 0.059248554913294796,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "rschaff|1797944713",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 16443,
+    "unit2": 496.0,
+    "xl_purchase": 12,
+    "ready_from": 14955,
+    "xl_ready": 10,
+    "d_ready": 11,
+    "minetown_T": 1832,
+    "leave": 2575,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.01646505376344086,
+    "ratio_max_first_visit": 0.18649193548387097,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "vikingjs|1784403180",
+    "role": "Arc",
+    "group": "near",
+    "t_prompt": 4697,
+    "unit2": 446.0,
+    "xl_purchase": 2,
+    "ready_from": 4521,
+    "xl_ready": 2,
+    "d_ready": 7,
+    "minetown_T": 3351,
+    "leave": 3462,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.2242152466367713,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 4703,
+    "unit2": 488.0,
+    "xl_purchase": 8,
+    "ready_from": 4615,
+    "xl_ready": 8,
+    "d_ready": 8,
+    "minetown_T": 3798,
+    "leave": 3891,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.9807889344262295,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 8,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "zwarf|1797909298",
+    "role": "Mon",
+    "group": "ascended",
+    "t_prompt": 43751,
+    "unit2": 380.0,
+    "xl_purchase": 18,
+    "ready_from": 12246,
+    "xl_ready": 10,
+    "d_ready": 3
+   }
+  ],
+  "first_visit": {
+   "n": 36,
+   "bought_on_first_visit": 10,
+   "had_price_on_arrival": 10,
+   "had_price_at_some_point_first_visit": 7,
+   "first_visit_enough_but_bought_later": 1,
+   "first_visit_short_bought_later": 25,
+   "xl_arrival": {
+    "n": 36,
+    "med": 5.5,
+    "q1": 4.0,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 9
+   },
+   "xl_purchase": {
+    "n": 36,
+    "med": 9.0,
+    "q1": 6.0,
+    "q3": 10.0,
+    "lo": 1,
+    "hi": 12
+   },
+   "ratio_on_arrival": {
+    "n": 36,
+    "med": 0.1695262079190651,
+    "q1": 0.030863836045681107,
+    "q3": 1.090981397422388,
+    "lo": 0.009523809523809525,
+    "hi": 2.579081632653061
+   },
+   "wait_turns_arrival_to_prompt": {
+    "n": 36,
+    "med": 5051.5,
+    "q1": 312.25,
+    "q3": 13298.75,
+    "lo": 34,
+    "hi": 20251
+   }
+  },
+  "readiness": {
+   "n": 42,
+   "xl_when_gold_reached_price": {
+    "n": 41,
+    "med": 9.0,
+    "q1": 6.0,
+    "q3": 10.0,
+    "lo": 1,
+    "hi": 12
+   },
+   "xl_at_purchase": {
+    "n": 42,
+    "med": 9.0,
+    "q1": 7.0,
+    "q3": 11.0,
+    "lo": 1,
+    "hi": 18
+   },
+   "turns_ready_before_prompt": {
+    "n": 41,
+    "med": 717.0,
+    "q1": 137.0,
+    "q3": 2367.0,
+    "lo": 1,
+    "hi": 31505
+   },
+   "ready_before_minetown_arrival": 8,
+   "price_per_xl": {
+    "n": 42,
+    "med": 405.0,
+    "q1": 348.5,
+    "q3": 485.0,
+    "lo": 304.0,
+    "hi": 972.0
+   }
+  },
+  "monster_drop_by_monster": [
+   [
+    "leprechaun",
+    49120,
+    125
+   ],
+   [
+    "vampire lady",
+    7393,
+    3
+   ],
+   [
+    "?",
+    6235,
+    6
+   ],
+   [
+    "hill orc",
+    4283,
+    46
+   ],
+   [
+    "gecko",
+    3733,
+    8
+   ],
+   [
+    "large cat",
+    2875,
+    1
+   ],
+   [
+    "wererat",
+    2680,
+    1
+   ],
+   [
+    "forest centaur",
+    2384,
+    2
+   ],
+   [
+    "gnome lord",
+    2295,
+    4
+   ],
+   [
+    "crocodile",
+    2286,
+    1
+   ],
+   [
+    "warg",
+    2196,
+    2
+   ],
+   [
+    "large mimic",
+    2064,
+    2
+   ]
+  ],
+  "purchases_recorded": {
+   "games": 53,
+   "median": 2.0,
+   "mean": 2.8867924528301887,
+   "max": 10,
+   "well_covered_games": 16,
+   "well_covered_median": 4.0
+  },
+  "examples": {
+   "floor gold": {
+    "game": "Prowler|1779657795",
+    "role": "Hea",
+    "t": 17468,
+    "d": 8,
+    "amt": 64,
+    "text": "$ - 64 gold pieces (148 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "monster drop": {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "t": 6302,
+    "d": 5,
+    "amt": 91,
+    "text": "$ - 91 gold pieces.  You hear some noises in the distance.",
+    "mon": "leprechaun",
+    "mines": true
+   },
+   "vault": {
+    "game": "ais523|1777932977",
+    "role": "Val",
+    "t": 1463,
+    "d": 5,
+    "amt": 571,
+    "text": "$ - 571 gold pieces (2038 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "dug out": {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "t": 10039,
+    "d": 11,
+    "amt": 137,
+    "text": "$ - 137 gold pieces (290 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "sale: gems": {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "t": 7972,
+    "d": 3,
+    "amt": 750,
+    "text": "You sold an uncursed aquamarine stone for 750 gold pieces.",
+    "mon": null,
+    "mines": false
+   },
+   "sale: other items": {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "t": 2161,
+    "d": 6,
+    "amt": 100,
+    "text": "You sold an uncursed scroll called 200 KO BATE for 100 gold pieces.",
+    "mon": null,
+    "mines": false
+   },
+   "take-out of own container": {
+    "game": "Yurla|1783871445",
+    "role": "Val",
+    "t": 4300,
+    "d": 3,
+    "amt": 690,
+    "text": "$ - 753 gold pieces.",
+    "mon": null,
+    "mines": false
+   }
+  },
+  "ledger_per_game": [
+   {
+    "game": "Hamfist|1788067153",
+    "role": "Wiz",
+    "t": 3754,
+    "xl": 7,
+    "d": 6,
+    "offer": 2366,
+    "gold_on_hand": 4712,
+    "total_gain": 4884,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1196,
+     "cause not found": 215,
+     "sold: other items": 539,
+     "monster drops, Dlvl 1-4": 417,
+     "floor gold, Dlvl 5+": 50,
+     "vault": 2244,
+     "taken from a stash whose filling was not seen": 223
+    }
+   },
+   {
+    "game": "Katti|1796582249",
+    "role": "Arc",
+    "t": 3945,
+    "xl": 7,
+    "d": 6,
+    "offer": 3066,
+    "gold_on_hand": 4747,
+    "total_gain": 8193,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 84,
+     "monster drops, Dlvl 1-4": 1468,
+     "vault": 1309,
+     "dug out of rock": 30,
+     "cause not found": 3086,
+     "floor gold, Dlvl 5+": 5,
+     "monster drops, Dlvl 5+": 54,
+     "monster drops, Mines": 2157
+    }
+   },
+   {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "t": 14913,
+    "xl": 10,
+    "d": 6,
+    "offer": 3400,
+    "gold_on_hand": 6719,
+    "total_gain": 8020,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 27,
+     "sold: other items": 300,
+     "floor gold, Dlvl 5+": 1929,
+     "monster drops, Dlvl 5+": 2626,
+     "sold: gems": 2844,
+     "monster drops, Mines": 24,
+     "floor gold, Mines": 270
+    }
+   },
+   {
+    "game": "LemurUNC|1795635381",
+    "role": "Wiz",
+    "t": 2310,
+    "xl": 5,
+    "d": 6,
+    "offer": 2000,
+    "gold_on_hand": 5055,
+    "total_gain": 5054,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2986,
+     "monster drops, Dlvl 1-4": 2050,
+     "floor gold, Dlvl 5+": 18
+    }
+   },
+   {
+    "game": "LemurUNC|1797976046",
+    "role": "Sam",
+    "t": 5915,
+    "xl": 8,
+    "d": 10,
+    "offer": 3200,
+    "gold_on_hand": 3288,
+    "total_gain": 13036,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 32,
+     "monster drops, Dlvl 1-4": 10,
+     "monster drops, Dlvl 5+": 256,
+     "sold: other items": 17,
+     "floor gold, Dlvl 5+": 210,
+     "vault": 5456,
+     "taken from a stash whose filling was not seen": 7055
+    }
+   },
+   {
+    "game": "MalcolmMasher|1780142971",
+    "role": "Ran",
+    "t": 11904,
+    "xl": 9,
+    "d": 7,
+    "offer": 2737,
+    "gold_on_hand": 4090,
+    "total_gain": 4666,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2796,
+     "monster drops, Dlvl 5+": 1217,
+     "floor gold, Dlvl 5+": 34,
+     "sold: other items": 354,
+     "cause not found": 65,
+     "monster drops, Dlvl 1-4": 200
+    }
+   },
+   {
+    "game": "MrSnide|1784049158",
+    "role": "Tou",
+    "t": 5286,
+    "xl": 8,
+    "d": 6,
+    "offer": 2800,
+    "gold_on_hand": 4554,
+    "total_gain": 5329,
+    "minetown": true,
+    "sources": {
+     "starting gold": 619,
+     "floor gold, Dlvl 1-4": 15,
+     "cause not found": 110,
+     "monster drops, Dlvl 1-4": 3,
+     "sold: other items": 58,
+     "floor gold, Dlvl 5+": 99,
+     "vault": 4425
+    }
+   },
+   {
+    "game": "Prowler|1779122191",
+    "role": "Tou",
+    "t": 13244,
+    "xl": 9,
+    "d": 6,
+    "offer": 3240,
+    "gold_on_hand": 9306,
+    "total_gain": 10987,
+    "minetown": true,
+    "sources": {
+     "starting gold": 436,
+     "floor gold, Dlvl 1-4": 1005,
+     "floor gold, Dlvl 5+": 488,
+     "monster drops, Dlvl 5+": 2543,
+     "cause not found": 7,
+     "monster drops, Mines": 3576,
+     "floor gold, Mines": 2932
+    }
+   },
+   {
+    "game": "Prowler|1779219028",
+    "role": "Arc",
+    "t": 2352,
+    "xl": 3,
+    "d": 5,
+    "offer": 1464,
+    "gold_on_hand": 2048,
+    "total_gain": 3675,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1102,
+     "sold: gems": 525,
+     "floor gold, Mines": 2048
+    }
+   },
+   {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "t": 8109,
+    "xl": 9,
+    "d": 7,
+    "offer": 2736,
+    "gold_on_hand": 4930,
+    "total_gain": 10749,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 262,
+     "floor gold, Mines": 4935,
+     "monster drops, Dlvl 1-4": 8,
+     "monster drops, Dlvl 5+": 262,
+     "floor gold, Dlvl 5+": 387,
+     "sold: other items": 139,
+     "sold: gems": 4756
+    }
+   },
+   {
+    "game": "Prowler|1779657795",
+    "role": "Hea",
+    "t": 18772,
+    "xl": 11,
+    "d": 11,
+    "offer": 4048,
+    "gold_on_hand": 4863,
+    "total_gain": 14539,
+    "minetown": false,
+    "sources": {
+     "starting gold": 1394,
+     "monster drops, Dlvl 1-4": 1180,
+     "floor gold, Dlvl 1-4": 2262,
+     "monster drops, Mines": 15,
+     "floor gold, Dlvl 5+": 8039,
+     "monster drops, Dlvl 5+": 1649
+    }
+   },
+   {
+    "game": "Prowler|1779748768",
+    "role": "Sam",
+    "t": 12057,
+    "xl": 11,
+    "d": 6,
+    "offer": 3806,
+    "gold_on_hand": 4550,
+    "total_gain": 8601,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 298,
+     "floor gold, Mines": 18,
+     "sold: other items": 1140,
+     "floor gold, Dlvl 5+": 2065,
+     "monster drops, Dlvl 5+": 252,
+     "monster drops, Dlvl 1-4": 66,
+     "sold: gems": 2300,
+     "taken from a stash whose filling was not seen": 2462
+    }
+   },
+   {
+    "game": "Prowler|1780006637",
+    "role": "Val",
+    "t": 15626,
+    "xl": 9,
+    "d": 5,
+    "offer": 4446,
+    "gold_on_hand": 6798,
+    "total_gain": 21785,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 5026,
+     "monster drops, Mines": 2041,
+     "floor gold, Mines": 1863,
+     "monster drops, Dlvl 5+": 393,
+     "floor gold, Dlvl 5+": 4900,
+     "monster drops, Dlvl 1-4": 62,
+     "sold: gems": 7500
+    }
+   },
+   {
+    "game": "Prowler|1780155020",
+    "role": "Wiz",
+    "t": 19087,
+    "xl": 11,
+    "d": 7,
+    "offer": 5456,
+    "gold_on_hand": 6859,
+    "total_gain": 20632,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 351,
+     "cause not found": 35,
+     "monster drops, Dlvl 5+": 612,
+     "floor gold, Dlvl 5+": 1399,
+     "sold: other items": 3501,
+     "sold: gems": 4250,
+     "monster drops, Dlvl 1-4": 33,
+     "floor gold, Mines": 6859,
+     "taken from a stash whose filling was not seen": 3592
+    }
+   },
+   {
+    "game": "Prowler|1780267208",
+    "role": "Rog",
+    "t": 20056,
+    "xl": 11,
+    "d": 5,
+    "offer": 3916,
+    "gold_on_hand": 7630,
+    "total_gain": 17813,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4138,
+     "monster drops, Dlvl 1-4": 237,
+     "cause not found": 1043,
+     "floor gold, Dlvl 5+": 683,
+     "sold: other items": 125,
+     "monster drops, Dlvl 5+": 1916,
+     "dug out of rock": 41,
+     "sold: gems": 2000,
+     "floor gold, Mines": 7630
+    }
+   },
+   {
+    "game": "Prowler|1783672302",
+    "role": "Kni",
+    "t": 6075,
+    "xl": 8,
+    "d": 6,
+    "offer": 2720,
+    "gold_on_hand": 5190,
+    "total_gain": 12393,
+    "minetown": true,
+    "sources": {
+     "starting gold": 8,
+     "floor gold, Dlvl 1-4": 982,
+     "floor gold, Mines": 4303,
+     "monster drops, Dlvl 1-4": 33,
+     "monster drops, Dlvl 5+": 732,
+     "sold: other items": 325,
+     "floor gold, Dlvl 5+": 10,
+     "sold: gems": 6000
+    }
+   },
+   {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "t": 18179,
+    "xl": 11,
+    "d": 6,
+    "offer": 4554,
+    "gold_on_hand": 8942,
+    "total_gain": 18723,
+    "minetown": true,
+    "sources": {
+     "starting gold": 3,
+     "floor gold, Dlvl 1-4": 1381,
+     "monster drops, Dlvl 1-4": 1922,
+     "sold: other items": 535,
+     "monster drops, Dlvl 5+": 5435,
+     "floor gold, Dlvl 5+": 8456,
+     "dug out of rock": 137,
+     "vault": 854
+    }
+   },
+   {
+    "game": "Prowler|1784189499",
+    "role": "Tou",
+    "t": 25053,
+    "xl": 11,
+    "d": 6,
+    "offer": 3432,
+    "gold_on_hand": 10103,
+    "total_gain": 13284,
+    "minetown": true,
+    "sources": {
+     "starting gold": 762,
+     "floor gold, Dlvl 1-4": 66,
+     "monster drops, Dlvl 1-4": 138,
+     "sold: other items": 252,
+     "cause not found": 3,
+     "floor gold, Dlvl 5+": 11153,
+     "monster drops, Dlvl 5+": 910
+    }
+   },
+   {
+    "game": "Prowler|1784742733",
+    "role": "Arc",
+    "t": 10117,
+    "xl": 8,
+    "d": 6,
+    "offer": 3216,
+    "gold_on_hand": 376,
+    "total_gain": 10038,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 178,
+     "monster drops, Dlvl 1-4": 123,
+     "sold: other items": 600,
+     "cause not found": 5192,
+     "floor gold, Dlvl 5+": 745,
+     "monster drops, Dlvl 5+": 1190,
+     "sold: gems": 2000,
+     "monster drops, Mines": 10
+    }
+   },
+   {
+    "game": "Prowler|1785153179",
+    "role": "Hea",
+    "t": 3578,
+    "xl": 1,
+    "d": 7,
+    "offer": 760,
+    "gold_on_hand": 1355,
+    "total_gain": 1413,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1337,
+     "floor gold, Dlvl 1-4": 35,
+     "cause not found": 4,
+     "monster drops, Dlvl 1-4": 3,
+     "monster drops, Mines": 34
+    }
+   },
+   {
+    "game": "Rohain|1788836085",
+    "role": "Hea",
+    "t": 2395,
+    "xl": 1,
+    "d": 8,
+    "offer": 972,
+    "gold_on_hand": 1829,
+    "total_gain": 1940,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1863,
+     "monster drops, Dlvl 1-4": 18,
+     "floor gold, Dlvl 1-4": 55,
+     "cause not found": 4
+    }
+   },
+   {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "t": 17842,
+    "xl": 11,
+    "d": 7,
+    "offer": 7524,
+    "gold_on_hand": 11811,
+    "total_gain": 31565,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 197,
+     "cause not found": 13366,
+     "monster drops, Dlvl 1-4": 25,
+     "floor gold, Dlvl 5+": 6494,
+     "monster drops, Dlvl 5+": 8437,
+     "sold: other items": 10,
+     "dug out of rock": 3036
+    }
+   },
+   {
+    "game": "SlipperyJim|1780167992",
+    "role": "Tou",
+    "t": 7615,
+    "xl": 6,
+    "d": 6,
+    "offer": 2820,
+    "gold_on_hand": 5081,
+    "total_gain": 6003,
+    "minetown": true,
+    "sources": {
+     "starting gold": 794,
+     "floor gold, Dlvl 1-4": 86,
+     "sold: other items": 4899,
+     "floor gold, Dlvl 5+": 48,
+     "cause not found": 7,
+     "floor gold, Mines": 29,
+     "taken from a stash whose filling was not seen": 140
+    }
+   },
+   {
+    "game": "Supper|1784217834",
+    "role": "Cav",
+    "t": 7258,
+    "xl": 9,
+    "d": 14,
+    "offer": 3600,
+    "gold_on_hand": 7469,
+    "total_gain": 8070,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 25,
+     "monster drops, Mines": 18,
+     "sold: other items": 71,
+     "monster drops, Dlvl 5+": 558,
+     "cause not found": 12,
+     "monster drops, Dlvl 1-4": 126,
+     "floor gold, Dlvl 5+": 765,
+     "vault": 5669,
+     "taken from a stash whose filling was not seen": 826
+    }
+   },
+   {
+    "game": "Yurla|1783195263",
+    "role": "Wiz",
+    "t": 18167,
+    "xl": 15,
+    "d": 13,
+    "offer": 6120,
+    "gold_on_hand": 7500,
+    "total_gain": 16321,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2489,
+     "sold: other items": 2743,
+     "floor gold, Dlvl 5+": 2234,
+     "floor gold, Mines": 13,
+     "monster drops, Mines": 53,
+     "monster drops, Dlvl 5+": 2664,
+     "monster drops, Dlvl 1-4": 523,
+     "vault": 1231,
+     "sold: gems": 4275,
+     "taken from a stash whose filling was not seen": 96
+    }
+   },
+   {
+    "game": "Yurla|1783871445",
+    "role": "Val",
+    "t": 17626,
+    "xl": 10,
+    "d": 7,
+    "offer": 4760,
+    "gold_on_hand": 5000,
+    "total_gain": 8032,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1285,
+     "monster drops, Dlvl 5+": 734,
+     "sold: other items": 1126,
+     "monster drops, Dlvl 1-4": 2270,
+     "floor gold, Dlvl 5+": 128,
+     "floor gold, Mines": 41,
+     "sold: gems": 2350,
+     "taken from a stash whose filling was not seen": 98
+    }
+   },
+   {
+    "game": "ais523|1777932977",
+    "role": "Val",
+    "t": 2764,
+    "xl": 6,
+    "d": 6,
+    "offer": 1836,
+    "gold_on_hand": 4037,
+    "total_gain": 4191,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 190,
+     "monster drops, Dlvl 1-4": 3,
+     "vault": 3808,
+     "floor gold, Dlvl 5+": 32,
+     "floor gold, Mines": 158
+    }
+   },
+   {
+    "game": "booboo90|1778529268",
+    "role": "Hea",
+    "t": 3818,
+    "xl": 2,
+    "d": 7,
+    "offer": 1656,
+    "gold_on_hand": 3703,
+    "total_gain": 4034,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1459,
+     "floor gold, Dlvl 1-4": 78,
+     "sold: other items": 2472,
+     "floor gold, Dlvl 5+": 25
+    }
+   },
+   {
+    "game": "bwv|1783649348",
+    "role": "Wiz",
+    "t": 21329,
+    "xl": 12,
+    "d": 7,
+    "offer": 5016,
+    "gold_on_hand": 9286,
+    "total_gain": 12086,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 67,
+     "sold: other items": 400,
+     "floor gold, Mines": 15,
+     "floor gold, Dlvl 5+": 1259,
+     "monster drops, Dlvl 5+": 748,
+     "vault": 9174,
+     "taken from a stash whose filling was not seen": 423
+    }
+   },
+   {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "t": 15517,
+    "xl": 10,
+    "d": 7,
+    "offer": 4200,
+    "gold_on_hand": 6226,
+    "total_gain": 6496,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4378,
+     "monster drops, Dlvl 1-4": 305,
+     "sold: other items": 638,
+     "floor gold, Mines": 325,
+     "monster drops, Dlvl 5+": 244,
+     "dug out of rock": 61,
+     "floor gold, Dlvl 5+": 371,
+     "taken from a stash whose filling was not seen": 174
+    }
+   },
+   {
+    "game": "jdjenk|1795870228",
+    "role": "Kni",
+    "t": 7561,
+    "xl": 9,
+    "d": 7,
+    "offer": 5800,
+    "gold_on_hand": 11313,
+    "total_gain": 11451,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 28,
+     "floor gold, Dlvl 5+": 189,
+     "sold: other items": 55,
+     "floor gold, Mines": 11170,
+     "taken from a stash whose filling was not seen": 9
+    }
+   },
+   {
+    "game": "jdjenk|1797990336",
+    "role": "Wiz",
+    "t": 15122,
+    "xl": 11,
+    "d": 14,
+    "offer": 3543,
+    "gold_on_hand": 5376,
+    "total_gain": 22650,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2879,
+     "floor gold, Mines": 291,
+     "monster drops, Dlvl 5+": 183,
+     "floor gold, Dlvl 5+": 6810,
+     "monster drops, Dlvl 1-4": 30,
+     "vault": 12445,
+     "taken from a stash whose filling was not seen": 12
+    }
+   },
+   {
+    "game": "mvanity|1784233452",
+    "role": "Val",
+    "t": 8335,
+    "xl": 10,
+    "d": 6,
+    "offer": 4240,
+    "gold_on_hand": 6365,
+    "total_gain": 6768,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 18,
+     "sold: other items": 993,
+     "floor gold, Dlvl 5+": 1099,
+     "monster drops, Dlvl 5+": 459,
+     "monster drops, Dlvl 1-4": 4127,
+     "taken from a stash whose filling was not seen": 72
+    }
+   },
+   {
+    "game": "nnnet|1785161421",
+    "role": "Wiz",
+    "t": 1695,
+    "xl": 1,
+    "d": 7,
+    "offer": 384,
+    "gold_on_hand": 494,
+    "total_gain": 780,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 33,
+     "cause not found": 36,
+     "sold: other items": 617,
+     "floor gold, Mines": 94
+    }
+   },
+   {
+    "game": "racquetabuse|1788197512",
+    "role": "Mon",
+    "t": 1097,
+    "xl": 6,
+    "d": 5,
+    "offer": 2952,
+    "gold_on_hand": 3429,
+    "total_gain": 3424,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 10,
+     "floor gold, Mines": 1278,
+     "sold: other items": 608,
+     "taken from a stash whose filling was not seen": 1528
+    }
+   },
+   {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "t": 7214,
+    "xl": 7,
+    "d": 6,
+    "offer": 2800,
+    "gold_on_hand": 4330,
+    "total_gain": 5871,
+    "minetown": true,
+    "sources": {
+     "dug out of rock": 8,
+     "floor gold, Dlvl 1-4": 163,
+     "monster drops, Dlvl 1-4": 63,
+     "floor gold, Dlvl 5+": 2227,
+     "vault": 3254,
+     "sold: other items": 50,
+     "monster drops, Mines": 106
+    }
+   },
+   {
+    "game": "rschaff|1783832013",
+    "role": "Val",
+    "t": 12972,
+    "xl": 10,
+    "d": 5,
+    "offer": 4620,
+    "gold_on_hand": 6181,
+    "total_gain": 6281,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 49,
+     "sold: gems": 10,
+     "floor gold, Dlvl 5+": 512,
+     "monster drops, Dlvl 5+": 545,
+     "monster drops, Dlvl 1-4": 28,
+     "floor gold, Mines": 3540,
+     "taken from a stash whose filling was not seen": 1597
+    }
+   },
+   {
+    "game": "rschaff|1797057246",
+    "role": "Wiz",
+    "t": 9589,
+    "xl": 9,
+    "d": 5,
+    "offer": 3114,
+    "gold_on_hand": 4672,
+    "total_gain": 6599,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 115,
+     "monster drops, Dlvl 1-4": 3156,
+     "sold: other items": 77,
+     "vault": 1784,
+     "monster drops, Dlvl 5+": 183,
+     "floor gold, Dlvl 5+": 212,
+     "dug out of rock": 1072
+    }
+   },
+   {
+    "game": "rschaff|1797944713",
+    "role": "Val",
+    "t": 16443,
+    "xl": 12,
+    "d": 6,
+    "offer": 5952,
+    "gold_on_hand": 15368,
+    "total_gain": 16280,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 42,
+     "monster drops, Mines": 272,
+     "floor gold, Mines": 25,
+     "sold: other items": 1026,
+     "floor gold, Dlvl 5+": 3094,
+     "monster drops, Dlvl 5+": 2129,
+     "vault": 8116,
+     "dug out of rock": 89,
+     "taken from a stash whose filling was not seen": 1487
+    }
+   },
+   {
+    "game": "vikingjs|1784403180",
+    "role": "Arc",
+    "t": 4697,
+    "xl": 2,
+    "d": 7,
+    "offer": 892,
+    "gold_on_hand": 988,
+    "total_gain": 1676,
+    "minetown": true,
+    "sources": {
+     "monster drops, Dlvl 1-4": 10,
+     "floor gold, Dlvl 1-4": 50,
+     "sold: other items": 1367,
+     "floor gold, Mines": 35,
+     "cause not found": 25,
+     "sold: contents of a container": 1,
+     "taken from a stash whose filling was not seen": 188
+    }
+   },
+   {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "t": 4703,
+    "xl": 8,
+    "d": 6,
+    "offer": 3904,
+    "gold_on_hand": 4145,
+    "total_gain": 4212,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 19,
+     "sold: other items": 539,
+     "cause not found": 25,
+     "monster drops, Dlvl 5+": 143,
+     "floor gold, Dlvl 5+": 146,
+     "vault": 3024,
+     "monster drops, Mines": 316
+    }
+   },
+   {
+    "game": "zwarf|1797909298",
+    "role": "Mon",
+    "t": 43752,
+    "xl": 18,
+    "d": 27,
+    "offer": 6840,
+    "gold_on_hand": 9282,
+    "total_gain": 79017,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4008,
+     "monster drops, Dlvl 1-4": 22,
+     "sold: other items": 74,
+     "floor gold, Dlvl 5+": 22377,
+     "monster drops, Dlvl 5+": 39821,
+     "vault": 6655,
+     "cause not found": 5928,
+     "taken from a stash whose filling was not seen": 132
+    }
+   }
+  ]
+ },
+ "ascended": {
+  "n_games_first_purchase_in_unbroken_recording": 29,
+  "n_credit_loop_games_left_out": 2,
+  "n_games": 27,
+  "n_accounts": 12,
+  "gain_total": {
+   "n": 27,
+   "med": 10038.0,
+   "q1": 5937.0,
+   "q3": 15409.5,
+   "lo": 1413,
+   "hi": 79017
+  },
+  "offer": {
+   "n": 27,
+   "med": 3400.0,
+   "q1": 2768.5,
+   "q3": 4587.0,
+   "lo": 760,
+   "hi": 6840
+  },
+  "gold_on_hand_at_prompt": {
+   "n": 27,
+   "med": 5081.0,
+   "q1": 4440.0,
+   "q3": 7565.0,
+   "lo": 376,
+   "hi": 15368
+  },
+  "stash_known_at_prompt": {
+   "n": 27,
+   "med": 951.0,
+   "q1": 0.0,
+   "q3": 3544.5,
+   "lo": 0,
+   "hi": 52027
+  },
+  "turn": {
+   "n": 27,
+   "med": 12972.0,
+   "q1": 7414.5,
+   "q3": 18173.0,
+   "lo": 2352,
+   "hi": 43752
+  },
+  "xl": {
+   "n": 27,
+   "med": 9.0,
+   "q1": 8.0,
+   "q3": 11.0,
+   "lo": 1,
+   "hi": 18
+  },
+  "dlvl": {
+   "n": 27,
+   "med": 6.0,
+   "q1": 6.0,
+   "q3": 7.0,
+   "lo": 5,
+   "hi": 27
+  },
+  "price_s2": {
+   "n": 27,
+   "med": 3360.0,
+   "q1": 2736.0,
+   "q3": 4587.0,
+   "lo": 760,
+   "hi": 6840
+  },
+  "pooled_share": {
+   "floor gold, Dlvl 1-4": {
+    "share": 0.08203545580691037,
+    "lo": 0.04172106709177057,
+    "hi": 0.10783842582898119
+   },
+   "floor gold, Dlvl 5+": {
+    "share": 0.2088167387336554,
+    "lo": 0.1093345060331853,
+    "hi": 0.2385423460419905
+   },
+   "floor gold, Mines": {
+    "share": 0.09983533028943868,
+    "lo": 0.0029443487330296438,
+    "hi": 0.15423618997539856
+   },
+   "monster drops, Mines": {
+    "share": 0.01765017474565439,
+    "lo": 0.0010205291775280136,
+    "hi": 0.02797913921847754
+   },
+   "monster drops, Dlvl 1-4": {
+    "share": 0.028998566337135323,
+    "lo": 0.011146474766129188,
+    "hi": 0.06357654437460096
+   },
+   "monster drops, Dlvl 5+": {
+    "share": 0.19161854203971648,
+    "lo": 0.08970450667397345,
+    "hi": 0.36537001719152606
+   },
+   "vault": {
+    "share": 0.11314133382465555,
+    "lo": 0.04398924014587695,
+    "hi": 0.3219636829555871
+   },
+   "dug out of rock": {
+    "share": 0.003877798953253378,
+    "lo": 4.5951613178541106e-05,
+    "hi": 0.013584298244299244
+   },
+   "loot of a floor chest or box": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.01961066553048405,
+    "lo": 0.006008229715762405,
+    "hi": 0.03664819264229402
+   },
+   "sold: gems": {
+    "share": 0.11172782284763445,
+    "lo": 0.015794632895459192,
+    "hi": 0.1691110522407704
+   },
+   "sold: other items": {
+    "share": 0.05814107472895711,
+    "lo": 0.030490455279702542,
+    "hi": 0.13865463634696873
+   },
+   "sold: contents of a container": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "taken from a stash whose filling was not seen": {
+    "share": 0.028866139646823774,
+    "lo": 0.005350766321520288,
+    "hi": 0.04776185590030441
+   },
+   "cause not found": {
+    "share": 0.03568035651568105,
+    "lo": 0.0016224992302503781,
+    "hi": 0.05162890750390987
+   }
+  },
+  "grouped_share": {
+   "floor gold": 0.39068752483000446,
+   "monster drops": 0.2382672831225062,
+   "vault": 0.11314133382465555,
+   "selling": 0.16986889757659157,
+   "starting gold": 0.01961066553048405,
+   "digging and chests": 0.003877798953253378,
+   "unseen (stash origin, no message)": 0.06454649616250482
+  },
+  "grouped_ci": {
+   "floor gold": {
+    "share": 0.3906875248300044,
+    "lo": 0.2166209560477873,
+    "hi": 0.46594088843040327
+   },
+   "monster drops": {
+    "share": 0.2382672831225062,
+    "lo": 0.1427611245447575,
+    "hi": 0.3800686655124818
+   },
+   "vault": {
+    "share": 0.11314133382465555,
+    "lo": 0.0461639172625215,
+    "hi": 0.32539623392424133
+   },
+   "selling": {
+    "share": 0.16986889757659157,
+    "lo": 0.06700447691255779,
+    "hi": 0.26047893610591183
+   },
+   "starting gold": {
+    "share": 0.01961066553048405,
+    "lo": 0.007342858557945019,
+    "hi": 0.03954131076106862
+   },
+   "digging and chests": {
+    "share": 0.003877798953253378,
+    "lo": 4.787965301041621e-05,
+    "hi": 0.013028306717659413
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.06454649616250482,
+    "lo": 0.03492158397036823,
+    "hi": 0.0734359565422598
+   }
+  },
+  "no_vault_games": 18,
+  "no_vault_grouped": {
+   "floor gold": {
+    "share": 0.4757659405832354,
+    "lo": 0.20101259105007993,
+    "hi": 0.5135684745509355
+   },
+   "monster drops": {
+    "share": 0.14027166634780944,
+    "lo": 0.11781966231057664,
+    "hi": 0.26402245010185726
+   },
+   "vault": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "selling": {
+    "share": 0.27203804422094074,
+    "lo": 0.23399807637780828,
+    "hi": 0.49631171191065454
+   },
+   "starting gold": {
+    "share": 0.03383530569296783,
+    "lo": 0.020466613111713848,
+    "hi": 0.10310310016102459
+   },
+   "digging and chests": {
+    "share": 0.00022411107163355107,
+    "lo": 0.0,
+    "hi": 0.0002640444832564436
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.07786493208341305,
+    "lo": 0.011276897702427985,
+    "hi": 0.09640280384672738
+   }
+  },
+  "place_share": {
+   "Mines (floor gold and monster drops)": {
+    "share": 0.11748550503509307,
+    "lo": 0.005072861412219056,
+    "hi": 0.18427983874144843
+   },
+   "Dlvl 1-4 main dungeon (floor gold and monster drops)": {
+    "share": 0.11103402214404569,
+    "lo": 0.06423889185179749,
+    "hi": 0.15033663853140586
+   },
+   "Dlvl 5 and deeper main dungeon (floor gold and monster drops)": {
+    "share": 0.40043528077337187,
+    "lo": 0.21399022310735244,
+    "hi": 0.5870159963522963
+   },
+   "vault": {
+    "share": 0.11314133382465555,
+    "lo": 0.0449513188576529,
+    "hi": 0.33359749108844255
+   },
+   "sold to shopkeepers": {
+    "share": 0.16986889757659157,
+    "lo": 0.06255736260075606,
+    "hi": 0.2591849545093598
+   },
+   "everything else": {
+    "share": 0.08803496064624225,
+    "lo": 0.05780590718968822,
+    "hi": 0.10512708236602811
+   }
+  },
+  "spending_before_purchase": {
+   "shop purchase": 17492,
+   "dropped": 41433,
+   "unlabelled fall": 49134,
+   "theft (leprechaun/nymph)": 10895,
+   "priest donation": 3881
+  },
+  "internal_moves": {
+   "take-out of own container": 224730,
+   "own dropped gold re-picked": 27079,
+   "gold recovered from a thief": 9181
+  },
+  "per_game": {
+   "floor gold, Dlvl 1-4": {
+    "median_share": 0.027763583716572986,
+    "games_ge_10pct": 7,
+    "games_any": 27
+   },
+   "floor gold, Dlvl 5+": {
+    "median_share": 0.06780728964715006,
+    "games_ge_10pct": 11,
+    "games_any": 25
+   },
+   "floor gold, Mines": {
+    "median_share": 0.0015356265356265355,
+    "games_ge_10pct": 7,
+    "games_any": 16
+   },
+   "monster drops, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 9
+   },
+   "monster drops, Dlvl 1-4": {
+    "median_share": 0.002662793512466715,
+    "games_ge_10pct": 3,
+    "games_any": 20
+   },
+   "monster drops, Dlvl 5+": {
+    "median_share": 0.0618897898394837,
+    "games_ge_10pct": 10,
+    "games_any": 20
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 6,
+    "games_any": 9
+   },
+   "dug out of rock": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 5
+   },
+   "loot of a floor chest or box": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 4,
+    "games_any": 9
+   },
+   "sold: gems": {
+    "median_share": 0.0,
+    "games_ge_10pct": 11,
+    "games_any": 12
+   },
+   "sold: other items": {
+    "median_share": 0.018970189701897018,
+    "games_ge_10pct": 6,
+    "games_any": 20
+   },
+   "sold: contents of a container": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "taken from a stash whose filling was not seen": {
+    "median_share": 0.0,
+    "games_ge_10pct": 3,
+    "games_any": 9
+   },
+   "cause not found": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 10
+   }
+  },
+  "per_game_grouped": {
+   "floor gold": {
+    "median_share": 0.33391548654087094,
+    "games_ge_10pct": 20,
+    "games_any": 27,
+    "games_largest": 10
+   },
+   "monster drops": {
+    "median_share": 0.09122751154274797,
+    "games_ge_10pct": 13,
+    "games_any": 24,
+    "games_largest": 3
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 6,
+    "games_any": 9,
+    "games_largest": 5
+   },
+   "selling": {
+    "median_share": 0.07586798114016288,
+    "games_ge_10pct": 13,
+    "games_any": 23,
+    "games_largest": 7
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 4,
+    "games_any": 9,
+    "games_largest": 1
+   },
+   "digging and chests": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 5,
+    "games_largest": 0
+   },
+   "unseen (stash origin, no message)": {
+    "median_share": 0.0028308563340410475,
+    "games_ge_10pct": 4,
+    "games_any": 16,
+    "games_largest": 1
+   }
+  },
+  "pooled_gold": {
+   "floor gold, Dlvl 1-4": 28496,
+   "floor gold, Dlvl 5+": 72535,
+   "floor gold, Mines": 34679,
+   "monster drops, Mines": 6131,
+   "monster drops, Dlvl 1-4": 10073,
+   "monster drops, Dlvl 5+": 66561,
+   "vault": 39301,
+   "dug out of rock": 1347,
+   "loot of a floor chest or box": 0,
+   "starting gold": 6812,
+   "sold: gems": 38810,
+   "sold: other items": 20196,
+   "sold: contents of a container": 0,
+   "taken from a stash whose filling was not seen": 10027,
+   "cause not found": 12394
+  },
+  "n_games_with_dumplog": 27,
+  "ledger_vs_wealth": {
+   "n": 27,
+   "median_ratio_model_to_wealth": 0.9812974868497955,
+   "within_20pct": 22
+  },
+  "unobserved_turns_before_purchase": {
+   "n": 27,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "lo": 0,
+   "hi": 0
+  },
+  "stash_games": {
+   "any_put": 24,
+   "with_stash_gold_at_prompt": 18
+  },
+  "games_with_vault": 9,
+  "games_vault_label": 9,
+  "milestones_carried": {
+   "Dlvl 2 arrival": {
+    "n": 27,
+    "med": 12.0,
+    "q1": 8.0,
+    "q3": 298.0,
+    "lo": 0,
+    "hi": 1459
+   },
+   "Mines entry": {
+    "n": 27,
+    "med": 31.0,
+    "q1": 20.0,
+    "q3": 348.0,
+    "lo": 3,
+    "hi": 3879
+   },
+   "Minetown arrival": {
+    "n": 24,
+    "med": 76.5,
+    "q1": 23.5,
+    "q3": 360.5,
+    "lo": 0,
+    "hi": 5081
+   },
+   "first purchase prompt": {
+    "n": 27,
+    "med": 5081.0,
+    "q1": 4440.0,
+    "q3": 7565.0,
+    "lo": 376,
+    "hi": 15368
+   }
+  },
+  "milestones_wealth": {
+   "Dlvl 2 arrival": {
+    "n": 27,
+    "med": 12.0,
+    "q1": 8.0,
+    "q3": 298.0,
+    "lo": 0,
+    "hi": 1459
+   },
+   "Mines entry": {
+    "n": 27,
+    "med": 34.0,
+    "q1": 21.5,
+    "q3": 349.0,
+    "lo": 6,
+    "hi": 3879
+   },
+   "Minetown arrival": {
+    "n": 24,
+    "med": 245.5,
+    "q1": 55.75,
+    "q3": 1213.25,
+    "lo": 17,
+    "hi": 5081
+   },
+   "first purchase prompt": {
+    "n": 27,
+    "med": 7789.0,
+    "q1": 4552.0,
+    "q3": 10607.0,
+    "lo": 1355,
+    "hi": 61309
+   }
+  },
+  "price_rows": [
+   {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "group": "ascended",
+    "t_prompt": 14913,
+    "unit2": 336.0,
+    "xl_purchase": 10,
+    "ready_from": 9139,
+    "xl_ready": 9,
+    "d_ready": 5,
+    "minetown_T": 1770,
+    "leave": 2218,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.011904761904761904,
+    "ratio_max_first_visit": 0.1377551020408163,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "MalcolmMasher|1780142971",
+    "role": "Ran",
+    "group": "ascended",
+    "t_prompt": 11904,
+    "unit2": 304.0,
+    "xl_purchase": 9,
+    "ready_from": 11045,
+    "xl_ready": 9,
+    "d_ready": 2,
+    "minetown_T": 7492,
+    "leave": 7858,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.47944078947368424,
+    "ratio_max_first_visit": 0.5419407894736842,
+    "xl_arrival": 8,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "MrSnide|1784049158",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 5285,
+    "unit2": 342.0,
+    "xl_purchase": 8,
+    "ready_from": 4771,
+    "xl_ready": 7,
+    "d_ready": 8,
+    "minetown_T": 5232,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.910609857978279,
+    "ratio_max_first_visit": 1.9022556390977443,
+    "xl_arrival": 7,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "Prowler|1779122191",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 13244,
+    "unit2": 360.0,
+    "xl_purchase": 9,
+    "ready_from": 12922,
+    "xl_ready": 9,
+    "d_ready": 6,
+    "minetown_T": 2341,
+    "leave": 2653,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.2961111111111111,
+    "ratio_max_first_visit": 0.24675925925925926,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779219028",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 2351,
+    "unit2": 488.0,
+    "xl_purchase": 3,
+    "ready_from": 2348,
+    "xl_ready": 3,
+    "d_ready": 5,
+    "minetown_T": 2211,
+    "leave": 2221,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.6564207650273224,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 3,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "group": "ascended",
+    "t_prompt": 8109,
+    "unit2": 304.0,
+    "xl_purchase": 9,
+    "ready_from": 7972,
+    "xl_ready": 9,
+    "d_ready": 3,
+    "minetown_T": 2328,
+    "leave": 2508,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.04824561403508772,
+    "ratio_max_first_visit": 0.00712719298245614,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1779657795",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 18772,
+    "unit2": 368.0,
+    "xl_purchase": 11,
+    "ready_from": 18769,
+    "xl_ready": 11,
+    "d_ready": 11
+   },
+   {
+    "game": "Prowler|1779748768",
+    "role": "Sam",
+    "group": "ascended",
+    "t_prompt": 12057,
+    "unit2": 346.0,
+    "xl_purchase": 11,
+    "ready_from": 12056,
+    "xl_ready": 11,
+    "d_ready": 6,
+    "minetown_T": 2138,
+    "leave": 2863,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.018497109826589597,
+    "ratio_max_first_visit": 0.2056151940545004,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780006637",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 15626,
+    "unit2": 494.0,
+    "xl_purchase": 9,
+    "ready_from": 15346,
+    "xl_ready": 9,
+    "d_ready": 6,
+    "minetown_T": 1860,
+    "leave": 2604,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.011470985155195682,
+    "ratio_max_first_visit": 0.6730769230769231,
+    "xl_arrival": 3,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780155020",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 19087,
+    "unit2": 496.0,
+    "xl_purchase": 11,
+    "ready_from": 18082,
+    "xl_ready": 11,
+    "d_ready": 4,
+    "minetown_T": 4379,
+    "leave": 4956,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.07325268817204302,
+    "ratio_max_first_visit": 0.06418010752688172,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1780267208",
+    "role": "Rog",
+    "group": "ascended",
+    "t_prompt": 20056,
+    "unit2": 356.0,
+    "xl_purchase": 11,
+    "ready_from": 15762,
+    "xl_ready": 10,
+    "d_ready": 7,
+    "minetown_T": 2109,
+    "leave": 2537,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.03089887640449438,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 4,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1783672302",
+    "role": "Kni",
+    "group": "ascended",
+    "t_prompt": 6075,
+    "unit2": 340.0,
+    "xl_purchase": 8,
+    "ready_from": 5727,
+    "xl_ready": 8,
+    "d_ready": 2,
+    "minetown_T": 2819,
+    "leave": 2851,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.03823529411764706,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 18179,
+    "unit2": 414.0,
+    "xl_purchase": 11,
+    "ready_from": 17139,
+    "xl_ready": 11,
+    "d_ready": 8,
+    "minetown_T": 2846,
+    "leave": 3182,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.028019323671497585,
+    "ratio_max_first_visit": 0.03140096618357488,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784189499",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 25052,
+    "unit2": 312.0,
+    "xl_purchase": 11,
+    "ready_from": 23979,
+    "xl_ready": 11,
+    "d_ready": 8,
+    "minetown_T": 4801,
+    "leave": 5974,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.19177350427350429,
+    "ratio_max_first_visit": 0.3189102564102564,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1784742733",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 10117,
+    "unit2": 402.0,
+    "xl_purchase": 8,
+    "ready_from": null,
+    "xl_ready": null,
+    "d_ready": null,
+    "minetown_T": 4426,
+    "leave": 5037,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.35883084577114427,
+    "ratio_max_first_visit": 0.654228855721393,
+    "xl_arrival": 4,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Prowler|1785153179",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 3577,
+    "unit2": 760.0,
+    "xl_purchase": 1,
+    "ready_from": 2,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 3513,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.7828947368421053,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "SlipperyJim|1780167992",
+    "role": "Tou",
+    "group": "ascended",
+    "t_prompt": 7615,
+    "unit2": 470.0,
+    "xl_purchase": 6,
+    "ready_from": 5125,
+    "xl_ready": 5,
+    "d_ready": 4,
+    "minetown_T": 7581,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.80177304964539,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Yurla|1783195263",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 18167,
+    "unit2": 408.0,
+    "xl_purchase": 15,
+    "ready_from": 12483,
+    "xl_ready": 10,
+    "d_ready": 3
+   },
+   {
+    "game": "Yurla|1783871445",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 17626,
+    "unit2": 476.0,
+    "xl_purchase": 10,
+    "ready_from": 12583,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 2808,
+    "leave": 2813,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.09558823529411764,
+    "ratio_max_first_visit": 0.09558823529411764,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "ais523|1777932977",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 2764,
+    "unit2": 306.0,
+    "xl_purchase": 6,
+    "ready_from": 1463,
+    "xl_ready": 4,
+    "d_ready": 5,
+    "minetown_T": 2537,
+    "leave": 2545,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 2.19880174291939,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "booboo90|1778529268",
+    "role": "Hea",
+    "group": "ascended",
+    "t_prompt": 3818,
+    "unit2": 828.0,
+    "xl_purchase": 2,
+    "ready_from": 5,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 3782,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 2.236111111111111,
+    "ratio_max_first_visit": 2.236111111111111,
+    "xl_arrival": 2,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "bwv|1783649348",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 21329,
+    "unit2": 418.0,
+    "xl_purchase": 12,
+    "ready_from": 21020,
+    "xl_ready": 12,
+    "d_ready": 13,
+    "minetown_T": 5518,
+    "leave": 6098,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.030758714969241284,
+    "ratio_max_first_visit": 0.039986329460013674,
+    "xl_arrival": 7,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "group": "ascended",
+    "t_prompt": 7214,
+    "unit2": 388.0,
+    "xl_purchase": 7,
+    "ready_from": 3003,
+    "xl_ready": 3,
+    "d_ready": 2,
+    "minetown_T": 6896,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.9600515463917525,
+    "ratio_max_first_visit": 1.9441580756013745,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "rschaff|1783832013",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 12972,
+    "unit2": 462.0,
+    "xl_purchase": 10,
+    "ready_from": 12895,
+    "xl_ready": 10,
+    "d_ready": 5,
+    "minetown_T": 1931,
+    "leave": 2582,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.009523809523809525,
+    "ratio_max_first_visit": 0.007936507936507936,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "rschaff|1797057246",
+    "role": "Wiz",
+    "group": "ascended",
+    "t_prompt": 9589,
+    "unit2": 346.0,
+    "xl_purchase": 9,
+    "ready_from": 8593,
+    "xl_ready": 9,
+    "d_ready": 5,
+    "minetown_T": 2726,
+    "leave": 3356,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.07109826589595376,
+    "ratio_max_first_visit": 0.059248554913294796,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "rschaff|1797944713",
+    "role": "Val",
+    "group": "ascended",
+    "t_prompt": 16443,
+    "unit2": 496.0,
+    "xl_purchase": 12,
+    "ready_from": 14955,
+    "xl_ready": 10,
+    "d_ready": 11,
+    "minetown_T": 1832,
+    "leave": 2575,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.01646505376344086,
+    "ratio_max_first_visit": 0.18649193548387097,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "zwarf|1797909298",
+    "role": "Mon",
+    "group": "ascended",
+    "t_prompt": 43751,
+    "unit2": 380.0,
+    "xl_purchase": 18,
+    "ready_from": 12246,
+    "xl_ready": 10,
+    "d_ready": 3
+   }
+  ],
+  "first_visit": {
+   "n": 24,
+   "bought_on_first_visit": 5,
+   "had_price_on_arrival": 6,
+   "had_price_at_some_point_first_visit": 3,
+   "first_visit_enough_but_bought_later": 0,
+   "first_visit_short_bought_later": 19,
+   "xl_arrival": {
+    "n": 24,
+    "med": 5.5,
+    "q1": 4.75,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 8
+   },
+   "xl_purchase": {
+    "n": 24,
+    "med": 9.0,
+    "q1": 7.75,
+    "q3": 11.0,
+    "lo": 1,
+    "hi": 12
+   },
+   "ratio_on_arrival": {
+    "n": 24,
+    "med": 0.08442046173308032,
+    "q1": 0.03007386714480536,
+    "q3": 0.9380392579810182,
+    "lo": 0.009523809523809525,
+    "hi": 2.236111111111111
+   },
+   "wait_turns_arrival_to_prompt": {
+    "n": 24,
+    "med": 8391.0,
+    "q1": 295.25,
+    "q3": 14635.25,
+    "lo": 34,
+    "hi": 20251
+   }
+  },
+  "readiness": {
+   "n": 27,
+   "xl_when_gold_reached_price": {
+    "n": 26,
+    "med": 9.0,
+    "q1": 7.25,
+    "q3": 10.0,
+    "lo": 1,
+    "hi": 12
+   },
+   "xl_at_purchase": {
+    "n": 27,
+    "med": 9.0,
+    "q1": 8.0,
+    "q3": 11.0,
+    "lo": 1,
+    "hi": 18
+   },
+   "turns_ready_before_prompt": {
+    "n": 26,
+    "med": 1022.5,
+    "q1": 312.25,
+    "q3": 3753.5,
+    "lo": 1,
+    "hi": 31505
+   },
+   "ready_before_minetown_arrival": 6,
+   "price_per_xl": {
+    "n": 27,
+    "med": 388.0,
+    "q1": 344.0,
+    "q3": 473.0,
+    "lo": 304.0,
+    "hi": 828.0
+   }
+  },
+  "monster_drop_by_monster": [
+   [
+    "leprechaun",
+    48378,
+    120
+   ],
+   [
+    "?",
+    6235,
+    6
+   ],
+   [
+    "gecko",
+    3645,
+    4
+   ],
+   [
+    "hill orc",
+    3205,
+    38
+   ],
+   [
+    "large cat",
+    2875,
+    1
+   ],
+   [
+    "wererat",
+    2680,
+    1
+   ],
+   [
+    "forest centaur",
+    2384,
+    2
+   ],
+   [
+    "crocodile",
+    2286,
+    1
+   ],
+   [
+    "gold golem",
+    1667,
+    10
+   ],
+   [
+    "dingo",
+    1638,
+    1
+   ],
+   [
+    "mountain centaur",
+    1529,
+    1
+   ],
+   [
+    "dwarf",
+    1199,
+    38
+   ]
+  ],
+  "purchases_recorded": {
+   "games": 29,
+   "median": 2.0,
+   "mean": 2.9655172413793105,
+   "max": 7,
+   "well_covered_games": 11,
+   "well_covered_median": 4.0
+  },
+  "examples": {
+   "floor gold": {
+    "game": "MalcolmMasher|1780142971",
+    "role": "Ran",
+    "t": 11086,
+    "d": 2,
+    "amt": 66,
+    "text": "$ - 66 gold pieces (2677 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "monster drop": {
+    "game": "Prowler|1779748768",
+    "role": "Sam",
+    "t": 8021,
+    "d": 6,
+    "amt": 104,
+    "text": "$ - 104 gold pieces.",
+    "mon": "leprechaun",
+    "mines": false
+   },
+   "vault": {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "t": 2335,
+    "d": 4,
+    "amt": 481,
+    "text": "$ - 481 gold pieces (681 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "dug out": {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "t": 10039,
+    "d": 11,
+    "amt": 137,
+    "text": "$ - 137 gold pieces (290 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "sale: gems": {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "t": 7972,
+    "d": 3,
+    "amt": 750,
+    "text": "You sold an uncursed aquamarine stone for 750 gold pieces.",
+    "mon": null,
+    "mines": false
+   },
+   "sale: other items": {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "t": 2161,
+    "d": 6,
+    "amt": 100,
+    "text": "You sold an uncursed scroll called 200 KO BATE for 100 gold pieces.",
+    "mon": null,
+    "mines": false
+   },
+   "take-out of own container": {
+    "game": "Yurla|1783195263",
+    "role": "Wiz",
+    "t": 12481,
+    "d": 3,
+    "amt": 852,
+    "text": "$ - 1645 gold pieces.",
+    "mon": null,
+    "mines": false
+   }
+  },
+  "ledger_per_game": [
+   {
+    "game": "KnightLite|1783995100",
+    "role": "Sam",
+    "t": 14913,
+    "xl": 10,
+    "d": 6,
+    "offer": 3400,
+    "gold_on_hand": 6719,
+    "total_gain": 8020,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 27,
+     "sold: other items": 300,
+     "floor gold, Dlvl 5+": 1929,
+     "monster drops, Dlvl 5+": 2626,
+     "sold: gems": 2844,
+     "monster drops, Mines": 24,
+     "floor gold, Mines": 270
+    }
+   },
+   {
+    "game": "MalcolmMasher|1780142971",
+    "role": "Ran",
+    "t": 11904,
+    "xl": 9,
+    "d": 7,
+    "offer": 2737,
+    "gold_on_hand": 4090,
+    "total_gain": 4666,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2796,
+     "monster drops, Dlvl 5+": 1217,
+     "floor gold, Dlvl 5+": 34,
+     "sold: other items": 354,
+     "cause not found": 65,
+     "monster drops, Dlvl 1-4": 200
+    }
+   },
+   {
+    "game": "MrSnide|1784049158",
+    "role": "Tou",
+    "t": 5286,
+    "xl": 8,
+    "d": 6,
+    "offer": 2800,
+    "gold_on_hand": 4554,
+    "total_gain": 5329,
+    "minetown": true,
+    "sources": {
+     "starting gold": 619,
+     "floor gold, Dlvl 1-4": 15,
+     "cause not found": 110,
+     "monster drops, Dlvl 1-4": 3,
+     "sold: other items": 58,
+     "floor gold, Dlvl 5+": 99,
+     "vault": 4425
+    }
+   },
+   {
+    "game": "Prowler|1779122191",
+    "role": "Tou",
+    "t": 13244,
+    "xl": 9,
+    "d": 6,
+    "offer": 3240,
+    "gold_on_hand": 9306,
+    "total_gain": 10987,
+    "minetown": true,
+    "sources": {
+     "starting gold": 436,
+     "floor gold, Dlvl 1-4": 1005,
+     "floor gold, Dlvl 5+": 488,
+     "monster drops, Dlvl 5+": 2543,
+     "cause not found": 7,
+     "monster drops, Mines": 3576,
+     "floor gold, Mines": 2932
+    }
+   },
+   {
+    "game": "Prowler|1779219028",
+    "role": "Arc",
+    "t": 2352,
+    "xl": 3,
+    "d": 5,
+    "offer": 1464,
+    "gold_on_hand": 2048,
+    "total_gain": 3675,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1102,
+     "sold: gems": 525,
+     "floor gold, Mines": 2048
+    }
+   },
+   {
+    "game": "Prowler|1779578229",
+    "role": "Bar",
+    "t": 8109,
+    "xl": 9,
+    "d": 7,
+    "offer": 2736,
+    "gold_on_hand": 4930,
+    "total_gain": 10749,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 262,
+     "floor gold, Mines": 4935,
+     "monster drops, Dlvl 1-4": 8,
+     "monster drops, Dlvl 5+": 262,
+     "floor gold, Dlvl 5+": 387,
+     "sold: other items": 139,
+     "sold: gems": 4756
+    }
+   },
+   {
+    "game": "Prowler|1779657795",
+    "role": "Hea",
+    "t": 18772,
+    "xl": 11,
+    "d": 11,
+    "offer": 4048,
+    "gold_on_hand": 4863,
+    "total_gain": 14539,
+    "minetown": false,
+    "sources": {
+     "starting gold": 1394,
+     "monster drops, Dlvl 1-4": 1180,
+     "floor gold, Dlvl 1-4": 2262,
+     "monster drops, Mines": 15,
+     "floor gold, Dlvl 5+": 8039,
+     "monster drops, Dlvl 5+": 1649
+    }
+   },
+   {
+    "game": "Prowler|1779748768",
+    "role": "Sam",
+    "t": 12057,
+    "xl": 11,
+    "d": 6,
+    "offer": 3806,
+    "gold_on_hand": 4550,
+    "total_gain": 8601,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 298,
+     "floor gold, Mines": 18,
+     "sold: other items": 1140,
+     "floor gold, Dlvl 5+": 2065,
+     "monster drops, Dlvl 5+": 252,
+     "monster drops, Dlvl 1-4": 66,
+     "sold: gems": 2300,
+     "taken from a stash whose filling was not seen": 2462
+    }
+   },
+   {
+    "game": "Prowler|1780006637",
+    "role": "Val",
+    "t": 15626,
+    "xl": 9,
+    "d": 5,
+    "offer": 4446,
+    "gold_on_hand": 6798,
+    "total_gain": 21785,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 5026,
+     "monster drops, Mines": 2041,
+     "floor gold, Mines": 1863,
+     "monster drops, Dlvl 5+": 393,
+     "floor gold, Dlvl 5+": 4900,
+     "monster drops, Dlvl 1-4": 62,
+     "sold: gems": 7500
+    }
+   },
+   {
+    "game": "Prowler|1780155020",
+    "role": "Wiz",
+    "t": 19087,
+    "xl": 11,
+    "d": 7,
+    "offer": 5456,
+    "gold_on_hand": 6859,
+    "total_gain": 20632,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 351,
+     "cause not found": 35,
+     "monster drops, Dlvl 5+": 612,
+     "floor gold, Dlvl 5+": 1399,
+     "sold: other items": 3501,
+     "sold: gems": 4250,
+     "monster drops, Dlvl 1-4": 33,
+     "floor gold, Mines": 6859,
+     "taken from a stash whose filling was not seen": 3592
+    }
+   },
+   {
+    "game": "Prowler|1780267208",
+    "role": "Rog",
+    "t": 20056,
+    "xl": 11,
+    "d": 5,
+    "offer": 3916,
+    "gold_on_hand": 7630,
+    "total_gain": 17813,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4138,
+     "monster drops, Dlvl 1-4": 237,
+     "cause not found": 1043,
+     "floor gold, Dlvl 5+": 683,
+     "sold: other items": 125,
+     "monster drops, Dlvl 5+": 1916,
+     "dug out of rock": 41,
+     "sold: gems": 2000,
+     "floor gold, Mines": 7630
+    }
+   },
+   {
+    "game": "Prowler|1783672302",
+    "role": "Kni",
+    "t": 6075,
+    "xl": 8,
+    "d": 6,
+    "offer": 2720,
+    "gold_on_hand": 5190,
+    "total_gain": 12393,
+    "minetown": true,
+    "sources": {
+     "starting gold": 8,
+     "floor gold, Dlvl 1-4": 982,
+     "floor gold, Mines": 4303,
+     "monster drops, Dlvl 1-4": 33,
+     "monster drops, Dlvl 5+": 732,
+     "sold: other items": 325,
+     "floor gold, Dlvl 5+": 10,
+     "sold: gems": 6000
+    }
+   },
+   {
+    "game": "Prowler|1784030302",
+    "role": "Wiz",
+    "t": 18179,
+    "xl": 11,
+    "d": 6,
+    "offer": 4554,
+    "gold_on_hand": 8942,
+    "total_gain": 18723,
+    "minetown": true,
+    "sources": {
+     "starting gold": 3,
+     "floor gold, Dlvl 1-4": 1381,
+     "monster drops, Dlvl 1-4": 1922,
+     "sold: other items": 535,
+     "monster drops, Dlvl 5+": 5435,
+     "floor gold, Dlvl 5+": 8456,
+     "dug out of rock": 137,
+     "vault": 854
+    }
+   },
+   {
+    "game": "Prowler|1784189499",
+    "role": "Tou",
+    "t": 25053,
+    "xl": 11,
+    "d": 6,
+    "offer": 3432,
+    "gold_on_hand": 10103,
+    "total_gain": 13284,
+    "minetown": true,
+    "sources": {
+     "starting gold": 762,
+     "floor gold, Dlvl 1-4": 66,
+     "monster drops, Dlvl 1-4": 138,
+     "sold: other items": 252,
+     "cause not found": 3,
+     "floor gold, Dlvl 5+": 11153,
+     "monster drops, Dlvl 5+": 910
+    }
+   },
+   {
+    "game": "Prowler|1784742733",
+    "role": "Arc",
+    "t": 10117,
+    "xl": 8,
+    "d": 6,
+    "offer": 3216,
+    "gold_on_hand": 376,
+    "total_gain": 10038,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 178,
+     "monster drops, Dlvl 1-4": 123,
+     "sold: other items": 600,
+     "cause not found": 5192,
+     "floor gold, Dlvl 5+": 745,
+     "monster drops, Dlvl 5+": 1190,
+     "sold: gems": 2000,
+     "monster drops, Mines": 10
+    }
+   },
+   {
+    "game": "Prowler|1785153179",
+    "role": "Hea",
+    "t": 3578,
+    "xl": 1,
+    "d": 7,
+    "offer": 760,
+    "gold_on_hand": 1355,
+    "total_gain": 1413,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1337,
+     "floor gold, Dlvl 1-4": 35,
+     "cause not found": 4,
+     "monster drops, Dlvl 1-4": 3,
+     "monster drops, Mines": 34
+    }
+   },
+   {
+    "game": "SlipperyJim|1780167992",
+    "role": "Tou",
+    "t": 7615,
+    "xl": 6,
+    "d": 6,
+    "offer": 2820,
+    "gold_on_hand": 5081,
+    "total_gain": 6003,
+    "minetown": true,
+    "sources": {
+     "starting gold": 794,
+     "floor gold, Dlvl 1-4": 86,
+     "sold: other items": 4899,
+     "floor gold, Dlvl 5+": 48,
+     "cause not found": 7,
+     "floor gold, Mines": 29,
+     "taken from a stash whose filling was not seen": 140
+    }
+   },
+   {
+    "game": "Yurla|1783195263",
+    "role": "Wiz",
+    "t": 18167,
+    "xl": 15,
+    "d": 13,
+    "offer": 6120,
+    "gold_on_hand": 7500,
+    "total_gain": 16321,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2489,
+     "sold: other items": 2743,
+     "floor gold, Dlvl 5+": 2234,
+     "floor gold, Mines": 13,
+     "monster drops, Mines": 53,
+     "monster drops, Dlvl 5+": 2664,
+     "monster drops, Dlvl 1-4": 523,
+     "vault": 1231,
+     "sold: gems": 4275,
+     "taken from a stash whose filling was not seen": 96
+    }
+   },
+   {
+    "game": "Yurla|1783871445",
+    "role": "Val",
+    "t": 17626,
+    "xl": 10,
+    "d": 7,
+    "offer": 4760,
+    "gold_on_hand": 5000,
+    "total_gain": 8032,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1285,
+     "monster drops, Dlvl 5+": 734,
+     "sold: other items": 1126,
+     "monster drops, Dlvl 1-4": 2270,
+     "floor gold, Dlvl 5+": 128,
+     "floor gold, Mines": 41,
+     "sold: gems": 2350,
+     "taken from a stash whose filling was not seen": 98
+    }
+   },
+   {
+    "game": "ais523|1777932977",
+    "role": "Val",
+    "t": 2764,
+    "xl": 6,
+    "d": 6,
+    "offer": 1836,
+    "gold_on_hand": 4037,
+    "total_gain": 4191,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 190,
+     "monster drops, Dlvl 1-4": 3,
+     "vault": 3808,
+     "floor gold, Dlvl 5+": 32,
+     "floor gold, Mines": 158
+    }
+   },
+   {
+    "game": "booboo90|1778529268",
+    "role": "Hea",
+    "t": 3818,
+    "xl": 2,
+    "d": 7,
+    "offer": 1656,
+    "gold_on_hand": 3703,
+    "total_gain": 4034,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1459,
+     "floor gold, Dlvl 1-4": 78,
+     "sold: other items": 2472,
+     "floor gold, Dlvl 5+": 25
+    }
+   },
+   {
+    "game": "bwv|1783649348",
+    "role": "Wiz",
+    "t": 21329,
+    "xl": 12,
+    "d": 7,
+    "offer": 5016,
+    "gold_on_hand": 9286,
+    "total_gain": 12086,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 67,
+     "sold: other items": 400,
+     "floor gold, Mines": 15,
+     "floor gold, Dlvl 5+": 1259,
+     "monster drops, Dlvl 5+": 748,
+     "vault": 9174,
+     "taken from a stash whose filling was not seen": 423
+    }
+   },
+   {
+    "game": "relapseVIII|1779642880",
+    "role": "Arc",
+    "t": 7214,
+    "xl": 7,
+    "d": 6,
+    "offer": 2800,
+    "gold_on_hand": 4330,
+    "total_gain": 5871,
+    "minetown": true,
+    "sources": {
+     "dug out of rock": 8,
+     "floor gold, Dlvl 1-4": 163,
+     "monster drops, Dlvl 1-4": 63,
+     "floor gold, Dlvl 5+": 2227,
+     "vault": 3254,
+     "sold: other items": 50,
+     "monster drops, Mines": 106
+    }
+   },
+   {
+    "game": "rschaff|1783832013",
+    "role": "Val",
+    "t": 12972,
+    "xl": 10,
+    "d": 5,
+    "offer": 4620,
+    "gold_on_hand": 6181,
+    "total_gain": 6281,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 49,
+     "sold: gems": 10,
+     "floor gold, Dlvl 5+": 512,
+     "monster drops, Dlvl 5+": 545,
+     "monster drops, Dlvl 1-4": 28,
+     "floor gold, Mines": 3540,
+     "taken from a stash whose filling was not seen": 1597
+    }
+   },
+   {
+    "game": "rschaff|1797057246",
+    "role": "Wiz",
+    "t": 9589,
+    "xl": 9,
+    "d": 5,
+    "offer": 3114,
+    "gold_on_hand": 4672,
+    "total_gain": 6599,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 115,
+     "monster drops, Dlvl 1-4": 3156,
+     "sold: other items": 77,
+     "vault": 1784,
+     "monster drops, Dlvl 5+": 183,
+     "floor gold, Dlvl 5+": 212,
+     "dug out of rock": 1072
+    }
+   },
+   {
+    "game": "rschaff|1797944713",
+    "role": "Val",
+    "t": 16443,
+    "xl": 12,
+    "d": 6,
+    "offer": 5952,
+    "gold_on_hand": 15368,
+    "total_gain": 16280,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 42,
+     "monster drops, Mines": 272,
+     "floor gold, Mines": 25,
+     "sold: other items": 1026,
+     "floor gold, Dlvl 5+": 3094,
+     "monster drops, Dlvl 5+": 2129,
+     "vault": 8116,
+     "dug out of rock": 89,
+     "taken from a stash whose filling was not seen": 1487
+    }
+   },
+   {
+    "game": "zwarf|1797909298",
+    "role": "Mon",
+    "t": 43752,
+    "xl": 18,
+    "d": 27,
+    "offer": 6840,
+    "gold_on_hand": 9282,
+    "total_gain": 79017,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4008,
+     "monster drops, Dlvl 1-4": 22,
+     "sold: other items": 74,
+     "floor gold, Dlvl 5+": 22377,
+     "monster drops, Dlvl 5+": 39821,
+     "vault": 6655,
+     "cause not found": 5928,
+     "taken from a stash whose filling was not seen": 132
+    }
+   }
+  ]
+ },
+ "near": {
+  "n_games_first_purchase_in_unbroken_recording": 22,
+  "n_credit_loop_games_left_out": 7,
+  "n_games": 15,
+  "n_accounts": 12,
+  "gain_total": {
+   "n": 15,
+   "med": 6496.0,
+   "q1": 3818.0,
+   "q3": 9822.0,
+   "lo": 780,
+   "hi": 31565
+  },
+  "offer": {
+   "n": 15,
+   "med": 3200.0,
+   "q1": 2183.0,
+   "q3": 4052.0,
+   "lo": 384,
+   "hi": 7524
+  },
+  "gold_on_hand_at_prompt": {
+   "n": 15,
+   "med": 4747.0,
+   "q1": 3358.5,
+   "q3": 6295.5,
+   "lo": 494,
+   "hi": 11811
+  },
+  "stash_known_at_prompt": {
+   "n": 15,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 5.0,
+   "lo": 0,
+   "hi": 11653
+  },
+  "turn": {
+   "n": 15,
+   "med": 4703.0,
+   "q1": 3074.5,
+   "q3": 7948.0,
+   "lo": 1097,
+   "hi": 17842
+  },
+  "xl": {
+   "n": 15,
+   "med": 8.0,
+   "q1": 5.5,
+   "q3": 9.5,
+   "lo": 1,
+   "hi": 11
+  },
+  "dlvl": {
+   "n": 15,
+   "med": 7.0,
+   "q1": 6.0,
+   "q3": 7.5,
+   "lo": 5,
+   "hi": 14
+  },
+  "price_s2": {
+   "n": 15,
+   "med": 3200.0,
+   "q1": 2163.0,
+   "q3": 4052.0,
+   "lo": 384,
+   "hi": 7524
+  },
+  "pooled_share": {
+   "floor gold, Dlvl 1-4": {
+    "share": 0.09208980099693546,
+    "lo": 0.03539184601517399,
+    "hi": 0.17576852851009814
+   },
+   "floor gold, Dlvl 5+": {
+    "share": 0.12409465510487792,
+    "lo": 0.04142162840950762,
+    "hi": 0.1675486824412642
+   },
+   "floor gold, Mines": {
+    "share": 0.10132950329879646,
+    "lo": 0.004194507875951132,
+    "hi": 0.21190480626298971
+   },
+   "monster drops, Mines": {
+    "share": 0.019132251399780337,
+    "lo": 0.00012537933540104275,
+    "hi": 0.058503556323447066
+   },
+   "monster drops, Dlvl 1-4": {
+    "share": 0.06594520695243435,
+    "lo": 0.017552283837004003,
+    "hi": 0.15299336999850843
+   },
+   "monster drops, Dlvl 5+": {
+    "share": 0.0793708092996106,
+    "lo": 0.012745453945855436,
+    "hi": 0.15673451268967353
+   },
+   "vault": {
+    "share": 0.23154555718553907,
+    "lo": 0.10055025294328854,
+    "hi": 0.3671778246108252
+   },
+   "dug out of rock": {
+    "share": 0.024017081544405103,
+    "lo": 0.0002524518866381865,
+    "hi": 0.05262577681679524
+   },
+   "loot of a floor chest or box": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.014308865659490473,
+    "lo": 0.0,
+    "hi": 0.031870375151776605
+   },
+   "sold: gems": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "sold: other items": {
+    "share": 0.041889722655319934,
+    "lo": 0.017142054051465953,
+    "hi": 0.09905283813932324
+   },
+   "sold: contents of a container": {
+    "share": 7.68055054186284e-06,
+    "lo": 0.0,
+    "hi": 3.0285894098594975e-05
+   },
+   "taken from a stash whose filling was not seen": {
+    "share": 0.07747371331577048,
+    "lo": 0.011859951697917879,
+    "hi": 0.18476123318505744
+   },
+   "cause not found": {
+    "share": 0.12879515203649797,
+    "lo": 0.0033032647186556014,
+    "hi": 0.255545563242317
+   }
+  },
+  "grouped_share": {
+   "floor gold": 0.31751395940060984,
+   "monster drops": 0.1644482676518253,
+   "vault": 0.23154555718553907,
+   "selling": 0.0418974032058618,
+   "starting gold": 0.014308865659490473,
+   "digging and chests": 0.024017081544405103,
+   "unseen (stash origin, no message)": 0.20626886535226846
+  },
+  "grouped_ci": {
+   "floor gold": {
+    "share": 0.31751395940060984,
+    "lo": 0.15817731782807565,
+    "hi": 0.4696097942291096
+   },
+   "monster drops": {
+    "share": 0.16444826765182527,
+    "lo": 0.07300675391376117,
+    "hi": 0.27573449665464694
+   },
+   "vault": {
+    "share": 0.23154555718553907,
+    "lo": 0.10371103808646628,
+    "hi": 0.36400391340732996
+   },
+   "selling": {
+    "share": 0.0418974032058618,
+    "lo": 0.017962626486447034,
+    "hi": 0.09909875429472452
+   },
+   "starting gold": {
+    "share": 0.014308865659490473,
+    "lo": 0.0,
+    "hi": 0.03216156190575275
+   },
+   "digging and chests": {
+    "share": 0.024017081544405103,
+    "lo": 0.00027899523893772115,
+    "hi": 0.052924837606865935
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.20626886535226846,
+    "lo": 0.0744929522884797,
+    "hi": 0.3300190406552486
+   }
+  },
+  "no_vault_games": 9,
+  "no_vault_grouped": {
+   "floor gold": {
+    "share": 0.4168667032998814,
+    "lo": 0.23309170325968262,
+    "hi": 0.7427766629752546
+   },
+   "monster drops": {
+    "share": 0.2266680163114209,
+    "lo": 0.1014790581922379,
+    "hi": 0.3455445016724833
+   },
+   "vault": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "selling": {
+    "share": 0.0620209966162478,
+    "lo": 0.020034246575342467,
+    "hi": 0.17740699934846163
+   },
+   "starting gold": {
+    "share": 0.026939873326199498,
+    "lo": 0.0,
+    "hi": 0.044839740372102525
+   },
+   "digging and chests": {
+    "share": 0.04478410504092316,
+    "lo": 0.0,
+    "hi": 0.07333038122458838
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.22272030540532725,
+    "lo": 0.014886721393640763,
+    "hi": 0.3407105179742679
+   }
+  },
+  "place_share": {
+   "Mines (floor gold and monster drops)": {
+    "share": 0.1204617546985768,
+    "lo": 0.01836082640835081,
+    "hi": 0.2260874125712302
+   },
+   "Dlvl 1-4 main dungeon (floor gold and monster drops)": {
+    "share": 0.1580350079493698,
+    "lo": 0.0759668129740251,
+    "hi": 0.2926304975346275
+   },
+   "Dlvl 5 and deeper main dungeon (floor gold and monster drops)": {
+    "share": 0.2034654644044885,
+    "lo": 0.06640737573942797,
+    "hi": 0.30580048072221233
+   },
+   "vault": {
+    "share": 0.23154555718553907,
+    "lo": 0.10610679737163917,
+    "hi": 0.36473923453257356
+   },
+   "sold to shopkeepers": {
+    "share": 0.0418974032058618,
+    "lo": 0.017303198193556264,
+    "hi": 0.0980819986166998
+   },
+   "everything else": {
+    "share": 0.24459481255616403,
+    "lo": 0.07566467885071033,
+    "hi": 0.4010623140621836
+   }
+  },
+  "spending_before_purchase": {
+   "shop purchase": 2715,
+   "unlabelled fall": 27700,
+   "priest donation": 3202,
+   "dropped": 2754,
+   "theft (leprechaun/nymph)": 5529
+  },
+  "internal_moves": {
+   "take-out of own container": 50731,
+   "own dropped gold re-picked": 2566,
+   "gold recovered from a thief": 64
+  },
+  "per_game": {
+   "floor gold, Dlvl 1-4": {
+    "median_share": 0.010252654705236177,
+    "games_ge_10pct": 4,
+    "games_any": 15
+   },
+   "floor gold, Dlvl 5+": {
+    "median_share": 0.016109235961951518,
+    "games_ge_10pct": 3,
+    "games_any": 11
+   },
+   "floor gold, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 3,
+    "games_any": 6
+   },
+   "monster drops, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 3
+   },
+   "monster drops, Dlvl 1-4": {
+    "median_share": 0.0059665871121718375,
+    "games_ge_10pct": 3,
+    "games_any": 11
+   },
+   "monster drops, Dlvl 5+": {
+    "median_share": 0.006590992310508971,
+    "games_ge_10pct": 1,
+    "games_any": 8
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 6,
+    "games_any": 6
+   },
+   "dug out of rock": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 3
+   },
+   "loot of a floor chest or box": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 1
+   },
+   "sold: gems": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "sold: other items": {
+    "median_share": 0.008798017348203221,
+    "games_ge_10pct": 6,
+    "games_any": 11
+   },
+   "sold: contents of a container": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   },
+   "taken from a stash whose filling was not seen": {
+    "median_share": 0.0007859575582918522,
+    "games_ge_10pct": 4,
+    "games_any": 9
+   },
+   "cause not found": {
+    "median_share": 0.001486988847583643,
+    "games_ge_10pct": 2,
+    "games_any": 8
+   }
+  },
+  "per_game_grouped": {
+   "floor gold": {
+    "median_share": 0.16504137115839243,
+    "games_ge_10pct": 9,
+    "games_any": 15,
+    "games_largest": 3
+   },
+   "monster drops": {
+    "median_share": 0.08451354679802955,
+    "games_ge_10pct": 5,
+    "games_any": 12,
+    "games_largest": 2
+   },
+   "vault": {
+    "median_share": 0.0,
+    "games_ge_10pct": 6,
+    "games_any": 6,
+    "games_largest": 4
+   },
+   "selling": {
+    "median_share": 0.008798017348203221,
+    "games_ge_10pct": 6,
+    "games_any": 11,
+    "games_largest": 2
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 1,
+    "games_any": 1,
+    "games_largest": 1
+   },
+   "digging and chests": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 3,
+    "games_largest": 0
+   },
+   "unseen (stash origin, no message)": {
+    "median_share": 0.046153846153846156,
+    "games_ge_10pct": 6,
+    "games_any": 14,
+    "games_largest": 3
+   }
+  },
+  "pooled_gold": {
+   "floor gold, Dlvl 1-4": 11990,
+   "floor gold, Dlvl 5+": 16157,
+   "floor gold, Mines": 13193,
+   "monster drops, Mines": 2491,
+   "monster drops, Dlvl 1-4": 8586,
+   "monster drops, Dlvl 5+": 10334,
+   "vault": 30147,
+   "dug out of rock": 3127,
+   "loot of a floor chest or box": 0,
+   "starting gold": 1863,
+   "sold: gems": 0,
+   "sold: other items": 5454,
+   "sold: contents of a container": 1,
+   "taken from a stash whose filling was not seen": 10087,
+   "cause not found": 16769
+  },
+  "n_games_with_dumplog": 11,
+  "ledger_vs_wealth": {
+   "n": 15,
+   "median_ratio_model_to_wealth": 0.9998021760633037,
+   "within_20pct": 14
+  },
+  "unobserved_turns_before_purchase": {
+   "n": 15,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "lo": 0,
+   "hi": 0
+  },
+  "stash_games": {
+   "any_put": 10,
+   "with_stash_gold_at_prompt": 4
+  },
+  "games_with_vault": 5,
+  "games_vault_label": 6,
+  "milestones_carried": {
+   "Dlvl 2 arrival": {
+    "n": 15,
+    "med": 12.0,
+    "q1": 7.0,
+    "q3": 17.0,
+    "lo": 0,
+    "hi": 1863
+   },
+   "Mines entry": {
+    "n": 15,
+    "med": 95.0,
+    "q1": 41.0,
+    "q3": 771.0,
+    "lo": 0,
+    "hi": 5055
+   },
+   "Minetown arrival": {
+    "n": 12,
+    "med": 501.5,
+    "q1": 83.25,
+    "q3": 1890.75,
+    "lo": 0,
+    "hi": 5055
+   },
+   "first purchase prompt": {
+    "n": 15,
+    "med": 4747.0,
+    "q1": 3358.5,
+    "q3": 6295.5,
+    "lo": 494,
+    "hi": 11811
+   }
+  },
+  "milestones_wealth": {
+   "Dlvl 2 arrival": {
+    "n": 15,
+    "med": 12.0,
+    "q1": 7.0,
+    "q3": 17.0,
+    "lo": 0,
+    "hi": 1863
+   },
+   "Mines entry": {
+    "n": 15,
+    "med": 95.0,
+    "q1": 41.0,
+    "q3": 771.0,
+    "lo": 3,
+    "hi": 5055
+   },
+   "Minetown arrival": {
+    "n": 12,
+    "med": 958.0,
+    "q1": 139.75,
+    "q3": 2094.25,
+    "lo": 30,
+    "hi": 5055
+   },
+   "first purchase prompt": {
+    "n": 15,
+    "med": 4747.0,
+    "q1": 3358.5,
+    "q3": 6917.0,
+    "lo": 494,
+    "hi": 17029
+   }
+  },
+  "price_rows": [
+   {
+    "game": "Hamfist|1788067153",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 3753,
+    "unit2": 338.0,
+    "xl_purchase": 7,
+    "ready_from": 3499,
+    "xl_ready": 7,
+    "d_ready": 5,
+    "minetown_T": 2681,
+    "leave": 2836,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.059664694280079,
+    "ratio_max_first_visit": 1.1572978303747534,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "Katti|1796582249",
+    "role": "Arc",
+    "group": "near",
+    "t_prompt": 3944,
+    "unit2": 438.0,
+    "xl_purchase": 7,
+    "ready_from": 3919,
+    "xl_ready": 7,
+    "d_ready": 6,
+    "minetown_T": 1529,
+    "leave": 1541,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.1849315068493151,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 4,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "LemurUNC|1795635381",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 2309,
+    "unit2": 392.0,
+    "xl_purchase": 5,
+    "ready_from": 425,
+    "xl_ready": 2,
+    "d_ready": 3,
+    "minetown_T": 2014,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 2.579081632653061,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 5,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "LemurUNC|1797976046",
+    "role": "Sam",
+    "group": "near",
+    "t_prompt": 5914,
+    "unit2": 400.0,
+    "xl_purchase": 8,
+    "ready_from": 5913,
+    "xl_ready": 8,
+    "d_ready": 10
+   },
+   {
+    "game": "Rohain|1788836085",
+    "role": "Hea",
+    "group": "near",
+    "t_prompt": 2394,
+    "unit2": 972.0,
+    "xl_purchase": 1,
+    "ready_from": 27,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 2284,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.881687242798354,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "group": "near",
+    "t_prompt": 17842,
+    "unit2": 684.0,
+    "xl_purchase": 11,
+    "ready_from": 17841,
+    "xl_ready": 11,
+    "d_ready": 7,
+    "minetown_T": 3942,
+    "leave": 4196,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.06262183235867447,
+    "ratio_max_first_visit": 0.055311890838206625,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Supper|1784217834",
+    "role": "Cav",
+    "group": "near",
+    "t_prompt": 7258,
+    "unit2": 366.0,
+    "xl_purchase": 9,
+    "ready_from": 6541,
+    "xl_ready": 8,
+    "d_ready": 10
+   },
+   {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "group": "near",
+    "t_prompt": 15517,
+    "unit2": 420.0,
+    "xl_purchase": 10,
+    "ready_from": 13590,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 5848,
+    "leave": 6478,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.14727891156462586,
+    "ratio_max_first_visit": 0.16101190476190477,
+    "xl_arrival": 7,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "jdjenk|1795870228",
+    "role": "Kni",
+    "group": "near",
+    "t_prompt": 7561,
+    "unit2": 644.0,
+    "xl_purchase": 9,
+    "ready_from": 7434,
+    "xl_ready": 9,
+    "d_ready": 7,
+    "minetown_T": 7082,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.026397515527950312,
+    "ratio_max_first_visit": 1.9535886818495514,
+    "xl_arrival": 9,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "jdjenk|1797990336",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 15120,
+    "unit2": 322.0,
+    "xl_purchase": 11,
+    "ready_from": 12051,
+    "xl_ready": 10,
+    "d_ready": 9
+   },
+   {
+    "game": "mvanity|1784233452",
+    "role": "Val",
+    "group": "near",
+    "t_prompt": 8335,
+    "unit2": 424.0,
+    "xl_purchase": 10,
+    "ready_from": 7657,
+    "xl_ready": 10,
+    "d_ready": 4,
+    "minetown_T": 1833,
+    "leave": 2069,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.01179245283018868,
+    "ratio_max_first_visit": 0.06502695417789757,
+    "xl_arrival": 6,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "nnnet|1785161421",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 1694,
+    "unit2": 384.0,
+    "xl_purchase": 1,
+    "ready_from": 1420,
+    "xl_ready": 1,
+    "d_ready": 7,
+    "minetown_T": 879,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.0859375,
+    "ratio_max_first_visit": 1.2864583333333333,
+    "xl_arrival": 1,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "racquetabuse|1788197512",
+    "role": "Mon",
+    "group": "near",
+    "t_prompt": 1097,
+    "unit2": 492.0,
+    "xl_purchase": 6,
+    "ready_from": 1080,
+    "xl_ready": 6,
+    "d_ready": 5,
+    "minetown_T": 807,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 0.6028455284552846,
+    "ratio_max_first_visit": 1.1951219512195121,
+    "xl_arrival": 5,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "vikingjs|1784403180",
+    "role": "Arc",
+    "group": "near",
+    "t_prompt": 4697,
+    "unit2": 446.0,
+    "xl_purchase": 2,
+    "ready_from": 4521,
+    "xl_ready": 2,
+    "d_ready": 7,
+    "minetown_T": 3351,
+    "leave": 3462,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.2242152466367713,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "group": "near",
+    "t_prompt": 4703,
+    "unit2": 488.0,
+    "xl_purchase": 8,
+    "ready_from": 4615,
+    "xl_ready": 8,
+    "d_ready": 8,
+    "minetown_T": 3798,
+    "leave": 3891,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 0.9807889344262295,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 8,
+    "ready_on_arrival": false,
+    "enough_at_first_visit": false
+   }
+  ],
+  "first_visit": {
+   "n": 12,
+   "bought_on_first_visit": 5,
+   "had_price_on_arrival": 4,
+   "had_price_at_some_point_first_visit": 4,
+   "first_visit_enough_but_bought_later": 1,
+   "first_visit_short_bought_later": 6,
+   "xl_arrival": {
+    "n": 12,
+    "med": 5.5,
+    "q1": 3.25,
+    "q3": 6.25,
+    "lo": 1,
+    "hi": 9
+   },
+   "xl_purchase": {
+    "n": 12,
+    "med": 7.0,
+    "q1": 4.25,
+    "q3": 9.25,
+    "lo": 1,
+    "hi": 11
+   },
+   "ratio_on_arrival": {
+    "n": 12,
+    "med": 0.413530387546028,
+    "q1": 0.08010858308966862,
+    "q3": 1.090981397422388,
+    "lo": 0.01179245283018868,
+    "hi": 2.579081632653061
+   },
+   "wait_turns_arrival_to_prompt": {
+    "n": 12,
+    "med": 988.5,
+    "q1": 433.0,
+    "q3": 3436.75,
+    "lo": 110,
+    "hi": 13900
+   }
+  },
+  "readiness": {
+   "n": 15,
+   "xl_when_gold_reached_price": {
+    "n": 15,
+    "med": 8.0,
+    "q1": 4.0,
+    "q3": 9.5,
+    "lo": 1,
+    "hi": 11
+   },
+   "xl_at_purchase": {
+    "n": 15,
+    "med": 8.0,
+    "q1": 5.5,
+    "q3": 9.5,
+    "lo": 1,
+    "hi": 11
+   },
+   "turns_ready_before_prompt": {
+    "n": 15,
+    "med": 254.0,
+    "q1": 56.5,
+    "q3": 1300.5,
+    "lo": 1,
+    "hi": 3069
+   },
+   "ready_before_minetown_arrival": 2,
+   "price_per_xl": {
+    "n": 15,
+    "med": 424.0,
+    "q1": 388.0,
+    "q3": 490.0,
+    "lo": 322.0,
+    "hi": 972.0
+   }
+  },
+  "monster_drop_by_monster": [
+   [
+    "vampire lady",
+    7393,
+    3
+   ],
+   [
+    "gnome lord",
+    2157,
+    1
+   ],
+   [
+    "large mimic",
+    2050,
+    1
+   ],
+   [
+    "warg",
+    1928,
+    1
+   ],
+   [
+    "kobold zombie",
+    1464,
+    2
+   ],
+   [
+    "fog cloud",
+    1259,
+    3
+   ],
+   [
+    "hill orc",
+    1078,
+    8
+   ],
+   [
+    "leprechaun",
+    742,
+    5
+   ],
+   [
+    "newt",
+    403,
+    3
+   ],
+   [
+    "floating eye",
+    378,
+    6
+   ],
+   [
+    "Gorogula of Gorairuk",
+    286,
+    1
+   ],
+   [
+    "iguana",
+    257,
+    3
+   ]
+  ],
+  "purchases_recorded": {
+   "games": 24,
+   "median": 1.0,
+   "mean": 2.7916666666666665,
+   "max": 10,
+   "well_covered_games": 5,
+   "well_covered_median": 1.0
+  },
+  "examples": {
+   "floor gold": {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "t": 9558,
+    "d": 12,
+    "amt": 61,
+    "text": "$ - 61 gold pieces (468 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "monster drop": {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "t": 13562,
+    "d": 4,
+    "amt": 52,
+    "text": "$ - 52 gold pieces.  T - an elven dagger (at the ready).  B - 2 elven daggers.  C - a wand of secret",
+    "mon": "brown pudding",
+    "mines": false
+   },
+   "vault": {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "t": 3246,
+    "d": 7,
+    "amt": 811,
+    "text": "$ - 811 gold pieces (3508 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "dug out": {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "t": 15603,
+    "d": 18,
+    "amt": 3036,
+    "text": "You have a little trouble lifting $ - 3109 gold pieces (7798 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "sale: other items": {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "t": 546,
+    "d": 2,
+    "amt": 65,
+    "text": "You sold an uncursed potion of blindness for 75 gold pieces.",
+    "mon": null,
+    "mines": false
+   },
+   "take-out of own container": {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "t": 6332,
+    "d": 7,
+    "amt": 378,
+    "text": "You have a little trouble removing $ - 472 gold pieces (473 in total).",
+    "mon": null,
+    "mines": false
+   }
+  },
+  "ledger_per_game": [
+   {
+    "game": "Hamfist|1788067153",
+    "role": "Wiz",
+    "t": 3754,
+    "xl": 7,
+    "d": 6,
+    "offer": 2366,
+    "gold_on_hand": 4712,
+    "total_gain": 4884,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 1196,
+     "cause not found": 215,
+     "sold: other items": 539,
+     "monster drops, Dlvl 1-4": 417,
+     "floor gold, Dlvl 5+": 50,
+     "vault": 2244,
+     "taken from a stash whose filling was not seen": 223
+    }
+   },
+   {
+    "game": "Katti|1796582249",
+    "role": "Arc",
+    "t": 3945,
+    "xl": 7,
+    "d": 6,
+    "offer": 3066,
+    "gold_on_hand": 4747,
+    "total_gain": 8193,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 84,
+     "monster drops, Dlvl 1-4": 1468,
+     "vault": 1309,
+     "dug out of rock": 30,
+     "cause not found": 3086,
+     "floor gold, Dlvl 5+": 5,
+     "monster drops, Dlvl 5+": 54,
+     "monster drops, Mines": 2157
+    }
+   },
+   {
+    "game": "LemurUNC|1795635381",
+    "role": "Wiz",
+    "t": 2310,
+    "xl": 5,
+    "d": 6,
+    "offer": 2000,
+    "gold_on_hand": 5055,
+    "total_gain": 5054,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2986,
+     "monster drops, Dlvl 1-4": 2050,
+     "floor gold, Dlvl 5+": 18
+    }
+   },
+   {
+    "game": "LemurUNC|1797976046",
+    "role": "Sam",
+    "t": 5915,
+    "xl": 8,
+    "d": 10,
+    "offer": 3200,
+    "gold_on_hand": 3288,
+    "total_gain": 13036,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 32,
+     "monster drops, Dlvl 1-4": 10,
+     "monster drops, Dlvl 5+": 256,
+     "sold: other items": 17,
+     "floor gold, Dlvl 5+": 210,
+     "vault": 5456,
+     "taken from a stash whose filling was not seen": 7055
+    }
+   },
+   {
+    "game": "Rohain|1788836085",
+    "role": "Hea",
+    "t": 2395,
+    "xl": 1,
+    "d": 8,
+    "offer": 972,
+    "gold_on_hand": 1829,
+    "total_gain": 1940,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1863,
+     "monster drops, Dlvl 1-4": 18,
+     "floor gold, Dlvl 1-4": 55,
+     "cause not found": 4
+    }
+   },
+   {
+    "game": "Rohain|1790636777",
+    "role": "Kni",
+    "t": 17842,
+    "xl": 11,
+    "d": 7,
+    "offer": 7524,
+    "gold_on_hand": 11811,
+    "total_gain": 31565,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 197,
+     "cause not found": 13366,
+     "monster drops, Dlvl 1-4": 25,
+     "floor gold, Dlvl 5+": 6494,
+     "monster drops, Dlvl 5+": 8437,
+     "sold: other items": 10,
+     "dug out of rock": 3036
+    }
+   },
+   {
+    "game": "Supper|1784217834",
+    "role": "Cav",
+    "t": 7258,
+    "xl": 9,
+    "d": 14,
+    "offer": 3600,
+    "gold_on_hand": 7469,
+    "total_gain": 8070,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 25,
+     "monster drops, Mines": 18,
+     "sold: other items": 71,
+     "monster drops, Dlvl 5+": 558,
+     "cause not found": 12,
+     "monster drops, Dlvl 1-4": 126,
+     "floor gold, Dlvl 5+": 765,
+     "vault": 5669,
+     "taken from a stash whose filling was not seen": 826
+    }
+   },
+   {
+    "game": "eddiesitnik18|1791663235",
+    "role": "Val",
+    "t": 15517,
+    "xl": 10,
+    "d": 7,
+    "offer": 4200,
+    "gold_on_hand": 6226,
+    "total_gain": 6496,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 4378,
+     "monster drops, Dlvl 1-4": 305,
+     "sold: other items": 638,
+     "floor gold, Mines": 325,
+     "monster drops, Dlvl 5+": 244,
+     "dug out of rock": 61,
+     "floor gold, Dlvl 5+": 371,
+     "taken from a stash whose filling was not seen": 174
+    }
+   },
+   {
+    "game": "jdjenk|1795870228",
+    "role": "Kni",
+    "t": 7561,
+    "xl": 9,
+    "d": 7,
+    "offer": 5800,
+    "gold_on_hand": 11313,
+    "total_gain": 11451,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 28,
+     "floor gold, Dlvl 5+": 189,
+     "sold: other items": 55,
+     "floor gold, Mines": 11170,
+     "taken from a stash whose filling was not seen": 9
+    }
+   },
+   {
+    "game": "jdjenk|1797990336",
+    "role": "Wiz",
+    "t": 15122,
+    "xl": 11,
+    "d": 14,
+    "offer": 3543,
+    "gold_on_hand": 5376,
+    "total_gain": 22650,
+    "minetown": false,
+    "sources": {
+     "floor gold, Dlvl 1-4": 2879,
+     "floor gold, Mines": 291,
+     "monster drops, Dlvl 5+": 183,
+     "floor gold, Dlvl 5+": 6810,
+     "monster drops, Dlvl 1-4": 30,
+     "vault": 12445,
+     "taken from a stash whose filling was not seen": 12
+    }
+   },
+   {
+    "game": "mvanity|1784233452",
+    "role": "Val",
+    "t": 8335,
+    "xl": 10,
+    "d": 6,
+    "offer": 4240,
+    "gold_on_hand": 6365,
+    "total_gain": 6768,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 18,
+     "sold: other items": 993,
+     "floor gold, Dlvl 5+": 1099,
+     "monster drops, Dlvl 5+": 459,
+     "monster drops, Dlvl 1-4": 4127,
+     "taken from a stash whose filling was not seen": 72
+    }
+   },
+   {
+    "game": "nnnet|1785161421",
+    "role": "Wiz",
+    "t": 1695,
+    "xl": 1,
+    "d": 7,
+    "offer": 384,
+    "gold_on_hand": 494,
+    "total_gain": 780,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 33,
+     "cause not found": 36,
+     "sold: other items": 617,
+     "floor gold, Mines": 94
+    }
+   },
+   {
+    "game": "racquetabuse|1788197512",
+    "role": "Mon",
+    "t": 1097,
+    "xl": 6,
+    "d": 5,
+    "offer": 2952,
+    "gold_on_hand": 3429,
+    "total_gain": 3424,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 10,
+     "floor gold, Mines": 1278,
+     "sold: other items": 608,
+     "taken from a stash whose filling was not seen": 1528
+    }
+   },
+   {
+    "game": "vikingjs|1784403180",
+    "role": "Arc",
+    "t": 4697,
+    "xl": 2,
+    "d": 7,
+    "offer": 892,
+    "gold_on_hand": 988,
+    "total_gain": 1676,
+    "minetown": true,
+    "sources": {
+     "monster drops, Dlvl 1-4": 10,
+     "floor gold, Dlvl 1-4": 50,
+     "sold: other items": 1367,
+     "floor gold, Mines": 35,
+     "cause not found": 25,
+     "sold: contents of a container": 1,
+     "taken from a stash whose filling was not seen": 188
+    }
+   },
+   {
+    "game": "yvm|1798118450",
+    "role": "Wiz",
+    "t": 4703,
+    "xl": 8,
+    "d": 6,
+    "offer": 3904,
+    "gold_on_hand": 4145,
+    "total_gain": 4212,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 19,
+     "sold: other items": 539,
+     "cause not found": 25,
+     "monster drops, Dlvl 5+": 143,
+     "floor gold, Dlvl 5+": 146,
+     "vault": 3024,
+     "monster drops, Mines": 316
+    }
+   }
+  ]
+ },
+ "ordinary": {
+  "n_games_first_purchase_in_unbroken_recording": 8,
+  "n_credit_loop_games_left_out": 3,
+  "n_games": 5,
+  "n_accounts": 5,
+  "gain_total": {
+   "n": 5,
+   "med": 3485.0,
+   "q1": 2941.0,
+   "q3": 3971.0,
+   "lo": 1617,
+   "hi": 4544
+  },
+  "offer": {
+   "n": 5,
+   "med": 2400.0,
+   "q1": 1635.0,
+   "q3": 2976.0,
+   "lo": 648,
+   "hi": 3870
+  },
+  "gold_on_hand_at_prompt": {
+   "n": 5,
+   "med": 3220.0,
+   "q1": 2524.0,
+   "q3": 3940.0,
+   "lo": 1364,
+   "hi": 4544
+  },
+  "stash_known_at_prompt": {
+   "n": 5,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "lo": 0,
+   "hi": 0
+  },
+  "turn": {
+   "n": 5,
+   "med": 4742.0,
+   "q1": 3216.0,
+   "q3": 5942.0,
+   "lo": 2895,
+   "hi": 9846
+  },
+  "xl": {
+   "n": 5,
+   "med": 5.0,
+   "q1": 2.0,
+   "q3": 6.0,
+   "lo": 1,
+   "hi": 9
+  },
+  "dlvl": {
+   "n": 5,
+   "med": 7.0,
+   "q1": 7.0,
+   "q3": 7.0,
+   "lo": 5,
+   "hi": 8
+  },
+  "price_s2": {
+   "n": 5,
+   "med": 2400.0,
+   "q1": 1632.0,
+   "q3": 2976.0,
+   "lo": 648,
+   "hi": 3870
+  },
+  "pooled_share": {
+   "floor gold, Dlvl 1-4": {
+    "share": 0.055743447276241094,
+    "lo": 0.007043570404537805,
+    "hi": 0.12217679127725857
+   },
+   "floor gold, Dlvl 5+": {
+    "share": 0.02470105085155212,
+    "lo": 0.004904831625183016,
+    "hi": 0.05340010542962573
+   },
+   "floor gold, Mines": {
+    "share": 0.001026694045174538,
+    "lo": 0.0,
+    "hi": 0.003026347021125089
+   },
+   "monster drops, Mines": {
+    "share": 0.0019326005556226597,
+    "lo": 0.0,
+    "hi": 0.005696653216235461
+   },
+   "monster drops, Dlvl 1-4": {
+    "share": 0.20878125377461046,
+    "lo": 0.0006349206349206349,
+    "hi": 0.49372264868354976
+   },
+   "monster drops, Dlvl 5+": {
+    "share": 0.012984659983089746,
+    "lo": 0.0,
+    "hi": 0.03157617290458619
+   },
+   "vault": {
+    "share": 0.5192052180215002,
+    "lo": 0.16809008667046246,
+    "hi": 0.8091041565470821
+   },
+   "dug out of rock": {
+    "share": 0.01920521802150018,
+    "lo": 0.0,
+    "hi": 0.05028993147074328
+   },
+   "loot of a floor chest or box": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.12863872448363328,
+    "lo": 0.0,
+    "hi": 0.36940993788819876
+   },
+   "sold: gems": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "sold: other items": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "sold: contents of a container": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "taken from a stash whose filling was not seen": {
+    "share": 0.0275395579176229,
+    "lo": 0.0,
+    "hi": 0.04654716426682339
+   },
+   "cause not found": {
+    "share": 0.00024157506945283246,
+    "lo": 0.0,
+    "hi": 0.0005739292632183083
+   }
+  },
+  "grouped_share": {
+   "floor gold": 0.08147119217296775,
+   "monster drops": 0.22369851431332285,
+   "vault": 0.5192052180215002,
+   "selling": 0.0,
+   "starting gold": 0.12863872448363328,
+   "digging and chests": 0.01920521802150018,
+   "unseen (stash origin, no message)": 0.027781132987075734
+  },
+  "grouped_ci": {
+   "floor gold": {
+    "share": 0.08147119217296775,
+    "lo": 0.017850818162499116,
+    "hi": 0.13776520509193776
+   },
+   "monster drops": {
+    "share": 0.22369851431332285,
+    "lo": 0.006647818445785894,
+    "hi": 0.49702274194705504
+   },
+   "vault": {
+    "share": 0.5192052180215002,
+    "lo": 0.18903823727981342,
+    "hi": 0.8070728020822912
+   },
+   "selling": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.12863872448363328,
+    "lo": 0.0,
+    "hi": 0.36940993788819876
+   },
+   "digging and chests": {
+    "share": 0.01920521802150018,
+    "lo": 0.0,
+    "hi": 0.05028993147074328
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.027781132987075734,
+    "lo": 0.0,
+    "hi": 0.04933769507159329
+   }
+  },
+  "no_vault_games": 2,
+  "no_vault_grouped": {
+   "floor gold": {
+    "share": 0.1485148514851485,
+    "lo": 0.0191713048855906,
+    "hi": 0.19454225352112675
+   },
+   "monster drops": {
+    "share": 0.5622463885732836,
+    "lo": 0.0,
+    "hi": 0.7623239436619719
+   },
+   "vault": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "selling": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "starting gold": {
+    "share": 0.25742574257425743,
+    "lo": 0.0,
+    "hi": 0.9808286951144094
+   },
+   "digging and chests": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "unseen (stash origin, no message)": {
+    "share": 0.0318130173673105,
+    "lo": 0.0,
+    "hi": 0.043133802816901406
+   }
+  },
+  "place_share": {
+   "Mines (floor gold and monster drops)": {
+    "share": 0.002959294600797198,
+    "lo": 0.0,
+    "hi": 0.008478486561310417
+   },
+   "Dlvl 1-4 main dungeon (floor gold and monster drops)": {
+    "share": 0.2645247010508516,
+    "lo": 0.008262497770908876,
+    "hi": 0.6176196283808021
+   },
+   "Dlvl 5 and deeper main dungeon (floor gold and monster drops)": {
+    "share": 0.03768571083464187,
+    "lo": 0.00566692640079337,
+    "hi": 0.08762541806020067
+   },
+   "vault": {
+    "share": 0.5192052180215002,
+    "lo": 0.18738124877153903,
+    "hi": 0.8091041565470821
+   },
+   "sold to shopkeepers": {
+    "share": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "everything else": {
+    "share": 0.1756250754922092,
+    "lo": 0.05410811095320806,
+    "hi": 0.40158884565499353
+   }
+  },
+  "spending_before_purchase": {
+   "unlabelled fall": 500,
+   "dropped": 6718,
+   "theft (leprechaun/nymph)": 289,
+   "shop purchase": 202
+  },
+  "internal_moves": {
+   "take-out of own container": 5000,
+   "own dropped gold re-picked": 6453,
+   "gold recovered from a thief": 289
+  },
+  "per_game": {
+   "floor gold, Dlvl 1-4": {
+    "median_share": 0.008562075044069504,
+    "games_ge_10pct": 1,
+    "games_any": 5
+   },
+   "floor gold, Dlvl 5+": {
+    "median_share": 0.010073029463611181,
+    "games_ge_10pct": 0,
+    "games_any": 3
+   },
+   "floor gold, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   },
+   "monster drops, Mines": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   },
+   "monster drops, Dlvl 1-4": {
+    "median_share": 0.002266431629312516,
+    "games_ge_10pct": 1,
+    "games_any": 3
+   },
+   "monster drops, Dlvl 5+": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 2
+   },
+   "vault": {
+    "median_share": 0.7624103299856528,
+    "games_ge_10pct": 3,
+    "games_any": 3
+   },
+   "dug out of rock": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   },
+   "loot of a floor chest or box": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 2,
+    "games_any": 2
+   },
+   "sold: gems": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "sold: other items": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "sold: contents of a container": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0
+   },
+   "taken from a stash whose filling was not seen": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 2
+   },
+   "cause not found": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1
+   }
+  },
+  "per_game_grouped": {
+   "floor gold": {
+    "median_share": 0.0191713048855906,
+    "games_ge_10pct": 1,
+    "games_any": 5,
+    "games_largest": 0
+   },
+   "monster drops": {
+    "median_share": 0.013260795647738865,
+    "games_ge_10pct": 1,
+    "games_any": 4,
+    "games_largest": 1
+   },
+   "vault": {
+    "median_share": 0.7624103299856528,
+    "games_ge_10pct": 3,
+    "games_any": 3,
+    "games_largest": 3
+   },
+   "selling": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 0,
+    "games_largest": 0
+   },
+   "starting gold": {
+    "median_share": 0.0,
+    "games_ge_10pct": 2,
+    "games_any": 2,
+    "games_largest": 1
+   },
+   "digging and chests": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 1,
+    "games_largest": 0
+   },
+   "unseen (stash origin, no message)": {
+    "median_share": 0.0,
+    "games_ge_10pct": 0,
+    "games_any": 2,
+    "games_largest": 0
+   }
+  },
+  "pooled_gold": {
+   "floor gold, Dlvl 1-4": 923,
+   "floor gold, Dlvl 5+": 409,
+   "floor gold, Mines": 17,
+   "monster drops, Mines": 32,
+   "monster drops, Dlvl 1-4": 3457,
+   "monster drops, Dlvl 5+": 215,
+   "vault": 8597,
+   "dug out of rock": 318,
+   "loot of a floor chest or box": 0,
+   "starting gold": 2130,
+   "sold: gems": 0,
+   "sold: other items": 0,
+   "sold: contents of a container": 0,
+   "taken from a stash whose filling was not seen": 456,
+   "cause not found": 4
+  },
+  "n_games_with_dumplog": 0,
+  "ledger_vs_wealth": {
+   "n": 5,
+   "median_ratio_model_to_wealth": 0.999746192893401,
+   "within_20pct": 3
+  },
+  "unobserved_turns_before_purchase": {
+   "n": 5,
+   "med": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "lo": 0,
+   "hi": 0
+  },
+  "stash_games": {
+   "any_put": 2,
+   "with_stash_gold_at_prompt": 0
+  },
+  "games_with_vault": 3,
+  "games_vault_label": 3,
+  "milestones_carried": {
+   "Dlvl 2 arrival": {
+    "n": 5,
+    "med": 197.0,
+    "q1": 3.0,
+    "q3": 550.0,
+    "lo": 2,
+    "hi": 1590
+   },
+   "Mines entry": {
+    "n": 5,
+    "med": 2475.0,
+    "q1": 1364.0,
+    "q3": 3220.0,
+    "lo": 0,
+    "hi": 3940
+   },
+   "Minetown arrival": {
+    "n": 5,
+    "med": 2486.0,
+    "q1": 1364.0,
+    "q3": 3220.0,
+    "lo": 0,
+    "hi": 3940
+   },
+   "first purchase prompt": {
+    "n": 5,
+    "med": 3220.0,
+    "q1": 2524.0,
+    "q3": 3940.0,
+    "lo": 1364,
+    "hi": 4544
+   }
+  },
+  "milestones_wealth": {
+   "Dlvl 2 arrival": {
+    "n": 5,
+    "med": 197.0,
+    "q1": 3.0,
+    "q3": 550.0,
+    "lo": 2,
+    "hi": 1590
+   },
+   "Mines entry": {
+    "n": 5,
+    "med": 3220.0,
+    "q1": 2475.0,
+    "q3": 3940.0,
+    "lo": 1364,
+    "hi": 4544
+   },
+   "Minetown arrival": {
+    "n": 5,
+    "med": 3220.0,
+    "q1": 2486.0,
+    "q3": 3940.0,
+    "lo": 1364,
+    "hi": 4544
+   },
+   "first purchase prompt": {
+    "n": 5,
+    "med": 3220.0,
+    "q1": 2524.0,
+    "q3": 3940.0,
+    "lo": 1364,
+    "hi": 4544
+   }
+  },
+  "price_rows": [
+   {
+    "game": "badday|1784057369",
+    "role": "Tou",
+    "group": "ordinary",
+    "t_prompt": 4741,
+    "unit2": 496.0,
+    "xl_purchase": 6,
+    "ready_from": 2921,
+    "xl_ready": 5,
+    "d_ready": 6,
+    "minetown_T": 4384,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.3239247311827957,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "ChoHag|1785444342",
+    "role": "Mon",
+    "group": "ordinary",
+    "t_prompt": 5941,
+    "unit2": 272.0,
+    "xl_purchase": 6,
+    "ready_from": 4300,
+    "xl_ready": 6,
+    "d_ready": 10,
+    "minetown_T": 5674,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 1.9730392156862746,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 6,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Quietust|1796258430",
+    "role": "Pri",
+    "group": "ordinary",
+    "t_prompt": 9845,
+    "unit2": 430.0,
+    "xl_purchase": 9,
+    "ready_from": 9464,
+    "xl_ready": 9,
+    "d_ready": 3,
+    "minetown_T": 9560,
+    "leave": 9609,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.1741602067183463,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 9,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   },
+   {
+    "game": "Gabzu|1789227003",
+    "role": "Arc",
+    "group": "ordinary",
+    "t_prompt": 2894,
+    "unit2": 480.0,
+    "xl_purchase": 5,
+    "ready_from": 1335,
+    "xl_ready": 3,
+    "d_ready": 3,
+    "minetown_T": 2512,
+    "leave": 2652,
+    "bought_first_visit": false,
+    "ratio_on_arrival": 1.2947916666666666,
+    "ratio_max_first_visit": 1.0445833333333334,
+    "xl_arrival": 4,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": true
+   },
+   {
+    "game": "DrabEmordnilap|1791915213",
+    "role": "Hea",
+    "group": "ordinary",
+    "t_prompt": 3216,
+    "unit2": 648.0,
+    "xl_purchase": 1,
+    "ready_from": 1,
+    "xl_ready": 1,
+    "d_ready": 1,
+    "minetown_T": 3160,
+    "leave": null,
+    "bought_first_visit": true,
+    "ratio_on_arrival": 2.1049382716049383,
+    "ratio_max_first_visit": null,
+    "xl_arrival": 1,
+    "ready_on_arrival": true,
+    "enough_at_first_visit": false
+   }
+  ],
+  "first_visit": {
+   "n": 5,
+   "bought_on_first_visit": 3,
+   "had_price_on_arrival": 5,
+   "had_price_at_some_point_first_visit": 1,
+   "first_visit_enough_but_bought_later": 1,
+   "first_visit_short_bought_later": 1,
+   "xl_arrival": {
+    "n": 5,
+    "med": 6.0,
+    "q1": 4.0,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 9
+   },
+   "xl_purchase": {
+    "n": 5,
+    "med": 6.0,
+    "q1": 5.0,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 9
+   },
+   "ratio_on_arrival": {
+    "n": 5,
+    "med": 1.3239247311827957,
+    "q1": 1.2947916666666666,
+    "q3": 1.9730392156862746,
+    "lo": 1.1741602067183463,
+    "hi": 2.1049382716049383
+   },
+   "wait_turns_arrival_to_prompt": {
+    "n": 5,
+    "med": 285.0,
+    "q1": 267.0,
+    "q3": 357.0,
+    "lo": 56,
+    "hi": 382
+   }
+  },
+  "readiness": {
+   "n": 5,
+   "xl_when_gold_reached_price": {
+    "n": 5,
+    "med": 5.0,
+    "q1": 3.0,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 9
+   },
+   "xl_at_purchase": {
+    "n": 5,
+    "med": 6.0,
+    "q1": 5.0,
+    "q3": 6.0,
+    "lo": 1,
+    "hi": 9
+   },
+   "turns_ready_before_prompt": {
+    "n": 5,
+    "med": 1641.0,
+    "q1": 1559.0,
+    "q3": 1820.0,
+    "lo": 381,
+    "hi": 3215
+   },
+   "ready_before_minetown_arrival": 5,
+   "price_per_xl": {
+    "n": 5,
+    "med": 480.0,
+    "q1": 430.0,
+    "q3": 496.0,
+    "lo": 272.0,
+    "hi": 648.0
+   }
+  },
+  "monster_drop_by_monster": [
+   [
+    "dwarf queen",
+    2456,
+    1
+   ],
+   [
+    "leprechaun",
+    912,
+    2
+   ],
+   [
+    "dwarf king",
+    449,
+    1
+   ],
+   [
+    "hill orc",
+    58,
+    2
+   ],
+   [
+    "red mold",
+    39,
+    1
+   ],
+   [
+    "ogre",
+    29,
+    1
+   ],
+   [
+    "Mordor orc",
+    23,
+    1
+   ],
+   [
+    "gecko",
+    16,
+    3
+   ],
+   [
+    "iguana",
+    11,
+    1
+   ]
+  ],
+  "purchases_recorded": {
+   "games": 11,
+   "median": 1.0,
+   "mean": 3.4545454545454546,
+   "max": 11,
+   "well_covered_games": 6,
+   "well_covered_median": 1.0
+  },
+  "examples": {
+   "floor gold": {
+    "game": "ChoHag|1785444342",
+    "role": "Mon",
+    "t": 1420,
+    "d": 6,
+    "amt": 33,
+    "text": "$ - 33 gold pieces (70 in total).  The homunculus bites!",
+    "mon": null,
+    "mines": false
+   },
+   "monster drop": {
+    "game": "Quietust|1796258430",
+    "role": "Pri",
+    "t": 9439,
+    "d": 3,
+    "amt": 39,
+    "text": "$ - 39 gold pieces (1018 in total).",
+    "mon": "red mold",
+    "mines": false
+   },
+   "vault": {
+    "game": "badday|1784057369",
+    "role": "Tou",
+    "t": 2918,
+    "d": 6,
+    "amt": 490,
+    "text": "$ - 490 gold pieces (1350 in total).",
+    "mon": null,
+    "mines": false
+   },
+   "dug out": {
+    "game": "ChoHag|1785444342",
+    "role": "Mon",
+    "t": 4227,
+    "d": 9,
+    "amt": 318,
+    "text": "$ - 318 gold pieces (510 in total).  T - a wand of digging.",
+    "mon": null,
+    "mines": false
+   },
+   "take-out of own container": {
+    "game": "badday|1784057369",
+    "role": "Tou",
+    "t": 911,
+    "d": 3,
+    "amt": 264,
+    "text": "$ - 264 gold pieces (839 in total).  D - a banana.  E - a curved wand.",
+    "mon": null,
+    "mines": false
+   }
+  },
+  "ledger_per_game": [
+   {
+    "game": "badday|1784057369",
+    "role": "Tou",
+    "t": 4742,
+    "xl": 6,
+    "d": 5,
+    "offer": 2976,
+    "gold_on_hand": 3940,
+    "total_gain": 3971,
+    "minetown": true,
+    "sources": {
+     "starting gold": 544,
+     "floor gold, Dlvl 1-4": 34,
+     "monster drops, Dlvl 1-4": 9,
+     "floor gold, Dlvl 5+": 40,
+     "vault": 3080,
+     "taken from a stash whose filling was not seen": 264
+    }
+   },
+   {
+    "game": "ChoHag|1785444342",
+    "role": "Mon",
+    "t": 5942,
+    "xl": 2,
+    "d": 7,
+    "offer": 1635,
+    "gold_on_hand": 3220,
+    "total_gain": 3485,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 16,
+     "floor gold, Dlvl 5+": 302,
+     "vault": 2657,
+     "monster drops, Dlvl 5+": 192,
+     "dug out of rock": 318
+    }
+   },
+   {
+    "game": "Quietust|1796258430",
+    "role": "Pri",
+    "t": 9846,
+    "xl": 9,
+    "d": 7,
+    "offer": 3870,
+    "gold_on_hand": 4544,
+    "total_gain": 4544,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 817,
+     "cause not found": 4,
+     "floor gold, Dlvl 5+": 67,
+     "monster drops, Dlvl 5+": 23,
+     "monster drops, Dlvl 1-4": 3441,
+     "taken from a stash whose filling was not seen": 192
+    }
+   },
+   {
+    "game": "Gabzu|1789227003",
+    "role": "Arc",
+    "t": 2895,
+    "xl": 5,
+    "d": 7,
+    "offer": 2400,
+    "gold_on_hand": 2524,
+    "total_gain": 2941,
+    "minetown": true,
+    "sources": {
+     "floor gold, Dlvl 1-4": 25,
+     "monster drops, Dlvl 1-4": 7,
+     "vault": 2860,
+     "monster drops, Mines": 32,
+     "floor gold, Mines": 17
+    }
+   },
+   {
+    "game": "DrabEmordnilap|1791915213",
+    "role": "Hea",
+    "t": 3216,
+    "xl": 1,
+    "d": 8,
+    "offer": 648,
+    "gold_on_hand": 1364,
+    "total_gain": 1617,
+    "minetown": true,
+    "sources": {
+     "starting gold": 1586,
+     "floor gold, Dlvl 1-4": 31
+    }
+   }
+  ]
+ }
+}
