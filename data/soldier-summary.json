@@ -1,0 +1,4432 @@
+{
+ "cohorts": {
+  "strong_games": 463,
+  "strong_accounts": 200,
+  "ascended_games": 231,
+  "ordinary_games": 279,
+  "ordinary_accounts": 169,
+  "strong_recorded_turns": 3725786,
+  "ordinary_recorded_turns": 1233277,
+  "castle_depth_known_strong": 327
+ },
+ "q1_kill_rows": {
+  "all soldier-class kills (all)": {
+   "label": "all soldier-class kills (all)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 182,
+    "total": 2796.0,
+    "share_any": [
+     39.4,
+     35.4,
+     43.3
+    ],
+    "median_count": [
+     4.0,
+     2.0,
+     4
+    ],
+    "per_1000": [
+     0.75,
+     0.496,
+     1.114
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 8,
+    "total": 31.0,
+    "share_any": [
+     2.9,
+     1.1,
+     4.7
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.025,
+     0.004,
+     0.056
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "all soldier-class kills (early)": {
+   "label": "all soldier-class kills (early)",
+   "win": "early",
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 37,
+    "total": 307.0,
+    "share_any": [
+     17.1,
+     12.7,
+     21.1
+    ],
+    "median_count": [
+     2,
+     1,
+     2.0
+    ],
+    "per_1000": [
+     0.21,
+     0.096,
+     0.375
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 6,
+    "total": 12.0,
+    "share_any": [
+     2.2,
+     0.8,
+     3.8
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.01,
+     0.003,
+     0.019
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in Fort Ludios": {
+   "label": "soldier-class kills in Fort Ludios",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 21,
+    "total": 941.0,
+    "share_any": [
+     4.5,
+     2.7,
+     6.5
+    ],
+    "median_count": [
+     43,
+     29.5,
+     64.0
+    ],
+    "per_1000": [
+     0.253,
+     0.134,
+     0.425
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in the Castle": {
+   "label": "soldier-class kills in the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 30,
+    "total": 709.0,
+    "share_any": [
+     6.5,
+     3.8,
+     9.3
+    ],
+    "median_count": [
+     16.5,
+     10,
+     39
+    ],
+    "per_1000": [
+     0.19,
+     0.104,
+     0.296
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in a barracks level of the main dungeon (hero had entered the room)": {
+   "label": "soldier-class kills in a barracks level of the main dungeon (hero had entered the room)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 18,
+    "total": 248.0,
+    "share_any": [
+     3.9,
+     2.3,
+     5.5
+    ],
+    "median_count": [
+     8.0,
+     4.5,
+     17.5
+    ],
+    "per_1000": [
+     0.067,
+     0.032,
+     0.126
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 18.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_count": [
+     18,
+     18,
+     18.0
+    ],
+    "per_1000": [
+     0.015,
+     0.0,
+     0.044
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "soldier-class kills in Gehennom below the Castle": {
+   "label": "soldier-class kills in Gehennom below the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 93,
+    "total": 370.0,
+    "share_any": [
+     20.1,
+     16.4,
+     23.7
+    ],
+    "median_count": [
+     3,
+     2.0,
+     4.0
+    ],
+    "per_1000": [
+     0.099,
+     0.067,
+     0.145
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in elsewhere, Dlvl 1 to 10": {
+   "label": "soldier-class kills in elsewhere, Dlvl 1 to 10",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 54,
+    "total": 129.0,
+    "share_any": [
+     11.7,
+     8.8,
+     14.3
+    ],
+    "median_count": [
+     2.0,
+     2.0,
+     2
+    ],
+    "per_1000": [
+     0.035,
+     0.023,
+     0.048
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 6,
+    "total": 12.0,
+    "share_any": [
+     2.2,
+     0.8,
+     3.5
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.01,
+     0.002,
+     0.019
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in elsewhere, Dlvl 11 to 24": {
+   "label": "soldier-class kills in elsewhere, Dlvl 11 to 24",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 64,
+    "total": 221.0,
+    "share_any": [
+     13.9,
+     11.1,
+     16.6
+    ],
+    "median_count": [
+     2.0,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.059,
+     0.039,
+     0.093
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_count": [
+     1,
+     1,
+     1
+    ],
+    "per_1000": [
+     0.001,
+     0.0,
+     0.003
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in elsewhere, Dlvl 25+ (Castle depth not known for that game)": {
+   "label": "soldier-class kills in elsewhere, Dlvl 25+ (Castle depth not known for that game)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 22,
+    "total": 112.0,
+    "share_any": [
+     4.8,
+     3.1,
+     6.4
+    ],
+    "median_count": [
+     1.0,
+     1,
+     1.5
+    ],
+    "per_1000": [
+     0.03,
+     0.013,
+     0.056
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "soldier-class kills in the Quest": {
+   "label": "soldier-class kills in the Quest",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 2,
+    "total": 44.0,
+    "share_any": [
+     0.4,
+     0.0,
+     0.9
+    ],
+    "median_count": [
+     22.0,
+     19,
+     25.0
+    ],
+    "per_1000": [
+     0.012,
+     0.0,
+     0.025
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "soldier-class kills in the Quest, the Astral Plane and unnamed levels": {
+   "label": "soldier-class kills in the Quest, the Astral Plane and unnamed levels",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 19,
+    "total": 66.0,
+    "share_any": [
+     4.1,
+     2.4,
+     6.3
+    ],
+    "median_count": [
+     1,
+     1,
+     1.5
+    ],
+    "per_1000": [
+     0.018,
+     0.006,
+     0.032
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "Ludios or Castle (the two fixed garrisons)": {
+   "label": "Ludios or Castle (the two fixed garrisons)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 38,
+    "total": 1650.0,
+    "share_any": [
+     8.2,
+     5.5,
+     10.8
+    ],
+    "median_count": [
+     26.0,
+     13.0,
+     51.0
+    ],
+    "per_1000": [
+     0.443,
+     0.257,
+     0.706
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "everything except Ludios and the Castle": {
+   "label": "everything except Ludios and the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 173,
+    "total": 1146.0,
+    "share_any": [
+     37.4,
+     33.5,
+     41.2
+    ],
+    "median_count": [
+     3,
+     2,
+     4.0
+    ],
+    "per_1000": [
+     0.308,
+     0.214,
+     0.437
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 8,
+    "total": 31.0,
+    "share_any": [
+     2.9,
+     1.1,
+     4.7
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.025,
+     0.004,
+     0.056
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "everything except Ludios and the Castle (early)": {
+   "label": "everything except Ludios and the Castle (early)",
+   "win": "early",
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 37,
+    "total": 224.0,
+    "share_any": [
+     17.1,
+     12.7,
+     21.1
+    ],
+    "median_count": [
+     2,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.153,
+     0.072,
+     0.275
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 6,
+    "total": 12.0,
+    "share_any": [
+     2.2,
+     0.8,
+     3.8
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.01,
+     0.003,
+     0.019
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "random generation only (not Ludios, Castle, barracks, Quest, planes)": {
+   "label": "random generation only (not Ludios, Castle, barracks, Quest, planes)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 162,
+    "total": 832.0,
+    "share_any": [
+     35.1,
+     30.9,
+     38.8
+    ],
+    "median_count": [
+     3.0,
+     2.0,
+     4
+    ],
+    "per_1000": [
+     0.223,
+     0.156,
+     0.321
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 7,
+    "total": 13.0,
+    "share_any": [
+     2.5,
+     1.1,
+     4.1
+    ],
+    "median_count": [
+     1,
+     1.0,
+     3
+    ],
+    "per_1000": [
+     0.011,
+     0.003,
+     0.019
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "kills of soldiers": {
+   "label": "kills of soldiers",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 93,
+    "total": 1746.0,
+    "share_any": [
+     20.1,
+     16.4,
+     23.5
+    ],
+    "median_count": [
+     4,
+     3.0,
+     6.5
+    ],
+    "per_1000": [
+     0.469,
+     0.295,
+     0.719
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 6,
+    "total": 26.0,
+    "share_any": [
+     2.2,
+     0.7,
+     3.9
+    ],
+    "median_count": [
+     1.0,
+     1,
+     5.0
+    ],
+    "per_1000": [
+     0.021,
+     0.002,
+     0.05
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "kills of sergeants": {
+   "label": "kills of sergeants",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 99,
+    "total": 512.0,
+    "share_any": [
+     21.4,
+     17.9,
+     24.8
+    ],
+    "median_count": [
+     3,
+     2,
+     4.0
+    ],
+    "per_1000": [
+     0.137,
+     0.092,
+     0.2
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "kills of lieutenants": {
+   "label": "kills of lieutenants",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 90,
+    "total": 295.0,
+    "share_any": [
+     19.5,
+     16.1,
+     22.5
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     2.0
+    ],
+    "per_1000": [
+     0.079,
+     0.054,
+     0.111
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_count": [
+     1,
+     1.0,
+     1
+    ],
+    "per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "kills of captains": {
+   "label": "kills of captains",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 101,
+    "total": 243.0,
+    "share_any": [
+     21.9,
+     18.4,
+     25.0
+    ],
+    "median_count": [
+     1,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.065,
+     0.045,
+     0.095
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "WATCH: kills of watchmans": {
+   "label": "WATCH: kills of watchmans",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 7,
+    "total": 13.0,
+    "share_any": [
+     1.5,
+     0.6,
+     2.5
+    ],
+    "median_count": [
+     1,
+     1,
+     4
+    ],
+    "per_1000": [
+     0.003,
+     0.001,
+     0.007
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 4,
+    "total": 10.0,
+    "share_any": [
+     1.4,
+     0.4,
+     2.6
+    ],
+    "median_count": [
+     2.5,
+     1.0,
+     4.0
+    ],
+    "per_1000": [
+     0.008,
+     0.001,
+     0.016
+    ]
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "WATCH: kills of watch captains": {
+   "label": "WATCH: kills of watch captains",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.2,
+     0.0,
+     0.7
+    ],
+    "median_count": [
+     1,
+     1,
+     1.0
+    ],
+    "per_1000": [
+     0.0,
+     0.0,
+     0.001
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 2.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     1
+    ],
+    "per_1000": [
+     0.002,
+     0.0,
+     0.004
+    ]
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "soldier-class monsters killed by a pet or other monster (\"The soldier is killed!\")": {
+   "label": "soldier-class monsters killed by a pet or other monster (\"The soldier is killed!\")",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 49,
+    "total": 181.0,
+    "share_any": [
+     10.6,
+     7.9,
+     13.5
+    ],
+    "median_count": [
+     1,
+     1.0,
+     2
+    ],
+    "per_1000": [
+     0.049,
+     0.026,
+     0.081
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  }
+ },
+ "q1_kill_place_share": {
+  "ludios": {
+   "kills": 941,
+   "share": [
+    33.7,
+    23.5,
+    41.2
+   ],
+   "games": 21,
+   "ordinary_kills": 0
+  },
+  "castle": {
+   "kills": 709,
+   "share": [
+    25.4,
+    18.7,
+    30.8
+   ],
+   "games": 30,
+   "ordinary_kills": 0
+  },
+  "barracks": {
+   "kills": 248,
+   "share": [
+    8.9,
+    4.7,
+    14.1
+   ],
+   "games": 18,
+   "ordinary_kills": 18
+  },
+  "gehennom": {
+   "kills": 370,
+   "share": [
+    13.2,
+    10.5,
+    16.9
+   ],
+   "games": 93,
+   "ordinary_kills": 0
+  },
+  "other_1_10": {
+   "kills": 129,
+   "share": [
+    4.6,
+    3.3,
+    6.5
+   ],
+   "games": 54,
+   "ordinary_kills": 12
+  },
+  "other_11_24": {
+   "kills": 221,
+   "share": [
+    7.9,
+    5.6,
+    11.3
+   ],
+   "games": 64,
+   "ordinary_kills": 1
+  },
+  "other_25up": {
+   "kills": 112,
+   "share": [
+    4.0,
+    1.6,
+    7.3
+   ],
+   "games": 22,
+   "ordinary_kills": 0
+  },
+  "quest": {
+   "kills": 44,
+   "share": [
+    1.6,
+    0.0,
+    3.4
+   ],
+   "games": 2,
+   "ordinary_kills": 0
+  },
+  "planes": {
+   "kills": 22,
+   "share": [
+    0.8,
+    0.3,
+    1.5
+   ],
+   "games": 17,
+   "ordinary_kills": 0
+  },
+  "unknown": {
+   "kills": 0,
+   "share": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "games": 0,
+   "ordinary_kills": 0
+  }
+ },
+ "q1_only_garrison_games": {
+  "any_kill": 182,
+  "only_garrison": 9,
+  "some_outside": 167
+ },
+ "q1_exposure": {
+  "kills per 1,000 recorded turns spent in elsewhere, Dlvl 1 to 10": {
+   "label": "kills per 1,000 recorded turns spent in elsewhere, Dlvl 1 to 10",
+   "win": "all",
+   "strong": {
+    "num": 129.0,
+    "den": 1733792.0,
+    "ratio": [
+     0.07,
+     0.06,
+     0.09
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 12.0,
+    "den": 1159302.0,
+    "ratio": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "accounts": 169
+   },
+   "verdict": "strong higher"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 1 to 10": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 1 to 10",
+   "win": "all",
+   "strong": {
+    "num": 520.0,
+    "den": 1733792.0,
+    "ratio": [
+     0.3,
+     0.21,
+     0.44
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 48.0,
+    "den": 1159302.0,
+    "ratio": [
+     0.04,
+     0.02,
+     0.07
+    ],
+    "accounts": 169
+   },
+   "verdict": "strong higher"
+  },
+  "kills per 1,000 recorded turns spent in elsewhere, Dlvl 11 to 24": {
+   "label": "kills per 1,000 recorded turns spent in elsewhere, Dlvl 11 to 24",
+   "win": "all",
+   "strong": {
+    "num": 221.0,
+    "den": 504675.0,
+    "ratio": [
+     0.44,
+     0.32,
+     0.58
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 1.0,
+    "den": 32080.0,
+    "ratio": [
+     0.03,
+     0.0,
+     0.09
+    ],
+    "accounts": 169
+   },
+   "verdict": "strong higher"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 11 to 24": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 11 to 24",
+   "win": "all",
+   "strong": {
+    "num": 761.0,
+    "den": 504675.0,
+    "ratio": [
+     1.51,
+     1.12,
+     1.94
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 19.0,
+    "den": 32080.0,
+    "ratio": [
+     0.59,
+     0.11,
+     1.34
+    ],
+    "accounts": 169
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "kills per 1,000 recorded turns spent in elsewhere, Dlvl 25+ (Castle depth not known for that game)": {
+   "label": "kills per 1,000 recorded turns spent in elsewhere, Dlvl 25+ (Castle depth not known for that game)",
+   "win": "all",
+   "strong": {
+    "num": 112.0,
+    "den": 49198.0,
+    "ratio": [
+     2.28,
+     1.02,
+     3.9
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 25+ (Castle depth not known for that game)": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in elsewhere, Dlvl 25+ (Castle depth not known for that game)",
+   "win": "all",
+   "strong": {
+    "num": 277.0,
+    "den": 49198.0,
+    "ratio": [
+     5.63,
+     2.66,
+     9.7
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "kills per 1,000 recorded turns spent in Gehennom below the Castle": {
+   "label": "kills per 1,000 recorded turns spent in Gehennom below the Castle",
+   "win": "all",
+   "strong": {
+    "num": 370.0,
+    "den": 516297.0,
+    "ratio": [
+     0.72,
+     0.65,
+     0.79
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in Gehennom below the Castle": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in Gehennom below the Castle",
+   "win": "all",
+   "strong": {
+    "num": 1484.0,
+    "den": 516297.0,
+    "ratio": [
+     2.87,
+     2.37,
+     3.53
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "kills per 1,000 recorded turns spent in Fort Ludios": {
+   "label": "kills per 1,000 recorded turns spent in Fort Ludios",
+   "win": "all",
+   "strong": {
+    "num": 941.0,
+    "den": 19836.0,
+    "ratio": [
+     47.44,
+     38.53,
+     62.6
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in Fort Ludios": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in Fort Ludios",
+   "win": "all",
+   "strong": {
+    "num": 2456.0,
+    "den": 19836.0,
+    "ratio": [
+     123.82,
+     82.06,
+     184.95
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "kills per 1,000 recorded turns spent in the Castle": {
+   "label": "kills per 1,000 recorded turns spent in the Castle",
+   "win": "all",
+   "strong": {
+    "num": 709.0,
+    "den": 44299.0,
+    "ratio": [
+     16.0,
+     11.09,
+     21.19
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "soldier attack messages per 1,000 recorded turns spent in the Castle": {
+   "label": "soldier attack messages per 1,000 recorded turns spent in the Castle",
+   "win": "all",
+   "strong": {
+    "num": 2537.0,
+    "den": 44299.0,
+    "ratio": [
+     57.27,
+     39.54,
+     74.17
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 0.0,
+    "ratio": null,
+    "accounts": 169
+   },
+   "verdict": "no data"
+  },
+  "kills per 1,000 recorded turns at Dlvl 1 to 10 (early window)": {
+   "label": "kills per 1,000 recorded turns at Dlvl 1 to 10 (early window)",
+   "win": "early",
+   "strong": {
+    "num": 41.0,
+    "den": 1335683.0,
+    "ratio": [
+     0.03,
+     0.02,
+     0.04
+    ],
+    "accounts": 116
+   },
+   "ordinary": {
+    "num": 12.0,
+    "den": 1131087.0,
+    "ratio": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "accounts": 165
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "kills per 1,000 recorded turns at Dlvl 11 to 24 (early window)": {
+   "label": "kills per 1,000 recorded turns at Dlvl 11 to 24 (early window)",
+   "win": "early",
+   "strong": {
+    "num": 61.0,
+    "den": 116883.0,
+    "ratio": [
+     0.52,
+     0.22,
+     0.93
+    ],
+    "accounts": 116
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 16829.0,
+    "ratio": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "accounts": 165
+   },
+   "verdict": "strong higher"
+  }
+ },
+ "q1_turns_spent": {
+  "strong": {
+   "other_1_10": 1733792,
+   "other_11_24": 504675,
+   "other_25up": 49198,
+   "gehennom": 516297,
+   "ludios": 19836,
+   "castle": 44299,
+   "barracks": 12055
+  },
+  "ordinary": {
+   "other_1_10": 1159302,
+   "other_11_24": 32080,
+   "other_25up": 0,
+   "gehennom": 0,
+   "ludios": 0,
+   "castle": 0,
+   "barracks": 54
+  }
+ },
+ "q1_garrisons": {
+  "ludios_games": 32,
+  "ludios_killed": 21,
+  "ludios_entered_barracks": 16,
+  "castle_games": 139,
+  "castle_killed": 30,
+  "castle_entered_barracks": 22
+ },
+ "q2_rows": {
+  "entered \"a military barracks\" on a main-dungeon level (entries, every walk-in counts)": {
+   "label": "entered \"a military barracks\" on a main-dungeon level (entries, every walk-in counts)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 20,
+    "total": 25.0,
+    "share_any": [
+     4.3,
+     2.7,
+     6.0
+    ],
+    "median_count": [
+     1.0,
+     1,
+     1
+    ],
+    "per_1000": [
+     0.007,
+     0.004,
+     0.01
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 1.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_count": [
+     1,
+     1,
+     1.0
+    ],
+    "per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "entered the Castle barracks (entries)": {
+   "label": "entered the Castle barracks (entries)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 22,
+    "total": 41.0,
+    "share_any": [
+     4.8,
+     2.4,
+     7.0
+    ],
+    "median_count": [
+     2.0,
+     2.0,
+     2
+    ],
+    "per_1000": [
+     0.011,
+     0.006,
+     0.016
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "entered the Ludios barracks (entries)": {
+   "label": "entered the Ludios barracks (entries)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 16,
+    "total": 16.0,
+    "share_any": [
+     3.5,
+     1.7,
+     5.3
+    ],
+    "median_count": [
+     1.0,
+     1,
+     1.0
+    ],
+    "per_1000": [
+     0.004,
+     0.002,
+     0.007
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "entered an abandoned barracks (no soldiers)": {
+   "label": "entered an abandoned barracks (no soldiers)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.0
+    ],
+    "median_count": [
+     1.5,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "killed a soldier on a main-dungeon barracks level after entering": {
+   "label": "killed a soldier on a main-dungeon barracks level after entering",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 18,
+    "total": 248.0,
+    "share_any": [
+     3.9,
+     2.3,
+     5.5
+    ],
+    "median_count": [
+     8.0,
+     4.5,
+     17.5
+    ],
+    "per_1000": [
+     0.067,
+     0.032,
+     0.126
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 1,
+    "total": 18.0,
+    "share_any": [
+     0.4,
+     0.0,
+     1.1
+    ],
+    "median_count": [
+     18,
+     18,
+     18.0
+    ],
+    "per_1000": [
+     0.015,
+     0.0,
+     0.044
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  }
+ },
+ "q2_levels": {
+  "strong": {
+   "levels": 25,
+   "games": 20,
+   "accounts": 15,
+   "levels_with_kill": 23,
+   "kills": 248,
+   "entries": 25,
+   "first_dlvl": [
+    18.0,
+    17.0,
+    20.0,
+    20
+   ],
+   "first_turn": [
+    18333.5,
+    15679.0,
+    21367.5,
+    20
+   ],
+   "no_attack_before": 19,
+   "dug_in": 0,
+   "since_arrival": [
+    105,
+    64,
+    142.0,
+    25
+   ]
+  },
+  "ordinary": {
+   "levels": 1,
+   "games": 1,
+   "accounts": 1,
+   "levels_with_kill": 1,
+   "kills": 18,
+   "entries": 1,
+   "first_dlvl": [
+    15,
+    15,
+    15,
+    1
+   ],
+   "first_turn": [
+    24691,
+    24691,
+    24691,
+    1
+   ],
+   "no_attack_before": 1,
+   "dug_in": 0,
+   "since_arrival": [
+    207,
+    207,
+    207,
+    1
+   ]
+  }
+ },
+ "q2_per_level": {
+  "strong": {
+   "levels_seen": 1987,
+   "levels_10_msgs_100_turns": 823,
+   "barracks_levels_entered": 25
+  },
+  "ordinary": {
+   "levels_seen": 14,
+   "levels_10_msgs_100_turns": 8,
+   "barracks_levels_entered": 1
+  }
+ },
+ "q2_any_barracks_games": 30,
+ "q3": {
+  "rows": {
+   "all places: encounters": {
+    "label": "all places: encounters",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 216,
+     "total": 1002.0,
+     "share_any": [
+      46.8,
+      42.9,
+      50.4
+     ],
+     "median_count": [
+      2.0,
+      2,
+      3
+     ],
+     "per_1000": [
+      0.269,
+      0.192,
+      0.362
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 12,
+     "total": 16.0,
+     "share_any": [
+      4.3,
+      2.3,
+      6.4
+     ],
+     "median_count": [
+      1.0,
+      1,
+      1
+     ],
+     "per_1000": [
+      0.013,
+      0.006,
+      0.021
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "all places: encounters begun by a soldier attack": {
+    "label": "all places: encounters begun by a soldier attack",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 175,
+     "total": 543.0,
+     "share_any": [
+      37.9,
+      34.0,
+      41.5
+     ],
+     "median_count": [
+      2,
+      1,
+      2.0
+     ],
+     "per_1000": [
+      0.146,
+      0.105,
+      0.195
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 9,
+     "total": 12.0,
+     "share_any": [
+      3.2,
+      1.7,
+      4.9
+     ],
+     "median_count": [
+      1,
+      1.0,
+      1.5
+     ],
+     "per_1000": [
+      0.01,
+      0.004,
+      0.016
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "all places: encounters begun by the hero": {
+    "label": "all places: encounters begun by the hero",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 147,
+     "total": 459.0,
+     "share_any": [
+      31.8,
+      27.8,
+      35.8
+     ],
+     "median_count": [
+      2,
+      1.0,
+      2
+     ],
+     "per_1000": [
+      0.123,
+      0.086,
+      0.17
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 4,
+     "total": 4.0,
+     "share_any": [
+      1.4,
+      0.4,
+      2.6
+     ],
+     "median_count": [
+      1.0,
+      1,
+      1
+     ],
+     "per_1000": [
+      0.003,
+      0.001,
+      0.006
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "Fort Ludios and the Castle: encounters": {
+    "label": "Fort Ludios and the Castle: encounters",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 44,
+     "total": 159.0,
+     "share_any": [
+      9.5,
+      6.8,
+      12.2
+     ],
+     "median_count": [
+      2.0,
+      1.0,
+      4.0
+     ],
+     "per_1000": [
+      0.043,
+      0.027,
+      0.061
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_count": null,
+     "per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "Fort Ludios and the Castle: encounters begun by a soldier attack": {
+    "label": "Fort Ludios and the Castle: encounters begun by a soldier attack",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 37,
+     "total": 88.0,
+     "share_any": [
+      8.0,
+      5.6,
+      10.3
+     ],
+     "median_count": [
+      2,
+      1,
+      2.0
+     ],
+     "per_1000": [
+      0.024,
+      0.014,
+      0.034
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_count": null,
+     "per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "Fort Ludios and the Castle: encounters begun by the hero": {
+    "label": "Fort Ludios and the Castle: encounters begun by the hero",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 29,
+     "total": 71.0,
+     "share_any": [
+      6.3,
+      3.8,
+      8.8
+     ],
+     "median_count": [
+      2,
+      1,
+      2.5
+     ],
+     "per_1000": [
+      0.019,
+      0.011,
+      0.028
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_count": null,
+     "per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "a barracks level: encounters": {
+    "label": "a barracks level: encounters",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 15,
+     "total": 30.0,
+     "share_any": [
+      3.2,
+      1.9,
+      4.8
+     ],
+     "median_count": [
+      1,
+      1,
+      2
+     ],
+     "per_1000": [
+      0.008,
+      0.003,
+      0.016
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 1,
+     "total": 1.0,
+     "share_any": [
+      0.4,
+      0.0,
+      1.1
+     ],
+     "median_count": [
+      1,
+      1,
+      1.0
+     ],
+     "per_1000": [
+      0.001,
+      0.0,
+      0.002
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "a barracks level: encounters begun by a soldier attack": {
+    "label": "a barracks level: encounters begun by a soldier attack",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 7,
+     "total": 13.0,
+     "share_any": [
+      1.5,
+      0.7,
+      2.5
+     ],
+     "median_count": [
+      2,
+      1,
+      2.0
+     ],
+     "per_1000": [
+      0.003,
+      0.001,
+      0.007
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 0,
+     "total": 0.0,
+     "share_any": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "median_count": null,
+     "per_1000": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "a barracks level: encounters begun by the hero": {
+    "label": "a barracks level: encounters begun by the hero",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 9,
+     "total": 17.0,
+     "share_any": [
+      1.9,
+      0.9,
+      3.1
+     ],
+     "median_count": [
+      1,
+      1,
+      2.0
+     ],
+     "per_1000": [
+      0.005,
+      0.002,
+      0.01
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 1,
+     "total": 1.0,
+     "share_any": [
+      0.4,
+      0.0,
+      1.1
+     ],
+     "median_count": [
+      1,
+      1,
+      1.0
+     ],
+     "per_1000": [
+      0.001,
+      0.0,
+      0.002
+     ]
+    },
+    "verdict_share": "NOT DIFFERENT",
+    "verdict_rate": "NOT DIFFERENT"
+   },
+   "random generation (Gehennom, other levels): encounters": {
+    "label": "random generation (Gehennom, other levels): encounters",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 186,
+     "total": 742.0,
+     "share_any": [
+      40.3,
+      36.1,
+      43.8
+     ],
+     "median_count": [
+      2.0,
+      2,
+      3
+     ],
+     "per_1000": [
+      0.199,
+      0.144,
+      0.273
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 11,
+     "total": 15.0,
+     "share_any": [
+      3.9,
+      2.2,
+      5.8
+     ],
+     "median_count": [
+      1,
+      1.0,
+      1
+     ],
+     "per_1000": [
+      0.012,
+      0.006,
+      0.02
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "random generation (Gehennom, other levels): encounters begun by a soldier attack": {
+    "label": "random generation (Gehennom, other levels): encounters begun by a soldier attack",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 149,
+     "total": 398.0,
+     "share_any": [
+      32.3,
+      28.4,
+      35.7
+     ],
+     "median_count": [
+      2,
+      1,
+      2.0
+     ],
+     "per_1000": [
+      0.107,
+      0.077,
+      0.147
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 9,
+     "total": 12.0,
+     "share_any": [
+      3.2,
+      1.7,
+      4.9
+     ],
+     "median_count": [
+      1,
+      1.0,
+      1.5
+     ],
+     "per_1000": [
+      0.01,
+      0.004,
+      0.016
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   },
+   "random generation (Gehennom, other levels): encounters begun by the hero": {
+    "label": "random generation (Gehennom, other levels): encounters begun by the hero",
+    "win": "all",
+    "strong": {
+     "games": 462,
+     "accounts": 200,
+     "games_with": 133,
+     "total": 344.0,
+     "share_any": [
+      28.8,
+      24.8,
+      32.4
+     ],
+     "median_count": [
+      1,
+      1.0,
+      2.0
+     ],
+     "per_1000": [
+      0.092,
+      0.065,
+      0.129
+     ]
+    },
+    "ordinary": {
+     "games": 279,
+     "accounts": 169,
+     "games_with": 3,
+     "total": 3.0,
+     "share_any": [
+      1.1,
+      0.0,
+      2.1
+     ],
+     "median_count": [
+      1,
+      1,
+      1.0
+     ],
+     "per_1000": [
+      0.002,
+      0.0,
+      0.005
+     ]
+    },
+    "verdict_share": "strong higher",
+    "verdict_rate": "strong higher"
+   }
+  },
+  "ratios": {
+   "all places: soldier attacked first, you killed one": {
+    "label": "all places: soldier attacked first, you killed one",
+    "win": "all",
+    "strong": {
+     "num": 383.0,
+     "den": 543.0,
+     "ratio": [
+      70.5,
+      65.1,
+      75.2
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 7.0,
+     "den": 12.0,
+     "ratio": [
+      58.3,
+      25.0,
+      81.8
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "all places: soldier attacked first, you struck but killed none": {
+    "label": "all places: soldier attacked first, you struck but killed none",
+    "win": "all",
+    "strong": {
+     "num": 23.0,
+     "den": 543.0,
+     "ratio": [
+      4.2,
+      2.6,
+      6.4
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 3.0,
+     "den": 12.0,
+     "ratio": [
+      25.0,
+      5.9,
+      57.1
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "all places: soldier attacked first, you never struck back": {
+    "label": "all places: soldier attacked first, you never struck back",
+    "win": "all",
+    "strong": {
+     "num": 137.0,
+     "den": 543.0,
+     "ratio": [
+      25.2,
+      21.3,
+      30.3
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 2.0,
+     "den": 12.0,
+     "ratio": [
+      16.7,
+      0.0,
+      37.5
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "all places: soldier attacked first, level changed within 20 turns (fled)": {
+    "label": "all places: soldier attacked first, level changed within 20 turns (fled)",
+    "win": "all",
+    "strong": {
+     "num": 42.0,
+     "den": 543.0,
+     "ratio": [
+      7.7,
+      5.6,
+      10.4
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 12.0,
+     "ratio": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accounts": 169
+    },
+    "verdict": "strong higher"
+   },
+   "all places: hero struck first, share of all encounters": {
+    "label": "all places: hero struck first, share of all encounters",
+    "win": "all",
+    "strong": {
+     "num": 459.0,
+     "den": 1002.0,
+     "ratio": [
+      45.8,
+      41.9,
+      49.1
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 4.0,
+     "den": 16.0,
+     "ratio": [
+      25.0,
+      10.0,
+      42.9
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "Fort Ludios and the Castle: soldier attacked first, you killed one": {
+    "label": "Fort Ludios and the Castle: soldier attacked first, you killed one",
+    "win": "all",
+    "strong": {
+     "num": 73.0,
+     "den": 88.0,
+     "ratio": [
+      83.0,
+      76.9,
+      88.5
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "Fort Ludios and the Castle: soldier attacked first, you struck but killed none": {
+    "label": "Fort Ludios and the Castle: soldier attacked first, you struck but killed none",
+    "win": "all",
+    "strong": {
+     "num": 2.0,
+     "den": 88.0,
+     "ratio": [
+      2.3,
+      0.0,
+      6.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "Fort Ludios and the Castle: soldier attacked first, you never struck back": {
+    "label": "Fort Ludios and the Castle: soldier attacked first, you never struck back",
+    "win": "all",
+    "strong": {
+     "num": 13.0,
+     "den": 88.0,
+     "ratio": [
+      14.8,
+      9.3,
+      20.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "Fort Ludios and the Castle: soldier attacked first, level changed within 20 turns (fled)": {
+    "label": "Fort Ludios and the Castle: soldier attacked first, level changed within 20 turns (fled)",
+    "win": "all",
+    "strong": {
+     "num": 7.0,
+     "den": 88.0,
+     "ratio": [
+      8.0,
+      1.5,
+      13.2
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "Fort Ludios and the Castle: hero struck first, share of all encounters": {
+    "label": "Fort Ludios and the Castle: hero struck first, share of all encounters",
+    "win": "all",
+    "strong": {
+     "num": 71.0,
+     "den": 159.0,
+     "ratio": [
+      44.7,
+      35.9,
+      54.3
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: soldier attacked first, you killed one": {
+    "label": "a barracks level: soldier attacked first, you killed one",
+    "win": "all",
+    "strong": {
+     "num": 10.0,
+     "den": 13.0,
+     "ratio": [
+      76.9,
+      47.4,
+      100.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: soldier attacked first, you struck but killed none": {
+    "label": "a barracks level: soldier attacked first, you struck but killed none",
+    "win": "all",
+    "strong": {
+     "num": 0.0,
+     "den": 13.0,
+     "ratio": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: soldier attacked first, you never struck back": {
+    "label": "a barracks level: soldier attacked first, you never struck back",
+    "win": "all",
+    "strong": {
+     "num": 3.0,
+     "den": 13.0,
+     "ratio": [
+      23.1,
+      0.0,
+      52.6
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: soldier attacked first, level changed within 20 turns (fled)": {
+    "label": "a barracks level: soldier attacked first, level changed within 20 turns (fled)",
+    "win": "all",
+    "strong": {
+     "num": 0.0,
+     "den": 13.0,
+     "ratio": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: hero struck first, share of all encounters": {
+    "label": "a barracks level: hero struck first, share of all encounters",
+    "win": "all",
+    "strong": {
+     "num": 17.0,
+     "den": 30.0,
+     "ratio": [
+      56.7,
+      33.3,
+      71.4
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 1.0,
+     "den": 1.0,
+     "ratio": [
+      100.0,
+      100.0,
+      100.0
+     ],
+     "accounts": 169
+    },
+    "verdict": "strong lower"
+   },
+   "random generation (Gehennom, other levels): soldier attacked first, you killed one": {
+    "label": "random generation (Gehennom, other levels): soldier attacked first, you killed one",
+    "win": "all",
+    "strong": {
+     "num": 279.0,
+     "den": 398.0,
+     "ratio": [
+      70.1,
+      64.8,
+      74.5
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 7.0,
+     "den": 12.0,
+     "ratio": [
+      58.3,
+      25.0,
+      81.8
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "random generation (Gehennom, other levels): soldier attacked first, you struck but killed none": {
+    "label": "random generation (Gehennom, other levels): soldier attacked first, you struck but killed none",
+    "win": "all",
+    "strong": {
+     "num": 19.0,
+     "den": 398.0,
+     "ratio": [
+      4.8,
+      2.9,
+      7.1
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 3.0,
+     "den": 12.0,
+     "ratio": [
+      25.0,
+      5.9,
+      57.1
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "random generation (Gehennom, other levels): soldier attacked first, you never struck back": {
+    "label": "random generation (Gehennom, other levels): soldier attacked first, you never struck back",
+    "win": "all",
+    "strong": {
+     "num": 100.0,
+     "den": 398.0,
+     "ratio": [
+      25.1,
+      21.3,
+      30.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 2.0,
+     "den": 12.0,
+     "ratio": [
+      16.7,
+      0.0,
+      37.5
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "random generation (Gehennom, other levels): soldier attacked first, level changed within 20 turns (fled)": {
+    "label": "random generation (Gehennom, other levels): soldier attacked first, level changed within 20 turns (fled)",
+    "win": "all",
+    "strong": {
+     "num": 35.0,
+     "den": 398.0,
+     "ratio": [
+      8.8,
+      6.0,
+      12.2
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 12.0,
+     "ratio": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "accounts": 169
+    },
+    "verdict": "strong higher"
+   },
+   "random generation (Gehennom, other levels): hero struck first, share of all encounters": {
+    "label": "random generation (Gehennom, other levels): hero struck first, share of all encounters",
+    "win": "all",
+    "strong": {
+     "num": 344.0,
+     "den": 742.0,
+     "ratio": [
+      46.4,
+      42.3,
+      49.7
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 3.0,
+     "den": 15.0,
+     "ratio": [
+      20.0,
+      5.9,
+      37.5
+     ],
+     "accounts": 169
+    },
+    "verdict": "strong higher"
+   }
+  },
+  "kills_per_attack": {
+   "all places: soldier-class kills per 100 soldier attack messages": {
+    "label": "all places: soldier-class kills per 100 soldier attack messages",
+    "win": "all",
+    "strong": {
+     "num": 2796.0,
+     "den": 8833.0,
+     "ratio": [
+      31.7,
+      26.6,
+      38.2
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 31.0,
+     "den": 101.0,
+     "ratio": [
+      30.7,
+      9.2,
+      44.7
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "Fort Ludios and the Castle: soldier-class kills per 100 soldier attack messages": {
+    "label": "Fort Ludios and the Castle: soldier-class kills per 100 soldier attack messages",
+    "win": "all",
+    "strong": {
+     "num": 1650.0,
+     "den": 4993.0,
+     "ratio": [
+      33.0,
+      26.6,
+      43.2
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 0.0,
+     "den": 0.0,
+     "ratio": null,
+     "accounts": 169
+    },
+    "verdict": "no data"
+   },
+   "a barracks level: soldier-class kills per 100 soldier attack messages": {
+    "label": "a barracks level: soldier-class kills per 100 soldier attack messages",
+    "win": "all",
+    "strong": {
+     "num": 248.0,
+     "den": 515.0,
+     "ratio": [
+      48.2,
+      28.8,
+      79.0
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 18.0,
+     "den": 34.0,
+     "ratio": [
+      52.9,
+      52.9,
+      52.9
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "random generation (Gehennom, other levels): soldier-class kills per 100 soldier attack messages": {
+    "label": "random generation (Gehennom, other levels): soldier-class kills per 100 soldier attack messages",
+    "win": "all",
+    "strong": {
+     "num": 832.0,
+     "den": 3042.0,
+     "ratio": [
+      27.4,
+      23.3,
+      31.9
+     ],
+     "accounts": 200
+    },
+    "ordinary": {
+     "num": 13.0,
+     "den": 67.0,
+     "ratio": [
+      19.4,
+      7.8,
+      36.0
+     ],
+     "accounts": 169
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  }
+ },
+ "q4_rows": {
+  "K- or C-ration picked up within 12 turns of a kill of anything starting \"soldier\" (the first detector, includes soldier ants) (all)": {
+   "label": "K- or C-ration picked up within 12 turns of a kill of anything starting \"soldier\" (the first detector, includes soldier ants) (all)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 78,
+    "total": 814.0,
+    "share_any": [
+     16.9,
+     13.3,
+     20.5
+    ],
+    "median_count": [
+     2.5,
+     2,
+     3
+    ],
+    "per_1000": [
+     0.218,
+     0.102,
+     0.398
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K- or C-ration picked up within 12 turns of a soldier-class kill on the same level (all)": {
+   "label": "K- or C-ration picked up within 12 turns of a soldier-class kill on the same level (all)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 73,
+    "total": 800.0,
+    "share_any": [
+     15.8,
+     12.3,
+     19.4
+    ],
+    "median_count": [
+     3,
+     2,
+     3
+    ],
+    "per_1000": [
+     0.215,
+     0.096,
+     0.393
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K- or C-ration picked up within 12 turns of a kill of anything starting \"soldier\" (the first detector, includes soldier ants) (early)": {
+   "label": "K- or C-ration picked up within 12 turns of a kill of anything starting \"soldier\" (the first detector, includes soldier ants) (early)",
+   "win": "early",
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 21,
+    "total": 76.0,
+    "share_any": [
+     9.7,
+     5.7,
+     13.0
+    ],
+    "median_count": [
+     2,
+     1.0,
+     4.0
+    ],
+    "per_1000": [
+     0.052,
+     0.029,
+     0.076
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3.0
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K- or C-ration picked up within 12 turns of a soldier-class kill on the same level (early)": {
+   "label": "K- or C-ration picked up within 12 turns of a soldier-class kill on the same level (early)",
+   "win": "early",
+   "strong": {
+    "games": 217,
+    "accounts": 116,
+    "games_with": 21,
+    "total": 76.0,
+    "share_any": [
+     9.7,
+     5.7,
+     13.0
+    ],
+    "median_count": [
+     2,
+     1.0,
+     4.0
+    ],
+    "per_1000": [
+     0.052,
+     0.029,
+     0.076
+    ]
+   },
+   "ordinary": {
+    "games": 268,
+    "accounts": 165,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3.0
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "same, counting pickup events rather than rations": {
+   "label": "same, counting pickup events rather than rations",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 73,
+    "total": 445.0,
+    "share_any": [
+     15.8,
+     12.3,
+     19.4
+    ],
+    "median_count": [
+     2,
+     1.5,
+     2
+    ],
+    "per_1000": [
+     0.119,
+     0.062,
+     0.201
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "any K- or C-ration pickup (not from a shop), kill or not": {
+   "label": "any K- or C-ration pickup (not from a shop), kill or not",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 157,
+    "total": 5634.0,
+    "share_any": [
+     34.0,
+     29.4,
+     38.2
+    ],
+    "median_count": [
+     8,
+     5.0,
+     10.0
+    ],
+    "per_1000": [
+     1.512,
+     0.842,
+     2.516
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 3,
+    "total": 9.0,
+    "share_any": [
+     1.1,
+     0.0,
+     2.2
+    ],
+    "median_count": [
+     3,
+     3,
+     3
+    ],
+    "per_1000": [
+     0.007,
+     0.0,
+     0.015
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in Fort Ludios": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in Fort Ludios",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 8,
+    "total": 194.0,
+    "share_any": [
+     1.7,
+     0.6,
+     3.1
+    ],
+    "median_count": [
+     15.5,
+     2.5,
+     30.0
+    ],
+    "per_1000": [
+     0.052,
+     0.005,
+     0.141
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in the Castle": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 15,
+    "total": 206.0,
+    "share_any": [
+     3.2,
+     1.2,
+     5.3
+    ],
+    "median_count": [
+     9,
+     5.0,
+     25
+    ],
+    "per_1000": [
+     0.055,
+     0.02,
+     0.1
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in a barracks level of the main dungeon (hero had entered the room)": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in a barracks level of the main dungeon (hero had entered the room)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 10,
+    "total": 66.0,
+    "share_any": [
+     2.2,
+     0.9,
+     3.5
+    ],
+    "median_count": [
+     4.0,
+     3.0,
+     10
+    ],
+    "per_1000": [
+     0.018,
+     0.006,
+     0.032
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in Gehennom below the Castle": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in Gehennom below the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 25,
+    "total": 88.0,
+    "share_any": [
+     5.4,
+     3.4,
+     7.7
+    ],
+    "median_count": [
+     2,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.024,
+     0.01,
+     0.044
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 1 to 10": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 1 to 10",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 24,
+    "total": 74.0,
+    "share_any": [
+     5.2,
+     2.8,
+     7.7
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.02,
+     0.008,
+     0.034
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 11 to 24": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 11 to 24",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 29,
+    "total": 119.0,
+    "share_any": [
+     6.3,
+     4.4,
+     8.1
+    ],
+    "median_count": [
+     2,
+     2.0,
+     3
+    ],
+    "per_1000": [
+     0.032,
+     0.016,
+     0.058
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 25+ (Castle depth not known for that game)": {
+   "label": "K-/C-rations picked up within 12 turns of a soldier-class kill, in elsewhere, Dlvl 25+ (Castle depth not known for that game)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 7,
+    "total": 16.0,
+    "share_any": [
+     1.5,
+     0.6,
+     2.4
+    ],
+    "median_count": [
+     1,
+     1.0,
+     2
+    ],
+    "per_1000": [
+     0.004,
+     0.001,
+     0.008
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "same, anywhere except Ludios and the Castle": {
+   "label": "same, anywhere except Ludios and the Castle",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 69,
+    "total": 400.0,
+    "share_any": [
+     14.9,
+     11.5,
+     18.4
+    ],
+    "median_count": [
+     2,
+     2.0,
+     3
+    ],
+    "per_1000": [
+     0.107,
+     0.061,
+     0.165
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 4.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.5
+    ],
+    "median_count": [
+     2.0,
+     1,
+     3
+    ],
+    "per_1000": [
+     0.003,
+     0.0,
+     0.008
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  }
+ },
+ "q4_place_items": {
+  "after_kill": {
+   "other_1_10": 74,
+   "castle": 206,
+   "other_11_24": 119,
+   "ludios": 194,
+   "gehennom": 88,
+   "planes": 5,
+   "other_25up": 16,
+   "barracks": 66,
+   "quest": 32
+  },
+  "all_pickups": {
+   "gehennom": 689,
+   "other_1_10": 1027,
+   "castle": 787,
+   "planes": 65,
+   "other_11_24": 1704,
+   "ludios": 746,
+   "other_25up": 87,
+   "barracks": 417,
+   "quest": 112
+  },
+  "ascended_after_kill": {
+   "castle": 199,
+   "other_11_24": 44,
+   "other_1_10": 68,
+   "ludios": 172,
+   "gehennom": 81,
+   "planes": 3,
+   "barracks": 32,
+   "quest": 32,
+   "other_25up": 13
+  }
+ },
+ "q4_inventory": {
+  "ascended_with_inventory": 231,
+  "carrying_K_or_C": 131,
+  "share": [
+   56.7,
+   43.1,
+   71.4
+  ],
+  "median_items_among_carriers": 9,
+  "total_K": 1065,
+  "total_C": 249,
+  "carrying_10_or_more": 62,
+  "carriers_with_recorded_soldier_kill": 56,
+  "games_with_recorded_soldier_kill": 104
+ },
+ "q5_rows": {
+  "picked up a wand within 5 turns of a soldier-class kill (same level)": {
+   "label": "picked up a wand within 5 turns of a soldier-class kill (same level)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 69,
+    "total": 237.0,
+    "share_any": [
+     14.9,
+     11.8,
+     17.7
+    ],
+    "median_count": [
+     2,
+     2,
+     2.5
+    ],
+    "per_1000": [
+     0.064,
+     0.042,
+     0.094
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up a bugle within 5 turns of a soldier-class kill (same level)": {
+   "label": "picked up a bugle within 5 turns of a soldier-class kill (same level)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 10,
+    "total": 16.0,
+    "share_any": [
+     2.2,
+     1.1,
+     3.3
+    ],
+    "median_count": [
+     1.0,
+     1,
+     2.0
+    ],
+    "per_1000": [
+     0.004,
+     0.002,
+     0.009
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up a whistle within 5 turns of a soldier-class kill (same level)": {
+   "label": "picked up a whistle within 5 turns of a soldier-class kill (same level)",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 4,
+    "total": 4.0,
+    "share_any": [
+     0.9,
+     0.2,
+     1.7
+    ],
+    "median_count": [
+     1.0,
+     1,
+     1.0
+    ],
+    "per_1000": [
+     0.001,
+     0.0,
+     0.002
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "picked up body armor within 5 turns of a soldier-class kill": {
+   "label": "picked up body armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 9,
+    "total": 15.0,
+    "share_any": [
+     1.9,
+     0.7,
+     3.4
+    ],
+    "median_count": [
+     1,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.004,
+     0.001,
+     0.007
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up helmet armor within 5 turns of a soldier-class kill": {
+   "label": "picked up helmet armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 13,
+    "total": 20.0,
+    "share_any": [
+     2.8,
+     1.3,
+     4.3
+    ],
+    "median_count": [
+     1,
+     1.0,
+     2.0
+    ],
+    "per_1000": [
+     0.005,
+     0.002,
+     0.009
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up shield armor within 5 turns of a soldier-class kill": {
+   "label": "picked up shield armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 13,
+    "total": 23.0,
+    "share_any": [
+     2.8,
+     1.4,
+     4.1
+    ],
+    "median_count": [
+     1,
+     1.0,
+     2.5
+    ],
+    "per_1000": [
+     0.006,
+     0.003,
+     0.01
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up boots armor within 5 turns of a soldier-class kill": {
+   "label": "picked up boots armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 12,
+    "total": 17.0,
+    "share_any": [
+     2.6,
+     1.1,
+     4.2
+    ],
+    "median_count": [
+     1.0,
+     1,
+     2
+    ],
+    "per_1000": [
+     0.005,
+     0.002,
+     0.008
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "picked up gloves armor within 5 turns of a soldier-class kill": {
+   "label": "picked up gloves armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 20,
+    "total": 26.0,
+    "share_any": [
+     4.3,
+     2.7,
+     5.8
+    ],
+    "median_count": [
+     1.0,
+     1.0,
+     1
+    ],
+    "per_1000": [
+     0.007,
+     0.004,
+     0.011
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_count": [
+     1.5,
+     1,
+     2.0
+    ],
+    "per_1000": [
+     0.002,
+     0.0,
+     0.006
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "picked up cloak armor within 5 turns of a soldier-class kill": {
+   "label": "picked up cloak armor within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 0,
+    "total": 0.0,
+    "share_any": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "median_count": null,
+    "per_1000": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "verdict_share": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "any of body armor, helmet, shield, boots, gloves, leather cloak": {
+   "label": "any of body armor, helmet, shield, boots, gloves, leather cloak",
+   "win": "all",
+   "strong": {
+    "games": 462,
+    "accounts": 200,
+    "games_with": 28,
+    "total": 101.0,
+    "share_any": [
+     6.1,
+     3.9,
+     8.0
+    ],
+    "median_count": [
+     1.5,
+     1.0,
+     4.0
+    ],
+    "per_1000": [
+     0.027,
+     0.014,
+     0.043
+    ]
+   },
+   "ordinary": {
+    "games": 279,
+    "accounts": 169,
+    "games_with": 2,
+    "total": 3.0,
+    "share_any": [
+     0.7,
+     0.0,
+     1.6
+    ],
+    "median_count": [
+     1.5,
+     1,
+     2.0
+    ],
+    "per_1000": [
+     0.002,
+     0.0,
+     0.006
+    ]
+   },
+   "verdict_share": "strong higher",
+   "verdict_rate": "strong higher"
+  }
+ },
+ "q5_ratios": {
+  "armor pieces picked up within 5 turns, per 100 soldier-class kills": {
+   "label": "armor pieces picked up within 5 turns, per 100 soldier-class kills",
+   "win": "all",
+   "strong": {
+    "num": 101.0,
+    "den": 2796.0,
+    "ratio": [
+     3.6,
+     2.2,
+     4.9
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 3.0,
+    "den": 31.0,
+    "ratio": [
+     9.7,
+     0.0,
+     50.0
+    ],
+    "accounts": 169
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "wands picked up within 5 turns, per 100 soldier-class kills": {
+   "label": "wands picked up within 5 turns, per 100 soldier-class kills",
+   "win": "all",
+   "strong": {
+    "num": 237.0,
+    "den": 2796.0,
+    "ratio": [
+     8.5,
+     7.1,
+     10.4
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 0.0,
+    "den": 31.0,
+    "ratio": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "accounts": 169
+   },
+   "verdict": "strong higher"
+  },
+  "share of all soldier-style armor pickups that came within 5 turns of a soldier-class kill": {
+   "label": "share of all soldier-style armor pickups that came within 5 turns of a soldier-class kill",
+   "win": "all",
+   "strong": {
+    "num": 101.0,
+    "den": 2741.0,
+    "ratio": [
+     3.7,
+     2.2,
+     6.0
+    ],
+    "accounts": 200
+   },
+   "ordinary": {
+    "num": 3.0,
+    "den": 801.0,
+    "ratio": [
+     0.4,
+     0.0,
+     0.9
+    ],
+    "accounts": 169
+   },
+   "verdict": "strong higher"
+  }
+ },
+ "examples": {
+  "enter": [
+   [
+    "28",
+    "You enter a military barracks!",
+    "What do you want to zap? [a-cfijloruvyzCEGMOTWXZ"
+   ],
+   [
+    "24",
+    "You enter a military barracks!",
+    "You try to move the boulder, but in vain."
+   ],
+   [
+    "22",
+    "You enter a military barracks!",
+    "You have a little trouble lifting $ - 6 gold pieces (1543 in total)."
+   ]
+  ],
+  "abandoned": [
+   [
+    "Fort Ludios",
+    "You enter an abandoned barracks.",
+    "H - a wand of make invisible."
+   ],
+   [
+    "28",
+    "You enter an abandoned barracks.",
+    "You kill the disenchanter!"
+   ],
+   [
+    "Fort Ludios",
+    "You enter an abandoned barracks.",
+    "You hear a sceptre pounded in judgment."
+   ]
+  ],
+  "att": [
+   [
+    "32",
+    "The lieutenant swings her long sword.",
+    "The Staff of Aesculapius draws the life from the lieutenant!"
+   ],
+   [
+    "12",
+    "The soldier hits!",
+    "You see here a dagger."
+   ],
+   [
+    "45",
+    "The soldier throws a spear!",
+    "You hit the jabberwock!"
+   ]
+  ],
+  "kill_barracks": [
+   [
+    "24",
+    "You kill the soldier!",
+    "The fiery blade burns the soldier!"
+   ],
+   [
+    "22",
+    "You kill the soldier!",
+    "Lightning strikes the soldier!"
+   ],
+   [
+    "18",
+    "You kill the soldier!",
+    "The soldier wakes up."
+   ]
+  ],
+  "kill_ludios": [
+   [
+    "Fort Ludios",
+    "You kill the soldier!",
+    "You hit the soldier!"
+   ],
+   [
+    "Fort Ludios",
+    "You kill the soldier!",
+    "The soldier hits!"
+   ],
+   [
+    "Fort Ludios",
+    "You kill the sergeant!",
+    "The fiery blade burns the sergeant!"
+   ]
+  ],
+  "kill_castle": [
+   [
+    "29",
+    "You kill the captain!",
+    "You hit the captain!"
+   ],
+   [
+    "28",
+    "You kill the lieutenant!",
+    "The soldier picks up an etched helmet."
+   ],
+   [
+    "28",
+    "You kill the soldier!",
+    "The soldier misses!"
+   ]
+  ],
+  "kill_other_1_10": [
+   [
+    "5",
+    "You kill the soldier!",
+    "You smite the soldier!"
+   ],
+   [
+    "5",
+    "You kill the sergeant!",
+    "You hit the sergeant!"
+   ],
+   [
+    "7",
+    "You kill the soldier!",
+    "The sleep ray hits the large cat."
+   ]
+  ],
+  "kill_other_11_24": [
+   [
+    "12",
+    "You kill the soldier!",
+    "The 2nd arrow hits the soldier!"
+   ],
+   [
+    "12",
+    "You kill the soldier!",
+    "You hit the soldier."
+   ],
+   [
+    "17",
+    "You kill the soldier!",
+    "The soldier hits!"
+   ]
+  ],
+  "kill_gehennom": [
+   [
+    "32",
+    "You kill the lieutenant!",
+    "The Staff of Aesculapius draws the life from the lieutenant!"
+   ],
+   [
+    "45",
+    "You kill the soldier!",
+    "The black blade draws the life from the soldier!"
+   ],
+   [
+    "50",
+    "You kill the lieutenant!",
+    "Use 'm' prefix to force a no-op (to rest)."
+   ]
+  ],
+  "ration_after_kill": [
+   [
+    "6",
+    "U - a K-ration.",
+    "R - a plumed helmet."
+   ],
+   [
+    "12",
+    "f - 3 C-rations.",
+    "('%')"
+   ],
+   [
+    "44",
+    "You have a little trouble lifting m - 2 C-rations.",
+    "Continue? [ynq] (q)"
+   ]
+  ],
+  "gear_body": [
+   [
+    "8",
+    "e - a cursed ring mail.",
+    "You have a little trouble lifting c - an uncursed small shield."
+   ],
+   [
+    "3",
+    "You have a little trouble lifting G - a crystal plate mail.",
+    "Continue? [ynq] (q)"
+   ],
+   [
+    "31",
+    "h - a studded leather armor.",
+    "Y - a wooden shield."
+   ]
+  ],
+  "gear_helmet": [
+   [
+    "6",
+    "You have a little trouble lifting N - a plumed helmet.",
+    "Continue? [ynq] (q)"
+   ],
+   [
+    "8",
+    "W - an uncursed helmet.",
+    "There are several more objects here."
+   ],
+   [
+    "3",
+    "x - a dented pot.",
+    "o - a long sword."
+   ]
+  ],
+  "gear_gloves": [
+   [
+    "5",
+    "V - a pair of old gloves.",
+    "Pick up what?"
+   ],
+   [
+    "11",
+    "d - a pair of riding gloves.",
+    "You swap places with Slasher."
+   ],
+   [
+    "8",
+    "X - an uncursed pair of leather gloves.",
+    "W - an uncursed helmet."
+   ]
+  ],
+  "gear_boots": [
+   [
+    "6",
+    "O - a pair of walking shoes.",
+    "You have a little trouble lifting N - a plumed helmet."
+   ],
+   [
+    "27",
+    "i - a pair of high boots.",
+    "h - a silver saber."
+   ],
+   [
+    "24",
+    "s - a pair of jackboots.",
+    "Pick up what?"
+   ]
+  ],
+  "gear_shield": [
+   [
+    "6",
+    "Q - a wooden shield.",
+    "O - a pair of walking shoes."
+   ],
+   [
+    "19",
+    "r - a wooden shield.",
+    "Pick up what?"
+   ],
+   [
+    "8",
+    "You have a little trouble lifting c - an uncursed small shield.",
+    "You hit the soldierund you becomes less dense."
+   ]
+  ],
+  "gear_bugle": [
+   [
+    "6",
+    "W - a bugle.",
+    "U - a K-ration."
+   ],
+   [
+    "Fort Ludios",
+    "x - a bugle.",
+    "w - a wand of digging."
+   ],
+   [
+    "10",
+    "H - a bugle.",
+    "C - a wand called Maple VANISH {buy 200}."
+   ]
+  ],
+  "gear_wand": [
+   [
+    "6",
+    "X - a pine wand.",
+    "U - a K-ration (2 in total)."
+   ],
+   [
+    "8",
+    "i - a wand of striking.",
+    "g - a C-ration."
+   ],
+   [
+    "47",
+    "d - a wand of magic missile.",
+    "Pick up what?"
+   ]
+  ]
+ }
+}
