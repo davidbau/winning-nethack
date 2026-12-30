@@ -21,7 +21,7 @@ C source (nethack-c/upstream/src), read for this chapter:
 2026-12-27 first version; written for readers.
 -->
 
-Nine in ten ascenders end with a blessed luck item in the pack, usually the luckstone, against two in three near-ascenders. Their Luck is high at the end (80% at 10 or more, against 51%), and two in three kept every Sokoban rule, against just over half.
+Nine in ten ascenders end with a blessed luck item in the pack, usually the luckstone, against two in three near-ascenders. At the end 80% of ascenders have Luck 10 or more, against 51% of near-ascenders. Two in three ascenders kept every Sokoban rule, against just over half of near-ascenders.
 
 {{figure:luck}}
 
@@ -40,7 +40,7 @@ Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth))
 Up:
 
 - Sacrificing at a co-aligned altar. This is important for ascenders: see [Altars](#altars).
-- Throwing a known gemstone to a co-aligned unicorn: +5. A gem you only named: +2. An unknown one: +1. Glass: nothing. Ascenders do it in 3 of every 10 games where they meet one.
+- Throwing a known gemstone to a co-aligned unicorn: +5. A gem you only named: +2. An unknown one: +1. Glass: nothing. Ascenders do it in 30% of the games where they meet one.
 - A full moon when the game starts: +1. About 1 game in 8.
 - Archeologists: wearing a fedora, +1 while it is on.
 
@@ -57,10 +57,10 @@ Down:
 
 Bad Luck wears off by one point every 600 turns, unless you carry a luckstone that is not blessed.
 
-Sitting on a throne is a gamble. It can grant a wish or a genocide, but a curse costs 1 or 2 Luck when your Luck is positive, and at Luck -5 or worse it never grants a wish. About 1 strong game in 7 sits on a throne, against 1 ordinary game in 45.
+Sitting on a throne is a gamble. It can grant a wish or a genocide, but a curse costs 1 or 2 Luck when your Luck is positive, and at Luck -5 or worse it never grants a wish. Strong players sit on a throne in about 14% of their games, ordinary players in 2%.
 
 ### Knowing your Luck {#knowing-your-luck}
 
-Luck is almost never directly revealed in the game. Only enlightenment shows it: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon.
+The game almost never shows your Luck. Only enlightenment does: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon.
 
 One more clue comes from altars. When an offering raises your Luck, you "glimpse a four-leaf clover at your feet", or "think something brushed your foot" if you are blind. The clover also appears when negative Luck is lifted back to zero. No clover means your Luck did not change: it was already as high as the corpse is worth, or the kill was too small to matter.

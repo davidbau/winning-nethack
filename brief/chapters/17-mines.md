@@ -58,7 +58,7 @@ Every variant but Orcish Town has a temple with a priest and a candle shop run b
 | Bazaar Town | general, tool, food: maybe | 2 | small shops |
 :::
 
-In the six ordinary towns the altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells protection; [Altars](#altars) covers sacrifice and conversion. Orcish Town is one in seven: the altar is defiled (good for finding blessed and cursed items, never yours) and there is no Izchak, only a few candles on the floor.
+In the six ordinary towns the altar is lawful, neutral or chaotic at random, so it is yours one time in three. A priest of another god still sells protection; [Altars](#altars) covers sacrifice and conversion. Orcish Town comes up one game in seven. Its altar is defiled (good for finding blessed and cursed items, never yours) and there is no Izchak, only a few candles on the floor.
 
 Dipping in a fountain in town draws the watch. A dip dries a fountain 1 time in 6 to 1 in 3. The first time, a watchman who sees you yells "Hey, stop using that fountain!"; the next time it dries and the watch turns hostile. Dip elsewhere.
 

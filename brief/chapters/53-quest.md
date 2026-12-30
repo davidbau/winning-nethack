@@ -30,7 +30,7 @@ Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint tel
 
 **Come back at experience level 14 with an alignment record of at least 20.** Fall short on either count and the leader sends you back to the dungeon. The portal stays open. If “a mysterious force prevents you from descending” on the first Quest level, check whether the leader has given you the assignment.
 
-The leader will not forgive one thing. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
+The leader will not forgive one thing. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. You change alignment by offering a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
 
 ### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 
@@ -44,8 +44,8 @@ The Samurai's nemesis is the worst case. He picks up the Tsurugi of Muramasa if 
 
 ### Expect about 7,300 turns to win permission {#timing}
 
-For winners, the median wait from first entry to the leader’s permission was about 7,300 turns. Once they had permission, fetching the Bell took just 1,300.
+Winners waited a median of about 7,300 turns from first entry to the leader’s permission. After that, fetching the Bell took just 1,300.
 
-Of 513 heroes who entered the Quest and later lost the game, 103 never got past the home level. Among winners, about a third entered the Valley with the Bell still to fetch.
+Of the 513 heroes who entered the Quest and later lost the game, 20% never got past the home level. About a third of winners entered the Valley with the Bell still to fetch.
 
 <!-- 2026-12-27: data/late1-summary.md section 2, paired elapsed times in 381 wins and deepest level among 513 near-ascenders. -->

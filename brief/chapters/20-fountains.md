@@ -31,7 +31,7 @@ Bring spare potions to make water, spare scrolls to make blank paper and, if you
 
 *Potions are more than seven in ten of the dips.*
 
-In two out of five potion dips the bottle is already diluted. Why dip it again?
+In 40% of potion dips the bottle is already diluted. Why dip it again?
 
 ### Dipping potions and scrolls
 
@@ -39,9 +39,9 @@ Dip ten identical potions once and you get ten diluted potions. Dip them again a
 
 Ten scrolls take just one dip. Now you have ten blanks for [the marker](#the-marker). Water can erase a spellbook just as easily.
 
-What strong players put in the water is mostly junk, but not only junk. Healing, fruit juice, object detection, invisibility and booze lead the diluted potions, and about one bottle in five is not identified yet. Nine in ten diluted stacks are dipped a second time to make plain water, and most dips are a single bottle. The scrolls that fade are the ones they do not want to read: create monster, light, teleportation, destroy armor, confuse monster and amnesia.
+What strong players put in the water is mostly junk, but not only junk. Healing, fruit juice, object detection, invisibility and booze lead the diluted potions, and about one bottle in five is not identified yet. Strong players dip 90% of diluted stacks a second time to make plain water, and most dips are a single bottle. The scrolls that fade are the ones they do not want to read: create monster, light, teleportation, destroy armor, confuse monster and amnesia.
 
-Each dip then has a second roll, and that is where the risk is. When the dip changed something, half the time that is the end of it. Otherwise one dip in thirty each brings a water demon, a water nymph or a swarm of water moccasins, and one in thirty curses the item. About one in eight uncurses a cursed item. A dip that gets this far dries the fountain up one time in three. Plan on a few dips per fountain, so dip the stack, not the single item.
+Each dip has a second roll, and that is where the risk is. Half the time a dip that changed something stops there. Otherwise one dip in thirty each brings a water demon, a water nymph or a swarm of water moccasins, and one in thirty curses the item. About one in eight uncurses a cursed item. A dip that gets this far dries the fountain up one time in three. Expect only a few dips per fountain, so dip the stack, not the single item.
 
 The water demon can grant a wish, but the chance is (20 minus the level difficulty) percent: about 15% on Dlvl 5, nothing once the difficulty reaches 20. At the depths where players dip, a demon is a fight that might pay, not a plan.
 
@@ -57,6 +57,6 @@ Dipping rusts an ordinary long sword a little each time, but Excalibur comes bac
 
 ### Sinks: kick for a ring, rarely {#sinks}
 
-A sink looks like a fountain but is white, and it is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
+A sink looks like a fountain but is white. It is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
 A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, one in five is buried at the sink (you can dig it up), and about three times in four it is gone for good.

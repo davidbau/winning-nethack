@@ -58,7 +58,7 @@ Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of c
 
 ### You can write what you have only seen
 
-You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Never write by a guess.
+You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Do not write by a guess.
 
 An uncursed marker keeps the blessing on a blank scroll. Think twice before using blessed paper for [genocide](#wishes-and-genocide). Do you want to wipe out a whole class or just one species?
 

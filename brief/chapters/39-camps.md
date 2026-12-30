@@ -25,7 +25,7 @@ In [Sokoban](#sokoban) you can spend thousands of turns on one puzzle. In the Mi
 
 ### Offer fresh kills, and wait for the timer to clear {#an-altar-camp-is-a-timeout-drain-then-a-gift-roll}
 
-The median run of offerings is just two. The longest single run was 42, with no gap over 200 turns. You need not wait for a gift every time you visit.
+Winners usually make just two offerings in a row. The longest single run was 42, with no gap over 200 turns. You need not wait for a gift every time you visit.
 
 Bring fresh kills to a coaligned altar. Most corpses count for 50 turns. Acid blobs keep. A stronger monster is worth more, and taking a bite first lowers the value. Watch for [the two messages that tell you how soon you can pray](#making-it). A hopeful feeling also repairs one point of negative Luck. Reconciliation clears the whole deficit.
 

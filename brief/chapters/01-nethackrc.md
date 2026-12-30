@@ -34,11 +34,11 @@ The other way to save keystrokes is to use a good nethackrc. Download [**this ne
 
 {{figure:rc-screen}}
 
-The file has a lot of common judgments, but of course you may want to change them based on your personal style.
+The file makes many choices for you. Change them to suit your style.
 
 ### Picking up items
 
-Press `@` to toggle autopickup. With good nethackrc settings, this will scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders have options that pick up or leave behind items automatically, compared with 6% of ordinary players.
+Press `@` to toggle autopickup. With good nethackrc settings, this will scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders set autopickup exceptions, against 6% of ordinary players.
 
 **Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
 
@@ -64,11 +64,11 @@ Press `^O` (or `#overview`) when you enter a level and whenever you want an alta
 
 Try `C` (or `#name`) in Minetown. Choose the last line and type “Izchak.” Now you can find the level in `^O` or type “Izchak” as your destination when you control a level teleport.
 
-Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules look for these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd. Naming is a hallmark of ascenders: they do it ten times as often as ordinary players.
+Call a **kind of object** “healing?” and the name follows every bottle of that kind, even on the floor. Our autopickup rules look for these names. Name **one object** to tell two identical sacks apart, or name your pet so you can find it in a crowd. Ascenders name things ten times as often as ordinary players.
 
 ### Two weapons, `x` and `X` {#two-weapons}
 
-Press `x` to swap primary and alternate weapons at no cost to your turn; it is how strong players move between a melee weapon and a bow or a silver weapon. A typical ascender uses `x` four times as often as an ordinary player. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
+Press `x` to swap primary and alternate weapons at no cost to your turn; strong players use it to switch between a melee weapon and a bow or a silver weapon. A typical ascender uses `x` four times as often as an ordinary player. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
 
 `#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. It costs to-hit (minus 9 unskilled down to minus 3 at Expert), so train it with `#enhance` first. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
 

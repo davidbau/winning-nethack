@@ -37,7 +37,7 @@ One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 <!-- 2026-12-28 armor that ends up enchanted: tools/brief_fig_armor_enchanted.py reads data/armor-worn-lines.txt (end-of-game worn lines from 1,001 dumplogs, 408 of the 410 ascensions on the server list on 2026-12-28 plus near-ascenders) and data/armor-ledger.json (worn pieces seen in recordings); 1,139 games, data/armor-enchanted.json. Per game and armor type: worn = in the end inventory or a kept piece in the ledger; enchanted = +2 or better at the end or at last sight, or seen rising in one wearing. A +1 test would count found armor (about one piece in ten is generated enchanted). Types with 15+ games and 25%+ enchanted are drawn (4+ before 2026-12-28 evening; dropped for thin evidence: dented pot, banded mail). Shuffled appearances (padded gloves, fencing gloves, combat boots, hiking, snow, mud, buckled and riding boots, plumed, etched, crested and visored helmets, old and riding gloves) are dropped; fixed unidentified names are merged (leather hat to elven leather helm, hard shoes to iron shoes, jackboots to high boots, iron skull cap to orcish helm, hard hat to dwarvish iron helm, walking shoes to low boots). The ledger lumps both mithril coats, so mithril comes from dumplogs only. Games with a ledger and no dumplog, and dumplog games with no ledger, each contribute what they have. Below the line (4+ games): kicking boots 24%, helmet 22%, leather armor 21%, dwarvish mithril-coat 15%, iron shoes 11%. Dented pot (6 games) is a real helm. -->
 
-### Armor strong players enchant
+### Armor that strong players enchant
 
 ::: print-only
 {{figure:armor-enchanted}}

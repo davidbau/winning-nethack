@@ -21,7 +21,7 @@ TODO-data: the source of each wish (lamp, throne, fountain, wand) is not in the 
 
 *Ascenders wish more, spend later wishes on the marker, and genocide liches and sea monsters far more often than weaker players do.*
 
-Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Nine in ten ascenders make at least one wish, and the median makes five.
+Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Ninety percent of ascenders make at least one wish, and the median makes five.
 
 ### Five wishes, dragon scale mail first {#how-many-what-for}
 
@@ -60,7 +60,7 @@ Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
 **Dwarves, never genocide the class `h`.** It includes you. To get rid of mind flayers, read an uncursed scroll while clearheaded and name one species. Whatever you play, check your race and role before choosing a class.
 
-Nearly nine in ten ascenders genocide at least once, a median of four times, and the first is usually about when Medusa dies. It is the liches (class L) in two thirds of first genocides. Over a whole game the classes ascenders pick are:
+Nearly 90% of ascenders genocide at least once, a median of four times, and the first is usually about when Medusa dies. Two thirds of first genocides are liches (class L). Over a whole game, ascenders genocide these classes:
 
 - Liches, 85% of ascenders.
 - Sea monsters, 58%, against 13% of weaker players. This is the biggest gap in the chapter.

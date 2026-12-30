@@ -27,7 +27,7 @@ Of every hundred heroes who enter the Mines, 46 die there. Among all games lasti
 
 {{figure:killers-stage}}
 
-The dangers change as you descend. A hero dying below Medusa typically has 13 experience levels. One dying on the planes has 22.
+The dangers change as you descend. Heroes who die below Medusa are typically experience level 13. On the planes, they are level 22.
 
 **Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite can put you to sleep unless you resist sleep.
 
@@ -43,6 +43,6 @@ The dangers change as you descend. A hero dying below Medusa typically has 13 ex
 
 **Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance lets you survive falling into lava. See [Gehennom](#gehennom).
 
-**Any depth: blue jelly.** Never melee one unless you resist cold. Even a miss makes it freeze you for up to 5d6 or more two times in three, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong player here, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
+**Any depth: blue jelly.** Never melee one unless you resist cold. Even a miss makes it freeze you for up to 5d6 or more two times in three, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
 
 **The planes: Death, Famine, Pestilence.** See [the planes](#invocation-and-planes).

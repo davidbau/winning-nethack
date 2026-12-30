@@ -21,7 +21,7 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 {{figure:gehennom-sinks}}
 
-*Of the games that entered Gehennom, about two in three performed the invocation; the rest all died along the descent, spread over many levels.*
+*Of the games that entered Gehennom, about two in three performed the invocation; the rest all died on the way down, on many different levels.*
 
 **Do not pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
@@ -45,9 +45,9 @@ Once you kill the Wizard, random monsters appear twice as often. He can curse yo
 
 ### Kill Vlad first, then the Wizard {#what-the-numbers-say-1}
 
-In 375 of 378 wins, the hero killed Vlad first. Measured from arrival in the Valley, the median was about 8,100 turns to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
+99% of winners killed Vlad first. Counting from your arrival in the Valley, the median ascender needed about 8,100 turns to get to Vlad, 14,200 to the Wizard and 14,400 to the invocation.
 
-The danger lasts all the way down. Among the killers before the invocation were cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus.
+The danger lasts all the way down. Before the invocation, heroes died to cockatrices and their corpses, lava, Yeenoghu, minotaurs, Demogorgon and Asmodeus.
 
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 

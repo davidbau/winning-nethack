@@ -20,7 +20,7 @@ TODO-data: which escape items still work while carrying the Amulet beyond the tw
 
 *Most games that reached the Astral Plane ascended; of those that did not, the killer is most often one of the Riders.*
 
-Save a charge in the Bell of Opening. The place to ring it is the last floor of Gehennom before the Sanctum, on one particular square.
+Save a charge in the Bell of Opening. Ring it on one particular square of the last floor of Gehennom before the Sanctum.
 
 ### Find the vibrating square {#what-the-game-does-to-you-1}
 

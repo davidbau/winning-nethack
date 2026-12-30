@@ -69,7 +69,7 @@ A ring can become another ring, a wand another wand. You can’t get a wand of w
 
 Do not polypile in Sokoban: polymorphing a boulder costs Luck.
 
-Metal and heavy piles carry a risk the message does not mention. Each object lost has a small chance (about one in 45) of setting a golem material for the pile, and a golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
+Metal and heavy piles carry a risk the message does not mention. Each object lost has about a one in 45 chance of setting a golem material for the pile. A golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
 
 {{scene:polypile}}
 

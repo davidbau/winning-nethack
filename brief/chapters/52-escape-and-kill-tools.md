@@ -21,7 +21,7 @@
 
 *Ascenders hold wands, rings and amulets that end or escape a fight far more often than near-ascenders. Polymorphing yourself is the exception: 46% of strong players do it. Dot: median turn it first appears; bar: the middle half of games.*
 
-By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 76% a ring of conflict and four in five a life saving amulet, or have used one. Near-ascenders: 42%, 64%, 36% and 38%. Except for teleportation and polymorph, they arrive after turn 29,000.
+By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 76% a ring of conflict and four in five a life saving amulet, or have used one. Near-ascenders: 42%, 64%, 36% and 38%. Except for teleportation and polymorph, ascenders first have them after turn 29,000.
 
 ### Wand of teleportation
 

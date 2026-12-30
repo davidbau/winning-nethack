@@ -15,7 +15,7 @@ Nine in ten strong heroes reach Expert in something. Let’s take a look at the 
 
 ### Enchant your weapon to +6 or +7, then stop {#the-weapon}
 
-At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. Among heroes whose final weapon shows its enchantment, 92% of winners finish at +6 or +7, against half of near-ascenders.
+At +5, read a blessed scroll of enchant weapon. You’ll get +6 or +7. **Stop there.** Another scroll risks destroying the weapon, with odds of two in three. 92% of winners finish with a +6 or +7 weapon, against half of near-ascenders.
 
 | Role | Expert or better in | Two weapons, winners (others) |
 |---|---|---|
@@ -37,15 +37,15 @@ The two-weapon column shows the share of winners who ended the game fighting wit
 
 ### Pair your artifact with a silver saber {#two-weapons-1}
 
-Check your row above. If your role can fight with two weapons, put your artifact in your main hand. A second artifact will resist, so the other hand takes an ordinary weapon. Winners choose it in one of two ways.
+Check your row above. If your role can fight with two weapons, put your artifact in your main hand. A second artifact will resist, so the other hand takes an ordinary weapon. Winners pick it one of two ways.
 
-**Hold silver.** Silver adds 1d20 damage against demons, vampires and shades, and a blessed one adds 1d4 against demons and undead. Nearly three in four winners with two weapons hold a captain’s silver saber. A few use a silver spear (five winners) or a silver mace (two) instead.
+**Hold silver.** Silver adds 1d20 damage against demons, vampires and shades, and a blessed one adds 1d4 against demons and undead. Nearly 75% of winners with two weapons hold a captain’s silver saber. A few use a silver spear (five winners) or a silver mace (two) instead.
 
 **Use the same skill as your main weapon.** A katana is a popular partner for long sword experts whose main hand holds Excalibur, Grayswandir or Snickersnee. It is slightly more deadly than a long sword (d10 against small monsters instead of d8, and +1 to hit) but trains the same skill. Twenty winners did this.
 
 {{field:saber}}
 
-Enchantment improves the ordinary hit against everything, silver or not. Of 107 off-hand sabers at ascension, 98 were +6 or +7. Of the saber pairings, Grayswandir is the most common main-hand weapon.
+Enchantment improves the ordinary hit against everything, silver or not. Of 107 off-hand sabers at ascension, 98 were +6 or +7. Grayswandir is the most common main-hand weapon beside a saber.
 
 Two-weapon combat uses the lower of your two-weapon skill and the weapon’s own skill. A Valkyrie’s saber caps at Basic, so she still takes a −7 penalty to hit with it. [How to switch hands and fight with both](#two-weapons).
 
