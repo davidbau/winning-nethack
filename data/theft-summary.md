@@ -33,8 +33,8 @@ Incidents and theft lines: strong nymph: 186 incidents, 231 lines; ordinary nymp
 | scroll | 24 (7.5%) | 37 (13.4%) |
 | wand | 23 (7.2%) | 22 (7.9%) |
 | food | 16 (5.0%) | 16 (5.8%) |
-| ring | 15 (4.7%) | 14 (5.1%) |
 | potion | 15 (4.7%) | 20 (7.2%) |
+| ring | 15 (4.7%) | 14 (5.1%) |
 | amulet | 11 (3.4%) | 6 (2.2%) |
 | gem | 7 (2.2%) | 12 (4.3%) |
 | spellbook | 2 (0.6%) | 3 (1.1%) |
@@ -104,8 +104,8 @@ Foocubi (very attracted lines; their armor removal is voluntary and they steal o
 | leprechaun | no kill seen | 49.2% (39.9 to 59.4); 91 of 185 | 61.5% (49.0 to 73.6); 67 of 109 | NOT DIFFERENT |
 | leprechaun | gave up: left the level within 100 turns, no kill | 25.9% (19.4 to 34.2); 48 of 185 | 18.3% (11.6 to 25.5); 20 of 109 | NOT DIFFERENT |
 | leprechaun | hero attacks her within 2 turns after the theft | 6.5% (2.8 to 11.3); 12 of 185 | 4.6% (1.0 to 8.7); 5 of 109 | NOT DIFFERENT |
-| leprechaun | item (or gold) recovered, of all incidents | 28.1% (20.3 to 35.4); 52 of 185 | 26.6% (17.8 to 35.3); 29 of 109 | NOT DIFFERENT |
-| leprechaun | item recovered, of incidents where she died | 55.3% (47.2 to 63.2); 52 of 94 | 69.0% (61.0 to 78.0); 29 of 42 | NOT DIFFERENT |
+| leprechaun | item (or gold) recovered, of all incidents | 36.2% (28.0 to 44.7); 67 of 185 | 28.4% (19.3 to 37.8); 31 of 109 | NOT DIFFERENT |
+| leprechaun | item recovered, of incidents where she died | 71.3% (63.6 to 79.1); 67 of 94 | 73.8% (65.9 to 82.8); 31 of 42 | NOT DIFFERENT |
 | leprechaun | thief could not teleport (no-teleport level) | 9.2% (4.4 to 14.4); 17 of 185 | 11.0% (5.0 to 17.2); 12 of 109 | NOT DIFFERENT |
 | leprechaun | thief zaps a wand afterwards | 1.6% (0.0 to 3.5); 3 of 185 | 2.8% (0.0 to 7.8); 3 of 109 | NOT DIFFERENT |
 | leprechaun | median turns from theft to her death | 46.5 | 105.0 | |
@@ -161,19 +161,19 @@ Nymph death by whether she could teleport: strong no-teleport killed 90.0% (81.8
 
 | technique | strong: share of incidents | ordinary | recovered when used (strong) | recovered when not used (strong) | share of strong recoveries that used it |
 |---|---|---|---|---|---|
-| put on a blindfold or towel | 17.8% (9.5 to 26.1); 33 of 185 | 11.0% (5.5 to 17.1); 12 of 109 | 24.2% (9.1 to 37.0); 8 of 33 | 28.9% (21.3 to 37.0); 44 of 152 | 15.4% (5.0 to 23.1); 8 of 52 |
-| blind at any point (Blind status, not blind when she stole) | 22.2% (13.7 to 30.5); 41 of 185 | 18.3% (11.9 to 26.2); 20 of 109 | 17.1% (5.6 to 26.9); 7 of 41 | 31.2% (23.0 to 39.3); 45 of 144 | 13.5% (4.0 to 21.2); 7 of 52 |
-| monster detection ("You sense the presence of monsters") | 1.1% (0.0 to 2.4); 2 of 185 | 0.9% (0.0 to 2.7); 1 of 109 | 0.0% (0.0 to 0.0); 0 of 2 | 28.4% (20.7 to 35.0); 52 of 183 | 0.0% (0.0 to 0.0); 0 of 52 |
-| object detection ("You detect the presence of objects") | 0.5% (0.0 to 1.5); 1 of 185 | 0.0% (0.0 to 0.0); 0 of 109 | 0.0% (0.0 to 0.0); 0 of 1 | 28.3% (20.4 to 35.5); 52 of 184 | 0.0% (0.0 to 0.0); 0 of 52 |
-| threw or fired something that hit or missed her | 4.9% (1.2 to 9.2); 9 of 185 | 6.4% (0.9 to 14.3); 7 of 109 | 66.7% (50.0 to 100.0); 6 of 9 | 26.1% (18.8 to 32.9); 46 of 176 | 11.5% (3.0 to 19.4); 6 of 52 |
-| ray or bolt hit or missed her | 1.6% (0.4 to 3.2); 3 of 185 | 11.0% (5.2 to 18.2); 12 of 109 | 66.7% (33.3 to 100.0); 2 of 3 | 27.5% (20.1 to 33.8); 50 of 182 | 3.8% (0.0 to 7.5); 2 of 52 |
-| a pet or other monster attacked her ("The kitten bites the nymph") | 8.1% (4.4 to 12.7); 15 of 185 | 10.1% (4.0 to 17.7); 11 of 109 | 26.7% (11.8 to 50.0); 4 of 15 | 28.2% (19.6 to 35.7); 48 of 170 | 7.7% (2.0 to 16.3); 4 of 52 |
-| opened the spell menu | 9.7% (3.7 to 16.7); 18 of 185 | 22.9% (13.2 to 34.4); 25 of 109 | 0.0% (0.0 to 0.0); 0 of 18 | 31.1% (23.8 to 38.3); 52 of 167 | 0.0% (0.0 to 0.0); 0 of 52 |
-| zap prompt | 18.4% (12.9 to 24.4); 34 of 185 | 8.3% (4.2 to 13.3); 9 of 109 | 17.6% (6.5 to 31.2); 6 of 34 | 30.5% (21.8 to 38.8); 46 of 151 | 11.5% (3.8 to 21.8); 6 of 52 |
-| read prompt | 10.3% (6.2 to 14.6); 19 of 185 | 10.1% (4.9 to 16.4); 11 of 109 | 0.0% (0.0 to 0.0); 0 of 19 | 31.3% (22.8 to 39.0); 52 of 166 | 0.0% (0.0 to 0.0); 0 of 52 |
-| engraved Elbereth | 3.2% (0.7 to 5.5); 6 of 185 | 5.5% (2.4 to 9.7); 6 of 109 | 0.0% (0.0 to 0.0); 0 of 6 | 29.1% (20.7 to 36.8); 52 of 179 | 0.0% (0.0 to 0.0); 0 of 52 |
-| dug | 5.9% (2.5 to 10.8); 11 of 185 | 4.6% (1.7 to 8.0); 5 of 109 | 9.1% (0.0 to 27.3); 1 of 11 | 29.3% (21.2 to 37.0); 51 of 174 | 1.9% (0.0 to 5.9); 1 of 52 |
-| left the level within 100 turns | 38.4% (32.2 to 46.6); 71 of 185 | 21.1% (13.7 to 29.4); 23 of 109 | 22.5% (12.8 to 34.2); 16 of 71 | 31.6% (22.9 to 40.4); 36 of 114 | 30.8% (19.3 to 44.4); 16 of 52 |
+| put on a blindfold or towel | 17.8% (9.5 to 26.1); 33 of 185 | 11.0% (5.5 to 17.1); 12 of 109 | 36.4% (19.2 to 57.1); 12 of 33 | 36.2% (27.6 to 45.1); 55 of 152 | 17.9% (8.9 to 25.4); 12 of 67 |
+| blind at any point (Blind status, not blind when she stole) | 22.2% (13.7 to 30.5); 41 of 185 | 18.3% (11.9 to 26.2); 20 of 109 | 26.8% (14.7 to 40.7); 11 of 41 | 38.9% (29.6 to 47.7); 56 of 144 | 16.4% (8.0 to 23.5); 11 of 67 |
+| monster detection ("You sense the presence of monsters") | 1.1% (0.0 to 2.4); 2 of 185 | 0.9% (0.0 to 2.7); 1 of 109 | 0.0% (0.0 to 0.0); 0 of 2 | 36.6% (28.0 to 44.2); 67 of 183 | 0.0% (0.0 to 0.0); 0 of 67 |
+| object detection ("You detect the presence of objects") | 0.5% (0.0 to 1.5); 1 of 185 | 0.0% (0.0 to 0.0); 0 of 109 | 0.0% (0.0 to 0.0); 0 of 1 | 36.4% (28.2 to 44.9); 67 of 184 | 0.0% (0.0 to 0.0); 0 of 67 |
+| threw or fired something that hit or missed her | 4.9% (1.2 to 9.2); 9 of 185 | 6.4% (0.9 to 14.3); 7 of 109 | 66.7% (50.0 to 100.0); 6 of 9 | 34.7% (26.4 to 42.7); 61 of 176 | 9.0% (3.0 to 15.3); 6 of 67 |
+| ray or bolt hit or missed her | 1.6% (0.4 to 3.2); 3 of 185 | 11.0% (5.2 to 18.2); 12 of 109 | 100.0% (100.0 to 100.0); 3 of 3 | 35.2% (26.9 to 42.6); 64 of 182 | 4.5% (0.0 to 8.8); 3 of 67 |
+| a pet or other monster attacked her ("The kitten bites the nymph") | 8.1% (4.4 to 12.7); 15 of 185 | 10.1% (4.0 to 17.7); 11 of 109 | 26.7% (11.8 to 50.0); 4 of 15 | 37.1% (27.8 to 45.6); 63 of 170 | 6.0% (1.5 to 12.1); 4 of 67 |
+| opened the spell menu | 9.7% (3.7 to 16.7); 18 of 185 | 22.9% (13.2 to 34.4); 25 of 109 | 16.7% (5.0 to 33.3); 3 of 18 | 38.3% (30.4 to 46.0); 64 of 167 | 4.5% (1.1 to 9.7); 3 of 67 |
+| zap prompt | 18.4% (12.9 to 24.4); 34 of 185 | 8.3% (4.2 to 13.3); 9 of 109 | 17.6% (6.5 to 31.2); 6 of 34 | 40.4% (30.4 to 49.0); 61 of 151 | 9.0% (3.0 to 16.7); 6 of 67 |
+| read prompt | 10.3% (6.2 to 14.6); 19 of 185 | 10.1% (4.9 to 16.4); 11 of 109 | 0.0% (0.0 to 0.0); 0 of 19 | 40.4% (31.8 to 48.8); 67 of 166 | 0.0% (0.0 to 0.0); 0 of 67 |
+| engraved Elbereth | 3.2% (0.7 to 5.5); 6 of 185 | 5.5% (2.4 to 9.7); 6 of 109 | 0.0% (0.0 to 0.0); 0 of 6 | 37.4% (28.8 to 46.3); 67 of 179 | 0.0% (0.0 to 0.0); 0 of 67 |
+| dug | 5.9% (2.5 to 10.8); 11 of 185 | 4.6% (1.7 to 8.0); 5 of 109 | 9.1% (0.0 to 27.3); 1 of 11 | 37.9% (28.6 to 46.3); 66 of 174 | 1.5% (0.0 to 4.6); 1 of 67 |
+| left the level within 100 turns | 38.4% (32.2 to 46.6); 71 of 185 | 21.1% (13.7 to 29.4); 23 of 109 | 26.8% (16.5 to 38.9); 19 of 71 | 42.1% (32.3 to 51.5); 48 of 114 | 28.4% (18.9 to 40.3); 19 of 67 |
 
 Control: share of ordinary 300-turn stretches (aligned bins with 40 or more recorded messages) in the same games that hold the technique, for comparison with the incident shares above (the throw row counts any throw or shot, the zap, read and spell rows the prompt):
 
@@ -291,6 +291,123 @@ Ascender games with a final inventory: 231; stolen armor, weapons, tools, rings,
 - by category: {'amulet': {'items': 4, 'recovered': 4, 'in_final_recovered': 0, 'in_final_not_recovered': 0}, 'armor': {'items': 51, 'recovered': 26, 'in_final_recovered': 5, 'in_final_not_recovered': 4}, 'ring': {'items': 6, 'recovered': 4, 'in_final_recovered': 0, 'in_final_not_recovered': 0}, 'tool': {'items': 32, 'recovered': 23, 'in_final_recovered': 7, 'in_final_not_recovered': 1}, 'wand': {'items': 19, 'recovered': 10, 'in_final_recovered': 4, 'in_final_not_recovered': 3}, 'weapon': {'items': 20, 'recovered': 7, 'in_final_recovered': 1, 'in_final_not_recovered': 4}}
 - stolen, not recovered, yet in the final inventory (same name): ['a wand of digging', 'an uncursed elven dagger', 'an uncursed +1 pair of speed boots', 'a wand of teleportation (0:3)', 'an uncursed +0 pair of speed boots', 'an uncursed wand of digging named -1', 'an uncursed unicorn horn', 'a +0 cloak of protection', 'a +6 dagger named mh', 'a +6 dagger named oh', 'a blessed rustproof +6 dagger named mh', 'a blessed +6 elven leather helm']
 - valuable stolen and never seen again: ['an uncursed burnt +2 cloak of displacement', 'a +0 shield of reflection', 'a blessed +2 ring of protection', 'a blessed +2 shield of reflection', 'a wand of digging named 1', 'an uncursed +0 cloak of displacement', 'a wand of lightning', 'a +0 cloak of displacement', 'a +0 cloak of displacement']
+
+## 6. Combinations after a nymph or monkey theft
+
+Technique cells use what is seen before she died (or in the 300 turns if she lived): blind = Blind status or blindfold put on after the theft; ranged = a thrown or fired item or a ray hit or missed her; pet = a pet or other monster attacked her. Safely = no further theft (a later nymph or monkey incident, same or another thief, not the same incident repeated) before she dies, you leave the level, or 300 turns pass. Cells with fewer than 20 chases cannot be read. A technique needs time and a thief in sight, and a ranged hit is itself a step toward her death, so a high death share in the ranged and pet cells is partly built in. HP lost is the drop from the theft-line HP to the lowest HP in the window. A quick kill leaves no time for a technique, so the first table keeps only chases where the hero did not attack her within 3 turns.
+
+### not hit in melee within 3 turns: pooled
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 227 | 38.3% (30.1 to 46.3); 87 of 227 | 47.1% (38.6 to 55.9); 107 of 227 | 19.4% (12.0 to 26.2); 44 of 227 | 0.4 | 0.152 |
+| blind | 66 | 24.2% (16.7 to 31.5); 16 of 66 | 31.8% (23.9 to 40.7); 21 of 66 | 16.7% (10.3 to 22.2); 11 of 66 | 0.27 | 0.21 |
+| ranged | 26 | 57.7% (40.9 to 78.3); 15 of 26 | 88.5% (80.0 to 96.4); 23 of 26 | 15.4% (4.0 to 27.3); 4 of 26 | 0.38 | 0.1005 |
+| pet | 35 | 60.0% (47.4 to 71.9); 21 of 35 | 85.7% (74.2 to 96.3); 30 of 35 | 28.6% (16.7 to 40.0); 10 of 35 | 0.4 | 0.143 |
+| blind + ranged | 19 (too few) | 68.4% (50.0 to 83.3); 13 of 19 | 84.2% (70.0 to 95.5); 16 of 19 | 15.8% (4.5 to 33.3); 3 of 19 | 0.21 | 0.096 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 6 (too few) | 16.7% (0.0 to 42.9); 1 of 6 | 33.3% (0.0 to 80.0); 2 of 6 | 33.3% (0.0 to 60.0); 2 of 6 | 0.5 | 0.1745 |
+| blind + ranged + pet | 1 (too few) | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 1.0 | 0.298 |
+| any single technique | 127 | 40.9% (33.6 to 48.8); 52 of 127 | 58.3% (50.4 to 65.9); 74 of 127 | 19.7% (14.4 to 25.0); 25 of 127 | 0.33 | 0.153 |
+| any two or three | 29 | 62.1% (48.0 to 75.0); 18 of 29 | 75.9% (60.9 to 88.5); 22 of 29 | 20.7% (11.5 to 30.8); 6 of 29 | 0.28 | 0.109 |
+| all incidents | 383 | 41.0% (35.0 to 46.8); 157 of 383 | 53.0% (46.5 to 59.8); 203 of 383 | 19.6% (15.0 to 24.1); 75 of 383 | 0.37 | 0.152 |
+
+### not hit in melee within 3 turns: strong
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 120 | 52.5% (42.7 to 61.0); 63 of 120 | 64.2% (53.5 to 73.6); 77 of 120 | 11.7% (6.6 to 16.3); 14 of 120 | 0.18 | 0.125 |
+| blind | 39 | 28.2% (18.8 to 38.1); 11 of 39 | 38.5% (27.5 to 52.9); 15 of 39 | 17.9% (9.1 to 25.0); 7 of 39 | 0.33 | 0.128 |
+| ranged | 16 (too few) | 62.5% (39.3 to 91.7); 10 of 16 | 93.8% (87.5 to 100.0); 15 of 16 | 6.2% (0.0 to 15.4); 1 of 16 | 0.31 | 0.0905 |
+| pet | 13 (too few) | 61.5% (41.7 to 83.3); 8 of 13 | 76.9% (60.0 to 100.0); 10 of 13 | 30.8% (16.7 to 44.4); 4 of 13 | 0.31 | 0.083 |
+| blind + ranged | 15 (too few) | 73.3% (53.8 to 88.2); 11 of 15 | 86.7% (72.7 to 100.0); 13 of 15 | 13.3% (0.0 to 33.3); 2 of 15 | 0.2 | 0.085 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 2 (too few) | 0.0% (0.0 to 0.0); 0 of 2 | 50.0% (0.0 to 100.0); 1 of 2 | 50.0% (0.0 to 100.0); 1 of 2 | 1.0 | 0.20299999999999999 |
+| blind + ranged + pet | 1 (too few) | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 1.0 | 0.298 |
+| any single technique | 68 | 42.6% (33.9 to 53.7); 29 of 68 | 58.8% (50.0 to 68.4); 40 of 68 | 17.6% (9.7 to 23.7); 12 of 68 | 0.32 | 0.106 |
+| any two or three | 21 | 71.4% (59.1 to 85.7); 15 of 21 | 85.7% (75.0 to 94.7); 18 of 21 | 19.0% (10.0 to 30.0); 4 of 21 | 0.29 | 0.096 |
+| all incidents | 209 | 51.2% (44.1 to 57.7); 107 of 209 | 64.6% (57.5 to 71.0); 135 of 209 | 14.4% (10.8 to 17.4); 30 of 209 | 0.24 | 0.109 |
+
+### not hit in melee within 3 turns: ordinary
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 107 | 22.4% (14.6 to 32.4); 24 of 107 | 28.0% (19.0 to 38.6); 30 of 107 | 28.0% (14.6 to 39.3); 30 of 107 | 0.64 | 0.226 |
+| blind | 27 | 18.5% (7.4 to 30.4); 5 of 27 | 22.2% (10.7 to 35.7); 6 of 27 | 14.8% (4.5 to 23.3); 4 of 27 | 0.19 | 0.4 |
+| ranged | 10 (too few) | 50.0% (22.2 to 75.0); 5 of 10 | 80.0% (55.6 to 100.0); 8 of 10 | 30.0% (10.0 to 50.0); 3 of 10 | 0.5 | 0.1885 |
+| pet | 22 | 59.1% (42.1 to 73.9); 13 of 22 | 90.9% (76.9 to 100.0); 20 of 22 | 27.3% (9.1 to 42.9); 6 of 22 | 0.45 | 0.395 |
+| blind + ranged | 4 (too few) | 50.0% (25.0 to 75.0); 2 of 4 | 75.0% (33.3 to 100.0); 3 of 4 | 25.0% (0.0 to 40.0); 1 of 4 | 0.25 | 0.47250000000000003 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 4 (too few) | 25.0% (0.0 to 66.7); 1 of 4 | 25.0% (0.0 to 66.7); 1 of 4 | 25.0% (0.0 to 40.0); 1 of 4 | 0.25 | 0.125 |
+| blind + ranged + pet | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| any single technique | 59 | 39.0% (26.3 to 49.2); 23 of 59 | 57.6% (43.4 to 69.8); 34 of 59 | 22.0% (12.7 to 30.9); 13 of 59 | 0.34 | 0.39 |
+| any two or three | 8 (too few) | 37.5% (12.5 to 71.4); 3 of 8 | 50.0% (12.5 to 85.7); 4 of 8 | 25.0% (0.0 to 40.0); 2 of 8 | 0.25 | 0.27 |
+| all incidents | 174 | 28.7% (21.3 to 37.0); 50 of 174 | 39.1% (30.4 to 49.7); 68 of 174 | 25.9% (17.1 to 34.6); 45 of 174 | 0.52 | 0.2425 |
+
+### all incidents: pooled
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 281 | 43.4% (35.7 to 51.1); 122 of 281 | 54.4% (45.9 to 63.0); 153 of 281 | 17.1% (10.6 to 24.4); 48 of 281 | 0.35 | 0.152 |
+| blind | 68 | 23.5% (16.7 to 31.0); 16 of 68 | 30.9% (23.8 to 40.0); 21 of 68 | 16.2% (9.7 to 21.5); 11 of 68 | 0.26 | 0.2475 |
+| ranged | 47 | 57.4% (44.9 to 72.7); 27 of 47 | 93.6% (87.8 to 98.0); 44 of 47 | 10.6% (4.2 to 19.0); 5 of 47 | 0.23 | 0.134 |
+| pet | 44 | 56.8% (46.7 to 67.6); 25 of 44 | 86.4% (77.1 to 95.2); 38 of 44 | 25.0% (15.6 to 34.0); 11 of 44 | 0.34 | 0.1375 |
+| blind + ranged | 21 | 61.9% (40.0 to 82.6); 13 of 21 | 76.2% (55.0 to 95.5); 16 of 21 | 19.0% (4.5 to 36.0); 4 of 21 | 0.24 | 0.085 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 6 (too few) | 16.7% (0.0 to 42.9); 1 of 6 | 33.3% (0.0 to 80.0); 2 of 6 | 33.3% (0.0 to 60.0); 2 of 6 | 0.5 | 0.1745 |
+| blind + ranged + pet | 2 (too few) | 100.0% (100.0 to 100.0); 2 of 2 | 100.0% (100.0 to 100.0); 2 of 2 | 50.0% (0.0 to 100.0); 1 of 2 | 0.5 | 0.159 |
+| any single technique | 159 | 42.8% (36.4 to 49.7); 68 of 159 | 64.8% (58.0 to 71.6); 103 of 159 | 17.0% (12.2 to 21.5); 27 of 159 | 0.28 | 0.153 |
+| any two or three | 33 | 57.6% (42.4 to 72.2); 19 of 33 | 72.7% (55.6 to 87.5); 24 of 33 | 21.2% (10.7 to 31.0); 7 of 33 | 0.27 | 0.096 |
+| all incidents | 473 | 44.2% (38.3 to 49.5); 209 of 473 | 59.2% (52.5 to 65.4); 280 of 473 | 17.3% (13.2 to 22.1); 82 of 473 | 0.32 | 0.152 |
+
+### all incidents: strong
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 157 | 58.0% (48.9 to 64.6); 91 of 157 | 71.3% (62.6 to 78.9); 112 of 157 | 9.6% (5.9 to 13.5); 15 of 157 | 0.15 | 0.138 |
+| blind | 41 | 26.8% (18.0 to 36.6); 11 of 41 | 36.6% (26.0 to 50.0); 15 of 41 | 17.1% (8.8 to 23.9); 7 of 41 | 0.32 | 0.131 |
+| ranged | 25 | 52.0% (34.5 to 77.8); 13 of 25 | 96.0% (91.2 to 100.0); 24 of 25 | 4.0% (0.0 to 13.0); 1 of 25 | 0.2 | 0.083 |
+| pet | 18 (too few) | 61.1% (42.9 to 78.6); 11 of 18 | 83.3% (66.7 to 100.0); 15 of 18 | 22.2% (11.1 to 33.3); 4 of 18 | 0.22 | 0.0995 |
+| blind + ranged | 17 (too few) | 64.7% (36.8 to 87.5); 11 of 17 | 76.5% (50.0 to 100.0); 13 of 17 | 17.6% (0.0 to 36.8); 3 of 17 | 0.24 | 0.085 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 2 (too few) | 0.0% (0.0 to 0.0); 0 of 2 | 50.0% (0.0 to 100.0); 1 of 2 | 50.0% (0.0 to 100.0); 1 of 2 | 1.0 | 0.20299999999999999 |
+| blind + ranged + pet | 1 (too few) | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 1.0 | 0.298 |
+| any single technique | 84 | 41.7% (33.3 to 51.6); 35 of 84 | 64.3% (55.9 to 74.1); 54 of 84 | 14.3% (7.7 to 19.7); 12 of 84 | 0.26 | 0.109 |
+| any two or three | 23 | 65.2% (47.8 to 83.3); 15 of 23 | 78.3% (58.3 to 94.7); 18 of 23 | 21.7% (10.5 to 33.3); 5 of 23 | 0.3 | 0.085 |
+| all incidents | 264 | 53.4% (47.1 to 59.2); 141 of 264 | 69.7% (63.3 to 75.4); 184 of 264 | 12.1% (9.0 to 15.0); 32 of 264 | 0.2 | 0.125 |
+
+### all incidents: ordinary
+
+| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |
+|---|---|---|---|---|---|---|
+| none | 124 | 25.0% (17.6 to 34.7); 31 of 124 | 33.1% (24.5 to 44.7); 41 of 124 | 26.6% (12.7 to 39.0); 33 of 124 | 0.61 | 0.222 |
+| blind | 27 | 18.5% (7.4 to 30.4); 5 of 27 | 22.2% (10.7 to 35.7); 6 of 27 | 14.8% (4.5 to 23.3); 4 of 27 | 0.19 | 0.4 |
+| ranged | 22 | 63.6% (48.5 to 78.9); 14 of 22 | 90.9% (77.8 to 100.0); 20 of 22 | 18.2% (5.9 to 33.3); 4 of 22 | 0.27 | 0.30200000000000005 |
+| pet | 26 | 53.8% (40.0 to 66.7); 14 of 26 | 88.5% (77.3 to 97.1); 23 of 26 | 26.9% (13.0 to 40.0); 7 of 26 | 0.42 | 0.395 |
+| blind + ranged | 4 (too few) | 50.0% (25.0 to 75.0); 2 of 4 | 75.0% (33.3 to 100.0); 3 of 4 | 25.0% (0.0 to 40.0); 1 of 4 | 0.25 | 0.47250000000000003 |
+| pet + ranged | 0 (too few) | n/a (0) | n/a (0) | n/a (0) | None | None |
+| blind + pet | 4 (too few) | 25.0% (0.0 to 66.7); 1 of 4 | 25.0% (0.0 to 66.7); 1 of 4 | 25.0% (0.0 to 40.0); 1 of 4 | 0.25 | 0.125 |
+| blind + ranged + pet | 1 (too few) | 100.0% (100.0 to 100.0); 1 of 1 | 100.0% (100.0 to 100.0); 1 of 1 | 0.0% (0.0 to 0.0); 0 of 1 | 0.0 | 0.02 |
+| any single technique | 75 | 44.0% (35.4 to 52.8); 33 of 75 | 65.3% (54.2 to 76.1); 49 of 75 | 20.0% (12.5 to 27.9); 15 of 75 | 0.29 | 0.39 |
+| any two or three | 10 (too few) | 40.0% (18.2 to 66.7); 4 of 10 | 60.0% (30.0 to 90.0); 6 of 10 | 20.0% (0.0 to 33.3); 2 of 10 | 0.2 | 0.27 |
+| all incidents | 209 | 32.5% (25.1 to 40.7); 68 of 209 | 45.9% (36.9 to 55.6); 96 of 209 | 23.9% (15.9 to 31.9); 50 of 209 | 0.48 | 0.246 |
+
+## 7. Leprechaun gold by amount stolen
+
+Amount = status-line gold before the first purse line minus the lowest value within 3 turns of the last purse line of the incident. Pursued = an attack or ranged hit on her within 20 turns. Gold back = the rise in status-line gold within 50 turns after she died, capped at the amount stolen.
+
+| cohort | band | thefts | pursued | she died | gold picked up again | share of gold in the band recovered |
+|---|---|---|---|---|---|---|
+| strong | under 100 | 41 | 24.4% (14.3 to 35.9); 10 of 41 | 51.2% (38.5 to 63.2); 21 of 41 | 34.1% (21.9 to 47.1); 14 of 41 | 36.0% (633 of 1759 gold) |
+| strong | 100 to 499 | 56 | 25.0% (15.5 to 37.5); 14 of 56 | 60.7% (47.1 to 74.3); 34 of 56 | 50.0% (38.1 to 63.3); 28 of 56 | 38.8% (5206 of 13406 gold) |
+| strong | 500 to 1,999 | 30 | 20.0% (10.0 to 30.8); 6 of 30 | 60.0% (42.3 to 75.0); 18 of 30 | 46.7% (31.8 to 58.7); 14 of 30 | 38.2% (11556 of 30282 gold) |
+| strong | 2,000 and up | 11 | 9.1% (0.0 to 27.3); 1 of 11 | 72.7% (44.4 to 91.7); 8 of 11 | 36.4% (9.1 to 63.6); 4 of 11 | 22.2% (14886 of 66983 gold) |
+| strong | all readable | 138 of 185 | | | | 28.7% (32281 of 112430 gold); median stolen 233.0 |
+| ordinary | under 100 | 33 | 3.0% (0.0 to 9.4); 1 of 33 | 24.2% (11.1 to 38.5); 8 of 33 | 24.2% (11.1 to 38.5); 8 of 33 | 20.0% (304 of 1518 gold) |
+| ordinary | 100 to 499 | 39 | 30.8% (16.7 to 45.8); 12 of 39 | 56.4% (37.5 to 71.7); 22 of 39 | 43.6% (27.8 to 57.1); 17 of 39 | 34.5% (3128 of 9054 gold) |
+| ordinary | 500 to 1,999 | 7 | 14.3% (0.0 to 42.9); 1 of 7 | 71.4% (42.9 to 100.0); 5 of 7 | 28.6% (0.0 to 57.1); 2 of 7 | 23.3% (1686 of 7232 gold) |
+| ordinary | 2,000 and up | 3 | 0.0% (0.0 to 0.0); 0 of 3 | 33.3% (0.0 to 66.7); 1 of 3 | 0.0% (0.0 to 0.0); 0 of 3 | 0.3% (25 of 8015 gold) |
+| ordinary | all readable | 82 of 109 | | | | 19.9% (5143 of 25819 gold); median stolen 138.5 |
 
 ## What the data cannot answer
 

@@ -109,6 +109,10 @@ def build(g):
                             w=t['w'], x=t['x'][:140], blind0=t['blind0'], kind=t['kind']))
     for c in inc:
         outcome(g, c)
+        end = min([c['t0'] + AFTER] + ([c['tk']] if c['tk'] is not None else []) + ([c['tc']] if c['tc'] is not None else []))
+        fu = [u for u in inc if u is not c and u['type'] in ('nymph', 'monkey') and c['tl'] < u['t0'] <= end]
+        c['further_incidents'] = len(fu)
+        c['further_lines'] = sum(u['n'] for u in fu)
         c['again'] = any(u is not c and u['type'] == c['type'] and u['d'] == c['d'] and 0 < u['t0'] - c['t0'] <= AFTER for u in inc)
     return inc
 
@@ -142,6 +146,7 @@ def outcome(g, c):
     tk = tk_kind = None
     tc = None
     fights = False
+    fights3 = False
     pet_hits = ranged_hits = ray_hits = 0
     thrown_idx = []
     atk = re.compile(r'^You (?!kill|destroy)(?:[a-z]+ )?(?:hit|miss|bite|kick|smite|strike|stab|thrust|slash|whip|hack|bash|pound|zap|swing at|punch|jab|lunge|pierce|pummel|slice|wrap|claw|butt|bash|impale|poke|scratch|slap|knock)\w* (?:at )?(?:the )?(?:invisible )?' + nm)
@@ -153,6 +158,7 @@ def outcome(g, c):
         if s[1] != d0 and tk is None:
             continue
         x = s[4]
+        if k > 0 and s[0] - t0 <= 3 and (atk.match(x) or hit_obj.match(x)): fights3 = True
         if k > 0 and s[0] - t0 <= 2 and atk.match(x): fights = True
         if tk is None:
             if hk.match(x):
@@ -175,6 +181,13 @@ def outcome(g, c):
     c['killed'] = tk_kind
     c['tk'] = tk
     c['fights_on'] = fights
+    c['fights3'] = fights3
+    c['tc'] = tc
+    hps = [(q[6], q[7]) for q in post if len(q) > 8 and q[6] is not None and q[7]]
+    c['hp_drop'] = None
+    if hps:
+        c['hp_drop'] = round(max(0, hps[0][0] - min(h for h, m in hps)) / max(m for h, m in hps), 3)
+    c['other_fight'] = any(set(q[5]) - set('nYlA@') and q[0] - t0 <= AFTER for q in post if len(q) > 5)
     c['left_level'] = (tc is not None and tc - t0 <= GAVE_UP)
     c['gave_up'] = (tk is None and c['left_level'])
     c['pet_hits'] = pet_hits
@@ -226,7 +239,7 @@ def outcome(g, c):
         threw = any(RANGED_PRE.match(q[4]) or q[4].startswith('What do you want to throw') for q in w if t0 <= q[0] <= tk + RECOVER)
         picks_w = [q for q in picks if not re.search(r'at the ready|in quiver|alternate weapon', q)]
         if c['type'] == 'leprechaun':
-            if any(re.match(r'^\$ - \d+ gold piece', s[4]) for s in w if tk <= s[0] <= tk + RECOVER and s[1] == d0):
+            if any(re.match(r'^(?:You have a little trouble lifting )?\$ - \d+ gold piece', s[4]) for s in w if tk <= s[0] <= tk + RECOVER and s[1] == d0):
                 rec.append('gold')
         else:
             for it in c['items']:
@@ -237,6 +250,18 @@ def outcome(g, c):
                     rec.append(it)
         c['seen_only'] = [it for it in c['items'] if any(same_item(it, q) for q in seen_only)] if c['type'] != 'leprechaun' else []
     c['kill_delay'] = None if tk is None else ('<=3' if tk - t0 <= 3 else '4-30' if tk - t0 <= 30 else '31-100' if tk - t0 <= 100 else '101-300')
+    if c['type'] == 'leprechaun':
+        pre_g = [q[8] for q in w[:p + 1] if len(q) > 8 and q[8] is not None and q[0] >= t0 - 3]
+        aft_g = [q[8] for q in w[p:] if len(q) > 8 and q[8] is not None and q[0] <= c['tl'] + 3]
+        c['gold_before'] = max(pre_g) if pre_g else None
+        c['gold_stolen'] = (max(pre_g) - min(aft_g)) if pre_g and aft_g and max(pre_g) > min(aft_g) else None
+        c['pursued'] = any(s_[0] - t0 <= 20 and (atk.match(s_[4]) or hit_obj.match(s_[4])) for s_ in post[1:])
+        c['adjacent_later'] = any(s_[0] - t0 <= 20 and s_[0] > t0 and 'l' in s_[5] for s_ in post)
+        c['gold_back'] = None
+        if tk is not None and c['gold_stolen']:
+            gk = [q[8] for q in w if q[0] <= tk and q[0] >= tk - 1 and len(q) > 8 and q[8] is not None]
+            ga = [q[8] for q in w if tk <= q[0] <= tk + RECOVER and len(q) > 8 and q[8] is not None]
+            c['gold_back'] = min(c['gold_stolen'], max(0, max(ga) - min(gk))) if gk and ga else None
     c['recovered_items'] = rec
     c['recovered'] = bool(rec)
     del c['w']
@@ -615,6 +640,52 @@ def analyze(inf, outj, outm):
     # gold: ascenders who had a leprechaun theft, final gold in dumplog? (not parsed) -> not answered
     R['q5_final_inventory'] = q5
 
+    # ---------------- Q6: combinations (nymph and monkey incidents; chases where she was not hit in melee within 3 turns)
+    def cell(i):
+        t = i['tech']
+        b = t['blind_status'] or t['blindfold_on']; r = t['throw_hit'] or t['ray_zap']; pe = t['pet_hit']
+        return ' + '.join(n for n, f in (('blind', b), ('ranged', r), ('pet', pe)) if f) or 'none'
+    CELLS = ['none', 'blind', 'ranged', 'pet', 'blind + ranged', 'pet + ranged', 'blind + pet', 'blind + ranged + pet']
+    q6 = {}
+    for scope, cond in (('not hit in melee within 3 turns', lambda i: not i['fights3']), ('all incidents', lambda i: True)):
+        sc = {}
+        for cname, gs in list(C.items()) + [('pooled', games)]:
+            its = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] in ('nymph', 'monkey') and cond(i)]
+            def row(sel):
+                x = [(a, i) for a, i in sel]
+                drops = [i['hp_drop'] for a, i in x if i['hp_drop'] is not None]
+                return dict(n=len(x), games=len({id(i) and a for a, i in x}),
+                            recovered=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in x]), killed=boot_ratio([(a, 1 if i['killed'] else 0, 1) for a, i in x]),
+                            further_theft_share=boot_ratio([(a, 1 if i['further_incidents'] else 0, 1) for a, i in x]),
+                            further_thefts_per_chase=round(sum(i['further_lines'] for a, i in x) / len(x), 2) if x else None,
+                            median_hp_drop_share_of_max=med(drops), other_monster_adjacent=boot_ratio([(a, 1 if i['other_fight'] else 0, 1) for a, i in x]))
+            cells = {k: row([(a, i) for a, i in its if cell(i) == k]) for k in CELLS}
+            cells['any single technique'] = row([(a, i) for a, i in its if cell(i) in ('blind', 'ranged', 'pet')])
+            cells['any two or three'] = row([(a, i) for a, i in its if cell(i).count('+') >= 1])
+            cells['all incidents'] = row(its)
+            sc[cname] = cells
+        q6[scope] = sc
+    R['q6_combinations'] = q6
+    # ---------------- Q7: leprechaun gold by amount
+    BANDS = [('under 100', 1, 99), ('100 to 499', 100, 499), ('500 to 1,999', 500, 1999), ('2,000 and up', 2000, 10 ** 9)]
+    q7 = {}
+    for cname, gs in C.items():
+        its = [(g['name'], i) for g in gs for i in g['inc'] if i['type'] == 'leprechaun']
+        known = [(a, i) for a, i in its if i['gold_stolen']]
+        r = dict(incidents=len(its), amount_readable=len(known), median_stolen=med([i['gold_stolen'] for a, i in known]), total_stolen=sum(i['gold_stolen'] for a, i in known),
+                 total_recovered=sum(i['gold_back'] or 0 for a, i in known))
+        r['share_of_gold_recovered'] = pct(r['total_recovered'], r['total_stolen'])
+        bands = {}
+        for name, lo, hi in BANDS:
+            x = [(a, i) for a, i in known if lo <= i['gold_stolen'] <= hi]
+            bands[name] = dict(n=len(x), pursued=boot_ratio([(a, 1 if i['pursued'] else 0, 1) for a, i in x]), adjacent_again=boot_ratio([(a, 1 if i['adjacent_later'] else 0, 1) for a, i in x]),
+                               killed=boot_ratio([(a, 1 if i['killed'] else 0, 1) for a, i in x]), recovered=boot_ratio([(a, 1 if i['recovered'] else 0, 1) for a, i in x]),
+                               gold_stolen=sum(i['gold_stolen'] for a, i in x), gold_back=sum(i['gold_back'] or 0 for a, i in x),
+                               share_of_gold_recovered=pct(sum(i['gold_back'] or 0 for a, i in x), sum(i['gold_stolen'] for a, i in x)))
+        r['bands'] = bands
+        q7[cname] = r
+    R['q7_leprechaun_amount'] = q7
+
     # ---------------- verbatim examples
     ex = collections.OrderedDict()
     for ty in ('nymph', 'monkey', 'leprechaun'):
@@ -755,6 +826,26 @@ def write_md(R, outm):
     P('- by category: %s' % q['by_category'])
     P('- stolen, not recovered, yet in the final inventory (same name): %s' % q['examples_not_recovered_in_final'])
     P('- valuable stolen and never seen again: %s\n' % q['examples_valuable_lost'])
+    P('## 6. Combinations after a nymph or monkey theft\n')
+    P('Technique cells use what is seen before she died (or in the 300 turns if she lived): blind = Blind status or blindfold put on after the theft; ranged = a thrown or fired item or a ray hit or missed her; pet = a pet or other monster attacked her. Safely = no further theft (a later nymph or monkey incident, same or another thief, not the same incident repeated) before she dies, you leave the level, or 300 turns pass. Cells with fewer than 20 chases cannot be read. A technique needs time and a thief in sight, and a ranged hit is itself a step toward her death, so a high death share in the ranged and pet cells is partly built in. HP lost is the drop from the theft-line HP to the lowest HP in the window. A quick kill leaves no time for a technique, so the first table keeps only chases where the hero did not attack her within 3 turns.\n')
+    for scope, sc in R['q6_combinations'].items():
+        for cname in ('pooled', 'strong', 'ordinary'):
+            P('### %s: %s\n' % (scope, cname))
+            P('| technique cell | chases | recovered | she died | any further theft | further thefts per chase | median HP lost (share of max) |')
+            P('|---|---|---|---|---|---|---|')
+            for k, r in sc[cname].items():
+                note = '' if r['n'] >= 20 else ' (too few)'
+                P('| %s | %d%s | %s | %s | %s | %s | %s |' % (k, r['n'], note, fmt(r['recovered']), fmt(r['killed']), fmt(r['further_theft_share']), r['further_thefts_per_chase'], r['median_hp_drop_share_of_max']))
+            P('')
+    P('## 7. Leprechaun gold by amount stolen\n')
+    P('Amount = status-line gold before the first purse line minus the lowest value within 3 turns of the last purse line of the incident. Pursued = an attack or ranged hit on her within 20 turns. Gold back = the rise in status-line gold within 50 turns after she died, capped at the amount stolen.\n')
+    P('| cohort | band | thefts | pursued | she died | gold picked up again | share of gold in the band recovered |')
+    P('|---|---|---|---|---|---|---|')
+    for cname, r in R['q7_leprechaun_amount'].items():
+        for b, x in r['bands'].items():
+            P('| %s | %s | %d | %s | %s | %s | %s%% (%d of %d gold) |' % (cname, b, x['n'], fmt(x['pursued']), fmt(x['killed']), fmt(x['recovered']), x['share_of_gold_recovered'], x['gold_back'], x['gold_stolen']))
+        P('| %s | all readable | %d of %d | | | | %s%% (%d of %d gold); median stolen %s |' % (cname, r['amount_readable'], r['incidents'], r['share_of_gold_recovered'], r['total_recovered'], r['total_stolen'], r['median_stolen']))
+    P('')
     P('## What the data cannot answer\n')
     P('- Intent. A kill after a theft may be the hero chasing her, the nymph returning to steal again, or an unrelated fight; the messages do not say which. "Killed within 300 turns" credits any nymph of the same kind on the same level, not necessarily the thief.')
     P('- Telepathy. Telepathy shows monsters on the map, not as a message; only the blindfold line and the Blind status are visible, and the data cannot show that a blinded hero saw her. Intrinsic telepathy while blind from other causes counts the same.')

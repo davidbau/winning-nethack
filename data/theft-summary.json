@@ -1455,22 +1455,22 @@
      "accounts": 50
     },
     "recovered_of_all": {
-     "num": 52,
+     "num": 67,
      "den": 185,
-     "pct": 28.1,
+     "pct": 36.2,
      "ci": [
-      20.3,
-      35.4
+      28.0,
+      44.7
      ],
      "accounts": 50
     },
     "recovered_of_killed": {
-     "num": 52,
+     "num": 67,
      "den": 94,
-     "pct": 55.3,
+     "pct": 71.3,
      "ci": [
-      47.2,
-      63.2
+      63.6,
+      79.1
      ],
      "accounts": 33
     },
@@ -1626,22 +1626,22 @@
      "accounts": 52
     },
     "recovered_of_all": {
-     "num": 29,
+     "num": 31,
      "den": 109,
-     "pct": 26.6,
+     "pct": 28.4,
      "ci": [
-      17.8,
-      35.3
+      19.3,
+      37.8
      ],
      "accounts": 52
     },
     "recovered_of_killed": {
-     "num": 29,
+     "num": 31,
      "den": 42,
-     "pct": 69.0,
+     "pct": 73.8,
      "ci": [
-      61.0,
-      78.0
+      65.9,
+      82.8
      ],
      "accounts": 23
     },
@@ -5040,22 +5040,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 8,
+      "num": 12,
       "den": 33,
-      "pct": 24.2,
+      "pct": 36.4,
       "ci": [
-       9.1,
-       37.0
+       19.2,
+       57.1
       ],
       "accounts": 14
      },
      "recovered_given_no_tech": {
-      "num": 44,
+      "num": 55,
       "den": 152,
-      "pct": 28.9,
+      "pct": 36.2,
       "ci": [
-       21.3,
-       37.0
+       27.6,
+       45.1
       ],
       "accounts": 47
      },
@@ -5070,14 +5070,14 @@
       "accounts": 14
      },
      "share_of_recoveries": {
-      "num": 8,
-      "den": 52,
-      "pct": 15.4,
+      "num": 12,
+      "den": 67,
+      "pct": 17.9,
       "ci": [
-       5.0,
-       23.1
+       8.9,
+       25.4
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5101,22 +5101,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 5,
+      "num": 6,
       "den": 12,
-      "pct": 41.7,
+      "pct": 50.0,
       "ci": [
-       10.0,
-       70.6
+       18.2,
+       76.9
       ],
       "accounts": 9
      },
      "recovered_given_no_tech": {
-      "num": 24,
+      "num": 25,
       "den": 97,
-      "pct": 24.7,
+      "pct": 25.8,
       "ci": [
-       17.0,
-       33.7
+       17.5,
+       34.8
       ],
       "accounts": 48
      },
@@ -5131,14 +5131,14 @@
       "accounts": 9
      },
      "share_of_recoveries": {
-      "num": 5,
-      "den": 29,
-      "pct": 17.2,
+      "num": 6,
+      "den": 31,
+      "pct": 19.4,
       "ci": [
-       3.7,
-       31.4
+       4.5,
+       32.6
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5164,22 +5164,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 7,
+      "num": 11,
       "den": 41,
-      "pct": 17.1,
+      "pct": 26.8,
       "ci": [
-       5.6,
-       26.9
+       14.7,
+       40.7
       ],
       "accounts": 18
      },
      "recovered_given_no_tech": {
-      "num": 45,
+      "num": 56,
       "den": 144,
-      "pct": 31.2,
+      "pct": 38.9,
       "ci": [
-       23.0,
-       39.3
+       29.6,
+       47.7
       ],
       "accounts": 46
      },
@@ -5194,14 +5194,14 @@
       "accounts": 18
      },
      "share_of_recoveries": {
-      "num": 7,
-      "den": 52,
-      "pct": 13.5,
+      "num": 11,
+      "den": 67,
+      "pct": 16.4,
       "ci": [
-       4.0,
-       21.2
+       8.0,
+       23.5
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5225,22 +5225,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 3,
+      "num": 4,
       "den": 20,
-      "pct": 15.0,
+      "pct": 20.0,
       "ci": [
-       4.3,
-       30.0
+       5.3,
+       37.5
       ],
       "accounts": 14
      },
      "recovered_given_no_tech": {
-      "num": 26,
+      "num": 27,
       "den": 89,
-      "pct": 29.2,
+      "pct": 30.3,
       "ci": [
-       19.6,
-       38.6
+       20.8,
+       40.0
       ],
       "accounts": 46
      },
@@ -5255,14 +5255,14 @@
       "accounts": 14
      },
      "share_of_recoveries": {
-      "num": 3,
-      "den": 29,
-      "pct": 10.3,
+      "num": 4,
+      "den": 31,
+      "pct": 12.9,
       "ci": [
-       3.2,
-       20.0
+       4.0,
+       22.2
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5298,12 +5298,12 @@
       "accounts": 2
      },
      "recovered_given_no_tech": {
-      "num": 52,
+      "num": 67,
       "den": 183,
-      "pct": 28.4,
+      "pct": 36.6,
       "ci": [
-       20.7,
-       35.0
+       28.0,
+       44.2
       ],
       "accounts": 49
      },
@@ -5319,13 +5319,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 52,
+      "den": 67,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5359,12 +5359,12 @@
       "accounts": 1
      },
      "recovered_given_no_tech": {
-      "num": 29,
+      "num": 31,
       "den": 108,
-      "pct": 26.9,
+      "pct": 28.7,
       "ci": [
-       17.9,
-       35.5
+       19.6,
+       37.9
       ],
       "accounts": 52
      },
@@ -5380,13 +5380,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 29,
+      "den": 31,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5422,12 +5422,12 @@
       "accounts": 1
      },
      "recovered_given_no_tech": {
-      "num": 52,
+      "num": 67,
       "den": 184,
-      "pct": 28.3,
+      "pct": 36.4,
       "ci": [
-       20.4,
-       35.5
+       28.2,
+       44.9
       ],
       "accounts": 50
      },
@@ -5443,13 +5443,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 52,
+      "den": 67,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5480,12 +5480,12 @@
       "accounts": 0
      },
      "recovered_given_no_tech": {
-      "num": 29,
+      "num": 31,
       "den": 109,
-      "pct": 26.6,
+      "pct": 28.4,
       "ci": [
-       17.8,
-       35.3
+       19.3,
+       37.8
       ],
       "accounts": 52
      },
@@ -5498,13 +5498,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 29,
+      "den": 31,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5540,12 +5540,12 @@
       "accounts": 4
      },
      "recovered_given_no_tech": {
-      "num": 46,
+      "num": 61,
       "den": 176,
-      "pct": 26.1,
+      "pct": 34.7,
       "ci": [
-       18.8,
-       32.9
+       26.4,
+       42.7
       ],
       "accounts": 49
      },
@@ -5561,13 +5561,13 @@
      },
      "share_of_recoveries": {
       "num": 6,
-      "den": 52,
-      "pct": 11.5,
+      "den": 67,
+      "pct": 9.0,
       "ci": [
        3.0,
-       19.4
+       15.3
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5601,12 +5601,12 @@
       "accounts": 3
      },
      "recovered_given_no_tech": {
-      "num": 23,
+      "num": 25,
       "den": 102,
-      "pct": 22.5,
+      "pct": 24.5,
       "ci": [
-       15.0,
-       31.0
+       16.2,
+       33.9
       ],
       "accounts": 51
      },
@@ -5622,13 +5622,13 @@
      },
      "share_of_recoveries": {
       "num": 6,
-      "den": 29,
-      "pct": 20.7,
+      "den": 31,
+      "pct": 19.4,
       "ci": [
-       3.0,
-       38.9
+       3.1,
+       38.2
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5654,22 +5654,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 2,
+      "num": 3,
       "den": 3,
-      "pct": 66.7,
+      "pct": 100.0,
       "ci": [
-       33.3,
+       100.0,
        100.0
       ],
       "accounts": 3
      },
      "recovered_given_no_tech": {
-      "num": 50,
+      "num": 64,
       "den": 182,
-      "pct": 27.5,
+      "pct": 35.2,
       "ci": [
-       20.1,
-       33.8
+       26.9,
+       42.6
       ],
       "accounts": 49
      },
@@ -5684,14 +5684,14 @@
       "accounts": 3
      },
      "share_of_recoveries": {
-      "num": 2,
-      "den": 52,
-      "pct": 3.8,
+      "num": 3,
+      "den": 67,
+      "pct": 4.5,
       "ci": [
        0.0,
-       7.5
+       8.8
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5715,12 +5715,12 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 5,
+      "num": 7,
       "den": 12,
-      "pct": 41.7,
+      "pct": 58.3,
       "ci": [
-       18.2,
-       64.7
+       38.5,
+       76.9
       ],
       "accounts": 9
      },
@@ -5745,14 +5745,14 @@
       "accounts": 9
      },
      "share_of_recoveries": {
-      "num": 5,
-      "den": 29,
-      "pct": 17.2,
+      "num": 7,
+      "den": 31,
+      "pct": 22.6,
       "ci": [
-       4.3,
-       34.8
+       9.8,
+       40.6
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5788,12 +5788,12 @@
       "accounts": 10
      },
      "recovered_given_no_tech": {
-      "num": 48,
+      "num": 63,
       "den": 170,
-      "pct": 28.2,
+      "pct": 37.1,
       "ci": [
-       19.6,
-       35.7
+       27.8,
+       45.6
       ],
       "accounts": 49
      },
@@ -5809,13 +5809,13 @@
      },
      "share_of_recoveries": {
       "num": 4,
-      "den": 52,
-      "pct": 7.7,
+      "den": 67,
+      "pct": 6.0,
       "ci": [
-       2.0,
-       16.3
+       1.5,
+       12.1
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5839,22 +5839,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 5,
+      "num": 6,
       "den": 11,
-      "pct": 45.5,
+      "pct": 54.5,
       "ci": [
        12.5,
-       64.7
+       81.8
       ],
       "accounts": 8
      },
      "recovered_given_no_tech": {
-      "num": 24,
+      "num": 25,
       "den": 98,
-      "pct": 24.5,
+      "pct": 25.5,
       "ci": [
-       15.7,
-       33.6
+       16.8,
+       34.6
       ],
       "accounts": 47
      },
@@ -5869,14 +5869,14 @@
       "accounts": 8
      },
      "share_of_recoveries": {
-      "num": 5,
-      "den": 29,
-      "pct": 17.2,
+      "num": 6,
+      "den": 31,
+      "pct": 19.4,
       "ci": [
        2.8,
-       35.1
+       40.6
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -5902,22 +5902,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 0,
+      "num": 3,
       "den": 18,
-      "pct": 0.0,
+      "pct": 16.7,
       "ci": [
-       0.0,
-       0.0
+       5.0,
+       33.3
       ],
       "accounts": 9
      },
      "recovered_given_no_tech": {
-      "num": 52,
+      "num": 64,
       "den": 167,
-      "pct": 31.1,
+      "pct": 38.3,
       "ci": [
-       23.8,
-       38.3
+       30.4,
+       46.0
       ],
       "accounts": 46
      },
@@ -5932,14 +5932,14 @@
       "accounts": 9
      },
      "share_of_recoveries": {
-      "num": 0,
-      "den": 52,
-      "pct": 0.0,
+      "num": 3,
+      "den": 67,
+      "pct": 4.5,
       "ci": [
-       0.0,
-       0.0
+       1.1,
+       9.7
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -5963,12 +5963,12 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 5,
+      "num": 7,
       "den": 25,
-      "pct": 20.0,
+      "pct": 28.0,
       "ci": [
-       5.6,
-       35.0
+       12.0,
+       44.4
       ],
       "accounts": 15
      },
@@ -5993,14 +5993,14 @@
       "accounts": 15
      },
      "share_of_recoveries": {
-      "num": 5,
-      "den": 29,
-      "pct": 17.2,
+      "num": 7,
+      "den": 31,
+      "pct": 22.6,
       "ci": [
-       4.3,
-       34.8
+       9.8,
+       40.6
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -6036,12 +6036,12 @@
       "accounts": 17
      },
      "recovered_given_no_tech": {
-      "num": 46,
+      "num": 61,
       "den": 151,
-      "pct": 30.5,
+      "pct": 40.4,
       "ci": [
-       21.8,
-       38.8
+       30.4,
+       49.0
       ],
       "accounts": 46
      },
@@ -6057,13 +6057,13 @@
      },
      "share_of_recoveries": {
       "num": 6,
-      "den": 52,
-      "pct": 11.5,
+      "den": 67,
+      "pct": 9.0,
       "ci": [
-       3.8,
-       21.8
+       3.0,
+       16.7
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -6087,22 +6087,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 0,
+      "num": 1,
       "den": 9,
-      "pct": 0.0,
+      "pct": 11.1,
       "ci": [
        0.0,
-       0.0
+       33.3
       ],
       "accounts": 9
      },
      "recovered_given_no_tech": {
-      "num": 29,
+      "num": 30,
       "den": 100,
-      "pct": 29.0,
+      "pct": 30.0,
       "ci": [
-       19.5,
-       37.9
+       20.4,
+       39.6
       ],
       "accounts": 49
      },
@@ -6117,14 +6117,14 @@
       "accounts": 9
      },
      "share_of_recoveries": {
-      "num": 0,
-      "den": 29,
-      "pct": 0.0,
+      "num": 1,
+      "den": 31,
+      "pct": 3.2,
       "ci": [
        0.0,
-       0.0
+       10.0
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -6160,12 +6160,12 @@
       "accounts": 14
      },
      "recovered_given_no_tech": {
-      "num": 52,
+      "num": 67,
       "den": 166,
-      "pct": 31.3,
+      "pct": 40.4,
       "ci": [
-       22.8,
-       39.0
+       31.8,
+       48.8
       ],
       "accounts": 45
      },
@@ -6181,13 +6181,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 52,
+      "den": 67,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -6221,12 +6221,12 @@
       "accounts": 8
      },
      "recovered_given_no_tech": {
-      "num": 28,
+      "num": 30,
       "den": 98,
-      "pct": 28.6,
+      "pct": 30.6,
       "ci": [
-       19.5,
-       37.9
+       20.9,
+       40.5
       ],
       "accounts": 48
      },
@@ -6242,13 +6242,13 @@
      },
      "share_of_recoveries": {
       "num": 1,
-      "den": 29,
-      "pct": 3.4,
+      "den": 31,
+      "pct": 3.2,
       "ci": [
        0.0,
-       10.3
+       9.4
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -6284,12 +6284,12 @@
       "accounts": 4
      },
      "recovered_given_no_tech": {
-      "num": 52,
+      "num": 67,
       "den": 179,
-      "pct": 29.1,
+      "pct": 37.4,
       "ci": [
-       20.7,
-       36.8
+       28.8,
+       46.3
       ],
       "accounts": 50
      },
@@ -6305,13 +6305,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 52,
+      "den": 67,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -6345,12 +6345,12 @@
       "accounts": 6
      },
      "recovered_given_no_tech": {
-      "num": 28,
+      "num": 30,
       "den": 103,
-      "pct": 27.2,
+      "pct": 29.1,
       "ci": [
-       17.9,
-       36.0
+       19.0,
+       38.5
       ],
       "accounts": 50
      },
@@ -6366,13 +6366,13 @@
      },
      "share_of_recoveries": {
       "num": 1,
-      "den": 29,
-      "pct": 3.4,
+      "den": 31,
+      "pct": 3.2,
       "ci": [
        0.0,
-       10.7
+       10.0
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -6408,12 +6408,12 @@
       "accounts": 8
      },
      "recovered_given_no_tech": {
-      "num": 51,
+      "num": 66,
       "den": 174,
-      "pct": 29.3,
+      "pct": 37.9,
       "ci": [
-       21.2,
-       37.0
+       28.6,
+       46.3
       ],
       "accounts": 47
      },
@@ -6429,13 +6429,13 @@
      },
      "share_of_recoveries": {
       "num": 1,
-      "den": 52,
-      "pct": 1.9,
+      "den": 67,
+      "pct": 1.5,
       "ci": [
        0.0,
-       5.9
+       4.6
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -6469,12 +6469,12 @@
       "accounts": 5
      },
      "recovered_given_no_tech": {
-      "num": 29,
+      "num": 31,
       "den": 104,
-      "pct": 27.9,
+      "pct": 29.8,
       "ci": [
-       18.8,
-       36.8
+       20.2,
+       39.2
       ],
       "accounts": 50
      },
@@ -6490,13 +6490,13 @@
      },
      "share_of_recoveries": {
       "num": 0,
-      "den": 29,
+      "den": 31,
       "pct": 0.0,
       "ci": [
        0.0,
        0.0
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    },
@@ -6522,22 +6522,22 @@
       ]
      },
      "recovered_given_tech": {
-      "num": 16,
+      "num": 19,
       "den": 71,
-      "pct": 22.5,
+      "pct": 26.8,
       "ci": [
-       12.8,
-       34.2
+       16.5,
+       38.9
       ],
       "accounts": 37
      },
      "recovered_given_no_tech": {
-      "num": 36,
+      "num": 48,
       "den": 114,
-      "pct": 31.6,
+      "pct": 42.1,
       "ci": [
-       22.9,
-       40.4
+       32.3,
+       51.5
       ],
       "accounts": 37
      },
@@ -6552,14 +6552,14 @@
       "accounts": 37
      },
      "share_of_recoveries": {
-      "num": 16,
-      "den": 52,
-      "pct": 30.8,
+      "num": 19,
+      "den": 67,
+      "pct": 28.4,
       "ci": [
-       19.3,
-       44.4
+       18.9,
+       40.3
       ],
-      "accounts": 24
+      "accounts": 28
      }
     },
     "ordinary": {
@@ -6593,12 +6593,12 @@
       "accounts": 15
      },
      "recovered_given_no_tech": {
-      "num": 27,
+      "num": 29,
       "den": 86,
-      "pct": 31.4,
+      "pct": 33.7,
       "ci": [
-       21.7,
-       41.0
+       23.3,
+       43.8
       ],
       "accounts": 44
      },
@@ -6614,13 +6614,13 @@
      },
      "share_of_recoveries": {
       "num": 2,
-      "den": 29,
-      "pct": 6.9,
+      "den": 31,
+      "pct": 6.5,
       "ci": [
        0.0,
-       16.0
+       15.4
       ],
-      "accounts": 19
+      "accounts": 20
      }
     }
    }
@@ -6968,29 +6968,29 @@
   },
   "leprechaun": {
    "incidents": 294,
-   "recoveries": 81,
+   "recoveries": 98,
    "killed": 136,
    "recoveries_by_kill_method": {
-    "melee": 59,
-    "ranged": 16,
-    "other": 6
+    "melee": 72,
+    "ranged": 19,
+    "other": 7
    },
    "recoveries_with_technique": {
-    "blindfold_on": 13,
-    "blind_status": 10,
+    "blindfold_on": 18,
+    "blind_status": 15,
     "detect_mon": 0,
     "detect_obj": 0,
     "throw_hit": 12,
-    "ray_zap": 7,
-    "pet_hit": 9,
-    "spell_menu": 5,
-    "zap_prompt": 6,
+    "ray_zap": 10,
+    "pet_hit": 10,
+    "spell_menu": 10,
+    "zap_prompt": 7,
     "read_prompt": 1,
     "elbereth": 1,
     "dig": 1,
-    "left_level": 18
+    "left_level": 21
    },
-   "recoveries_with_no_listed_technique": 45
+   "recoveries_with_no_listed_technique": 55
   }
  },
  "q3_ranked_pooled": {
@@ -7992,6 +7992,3366 @@
    "a +0 cloak of displacement",
    "a +0 cloak of displacement"
   ]
+ },
+ "q6_combinations": {
+  "not hit in melee within 3 turns": {
+   "strong": {
+    "none": {
+     "n": 120,
+     "games": 45,
+     "recovered": {
+      "num": 63,
+      "den": 120,
+      "pct": 52.5,
+      "ci": [
+       42.7,
+       61.0
+      ],
+      "accounts": 45
+     },
+     "killed": {
+      "num": 77,
+      "den": 120,
+      "pct": 64.2,
+      "ci": [
+       53.5,
+       73.6
+      ],
+      "accounts": 45
+     },
+     "further_theft_share": {
+      "num": 14,
+      "den": 120,
+      "pct": 11.7,
+      "ci": [
+       6.6,
+       16.3
+      ],
+      "accounts": 45
+     },
+     "further_thefts_per_chase": 0.18,
+     "median_hp_drop_share_of_max": 0.125,
+     "other_monster_adjacent": {
+      "num": 120,
+      "den": 120,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 45
+     }
+    },
+    "blind": {
+     "n": 39,
+     "games": 23,
+     "recovered": {
+      "num": 11,
+      "den": 39,
+      "pct": 28.2,
+      "ci": [
+       18.8,
+       38.1
+      ],
+      "accounts": 23
+     },
+     "killed": {
+      "num": 15,
+      "den": 39,
+      "pct": 38.5,
+      "ci": [
+       27.5,
+       52.9
+      ],
+      "accounts": 23
+     },
+     "further_theft_share": {
+      "num": 7,
+      "den": 39,
+      "pct": 17.9,
+      "ci": [
+       9.1,
+       25.0
+      ],
+      "accounts": 23
+     },
+     "further_thefts_per_chase": 0.33,
+     "median_hp_drop_share_of_max": 0.128,
+     "other_monster_adjacent": {
+      "num": 39,
+      "den": 39,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 23
+     }
+    },
+    "ranged": {
+     "n": 16,
+     "games": 11,
+     "recovered": {
+      "num": 10,
+      "den": 16,
+      "pct": 62.5,
+      "ci": [
+       39.3,
+       91.7
+      ],
+      "accounts": 11
+     },
+     "killed": {
+      "num": 15,
+      "den": 16,
+      "pct": 93.8,
+      "ci": [
+       87.5,
+       100.0
+      ],
+      "accounts": 11
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 16,
+      "pct": 6.2,
+      "ci": [
+       0.0,
+       15.4
+      ],
+      "accounts": 11
+     },
+     "further_thefts_per_chase": 0.31,
+     "median_hp_drop_share_of_max": 0.0905,
+     "other_monster_adjacent": {
+      "num": 16,
+      "den": 16,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 11
+     }
+    },
+    "pet": {
+     "n": 13,
+     "games": 9,
+     "recovered": {
+      "num": 8,
+      "den": 13,
+      "pct": 61.5,
+      "ci": [
+       41.7,
+       83.3
+      ],
+      "accounts": 9
+     },
+     "killed": {
+      "num": 10,
+      "den": 13,
+      "pct": 76.9,
+      "ci": [
+       60.0,
+       100.0
+      ],
+      "accounts": 9
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 13,
+      "pct": 30.8,
+      "ci": [
+       16.7,
+       44.4
+      ],
+      "accounts": 9
+     },
+     "further_thefts_per_chase": 0.31,
+     "median_hp_drop_share_of_max": 0.083,
+     "other_monster_adjacent": {
+      "num": 13,
+      "den": 13,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 9
+     }
+    },
+    "blind + ranged": {
+     "n": 15,
+     "games": 8,
+     "recovered": {
+      "num": 11,
+      "den": 15,
+      "pct": 73.3,
+      "ci": [
+       53.8,
+       88.2
+      ],
+      "accounts": 8
+     },
+     "killed": {
+      "num": 13,
+      "den": 15,
+      "pct": 86.7,
+      "ci": [
+       72.7,
+       100.0
+      ],
+      "accounts": 8
+     },
+     "further_theft_share": {
+      "num": 2,
+      "den": 15,
+      "pct": 13.3,
+      "ci": [
+       0.0,
+       33.3
+      ],
+      "accounts": 8
+     },
+     "further_thefts_per_chase": 0.2,
+     "median_hp_drop_share_of_max": 0.085,
+     "other_monster_adjacent": {
+      "num": 14,
+      "den": 15,
+      "pct": 93.3,
+      "ci": [
+       80.0,
+       100.0
+      ],
+      "accounts": 8
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 2,
+     "games": 2,
+     "recovered": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "killed": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_thefts_per_chase": 1.0,
+     "median_hp_drop_share_of_max": 0.20299999999999999,
+     "other_monster_adjacent": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 1,
+     "games": 1,
+     "recovered": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "killed": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_thefts_per_chase": 1.0,
+     "median_hp_drop_share_of_max": 0.298,
+     "other_monster_adjacent": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     }
+    },
+    "any single technique": {
+     "n": 68,
+     "games": 33,
+     "recovered": {
+      "num": 29,
+      "den": 68,
+      "pct": 42.6,
+      "ci": [
+       33.9,
+       53.7
+      ],
+      "accounts": 33
+     },
+     "killed": {
+      "num": 40,
+      "den": 68,
+      "pct": 58.8,
+      "ci": [
+       50.0,
+       68.4
+      ],
+      "accounts": 33
+     },
+     "further_theft_share": {
+      "num": 12,
+      "den": 68,
+      "pct": 17.6,
+      "ci": [
+       9.7,
+       23.7
+      ],
+      "accounts": 33
+     },
+     "further_thefts_per_chase": 0.32,
+     "median_hp_drop_share_of_max": 0.106,
+     "other_monster_adjacent": {
+      "num": 68,
+      "den": 68,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 33
+     }
+    },
+    "any two or three": {
+     "n": 21,
+     "games": 10,
+     "recovered": {
+      "num": 15,
+      "den": 21,
+      "pct": 71.4,
+      "ci": [
+       59.1,
+       85.7
+      ],
+      "accounts": 10
+     },
+     "killed": {
+      "num": 18,
+      "den": 21,
+      "pct": 85.7,
+      "ci": [
+       75.0,
+       94.7
+      ],
+      "accounts": 10
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 21,
+      "pct": 19.0,
+      "ci": [
+       10.0,
+       30.0
+      ],
+      "accounts": 10
+     },
+     "further_thefts_per_chase": 0.29,
+     "median_hp_drop_share_of_max": 0.096,
+     "other_monster_adjacent": {
+      "num": 19,
+      "den": 21,
+      "pct": 90.5,
+      "ci": [
+       76.2,
+       100.0
+      ],
+      "accounts": 10
+     }
+    },
+    "all incidents": {
+     "n": 209,
+     "games": 61,
+     "recovered": {
+      "num": 107,
+      "den": 209,
+      "pct": 51.2,
+      "ci": [
+       44.1,
+       57.7
+      ],
+      "accounts": 61
+     },
+     "killed": {
+      "num": 135,
+      "den": 209,
+      "pct": 64.6,
+      "ci": [
+       57.5,
+       71.0
+      ],
+      "accounts": 61
+     },
+     "further_theft_share": {
+      "num": 30,
+      "den": 209,
+      "pct": 14.4,
+      "ci": [
+       10.8,
+       17.4
+      ],
+      "accounts": 61
+     },
+     "further_thefts_per_chase": 0.24,
+     "median_hp_drop_share_of_max": 0.109,
+     "other_monster_adjacent": {
+      "num": 207,
+      "den": 209,
+      "pct": 99.0,
+      "ci": [
+       97.5,
+       100.0
+      ],
+      "accounts": 61
+     }
+    }
+   },
+   "ordinary": {
+    "none": {
+     "n": 107,
+     "games": 49,
+     "recovered": {
+      "num": 24,
+      "den": 107,
+      "pct": 22.4,
+      "ci": [
+       14.6,
+       32.4
+      ],
+      "accounts": 49
+     },
+     "killed": {
+      "num": 30,
+      "den": 107,
+      "pct": 28.0,
+      "ci": [
+       19.0,
+       38.6
+      ],
+      "accounts": 49
+     },
+     "further_theft_share": {
+      "num": 30,
+      "den": 107,
+      "pct": 28.0,
+      "ci": [
+       14.6,
+       39.3
+      ],
+      "accounts": 49
+     },
+     "further_thefts_per_chase": 0.64,
+     "median_hp_drop_share_of_max": 0.226,
+     "other_monster_adjacent": {
+      "num": 103,
+      "den": 107,
+      "pct": 96.3,
+      "ci": [
+       93.1,
+       99.2
+      ],
+      "accounts": 49
+     }
+    },
+    "blind": {
+     "n": 27,
+     "games": 20,
+     "recovered": {
+      "num": 5,
+      "den": 27,
+      "pct": 18.5,
+      "ci": [
+       7.4,
+       30.4
+      ],
+      "accounts": 20
+     },
+     "killed": {
+      "num": 6,
+      "den": 27,
+      "pct": 22.2,
+      "ci": [
+       10.7,
+       35.7
+      ],
+      "accounts": 20
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 27,
+      "pct": 14.8,
+      "ci": [
+       4.5,
+       23.3
+      ],
+      "accounts": 20
+     },
+     "further_thefts_per_chase": 0.19,
+     "median_hp_drop_share_of_max": 0.4,
+     "other_monster_adjacent": {
+      "num": 27,
+      "den": 27,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 20
+     }
+    },
+    "ranged": {
+     "n": 10,
+     "games": 9,
+     "recovered": {
+      "num": 5,
+      "den": 10,
+      "pct": 50.0,
+      "ci": [
+       22.2,
+       75.0
+      ],
+      "accounts": 9
+     },
+     "killed": {
+      "num": 8,
+      "den": 10,
+      "pct": 80.0,
+      "ci": [
+       55.6,
+       100.0
+      ],
+      "accounts": 9
+     },
+     "further_theft_share": {
+      "num": 3,
+      "den": 10,
+      "pct": 30.0,
+      "ci": [
+       10.0,
+       50.0
+      ],
+      "accounts": 9
+     },
+     "further_thefts_per_chase": 0.5,
+     "median_hp_drop_share_of_max": 0.1885,
+     "other_monster_adjacent": {
+      "num": 10,
+      "den": 10,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 9
+     }
+    },
+    "pet": {
+     "n": 22,
+     "games": 11,
+     "recovered": {
+      "num": 13,
+      "den": 22,
+      "pct": 59.1,
+      "ci": [
+       42.1,
+       73.9
+      ],
+      "accounts": 11
+     },
+     "killed": {
+      "num": 20,
+      "den": 22,
+      "pct": 90.9,
+      "ci": [
+       76.9,
+       100.0
+      ],
+      "accounts": 11
+     },
+     "further_theft_share": {
+      "num": 6,
+      "den": 22,
+      "pct": 27.3,
+      "ci": [
+       9.1,
+       42.9
+      ],
+      "accounts": 11
+     },
+     "further_thefts_per_chase": 0.45,
+     "median_hp_drop_share_of_max": 0.395,
+     "other_monster_adjacent": {
+      "num": 22,
+      "den": 22,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 11
+     }
+    },
+    "blind + ranged": {
+     "n": 4,
+     "games": 3,
+     "recovered": {
+      "num": 2,
+      "den": 4,
+      "pct": 50.0,
+      "ci": [
+       25.0,
+       75.0
+      ],
+      "accounts": 3
+     },
+     "killed": {
+      "num": 3,
+      "den": 4,
+      "pct": 75.0,
+      "ci": [
+       33.3,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       40.0
+      ],
+      "accounts": 3
+     },
+     "further_thefts_per_chase": 0.25,
+     "median_hp_drop_share_of_max": 0.47250000000000003,
+     "other_monster_adjacent": {
+      "num": 4,
+      "den": 4,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 4,
+     "games": 3,
+     "recovered": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "killed": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       40.0
+      ],
+      "accounts": 3
+     },
+     "further_thefts_per_chase": 0.25,
+     "median_hp_drop_share_of_max": 0.125,
+     "other_monster_adjacent": {
+      "num": 4,
+      "den": 4,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "any single technique": {
+     "n": 59,
+     "games": 31,
+     "recovered": {
+      "num": 23,
+      "den": 59,
+      "pct": 39.0,
+      "ci": [
+       26.3,
+       49.2
+      ],
+      "accounts": 31
+     },
+     "killed": {
+      "num": 34,
+      "den": 59,
+      "pct": 57.6,
+      "ci": [
+       43.4,
+       69.8
+      ],
+      "accounts": 31
+     },
+     "further_theft_share": {
+      "num": 13,
+      "den": 59,
+      "pct": 22.0,
+      "ci": [
+       12.7,
+       30.9
+      ],
+      "accounts": 31
+     },
+     "further_thefts_per_chase": 0.34,
+     "median_hp_drop_share_of_max": 0.39,
+     "other_monster_adjacent": {
+      "num": 59,
+      "den": 59,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 31
+     }
+    },
+    "any two or three": {
+     "n": 8,
+     "games": 6,
+     "recovered": {
+      "num": 3,
+      "den": 8,
+      "pct": 37.5,
+      "ci": [
+       12.5,
+       71.4
+      ],
+      "accounts": 6
+     },
+     "killed": {
+      "num": 4,
+      "den": 8,
+      "pct": 50.0,
+      "ci": [
+       12.5,
+       85.7
+      ],
+      "accounts": 6
+     },
+     "further_theft_share": {
+      "num": 2,
+      "den": 8,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       40.0
+      ],
+      "accounts": 6
+     },
+     "further_thefts_per_chase": 0.25,
+     "median_hp_drop_share_of_max": 0.27,
+     "other_monster_adjacent": {
+      "num": 8,
+      "den": 8,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 6
+     }
+    },
+    "all incidents": {
+     "n": 174,
+     "games": 63,
+     "recovered": {
+      "num": 50,
+      "den": 174,
+      "pct": 28.7,
+      "ci": [
+       21.3,
+       37.0
+      ],
+      "accounts": 63
+     },
+     "killed": {
+      "num": 68,
+      "den": 174,
+      "pct": 39.1,
+      "ci": [
+       30.4,
+       49.7
+      ],
+      "accounts": 63
+     },
+     "further_theft_share": {
+      "num": 45,
+      "den": 174,
+      "pct": 25.9,
+      "ci": [
+       17.1,
+       34.6
+      ],
+      "accounts": 63
+     },
+     "further_thefts_per_chase": 0.52,
+     "median_hp_drop_share_of_max": 0.2425,
+     "other_monster_adjacent": {
+      "num": 170,
+      "den": 174,
+      "pct": 97.7,
+      "ci": [
+       95.4,
+       99.5
+      ],
+      "accounts": 63
+     }
+    }
+   },
+   "pooled": {
+    "none": {
+     "n": 227,
+     "games": 82,
+     "recovered": {
+      "num": 87,
+      "den": 227,
+      "pct": 38.3,
+      "ci": [
+       30.1,
+       46.3
+      ],
+      "accounts": 82
+     },
+     "killed": {
+      "num": 107,
+      "den": 227,
+      "pct": 47.1,
+      "ci": [
+       38.6,
+       55.9
+      ],
+      "accounts": 82
+     },
+     "further_theft_share": {
+      "num": 44,
+      "den": 227,
+      "pct": 19.4,
+      "ci": [
+       12.0,
+       26.2
+      ],
+      "accounts": 82
+     },
+     "further_thefts_per_chase": 0.4,
+     "median_hp_drop_share_of_max": 0.152,
+     "other_monster_adjacent": {
+      "num": 223,
+      "den": 227,
+      "pct": 98.2,
+      "ci": [
+       96.4,
+       99.6
+      ],
+      "accounts": 82
+     }
+    },
+    "blind": {
+     "n": 66,
+     "games": 42,
+     "recovered": {
+      "num": 16,
+      "den": 66,
+      "pct": 24.2,
+      "ci": [
+       16.7,
+       31.5
+      ],
+      "accounts": 42
+     },
+     "killed": {
+      "num": 21,
+      "den": 66,
+      "pct": 31.8,
+      "ci": [
+       23.9,
+       40.7
+      ],
+      "accounts": 42
+     },
+     "further_theft_share": {
+      "num": 11,
+      "den": 66,
+      "pct": 16.7,
+      "ci": [
+       10.3,
+       22.2
+      ],
+      "accounts": 42
+     },
+     "further_thefts_per_chase": 0.27,
+     "median_hp_drop_share_of_max": 0.21,
+     "other_monster_adjacent": {
+      "num": 66,
+      "den": 66,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 42
+     }
+    },
+    "ranged": {
+     "n": 26,
+     "games": 20,
+     "recovered": {
+      "num": 15,
+      "den": 26,
+      "pct": 57.7,
+      "ci": [
+       40.9,
+       78.3
+      ],
+      "accounts": 20
+     },
+     "killed": {
+      "num": 23,
+      "den": 26,
+      "pct": 88.5,
+      "ci": [
+       80.0,
+       96.4
+      ],
+      "accounts": 20
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 26,
+      "pct": 15.4,
+      "ci": [
+       4.0,
+       27.3
+      ],
+      "accounts": 20
+     },
+     "further_thefts_per_chase": 0.38,
+     "median_hp_drop_share_of_max": 0.1005,
+     "other_monster_adjacent": {
+      "num": 26,
+      "den": 26,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 20
+     }
+    },
+    "pet": {
+     "n": 35,
+     "games": 20,
+     "recovered": {
+      "num": 21,
+      "den": 35,
+      "pct": 60.0,
+      "ci": [
+       47.4,
+       71.9
+      ],
+      "accounts": 20
+     },
+     "killed": {
+      "num": 30,
+      "den": 35,
+      "pct": 85.7,
+      "ci": [
+       74.2,
+       96.3
+      ],
+      "accounts": 20
+     },
+     "further_theft_share": {
+      "num": 10,
+      "den": 35,
+      "pct": 28.6,
+      "ci": [
+       16.7,
+       40.0
+      ],
+      "accounts": 20
+     },
+     "further_thefts_per_chase": 0.4,
+     "median_hp_drop_share_of_max": 0.143,
+     "other_monster_adjacent": {
+      "num": 35,
+      "den": 35,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 20
+     }
+    },
+    "blind + ranged": {
+     "n": 19,
+     "games": 11,
+     "recovered": {
+      "num": 13,
+      "den": 19,
+      "pct": 68.4,
+      "ci": [
+       50.0,
+       83.3
+      ],
+      "accounts": 11
+     },
+     "killed": {
+      "num": 16,
+      "den": 19,
+      "pct": 84.2,
+      "ci": [
+       70.0,
+       95.5
+      ],
+      "accounts": 11
+     },
+     "further_theft_share": {
+      "num": 3,
+      "den": 19,
+      "pct": 15.8,
+      "ci": [
+       4.5,
+       33.3
+      ],
+      "accounts": 11
+     },
+     "further_thefts_per_chase": 0.21,
+     "median_hp_drop_share_of_max": 0.096,
+     "other_monster_adjacent": {
+      "num": 18,
+      "den": 19,
+      "pct": 94.7,
+      "ci": [
+       84.2,
+       100.0
+      ],
+      "accounts": 11
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 6,
+     "games": 5,
+     "recovered": {
+      "num": 1,
+      "den": 6,
+      "pct": 16.7,
+      "ci": [
+       0.0,
+       42.9
+      ],
+      "accounts": 5
+     },
+     "killed": {
+      "num": 2,
+      "den": 6,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       80.0
+      ],
+      "accounts": 5
+     },
+     "further_theft_share": {
+      "num": 2,
+      "den": 6,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       60.0
+      ],
+      "accounts": 5
+     },
+     "further_thefts_per_chase": 0.5,
+     "median_hp_drop_share_of_max": 0.1745,
+     "other_monster_adjacent": {
+      "num": 6,
+      "den": 6,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 5
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 1,
+     "games": 1,
+     "recovered": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "killed": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_thefts_per_chase": 1.0,
+     "median_hp_drop_share_of_max": 0.298,
+     "other_monster_adjacent": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     }
+    },
+    "any single technique": {
+     "n": 127,
+     "games": 61,
+     "recovered": {
+      "num": 52,
+      "den": 127,
+      "pct": 40.9,
+      "ci": [
+       33.6,
+       48.8
+      ],
+      "accounts": 61
+     },
+     "killed": {
+      "num": 74,
+      "den": 127,
+      "pct": 58.3,
+      "ci": [
+       50.4,
+       65.9
+      ],
+      "accounts": 61
+     },
+     "further_theft_share": {
+      "num": 25,
+      "den": 127,
+      "pct": 19.7,
+      "ci": [
+       14.4,
+       25.0
+      ],
+      "accounts": 61
+     },
+     "further_thefts_per_chase": 0.33,
+     "median_hp_drop_share_of_max": 0.153,
+     "other_monster_adjacent": {
+      "num": 127,
+      "den": 127,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 61
+     }
+    },
+    "any two or three": {
+     "n": 29,
+     "games": 16,
+     "recovered": {
+      "num": 18,
+      "den": 29,
+      "pct": 62.1,
+      "ci": [
+       48.0,
+       75.0
+      ],
+      "accounts": 16
+     },
+     "killed": {
+      "num": 22,
+      "den": 29,
+      "pct": 75.9,
+      "ci": [
+       60.9,
+       88.5
+      ],
+      "accounts": 16
+     },
+     "further_theft_share": {
+      "num": 6,
+      "den": 29,
+      "pct": 20.7,
+      "ci": [
+       11.5,
+       30.8
+      ],
+      "accounts": 16
+     },
+     "further_thefts_per_chase": 0.28,
+     "median_hp_drop_share_of_max": 0.109,
+     "other_monster_adjacent": {
+      "num": 27,
+      "den": 29,
+      "pct": 93.1,
+      "ci": [
+       82.6,
+       100.0
+      ],
+      "accounts": 16
+     }
+    },
+    "all incidents": {
+     "n": 383,
+     "games": 109,
+     "recovered": {
+      "num": 157,
+      "den": 383,
+      "pct": 41.0,
+      "ci": [
+       35.0,
+       46.8
+      ],
+      "accounts": 109
+     },
+     "killed": {
+      "num": 203,
+      "den": 383,
+      "pct": 53.0,
+      "ci": [
+       46.5,
+       59.8
+      ],
+      "accounts": 109
+     },
+     "further_theft_share": {
+      "num": 75,
+      "den": 383,
+      "pct": 19.6,
+      "ci": [
+       15.0,
+       24.1
+      ],
+      "accounts": 109
+     },
+     "further_thefts_per_chase": 0.37,
+     "median_hp_drop_share_of_max": 0.152,
+     "other_monster_adjacent": {
+      "num": 377,
+      "den": 383,
+      "pct": 98.4,
+      "ci": [
+       97.2,
+       99.5
+      ],
+      "accounts": 109
+     }
+    }
+   }
+  },
+  "all incidents": {
+   "strong": {
+    "none": {
+     "n": 157,
+     "games": 53,
+     "recovered": {
+      "num": 91,
+      "den": 157,
+      "pct": 58.0,
+      "ci": [
+       48.9,
+       64.6
+      ],
+      "accounts": 53
+     },
+     "killed": {
+      "num": 112,
+      "den": 157,
+      "pct": 71.3,
+      "ci": [
+       62.6,
+       78.9
+      ],
+      "accounts": 53
+     },
+     "further_theft_share": {
+      "num": 15,
+      "den": 157,
+      "pct": 9.6,
+      "ci": [
+       5.9,
+       13.5
+      ],
+      "accounts": 53
+     },
+     "further_thefts_per_chase": 0.15,
+     "median_hp_drop_share_of_max": 0.138,
+     "other_monster_adjacent": {
+      "num": 157,
+      "den": 157,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 53
+     }
+    },
+    "blind": {
+     "n": 41,
+     "games": 24,
+     "recovered": {
+      "num": 11,
+      "den": 41,
+      "pct": 26.8,
+      "ci": [
+       18.0,
+       36.6
+      ],
+      "accounts": 24
+     },
+     "killed": {
+      "num": 15,
+      "den": 41,
+      "pct": 36.6,
+      "ci": [
+       26.0,
+       50.0
+      ],
+      "accounts": 24
+     },
+     "further_theft_share": {
+      "num": 7,
+      "den": 41,
+      "pct": 17.1,
+      "ci": [
+       8.8,
+       23.9
+      ],
+      "accounts": 24
+     },
+     "further_thefts_per_chase": 0.32,
+     "median_hp_drop_share_of_max": 0.131,
+     "other_monster_adjacent": {
+      "num": 41,
+      "den": 41,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 24
+     }
+    },
+    "ranged": {
+     "n": 25,
+     "games": 13,
+     "recovered": {
+      "num": 13,
+      "den": 25,
+      "pct": 52.0,
+      "ci": [
+       34.5,
+       77.8
+      ],
+      "accounts": 13
+     },
+     "killed": {
+      "num": 24,
+      "den": 25,
+      "pct": 96.0,
+      "ci": [
+       91.2,
+       100.0
+      ],
+      "accounts": 13
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 25,
+      "pct": 4.0,
+      "ci": [
+       0.0,
+       13.0
+      ],
+      "accounts": 13
+     },
+     "further_thefts_per_chase": 0.2,
+     "median_hp_drop_share_of_max": 0.083,
+     "other_monster_adjacent": {
+      "num": 25,
+      "den": 25,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 13
+     }
+    },
+    "pet": {
+     "n": 18,
+     "games": 12,
+     "recovered": {
+      "num": 11,
+      "den": 18,
+      "pct": 61.1,
+      "ci": [
+       42.9,
+       78.6
+      ],
+      "accounts": 12
+     },
+     "killed": {
+      "num": 15,
+      "den": 18,
+      "pct": 83.3,
+      "ci": [
+       66.7,
+       100.0
+      ],
+      "accounts": 12
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 18,
+      "pct": 22.2,
+      "ci": [
+       11.1,
+       33.3
+      ],
+      "accounts": 12
+     },
+     "further_thefts_per_chase": 0.22,
+     "median_hp_drop_share_of_max": 0.0995,
+     "other_monster_adjacent": {
+      "num": 18,
+      "den": 18,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 12
+     }
+    },
+    "blind + ranged": {
+     "n": 17,
+     "games": 8,
+     "recovered": {
+      "num": 11,
+      "den": 17,
+      "pct": 64.7,
+      "ci": [
+       36.8,
+       87.5
+      ],
+      "accounts": 8
+     },
+     "killed": {
+      "num": 13,
+      "den": 17,
+      "pct": 76.5,
+      "ci": [
+       50.0,
+       100.0
+      ],
+      "accounts": 8
+     },
+     "further_theft_share": {
+      "num": 3,
+      "den": 17,
+      "pct": 17.6,
+      "ci": [
+       0.0,
+       36.8
+      ],
+      "accounts": 8
+     },
+     "further_thefts_per_chase": 0.24,
+     "median_hp_drop_share_of_max": 0.085,
+     "other_monster_adjacent": {
+      "num": 16,
+      "den": 17,
+      "pct": 94.1,
+      "ci": [
+       82.4,
+       100.0
+      ],
+      "accounts": 8
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 2,
+     "games": 2,
+     "recovered": {
+      "num": 0,
+      "den": 2,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 2
+     },
+     "killed": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_thefts_per_chase": 1.0,
+     "median_hp_drop_share_of_max": 0.20299999999999999,
+     "other_monster_adjacent": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 1,
+     "games": 1,
+     "recovered": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "killed": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_thefts_per_chase": 1.0,
+     "median_hp_drop_share_of_max": 0.298,
+     "other_monster_adjacent": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     }
+    },
+    "any single technique": {
+     "n": 84,
+     "games": 36,
+     "recovered": {
+      "num": 35,
+      "den": 84,
+      "pct": 41.7,
+      "ci": [
+       33.3,
+       51.6
+      ],
+      "accounts": 36
+     },
+     "killed": {
+      "num": 54,
+      "den": 84,
+      "pct": 64.3,
+      "ci": [
+       55.9,
+       74.1
+      ],
+      "accounts": 36
+     },
+     "further_theft_share": {
+      "num": 12,
+      "den": 84,
+      "pct": 14.3,
+      "ci": [
+       7.7,
+       19.7
+      ],
+      "accounts": 36
+     },
+     "further_thefts_per_chase": 0.26,
+     "median_hp_drop_share_of_max": 0.109,
+     "other_monster_adjacent": {
+      "num": 84,
+      "den": 84,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 36
+     }
+    },
+    "any two or three": {
+     "n": 23,
+     "games": 10,
+     "recovered": {
+      "num": 15,
+      "den": 23,
+      "pct": 65.2,
+      "ci": [
+       47.8,
+       83.3
+      ],
+      "accounts": 10
+     },
+     "killed": {
+      "num": 18,
+      "den": 23,
+      "pct": 78.3,
+      "ci": [
+       58.3,
+       94.7
+      ],
+      "accounts": 10
+     },
+     "further_theft_share": {
+      "num": 5,
+      "den": 23,
+      "pct": 21.7,
+      "ci": [
+       10.5,
+       33.3
+      ],
+      "accounts": 10
+     },
+     "further_thefts_per_chase": 0.3,
+     "median_hp_drop_share_of_max": 0.085,
+     "other_monster_adjacent": {
+      "num": 21,
+      "den": 23,
+      "pct": 91.3,
+      "ci": [
+       77.8,
+       100.0
+      ],
+      "accounts": 10
+     }
+    },
+    "all incidents": {
+     "n": 264,
+     "games": 64,
+     "recovered": {
+      "num": 141,
+      "den": 264,
+      "pct": 53.4,
+      "ci": [
+       47.1,
+       59.2
+      ],
+      "accounts": 64
+     },
+     "killed": {
+      "num": 184,
+      "den": 264,
+      "pct": 69.7,
+      "ci": [
+       63.3,
+       75.4
+      ],
+      "accounts": 64
+     },
+     "further_theft_share": {
+      "num": 32,
+      "den": 264,
+      "pct": 12.1,
+      "ci": [
+       9.0,
+       15.0
+      ],
+      "accounts": 64
+     },
+     "further_thefts_per_chase": 0.2,
+     "median_hp_drop_share_of_max": 0.125,
+     "other_monster_adjacent": {
+      "num": 262,
+      "den": 264,
+      "pct": 99.2,
+      "ci": [
+       98.1,
+       100.0
+      ],
+      "accounts": 64
+     }
+    }
+   },
+   "ordinary": {
+    "none": {
+     "n": 124,
+     "games": 56,
+     "recovered": {
+      "num": 31,
+      "den": 124,
+      "pct": 25.0,
+      "ci": [
+       17.6,
+       34.7
+      ],
+      "accounts": 56
+     },
+     "killed": {
+      "num": 41,
+      "den": 124,
+      "pct": 33.1,
+      "ci": [
+       24.5,
+       44.7
+      ],
+      "accounts": 56
+     },
+     "further_theft_share": {
+      "num": 33,
+      "den": 124,
+      "pct": 26.6,
+      "ci": [
+       12.7,
+       39.0
+      ],
+      "accounts": 56
+     },
+     "further_thefts_per_chase": 0.61,
+     "median_hp_drop_share_of_max": 0.222,
+     "other_monster_adjacent": {
+      "num": 120,
+      "den": 124,
+      "pct": 96.8,
+      "ci": [
+       93.7,
+       99.2
+      ],
+      "accounts": 56
+     }
+    },
+    "blind": {
+     "n": 27,
+     "games": 20,
+     "recovered": {
+      "num": 5,
+      "den": 27,
+      "pct": 18.5,
+      "ci": [
+       7.4,
+       30.4
+      ],
+      "accounts": 20
+     },
+     "killed": {
+      "num": 6,
+      "den": 27,
+      "pct": 22.2,
+      "ci": [
+       10.7,
+       35.7
+      ],
+      "accounts": 20
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 27,
+      "pct": 14.8,
+      "ci": [
+       4.5,
+       23.3
+      ],
+      "accounts": 20
+     },
+     "further_thefts_per_chase": 0.19,
+     "median_hp_drop_share_of_max": 0.4,
+     "other_monster_adjacent": {
+      "num": 27,
+      "den": 27,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 20
+     }
+    },
+    "ranged": {
+     "n": 22,
+     "games": 15,
+     "recovered": {
+      "num": 14,
+      "den": 22,
+      "pct": 63.6,
+      "ci": [
+       48.5,
+       78.9
+      ],
+      "accounts": 15
+     },
+     "killed": {
+      "num": 20,
+      "den": 22,
+      "pct": 90.9,
+      "ci": [
+       77.8,
+       100.0
+      ],
+      "accounts": 15
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 22,
+      "pct": 18.2,
+      "ci": [
+       5.9,
+       33.3
+      ],
+      "accounts": 15
+     },
+     "further_thefts_per_chase": 0.27,
+     "median_hp_drop_share_of_max": 0.30200000000000005,
+     "other_monster_adjacent": {
+      "num": 22,
+      "den": 22,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 15
+     }
+    },
+    "pet": {
+     "n": 26,
+     "games": 12,
+     "recovered": {
+      "num": 14,
+      "den": 26,
+      "pct": 53.8,
+      "ci": [
+       40.0,
+       66.7
+      ],
+      "accounts": 12
+     },
+     "killed": {
+      "num": 23,
+      "den": 26,
+      "pct": 88.5,
+      "ci": [
+       77.3,
+       97.1
+      ],
+      "accounts": 12
+     },
+     "further_theft_share": {
+      "num": 7,
+      "den": 26,
+      "pct": 26.9,
+      "ci": [
+       13.0,
+       40.0
+      ],
+      "accounts": 12
+     },
+     "further_thefts_per_chase": 0.42,
+     "median_hp_drop_share_of_max": 0.395,
+     "other_monster_adjacent": {
+      "num": 26,
+      "den": 26,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 12
+     }
+    },
+    "blind + ranged": {
+     "n": 4,
+     "games": 3,
+     "recovered": {
+      "num": 2,
+      "den": 4,
+      "pct": 50.0,
+      "ci": [
+       25.0,
+       75.0
+      ],
+      "accounts": 3
+     },
+     "killed": {
+      "num": 3,
+      "den": 4,
+      "pct": 75.0,
+      "ci": [
+       33.3,
+       100.0
+      ],
+      "accounts": 3
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       40.0
+      ],
+      "accounts": 3
+     },
+     "further_thefts_per_chase": 0.25,
+     "median_hp_drop_share_of_max": 0.47250000000000003,
+     "other_monster_adjacent": {
+      "num": 4,
+      "den": 4,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 4,
+     "games": 3,
+     "recovered": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "killed": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 4,
+      "pct": 25.0,
+      "ci": [
+       0.0,
+       40.0
+      ],
+      "accounts": 3
+     },
+     "further_thefts_per_chase": 0.25,
+     "median_hp_drop_share_of_max": 0.125,
+     "other_monster_adjacent": {
+      "num": 4,
+      "den": 4,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 3
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 1,
+     "games": 1,
+     "recovered": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "killed": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 1,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 1
+     },
+     "further_thefts_per_chase": 0.0,
+     "median_hp_drop_share_of_max": 0.02,
+     "other_monster_adjacent": {
+      "num": 1,
+      "den": 1,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 1
+     }
+    },
+    "any single technique": {
+     "n": 75,
+     "games": 38,
+     "recovered": {
+      "num": 33,
+      "den": 75,
+      "pct": 44.0,
+      "ci": [
+       35.4,
+       52.8
+      ],
+      "accounts": 38
+     },
+     "killed": {
+      "num": 49,
+      "den": 75,
+      "pct": 65.3,
+      "ci": [
+       54.2,
+       76.1
+      ],
+      "accounts": 38
+     },
+     "further_theft_share": {
+      "num": 15,
+      "den": 75,
+      "pct": 20.0,
+      "ci": [
+       12.5,
+       27.9
+      ],
+      "accounts": 38
+     },
+     "further_thefts_per_chase": 0.29,
+     "median_hp_drop_share_of_max": 0.39,
+     "other_monster_adjacent": {
+      "num": 75,
+      "den": 75,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 38
+     }
+    },
+    "any two or three": {
+     "n": 10,
+     "games": 8,
+     "recovered": {
+      "num": 4,
+      "den": 10,
+      "pct": 40.0,
+      "ci": [
+       18.2,
+       66.7
+      ],
+      "accounts": 8
+     },
+     "killed": {
+      "num": 6,
+      "den": 10,
+      "pct": 60.0,
+      "ci": [
+       30.0,
+       90.0
+      ],
+      "accounts": 8
+     },
+     "further_theft_share": {
+      "num": 2,
+      "den": 10,
+      "pct": 20.0,
+      "ci": [
+       0.0,
+       33.3
+      ],
+      "accounts": 8
+     },
+     "further_thefts_per_chase": 0.2,
+     "median_hp_drop_share_of_max": 0.27,
+     "other_monster_adjacent": {
+      "num": 10,
+      "den": 10,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 8
+     }
+    },
+    "all incidents": {
+     "n": 209,
+     "games": 72,
+     "recovered": {
+      "num": 68,
+      "den": 209,
+      "pct": 32.5,
+      "ci": [
+       25.1,
+       40.7
+      ],
+      "accounts": 72
+     },
+     "killed": {
+      "num": 96,
+      "den": 209,
+      "pct": 45.9,
+      "ci": [
+       36.9,
+       55.6
+      ],
+      "accounts": 72
+     },
+     "further_theft_share": {
+      "num": 50,
+      "den": 209,
+      "pct": 23.9,
+      "ci": [
+       15.9,
+       31.9
+      ],
+      "accounts": 72
+     },
+     "further_thefts_per_chase": 0.48,
+     "median_hp_drop_share_of_max": 0.246,
+     "other_monster_adjacent": {
+      "num": 205,
+      "den": 209,
+      "pct": 98.1,
+      "ci": [
+       96.2,
+       99.6
+      ],
+      "accounts": 72
+     }
+    }
+   },
+   "pooled": {
+    "none": {
+     "n": 281,
+     "games": 95,
+     "recovered": {
+      "num": 122,
+      "den": 281,
+      "pct": 43.4,
+      "ci": [
+       35.7,
+       51.1
+      ],
+      "accounts": 95
+     },
+     "killed": {
+      "num": 153,
+      "den": 281,
+      "pct": 54.4,
+      "ci": [
+       45.9,
+       63.0
+      ],
+      "accounts": 95
+     },
+     "further_theft_share": {
+      "num": 48,
+      "den": 281,
+      "pct": 17.1,
+      "ci": [
+       10.6,
+       24.4
+      ],
+      "accounts": 95
+     },
+     "further_thefts_per_chase": 0.35,
+     "median_hp_drop_share_of_max": 0.152,
+     "other_monster_adjacent": {
+      "num": 277,
+      "den": 281,
+      "pct": 98.6,
+      "ci": [
+       97.2,
+       99.7
+      ],
+      "accounts": 95
+     }
+    },
+    "blind": {
+     "n": 68,
+     "games": 43,
+     "recovered": {
+      "num": 16,
+      "den": 68,
+      "pct": 23.5,
+      "ci": [
+       16.7,
+       31.0
+      ],
+      "accounts": 43
+     },
+     "killed": {
+      "num": 21,
+      "den": 68,
+      "pct": 30.9,
+      "ci": [
+       23.8,
+       40.0
+      ],
+      "accounts": 43
+     },
+     "further_theft_share": {
+      "num": 11,
+      "den": 68,
+      "pct": 16.2,
+      "ci": [
+       9.7,
+       21.5
+      ],
+      "accounts": 43
+     },
+     "further_thefts_per_chase": 0.26,
+     "median_hp_drop_share_of_max": 0.2475,
+     "other_monster_adjacent": {
+      "num": 68,
+      "den": 68,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 43
+     }
+    },
+    "ranged": {
+     "n": 47,
+     "games": 27,
+     "recovered": {
+      "num": 27,
+      "den": 47,
+      "pct": 57.4,
+      "ci": [
+       44.9,
+       72.7
+      ],
+      "accounts": 27
+     },
+     "killed": {
+      "num": 44,
+      "den": 47,
+      "pct": 93.6,
+      "ci": [
+       87.8,
+       98.0
+      ],
+      "accounts": 27
+     },
+     "further_theft_share": {
+      "num": 5,
+      "den": 47,
+      "pct": 10.6,
+      "ci": [
+       4.2,
+       19.0
+      ],
+      "accounts": 27
+     },
+     "further_thefts_per_chase": 0.23,
+     "median_hp_drop_share_of_max": 0.134,
+     "other_monster_adjacent": {
+      "num": 47,
+      "den": 47,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 27
+     }
+    },
+    "pet": {
+     "n": 44,
+     "games": 24,
+     "recovered": {
+      "num": 25,
+      "den": 44,
+      "pct": 56.8,
+      "ci": [
+       46.7,
+       67.6
+      ],
+      "accounts": 24
+     },
+     "killed": {
+      "num": 38,
+      "den": 44,
+      "pct": 86.4,
+      "ci": [
+       77.1,
+       95.2
+      ],
+      "accounts": 24
+     },
+     "further_theft_share": {
+      "num": 11,
+      "den": 44,
+      "pct": 25.0,
+      "ci": [
+       15.6,
+       34.0
+      ],
+      "accounts": 24
+     },
+     "further_thefts_per_chase": 0.34,
+     "median_hp_drop_share_of_max": 0.1375,
+     "other_monster_adjacent": {
+      "num": 44,
+      "den": 44,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 24
+     }
+    },
+    "blind + ranged": {
+     "n": 21,
+     "games": 11,
+     "recovered": {
+      "num": 13,
+      "den": 21,
+      "pct": 61.9,
+      "ci": [
+       40.0,
+       82.6
+      ],
+      "accounts": 11
+     },
+     "killed": {
+      "num": 16,
+      "den": 21,
+      "pct": 76.2,
+      "ci": [
+       55.0,
+       95.5
+      ],
+      "accounts": 11
+     },
+     "further_theft_share": {
+      "num": 4,
+      "den": 21,
+      "pct": 19.0,
+      "ci": [
+       4.5,
+       36.0
+      ],
+      "accounts": 11
+     },
+     "further_thefts_per_chase": 0.24,
+     "median_hp_drop_share_of_max": 0.085,
+     "other_monster_adjacent": {
+      "num": 20,
+      "den": 21,
+      "pct": 95.2,
+      "ci": [
+       85.7,
+       100.0
+      ],
+      "accounts": 11
+     }
+    },
+    "pet + ranged": {
+     "n": 0,
+     "games": 0,
+     "recovered": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "killed": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_theft_share": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     },
+     "further_thefts_per_chase": null,
+     "median_hp_drop_share_of_max": null,
+     "other_monster_adjacent": {
+      "num": 0,
+      "den": 0,
+      "pct": null,
+      "ci": null,
+      "accounts": 0
+     }
+    },
+    "blind + pet": {
+     "n": 6,
+     "games": 5,
+     "recovered": {
+      "num": 1,
+      "den": 6,
+      "pct": 16.7,
+      "ci": [
+       0.0,
+       42.9
+      ],
+      "accounts": 5
+     },
+     "killed": {
+      "num": 2,
+      "den": 6,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       80.0
+      ],
+      "accounts": 5
+     },
+     "further_theft_share": {
+      "num": 2,
+      "den": 6,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       60.0
+      ],
+      "accounts": 5
+     },
+     "further_thefts_per_chase": 0.5,
+     "median_hp_drop_share_of_max": 0.1745,
+     "other_monster_adjacent": {
+      "num": 6,
+      "den": 6,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 5
+     }
+    },
+    "blind + ranged + pet": {
+     "n": 2,
+     "games": 2,
+     "recovered": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "killed": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_theft_share": {
+      "num": 1,
+      "den": 2,
+      "pct": 50.0,
+      "ci": [
+       0.0,
+       100.0
+      ],
+      "accounts": 2
+     },
+     "further_thefts_per_chase": 0.5,
+     "median_hp_drop_share_of_max": 0.159,
+     "other_monster_adjacent": {
+      "num": 2,
+      "den": 2,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 2
+     }
+    },
+    "any single technique": {
+     "n": 159,
+     "games": 71,
+     "recovered": {
+      "num": 68,
+      "den": 159,
+      "pct": 42.8,
+      "ci": [
+       36.4,
+       49.7
+      ],
+      "accounts": 71
+     },
+     "killed": {
+      "num": 103,
+      "den": 159,
+      "pct": 64.8,
+      "ci": [
+       58.0,
+       71.6
+      ],
+      "accounts": 71
+     },
+     "further_theft_share": {
+      "num": 27,
+      "den": 159,
+      "pct": 17.0,
+      "ci": [
+       12.2,
+       21.5
+      ],
+      "accounts": 71
+     },
+     "further_thefts_per_chase": 0.28,
+     "median_hp_drop_share_of_max": 0.153,
+     "other_monster_adjacent": {
+      "num": 159,
+      "den": 159,
+      "pct": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "accounts": 71
+     }
+    },
+    "any two or three": {
+     "n": 33,
+     "games": 18,
+     "recovered": {
+      "num": 19,
+      "den": 33,
+      "pct": 57.6,
+      "ci": [
+       42.4,
+       72.2
+      ],
+      "accounts": 18
+     },
+     "killed": {
+      "num": 24,
+      "den": 33,
+      "pct": 72.7,
+      "ci": [
+       55.6,
+       87.5
+      ],
+      "accounts": 18
+     },
+     "further_theft_share": {
+      "num": 7,
+      "den": 33,
+      "pct": 21.2,
+      "ci": [
+       10.7,
+       31.0
+      ],
+      "accounts": 18
+     },
+     "further_thefts_per_chase": 0.27,
+     "median_hp_drop_share_of_max": 0.096,
+     "other_monster_adjacent": {
+      "num": 31,
+      "den": 33,
+      "pct": 93.9,
+      "ci": [
+       85.2,
+       100.0
+      ],
+      "accounts": 18
+     }
+    },
+    "all incidents": {
+     "n": 473,
+     "games": 120,
+     "recovered": {
+      "num": 209,
+      "den": 473,
+      "pct": 44.2,
+      "ci": [
+       38.3,
+       49.5
+      ],
+      "accounts": 120
+     },
+     "killed": {
+      "num": 280,
+      "den": 473,
+      "pct": 59.2,
+      "ci": [
+       52.5,
+       65.4
+      ],
+      "accounts": 120
+     },
+     "further_theft_share": {
+      "num": 82,
+      "den": 473,
+      "pct": 17.3,
+      "ci": [
+       13.2,
+       22.1
+      ],
+      "accounts": 120
+     },
+     "further_thefts_per_chase": 0.32,
+     "median_hp_drop_share_of_max": 0.152,
+     "other_monster_adjacent": {
+      "num": 467,
+      "den": 473,
+      "pct": 98.7,
+      "ci": [
+       97.6,
+       99.6
+      ],
+      "accounts": 120
+     }
+    }
+   }
+  }
+ },
+ "q7_leprechaun_amount": {
+  "strong": {
+   "incidents": 185,
+   "amount_readable": 138,
+   "median_stolen": 233.0,
+   "total_stolen": 112430,
+   "total_recovered": 32281,
+   "share_of_gold_recovered": 28.7,
+   "bands": {
+    "under 100": {
+     "n": 41,
+     "pursued": {
+      "num": 10,
+      "den": 41,
+      "pct": 24.4,
+      "ci": [
+       14.3,
+       35.9
+      ],
+      "accounts": 23
+     },
+     "adjacent_again": {
+      "num": 11,
+      "den": 41,
+      "pct": 26.8,
+      "ci": [
+       16.7,
+       37.5
+      ],
+      "accounts": 23
+     },
+     "killed": {
+      "num": 21,
+      "den": 41,
+      "pct": 51.2,
+      "ci": [
+       38.5,
+       63.2
+      ],
+      "accounts": 23
+     },
+     "recovered": {
+      "num": 14,
+      "den": 41,
+      "pct": 34.1,
+      "ci": [
+       21.9,
+       47.1
+      ],
+      "accounts": 23
+     },
+     "gold_stolen": 1759,
+     "gold_back": 633,
+     "share_of_gold_recovered": 36.0
+    },
+    "100 to 499": {
+     "n": 56,
+     "pursued": {
+      "num": 14,
+      "den": 56,
+      "pct": 25.0,
+      "ci": [
+       15.5,
+       37.5
+      ],
+      "accounts": 29
+     },
+     "adjacent_again": {
+      "num": 18,
+      "den": 56,
+      "pct": 32.1,
+      "ci": [
+       22.7,
+       42.9
+      ],
+      "accounts": 29
+     },
+     "killed": {
+      "num": 34,
+      "den": 56,
+      "pct": 60.7,
+      "ci": [
+       47.1,
+       74.3
+      ],
+      "accounts": 29
+     },
+     "recovered": {
+      "num": 28,
+      "den": 56,
+      "pct": 50.0,
+      "ci": [
+       38.1,
+       63.3
+      ],
+      "accounts": 29
+     },
+     "gold_stolen": 13406,
+     "gold_back": 5206,
+     "share_of_gold_recovered": 38.8
+    },
+    "500 to 1,999": {
+     "n": 30,
+     "pursued": {
+      "num": 6,
+      "den": 30,
+      "pct": 20.0,
+      "ci": [
+       10.0,
+       30.8
+      ],
+      "accounts": 19
+     },
+     "adjacent_again": {
+      "num": 10,
+      "den": 30,
+      "pct": 33.3,
+      "ci": [
+       19.0,
+       45.9
+      ],
+      "accounts": 19
+     },
+     "killed": {
+      "num": 18,
+      "den": 30,
+      "pct": 60.0,
+      "ci": [
+       42.3,
+       75.0
+      ],
+      "accounts": 19
+     },
+     "recovered": {
+      "num": 14,
+      "den": 30,
+      "pct": 46.7,
+      "ci": [
+       31.8,
+       58.7
+      ],
+      "accounts": 19
+     },
+     "gold_stolen": 30282,
+     "gold_back": 11556,
+     "share_of_gold_recovered": 38.2
+    },
+    "2,000 and up": {
+     "n": 11,
+     "pursued": {
+      "num": 1,
+      "den": 11,
+      "pct": 9.1,
+      "ci": [
+       0.0,
+       27.3
+      ],
+      "accounts": 9
+     },
+     "adjacent_again": {
+      "num": 2,
+      "den": 11,
+      "pct": 18.2,
+      "ci": [
+       0.0,
+       36.4
+      ],
+      "accounts": 9
+     },
+     "killed": {
+      "num": 8,
+      "den": 11,
+      "pct": 72.7,
+      "ci": [
+       44.4,
+       91.7
+      ],
+      "accounts": 9
+     },
+     "recovered": {
+      "num": 4,
+      "den": 11,
+      "pct": 36.4,
+      "ci": [
+       9.1,
+       63.6
+      ],
+      "accounts": 9
+     },
+     "gold_stolen": 66983,
+     "gold_back": 14886,
+     "share_of_gold_recovered": 22.2
+    }
+   }
+  },
+  "ordinary": {
+   "incidents": 109,
+   "amount_readable": 82,
+   "median_stolen": 138.5,
+   "total_stolen": 25819,
+   "total_recovered": 5143,
+   "share_of_gold_recovered": 19.9,
+   "bands": {
+    "under 100": {
+     "n": 33,
+     "pursued": {
+      "num": 1,
+      "den": 33,
+      "pct": 3.0,
+      "ci": [
+       0.0,
+       9.4
+      ],
+      "accounts": 23
+     },
+     "adjacent_again": {
+      "num": 3,
+      "den": 33,
+      "pct": 9.1,
+      "ci": [
+       2.2,
+       16.7
+      ],
+      "accounts": 23
+     },
+     "killed": {
+      "num": 8,
+      "den": 33,
+      "pct": 24.2,
+      "ci": [
+       11.1,
+       38.5
+      ],
+      "accounts": 23
+     },
+     "recovered": {
+      "num": 8,
+      "den": 33,
+      "pct": 24.2,
+      "ci": [
+       11.1,
+       38.5
+      ],
+      "accounts": 23
+     },
+     "gold_stolen": 1518,
+     "gold_back": 304,
+     "share_of_gold_recovered": 20.0
+    },
+    "100 to 499": {
+     "n": 39,
+     "pursued": {
+      "num": 12,
+      "den": 39,
+      "pct": 30.8,
+      "ci": [
+       16.7,
+       45.8
+      ],
+      "accounts": 23
+     },
+     "adjacent_again": {
+      "num": 10,
+      "den": 39,
+      "pct": 25.6,
+      "ci": [
+       12.8,
+       38.1
+      ],
+      "accounts": 23
+     },
+     "killed": {
+      "num": 22,
+      "den": 39,
+      "pct": 56.4,
+      "ci": [
+       37.5,
+       71.7
+      ],
+      "accounts": 23
+     },
+     "recovered": {
+      "num": 17,
+      "den": 39,
+      "pct": 43.6,
+      "ci": [
+       27.8,
+       57.1
+      ],
+      "accounts": 23
+     },
+     "gold_stolen": 9054,
+     "gold_back": 3128,
+     "share_of_gold_recovered": 34.5
+    },
+    "500 to 1,999": {
+     "n": 7,
+     "pursued": {
+      "num": 1,
+      "den": 7,
+      "pct": 14.3,
+      "ci": [
+       0.0,
+       42.9
+      ],
+      "accounts": 7
+     },
+     "adjacent_again": {
+      "num": 2,
+      "den": 7,
+      "pct": 28.6,
+      "ci": [
+       0.0,
+       57.1
+      ],
+      "accounts": 7
+     },
+     "killed": {
+      "num": 5,
+      "den": 7,
+      "pct": 71.4,
+      "ci": [
+       42.9,
+       100.0
+      ],
+      "accounts": 7
+     },
+     "recovered": {
+      "num": 2,
+      "den": 7,
+      "pct": 28.6,
+      "ci": [
+       0.0,
+       57.1
+      ],
+      "accounts": 7
+     },
+     "gold_stolen": 7232,
+     "gold_back": 1686,
+     "share_of_gold_recovered": 23.3
+    },
+    "2,000 and up": {
+     "n": 3,
+     "pursued": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "adjacent_again": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "killed": {
+      "num": 1,
+      "den": 3,
+      "pct": 33.3,
+      "ci": [
+       0.0,
+       66.7
+      ],
+      "accounts": 3
+     },
+     "recovered": {
+      "num": 0,
+      "den": 3,
+      "pct": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "accounts": 3
+     },
+     "gold_stolen": 8015,
+     "gold_back": 25,
+     "share_of_gold_recovered": 0.3
+    }
+   }
+  }
  },
  "examples": {
   "nymph": {

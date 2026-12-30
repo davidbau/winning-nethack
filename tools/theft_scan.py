@@ -66,7 +66,7 @@ def read_game(pieces, base):
                     last_seen[s] = e['t']
                 d = e.get('d')
                 out.append(dict(t=e['t'], d=(d[0] if isinstance(d, list) else d), xl=e.get('xl'), x=s, p=pi,
-                                b=1 if 'Blind' in (e.get('cd') or []) else 0, nb=[n[0] for n in (e.get('nb') or [])][:4]))
+                                b=1 if 'Blind' in (e.get('cd') or []) else 0, hp=e.get('hp'), mhp=e.get('mhp'), g=e.get('g'), nb=[n[0] for n in (e.get('nb') or [])][:4]))
         seen_prior |= this
     return out
 
@@ -139,7 +139,7 @@ def scan_game(S):
                 break
             if j < i and s['t'] - S[j]['t'] > 3:
                 continue
-            w.append([S[j]['t'], S[j]['d'], S[j]['xl'], S[j]['b'], S[j]['x'][:140], ''.join(S[j]['nb'])])
+            w.append([S[j]['t'], S[j]['d'], S[j]['xl'], S[j]['b'], S[j]['x'][:140], ''.join(S[j]['nb']), S[j]['hp'], S[j]['mhp'], S[j]['g']])
             if len(w) > 700:
                 break
         thefts.append(dict(t=s['t'], d=s['d'], xl=s['xl'], kind=kind, thief=subj_name, item=item, subj=subj[:60], x=x[:160], i=i, w=w, blind0=s['b']))
