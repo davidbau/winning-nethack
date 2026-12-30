@@ -1,0 +1,6044 @@
+{
+ "cohorts": {
+  "strong": {
+   "games": 463,
+   "accounts": 200,
+   "recorded_turns": 3725786,
+   "game_turns": 23395118,
+   "median_game_turns": 46907,
+   "tty_pieces": 558,
+   "curses_pieces": 187
+  },
+  "ordinary": {
+   "games": 279,
+   "accounts": 169,
+   "recorded_turns": 1233277,
+   "game_turns": 2691285,
+   "median_game_turns": 7885,
+   "tty_pieces": 229,
+   "curses_pieces": 50
+  }
+ },
+ "excluded": {
+  "capped account": 318,
+  "legacy or failed status piece": 128,
+  "under 1000 turns": 1,
+  "no xlog row": 181
+ },
+ "q1_meeting": {
+  "floating eye": {
+   "strong": {
+    "games_with": {
+     "num": 272,
+     "den": 463,
+     "pct": 58.7,
+     "ci": [
+      54.5,
+      62.9
+     ],
+     "accounts": 200
+    },
+    "encounters": 1118,
+    "per_10k_turns": [
+     3.0,
+     2.13,
+     3.99
+    ],
+    "first_dlvl_median": 4,
+    "first_dlvl_quartiles": [
+     4.0,
+     5.0
+    ],
+    "first_xl_median": 4,
+    "first_xl_quartiles": [
+     3.0,
+     6.0
+    ],
+    "games_first_seen": 139
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 168,
+     "den": 279,
+     "pct": 60.2,
+     "ci": [
+      54.8,
+      65.1
+     ],
+     "accounts": 169
+    },
+    "encounters": 559,
+    "per_10k_turns": [
+     4.53,
+     4.0,
+     5.05
+    ],
+    "first_dlvl_median": 4.0,
+    "first_dlvl_quartiles": [
+     3.0,
+     5.0
+    ],
+    "first_xl_median": 4.0,
+    "first_xl_quartiles": [
+     3.0,
+     4.25
+    ],
+    "games_first_seen": 134
+   },
+   "verdict_games": "NOT DIFFERENT",
+   "verdict_rate": "strong lower"
+  },
+  "blue jelly": {
+   "strong": {
+    "games_with": {
+     "num": 142,
+     "den": 463,
+     "pct": 30.7,
+     "ci": [
+      24.8,
+      36.2
+     ],
+     "accounts": 200
+    },
+    "encounters": 395,
+    "per_10k_turns": [
+     1.06,
+     0.7,
+     1.5
+    ],
+    "first_dlvl_median": 7,
+    "first_dlvl_quartiles": [
+     5.0,
+     8.0
+    ],
+    "first_xl_median": 7,
+    "first_xl_quartiles": [
+     6.0,
+     8.0
+    ],
+    "games_first_seen": 65
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 53,
+     "den": 279,
+     "pct": 19.0,
+     "ci": [
+      14.7,
+      23.0
+     ],
+     "accounts": 169
+    },
+    "encounters": 99,
+    "per_10k_turns": [
+     0.8,
+     0.54,
+     1.14
+    ],
+    "first_dlvl_median": 6.0,
+    "first_dlvl_quartiles": [
+     5.0,
+     7.0
+    ],
+    "first_xl_median": 6.0,
+    "first_xl_quartiles": [
+     5.0,
+     7.0
+    ],
+    "games_first_seen": 38
+   },
+   "verdict_games": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "brown mold": {
+   "strong": {
+    "games_with": {
+     "num": 134,
+     "den": 463,
+     "pct": 28.9,
+     "ci": [
+      24.5,
+      33.3
+     ],
+     "accounts": 200
+    },
+    "encounters": 303,
+    "per_10k_turns": [
+     0.81,
+     0.56,
+     1.18
+    ],
+    "first_dlvl_median": 4.0,
+    "first_dlvl_quartiles": [
+     3.0,
+     6.0
+    ],
+    "first_xl_median": 5.0,
+    "first_xl_quartiles": [
+     3.0,
+     7.75
+    ],
+    "games_first_seen": 100
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 114,
+     "den": 279,
+     "pct": 40.9,
+     "ci": [
+      35.7,
+      46.0
+     ],
+     "accounts": 169
+    },
+    "encounters": 231,
+    "per_10k_turns": [
+     1.87,
+     1.54,
+     2.2
+    ],
+    "first_dlvl_median": 3.0,
+    "first_dlvl_quartiles": [
+     2.0,
+     4.0
+    ],
+    "first_xl_median": 3.0,
+    "first_xl_quartiles": [
+     2.0,
+     5.0
+    ],
+    "games_first_seen": 106
+   },
+   "verdict_games": "strong lower",
+   "verdict_rate": "strong lower"
+  },
+  "yellow mold": {
+   "strong": {
+    "games_with": {
+     "num": 138,
+     "den": 463,
+     "pct": 29.8,
+     "ci": [
+      25.1,
+      35.0
+     ],
+     "accounts": 200
+    },
+    "encounters": 311,
+    "per_10k_turns": [
+     0.83,
+     0.57,
+     1.14
+    ],
+    "first_dlvl_median": 3.0,
+    "first_dlvl_quartiles": [
+     3.0,
+     5.0
+    ],
+    "first_xl_median": 4.0,
+    "first_xl_quartiles": [
+     2.0,
+     7.0
+    ],
+    "games_first_seen": 100
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 125,
+     "den": 279,
+     "pct": 44.8,
+     "ci": [
+      39.6,
+      49.6
+     ],
+     "accounts": 169
+    },
+    "encounters": 218,
+    "per_10k_turns": [
+     1.77,
+     1.52,
+     2.01
+    ],
+    "first_dlvl_median": 3.0,
+    "first_dlvl_quartiles": [
+     3.0,
+     4.75
+    ],
+    "first_xl_median": 3.0,
+    "first_xl_quartiles": [
+     2.0,
+     5.0
+    ],
+    "games_first_seen": 112
+   },
+   "verdict_games": "strong lower",
+   "verdict_rate": "strong lower"
+  },
+  "green mold": {
+   "strong": {
+    "games_with": {
+     "num": 161,
+     "den": 463,
+     "pct": 34.8,
+     "ci": [
+      30.8,
+      39.3
+     ],
+     "accounts": 200
+    },
+    "encounters": 471,
+    "per_10k_turns": [
+     1.26,
+     0.86,
+     1.89
+    ],
+    "first_dlvl_median": 2.0,
+    "first_dlvl_quartiles": [
+     1.0,
+     4.0
+    ],
+    "first_xl_median": 2.0,
+    "first_xl_quartiles": [
+     1.0,
+     4.75
+    ],
+    "games_first_seen": 120
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 121,
+     "den": 279,
+     "pct": 43.4,
+     "ci": [
+      37.7,
+      48.9
+     ],
+     "accounts": 169
+    },
+    "encounters": 351,
+    "per_10k_turns": [
+     2.85,
+     2.22,
+     3.56
+    ],
+    "first_dlvl_median": 2,
+    "first_dlvl_quartiles": [
+     1.0,
+     3.5
+    ],
+    "first_xl_median": 2,
+    "first_xl_quartiles": [
+     1.0,
+     4.0
+    ],
+    "games_first_seen": 109
+   },
+   "verdict_games": "NOT DIFFERENT",
+   "verdict_rate": "strong lower"
+  },
+  "red mold": {
+   "strong": {
+    "games_with": {
+     "num": 118,
+     "den": 463,
+     "pct": 25.5,
+     "ci": [
+      20.7,
+      30.3
+     ],
+     "accounts": 200
+    },
+    "encounters": 224,
+    "per_10k_turns": [
+     0.6,
+     0.42,
+     0.83
+    ],
+    "first_dlvl_median": 4.0,
+    "first_dlvl_quartiles": [
+     3.0,
+     6.0
+    ],
+    "first_xl_median": 5.0,
+    "first_xl_quartiles": [
+     3.0,
+     7.0
+    ],
+    "games_first_seen": 90
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 96,
+     "den": 279,
+     "pct": 34.4,
+     "ci": [
+      29.6,
+      38.8
+     ],
+     "accounts": 169
+    },
+    "encounters": 164,
+    "per_10k_turns": [
+     1.33,
+     1.14,
+     1.51
+    ],
+    "first_dlvl_median": 3,
+    "first_dlvl_quartiles": [
+     2.0,
+     5.0
+    ],
+    "first_xl_median": 3,
+    "first_xl_quartiles": [
+     2.0,
+     5.5
+    ],
+    "games_first_seen": 89
+   },
+   "verdict_games": "NOT DIFFERENT",
+   "verdict_rate": "strong lower"
+  },
+  "acid blob": {
+   "strong": {
+    "games_with": {
+     "num": 224,
+     "den": 463,
+     "pct": 48.4,
+     "ci": [
+      42.6,
+      54.1
+     ],
+     "accounts": 200
+    },
+    "encounters": 623,
+    "per_10k_turns": [
+     1.67,
+     1.19,
+     2.32
+    ],
+    "first_dlvl_median": 4,
+    "first_dlvl_quartiles": [
+     3.0,
+     5.0
+    ],
+    "first_xl_median": 4,
+    "first_xl_quartiles": [
+     2.0,
+     7.0
+    ],
+    "games_first_seen": 127
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 160,
+     "den": 279,
+     "pct": 57.3,
+     "ci": [
+      51.8,
+      62.0
+     ],
+     "accounts": 169
+    },
+    "encounters": 352,
+    "per_10k_turns": [
+     2.85,
+     2.54,
+     3.16
+    ],
+    "first_dlvl_median": 3,
+    "first_dlvl_quartiles": [
+     2.0,
+     4.0
+    ],
+    "first_xl_median": 3,
+    "first_xl_quartiles": [
+     2.0,
+     5.0
+    ],
+    "games_first_seen": 141
+   },
+   "verdict_games": "NOT DIFFERENT",
+   "verdict_rate": "strong lower"
+  },
+  "spotted jelly": {
+   "strong": {
+    "games_with": {
+     "num": 96,
+     "den": 463,
+     "pct": 20.7,
+     "ci": [
+      16.7,
+      24.8
+     ],
+     "accounts": 200
+    },
+    "encounters": 214,
+    "per_10k_turns": [
+     0.57,
+     0.38,
+     0.81
+    ],
+    "first_dlvl_median": 7,
+    "first_dlvl_quartiles": [
+     5.0,
+     9.0
+    ],
+    "first_xl_median": 9.0,
+    "first_xl_quartiles": [
+     7.0,
+     11.0
+    ],
+    "games_first_seen": 40
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 26,
+     "den": 279,
+     "pct": 9.3,
+     "ci": [
+      6.2,
+      12.1
+     ],
+     "accounts": 169
+    },
+    "encounters": 34,
+    "per_10k_turns": [
+     0.28,
+     0.18,
+     0.38
+    ],
+    "first_dlvl_median": 7,
+    "first_dlvl_quartiles": [
+     6.0,
+     7.5
+    ],
+    "first_xl_median": 7,
+    "first_xl_quartiles": [
+     6.0,
+     8.0
+    ],
+    "games_first_seen": 17
+   },
+   "verdict_games": "strong higher",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "ochre jelly": {
+   "strong": {
+    "games_with": {
+     "num": 178,
+     "den": 463,
+     "pct": 38.4,
+     "ci": [
+      33.8,
+      42.5
+     ],
+     "accounts": 200
+    },
+    "encounters": 566,
+    "per_10k_turns": [
+     1.52,
+     1.07,
+     2.06
+    ],
+    "first_dlvl_median": 9,
+    "first_dlvl_quartiles": [
+     7.0,
+     11.5
+    ],
+    "first_xl_median": 9.0,
+    "first_xl_quartiles": [
+     8.0,
+     10.0
+    ],
+    "games_first_seen": 50
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 14,
+     "den": 279,
+     "pct": 5.0,
+     "ci": [
+      2.7,
+      7.3
+     ],
+     "accounts": 169
+    },
+    "encounters": 15,
+    "per_10k_turns": [
+     0.12,
+     0.07,
+     0.19
+    ],
+    "first_dlvl_median": 7.5,
+    "first_dlvl_quartiles": [
+     5.5,
+     9.5
+    ],
+    "first_xl_median": 8.5,
+    "first_xl_quartiles": [
+     7.0,
+     9.75
+    ],
+    "games_first_seen": 8
+   },
+   "verdict_games": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "gas spore": {
+   "strong": {
+    "games_with": {
+     "num": 116,
+     "den": 463,
+     "pct": 25.1,
+     "ci": [
+      20.9,
+      28.9
+     ],
+     "accounts": 200
+    },
+    "encounters": 301,
+    "per_10k_turns": [
+     0.81,
+     0.55,
+     1.17
+    ],
+    "first_dlvl_median": 4,
+    "first_dlvl_quartiles": [
+     3.0,
+     6.0
+    ],
+    "first_xl_median": 5,
+    "first_xl_quartiles": [
+     3.0,
+     7.0
+    ],
+    "games_first_seen": 85
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 101,
+     "den": 279,
+     "pct": 36.2,
+     "ci": [
+      31.1,
+      40.8
+     ],
+     "accounts": 169
+    },
+    "encounters": 165,
+    "per_10k_turns": [
+     1.34,
+     1.16,
+     1.55
+    ],
+    "first_dlvl_median": 4,
+    "first_dlvl_quartiles": [
+     3.0,
+     5.0
+    ],
+    "first_xl_median": 4,
+    "first_xl_quartiles": [
+     3.0,
+     6.0
+    ],
+    "games_first_seen": 89
+   },
+   "verdict_games": "strong lower",
+   "verdict_rate": "NOT DIFFERENT"
+  },
+  "cockatrice": {
+   "strong": {
+    "games_with": {
+     "num": 232,
+     "den": 463,
+     "pct": 50.1,
+     "ci": [
+      46.0,
+      53.7
+     ],
+     "accounts": 200
+    },
+    "encounters": 1096,
+    "per_10k_turns": [
+     2.94,
+     2.08,
+     4.05
+    ],
+    "first_dlvl_median": 8,
+    "first_dlvl_quartiles": [
+     5.0,
+     9.5
+    ],
+    "first_xl_median": 9.0,
+    "first_xl_quartiles": [
+     8.0,
+     10.0
+    ],
+    "games_first_seen": 62
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 37,
+     "den": 279,
+     "pct": 13.3,
+     "ci": [
+      9.7,
+      16.6
+     ],
+     "accounts": 169
+    },
+    "encounters": 75,
+    "per_10k_turns": [
+     0.61,
+     0.4,
+     0.86
+    ],
+    "first_dlvl_median": 7,
+    "first_dlvl_quartiles": [
+     3.0,
+     8.5
+    ],
+    "first_xl_median": 8,
+    "first_xl_quartiles": [
+     8.0,
+     9.0
+    ],
+    "games_first_seen": 17
+   },
+   "verdict_games": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "chickatrice": {
+   "strong": {
+    "games_with": {
+     "num": 154,
+     "den": 463,
+     "pct": 33.3,
+     "ci": [
+      29.3,
+      37.7
+     ],
+     "accounts": 200
+    },
+    "encounters": 576,
+    "per_10k_turns": [
+     1.55,
+     1.04,
+     2.33
+    ],
+    "first_dlvl_median": 8,
+    "first_dlvl_quartiles": [
+     7.0,
+     11.0
+    ],
+    "first_xl_median": 9,
+    "first_xl_quartiles": [
+     8.0,
+     10.0
+    ],
+    "games_first_seen": 51
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 20,
+     "den": 279,
+     "pct": 7.2,
+     "ci": [
+      4.6,
+      9.7
+     ],
+     "accounts": 169
+    },
+    "encounters": 53,
+    "per_10k_turns": [
+     0.43,
+     0.16,
+     0.8
+    ],
+    "first_dlvl_median": 8,
+    "first_dlvl_quartiles": [
+     4.5,
+     8.5
+    ],
+    "first_xl_median": 7,
+    "first_xl_quartiles": [
+     6.0,
+     8.0
+    ],
+    "games_first_seen": 13
+   },
+   "verdict_games": "strong higher",
+   "verdict_rate": "strong higher"
+  },
+  "lichen": {
+   "strong": {
+    "games_with": {
+     "num": 234,
+     "den": 463,
+     "pct": 50.5,
+     "ci": [
+      44.9,
+      56.3
+     ],
+     "accounts": 200
+    },
+    "encounters": 928,
+    "per_10k_turns": [
+     2.49,
+     1.71,
+     3.36
+    ],
+    "first_dlvl_median": 1.0,
+    "first_dlvl_quartiles": [
+     1.0,
+     2.0
+    ],
+    "first_xl_median": 1.0,
+    "first_xl_quartiles": [
+     1.0,
+     1.0
+    ],
+    "games_first_seen": 186
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 224,
+     "den": 279,
+     "pct": 80.3,
+     "ci": [
+      76.1,
+      84.1
+     ],
+     "accounts": 169
+    },
+    "encounters": 803,
+    "per_10k_turns": [
+     6.51,
+     6.1,
+     6.99
+    ],
+    "first_dlvl_median": 1.0,
+    "first_dlvl_quartiles": [
+     1.0,
+     2.0
+    ],
+    "first_xl_median": 1.0,
+    "first_xl_quartiles": [
+     1.0,
+     1.0
+    ],
+    "games_first_seen": 202
+   },
+   "verdict_games": "strong lower",
+   "verdict_rate": "strong lower"
+  },
+  "violet fungus": {
+   "strong": {
+    "games_with": {
+     "num": 129,
+     "den": 463,
+     "pct": 27.9,
+     "ci": [
+      22.9,
+      32.8
+     ],
+     "accounts": 200
+    },
+    "encounters": 297,
+    "per_10k_turns": [
+     0.8,
+     0.55,
+     1.05
+    ],
+    "first_dlvl_median": 6,
+    "first_dlvl_quartiles": [
+     5.0,
+     8.0
+    ],
+    "first_xl_median": 7,
+    "first_xl_quartiles": [
+     6.0,
+     9.0
+    ],
+    "games_first_seen": 75
+   },
+   "ordinary": {
+    "games_with": {
+     "num": 57,
+     "den": 279,
+     "pct": 20.4,
+     "ci": [
+      16.5,
+      24.2
+     ],
+     "accounts": 169
+    },
+    "encounters": 75,
+    "per_10k_turns": [
+     0.61,
+     0.48,
+     0.74
+    ],
+    "first_dlvl_median": 6.0,
+    "first_dlvl_quartiles": [
+     5.0,
+     7.0
+    ],
+    "first_xl_median": 6.5,
+    "first_xl_quartiles": [
+     6.0,
+     7.75
+    ],
+    "games_first_seen": 44
+   },
+   "verdict_games": "NOT DIFFERENT",
+   "verdict_rate": "NOT DIFFERENT"
+  }
+ },
+ "q2_actions": {
+  "floating eye": {
+   "strong": {
+    "melee": {
+     "num": 438,
+     "den": 1118,
+     "pct": 39.2,
+     "ci": [
+      31.0,
+      47.3
+     ],
+     "accounts": 131
+    },
+    "melee_exposed": {
+     "num": 170,
+     "den": 1118,
+     "pct": 15.2,
+     "ci": [
+      10.4,
+      19.7
+     ],
+     "accounts": 131
+    },
+    "ranged_any": {
+     "num": 308,
+     "den": 1118,
+     "pct": 27.5,
+     "ci": [
+      24.4,
+      31.2
+     ],
+     "accounts": 131
+    },
+    "ranged_only": {
+     "num": 267,
+     "den": 1118,
+     "pct": 23.9,
+     "ci": [
+      20.5,
+      28.0
+     ],
+     "accounts": 131
+    },
+    "left_alone_never_acted": {
+     "num": 413,
+     "den": 1118,
+     "pct": 36.9,
+     "ci": [
+      30.8,
+      43.7
+     ],
+     "accounts": 131
+    },
+    "killed_by_hero": {
+     "num": 674,
+     "den": 1118,
+     "pct": 60.3,
+     "ci": [
+      53.6,
+      66.5
+     ],
+     "accounts": 131
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 20,
+     "den": 1118,
+     "pct": 1.8,
+     "ci": [
+      1.1,
+      2.6
+     ],
+     "accounts": 131
+    },
+    "hurt_by_passive": {
+     "num": 32,
+     "den": 1118,
+     "pct": 2.9,
+     "ci": [
+      1.6,
+      4.3
+     ],
+     "accounts": 131
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 151,
+     "den": 559,
+     "pct": 27.0,
+     "ci": [
+      22.8,
+      31.8
+     ],
+     "accounts": 110
+    },
+    "melee_exposed": {
+     "num": 78,
+     "den": 559,
+     "pct": 14.0,
+     "ci": [
+      11.4,
+      16.7
+     ],
+     "accounts": 110
+    },
+    "ranged_any": {
+     "num": 229,
+     "den": 559,
+     "pct": 41.0,
+     "ci": [
+      34.9,
+      47.3
+     ],
+     "accounts": 110
+    },
+    "ranged_only": {
+     "num": 199,
+     "den": 559,
+     "pct": 35.6,
+     "ci": [
+      29.8,
+      41.6
+     ],
+     "accounts": 110
+    },
+    "left_alone_never_acted": {
+     "num": 209,
+     "den": 559,
+     "pct": 37.4,
+     "ci": [
+      30.8,
+      43.2
+     ],
+     "accounts": 110
+    },
+    "killed_by_hero": {
+     "num": 315,
+     "den": 559,
+     "pct": 56.4,
+     "ci": [
+      50.4,
+      62.9
+     ],
+     "accounts": 110
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 15,
+     "den": 559,
+     "pct": 2.7,
+     "ci": [
+      1.4,
+      4.3
+     ],
+     "accounts": 110
+    },
+    "hurt_by_passive": {
+     "num": 42,
+     "den": 559,
+     "pct": 7.5,
+     "ci": [
+      5.8,
+      9.4
+     ],
+     "accounts": 110
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "strong lower",
+    "ranged_only": "strong lower",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "strong lower"
+   }
+  },
+  "blue jelly": {
+   "strong": {
+    "melee": {
+     "num": 192,
+     "den": 395,
+     "pct": 48.6,
+     "ci": [
+      37.3,
+      60.0
+     ],
+     "accounts": 75
+    },
+    "melee_exposed": {
+     "num": 112,
+     "den": 395,
+     "pct": 28.4,
+     "ci": [
+      22.2,
+      35.5
+     ],
+     "accounts": 75
+    },
+    "ranged_any": {
+     "num": 59,
+     "den": 395,
+     "pct": 14.9,
+     "ci": [
+      10.0,
+      20.1
+     ],
+     "accounts": 75
+    },
+    "ranged_only": {
+     "num": 40,
+     "den": 395,
+     "pct": 10.1,
+     "ci": [
+      6.4,
+      13.9
+     ],
+     "accounts": 75
+    },
+    "left_alone_never_acted": {
+     "num": 163,
+     "den": 395,
+     "pct": 41.3,
+     "ci": [
+      28.0,
+      54.8
+     ],
+     "accounts": 75
+    },
+    "killed_by_hero": {
+     "num": 216,
+     "den": 395,
+     "pct": 54.7,
+     "ci": [
+      41.8,
+      67.9
+     ],
+     "accounts": 75
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 4,
+     "den": 395,
+     "pct": 1.0,
+     "ci": [
+      0.3,
+      1.8
+     ],
+     "accounts": 75
+    },
+    "hurt_by_passive": {
+     "num": 14,
+     "den": 395,
+     "pct": 3.5,
+     "ci": [
+      1.8,
+      5.5
+     ],
+     "accounts": 75
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 31,
+     "den": 99,
+     "pct": 31.3,
+     "ci": [
+      20.6,
+      45.8
+     ],
+     "accounts": 43
+    },
+    "melee_exposed": {
+     "num": 27,
+     "den": 99,
+     "pct": 27.3,
+     "ci": [
+      15.7,
+      42.5
+     ],
+     "accounts": 43
+    },
+    "ranged_any": {
+     "num": 17,
+     "den": 99,
+     "pct": 17.2,
+     "ci": [
+      10.2,
+      27.2
+     ],
+     "accounts": 43
+    },
+    "ranged_only": {
+     "num": 12,
+     "den": 99,
+     "pct": 12.1,
+     "ci": [
+      6.5,
+      20.3
+     ],
+     "accounts": 43
+    },
+    "left_alone_never_acted": {
+     "num": 56,
+     "den": 99,
+     "pct": 56.6,
+     "ci": [
+      39.7,
+      70.8
+     ],
+     "accounts": 43
+    },
+    "killed_by_hero": {
+     "num": 36,
+     "den": 99,
+     "pct": 36.4,
+     "ci": [
+      24.6,
+      52.5
+     ],
+     "accounts": 43
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 2,
+     "den": 99,
+     "pct": 2.0,
+     "ci": [
+      0.0,
+      4.8
+     ],
+     "accounts": 43
+    },
+    "hurt_by_passive": {
+     "num": 10,
+     "den": 99,
+     "pct": 10.1,
+     "ci": [
+      4.4,
+      17.0
+     ],
+     "accounts": 43
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "brown mold": {
+   "strong": {
+    "melee": {
+     "num": 108,
+     "den": 303,
+     "pct": 35.6,
+     "ci": [
+      27.5,
+      43.6
+     ],
+     "accounts": 82
+    },
+    "melee_exposed": {
+     "num": 14,
+     "den": 303,
+     "pct": 4.6,
+     "ci": [
+      2.4,
+      7.3
+     ],
+     "accounts": 82
+    },
+    "ranged_any": {
+     "num": 42,
+     "den": 303,
+     "pct": 13.9,
+     "ci": [
+      9.4,
+      18.6
+     ],
+     "accounts": 82
+    },
+    "ranged_only": {
+     "num": 38,
+     "den": 303,
+     "pct": 12.5,
+     "ci": [
+      8.3,
+      16.9
+     ],
+     "accounts": 82
+    },
+    "left_alone_never_acted": {
+     "num": 157,
+     "den": 303,
+     "pct": 51.8,
+     "ci": [
+      41.5,
+      61.5
+     ],
+     "accounts": 82
+    },
+    "killed_by_hero": {
+     "num": 141,
+     "den": 303,
+     "pct": 46.5,
+     "ci": [
+      37.1,
+      56.7
+     ],
+     "accounts": 82
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 8,
+     "den": 303,
+     "pct": 2.6,
+     "ci": [
+      1.1,
+      4.7
+     ],
+     "accounts": 82
+    },
+    "hurt_by_passive": {
+     "num": 7,
+     "den": 303,
+     "pct": 2.3,
+     "ci": [
+      1.0,
+      3.9
+     ],
+     "accounts": 82
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 75,
+     "den": 231,
+     "pct": 32.5,
+     "ci": [
+      26.4,
+      39.7
+     ],
+     "accounts": 82
+    },
+    "melee_exposed": {
+     "num": 24,
+     "den": 231,
+     "pct": 10.4,
+     "ci": [
+      6.6,
+      14.2
+     ],
+     "accounts": 82
+    },
+    "ranged_any": {
+     "num": 38,
+     "den": 231,
+     "pct": 16.5,
+     "ci": [
+      11.2,
+      22.5
+     ],
+     "accounts": 82
+    },
+    "ranged_only": {
+     "num": 31,
+     "den": 231,
+     "pct": 13.4,
+     "ci": [
+      8.8,
+      18.7
+     ],
+     "accounts": 82
+    },
+    "left_alone_never_acted": {
+     "num": 125,
+     "den": 231,
+     "pct": 54.1,
+     "ci": [
+      45.3,
+      61.8
+     ],
+     "accounts": 82
+    },
+    "killed_by_hero": {
+     "num": 97,
+     "den": 231,
+     "pct": 42.0,
+     "ci": [
+      34.8,
+      51.3
+     ],
+     "accounts": 82
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 15,
+     "den": 231,
+     "pct": 6.5,
+     "ci": [
+      4.0,
+      9.4
+     ],
+     "accounts": 82
+    },
+    "hurt_by_passive": {
+     "num": 22,
+     "den": 231,
+     "pct": 9.5,
+     "ci": [
+      5.6,
+      13.6
+     ],
+     "accounts": 82
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "strong lower"
+   }
+  },
+  "yellow mold": {
+   "strong": {
+    "melee": {
+     "num": 188,
+     "den": 311,
+     "pct": 60.5,
+     "ci": [
+      51.2,
+      68.2
+     ],
+     "accounts": 84
+    },
+    "melee_exposed": {
+     "num": 31,
+     "den": 311,
+     "pct": 10.0,
+     "ci": [
+      6.5,
+      14.3
+     ],
+     "accounts": 84
+    },
+    "ranged_any": {
+     "num": 55,
+     "den": 311,
+     "pct": 17.7,
+     "ci": [
+      13.1,
+      23.6
+     ],
+     "accounts": 84
+    },
+    "ranged_only": {
+     "num": 50,
+     "den": 311,
+     "pct": 16.1,
+     "ci": [
+      11.6,
+      21.9
+     ],
+     "accounts": 84
+    },
+    "left_alone_never_acted": {
+     "num": 73,
+     "den": 311,
+     "pct": 23.5,
+     "ci": [
+      17.1,
+      31.2
+     ],
+     "accounts": 84
+    },
+    "killed_by_hero": {
+     "num": 218,
+     "den": 311,
+     "pct": 70.1,
+     "ci": [
+      62.7,
+      76.6
+     ],
+     "accounts": 84
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 31,
+     "den": 311,
+     "pct": 10.0,
+     "ci": [
+      6.9,
+      13.3
+     ],
+     "accounts": 84
+    },
+    "hurt_by_passive": {
+     "num": 30,
+     "den": 311,
+     "pct": 9.6,
+     "ci": [
+      6.6,
+      13.0
+     ],
+     "accounts": 84
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 139,
+     "den": 218,
+     "pct": 63.8,
+     "ci": [
+      57.4,
+      70.9
+     ],
+     "accounts": 91
+    },
+    "melee_exposed": {
+     "num": 35,
+     "den": 218,
+     "pct": 16.1,
+     "ci": [
+      11.5,
+      21.2
+     ],
+     "accounts": 91
+    },
+    "ranged_any": {
+     "num": 27,
+     "den": 218,
+     "pct": 12.4,
+     "ci": [
+      8.6,
+      17.0
+     ],
+     "accounts": 91
+    },
+    "ranged_only": {
+     "num": 20,
+     "den": 218,
+     "pct": 9.2,
+     "ci": [
+      6.2,
+      12.7
+     ],
+     "accounts": 91
+    },
+    "left_alone_never_acted": {
+     "num": 59,
+     "den": 218,
+     "pct": 27.1,
+     "ci": [
+      19.6,
+      33.9
+     ],
+     "accounts": 91
+    },
+    "killed_by_hero": {
+     "num": 138,
+     "den": 218,
+     "pct": 63.3,
+     "ci": [
+      55.6,
+      71.8
+     ],
+     "accounts": 91
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 26,
+     "den": 218,
+     "pct": 11.9,
+     "ci": [
+      8.1,
+      16.4
+     ],
+     "accounts": 91
+    },
+    "hurt_by_passive": {
+     "num": 49,
+     "den": 218,
+     "pct": 22.5,
+     "ci": [
+      17.9,
+      27.5
+     ],
+     "accounts": 91
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "strong lower"
+   }
+  },
+  "green mold": {
+   "strong": {
+    "melee": {
+     "num": 107,
+     "den": 471,
+     "pct": 22.7,
+     "ci": [
+      17.2,
+      28.9
+     ],
+     "accounts": 86
+    },
+    "melee_exposed": {
+     "num": 99,
+     "den": 471,
+     "pct": 21.0,
+     "ci": [
+      15.3,
+      27.4
+     ],
+     "accounts": 86
+    },
+    "ranged_any": {
+     "num": 15,
+     "den": 471,
+     "pct": 3.2,
+     "ci": [
+      1.9,
+      4.6
+     ],
+     "accounts": 86
+    },
+    "ranged_only": {
+     "num": 13,
+     "den": 471,
+     "pct": 2.8,
+     "ci": [
+      1.6,
+      4.1
+     ],
+     "accounts": 86
+    },
+    "left_alone_never_acted": {
+     "num": 351,
+     "den": 471,
+     "pct": 74.5,
+     "ci": [
+      68.1,
+      80.5
+     ],
+     "accounts": 86
+    },
+    "killed_by_hero": {
+     "num": 108,
+     "den": 471,
+     "pct": 22.9,
+     "ci": [
+      17.4,
+      29.7
+     ],
+     "accounts": 86
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 19,
+     "den": 471,
+     "pct": 4.0,
+     "ci": [
+      2.6,
+      5.5
+     ],
+     "accounts": 86
+    },
+    "hurt_by_passive": {
+     "num": 56,
+     "den": 471,
+     "pct": 11.9,
+     "ci": [
+      8.5,
+      16.0
+     ],
+     "accounts": 86
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 73,
+     "den": 351,
+     "pct": 20.8,
+     "ci": [
+      15.0,
+      28.0
+     ],
+     "accounts": 86
+    },
+    "melee_exposed": {
+     "num": 68,
+     "den": 351,
+     "pct": 19.4,
+     "ci": [
+      14.0,
+      26.3
+     ],
+     "accounts": 86
+    },
+    "ranged_any": {
+     "num": 10,
+     "den": 351,
+     "pct": 2.8,
+     "ci": [
+      1.5,
+      4.4
+     ],
+     "accounts": 86
+    },
+    "ranged_only": {
+     "num": 9,
+     "den": 351,
+     "pct": 2.6,
+     "ci": [
+      1.3,
+      4.0
+     ],
+     "accounts": 86
+    },
+    "left_alone_never_acted": {
+     "num": 269,
+     "den": 351,
+     "pct": 76.6,
+     "ci": [
+      69.0,
+      82.8
+     ],
+     "accounts": 86
+    },
+    "killed_by_hero": {
+     "num": 73,
+     "den": 351,
+     "pct": 20.8,
+     "ci": [
+      15.3,
+      28.2
+     ],
+     "accounts": 86
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 16,
+     "den": 351,
+     "pct": 4.6,
+     "ci": [
+      3.0,
+      6.5
+     ],
+     "accounts": 86
+    },
+    "hurt_by_passive": {
+     "num": 47,
+     "den": 351,
+     "pct": 13.4,
+     "ci": [
+      9.0,
+      19.1
+     ],
+     "accounts": 86
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "red mold": {
+   "strong": {
+    "melee": {
+     "num": 120,
+     "den": 224,
+     "pct": 53.6,
+     "ci": [
+      46.1,
+      61.8
+     ],
+     "accounts": 76
+    },
+    "melee_exposed": {
+     "num": 14,
+     "den": 224,
+     "pct": 6.2,
+     "ci": [
+      3.3,
+      8.7
+     ],
+     "accounts": 76
+    },
+    "ranged_any": {
+     "num": 45,
+     "den": 224,
+     "pct": 20.1,
+     "ci": [
+      14.0,
+      26.4
+     ],
+     "accounts": 76
+    },
+    "ranged_only": {
+     "num": 39,
+     "den": 224,
+     "pct": 17.4,
+     "ci": [
+      12.0,
+      22.9
+     ],
+     "accounts": 76
+    },
+    "left_alone_never_acted": {
+     "num": 65,
+     "den": 224,
+     "pct": 29.0,
+     "ci": [
+      20.2,
+      37.6
+     ],
+     "accounts": 76
+    },
+    "killed_by_hero": {
+     "num": 152,
+     "den": 224,
+     "pct": 67.9,
+     "ci": [
+      59.7,
+      76.6
+     ],
+     "accounts": 76
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 15,
+     "den": 224,
+     "pct": 6.7,
+     "ci": [
+      3.0,
+      10.5
+     ],
+     "accounts": 76
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 224,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 76
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 74,
+     "den": 164,
+     "pct": 45.1,
+     "ci": [
+      36.8,
+      53.2
+     ],
+     "accounts": 72
+    },
+    "melee_exposed": {
+     "num": 19,
+     "den": 164,
+     "pct": 11.6,
+     "ci": [
+      7.8,
+      15.6
+     ],
+     "accounts": 72
+    },
+    "ranged_any": {
+     "num": 42,
+     "den": 164,
+     "pct": 25.6,
+     "ci": [
+      18.6,
+      32.9
+     ],
+     "accounts": 72
+    },
+    "ranged_only": {
+     "num": 39,
+     "den": 164,
+     "pct": 23.8,
+     "ci": [
+      17.0,
+      31.0
+     ],
+     "accounts": 72
+    },
+    "left_alone_never_acted": {
+     "num": 51,
+     "den": 164,
+     "pct": 31.1,
+     "ci": [
+      23.7,
+      38.9
+     ],
+     "accounts": 72
+    },
+    "killed_by_hero": {
+     "num": 103,
+     "den": 164,
+     "pct": 62.8,
+     "ci": [
+      54.6,
+      70.9
+     ],
+     "accounts": 72
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 12,
+     "den": 164,
+     "pct": 7.3,
+     "ci": [
+      4.0,
+      11.2
+     ],
+     "accounts": 72
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 164,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 72
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "acid blob": {
+   "strong": {
+    "melee": {
+     "num": 205,
+     "den": 623,
+     "pct": 32.9,
+     "ci": [
+      26.7,
+      39.0
+     ],
+     "accounts": 109
+    },
+    "melee_exposed": {
+     "num": 201,
+     "den": 623,
+     "pct": 32.3,
+     "ci": [
+      26.2,
+      38.2
+     ],
+     "accounts": 109
+    },
+    "ranged_any": {
+     "num": 45,
+     "den": 623,
+     "pct": 7.2,
+     "ci": [
+      5.5,
+      9.3
+     ],
+     "accounts": 109
+    },
+    "ranged_only": {
+     "num": 43,
+     "den": 623,
+     "pct": 6.9,
+     "ci": [
+      5.2,
+      9.0
+     ],
+     "accounts": 109
+    },
+    "left_alone_never_acted": {
+     "num": 375,
+     "den": 623,
+     "pct": 60.2,
+     "ci": [
+      53.4,
+      66.7
+     ],
+     "accounts": 109
+    },
+    "killed_by_hero": {
+     "num": 242,
+     "den": 623,
+     "pct": 38.8,
+     "ci": [
+      32.4,
+      45.3
+     ],
+     "accounts": 109
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 41,
+     "den": 623,
+     "pct": 6.6,
+     "ci": [
+      4.7,
+      8.9
+     ],
+     "accounts": 109
+    },
+    "hurt_by_passive": {
+     "num": 111,
+     "den": 623,
+     "pct": 17.8,
+     "ci": [
+      14.3,
+      20.9
+     ],
+     "accounts": 109
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 115,
+     "den": 352,
+     "pct": 32.7,
+     "ci": [
+      27.8,
+      38.2
+     ],
+     "accounts": 109
+    },
+    "melee_exposed": {
+     "num": 110,
+     "den": 352,
+     "pct": 31.2,
+     "ci": [
+      26.5,
+      36.5
+     ],
+     "accounts": 109
+    },
+    "ranged_any": {
+     "num": 54,
+     "den": 352,
+     "pct": 15.3,
+     "ci": [
+      10.7,
+      20.3
+     ],
+     "accounts": 109
+    },
+    "ranged_only": {
+     "num": 45,
+     "den": 352,
+     "pct": 12.8,
+     "ci": [
+      8.6,
+      17.1
+     ],
+     "accounts": 109
+    },
+    "left_alone_never_acted": {
+     "num": 192,
+     "den": 352,
+     "pct": 54.5,
+     "ci": [
+      48.6,
+      60.5
+     ],
+     "accounts": 109
+    },
+    "killed_by_hero": {
+     "num": 143,
+     "den": 352,
+     "pct": 40.6,
+     "ci": [
+      34.8,
+      46.6
+     ],
+     "accounts": 109
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 32,
+     "den": 352,
+     "pct": 9.1,
+     "ci": [
+      6.1,
+      12.6
+     ],
+     "accounts": 109
+    },
+    "hurt_by_passive": {
+     "num": 59,
+     "den": 352,
+     "pct": 16.8,
+     "ci": [
+      12.9,
+      20.3
+     ],
+     "accounts": 109
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "strong lower",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "spotted jelly": {
+   "strong": {
+    "melee": {
+     "num": 69,
+     "den": 214,
+     "pct": 32.2,
+     "ci": [
+      25.9,
+      39.5
+     ],
+     "accounts": 58
+    },
+    "melee_exposed": {
+     "num": 69,
+     "den": 214,
+     "pct": 32.2,
+     "ci": [
+      25.9,
+      39.5
+     ],
+     "accounts": 58
+    },
+    "ranged_any": {
+     "num": 29,
+     "den": 214,
+     "pct": 13.6,
+     "ci": [
+      8.1,
+      19.5
+     ],
+     "accounts": 58
+    },
+    "ranged_only": {
+     "num": 21,
+     "den": 214,
+     "pct": 9.8,
+     "ci": [
+      4.7,
+      15.5
+     ],
+     "accounts": 58
+    },
+    "left_alone_never_acted": {
+     "num": 122,
+     "den": 214,
+     "pct": 57.0,
+     "ci": [
+      48.4,
+      64.5
+     ],
+     "accounts": 58
+    },
+    "killed_by_hero": {
+     "num": 86,
+     "den": 214,
+     "pct": 40.2,
+     "ci": [
+      32.4,
+      49.1
+     ],
+     "accounts": 58
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 1,
+     "den": 214,
+     "pct": 0.5,
+     "ci": [
+      0.0,
+      1.4
+     ],
+     "accounts": 58
+    },
+    "hurt_by_passive": {
+     "num": 53,
+     "den": 214,
+     "pct": 24.8,
+     "ci": [
+      18.8,
+      31.9
+     ],
+     "accounts": 58
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 9,
+     "den": 34,
+     "pct": 26.5,
+     "ci": [
+      15.2,
+      38.5
+     ],
+     "accounts": 24
+    },
+    "melee_exposed": {
+     "num": 9,
+     "den": 34,
+     "pct": 26.5,
+     "ci": [
+      15.2,
+      38.5
+     ],
+     "accounts": 24
+    },
+    "ranged_any": {
+     "num": 9,
+     "den": 34,
+     "pct": 26.5,
+     "ci": [
+      11.1,
+      41.9
+     ],
+     "accounts": 24
+    },
+    "ranged_only": {
+     "num": 5,
+     "den": 34,
+     "pct": 14.7,
+     "ci": [
+      3.8,
+      25.0
+     ],
+     "accounts": 24
+    },
+    "left_alone_never_acted": {
+     "num": 20,
+     "den": 34,
+     "pct": 58.8,
+     "ci": [
+      43.8,
+      74.2
+     ],
+     "accounts": 24
+    },
+    "killed_by_hero": {
+     "num": 11,
+     "den": 34,
+     "pct": 32.4,
+     "ci": [
+      18.2,
+      45.5
+     ],
+     "accounts": 24
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 0,
+     "den": 34,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 24
+    },
+    "hurt_by_passive": {
+     "num": 7,
+     "den": 34,
+     "pct": 20.6,
+     "ci": [
+      10.3,
+      32.3
+     ],
+     "accounts": 24
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "ochre jelly": {
+   "strong": {
+    "melee": {
+     "num": 334,
+     "den": 566,
+     "pct": 59.0,
+     "ci": [
+      52.9,
+      63.9
+     ],
+     "accounts": 97
+    },
+    "melee_exposed": {
+     "num": 334,
+     "den": 566,
+     "pct": 59.0,
+     "ci": [
+      52.9,
+      63.9
+     ],
+     "accounts": 97
+    },
+    "ranged_any": {
+     "num": 56,
+     "den": 566,
+     "pct": 9.9,
+     "ci": [
+      6.9,
+      12.7
+     ],
+     "accounts": 97
+    },
+    "ranged_only": {
+     "num": 42,
+     "den": 566,
+     "pct": 7.4,
+     "ci": [
+      4.8,
+      10.1
+     ],
+     "accounts": 97
+    },
+    "left_alone_never_acted": {
+     "num": 186,
+     "den": 566,
+     "pct": 32.9,
+     "ci": [
+      27.7,
+      39.3
+     ],
+     "accounts": 97
+    },
+    "killed_by_hero": {
+     "num": 353,
+     "den": 566,
+     "pct": 62.4,
+     "ci": [
+      56.1,
+      67.4
+     ],
+     "accounts": 97
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 24,
+     "den": 566,
+     "pct": 4.2,
+     "ci": [
+      2.8,
+      6.0
+     ],
+     "accounts": 97
+    },
+    "hurt_by_passive": {
+     "num": 276,
+     "den": 566,
+     "pct": 48.8,
+     "ci": [
+      43.4,
+      53.8
+     ],
+     "accounts": 97
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 8,
+     "den": 15,
+     "pct": 53.3,
+     "ci": [
+      30.8,
+      73.3
+     ],
+     "accounts": 13
+    },
+    "melee_exposed": {
+     "num": 8,
+     "den": 15,
+     "pct": 53.3,
+     "ci": [
+      30.8,
+      73.3
+     ],
+     "accounts": 13
+    },
+    "ranged_any": {
+     "num": 3,
+     "den": 15,
+     "pct": 20.0,
+     "ci": [
+      5.9,
+      38.5
+     ],
+     "accounts": 13
+    },
+    "ranged_only": {
+     "num": 3,
+     "den": 15,
+     "pct": 20.0,
+     "ci": [
+      5.9,
+      38.5
+     ],
+     "accounts": 13
+    },
+    "left_alone_never_acted": {
+     "num": 4,
+     "den": 15,
+     "pct": 26.7,
+     "ci": [
+      7.1,
+      50.0
+     ],
+     "accounts": 13
+    },
+    "killed_by_hero": {
+     "num": 9,
+     "den": 15,
+     "pct": 60.0,
+     "ci": [
+      42.1,
+      78.6
+     ],
+     "accounts": 13
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 0,
+     "den": 15,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 13
+    },
+    "hurt_by_passive": {
+     "num": 4,
+     "den": 15,
+     "pct": 26.7,
+     "ci": [
+      6.7,
+      50.0
+     ],
+     "accounts": 13
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "strong higher",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "gas spore": {
+   "strong": {
+    "melee": {
+     "num": 103,
+     "den": 301,
+     "pct": 34.2,
+     "ci": [
+      25.5,
+      45.3
+     ],
+     "accounts": 68
+    },
+    "melee_exposed": {
+     "num": 98,
+     "den": 301,
+     "pct": 32.6,
+     "ci": [
+      23.9,
+      43.4
+     ],
+     "accounts": 68
+    },
+    "ranged_any": {
+     "num": 71,
+     "den": 301,
+     "pct": 23.6,
+     "ci": [
+      17.7,
+      29.4
+     ],
+     "accounts": 68
+    },
+    "ranged_only": {
+     "num": 67,
+     "den": 301,
+     "pct": 22.3,
+     "ci": [
+      16.3,
+      27.8
+     ],
+     "accounts": 68
+    },
+    "left_alone_never_acted": {
+     "num": 126,
+     "den": 301,
+     "pct": 41.9,
+     "ci": [
+      28.8,
+      53.1
+     ],
+     "accounts": 68
+    },
+    "killed_by_hero": {
+     "num": 165,
+     "den": 301,
+     "pct": 54.8,
+     "ci": [
+      44.0,
+      67.5
+     ],
+     "accounts": 68
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 9,
+     "den": 301,
+     "pct": 3.0,
+     "ci": [
+      1.5,
+      4.8
+     ],
+     "accounts": 68
+    },
+    "hurt_by_passive": {
+     "num": 89,
+     "den": 301,
+     "pct": 29.6,
+     "ci": [
+      22.3,
+      39.5
+     ],
+     "accounts": 68
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 67,
+     "den": 165,
+     "pct": 40.6,
+     "ci": [
+      32.9,
+      47.9
+     ],
+     "accounts": 78
+    },
+    "melee_exposed": {
+     "num": 61,
+     "den": 165,
+     "pct": 37.0,
+     "ci": [
+      29.1,
+      44.2
+     ],
+     "accounts": 78
+    },
+    "ranged_any": {
+     "num": 44,
+     "den": 165,
+     "pct": 26.7,
+     "ci": [
+      19.9,
+      34.1
+     ],
+     "accounts": 78
+    },
+    "ranged_only": {
+     "num": 43,
+     "den": 165,
+     "pct": 26.1,
+     "ci": [
+      19.4,
+      33.3
+     ],
+     "accounts": 78
+    },
+    "left_alone_never_acted": {
+     "num": 53,
+     "den": 165,
+     "pct": 32.1,
+     "ci": [
+      26.1,
+      38.9
+     ],
+     "accounts": 78
+    },
+    "killed_by_hero": {
+     "num": 104,
+     "den": 165,
+     "pct": 63.0,
+     "ci": [
+      55.7,
+      69.4
+     ],
+     "accounts": 78
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 10,
+     "den": 165,
+     "pct": 6.1,
+     "ci": [
+      3.4,
+      9.1
+     ],
+     "accounts": 78
+    },
+    "hurt_by_passive": {
+     "num": 63,
+     "den": 165,
+     "pct": 38.2,
+     "ci": [
+      30.7,
+      45.8
+     ],
+     "accounts": 78
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "cockatrice": {
+   "strong": {
+    "melee": {
+     "num": 741,
+     "den": 1096,
+     "pct": 67.6,
+     "ci": [
+      62.3,
+      72.2
+     ],
+     "accounts": 123
+    },
+    "melee_exposed": {
+     "num": 741,
+     "den": 1096,
+     "pct": 67.6,
+     "ci": [
+      62.3,
+      72.2
+     ],
+     "accounts": 123
+    },
+    "ranged_any": {
+     "num": 231,
+     "den": 1096,
+     "pct": 21.1,
+     "ci": [
+      16.3,
+      26.1
+     ],
+     "accounts": 123
+    },
+    "ranged_only": {
+     "num": 181,
+     "den": 1096,
+     "pct": 16.5,
+     "ci": [
+      12.2,
+      21.1
+     ],
+     "accounts": 123
+    },
+    "left_alone_never_acted": {
+     "num": 173,
+     "den": 1096,
+     "pct": 15.8,
+     "ci": [
+      12.1,
+      19.3
+     ],
+     "accounts": 123
+    },
+    "killed_by_hero": {
+     "num": 897,
+     "den": 1096,
+     "pct": 81.8,
+     "ci": [
+      78.4,
+      85.5
+     ],
+     "accounts": 123
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 7,
+     "den": 1096,
+     "pct": 0.6,
+     "ci": [
+      0.2,
+      1.1
+     ],
+     "accounts": 123
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 1096,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 123
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 43,
+     "den": 75,
+     "pct": 57.3,
+     "ci": [
+      44.3,
+      71.0
+     ],
+     "accounts": 32
+    },
+    "melee_exposed": {
+     "num": 43,
+     "den": 75,
+     "pct": 57.3,
+     "ci": [
+      44.3,
+      71.0
+     ],
+     "accounts": 32
+    },
+    "ranged_any": {
+     "num": 16,
+     "den": 75,
+     "pct": 21.3,
+     "ci": [
+      12.4,
+      33.8
+     ],
+     "accounts": 32
+    },
+    "ranged_only": {
+     "num": 14,
+     "den": 75,
+     "pct": 18.7,
+     "ci": [
+      10.8,
+      30.3
+     ],
+     "accounts": 32
+    },
+    "left_alone_never_acted": {
+     "num": 16,
+     "den": 75,
+     "pct": 21.3,
+     "ci": [
+      7.1,
+      35.6
+     ],
+     "accounts": 32
+    },
+    "killed_by_hero": {
+     "num": 50,
+     "den": 75,
+     "pct": 66.7,
+     "ci": [
+      54.8,
+      82.8
+     ],
+     "accounts": 32
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 0,
+     "den": 75,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 32
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 75,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 32
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "strong higher",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "chickatrice": {
+   "strong": {
+    "melee": {
+     "num": 170,
+     "den": 576,
+     "pct": 29.5,
+     "ci": [
+      24.1,
+      37.2
+     ],
+     "accounts": 86
+    },
+    "melee_exposed": {
+     "num": 170,
+     "den": 576,
+     "pct": 29.5,
+     "ci": [
+      24.1,
+      37.2
+     ],
+     "accounts": 86
+    },
+    "ranged_any": {
+     "num": 46,
+     "den": 576,
+     "pct": 8.0,
+     "ci": [
+      5.5,
+      10.8
+     ],
+     "accounts": 86
+    },
+    "ranged_only": {
+     "num": 37,
+     "den": 576,
+     "pct": 6.4,
+     "ci": [
+      4.5,
+      8.8
+     ],
+     "accounts": 86
+    },
+    "left_alone_never_acted": {
+     "num": 369,
+     "den": 576,
+     "pct": 64.1,
+     "ci": [
+      55.5,
+      70.2
+     ],
+     "accounts": 86
+    },
+    "killed_by_hero": {
+     "num": 203,
+     "den": 576,
+     "pct": 35.2,
+     "ci": [
+      29.1,
+      43.4
+     ],
+     "accounts": 86
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 1,
+     "den": 576,
+     "pct": 0.2,
+     "ci": [
+      0.0,
+      0.5
+     ],
+     "accounts": 86
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 576,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 86
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 6,
+     "den": 53,
+     "pct": 11.3,
+     "ci": [
+      4.0,
+      33.3
+     ],
+     "accounts": 18
+    },
+    "melee_exposed": {
+     "num": 6,
+     "den": 53,
+     "pct": 11.3,
+     "ci": [
+      4.0,
+      33.3
+     ],
+     "accounts": 18
+    },
+    "ranged_any": {
+     "num": 5,
+     "den": 53,
+     "pct": 9.4,
+     "ci": [
+      2.2,
+      27.3
+     ],
+     "accounts": 18
+    },
+    "ranged_only": {
+     "num": 4,
+     "den": 53,
+     "pct": 7.5,
+     "ci": [
+      1.1,
+      23.1
+     ],
+     "accounts": 18
+    },
+    "left_alone_never_acted": {
+     "num": 43,
+     "den": 53,
+     "pct": 81.1,
+     "ci": [
+      51.5,
+      91.9
+     ],
+     "accounts": 18
+    },
+    "killed_by_hero": {
+     "num": 10,
+     "den": 53,
+     "pct": 18.9,
+     "ci": [
+      8.1,
+      50.0
+     ],
+     "accounts": 18
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 0,
+     "den": 53,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 18
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 53,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 18
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "lichen": {
+   "strong": {
+    "melee": {
+     "num": 798,
+     "den": 928,
+     "pct": 86.0,
+     "ci": [
+      81.8,
+      89.0
+     ],
+     "accounts": 117
+    },
+    "melee_exposed": {
+     "num": 84,
+     "den": 928,
+     "pct": 9.1,
+     "ci": [
+      7.2,
+      11.4
+     ],
+     "accounts": 117
+    },
+    "ranged_any": {
+     "num": 41,
+     "den": 928,
+     "pct": 4.4,
+     "ci": [
+      3.0,
+      6.0
+     ],
+     "accounts": 117
+    },
+    "ranged_only": {
+     "num": 39,
+     "den": 928,
+     "pct": 4.2,
+     "ci": [
+      3.0,
+      5.8
+     ],
+     "accounts": 117
+    },
+    "left_alone_never_acted": {
+     "num": 91,
+     "den": 928,
+     "pct": 9.8,
+     "ci": [
+      6.9,
+      13.9
+     ],
+     "accounts": 117
+    },
+    "killed_by_hero": {
+     "num": 819,
+     "den": 928,
+     "pct": 88.3,
+     "ci": [
+      84.0,
+      91.4
+     ],
+     "accounts": 117
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 58,
+     "den": 928,
+     "pct": 6.2,
+     "ci": [
+      4.2,
+      9.3
+     ],
+     "accounts": 117
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 928,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 117
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 702,
+     "den": 803,
+     "pct": 87.4,
+     "ci": [
+      84.1,
+      90.4
+     ],
+     "accounts": 141
+    },
+    "melee_exposed": {
+     "num": 142,
+     "den": 803,
+     "pct": 17.7,
+     "ci": [
+      14.1,
+      21.6
+     ],
+     "accounts": 141
+    },
+    "ranged_any": {
+     "num": 32,
+     "den": 803,
+     "pct": 4.0,
+     "ci": [
+      2.4,
+      5.9
+     ],
+     "accounts": 141
+    },
+    "ranged_only": {
+     "num": 30,
+     "den": 803,
+     "pct": 3.7,
+     "ci": [
+      2.2,
+      5.6
+     ],
+     "accounts": 141
+    },
+    "left_alone_never_acted": {
+     "num": 71,
+     "den": 803,
+     "pct": 8.8,
+     "ci": [
+      6.3,
+      11.5
+     ],
+     "accounts": 141
+    },
+    "killed_by_hero": {
+     "num": 694,
+     "den": 803,
+     "pct": 86.4,
+     "ci": [
+      82.9,
+      89.5
+     ],
+     "accounts": 141
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 65,
+     "den": 803,
+     "pct": 8.1,
+     "ci": [
+      5.8,
+      10.8
+     ],
+     "accounts": 141
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 803,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 141
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "strong lower",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "NOT DIFFERENT",
+    "killed_by_hero": "NOT DIFFERENT",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  },
+  "violet fungus": {
+   "strong": {
+    "melee": {
+     "num": 266,
+     "den": 297,
+     "pct": 89.6,
+     "ci": [
+      86.7,
+      92.2
+     ],
+     "accounts": 76
+    },
+    "melee_exposed": {
+     "num": 156,
+     "den": 297,
+     "pct": 52.5,
+     "ci": [
+      45.3,
+      58.2
+     ],
+     "accounts": 76
+    },
+    "ranged_any": {
+     "num": 19,
+     "den": 297,
+     "pct": 6.4,
+     "ci": [
+      4.2,
+      8.5
+     ],
+     "accounts": 76
+    },
+    "ranged_only": {
+     "num": 16,
+     "den": 297,
+     "pct": 5.4,
+     "ci": [
+      3.2,
+      8.0
+     ],
+     "accounts": 76
+    },
+    "left_alone_never_acted": {
+     "num": 15,
+     "den": 297,
+     "pct": 5.1,
+     "ci": [
+      3.3,
+      6.9
+     ],
+     "accounts": 76
+    },
+    "killed_by_hero": {
+     "num": 271,
+     "den": 297,
+     "pct": 91.2,
+     "ci": [
+      87.7,
+      94.2
+     ],
+     "accounts": 76
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 14,
+     "den": 297,
+     "pct": 4.7,
+     "ci": [
+      2.4,
+      7.5
+     ],
+     "accounts": 76
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 297,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 76
+    }
+   },
+   "ordinary": {
+    "melee": {
+     "num": 60,
+     "den": 75,
+     "pct": 80.0,
+     "ci": [
+      71.8,
+      87.3
+     ],
+     "accounts": 50
+    },
+    "melee_exposed": {
+     "num": 51,
+     "den": 75,
+     "pct": 68.0,
+     "ci": [
+      57.7,
+      77.6
+     ],
+     "accounts": 50
+    },
+    "ranged_any": {
+     "num": 5,
+     "den": 75,
+     "pct": 6.7,
+     "ci": [
+      2.5,
+      12.0
+     ],
+     "accounts": 50
+    },
+    "ranged_only": {
+     "num": 5,
+     "den": 75,
+     "pct": 6.7,
+     "ci": [
+      2.5,
+      12.0
+     ],
+     "accounts": 50
+    },
+    "left_alone_never_acted": {
+     "num": 10,
+     "den": 75,
+     "pct": 13.3,
+     "ci": [
+      7.1,
+      20.7
+     ],
+     "accounts": 50
+    },
+    "killed_by_hero": {
+     "num": 58,
+     "den": 75,
+     "pct": 77.3,
+     "ci": [
+      66.7,
+      86.6
+     ],
+     "accounts": 50
+    },
+    "killed_by_pet_or_other_only": {
+     "num": 7,
+     "den": 75,
+     "pct": 9.3,
+     "ci": [
+      4.0,
+      16.1
+     ],
+     "accounts": 50
+    },
+    "hurt_by_passive": {
+     "num": 0,
+     "den": 75,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 50
+    }
+   },
+   "verdict": {
+    "melee": "NOT DIFFERENT",
+    "melee_exposed": "NOT DIFFERENT",
+    "ranged_any": "NOT DIFFERENT",
+    "ranged_only": "NOT DIFFERENT",
+    "left_alone_never_acted": "strong lower",
+    "killed_by_hero": "strong higher",
+    "killed_by_pet_or_other_only": "NOT DIFFERENT",
+    "hurt_by_passive": "NOT DIFFERENT"
+   }
+  }
+ },
+ "q3_passive_cost": {
+  "floating eye": {
+   "strong": {
+    "exposing_blows": 199,
+    "harmful_per_blow": {
+     "num": 33,
+     "den": 199,
+     "pct": 16.6,
+     "ci": [
+      9.9,
+      29.8
+     ],
+     "accounts": 131
+    },
+    "exposed_encounters": 170,
+    "hurt_share_of_exposed": {
+     "num": 32,
+     "den": 170,
+     "pct": 18.8,
+     "ci": [
+      10.8,
+      33.9
+     ],
+     "accounts": 46
+    },
+    "harmful_events": 33,
+    "events_by_effect": {
+     "frozen": 33,
+     "reflected": 47,
+     "stiffen": 13
+    },
+    "alive_melee_hits": 199,
+    "hp_loss_median": 0,
+    "hp_loss_mean": 0.0,
+    "hp_loss_max": 0,
+    "hp_loss_n": 33,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 99,
+    "harmful_per_blow": {
+     "num": 51,
+     "den": 99,
+     "pct": 51.5,
+     "ci": [
+      38.7,
+      70.4
+     ],
+     "accounts": 110
+    },
+    "exposed_encounters": 78,
+    "hurt_share_of_exposed": {
+     "num": 42,
+     "den": 78,
+     "pct": 53.8,
+     "ci": [
+      43.7,
+      64.8
+     ],
+     "accounts": 49
+    },
+    "harmful_events": 51,
+    "events_by_effect": {
+     "frozen": 51,
+     "reflected": 8,
+     "stiffen": 15
+    },
+    "alive_melee_hits": 99,
+    "hp_loss_median": 0,
+    "hp_loss_mean": 0.1,
+    "hp_loss_max": 3,
+    "hp_loss_n": 51,
+    "deaths_within_window": [
+     {
+      "game": "schoen",
+      "role": "Val",
+      "eff": "frozen",
+      "dt": 37,
+      "txt": "You die...",
+      "xlog": "killed by a scorpion",
+      "dlvl": 4,
+      "xl": 10
+     },
+     {
+      "game": "baika",
+      "role": "Val",
+      "eff": "frozen",
+      "dt": 30,
+      "txt": "You die...",
+      "xlog": "killed by a housecat",
+      "dlvl": 6,
+      "xl": 7
+     },
+     {
+      "game": "spunkinho",
+      "role": "Ran",
+      "eff": "frozen",
+      "dt": 32,
+      "txt": "You die...",
+      "xlog": "killed by a rock troll",
+      "dlvl": 10,
+      "xl": 8
+     },
+     {
+      "game": "TTT5",
+      "role": "Wiz",
+      "eff": "frozen",
+      "dt": 5,
+      "txt": "You die...",
+      "xlog": "killed by a wolf",
+      "dlvl": 6,
+      "xl": 8
+     },
+     {
+      "game": "Oo007",
+      "role": "Val",
+      "eff": "frozen",
+      "dt": 38,
+      "txt": "You die...",
+      "xlog": "killed by a killer bee",
+      "dlvl": 5,
+      "xl": 7
+     }
+    ]
+   }
+  },
+  "blue jelly": {
+   "strong": {
+    "exposing_blows": 160,
+    "harmful_per_blow": {
+     "num": 18,
+     "den": 160,
+     "pct": 11.2,
+     "ci": [
+      5.1,
+      19.6
+     ],
+     "accounts": 75
+    },
+    "exposed_encounters": 112,
+    "hurt_share_of_exposed": {
+     "num": 12,
+     "den": 112,
+     "pct": 10.7,
+     "ci": [
+      5.7,
+      18.5
+     ],
+     "accounts": 44
+    },
+    "harmful_events": 18,
+    "events_by_effect": {
+     "cold": 18,
+     "chill_resisted": 108
+    },
+    "alive_melee_hits": 160,
+    "hp_loss_median": 14.5,
+    "hp_loss_mean": 14.8,
+    "hp_loss_max": 56,
+    "hp_loss_n": 18,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 62,
+    "harmful_per_blow": {
+     "num": 25,
+     "den": 62,
+     "pct": 40.3,
+     "ci": [
+      17.5,
+      53.5
+     ],
+     "accounts": 43
+    },
+    "exposed_encounters": 27,
+    "hurt_share_of_exposed": {
+     "num": 9,
+     "den": 27,
+     "pct": 33.3,
+     "ci": [
+      17.4,
+      47.4
+     ],
+     "accounts": 18
+    },
+    "harmful_events": 25,
+    "events_by_effect": {
+     "chill_resisted": 26,
+     "cold": 25
+    },
+    "alive_melee_hits": 62,
+    "hp_loss_median": 21,
+    "hp_loss_mean": 19.7,
+    "hp_loss_max": 49,
+    "hp_loss_n": 25,
+    "deaths_within_window": [
+     {
+      "game": "Squidlow",
+      "role": "Arc",
+      "eff": "cold",
+      "dt": 4,
+      "txt": "You die...",
+      "xlog": "killed by a blue jelly",
+      "dlvl": 4,
+      "xl": 7
+     },
+     {
+      "game": "emmmm",
+      "role": "Mon",
+      "eff": "cold",
+      "dt": 0,
+      "txt": "You die...",
+      "xlog": "killed by a blue jelly",
+      "dlvl": 14,
+      "xl": 10
+     }
+    ]
+   }
+  },
+  "brown mold": {
+   "strong": {
+    "exposing_blows": 16,
+    "harmful_per_blow": {
+     "num": 7,
+     "den": 16,
+     "pct": 43.8,
+     "ci": [
+      23.5,
+      70.0
+     ],
+     "accounts": 82
+    },
+    "exposed_encounters": 14,
+    "hurt_share_of_exposed": {
+     "num": 6,
+     "den": 14,
+     "pct": 42.9,
+     "ci": [
+      23.1,
+      64.3
+     ],
+     "accounts": 11
+    },
+    "harmful_events": 7,
+    "events_by_effect": {
+     "chill_resisted": 8,
+     "cold": 7
+    },
+    "alive_melee_hits": 16,
+    "hp_loss_median": 6,
+    "hp_loss_mean": 6.0,
+    "hp_loss_max": 16,
+    "hp_loss_n": 7,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 30,
+    "harmful_per_blow": {
+     "num": 27,
+     "den": 30,
+     "pct": 90.0,
+     "ci": [
+      66.7,
+      117.4
+     ],
+     "accounts": 82
+    },
+    "exposed_encounters": 24,
+    "hurt_share_of_exposed": {
+     "num": 18,
+     "den": 24,
+     "pct": 75.0,
+     "ci": [
+      62.5,
+      88.0
+     ],
+     "accounts": 18
+    },
+    "harmful_events": 27,
+    "events_by_effect": {
+     "cold": 27,
+     "chill_resisted": 5
+    },
+    "alive_melee_hits": 30,
+    "hp_loss_median": 5,
+    "hp_loss_mean": 4.9,
+    "hp_loss_max": 17,
+    "hp_loss_n": 27,
+    "deaths_within_window": []
+   }
+  },
+  "yellow mold": {
+   "strong": {
+    "exposing_blows": 38,
+    "harmful_per_blow": {
+     "num": 44,
+     "den": 38,
+     "pct": 115.8,
+     "ci": [
+      77.3,
+      155.0
+     ],
+     "accounts": 84
+    },
+    "exposed_encounters": 31,
+    "hurt_share_of_exposed": {
+     "num": 20,
+     "den": 31,
+     "pct": 64.5,
+     "ci": [
+      47.8,
+      80.6
+     ],
+     "accounts": 23
+    },
+    "harmful_events": 44,
+    "events_by_effect": {
+     "stun": 44
+    },
+    "alive_melee_hits": 38,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 56,
+    "harmful_per_blow": {
+     "num": 80,
+     "den": 56,
+     "pct": 142.9,
+     "ci": [
+      124.5,
+      182.9
+     ],
+     "accounts": 91
+    },
+    "exposed_encounters": 35,
+    "hurt_share_of_exposed": {
+     "num": 30,
+     "den": 35,
+     "pct": 85.7,
+     "ci": [
+      75.7,
+      94.1
+     ],
+     "accounts": 25
+    },
+    "harmful_events": 80,
+    "events_by_effect": {
+     "stun": 80
+    },
+    "alive_melee_hits": 56,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  },
+  "green mold": {
+   "strong": {
+    "exposing_blows": 116,
+    "harmful_per_blow": {
+     "num": 62,
+     "den": 116,
+     "pct": 53.4,
+     "ci": [
+      44.3,
+      63.1
+     ],
+     "accounts": 86
+    },
+    "exposed_encounters": 99,
+    "hurt_share_of_exposed": {
+     "num": 52,
+     "den": 99,
+     "pct": 52.5,
+     "ci": [
+      42.2,
+      63.4
+     ],
+     "accounts": 43
+    },
+    "harmful_events": 62,
+    "events_by_effect": {
+     "acid": 62
+    },
+    "alive_melee_hits": 21,
+    "hp_loss_median": 4.0,
+    "hp_loss_mean": 3.6,
+    "hp_loss_max": 10,
+    "hp_loss_n": 62,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 95,
+    "harmful_per_blow": {
+     "num": 52,
+     "den": 95,
+     "pct": 54.7,
+     "ci": [
+      46.2,
+      63.2
+     ],
+     "accounts": 86
+    },
+    "exposed_encounters": 68,
+    "hurt_share_of_exposed": {
+     "num": 46,
+     "den": 68,
+     "pct": 67.6,
+     "ci": [
+      57.6,
+      77.0
+     ],
+     "accounts": 42
+    },
+    "harmful_events": 52,
+    "events_by_effect": {
+     "acid": 52
+    },
+    "alive_melee_hits": 32,
+    "hp_loss_median": 3.0,
+    "hp_loss_mean": 3.4,
+    "hp_loss_max": 12,
+    "hp_loss_n": 52,
+    "deaths_within_window": []
+   }
+  },
+  "red mold": {
+   "strong": {
+    "exposing_blows": 14,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 14,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 76
+    },
+    "exposed_encounters": 14,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 14,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 9
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 14,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 20,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 20,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 72
+    },
+    "exposed_encounters": 19,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 19,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 18
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 20,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  },
+  "acid blob": {
+   "strong": {
+    "exposing_blows": 226,
+    "harmful_per_blow": {
+     "num": 130,
+     "den": 226,
+     "pct": 57.5,
+     "ci": [
+      51.2,
+      65.2
+     ],
+     "accounts": 109
+    },
+    "exposed_encounters": 201,
+    "hurt_share_of_exposed": {
+     "num": 106,
+     "den": 201,
+     "pct": 52.7,
+     "ci": [
+      46.5,
+      58.8
+     ],
+     "accounts": 58
+    },
+    "harmful_events": 130,
+    "events_by_effect": {
+     "acid": 130
+    },
+    "alive_melee_hits": 26,
+    "hp_loss_median": 3.0,
+    "hp_loss_mean": 3.2,
+    "hp_loss_max": 14,
+    "hp_loss_n": 130,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 148,
+    "harmful_per_blow": {
+     "num": 66,
+     "den": 148,
+     "pct": 44.6,
+     "ci": [
+      38.6,
+      51.8
+     ],
+     "accounts": 109
+    },
+    "exposed_encounters": 110,
+    "hurt_share_of_exposed": {
+     "num": 58,
+     "den": 110,
+     "pct": 52.7,
+     "ci": [
+      44.5,
+      60.9
+     ],
+     "accounts": 65
+    },
+    "harmful_events": 66,
+    "events_by_effect": {
+     "acid": 66
+    },
+    "alive_melee_hits": 53,
+    "hp_loss_median": 3.0,
+    "hp_loss_mean": 3.3,
+    "hp_loss_max": 15,
+    "hp_loss_n": 66,
+    "deaths_within_window": []
+   }
+  },
+  "spotted jelly": {
+   "strong": {
+    "exposing_blows": 123,
+    "harmful_per_blow": {
+     "num": 70,
+     "den": 123,
+     "pct": 56.9,
+     "ci": [
+      49.6,
+      64.5
+     ],
+     "accounts": 58
+    },
+    "exposed_encounters": 69,
+    "hurt_share_of_exposed": {
+     "num": 48,
+     "den": 69,
+     "pct": 69.6,
+     "ci": [
+      59.6,
+      79.1
+     ],
+     "accounts": 23
+    },
+    "harmful_events": 70,
+    "events_by_effect": {
+     "acid": 70
+    },
+    "alive_melee_hits": 64,
+    "hp_loss_median": 30.0,
+    "hp_loss_mean": 34.2,
+    "hp_loss_max": 99,
+    "hp_loss_n": 70,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 13,
+    "harmful_per_blow": {
+     "num": 8,
+     "den": 13,
+     "pct": 61.5,
+     "ci": [
+      40.0,
+      88.9
+     ],
+     "accounts": 24
+    },
+    "exposed_encounters": 9,
+    "hurt_share_of_exposed": {
+     "num": 7,
+     "den": 9,
+     "pct": 77.8,
+     "ci": [
+      55.6,
+      100.0
+     ],
+     "accounts": 9
+    },
+    "harmful_events": 8,
+    "events_by_effect": {
+     "acid": 8
+    },
+    "alive_melee_hits": 9,
+    "hp_loss_median": 23.0,
+    "hp_loss_mean": 17.8,
+    "hp_loss_max": 28,
+    "hp_loss_n": 8,
+    "deaths_within_window": []
+   }
+  },
+  "ochre jelly": {
+   "strong": {
+    "exposing_blows": 716,
+    "harmful_per_blow": {
+     "num": 403,
+     "den": 716,
+     "pct": 56.3,
+     "ci": [
+      52.5,
+      60.1
+     ],
+     "accounts": 97
+    },
+    "exposed_encounters": 334,
+    "hurt_share_of_exposed": {
+     "num": 269,
+     "den": 334,
+     "pct": 80.5,
+     "ci": [
+      74.4,
+      86.6
+     ],
+     "accounts": 78
+    },
+    "harmful_events": 403,
+    "events_by_effect": {
+     "acid": 403
+    },
+    "alive_melee_hits": 406,
+    "hp_loss_median": 14,
+    "hp_loss_mean": 15.7,
+    "hp_loss_max": 56,
+    "hp_loss_n": 403,
+    "deaths_within_window": [
+     {
+      "game": "Hareimo",
+      "role": "Bar",
+      "eff": "acid",
+      "dt": 7,
+      "txt": "You die...",
+      "xlog": "killed by a winged gargoyle",
+      "dlvl": 1,
+      "xl": 30
+     },
+     {
+      "game": "Sathar",
+      "role": "Hea",
+      "eff": "acid",
+      "dt": 2,
+      "txt": "You die...",
+      "xlog": "killed by invisible Orcus",
+      "dlvl": 40,
+      "xl": 21
+     }
+    ]
+   },
+   "ordinary": {
+    "exposing_blows": 17,
+    "harmful_per_blow": {
+     "num": 5,
+     "den": 17,
+     "pct": 29.4,
+     "ci": [
+      7.1,
+      52.4
+     ],
+     "accounts": 13
+    },
+    "exposed_encounters": 8,
+    "hurt_share_of_exposed": {
+     "num": 4,
+     "den": 8,
+     "pct": 50.0,
+     "ci": [
+      14.3,
+      80.0
+     ],
+     "accounts": 7
+    },
+    "harmful_events": 5,
+    "events_by_effect": {
+     "acid": 5
+    },
+    "alive_melee_hits": 11,
+    "hp_loss_median": 12,
+    "hp_loss_mean": 12.6,
+    "hp_loss_max": 20,
+    "hp_loss_n": 5,
+    "deaths_within_window": []
+   }
+  },
+  "gas spore": {
+   "strong": {
+    "exposing_blows": 123,
+    "harmful_per_blow": {
+     "num": 90,
+     "den": 123,
+     "pct": 73.2,
+     "ci": [
+      61.9,
+      85.8
+     ],
+     "accounts": 68
+    },
+    "exposed_encounters": 98,
+    "hurt_share_of_exposed": {
+     "num": 79,
+     "den": 98,
+     "pct": 80.6,
+     "ci": [
+      67.4,
+      94.7
+     ],
+     "accounts": 38
+    },
+    "harmful_events": 90,
+    "events_by_effect": {
+     "explosion": 90
+    },
+    "alive_melee_hits": 25,
+    "hp_loss_median": 8.0,
+    "hp_loss_mean": 7.2,
+    "hp_loss_max": 24,
+    "hp_loss_n": 90,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 82,
+    "harmful_per_blow": {
+     "num": 65,
+     "den": 82,
+     "pct": 79.3,
+     "ci": [
+      69.1,
+      90.9
+     ],
+     "accounts": 78
+    },
+    "exposed_encounters": 61,
+    "hurt_share_of_exposed": {
+     "num": 58,
+     "den": 61,
+     "pct": 95.1,
+     "ci": [
+      90.0,
+      100.0
+     ],
+     "accounts": 38
+    },
+    "harmful_events": 65,
+    "events_by_effect": {
+     "explosion": 65
+    },
+    "alive_melee_hits": 21,
+    "hp_loss_median": 0,
+    "hp_loss_mean": 6.1,
+    "hp_loss_max": 21,
+    "hp_loss_n": 65,
+    "deaths_within_window": []
+   }
+  },
+  "cockatrice": {
+   "strong": {
+    "exposing_blows": 1571,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 1571,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 123
+    },
+    "exposed_encounters": 741,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 741,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 111
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 873,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 97,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 97,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 32
+    },
+    "exposed_encounters": 43,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 43,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 23
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 61,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  },
+  "chickatrice": {
+   "strong": {
+    "exposing_blows": 351,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 351,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 86
+    },
+    "exposed_encounters": 170,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 170,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 59
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 190,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 15,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 15,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 18
+    },
+    "exposed_encounters": 6,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 6,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 6
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 10,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  },
+  "lichen": {
+   "strong": {
+    "exposing_blows": 93,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 93,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 117
+    },
+    "exposed_encounters": 84,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 84,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 41
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 93,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 203,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 203,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 141
+    },
+    "exposed_encounters": 142,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 142,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 58
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 203,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  },
+  "violet fungus": {
+   "strong": {
+    "exposing_blows": 241,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 241,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 76
+    },
+    "exposed_encounters": 156,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 156,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 51
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 241,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   },
+   "ordinary": {
+    "exposing_blows": 118,
+    "harmful_per_blow": {
+     "num": 0,
+     "den": 118,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 50
+    },
+    "exposed_encounters": 51,
+    "hurt_share_of_exposed": {
+     "num": 0,
+     "den": 51,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "accounts": 38
+    },
+    "harmful_events": 0,
+    "events_by_effect": {},
+    "alive_melee_hits": 118,
+    "hp_loss_median": null,
+    "hp_loss_mean": null,
+    "hp_loss_max": null,
+    "hp_loss_n": 0,
+    "deaths_within_window": []
+   }
+  }
+ },
+ "q4_floating_eye": {
+  "strong": {
+   "encounters": 1118,
+   "attacked_in_melee": {
+    "num": 438,
+    "den": 1118,
+    "pct": 39.2,
+    "ci": [
+     31.0,
+     47.3
+    ],
+    "accounts": 131
+   },
+   "exposed_by_melee_hit": 170,
+   "exposed_blind_melee_only": {
+    "num": 55,
+    "den": 170,
+    "pct": 32.4,
+    "ci": [
+     14.8,
+     43.6
+    ],
+    "accounts": 46
+   },
+   "when_sighted_frozen": {
+    "num": 32,
+    "den": 115,
+    "pct": 27.8,
+    "ci": [
+     17.6,
+     42.9
+    ],
+    "accounts": 37
+   },
+   "when_sighted_stiffen_free_action": {
+    "num": 11,
+    "den": 115,
+    "pct": 9.6,
+    "ci": [
+     0.9,
+     18.3
+    ],
+    "accounts": 37
+   },
+   "when_sighted_reflected": {
+    "num": 41,
+    "den": 115,
+    "pct": 35.7,
+    "ci": [
+     25.4,
+     46.5
+    ],
+    "accounts": 37
+   },
+   "when_sighted_nothing": {
+    "num": 31,
+    "den": 115,
+    "pct": 27.0,
+    "ci": [
+     21.5,
+     32.2
+    ],
+    "accounts": 37
+   },
+   "when_blind_frozen": {
+    "num": 0,
+    "den": 55,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 14
+   },
+   "kills": 674,
+   "kill_melee_sighted": {
+    "num": 305,
+    "den": 674,
+    "pct": 45.3,
+    "ci": [
+     38.8,
+     50.3
+    ],
+    "accounts": 106
+   },
+   "kill_melee_blind": {
+    "num": 95,
+    "den": 674,
+    "pct": 14.1,
+    "ci": [
+     7.2,
+     19.3
+    ],
+    "accounts": 106
+   },
+   "kill_ranged": {
+    "num": 274,
+    "den": 674,
+    "pct": 40.7,
+    "ci": [
+     32.8,
+     50.3
+    ],
+    "accounts": 106
+   },
+   "kill_ranged_by_mode": {
+    "shoot": 52,
+    "throw": 74,
+    "zap": 32,
+    "fire": 82,
+    "cast": 34
+   },
+   "frozen_durations": {
+    "n": 17,
+    "median": 94,
+    "max": 235,
+    "share_over_100": 41.2,
+    "quartiles": [
+     55.5,
+     167.5
+    ]
+   },
+   "hits_per_trigger": null,
+   "melee_one_blow_kill": {
+    "num": 271,
+    "den": 438,
+    "pct": 61.9,
+    "ci": [
+     56.9,
+     69.7
+    ],
+    "accounts": 89
+   },
+   "melee_took_alive_hit": {
+    "num": 160,
+    "den": 438,
+    "pct": 36.5,
+    "ci": [
+     29.2,
+     41.4
+    ],
+    "accounts": 89
+   },
+   "blind_exposed_named_telepathy": {
+    "num": 55,
+    "den": 55,
+    "pct": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "accounts": 14
+   },
+   "blind_exposed_with_blindfold_worn_within_150_turns": {
+    "num": 32,
+    "den": 55,
+    "pct": 58.2,
+    "ci": null
+   },
+   "alive_hits_total": 199,
+   "triggers": 93,
+   "frozen_deaths": []
+  },
+  "ordinary": {
+   "encounters": 559,
+   "attacked_in_melee": {
+    "num": 151,
+    "den": 559,
+    "pct": 27.0,
+    "ci": [
+     22.8,
+     31.8
+    ],
+    "accounts": 110
+   },
+   "exposed_by_melee_hit": 78,
+   "exposed_blind_melee_only": {
+    "num": 11,
+    "den": 78,
+    "pct": 14.1,
+    "ci": [
+     6.7,
+     23.2
+    ],
+    "accounts": 49
+   },
+   "when_sighted_frozen": {
+    "num": 42,
+    "den": 67,
+    "pct": 62.7,
+    "ci": [
+     52.1,
+     74.6
+    ],
+    "accounts": 42
+   },
+   "when_sighted_stiffen_free_action": {
+    "num": 6,
+    "den": 67,
+    "pct": 9.0,
+    "ci": [
+     2.5,
+     18.2
+    ],
+    "accounts": 42
+   },
+   "when_sighted_reflected": {
+    "num": 7,
+    "den": 67,
+    "pct": 10.4,
+    "ci": [
+     1.6,
+     20.3
+    ],
+    "accounts": 42
+   },
+   "when_sighted_nothing": {
+    "num": 12,
+    "den": 67,
+    "pct": 17.9,
+    "ci": [
+     10.1,
+     26.6
+    ],
+    "accounts": 42
+   },
+   "when_blind_frozen": {
+    "num": 0,
+    "den": 11,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 8
+   },
+   "kills": 315,
+   "kill_melee_sighted": {
+    "num": 86,
+    "den": 315,
+    "pct": 27.3,
+    "ci": [
+     20.2,
+     34.7
+    ],
+    "accounts": 93
+   },
+   "kill_melee_blind": {
+    "num": 19,
+    "den": 315,
+    "pct": 6.0,
+    "ci": [
+     3.0,
+     9.6
+    ],
+    "accounts": 93
+   },
+   "kill_ranged": {
+    "num": 210,
+    "den": 315,
+    "pct": 66.7,
+    "ci": [
+     59.2,
+     73.9
+    ],
+    "accounts": 93
+   },
+   "kill_ranged_by_mode": {
+    "fire": 49,
+    "shoot": 29,
+    "cast": 81,
+    "throw": 44,
+    "zap": 7
+   },
+   "frozen_durations": {
+    "n": 16,
+    "median": 118.5,
+    "max": 229,
+    "share_over_100": 56.2,
+    "quartiles": [
+     61.5,
+     139.75
+    ]
+   },
+   "hits_per_trigger": null,
+   "melee_one_blow_kill": {
+    "num": 75,
+    "den": 151,
+    "pct": 49.7,
+    "ci": [
+     40.2,
+     58.8
+    ],
+    "accounts": 68
+   },
+   "melee_took_alive_hit": {
+    "num": 66,
+    "den": 151,
+    "pct": 43.7,
+    "ci": [
+     35.4,
+     52.6
+    ],
+    "accounts": 68
+   },
+   "blind_exposed_named_telepathy": {
+    "num": 11,
+    "den": 11,
+    "pct": 100.0,
+    "ci": [
+     100.0,
+     100.0
+    ],
+    "accounts": 8
+   },
+   "blind_exposed_with_blindfold_worn_within_150_turns": {
+    "num": 6,
+    "den": 11,
+    "pct": 54.5,
+    "ci": null
+   },
+   "alive_hits_total": 99,
+   "triggers": 74,
+   "frozen_deaths": [
+    {
+     "game": "schoen",
+     "dt": 37,
+     "txt": "You die...",
+     "xlog": "killed by a scorpion"
+    },
+    {
+     "game": "baika",
+     "dt": 30,
+     "txt": "You die...",
+     "xlog": "killed by a housecat"
+    },
+    {
+     "game": "spunkinho",
+     "dt": 32,
+     "txt": "You die...",
+     "xlog": "killed by a rock troll"
+    },
+    {
+     "game": "TTT5",
+     "dt": 5,
+     "txt": "You die...",
+     "xlog": "killed by a wolf"
+    },
+    {
+     "game": "Oo007",
+     "dt": 38,
+     "txt": "You die...",
+     "xlog": "killed by a killer bee"
+    }
+   ]
+  }
+ },
+ "q5_cockatrice": {
+  "strong": {
+   "encounters": 1672,
+   "melee": 911,
+   "share_melee": {
+    "num": 911,
+    "den": 1672,
+    "pct": 54.5,
+    "ci": [
+     49.8,
+     59.4
+    ],
+    "accounts": 133
+   },
+   "share_ranged_only": {
+    "num": 218,
+    "den": 1672,
+    "pct": 13.0,
+    "ci": [
+     9.6,
+     16.4
+    ],
+    "accounts": 133
+   },
+   "share_left_alone": {
+    "num": 542,
+    "den": 1672,
+    "pct": 32.4,
+    "ci": [
+     27.6,
+     36.6
+    ],
+    "accounts": 133
+   },
+   "melee_wield_weapon": {
+    "num": 521,
+    "den": 911,
+    "pct": 57.2,
+    "ci": [
+     51.4,
+     62.0
+    ],
+    "accounts": 116
+   },
+   "melee_wield_empty": {
+    "num": 237,
+    "den": 911,
+    "pct": 26.0,
+    "ci": [
+     20.8,
+     30.8
+    ],
+    "accounts": 116
+   },
+   "melee_wield_unknown": {
+    "num": 153,
+    "den": 911,
+    "pct": 16.8,
+    "ci": [
+     13.2,
+     21.7
+    ],
+    "accounts": 116
+   },
+   "melee_gloves_on": {
+    "num": 216,
+    "den": 911,
+    "pct": 23.7,
+    "ci": [
+     16.8,
+     30.1
+    ],
+    "accounts": 116
+   },
+   "melee_gloves_off": {
+    "num": 247,
+    "den": 911,
+    "pct": 27.1,
+    "ci": [
+     18.2,
+     35.1
+    ],
+    "accounts": 116
+   },
+   "melee_gloves_unknown": {
+    "num": 448,
+    "den": 911,
+    "pct": 49.2,
+    "ci": [
+     40.3,
+     60.3
+    ],
+    "accounts": 116
+   },
+   "melee_empty_and_not_gloved": {
+    "num": 172,
+    "den": 911,
+    "pct": 18.9,
+    "ci": [
+     15.3,
+     22.4
+    ],
+    "accounts": 116
+   },
+   "melee_blind": {
+    "num": 50,
+    "den": 911,
+    "pct": 5.5,
+    "ci": [
+     4.0,
+     7.6
+    ],
+    "accounts": 116
+   },
+   "hiss_lines": 62,
+   "melee_swings": 1080,
+   "hissed_encounters": {
+    "num": 54,
+    "den": 911,
+    "pct": 5.9,
+    "ci": [
+     4.5,
+     7.6
+    ],
+    "accounts": 116
+   },
+   "kill_by": {
+    "melee": 859,
+    "cast": 82,
+    "throw": 26,
+    "zap": 26,
+    "shoot": 43,
+    "fire": 64
+   },
+   "games_met": 257,
+   "petrified_by_live_monster_all_games": {
+    "num": 13,
+    "den": 463,
+    "pct": 2.8,
+    "ci": [
+     1.4,
+     4.6
+    ],
+    "accounts": 200
+   },
+   "petrified_by_corpse_all_games": {
+    "num": 8,
+    "den": 463,
+    "pct": 1.7,
+    "ci": [
+     0.8,
+     2.8
+    ],
+    "accounts": 200
+   },
+   "petrified_by_live_monster_games_that_met": {
+    "num": 12,
+    "den": 257,
+    "pct": 4.7,
+    "ci": [
+     2.4,
+     7.5
+    ],
+    "accounts": 133
+   },
+   "petrified_by_corpse_games_that_met": {
+    "num": 5,
+    "den": 257,
+    "pct": 1.9,
+    "ci": [
+     0.7,
+     3.5
+    ],
+    "accounts": 133
+   },
+   "stoning_lines": {
+    "hissing": 62,
+    "slowing_down": 21,
+    "limber": 9,
+    "turn_to_stone": 18
+   },
+   "games_with_delayed_stoning_start": {
+    "num": 17,
+    "den": 463,
+    "pct": 3.7,
+    "ci": [
+     2.3,
+     5.1
+    ],
+    "accounts": 200
+   }
+  },
+  "ordinary": {
+   "encounters": 128,
+   "melee": 49,
+   "share_melee": {
+    "num": 49,
+    "den": 128,
+    "pct": 38.3,
+    "ci": [
+     30.7,
+     48.7
+    ],
+    "accounts": 40
+   },
+   "share_ranged_only": {
+    "num": 18,
+    "den": 128,
+    "pct": 14.1,
+    "ci": [
+     7.2,
+     23.9
+    ],
+    "accounts": 40
+   },
+   "share_left_alone": {
+    "num": 59,
+    "den": 128,
+    "pct": 46.1,
+    "ci": [
+     28.7,
+     57.6
+    ],
+    "accounts": 40
+   },
+   "melee_wield_weapon": {
+    "num": 27,
+    "den": 49,
+    "pct": 55.1,
+    "ci": [
+     31.8,
+     74.5
+    ],
+    "accounts": 24
+   },
+   "melee_wield_empty": {
+    "num": 12,
+    "den": 49,
+    "pct": 24.5,
+    "ci": [
+     10.3,
+     42.2
+    ],
+    "accounts": 24
+   },
+   "melee_wield_unknown": {
+    "num": 10,
+    "den": 49,
+    "pct": 20.4,
+    "ci": [
+     10.4,
+     34.1
+    ],
+    "accounts": 24
+   },
+   "melee_gloves_on": {
+    "num": 2,
+    "den": 49,
+    "pct": 4.1,
+    "ci": [
+     0.0,
+     8.2
+    ],
+    "accounts": 24
+   },
+   "melee_gloves_off": {
+    "num": 0,
+    "den": 49,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 24
+   },
+   "melee_gloves_unknown": {
+    "num": 47,
+    "den": 49,
+    "pct": 95.9,
+    "ci": [
+     91.8,
+     100.0
+    ],
+    "accounts": 24
+   },
+   "melee_empty_and_not_gloved": {
+    "num": 11,
+    "den": 49,
+    "pct": 22.4,
+    "ci": [
+     8.0,
+     40.0
+    ],
+    "accounts": 24
+   },
+   "melee_blind": {
+    "num": 1,
+    "den": 49,
+    "pct": 2.0,
+    "ci": [
+     0.0,
+     6.0
+    ],
+    "accounts": 24
+   },
+   "hiss_lines": 31,
+   "melee_swings": 77,
+   "hissed_encounters": {
+    "num": 11,
+    "den": 49,
+    "pct": 22.4,
+    "ci": [
+     12.5,
+     31.1
+    ],
+    "accounts": 24
+   },
+   "kill_by": {
+    "melee": 41,
+    "shoot": 5,
+    "cast": 6,
+    "zap": 3,
+    "fire": 2,
+    "throw": 3
+   },
+   "games_met": 47,
+   "petrified_by_live_monster_all_games": {
+    "num": 4,
+    "den": 279,
+    "pct": 1.4,
+    "ci": [
+     0.4,
+     2.7
+    ],
+    "accounts": 169
+   },
+   "petrified_by_corpse_all_games": {
+    "num": 6,
+    "den": 279,
+    "pct": 2.2,
+    "ci": [
+     1.0,
+     3.6
+    ],
+    "accounts": 169
+   },
+   "petrified_by_live_monster_games_that_met": {
+    "num": 2,
+    "den": 47,
+    "pct": 4.3,
+    "ci": [
+     0.0,
+     10.0
+    ],
+    "accounts": 40
+   },
+   "petrified_by_corpse_games_that_met": {
+    "num": 1,
+    "den": 47,
+    "pct": 2.1,
+    "ci": [
+     0.0,
+     6.2
+    ],
+    "accounts": 40
+   },
+   "stoning_lines": {
+    "hissing": 31,
+    "slowing_down": 4,
+    "limber": 3,
+    "turn_to_stone": 2
+   },
+   "games_with_delayed_stoning_start": {
+    "num": 4,
+    "den": 279,
+    "pct": 1.4,
+    "ci": [
+     0.4,
+     2.6
+    ],
+    "accounts": 169
+   }
+  }
+ },
+ "q6_gas_spore": {
+  "strong": {
+   "encounters": 301,
+   "killed_by_hero": 165,
+   "kill_melee": {
+    "num": 98,
+    "den": 165,
+    "pct": 59.4,
+    "ci": [
+     50.3,
+     68.1
+    ],
+    "accounts": 58
+   },
+   "kill_ranged": {
+    "num": 67,
+    "den": 165,
+    "pct": 40.6,
+    "ci": [
+     31.9,
+     49.7
+    ],
+    "accounts": 58
+   },
+   "kill_ranged_by_mode": {
+    "shoot": 12,
+    "fire": 28,
+    "cast": 14,
+    "zap": 3,
+    "throw": 10
+   },
+   "explosion_hit_hero": {
+    "num": 89,
+    "den": 301,
+    "pct": 29.6,
+    "ci": [
+     22.3,
+     39.5
+    ],
+    "accounts": 68
+   },
+   "explosion_hit_after_hero_melee_kill": {
+    "num": 79,
+    "den": 98,
+    "pct": 80.6,
+    "ci": [
+     67.4,
+     94.7
+    ],
+    "accounts": 38
+   },
+   "explosion_hit_when_not_hero_kill": {
+    "num": 5,
+    "den": 136,
+    "pct": 3.7,
+    "ci": [
+     1.0,
+     6.8
+    ],
+    "accounts": 30
+   },
+   "explosions": 90,
+   "explosion_loss": [
+    0,
+    16,
+    0,
+    14,
+    17,
+    14,
+    0,
+    0,
+    10,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    14,
+    17,
+    0,
+    0,
+    11,
+    0,
+    13,
+    15,
+    17,
+    12,
+    0,
+    0,
+    7,
+    0,
+    0,
+    10,
+    22,
+    0,
+    0,
+    16,
+    13,
+    0,
+    18,
+    0,
+    14,
+    0,
+    15,
+    14,
+    19,
+    0,
+    8,
+    8,
+    10,
+    8,
+    5,
+    18,
+    0,
+    0,
+    0,
+    12,
+    0,
+    8,
+    0,
+    0,
+    0,
+    12,
+    11,
+    9,
+    13,
+    9,
+    15,
+    0,
+    11,
+    24,
+    14,
+    0,
+    9,
+    0,
+    17,
+    0,
+    14,
+    20,
+    14,
+    13,
+    0,
+    14,
+    0,
+    7,
+    0,
+    0,
+    9,
+    0
+   ]
+  },
+  "ordinary": {
+   "encounters": 165,
+   "killed_by_hero": 104,
+   "kill_melee": {
+    "num": 61,
+    "den": 104,
+    "pct": 58.7,
+    "ci": [
+     47.3,
+     68.8
+    ],
+    "accounts": 65
+   },
+   "kill_ranged": {
+    "num": 43,
+    "den": 104,
+    "pct": 41.3,
+    "ci": [
+     31.2,
+     52.7
+    ],
+    "accounts": 65
+   },
+   "kill_ranged_by_mode": {
+    "fire": 13,
+    "cast": 21,
+    "shoot": 4,
+    "throw": 5
+   },
+   "explosion_hit_hero": {
+    "num": 63,
+    "den": 165,
+    "pct": 38.2,
+    "ci": [
+     30.7,
+     45.8
+    ],
+    "accounts": 78
+   },
+   "explosion_hit_after_hero_melee_kill": {
+    "num": 58,
+    "den": 61,
+    "pct": 95.1,
+    "ci": [
+     90.0,
+     100.0
+    ],
+    "accounts": 38
+   },
+   "explosion_hit_when_not_hero_kill": {
+    "num": 2,
+    "den": 61,
+    "pct": 3.3,
+    "ci": [
+     0.0,
+     7.8
+    ],
+    "accounts": 41
+   },
+   "explosions": 65,
+   "explosion_loss": [
+    0,
+    0,
+    0,
+    13,
+    0,
+    12,
+    15,
+    0,
+    3,
+    14,
+    0,
+    0,
+    0,
+    0,
+    21,
+    0,
+    10,
+    0,
+    0,
+    0,
+    10,
+    0,
+    16,
+    0,
+    0,
+    11,
+    0,
+    0,
+    10,
+    5,
+    14,
+    0,
+    0,
+    16,
+    7,
+    17,
+    11,
+    0,
+    15,
+    7,
+    16,
+    0,
+    14,
+    0,
+    0,
+    18,
+    0,
+    0,
+    16,
+    0,
+    0,
+    0,
+    19,
+    13,
+    11,
+    15,
+    0,
+    16,
+    0,
+    7,
+    12,
+    0,
+    0,
+    15,
+    0
+   ]
+  }
+ },
+ "q7_effect_lines": {
+  "strong": {
+   "cold": {
+    "blue jelly:cold": 18,
+    "blue jelly:chill_resisted": 108,
+    "brown mold:chill_resisted": 8,
+    "brown mold:cold": 7
+   },
+   "fx": {
+    "stiffen_other": 387,
+    "eye_reflected": 47,
+    "mild_chill": 118,
+    "hissing": 62,
+    "slowing_down": 21,
+    "limber": 9,
+    "turn_to_stone": 18,
+    "stiffen_eye": 13
+   }
+  },
+  "ordinary": {
+   "cold": {
+    "blue jelly:chill_resisted": 26,
+    "blue jelly:cold": 25,
+    "brown mold:cold": 27,
+    "brown mold:chill_resisted": 5
+   },
+   "fx": {
+    "hissing": 31,
+    "mild_chill": 31,
+    "stiffen_other": 3,
+    "turn_to_stone": 2,
+    "eye_reflected": 8,
+    "slowing_down": 4,
+    "limber": 3,
+    "stiffen_eye": 15
+   }
+  }
+ },
+ "q8_final_intrinsics_strong": {
+  "free_action": {
+   "num": 234,
+   "den": 373,
+   "pct": 62.7,
+   "ci": [
+    53.6,
+    70.9
+   ],
+   "accounts": 160
+  },
+  "reflection": {
+   "num": 305,
+   "den": 373,
+   "pct": 81.8,
+   "ci": [
+    72.9,
+    89.2
+   ],
+   "accounts": 160
+  },
+  "cold_res": {
+   "num": 362,
+   "den": 373,
+   "pct": 97.1,
+   "ci": [
+    95.4,
+    98.6
+   ],
+   "accounts": 160
+  },
+  "poison_res": {
+   "num": 359,
+   "den": 373,
+   "pct": 96.2,
+   "ci": [
+    94.4,
+    97.8
+   ],
+   "accounts": 160
+  },
+  "telepathy": {
+   "num": 354,
+   "den": 373,
+   "pct": 94.9,
+   "ci": [
+    92.8,
+    97.0
+   ],
+   "accounts": 160
+  },
+  "acid_res": {
+   "num": 3,
+   "den": 373,
+   "pct": 0.8,
+   "ci": [
+    0.0,
+    1.8
+   ],
+   "accounts": 160
+  },
+  "gloves_worn": {
+   "num": 348,
+   "den": 373,
+   "pct": 93.3,
+   "ci": [
+    90.8,
+    95.3
+   ],
+   "accounts": 160
+  },
+  "games": 373,
+  "met_floating eye": {
+   "games": 228,
+   "free_action": {
+    "num": 153,
+    "den": 228,
+    "pct": 67.1,
+    "ci": [
+     55.8,
+     76.3
+    ],
+    "accounts": 110
+   },
+   "reflection": {
+    "num": 185,
+    "den": 228,
+    "pct": 81.1,
+    "ci": [
+     70.7,
+     90.7
+    ],
+    "accounts": 110
+   },
+   "cold_res": {
+    "num": 223,
+    "den": 228,
+    "pct": 97.8,
+    "ci": [
+     95.9,
+     99.5
+    ],
+    "accounts": 110
+   },
+   "gloves_worn": {
+    "num": 218,
+    "den": 228,
+    "pct": 95.6,
+    "ci": [
+     92.9,
+     97.7
+    ],
+    "accounts": 110
+   }
+  },
+  "met_blue jelly": {
+   "games": 128,
+   "free_action": {
+    "num": 84,
+    "den": 128,
+    "pct": 65.6,
+    "ci": [
+     51.1,
+     77.2
+    ],
+    "accounts": 68
+   },
+   "reflection": {
+    "num": 97,
+    "den": 128,
+    "pct": 75.8,
+    "ci": [
+     61.7,
+     89.3
+    ],
+    "accounts": 68
+   },
+   "cold_res": {
+    "num": 125,
+    "den": 128,
+    "pct": 97.7,
+    "ci": [
+     95.3,
+     99.4
+    ],
+    "accounts": 68
+   },
+   "gloves_worn": {
+    "num": 120,
+    "den": 128,
+    "pct": 93.8,
+    "ci": [
+     90.2,
+     96.6
+    ],
+    "accounts": 68
+   }
+  },
+  "met_cockatrice": {
+   "games": 205,
+   "free_action": {
+    "num": 129,
+    "den": 205,
+    "pct": 62.9,
+    "ci": [
+     52.8,
+     71.0
+    ],
+    "accounts": 108
+   },
+   "reflection": {
+    "num": 169,
+    "den": 205,
+    "pct": 82.4,
+    "ci": [
+     73.7,
+     90.4
+    ],
+    "accounts": 108
+   },
+   "cold_res": {
+    "num": 199,
+    "den": 205,
+    "pct": 97.1,
+    "ci": [
+     94.5,
+     99.1
+    ],
+    "accounts": 108
+   },
+   "gloves_worn": {
+    "num": 190,
+    "den": 205,
+    "pct": 92.7,
+    "ci": [
+     89.7,
+     95.2
+    ],
+    "accounts": 108
+   }
+  },
+  "eye_melee_by_final_free_action": {
+   "with_item": {
+    "num": 289,
+    "den": 644,
+    "pct": 44.9,
+    "ci": [
+     31.7,
+     56.8
+    ],
+    "accounts": 71
+   },
+   "without_item": {
+    "num": 108,
+    "den": 330,
+    "pct": 32.7,
+    "ci": [
+     26.2,
+     40.8
+    ],
+    "accounts": 54
+   },
+   "with_item_exposed_sighted_frozen": {
+    "num": 22,
+    "den": 116,
+    "pct": 19.0,
+    "ci": [
+     8.9,
+     44.4
+    ],
+    "accounts": 22
+   },
+   "without_item_exposed_frozen": {
+    "num": 6,
+    "den": 40,
+    "pct": 15.0,
+    "ci": [
+     5.0,
+     27.8
+    ],
+    "accounts": 20
+   }
+  },
+  "eye_melee_by_final_reflection": {
+   "with_item": {
+    "num": 257,
+    "den": 726,
+    "pct": 35.4,
+    "ci": [
+     30.3,
+     41.9
+    ],
+    "accounts": 96
+   },
+   "without_item": {
+    "num": 140,
+    "den": 248,
+    "pct": 56.5,
+    "ci": [
+     31.5,
+     67.3
+    ],
+    "accounts": 23
+   },
+   "with_item_exposed_sighted_frozen": {
+    "num": 24,
+    "den": 95,
+    "pct": 25.3,
+    "ci": [
+     13.2,
+     38.8
+    ],
+    "accounts": 35
+   },
+   "without_item_exposed_frozen": {
+    "num": 4,
+    "den": 61,
+    "pct": 6.6,
+    "ci": [
+     3.3,
+     26.3
+    ],
+    "accounts": 7
+   }
+  },
+  "eye_melee_by_final_either": {
+   "with_item": {
+    "num": 388,
+    "den": 954,
+    "pct": 40.7,
+    "ci": [
+     31.1,
+     50.2
+    ],
+    "accounts": 105
+   },
+   "without_item": {
+    "num": 9,
+    "den": 20,
+    "pct": 45.0,
+    "ci": [
+     26.7,
+     57.1
+    ],
+    "accounts": 7
+   },
+   "with_item_exposed_sighted_frozen": {
+    "num": 28,
+    "den": 153,
+    "pct": 18.3,
+    "ci": [
+     9.9,
+     33.7
+    ],
+    "accounts": 37
+   },
+   "without_item_exposed_frozen": {
+    "num": 0,
+    "den": 3,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "accounts": 2
+   }
+  }
+ },
+ "q9_population": {
+  "games": 17558,
+  "accounts": 1410,
+  "deaths": {
+   "petrified: live cockatrice or chickatrice": 129,
+   "killed by gas spore explosion": 108,
+   "killed by blue jelly": 64,
+   "killed by brown mold": 59,
+   "petrified: corpse": 40,
+   "petrified: touched corpse bare-handed": 33,
+   "killed by ochre jelly": 29,
+   "killed by spotted jelly": 21,
+   "petrified: tasting": 9,
+   "killed by acid blob": 8,
+   "killed by green mold": 4,
+   "killed by red mold": 4,
+   "killed by violet fungus": 2,
+   "petrified: wielding corpse, gloves lost": 2
+  }
+ },
+ "q9_deaths": {
+  "strong": {
+   "harmful_hits": 857,
+   "by_effect": {
+    "explosion": 90,
+    "stun": 44,
+    "cold": 25,
+    "acid": 665,
+    "frozen": 33
+   },
+   "games_with_harmful_hit": {
+    "num": 219,
+    "den": 463,
+    "pct": 47.3,
+    "ci": [
+     41.0,
+     53.2
+    ],
+    "accounts": 200
+   },
+   "games_with_death_after": 2,
+   "deaths_after": [
+    {
+     "game": "Hareimo",
+     "sp": "ochre jelly",
+     "eff": "acid",
+     "dt": 7,
+     "xlog": "killed by a winged gargoyle",
+     "role": "Bar",
+     "dlvl": 1,
+     "xl": 30,
+     "hpf": 0.35
+    },
+    {
+     "game": "Sathar",
+     "sp": "ochre jelly",
+     "eff": "acid",
+     "dt": 2,
+     "xlog": "killed by invisible Orcus",
+     "role": "Hea",
+     "dlvl": 40,
+     "xl": 21,
+     "hpf": 0.91
+    }
+   ],
+   "xlog_games": 463,
+   "xlog_deaths": {
+    "petrified by a cockatrice corpse": 5,
+    "petrified by a cockatrice": 9,
+    "petrified by a chickatrice": 4,
+    "petrified by touching a cockatrice corpse bare-handed": 2,
+    "petrified by tasting cockatrice meat": 1
+   },
+   "xlog_stoned_games": 21
+  },
+  "ordinary": {
+   "harmful_hits": 379,
+   "by_effect": {
+    "stun": 80,
+    "acid": 131,
+    "explosion": 65,
+    "frozen": 51,
+    "cold": 52
+   },
+   "games_with_harmful_hit": {
+    "num": 149,
+    "den": 279,
+    "pct": 53.4,
+    "ci": [
+     47.7,
+     58.5
+    ],
+    "accounts": 169
+   },
+   "games_with_death_after": 7,
+   "deaths_after": [
+    {
+     "game": "Squidlow",
+     "sp": "blue jelly",
+     "eff": "cold",
+     "dt": 4,
+     "xlog": "killed by a blue jelly",
+     "role": "Arc",
+     "dlvl": 4,
+     "xl": 7,
+     "hpf": 0.92
+    },
+    {
+     "game": "schoen",
+     "sp": "floating eye",
+     "eff": "frozen",
+     "dt": 37,
+     "xlog": "killed by a scorpion",
+     "role": "Val",
+     "dlvl": 4,
+     "xl": 10,
+     "hpf": 0.98
+    },
+    {
+     "game": "baika",
+     "sp": "floating eye",
+     "eff": "frozen",
+     "dt": 30,
+     "xlog": "killed by a housecat",
+     "role": "Val",
+     "dlvl": 6,
+     "xl": 7,
+     "hpf": 0.74
+    },
+    {
+     "game": "emmmm",
+     "sp": "blue jelly",
+     "eff": "cold",
+     "dt": 0,
+     "xlog": "killed by a blue jelly",
+     "role": "Mon",
+     "dlvl": 14,
+     "xl": 10,
+     "hpf": 1.0
+    },
+    {
+     "game": "spunkinho",
+     "sp": "floating eye",
+     "eff": "frozen",
+     "dt": 32,
+     "xlog": "killed by a rock troll",
+     "role": "Ran",
+     "dlvl": 10,
+     "xl": 8,
+     "hpf": 1.0
+    },
+    {
+     "game": "TTT5",
+     "sp": "floating eye",
+     "eff": "frozen",
+     "dt": 5,
+     "xlog": "killed by a wolf",
+     "role": "Wiz",
+     "dlvl": 6,
+     "xl": 8,
+     "hpf": 0.19
+    },
+    {
+     "game": "Oo007",
+     "sp": "floating eye",
+     "eff": "frozen",
+     "dt": 38,
+     "xlog": "killed by a killer bee",
+     "role": "Val",
+     "dlvl": 5,
+     "xl": 7,
+     "hpf": 0.85
+    }
+   ],
+   "xlog_games": 279,
+   "xlog_deaths": {
+    "killed by a blue jelly": 3,
+    "petrified by a cockatrice": 4,
+    "petrified by touching a cockatrice corpse bare-handed": 3,
+    "killed by a spotted jelly": 2,
+    "killed by an ochre jelly": 2,
+    "petrified by losing gloves while wielding a cockatrice corpse": 1,
+    "petrified by a cockatrice corpse": 1,
+    "petrified by a chickatrice corpse": 1
+   },
+   "xlog_stoned_games": 10
+  }
+ },
+ "c_facts": [
+  {
+   "fact": "floating eye: passive paralysis is d(m_lev+1, 70) turns (damn 0, damd 70); it applies only when the eye is alive after the blow, with probability 2/3 (rn2(3)), when the hero can see the eye (canseemon: a blind hero is safe even with telepathy) and the eye can see (mcansee); reflection, free action and hallucination change the message; without free action the paralysis is -tmp turns, or -127 turns with probability 1/4 when Wis is 12 or less; no cap on tmp in this source (a level 2 eye rolls 3d70, 3 to 210)",
+   "src": "nethack-c/upstream/src/uhitm.c:5884-5891 (tmp), 6019 (malive && !mcan && rn2(3)), 6021-6064 (floating eye branch: canseemon 6023, mcansee 6026, frozen and nomul 6040-6042); nethack-c/upstream/include/monsters.h:333-336 (LVL 2, AT_NONE AD_PLYS 0d70)"
+  },
+  {
+   "fact": "blue jelly: AT_NONE AD_COLD 0d6 so the passive does d(m_lev+1, 6) cold damage, level 4 base so 5d6 at level 4, only while the jelly lives and then with probability 2/3 (same rn2(3) gate); resisted by cold resistance (\"You feel a mild chill.\"); the jelly heals half the damage and splits when its max HP exceeds (m_lev+1)*8",
+   "src": "nethack-c/upstream/src/uhitm.c:6019, 6066-6083; include/monsters.h:591-594"
+  },
+  {
+   "fact": "brown mold: AT_NONE AD_COLD 0d6, level 1: d(2, 6) cold damage, same alive-only 2/3 gate as the jelly",
+   "src": "nethack-c/upstream/include/monsters.h:1623-1626; src/uhitm.c:6019, 6066-6083"
+  },
+  {
+   "fact": "yellow mold: AT_NONE AD_STUN 0d4: stuns for d(m_lev+1, 4) turns (does not hurt), alive-only 2/3 gate",
+   "src": "nethack-c/upstream/include/monsters.h:1632-1635; src/uhitm.c:6085-6088"
+  },
+  {
+   "fact": "acid blob: AT_NONE AD_ACID 1d8; green mold 0d4 (d(2,4) at level 1); spotted jelly 0d6; ochre jelly 3d6 (also an engulfing acid attack): when the hero hits it (even killing it) there is a 1/2 chance of \"You are splashed by the X acid!\" damage, none with acid resistance, and a 1/30 chance to corrode armor; the passive also corrodes the weapon through passive_obj",
+   "src": "nethack-c/upstream/src/uhitm.c:5906-5932 (AD_ACID case, runs before the alive-only gate at 6019); nethack-c/upstream/include/monsters.h:137-140, 1641-1644, 601-604, 611-614"
+  },
+  {
+   "fact": "red mold: AT_NONE AD_FIRE 0d4: \"You are suddenly very hot!\" d(m_lev+1, 4), alive-only 2/3 gate, fire resistance blocks it",
+   "src": "nethack-c/upstream/src/uhitm.c:6089-6104; nethack-c/upstream/include/monsters.h:1651-1654"
+  },
+  {
+   "fact": "gas spore: AT_BOOM AD_PHYS 4d6: it explodes when it dies, from any cause (a pet, a missile, the hero), hurting everything in the 3x3 around it; hero in the blast: \"You are caught in the gas spore's explosion!\"; a kill at distance 2 or more cannot hurt the hero",
+   "src": "nethack-c/upstream/src/mon.c:3199-3233; nethack-c/upstream/src/explode.c:602 (\"You are caught in the %s!\"), 1019-1062 (mon_explodes); nethack-c/upstream/include/monsters.h:325-328"
+  },
+  {
+   "fact": "cockatrice and chickatrice: AT_NONE AD_STON passive: hitting with bare hands (no weapon, no gloves) or kicking without boots is instant stoning when the hero lacks stoning resistance; a wielded weapon or gloves protects the hand; wielding any weapon or wearing gloves makes the blow safe (a bare-handed or gloveless blow is stoning); the active touch attack: \"You hear the cockatrice's hissing!\" with probability 1/3 per touch hit and then delayed stoning with probability 1/10 (always on a new moon)",
+   "src": "nethack-c/upstream/src/uhitm.c:5934-5956 (AD_STON passive: needs no weapon, no gloves for AT_WEAP/AT_CLAW), 4226 (hissing), 4245 (rn2(10) or new moon); nethack-c/upstream/include/monsters.h:170-185"
+  },
+  {
+   "fact": "lichen and violet fungus: AT_TUCH AD_STCK touch attacks that stick to the hero; they have no passive attack (AT_NONE) so hitting them is safe; lichen LVL 0, violet fungus LVL 3",
+   "src": "nethack-c/upstream/include/monsters.h:1614-1617, 1668-1671"
+  }
+ ]
+}
