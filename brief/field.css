@@ -1,4 +1,5 @@
-details.wn {
+details.wn,
+.wn.solo {
   --ink: #672728;
   --sea: #23665d;
   --muted: #655b50;
@@ -210,4 +211,19 @@ details.wn {
 }
 .wn:not(.live) .title small {
   display: none;
+}
+
+.wn.solo .title {
+  margin: 8px 2px 5px;
+}
+.wn .track em span {
+  position: absolute;
+  bottom: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 600 11px system-ui;
+  color: var(--ink);
+  background: #f6f1e7;
+  padding: 0 2px;
+  white-space: nowrap;
 }

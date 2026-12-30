@@ -1,64 +1,662 @@
 {
-  "altar prayer": [
-    ["water", 116, 47, 20, 4.5, 3.0, 8.0, 12.0, 36.0, null, null]
-  ],
-  "dip": [
-    ["identify", 154, 56, 27, 2.0, 1.0, 3.0, 70.0, 18.0, null, null],
-    ["remove curse", 86, 51, 22, 2.0, 1.0, 4.0, 29.0, 13.0, null, null],
-    ["enchant weapon", 83, 48, 26, 2.0, 1.0, 3.0, 29.0, 18.0, null, null],
-    ["enchant armor", 83, 51, 28, 2.0, 1.0, 3.5, 32.0, 10.0, null, null],
-    ["blank paper", 45, 29, 12, 10.0, 6.0, 16.0, 1.0, 40.0, null, null],
-    ["charging", 44, 33, 17, 2.0, 1.0, 3.0, 17.0, 8.0, null, null],
-    ["genocide", 38, 30, 21, 1.0, 1.0, 1.75, 28.0, 4.0, null, null],
-    ["taming", 24, 23, 10, 3.0, 1.75, 4.0, 6.0, 10.0, null, null],
-    ["scare monster", 18, 12, 6, 1.0, 1.0, 2.0, 12.0, 4.0, null, null],
-    ["magic mapping", 3, 3, 3, 6.0, 4.0, 9.0, 0.0, 12.0, null, null],
-    ["teleportation", 2, 2, 2, 6.0, 3.5, 8.5, 1.0, 11.0, null, null],
-    ["fire", 1, 1, 1, 2.0, 2.0, 2.0, 0.0, 2.0, null, null],
-    ["food detection", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null],
-    ["scare monster named DO NOT UNBAG", 1, 1, 1, 3.0, 3.0, 3.0, 0.0, 3.0, null, null],
-    ["stinking cloud", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null]
-  ],
-  "labels": [
-    ["scrolls called identify", 8, 7, 2, 3.5, 3.0, 4.0, 0.0, 7.0, null, null],
-    ["unlabeled scrolls", 7, 7, 5, 3.0, 2.0, 4.5, 0.0, 11.0, null, null],
-    ["scrolls called enchant weapon", 5, 5, 2, 3.0, 2.0, 3.0, 0.0, 5.0, null, null],
-    ["scroll called scare", 5, 3, 1, 1.0, 1.0, 1.0, 5.0, 1.0, null, null],
-    ["scroll called scare monster", 3, 3, 2, 1.0, 1.0, 1.0, 3.0, 1.0, null, null],
-    ["scrolls called enchant armor", 2, 2, 2, 2.5, 2.25, 2.75, 0.0, 3.0, null, null],
-    ["scroll called Earth", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null],
-    ["scroll called remove curse", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null],
-    ["scroll called identify", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null],
-    ["scrolls labeled XOR OTA", 1, 1, 1, 2.0, 2.0, 2.0, 0.0, 2.0, null, null],
-    ["scrolls called 80 tem", 1, 1, 1, 2.0, 2.0, 2.0, 0.0, 2.0, null, null],
-    ["scrolls called 80 zel", 1, 1, 1, 2.0, 2.0, 2.0, 0.0, 2.0, null, null],
-    ["scrolls called id", 1, 1, 1, 8.0, 8.0, 8.0, 0.0, 8.0, null, null],
-    ["scrolls called ench wep", 1, 1, 1, 5.0, 5.0, 5.0, 0.0, 5.0, null, null],
-    ["scroll labeled HACKEM MUCHE", 1, 1, 1, 1.0, 1.0, 1.0, 1.0, 1.0, null, null],
-    ["scrolls labeled HAPAX LEGOMENON", 1, 1, 1, 6.0, 6.0, 6.0, 0.0, 6.0, null, null]
-  ],
-  "bless": [
-    ["extra healing", 132, 69, 32],
-    ["full healing", 131, 76, 31],
-    ["water", 92, 50, 29],
-    ["gain ability", 78, 46, 20],
-    ["restore ability", 34, 24, 16],
-    ["gain energy", 29, 23, 16],
-    ["gain level", 27, 19, 11],
-    ["healing", 26, 20, 13],
-    ["enlightenment", 16, 12, 7],
-    ["object detection", 14, 6, 5],
-    ["see invisible", 9, 9, 5],
-    ["monster detection", 7, 6, 2],
-    ["levitation", 7, 7, 3],
-    ["speed", 6, 6, 4],
-    ["invisibility", 4, 4, 2],
-    ["acid", 3, 3, 3],
-    ["confusion", 2, 2, 2],
-    ["hallucination", 1, 1, 1],
-    ["sleeping", 1, 1, 1],
-    ["blindness", 1, 1, 1],
-    ["oil", 1, 1, 1],
-    ["fruit juice", 1, 1, 1]
+ "altar prayer": [
+  [
+   "water",
+   116,
+   47,
+   20,
+   4.5,
+   3.0,
+   8.0,
+   12.0,
+   36.0,
+   null,
+   null
   ]
+ ],
+ "dip": [
+  [
+   "identify",
+   154,
+   56,
+   27,
+   2.0,
+   1.0,
+   3.0,
+   70.0,
+   18.0,
+   null,
+   null
+  ],
+  [
+   "remove curse",
+   86,
+   51,
+   22,
+   2.0,
+   1.0,
+   4.0,
+   29.0,
+   13.0,
+   null,
+   null
+  ],
+  [
+   "enchant weapon",
+   83,
+   48,
+   26,
+   2.0,
+   1.0,
+   3.0,
+   29.0,
+   18.0,
+   null,
+   null
+  ],
+  [
+   "enchant armor",
+   83,
+   51,
+   28,
+   2.0,
+   1.0,
+   3.5,
+   32.0,
+   10.0,
+   null,
+   null
+  ],
+  [
+   "blank paper",
+   45,
+   29,
+   12,
+   10.0,
+   6.0,
+   16.0,
+   1.0,
+   40.0,
+   null,
+   null
+  ],
+  [
+   "charging",
+   44,
+   33,
+   17,
+   2.0,
+   1.0,
+   3.0,
+   17.0,
+   8.0,
+   null,
+   null
+  ],
+  [
+   "genocide",
+   38,
+   30,
+   21,
+   1.0,
+   1.0,
+   1.75,
+   28.0,
+   4.0,
+   null,
+   null
+  ],
+  [
+   "taming",
+   24,
+   23,
+   10,
+   3.0,
+   1.75,
+   4.0,
+   6.0,
+   10.0,
+   null,
+   null
+  ],
+  [
+   "known scare monster",
+   19,
+   13,
+   7,
+   1.0,
+   1.0,
+   2.0,
+   12.0,
+   4.0,
+   null,
+   null
+  ],
+  [
+   "magic mapping",
+   3,
+   3,
+   3,
+   6.0,
+   4.0,
+   9.0,
+   0.0,
+   12.0,
+   null,
+   null
+  ],
+  [
+   "teleportation",
+   2,
+   2,
+   2,
+   6.0,
+   3.5,
+   8.5,
+   1.0,
+   11.0,
+   null,
+   null
+  ],
+  [
+   "fire",
+   1,
+   1,
+   1,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   null,
+   null
+  ],
+  [
+   "food detection",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "stinking cloud",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "potion of water",
+   147,
+   89,
+   50,
+   8.0,
+   5.0,
+   13.0,
+   null,
+   52.0,
+   null,
+   null
+  ],
+  [
+   "potion of extra healing",
+   141,
+   75,
+   37,
+   3.0,
+   1.0,
+   6.0,
+   null,
+   24.0,
+   null,
+   null
+  ],
+  [
+   "potion of full healing",
+   132,
+   79,
+   33,
+   3.0,
+   2.0,
+   5.0,
+   null,
+   17.0,
+   null,
+   null
+  ],
+  [
+   "potion of gain ability",
+   87,
+   48,
+   24,
+   1.0,
+   1.0,
+   2.0,
+   null,
+   6.0,
+   null,
+   null
+  ],
+  [
+   "potion of restore ability",
+   36,
+   25,
+   15,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   7.0,
+   null,
+   null
+  ],
+  [
+   "potion of gain level",
+   34,
+   22,
+   14,
+   1.0,
+   1.0,
+   1.75,
+   null,
+   7.0,
+   null,
+   null
+  ],
+  [
+   "potion of healing",
+   33,
+   21,
+   13,
+   4.0,
+   1.0,
+   5.0,
+   null,
+   26.0,
+   null,
+   null
+  ],
+  [
+   "potion of gain energy",
+   24,
+   21,
+   16,
+   1.0,
+   1.0,
+   2.0,
+   null,
+   5.0,
+   null,
+   null
+  ],
+  [
+   "potion of object detection",
+   16,
+   7,
+   5,
+   2.0,
+   1.0,
+   2.25,
+   null,
+   13.0,
+   null,
+   null
+  ],
+  [
+   "potion of enlightenment",
+   15,
+   11,
+   6,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   2.0,
+   null,
+   null
+  ]
+ ],
+ "labels": [
+  [
+   "scrolls called identify",
+   8,
+   7,
+   2,
+   3.5,
+   3.0,
+   4.0,
+   0.0,
+   7.0,
+   null,
+   null
+  ],
+  [
+   "unlabeled scrolls",
+   7,
+   7,
+   5,
+   3.0,
+   2.0,
+   4.5,
+   0.0,
+   11.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called enchant weapon",
+   5,
+   5,
+   2,
+   3.0,
+   2.0,
+   3.0,
+   0.0,
+   5.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called enchant armor",
+   2,
+   2,
+   2,
+   2.5,
+   2.25,
+   2.75,
+   0.0,
+   3.0,
+   null,
+   null
+  ],
+  [
+   "scroll called Earth",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "scroll called remove curse",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "scroll called identify",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "scrolls labeled XOR OTA",
+   1,
+   1,
+   1,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called 80 tem",
+   1,
+   1,
+   1,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called 80 zel",
+   1,
+   1,
+   1,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called id",
+   1,
+   1,
+   1,
+   8.0,
+   8.0,
+   8.0,
+   0.0,
+   8.0,
+   null,
+   null
+  ],
+  [
+   "scrolls called ench wep",
+   1,
+   1,
+   1,
+   5.0,
+   5.0,
+   5.0,
+   0.0,
+   5.0,
+   null,
+   null
+  ],
+  [
+   "scroll labeled HACKEM MUCHE",
+   1,
+   1,
+   1,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   null,
+   null
+  ],
+  [
+   "scrolls labeled HAPAX LEGOMENON",
+   1,
+   1,
+   1,
+   6.0,
+   6.0,
+   6.0,
+   0.0,
+   6.0,
+   null,
+   null
+  ],
+  [
+   "known scare monster",
+   8,
+   6,
+   3,
+   1.0,
+   1.0,
+   1.0,
+   8.0,
+   1.0,
+   null,
+   null
+  ]
+ ],
+ "bless": [
+  [
+   "extra healing",
+   132,
+   69,
+   32
+  ],
+  [
+   "full healing",
+   131,
+   76,
+   31
+  ],
+  [
+   "water",
+   92,
+   50,
+   29
+  ],
+  [
+   "gain ability",
+   78,
+   46,
+   20
+  ],
+  [
+   "restore ability",
+   34,
+   24,
+   16
+  ],
+  [
+   "gain energy",
+   29,
+   23,
+   16
+  ],
+  [
+   "gain level",
+   27,
+   19,
+   11
+  ],
+  [
+   "healing",
+   26,
+   20,
+   13
+  ],
+  [
+   "enlightenment",
+   16,
+   12,
+   7
+  ],
+  [
+   "object detection",
+   14,
+   6,
+   5
+  ],
+  [
+   "see invisible",
+   9,
+   9,
+   5
+  ],
+  [
+   "monster detection",
+   7,
+   6,
+   2
+  ],
+  [
+   "levitation",
+   7,
+   7,
+   3
+  ],
+  [
+   "speed",
+   6,
+   6,
+   4
+  ],
+  [
+   "invisibility",
+   4,
+   4,
+   2
+  ],
+  [
+   "acid",
+   3,
+   3,
+   3
+  ],
+  [
+   "confusion",
+   2,
+   2,
+   2
+  ],
+  [
+   "hallucination",
+   1,
+   1,
+   1
+  ],
+  [
+   "sleeping",
+   1,
+   1,
+   1
+  ],
+  [
+   "blindness",
+   1,
+   1,
+   1
+  ],
+  [
+   "oil",
+   1,
+   1,
+   1
+  ],
+  [
+   "fruit juice",
+   1,
+   1,
+   1
+  ]
+ ]
 }

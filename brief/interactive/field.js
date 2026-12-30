@@ -5,7 +5,7 @@
   const names = {
     health: "Drinks at full HP",
     pair: "Main hand with saber",
-    dip: "Scrolls",
+    dip: "Scrolls and potions",
     labels: "Scroll labels",
     bless: "Potions",
     marker: "Scroll requests",
@@ -68,7 +68,7 @@
       sort.replaceChildren();
       const opts = ["Events", "Games", "Accounts"];
       if (["dip", "labels"].includes(typ))
-        opts.push("Median pile", "Single dips %");
+        opts.splice(0, 3, "Dips", "Games", "Accounts", "Pile size", "Single dips %");
       if (["pack", "belt", "blessed", "ready", "list", "gone"].includes(typ))
         opts.splice(0, 1, "Share of wins");
       if (typ === "armor") opts.push("Worn at end");
@@ -92,7 +92,7 @@
       const typ = view.value,
         key = typ === "cast" && era.selectedIndex ? era.value : typ,
         unit = sort.value;
-      const batch = unit === "Median pile",
+      const batch = unit === "Pile size",
         single = unit === "Single dips %",
         worn = unit === "Worn at end",
         end = unit === "Share of wins";
@@ -108,9 +108,9 @@
                 ? r[10] / r[9]
                 : end
                   ? r[2] / 383
-                  : r[{ Events: 1, Games: 2, Accounts: 3 }[unit]];
+                  : r[{ Events: 1, Dips: 1, Games: 2, Accounts: 3 }[unit]];
       const all = D[key]
-        .filter((r) => !worn || r[9] > 0)
+        .filter((r) => (!worn || r[9] > 0) && (!single || r[7] != null))
         .sort(
           (a, b) =>
             val(b) - val(a) ||
@@ -130,7 +130,7 @@
           ? "Main weapon in the 107 wins with an off-hand silver saber"
           : "At full HP / matched drinks in winning recordings"
         : batch
-          ? "Middle half of piles · dark mark at the median"
+          ? "Bar spans the middle half of piles · the number marks the median"
           : worn
             ? "Same type worn at the end / games with comparable gear · Check the denominator for rare items"
             : single
@@ -139,7 +139,7 @@
                 " · " +
                 (end
                   ? "383 ascensions"
-                  : unit === "Events"
+                  : unit === "Events" || unit === "Dips"
                     ? "observed in winning games"
                     : "distinct per row");
       rows.replaceChildren();
@@ -152,7 +152,7 @@
         const extra = share
           ? r[1] + " of " + r[2] + (typ === "pair" ? " games" : " drinks")
           : batch
-            ? "middle half " + r[5] + "–" + r[6] + " · " + r[1] + " dips"
+            ? r[1] + " dips · " + r[2] + " games"
             : single
               ? r[7] + " of " + r[1] + " dips"
               : worn
@@ -169,6 +169,7 @@
           fill.style.left = (100 * r[5]) / max + "%";
           const tick = el("em");
           tick.style.left = (100 * v) / max + "%";
+          tick.append(el("span", v));
           track.append(tick);
         }
         row.append(
@@ -178,7 +179,9 @@
             "b",
             share || end || single || worn
               ? pct(v, 1)
-              : v.toLocaleString("en-US"),
+              : batch
+                ? r[5] + "–" + r[6]
+                : v.toLocaleString("en-US"),
           ),
         );
         rows.append(row);
@@ -211,7 +214,7 @@
         water: "Named second dilutions near a dip prompt.",
         labels:
           "Player labels and unidentified scrolls are separate from identified items.",
-        dip: "One dip can bless many scrolls. Player labels have a separate view.",
+        dip: "One dip blesses a whole pile, scrolls or potions. Player labels have a separate view. Potion rows come from the holy-water dip tally and are counted separately from the scroll rows.",
         bless:
           "One observation per visible blessing of an identified potion stack.",
         pack: "Includes the contents of bags.",
@@ -236,13 +239,16 @@
       start += size;
       draw();
     };
-    close.onclick = () => {
-      root.open = false;
-      root.querySelector("summary").focus();
-    };
-    root.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && root.open && !q.value) close.click();
-    });
+    if (root.classList.contains("solo")) close.hidden = true;
+    else {
+      close.onclick = () => {
+        root.open = false;
+        root.querySelector("summary").focus();
+      };
+      root.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && root.open && !q.value) close.click();
+      });
+    }
     reset();
   }
 })();

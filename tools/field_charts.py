@@ -26,7 +26,7 @@ def check_data(data=None):
     for label, n, total in data['health'] + data['pair'] + data['offhand']:
         assert 0 <= n <= total and total > 0, label
     for row in data['dip'] + data['labels']:
-        assert 1 <= row[5] <= row[4] <= row[6] <= row[8] and row[7] <= row[1]
+        assert 1 <= row[5] <= row[4] <= row[6] <= row[8] and (row[7] is None or row[7] <= row[1])
     for row in data['armor']:
         if row[9] is not None:
             assert row[10] <= row[9] <= row[2]
@@ -45,6 +45,9 @@ def summary(key, title, views, sort, caption, rows):
         bars.append(f'<span class="row"><span>{escape(name)}</span>'
                     f'<span class="track"><i style="width:{width:.2f}%"></i></span>'
                     f'<b>{value}</b></span>')
+    if key == 'water':       # shown open: no collapsed headline
+        return (f'<div class="wn solo" id="wn-{key}"><div class="title">{title}</div>'
+                '<div class="panel">Enable JavaScript to explore individual items.</div></div>')
     return (f'<details class="wn" id="wn-{key}"><summary>'
             f'<span class="title">{title}<small></small></span>'
             + ''.join(bars) + f'<span class="key">{caption}</span></summary>'
@@ -67,8 +70,8 @@ def piles():
 
 
 FIGURES = {
-    'water': summary('water', 'How many scrolls per dip?', 'dip bless labels', 'Median pile',
-                     'Median pile for three scroll types', piles()),
+    'water': summary('water', 'How many scrolls or potions per dip?', 'dip labels', 'Pile size',
+                     'Pile size for three scroll types', piles()),
     'ink': summary('ink', 'Which scrolls do winners try to write?', 'marker', 'Events',
                    'Requests · Some fail or are cancelled.', top('marker', 1)),
     'saber': summary('saber', 'What goes in the other hand?', 'pair weapon armor', 'Share',

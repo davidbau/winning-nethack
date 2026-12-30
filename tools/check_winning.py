@@ -44,7 +44,7 @@ assert sum(n for _, n, _ in DATA['offhand']) == 147
 for label, n, total in DATA['health'] + DATA['pair'] + DATA['offhand']:
     assert 0 <= n <= total and total > 0, label
 for row in DATA['dip'] + DATA['labels']:
-    assert 1 <= row[5] <= row[4] <= row[6] <= row[8] and row[7] <= row[1]
+    assert 1 <= row[5] <= row[4] <= row[6] <= row[8] and (row[7] is None or row[7] <= row[1])
 for row in DATA['armor']:
     if row[9] is not None:
         assert row[10] <= row[9] <= row[2]
