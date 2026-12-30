@@ -842,6 +842,10 @@ The corpses ascenders eat on purpose:
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
 
+Monks lose a point of alignment for every meat meal ("You feel guilty."). Strong Monks pay it for the floating eye and the wraith: 38% of their games show the message, usually three times.
+
+<!-- 2026-12-30 data/luckevents-summary.md (tools/luckevents_scan.py): Monk "You feel guilty." = adjalign(-1) in eat.c violated_vegetarian, an alignment cost not a Luck cost; 9 of 24 strong Monk games (38%), median 3 times among those; ordinary 1 of 10 (10%), 5 of 23 (22%) with capped accounts, intervals overlap, so no claim that strong Monks differ. The strong ones eat floating eye and wraith corpses on purpose. -->
+
 ### Cure sickness with a unicorn horn {#cures}
 
 **Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
