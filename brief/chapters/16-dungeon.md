@@ -20,9 +20,9 @@ The dungeon is a trunk of 25 to 29 levels with side branches, followed by 20 to 
 
 *The whole route, from the entrance to the Astral Plane: the main dungeon with its branches, then Gehennom, then the Elemental Planes. Dlvl ranges are the possible depths.*
 
-The Gnomish Mines is the first branch you meet: a second down staircase on Dlvl 2, 3 or 4. The Oracle is on Dlvl 5 to 9. Sokoban is entered by a second up staircase on the level just below the Oracle. Both branches pay out early (Minetown's shops and temple, the Mines' End luckstone, the Sokoban prize), and neither is on the way to Medusa.
+The Gnomish Mines is the first branch you meet: a second down staircase on Dlvl 2, 3 or 4. The Oracle is on Dlvl 5 to 9. You enter Sokoban by a second up staircase on the level just below the Oracle. Both branches pay out early (Minetown's shops and temple, the Mines' End luckstone, the Sokoban prize), and neither is on the way to Medusa.
 
-The map above also shows the branches you do not have to visit. The Quest portal level is Dlvl 11 to 16. Fort Ludios is reached by a magic portal inside a vault somewhere from Dlvl 11 down to Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
+The map above also shows the branches you do not have to visit. The Quest portal level is Dlvl 11 to 16. You reach Fort Ludios by a magic portal inside a vault somewhere from Dlvl 11 down to Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
 
 ### Mines first, Sokoban later, Mines later again {#how-ascenders-move-between-branches}
 
@@ -32,7 +32,7 @@ At Minetown, do you press on for the luckstone or turn back for Sokoban?
 
 {{figure:dungeon-paths}}
 
-*Route patterns between the Mines and Sokoban: the median turn of each first arrival.*
+*Routes between the Mines and Sokoban, with the median turn of each first arrival.*
 
 - A third go to the bottom of the Mines first, take the luckstone, and only then enter Sokoban (Sokoban at a median turn of 13,700).
 - A third stop at Minetown, do all of Sokoban, and return to the Mines for the luckstone much later (median turn 20,000).

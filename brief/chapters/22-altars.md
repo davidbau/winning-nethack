@@ -24,7 +24,7 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
-### Offerings start on Dlvl 4 at experience level 6 {#who-offers-and-when}
+### Start offering on Dlvl 4 at experience level 6 {#who-offers-and-when}
 
 Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
 
@@ -38,11 +38,11 @@ Half the ascenders who offer have one altar with four or more offerings, and abo
 
 Most heavy camps are not in Minetown. About 40% of ascenders who saw a main-dungeon altar camped at one, against 17% of those who saw a Mines altar.
 
-### Offerings pay about two artifacts a game {#what-it-pays}
+### Expect about two artifacts a game {#what-it-pays}
 
 Nine in ten winners who made offerings received an artifact. The average was just over two gifts per game.
 
-### Sacrificing well
+### Sacrifice well
 
 The corpse must be fresh, killed in the last 50 turns, and the altar must be yours. You cannot offer while confused or stunned, and only corpses and amulets do anything. What an offering does depends on your state, in this order:
 
@@ -51,7 +51,7 @@ The corpse must be fresh, killed in the last 50 turns, and the altar must be you
 3. It lowers a running prayer timeout, by about 12 turns per point of the monster's difficulty (about 21 for chaotics). A hill orc is worth 5 points, so its corpse takes about 60 turns off the timeout, or about 100 for a chaotic.
 4. Only when the timeout is zero do you get the part ascenders camp for: a chance of an artifact, one in six for the first if you are XL 3 or better with Luck 0 or more, and rarer for each later one. A gift puts the timeout back up.
 
-If no gift comes, Luck rises with the value of the kill, never past the value itself, so a kobold earns nothing and a troll earns some. Negative Luck is repaired by the same offerings, one point at a time, which is why a hero with bad Luck sacrifices before praying. The same timeout gates praying for [holy water](#holy-water).
+If no gift comes, Luck rises with the value of the kill, never past the value itself, so a kobold earns nothing and a troll earns some. The same offerings repair negative Luck, one point at a time, so a hero with bad Luck sacrifices before praying. The same timeout gates praying for [holy water](#holy-water).
 
 Three offerings go wrong:
 

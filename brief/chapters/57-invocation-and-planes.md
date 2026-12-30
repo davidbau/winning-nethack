@@ -63,7 +63,7 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 
 <!-- 2026-12-29 Riders' cures: mhitm_ad_pest/diseasemu (make_sick, no Sick_resistance); potion.c peffect_healing cures sickness only if blessed, extra healing and full healing if not cursed; use_unicorn_horn; mhitm_ad_famn morehungry(rn1(40,40)) = 40 to 79 unless fainted; eat.c oc_delay K-ration 1, lembas 2. Prayer and holy water also cure sickness. Stack sizes at the end of the game, 408 ascender dumplogs: K-rations carried by 96, median 3 (quartiles 2 to 4, max 11), 80% carry two or more; lembas carried by 105, median 1 (quartiles 1 to 2), 32% two or more; scan run 2026-12-29 over data/dumplogs on the analysis machine (inventory lines). -->
 
-### About 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
+### Expect about 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
 

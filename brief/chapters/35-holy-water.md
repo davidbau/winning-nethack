@@ -44,7 +44,7 @@ At a fountain, answer no to “Dip it into the fountain?” to choose a potion i
 
 If you’ve been sacrificing, “You have a hopeful feeling” means the prayer timeout got shorter. **Keep offering.** “You have a feeling of reconciliation” clears the timer. Your standing with your god and your [Luck](#knowing-your-luck) still matter.
 
-On a cross-aligned altar the water goes the other way. It turns unholy, and if the prayer would have been safe anywhere else, the god is displeased by the attempt: Luck drops by 3, your prayer timeout goes up and the god is angered. Farlook the altar before you carry the potions in.
+On a cross-aligned altar the water goes the other way. It turns unholy, and if the prayer would have been safe anywhere else, the attempt displeases the god: Luck drops by 3, your prayer timeout goes up and the god is angered. Farlook the altar before you carry the potions in.
 
 **Multiply the holy water.** With `#dip`, choose the stack of plain water first. Dip it into one holy water. You spend that bottle to bless the stack. A Priest starts with four holy waters.
 

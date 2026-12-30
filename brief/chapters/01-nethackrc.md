@@ -28,7 +28,7 @@ You’ve cleared a level and want to get back to the upstairs. How many keys do 
 
 {{figure:command-rates}}
 
-*How often each command is used by strong players compared to average play.*
+*How often strong players use each command, compared to average play.*
 
 The other way to save keystrokes is to use a good nethackrc. Download [**this nethackrc**](nethackrc) and save it as `.nethackrc` in your home directory. It highlights danger messages, color-codes blessed and cursed items, draws connected walls and shows the turn count. It’s not just cosmetic, because the autopickup rules save turns while keeping dangerous items out of your pack.
 

@@ -30,7 +30,7 @@ Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint tel
 
 **Come back at experience level 14 with an alignment record of at least 20.** Fall short on either count and the leader sends you back to the dungeon. The portal stays open. If “a mysterious force prevents you from descending” on the first Quest level, check whether the leader has given you the assignment.
 
-One thing is not forgiven. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
+The leader will not forgive one thing. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. The way to change alignment is to offer a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
 
 ### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 

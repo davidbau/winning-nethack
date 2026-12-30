@@ -29,7 +29,7 @@ Bring spare potions to make water, spare scrolls to make blank paper and, if you
 
 {{figure:fountains-dipped}}
 
-*More than seven in ten dips are of potions.*
+*Potions are more than seven in ten of the dips.*
 
 In two out of five potion dips the bottle is already diluted. Why dip it again?
 

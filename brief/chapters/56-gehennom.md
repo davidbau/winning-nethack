@@ -25,7 +25,7 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 **Do not pray in Gehennom.** Your god can’t help you here and may punish you for asking. Elbereth has lost its power too.
 
-### Fourteen thousand turns from the Valley to the invocation {#what-gehennom-does-to-you}
+### Expect about 14,000 turns from the Valley to the invocation {#what-gehennom-does-to-you}
 
 Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. The median ascender enters the Valley around turn 37,000.
 
