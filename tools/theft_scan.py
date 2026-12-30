@@ -25,6 +25,7 @@ THIEF = r'(?:water nymph|wood nymph|mountain nymph|monkey|ape|leprechaun|succubu
 STOLE = re.compile(r'^(.*?) stole (.+?)\.?$')
 STEALS = re.compile(r'^(.*?) steals (.+?)!$')
 MENTION = re.compile(r'nymph|leprechaun|monkey|\bape\b|incubus|succubus|very attracted|Time stands still|services rendered|and takes it|purse feels|snatches some gold|murmurs in your ear')
+WIELD = re.compile(r'\(weapon in hand\)|\(wielded\)|You are empty.handed|You begin bashing|You are now wielding|You now wield|You are wielding|You are bare|You wield|wielding nothing|Your .* (?:welds|slips)')
 TECH = [('blindfold_on', re.compile(r'^You are now wearing (?:a|an|the) (?:blindfold|towel)')),
         ('elbereth', re.compile(r'^What do you want to (?:write|engrave|burn|scribble|scratch|add to the (?:writing|engraving)).*Elbereth')),
         ('throw', re.compile(r'^You (?:throw|toss|shoot|fire) ')),
@@ -80,6 +81,8 @@ def scan_game(S):
     binn = collections.Counter()                  # sentences per 300-turn bin: control windows for the technique rates
     tbins = collections.defaultdict(set)
     lastb = 0
+    nyl = []                                      # nymph lines with the two sentences before them (attack types, section 8)
+    wield = []                                    # sentences that show what the hero wields
     lastd = None
     last_nymph = None       # sentence index of the most recent sentence naming a nymph
     for i, s in enumerate(S):
@@ -93,6 +96,11 @@ def scan_game(S):
         for k, rx in TECH:
             if rx.search(x):
                 tech[k].append(s['t']); tbins[k].add(s['t'] // 300)
+        if 'nymph' in x and not re.search(r'corpse|statue|figurine|egg|tin of|for sale', x):
+            nyl.append([s['t'], s['d'], x[:120]] + [S[j]['x'][:110] for j in (i - 2, i - 1) if j >= 0 and s['t'] - S[j]['t'] <= 1])
+        if WIELD.search(x):
+            if not wield or wield[-1][1] != x[:100]:
+                wield.append([s['t'], x[:100]])
         if MENTION.search(x):
             mentions.append([s['t'], s['d'], s['b'], x[:120]])
         if 'nymph' in x:
@@ -143,7 +151,7 @@ def scan_game(S):
             if len(w) > 700:
                 break
         thefts.append(dict(t=s['t'], d=s['d'], xl=s['xl'], kind=kind, thief=subj_name, item=item, subj=subj[:60], x=x[:160], i=i, w=w, blind0=s['b']))
-    return thefts, mentions, dseq, dict(tech), dict(bins=sum(1 for v in binn.values() if v >= 40), tbins={k: sum(1 for b in v if binn[b] >= 40) for k, v in tbins.items()})
+    return thefts, mentions, dseq, dict(tech), dict(nyl=nyl, wield=wield[:3000], bins=sum(1 for v in binn.values() if v >= 40), tbins={k: sum(1 for b in v if binn[b] >= 40) for k, v in tbins.items()})
 
 
 def cov(ps):

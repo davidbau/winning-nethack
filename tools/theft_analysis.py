@@ -331,6 +331,173 @@ def median_among(games, fn):
     return med(v), len(v)
 
 
+# ------------------------------------------------------------------ section 8: how nymphs are killed
+NYM = r'(?:invisible )?(?:water |wood |mountain )?nymph'
+WAKE = re.compile(r'wakes up|screams|pretends to be friendly|turns to flee|vanishes|appears close by|charms you|seduces you|stole |steals |zaps|tries to (?:snatch|take)')
+THEFT = re.compile(r' stole | steals |charms you|seduces you')
+AMMO = re.compile(r'dagger|dart|arrow|bolt|\bya\b|shuriken|throwing star|flint|stone|aklys|club|spear|javelin|axe|knife|boomerang|rock|dart|sling|bullet|stiletto|trident')
+ARTIFACT = re.compile(r'^(?:Lightning strikes|The (?:fiery|ice-cold|magic-absorbing|silver|vorpal|golden) (?:blade|sword)|The [\w\- ]+ (?:burns|freezes|stuns|blasts|drains|slices)) ')
+BAREH = re.compile(r'bare hands|empty handed|bare handed|gloved hands|martial|You are bare')
+
+
+def weapon_at(wield, t):
+    last = None
+    for tt, x in wield:
+        if tt <= t: last = x
+        else: break
+    if last is None: return 'unknown'
+    if BAREH.search(last): return 'bare hands'
+    m = re.search(r'You now wield (.+?)\.$', last) or re.search(r'bashing monsters with your (.+?)\.$', last) or re.match(r'^[A-Za-z] - (.+?) \((?:weapon in hand|wielded)', last) or re.match(r'^(.+?) \(wielded\)', last)
+    if not m:
+        return 'unknown' if 'slips' not in last else 'bare hands'
+    return core(m.group(1)) or 'unknown'
+
+
+def classify(x, pre):
+    """attack line on the nymph -> (kind, hit?)  kind in melee, kick, thrown, spell, wand, ray, pet, other"""
+    if re.match(r'^You (?:kill|destroy) (?:the )?' + NYM, x): return 'kill', True
+    m = re.match(r'^You (hit|miss|smite|strike|slash|stab|thrust|bash|whip|pummel|punch|kick|jab|pierce|pound|slice|hack|lash|chop|impale|swing|bite|claw|butt|stumble|attack|poke|scratch|slap|knock|club|cleave|bludgeon|gore|stomp|nibble|kicked)\w*(?: wildly)? (?:at )?(?:the )?' + NYM, x)
+    if m:
+        v = m.group(1)
+        return ('kick' if v == 'kick' else 'melee'), v != 'miss' and 'miss' not in x.split(' the ')[0]
+    if re.match(r'^You kick', x): return 'kick', True
+    m = re.match(r'^The (?:\d+(?:st|nd|rd|th) )?([\w\-\' ]+?) (hits|misses|just misses|whizzes by) (?:the )?' + NYM, x)
+    if m:
+        subj = m.group(1); hit = m.group(2) == 'hits'
+        if subj == 'spell': return 'spell', hit
+        if subj == 'wand': return 'wand', hit
+        if re.search(r'ray|bolt of|blast|missile|lightning|cone', subj) and not AMMO.search(subj.replace('bolt of', '')): return 'ray', hit
+        if any(re.match(r'^You (?:throw|toss|shoot|fire) ', q) for q in pre): return 'thrown', hit
+        return 'thrown', hit          # a monster's missile reads "X throws a dart at", so a bare "The dagger hits" is the hero's
+    m = re.match(r'^(?!You\b)(?!The ' + NYM + r')(?:The |Your )?[\w\-\' ]+? (bites|hits|kicks|butts|claws|touches|stings|gores|nips|tramples|misses|just misses|thrusts|swings at)(?: at)? (?:the )?' + NYM, x)
+    if m and 'throws' not in x and 'shoots' not in x:
+        return 'pet or other monster', m.group(1) in ('bites', 'hits', 'kicks', 'butts', 'claws', 'touches', 'stings', 'gores', 'nips', 'tramples', 'thrusts')
+    return None, None
+
+
+def killing_mode(pre):
+    for q in reversed(pre):
+        k, h = classify(q, [])
+        if k in ('thrown', 'spell', 'wand', 'ray', 'other missile') or re.match(r'^The (?:\d+(?:st|nd|rd|th) )?[\w\-\' ]+? hits (?:the )?' + NYM, q):
+            for q2 in pre:
+                if re.match(r'^You (?:throw|toss|shoot|fire) ', q2): return 'thrown'
+            m = re.match(r'^The ([\w\-\' ]+?) hits', q)
+            if m:
+                if m.group(1) == 'spell': return 'spell'
+                if m.group(1) == 'wand': return 'wand'
+                if re.search(r'ray|bolt of|blast|missile|lightning', m.group(1)): return 'ray'
+            return 'thrown'
+        if re.match(r'^(?!You\b)[\w\-\' ]+? (?:bites|hits|kicks|butts|claws) (?:the )?' + NYM, q): return 'pet or other monster'
+    return 'melee'
+
+
+def nymph_chases(g):
+    by = collections.defaultdict(list)
+    for l in g['ctrl']['nyl']:
+        by[l[1]].append(l)
+    out = []
+    wield = g['ctrl']['wield']
+    for d, ls in by.items():
+        ls.sort(key=lambda l: l[0])
+        cl = []
+        for l in ls:
+            if cl and l[0] - cl[-1][-1][0] <= 100: cl[-1].append(l)
+            else: cl.append([l])
+        for k in cl:
+            kill_t = theft_t = None; kill_line = None
+            for l in k:
+                x = l[2]
+                if kill_t is None and (re.match(r'^You (?:kill|destroy) ', x) or re.search(r'is killed|is destroyed|dies', x)):
+                    kill_t = l[0]; kill_line = l
+                if theft_t is None and THEFT.search(x) and ' from ' not in x: theft_t = l[0]
+            if kill_line is None or not re.match(r'^You (?:kill|destroy)', kill_line[2]):
+                hero_kill = False
+            else:
+                hero_kill = True
+            end = min([t for t in (kill_t, theft_t) if t is not None], default=None)
+            woke = None
+            for l in k:
+                if WAKE.search(l[2]) and (kill_t is None or l[0] <= kill_t) and not re.search(r'You (?:kill|destroy)', l[2]) and (l[0] < (kill_t or 10 ** 9) or 'wakes up' in l[2] or THEFT.search(l[2])):
+                    # a wake line at the turn of the kill counts only if it is before the kill line itself
+                    woke = l[0] if woke is None else woke
+            hits = misses = 0
+            kinds = collections.Counter(); turns = set(); art = False
+            kmode = None; first_att = None
+            for l in k:
+                if end is not None and l[0] > end: break
+                x = l[2]; pre = l[3:]
+                if ARTIFACT.match(x):
+                    art = True; continue
+                kind, hit = classify(x, pre)
+                if kind is None: continue
+                if kind == 'kill':
+                    kmode = killing_mode(pre)
+                    if kmode == 'melee':
+                        hits += 1; kinds['melee with a weapon (or unknown)' if weapon_at(wield, l[0]) != 'bare hands' else 'bare-handed melee'] += 1
+                    turns.add(l[0]); first_att = first_att if first_att is not None else l[0]
+                    continue
+                if kind == 'melee':
+                    kinds['bare-handed melee' if weapon_at(wield, l[0]) == 'bare hands' else 'melee with a weapon (or unknown)'] += 1
+                else:
+                    kinds[kind] += 1
+                if hit: hits += 1
+                else: misses += 1
+                turns.add(l[0]); first_att = first_att if first_att is not None else l[0]
+            wp = weapon_at(wield, kill_t) if (hero_kill and kmode == 'melee') else None
+            out.append(dict(name=g['name'], kind=g['kind'], hero_kill=hero_kill, kill_t=kill_t, theft_t=theft_t, first_theft=(theft_t is not None and (kill_t is None or theft_t <= kill_t)),
+                            woke_before_end=woke is not None, hits=hits, misses=misses, volleys=len(turns), kinds=dict(kinds), kmode=kmode, weapon=wp, artifact=art,
+                            attacked=bool(turns)))
+    return out
+
+
+def section8(C, games):
+    R8 = {}
+    chases = {c: [x for g in gs for x in nymph_chases(g)] for c, gs in C.items()}
+    for c in chases:
+        for x in chases[c]:
+            x['asleep'] = x['hero_kill'] and not x['first_theft'] and not x['woke_before_end']
+    def dist(xs, key):
+        n = len(xs)
+        v = [x[key] for x in xs]
+        def q(p): return sorted(v)[int(p * (len(v) - 1))] if v else None
+        return dict(n=n, median=med(v), q1=q(.25), q3=q(.75), one=sum(1 for a in v if a == 1), two=sum(1 for a in v if a == 2), three=sum(1 for a in v if a == 3), four_plus=sum(1 for a in v if a >= 4))
+    for c, xs in chases.items():
+        r = {}
+        groups = collections.OrderedDict([
+            ('asleep: killed by the hero, no wake or theft line first', [x for x in xs if x['asleep']]),
+            ('woke: killed by the hero after a wake line, no theft first', [x for x in xs if x['hero_kill'] and not x['first_theft'] and x['woke_before_end']]),
+            ('killed by the hero after she stole', [x for x in xs if x['hero_kill'] and x['first_theft']]),
+            ('all nymph kills by the hero', [x for x in xs if x['hero_kill']])])
+        for name, g_ in groups.items():
+            kc = collections.Counter(); weap = collections.Counter(); modes = collections.Counter()
+            for x in g_:
+                for k, v in x['kinds'].items(): kc[k] += v
+                modes[x['kmode']] += 1
+                if x['weapon']: weap[x['weapon']] += 1
+            tot = sum(kc.values())
+            row = dict(n=len(g_), attack_lines_by_kind=dict(kc.most_common()), attack_share_by_kind={k: round(100.0 * v / tot, 1) for k, v in kc.most_common()} if tot else {},
+                       kill_mode=dict(modes.most_common()), hits=dist(g_, 'hits'), volleys=dist(g_, 'volleys'),
+                       misses_before_kill=dict(total=sum(x['misses'] for x in g_), chases_with_a_miss=sum(1 for x in g_ if x['misses'])),
+                       artifact_line_seen=sum(1 for x in g_ if x['artifact']), weapons_wielded_for_melee_kills=dict(weap.most_common(14)),
+                       single_hit_or_volley=pct(sum(1 for x in g_ if x['volleys'] <= 1), len(g_)))
+            mm = [x for x in g_ if x['kmode'] == 'melee']; rr = [x for x in g_ if x['kmode'] not in (None, 'melee')]
+            row['melee_kills'] = dist(mm, 'hits'); row['ranged_or_other_kills'] = dist(rr, 'hits')
+            row['kill_mode_hits'] = {m: dist([x for x in g_ if x['kmode'] == m], 'hits') for m in set(x['kmode'] for x in g_ if x['kmode'])}
+            r[name] = row
+        # hits delivered when the encounter ended, by outcome
+        hz = {}
+        for h in ('0', '1', '2', '3', '4+'):
+            sel = [x for x in xs if x['attacked'] or True]
+            def hh(x): return str(x['hits']) if x['hits'] < 4 else '4+'
+            ks = [x for x in xs if x['hero_kill'] and not x['first_theft'] and hh(x) == h]
+            ts = [x for x in xs if x['first_theft'] and hh(x) == h]
+            hz[h] = dict(kills_no_theft=len(ks), thefts_first=len(ts), share_theft=pct(len(ts), len(ks) + len(ts)))
+        r['hits_before_end_by_outcome'] = hz
+        r['encounters'] = len(xs)
+        R8[c] = r
+    return R8
+
+
 # ------------------------------------------------------------------ analysis
 def analyze(inf, outj, outm):
     D = json.load(open(inf))
@@ -686,6 +853,8 @@ def analyze(inf, outj, outm):
         q7[cname] = r
     R['q7_leprechaun_amount'] = q7
 
+    R['q8_nymph_kills'] = section8(C, games)
+
     # ---------------- verbatim examples
     ex = collections.OrderedDict()
     for ty in ('nymph', 'monkey', 'leprechaun'):
@@ -846,6 +1015,28 @@ def write_md(R, outm):
             P('| %s | %s | %d | %s | %s | %s | %s%% (%d of %d gold) |' % (cname, b, x['n'], fmt(x['pursued']), fmt(x['killed']), fmt(x['recovered']), x['share_of_gold_recovered'], x['gold_back'], x['gold_stolen']))
         P('| %s | all readable | %d of %d | | | | %s%% (%d of %d gold); median stolen %s |' % (cname, r['amount_readable'], r['incidents'], r['share_of_gold_recovered'], r['total_recovered'], r['total_stolen'], r['median_stolen']))
     P('')
+    P('## 8. How strong players kill nymphs\n')
+    P('Source: nymph lines with the two sentences before them, grouped into encounters (100 turns between lines, one level). Attack types come from the message form: "You hit/smite/slash the nymph" is melee (bare-handed when the last wield line says bare, gloved or empty hands, else a weapon or unknown, since the weapon is named only when the inventory or a wield line was shown); "You kick"; "The dagger hits the nymph" after "You throw/shoot" is thrown or fired (a monster\'s missile reads "X throws a dart at"); "The spell hits", "The wand hits" and "The sleep ray hits" are spell, wand and ray; "The kitten bites the nymph" is a pet or other monster. Artifact lines ("Lightning strikes", "The fiery blade burns") are counted as an artifact weapon, not as an extra hit. Hits are hit lines plus the killing blow of a melee kill (a ranged kill already shows its hit line); misses are counted separately. The weapon at a melee kill is the last wield line in the recording before the kill, so it can be stale or missing (unknown); it shows what was wielded, mostly a pick-axe, bare hands or a dagger, not a full weapon census. Two-weapon fighting and applying a polearm show no distinct line and are not separated.\n')
+    P('C rules (5.0): a melee blow at a sleeping monster gets +2 to hit (find_roll_to_hit); a thrown object at a sleeping target gets +2 as well (dothrow.c). After a melee hit that does not kill, wakeup() clears the sleep and prints "wakes up!" (hmon_hitmon), so a nymph killed by the first hit never shows the line; a missed melee swing also wakes her, a missed throw only 1 time in 3. A kill in her sleep therefore needs a first strike that kills. A nymph has level 3 and about 3d8 hit points (13.5 on average); a long sword does d8 (d12 against large) plus bonuses, a dagger d4, so 1 to 3 hits.\n')
+    for c, r in R['q8_nymph_kills'].items():
+        P('### %s (%d nymph encounters)\n' % (c, r['encounters']))
+        P('| group | encounters | attack lines by kind (share) | how she died | hits: median [q1-q3] | 1 / 2 / 3 / 4+ hits | one hit or one volley | chases with a miss (misses) | artifact line seen |')
+        P('|---|---|---|---|---|---|---|---|---|')
+        for name, v in r.items():
+            if not isinstance(v, dict) or 'attack_share_by_kind' not in v: continue
+            h = v['hits']
+            P('| %s | %d | %s | %s | %s [%s-%s] | %d / %d / %d / %d | %s%% | %d (%d) | %d |' % (name, v['n'], ', '.join('%s %s%%' % kv for kv in v['attack_share_by_kind'].items()), v['kill_mode'], h['median'], h['q1'], h['q3'], h['one'], h['two'], h['three'], h['four_plus'], v['single_hit_or_volley'], v['misses_before_kill']['chases_with_a_miss'], v['misses_before_kill']['total'], v['artifact_line_seen']))
+        P('')
+        for name in list(r)[:2]:
+            v = r[name]
+            P('- %s: melee kills hits %s; ranged and other kills hits %s; weapon at the melee kill %s' % (name, {k: v['melee_kills'][k] for k in ('n', 'median', 'one', 'two', 'three', 'four_plus')}, {k: v['ranged_or_other_kills'][k] for k in ('n', 'median', 'one', 'two', 'three', 'four_plus')}, v['weapons_wielded_for_melee_kills']))
+        P('')
+        P('Hits the hero had delivered when the encounter ended, by outcome (theft first = the nymph stole before dying; 0 hits = she stole before the hero struck):\n')
+        P('| hits so far | killed, no theft first | she stole first | share that ended in theft |')
+        P('|---|---|---|---|')
+        for hh, v in r['hits_before_end_by_outcome'].items():
+            P('| %s | %d | %d | %s%% |' % (hh, v['kills_no_theft'], v['thefts_first'], v['share_theft']))
+        P('')
     P('## What the data cannot answer\n')
     P('- Intent. A kill after a theft may be the hero chasing her, the nymph returning to steal again, or an unrelated fight; the messages do not say which. "Killed within 300 turns" credits any nymph of the same kind on the same level, not necessarily the thief.')
     P('- Telepathy. Telepathy shows monsters on the map, not as a message; only the blindfold line and the Blind status are visible, and the data cannot show that a blinded hero saw her. Intrinsic telepathy while blind from other causes counts the same.')

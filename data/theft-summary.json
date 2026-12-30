@@ -11353,6 +11353,1101 @@
    }
   }
  },
+ "q8_nymph_kills": {
+  "strong": {
+   "asleep: killed by the hero, no wake or theft line first": {
+    "n": 332,
+    "attack_lines_by_kind": {
+     "melee with a weapon (or unknown)": 209,
+     "thrown": 177,
+     "bare-handed melee": 116,
+     "ray": 10,
+     "spell": 9,
+     "pet or other monster": 8,
+     "wand": 2
+    },
+    "attack_share_by_kind": {
+     "melee with a weapon (or unknown)": 39.4,
+     "thrown": 33.3,
+     "bare-handed melee": 21.8,
+     "ray": 1.9,
+     "spell": 1.7,
+     "pet or other monster": 1.5,
+     "wand": 0.4
+    },
+    "kill_mode": {
+     "melee": 271,
+     "thrown": 51,
+     "spell": 7,
+     "wand": 1,
+     "null": 1,
+     "pet or other monster": 1
+    },
+    "hits": {
+     "n": 332,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 212,
+     "two": 81,
+     "three": 28,
+     "four_plus": 10
+    },
+    "volleys": {
+     "n": 332,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 246,
+     "two": 59,
+     "three": 20,
+     "four_plus": 6
+    },
+    "misses_before_kill": {
+     "total": 24,
+     "chases_with_a_miss": 21
+    },
+    "artifact_line_seen": 40,
+    "weapons_wielded_for_melee_kills": {
+     "bare hands": 96,
+     "unknown": 60,
+     "pick-axe": 55,
+     "cockatrice corpse": 8,
+     "yumi": 6,
+     "food ration": 5,
+     "lamp": 4,
+     "bag of holding": 3,
+     "dagger": 3,
+     "wand of slow monster": 2,
+     "longbow of diana": 2,
+     "magic lamp": 2,
+     "iron shoe": 2,
+     "magic lamp named magic": 2
+    },
+    "single_hit_or_volley": 74.4,
+    "melee_kills": {
+     "n": 271,
+     "median": 1,
+     "q1": 1,
+     "q3": 2,
+     "one": 196,
+     "two": 55,
+     "three": 16,
+     "four_plus": 4
+    },
+    "ranged_or_other_kills": {
+     "n": 60,
+     "median": 2.0,
+     "q1": 1,
+     "q3": 3,
+     "one": 16,
+     "two": 26,
+     "three": 12,
+     "four_plus": 6
+    },
+    "kill_mode_hits": {
+     "wand": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "pet or other monster": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 51,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 8,
+      "two": 25,
+      "three": 12,
+      "four_plus": 6
+     },
+     "melee": {
+      "n": 271,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 196,
+      "two": 55,
+      "three": 16,
+      "four_plus": 4
+     },
+     "spell": {
+      "n": 7,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 6,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     }
+    }
+   },
+   "woke: killed by the hero after a wake line, no theft first": {
+    "n": 242,
+    "attack_lines_by_kind": {
+     "thrown": 261,
+     "melee with a weapon (or unknown)": 158,
+     "bare-handed melee": 94,
+     "pet or other monster": 41,
+     "ray": 27,
+     "spell": 4
+    },
+    "attack_share_by_kind": {
+     "thrown": 44.6,
+     "melee with a weapon (or unknown)": 27.0,
+     "bare-handed melee": 16.1,
+     "pet or other monster": 7.0,
+     "ray": 4.6,
+     "spell": 0.7
+    },
+    "kill_mode": {
+     "melee": 163,
+     "thrown": 69,
+     "ray": 6,
+     "pet or other monster": 2,
+     "spell": 2
+    },
+    "hits": {
+     "n": 242,
+     "median": 2.0,
+     "q1": 2,
+     "q3": 3,
+     "one": 54,
+     "two": 111,
+     "three": 48,
+     "four_plus": 29
+    },
+    "volleys": {
+     "n": 242,
+     "median": 2.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 89,
+     "two": 100,
+     "three": 41,
+     "four_plus": 12
+    },
+    "misses_before_kill": {
+     "total": 24,
+     "chases_with_a_miss": 16
+    },
+    "artifact_line_seen": 35,
+    "weapons_wielded_for_melee_kills": {
+     "bare hands": 64,
+     "pick-axe": 42,
+     "unknown": 23,
+     "lamp": 3,
+     "dagger": 3,
+     "food ration": 3,
+     "orcish bow": 2,
+     "magic lamp": 2,
+     "wand of slow monster": 1,
+     "merging: b - 32 shuriken": 1,
+     "tin opener": 1,
+     "brass lantern": 1,
+     "bag of holding": 1,
+     "potion of healing": 1
+    },
+    "single_hit_or_volley": 36.8,
+    "melee_kills": {
+     "n": 163,
+     "median": 2,
+     "q1": 1,
+     "q3": 3,
+     "one": 49,
+     "two": 68,
+     "three": 30,
+     "four_plus": 16
+    },
+    "ranged_or_other_kills": {
+     "n": 79,
+     "median": 2,
+     "q1": 2,
+     "q3": 3,
+     "one": 5,
+     "two": 43,
+     "three": 18,
+     "four_plus": 13
+    },
+    "kill_mode_hits": {
+     "ray": {
+      "n": 6,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 2,
+      "two": 4,
+      "three": 0,
+      "four_plus": 0
+     },
+     "pet or other monster": {
+      "n": 2,
+      "median": 1.5,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 69,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 2,
+      "two": 36,
+      "three": 18,
+      "four_plus": 13
+     },
+     "melee": {
+      "n": 163,
+      "median": 2,
+      "q1": 1,
+      "q3": 3,
+      "one": 49,
+      "two": 68,
+      "three": 30,
+      "four_plus": 16
+     },
+     "spell": {
+      "n": 2,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 2,
+      "three": 0,
+      "four_plus": 0
+     }
+    }
+   },
+   "killed by the hero after she stole": {
+    "n": 66,
+    "attack_lines_by_kind": {
+     "melee with a weapon (or unknown)": 23,
+     "bare-handed melee": 17,
+     "thrown": 11,
+     "pet or other monster": 4,
+     "ray": 4
+    },
+    "attack_share_by_kind": {
+     "melee with a weapon (or unknown)": 39.0,
+     "bare-handed melee": 28.8,
+     "thrown": 18.6,
+     "pet or other monster": 6.8,
+     "ray": 6.8
+    },
+    "kill_mode": {
+     "null": 61,
+     "melee": 4,
+     "thrown": 1
+    },
+    "hits": {
+     "n": 66,
+     "median": 1.0,
+     "q1": 0,
+     "q3": 1,
+     "one": 24,
+     "two": 7,
+     "three": 3,
+     "four_plus": 1
+    },
+    "volleys": {
+     "n": 66,
+     "median": 1.0,
+     "q1": 0,
+     "q3": 1,
+     "one": 29,
+     "two": 8,
+     "three": 2,
+     "four_plus": 0
+    },
+    "misses_before_kill": {
+     "total": 8,
+     "chases_with_a_miss": 7
+    },
+    "artifact_line_seen": 3,
+    "weapons_wielded_for_melee_kills": {
+     "bare hands": 2,
+     "unknown": 1,
+     "cockatrice corpse": 1
+    },
+    "single_hit_or_volley": 84.8,
+    "melee_kills": {
+     "n": 4,
+     "median": 1.5,
+     "q1": 1,
+     "q3": 2,
+     "one": 2,
+     "two": 1,
+     "three": 0,
+     "four_plus": 1
+    },
+    "ranged_or_other_kills": {
+     "n": 1,
+     "median": 3,
+     "q1": 3,
+     "q3": 3,
+     "one": 0,
+     "two": 0,
+     "three": 1,
+     "four_plus": 0
+    },
+    "kill_mode_hits": {
+     "thrown": {
+      "n": 1,
+      "median": 3,
+      "q1": 3,
+      "q3": 3,
+      "one": 0,
+      "two": 0,
+      "three": 1,
+      "four_plus": 0
+     },
+     "melee": {
+      "n": 4,
+      "median": 1.5,
+      "q1": 1,
+      "q3": 2,
+      "one": 2,
+      "two": 1,
+      "three": 0,
+      "four_plus": 1
+     }
+    }
+   },
+   "all nymph kills by the hero": {
+    "n": 640,
+    "attack_lines_by_kind": {
+     "thrown": 449,
+     "melee with a weapon (or unknown)": 390,
+     "bare-handed melee": 227,
+     "pet or other monster": 53,
+     "ray": 41,
+     "spell": 13,
+     "wand": 2
+    },
+    "attack_share_by_kind": {
+     "thrown": 38.2,
+     "melee with a weapon (or unknown)": 33.2,
+     "bare-handed melee": 19.3,
+     "pet or other monster": 4.5,
+     "ray": 3.5,
+     "spell": 1.1,
+     "wand": 0.2
+    },
+    "kill_mode": {
+     "melee": 438,
+     "thrown": 121,
+     "null": 62,
+     "spell": 9,
+     "ray": 6,
+     "pet or other monster": 3,
+     "wand": 1
+    },
+    "hits": {
+     "n": 640,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 290,
+     "two": 199,
+     "three": 79,
+     "four_plus": 40
+    },
+    "volleys": {
+     "n": 640,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 364,
+     "two": 167,
+     "three": 63,
+     "four_plus": 18
+    },
+    "misses_before_kill": {
+     "total": 56,
+     "chases_with_a_miss": 44
+    },
+    "artifact_line_seen": 78,
+    "weapons_wielded_for_melee_kills": {
+     "bare hands": 162,
+     "pick-axe": 97,
+     "unknown": 84,
+     "cockatrice corpse": 9,
+     "food ration": 8,
+     "lamp": 7,
+     "yumi": 7,
+     "dagger": 6,
+     "magic lamp": 4,
+     "bag of holding": 4,
+     "orcish bow": 3,
+     "wand of slow monster": 3,
+     "magic lamp named magic": 3,
+     "what do you want to dip 152 shuriken": 3
+    },
+    "single_hit_or_volley": 61.2,
+    "melee_kills": {
+     "n": 438,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 247,
+     "two": 124,
+     "three": 46,
+     "four_plus": 21
+    },
+    "ranged_or_other_kills": {
+     "n": 140,
+     "median": 2.0,
+     "q1": 2,
+     "q3": 3,
+     "one": 21,
+     "two": 69,
+     "three": 31,
+     "four_plus": 19
+    },
+    "kill_mode_hits": {
+     "wand": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "ray": {
+      "n": 6,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 2,
+      "two": 4,
+      "three": 0,
+      "four_plus": 0
+     },
+     "pet or other monster": {
+      "n": 3,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 2,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 121,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 10,
+      "two": 61,
+      "three": 31,
+      "four_plus": 19
+     },
+     "melee": {
+      "n": 438,
+      "median": 1.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 247,
+      "two": 124,
+      "three": 46,
+      "four_plus": 21
+     },
+     "spell": {
+      "n": 9,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 6,
+      "two": 3,
+      "three": 0,
+      "four_plus": 0
+     }
+    }
+   },
+   "hits_before_end_by_outcome": {
+    "0": {
+     "kills_no_theft": 1,
+     "thefts_first": 62,
+     "share_theft": 98.4
+    },
+    "1": {
+     "kills_no_theft": 266,
+     "thefts_first": 40,
+     "share_theft": 13.1
+    },
+    "2": {
+     "kills_no_theft": 192,
+     "thefts_first": 13,
+     "share_theft": 6.3
+    },
+    "3": {
+     "kills_no_theft": 76,
+     "thefts_first": 4,
+     "share_theft": 5.0
+    },
+    "4+": {
+     "kills_no_theft": 39,
+     "thefts_first": 2,
+     "share_theft": 4.9
+    }
+   },
+   "encounters": 1018
+  },
+  "ordinary": {
+   "asleep: killed by the hero, no wake or theft line first": {
+    "n": 49,
+    "attack_lines_by_kind": {
+     "melee with a weapon (or unknown)": 35,
+     "thrown": 31,
+     "spell": 9,
+     "ray": 7,
+     "bare-handed melee": 4,
+     "pet or other monster": 4,
+     "wand": 2
+    },
+    "attack_share_by_kind": {
+     "melee with a weapon (or unknown)": 38.0,
+     "thrown": 33.7,
+     "spell": 9.8,
+     "ray": 7.6,
+     "bare-handed melee": 4.3,
+     "pet or other monster": 4.3,
+     "wand": 2.2
+    },
+    "kill_mode": {
+     "melee": 33,
+     "spell": 7,
+     "thrown": 7,
+     "ray": 1,
+     "wand": 1
+    },
+    "hits": {
+     "n": 49,
+     "median": 1,
+     "q1": 1,
+     "q3": 2,
+     "one": 31,
+     "two": 12,
+     "three": 2,
+     "four_plus": 4
+    },
+    "volleys": {
+     "n": 49,
+     "median": 1,
+     "q1": 1,
+     "q3": 2,
+     "one": 30,
+     "two": 11,
+     "three": 3,
+     "four_plus": 5
+    },
+    "misses_before_kill": {
+     "total": 10,
+     "chases_with_a_miss": 6
+    },
+    "artifact_line_seen": 2,
+    "weapons_wielded_for_melee_kills": {
+     "unknown": 13,
+     "bare hands": 4,
+     "lamp": 4,
+     "pick-axe": 4,
+     "blue gem": 2,
+     "cockatrice corpse": 2,
+     "pick-axe named picky": 1,
+     "pick-axe named pickachu": 1,
+     "pick-axe named not ?": 1,
+     "arrow": 1
+    },
+    "single_hit_or_volley": 61.2,
+    "melee_kills": {
+     "n": 33,
+     "median": 1,
+     "q1": 1,
+     "q3": 2,
+     "one": 22,
+     "two": 7,
+     "three": 1,
+     "four_plus": 3
+    },
+    "ranged_or_other_kills": {
+     "n": 16,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 9,
+     "two": 5,
+     "three": 1,
+     "four_plus": 1
+    },
+    "kill_mode_hits": {
+     "wand": {
+      "n": 1,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     },
+     "ray": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 7,
+      "median": 2,
+      "q1": 1,
+      "q3": 2,
+      "one": 2,
+      "two": 3,
+      "three": 1,
+      "four_plus": 1
+     },
+     "melee": {
+      "n": 33,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 22,
+      "two": 7,
+      "three": 1,
+      "four_plus": 3
+     },
+     "spell": {
+      "n": 7,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 6,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     }
+    }
+   },
+   "woke: killed by the hero after a wake line, no theft first": {
+    "n": 53,
+    "attack_lines_by_kind": {
+     "thrown": 85,
+     "melee with a weapon (or unknown)": 29,
+     "bare-handed melee": 16,
+     "spell": 12,
+     "ray": 10,
+     "pet or other monster": 8,
+     "wand": 5
+    },
+    "attack_share_by_kind": {
+     "thrown": 51.5,
+     "melee with a weapon (or unknown)": 17.6,
+     "bare-handed melee": 9.7,
+     "spell": 7.3,
+     "ray": 6.1,
+     "pet or other monster": 4.8,
+     "wand": 3.0
+    },
+    "kill_mode": {
+     "melee": 29,
+     "thrown": 16,
+     "spell": 5,
+     "wand": 2,
+     "ray": 1
+    },
+    "hits": {
+     "n": 53,
+     "median": 2,
+     "q1": 2,
+     "q3": 3,
+     "one": 7,
+     "two": 23,
+     "three": 12,
+     "four_plus": 11
+    },
+    "volleys": {
+     "n": 53,
+     "median": 2,
+     "q1": 1,
+     "q3": 3,
+     "one": 15,
+     "two": 18,
+     "three": 13,
+     "four_plus": 7
+    },
+    "misses_before_kill": {
+     "total": 20,
+     "chases_with_a_miss": 9
+    },
+    "artifact_line_seen": 3,
+    "weapons_wielded_for_melee_kills": {
+     "unknown": 9,
+     "bare hands": 9,
+     "pick-axe": 4,
+     "cockatrice corpse": 1,
+     "brass ring": 1,
+     "dwarvish mithril-coat": 1,
+     "dagger": 1,
+     "lamp": 1,
+     "lamp called magic": 1,
+     "sling": 1
+    },
+    "single_hit_or_volley": 28.3,
+    "melee_kills": {
+     "n": 29,
+     "median": 2,
+     "q1": 2,
+     "q3": 3,
+     "one": 6,
+     "two": 14,
+     "three": 5,
+     "four_plus": 4
+    },
+    "ranged_or_other_kills": {
+     "n": 24,
+     "median": 3.0,
+     "q1": 2,
+     "q3": 4,
+     "one": 1,
+     "two": 9,
+     "three": 7,
+     "four_plus": 7
+    },
+    "kill_mode_hits": {
+     "wand": {
+      "n": 2,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 2,
+      "three": 0,
+      "four_plus": 0
+     },
+     "ray": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 16,
+      "median": 3.0,
+      "q1": 2,
+      "q3": 4,
+      "one": 0,
+      "two": 4,
+      "three": 6,
+      "four_plus": 6
+     },
+     "melee": {
+      "n": 29,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 6,
+      "two": 14,
+      "three": 5,
+      "four_plus": 4
+     },
+     "spell": {
+      "n": 5,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 0,
+      "two": 3,
+      "three": 1,
+      "four_plus": 1
+     }
+    }
+   },
+   "killed by the hero after she stole": {
+    "n": 30,
+    "attack_lines_by_kind": {
+     "melee with a weapon (or unknown)": 11,
+     "bare-handed melee": 8,
+     "thrown": 7,
+     "pet or other monster": 3,
+     "spell": 2,
+     "ray": 2
+    },
+    "attack_share_by_kind": {
+     "melee with a weapon (or unknown)": 33.3,
+     "bare-handed melee": 24.2,
+     "thrown": 21.2,
+     "pet or other monster": 9.1,
+     "spell": 6.1,
+     "ray": 6.1
+    },
+    "kill_mode": {
+     "null": 29,
+     "thrown": 1
+    },
+    "hits": {
+     "n": 30,
+     "median": 0.5,
+     "q1": 0,
+     "q3": 1,
+     "one": 8,
+     "two": 4,
+     "three": 1,
+     "four_plus": 2
+    },
+    "volleys": {
+     "n": 30,
+     "median": 0.5,
+     "q1": 0,
+     "q3": 1,
+     "one": 9,
+     "two": 4,
+     "three": 1,
+     "four_plus": 1
+    },
+    "misses_before_kill": {
+     "total": 1,
+     "chases_with_a_miss": 1
+    },
+    "artifact_line_seen": 0,
+    "weapons_wielded_for_melee_kills": {},
+    "single_hit_or_volley": 80.0,
+    "melee_kills": {
+     "n": 0,
+     "median": null,
+     "q1": null,
+     "q3": null,
+     "one": 0,
+     "two": 0,
+     "three": 0,
+     "four_plus": 0
+    },
+    "ranged_or_other_kills": {
+     "n": 1,
+     "median": 7,
+     "q1": 7,
+     "q3": 7,
+     "one": 0,
+     "two": 0,
+     "three": 0,
+     "four_plus": 1
+    },
+    "kill_mode_hits": {
+     "thrown": {
+      "n": 1,
+      "median": 7,
+      "q1": 7,
+      "q3": 7,
+      "one": 0,
+      "two": 0,
+      "three": 0,
+      "four_plus": 1
+     }
+    }
+   },
+   "all nymph kills by the hero": {
+    "n": 132,
+    "attack_lines_by_kind": {
+     "thrown": 123,
+     "melee with a weapon (or unknown)": 75,
+     "bare-handed melee": 28,
+     "spell": 23,
+     "ray": 19,
+     "pet or other monster": 15,
+     "wand": 7
+    },
+    "attack_share_by_kind": {
+     "thrown": 42.4,
+     "melee with a weapon (or unknown)": 25.9,
+     "bare-handed melee": 9.7,
+     "spell": 7.9,
+     "ray": 6.6,
+     "pet or other monster": 5.2,
+     "wand": 2.4
+    },
+    "kill_mode": {
+     "melee": 62,
+     "null": 29,
+     "thrown": 24,
+     "spell": 12,
+     "wand": 3,
+     "ray": 2
+    },
+    "hits": {
+     "n": 132,
+     "median": 2.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 46,
+     "two": 39,
+     "three": 15,
+     "four_plus": 17
+    },
+    "volleys": {
+     "n": 132,
+     "median": 1.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 54,
+     "two": 33,
+     "three": 17,
+     "four_plus": 13
+    },
+    "misses_before_kill": {
+     "total": 31,
+     "chases_with_a_miss": 16
+    },
+    "artifact_line_seen": 5,
+    "weapons_wielded_for_melee_kills": {
+     "unknown": 22,
+     "bare hands": 13,
+     "pick-axe": 8,
+     "lamp": 5,
+     "cockatrice corpse": 3,
+     "blue gem": 2,
+     "brass ring": 1,
+     "dwarvish mithril-coat": 1,
+     "pick-axe named picky": 1,
+     "dagger": 1,
+     "pick-axe named pickachu": 1,
+     "pick-axe named not ?": 1,
+     "lamp called magic": 1,
+     "sling": 1
+    },
+    "single_hit_or_volley": 52.3,
+    "melee_kills": {
+     "n": 62,
+     "median": 2.0,
+     "q1": 1,
+     "q3": 2,
+     "one": 28,
+     "two": 21,
+     "three": 6,
+     "four_plus": 7
+    },
+    "ranged_or_other_kills": {
+     "n": 41,
+     "median": 2,
+     "q1": 2,
+     "q3": 3,
+     "one": 10,
+     "two": 14,
+     "three": 8,
+     "four_plus": 9
+    },
+    "kill_mode_hits": {
+     "wand": {
+      "n": 3,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 3,
+      "three": 0,
+      "four_plus": 0
+     },
+     "ray": {
+      "n": 2,
+      "median": 1.0,
+      "q1": 1,
+      "q3": 1,
+      "one": 2,
+      "two": 0,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 24,
+      "median": 3.0,
+      "q1": 2,
+      "q3": 4,
+      "one": 2,
+      "two": 7,
+      "three": 7,
+      "four_plus": 8
+     },
+     "melee": {
+      "n": 62,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 28,
+      "two": 21,
+      "three": 6,
+      "four_plus": 7
+     },
+     "spell": {
+      "n": 12,
+      "median": 1.5,
+      "q1": 1,
+      "q3": 2,
+      "one": 6,
+      "two": 4,
+      "three": 1,
+      "four_plus": 1
+     }
+    }
+   },
+   "hits_before_end_by_outcome": {
+    "0": {
+     "kills_no_theft": 0,
+     "thefts_first": 63,
+     "share_theft": 100.0
+    },
+    "1": {
+     "kills_no_theft": 38,
+     "thefts_first": 33,
+     "share_theft": 46.5
+    },
+    "2": {
+     "kills_no_theft": 35,
+     "thefts_first": 9,
+     "share_theft": 20.5
+    },
+    "3": {
+     "kills_no_theft": 14,
+     "thefts_first": 4,
+     "share_theft": 22.2
+    },
+    "4+": {
+     "kills_no_theft": 15,
+     "thefts_first": 2,
+     "share_theft": 11.8
+    }
+   },
+   "encounters": 289
+  }
+ },
  "examples": {
   "nymph": {
    "steal": [

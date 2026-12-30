@@ -33,8 +33,8 @@ Incidents and theft lines: strong nymph: 186 incidents, 231 lines; ordinary nymp
 | scroll | 24 (7.5%) | 37 (13.4%) |
 | wand | 23 (7.2%) | 22 (7.9%) |
 | food | 16 (5.0%) | 16 (5.8%) |
-| potion | 15 (4.7%) | 20 (7.2%) |
 | ring | 15 (4.7%) | 14 (5.1%) |
+| potion | 15 (4.7%) | 20 (7.2%) |
 | amulet | 11 (3.4%) | 6 (2.2%) |
 | gem | 7 (2.2%) | 12 (4.3%) |
 | spellbook | 2 (0.6%) | 3 (1.1%) |
@@ -408,6 +408,56 @@ Amount = status-line gold before the first purse line minus the lowest value wit
 | ordinary | 500 to 1,999 | 7 | 14.3% (0.0 to 42.9); 1 of 7 | 71.4% (42.9 to 100.0); 5 of 7 | 28.6% (0.0 to 57.1); 2 of 7 | 23.3% (1686 of 7232 gold) |
 | ordinary | 2,000 and up | 3 | 0.0% (0.0 to 0.0); 0 of 3 | 33.3% (0.0 to 66.7); 1 of 3 | 0.0% (0.0 to 0.0); 0 of 3 | 0.3% (25 of 8015 gold) |
 | ordinary | all readable | 82 of 109 | | | | 19.9% (5143 of 25819 gold); median stolen 138.5 |
+
+## 8. How strong players kill nymphs
+
+Source: nymph lines with the two sentences before them, grouped into encounters (100 turns between lines, one level). Attack types come from the message form: "You hit/smite/slash the nymph" is melee (bare-handed when the last wield line says bare, gloved or empty hands, else a weapon or unknown, since the weapon is named only when the inventory or a wield line was shown); "You kick"; "The dagger hits the nymph" after "You throw/shoot" is thrown or fired (a monster's missile reads "X throws a dart at"); "The spell hits", "The wand hits" and "The sleep ray hits" are spell, wand and ray; "The kitten bites the nymph" is a pet or other monster. Artifact lines ("Lightning strikes", "The fiery blade burns") are counted as an artifact weapon, not as an extra hit. Hits are hit lines plus the killing blow of a melee kill (a ranged kill already shows its hit line); misses are counted separately. The weapon at a melee kill is the last wield line in the recording before the kill, so it can be stale or missing (unknown); it shows what was wielded, mostly a pick-axe, bare hands or a dagger, not a full weapon census. Two-weapon fighting and applying a polearm show no distinct line and are not separated.
+
+C rules (5.0): a melee blow at a sleeping monster gets +2 to hit (find_roll_to_hit); a thrown object at a sleeping target gets +2 as well (dothrow.c). After a melee hit that does not kill, wakeup() clears the sleep and prints "wakes up!" (hmon_hitmon), so a nymph killed by the first hit never shows the line; a missed melee swing also wakes her, a missed throw only 1 time in 3. A kill in her sleep therefore needs a first strike that kills. A nymph has level 3 and about 3d8 hit points (13.5 on average); a long sword does d8 (d12 against large) plus bonuses, a dagger d4, so 1 to 3 hits.
+
+### strong (1018 nymph encounters)
+
+| group | encounters | attack lines by kind (share) | how she died | hits: median [q1-q3] | 1 / 2 / 3 / 4+ hits | one hit or one volley | chases with a miss (misses) | artifact line seen |
+|---|---|---|---|---|---|---|---|---|
+| asleep: killed by the hero, no wake or theft line first | 332 | melee with a weapon (or unknown) 39.4%, thrown 33.3%, bare-handed melee 21.8%, ray 1.9%, spell 1.7%, pet or other monster 1.5%, wand 0.4% | {'melee': 271, 'thrown': 51, 'spell': 7, 'wand': 1, None: 1, 'pet or other monster': 1} | 1.0 [1-2] | 212 / 81 / 28 / 10 | 74.4% | 21 (24) | 40 |
+| woke: killed by the hero after a wake line, no theft first | 242 | thrown 44.6%, melee with a weapon (or unknown) 27.0%, bare-handed melee 16.1%, pet or other monster 7.0%, ray 4.6%, spell 0.7% | {'melee': 163, 'thrown': 69, 'ray': 6, 'pet or other monster': 2, 'spell': 2} | 2.0 [2-3] | 54 / 111 / 48 / 29 | 36.8% | 16 (24) | 35 |
+| killed by the hero after she stole | 66 | melee with a weapon (or unknown) 39.0%, bare-handed melee 28.8%, thrown 18.6%, pet or other monster 6.8%, ray 6.8% | {None: 61, 'melee': 4, 'thrown': 1} | 1.0 [0-1] | 24 / 7 / 3 / 1 | 84.8% | 7 (8) | 3 |
+| all nymph kills by the hero | 640 | thrown 38.2%, melee with a weapon (or unknown) 33.2%, bare-handed melee 19.3%, pet or other monster 4.5%, ray 3.5%, spell 1.1%, wand 0.2% | {'melee': 438, 'thrown': 121, None: 62, 'spell': 9, 'ray': 6, 'pet or other monster': 3, 'wand': 1} | 1.0 [1-2] | 290 / 199 / 79 / 40 | 61.2% | 44 (56) | 78 |
+
+- asleep: killed by the hero, no wake or theft line first: melee kills hits {'n': 271, 'median': 1, 'one': 196, 'two': 55, 'three': 16, 'four_plus': 4}; ranged and other kills hits {'n': 60, 'median': 2.0, 'one': 16, 'two': 26, 'three': 12, 'four_plus': 6}; weapon at the melee kill {'bare hands': 96, 'unknown': 60, 'pick-axe': 55, 'cockatrice corpse': 8, 'yumi': 6, 'food ration': 5, 'lamp': 4, 'bag of holding': 3, 'dagger': 3, 'wand of slow monster': 2, 'longbow of diana': 2, 'magic lamp': 2, 'iron shoe': 2, 'magic lamp named magic': 2}
+- woke: killed by the hero after a wake line, no theft first: melee kills hits {'n': 163, 'median': 2, 'one': 49, 'two': 68, 'three': 30, 'four_plus': 16}; ranged and other kills hits {'n': 79, 'median': 2, 'one': 5, 'two': 43, 'three': 18, 'four_plus': 13}; weapon at the melee kill {'bare hands': 64, 'pick-axe': 42, 'unknown': 23, 'lamp': 3, 'dagger': 3, 'food ration': 3, 'orcish bow': 2, 'magic lamp': 2, 'wand of slow monster': 1, 'merging: b - 32 shuriken': 1, 'tin opener': 1, 'brass lantern': 1, 'bag of holding': 1, 'potion of healing': 1}
+
+Hits the hero had delivered when the encounter ended, by outcome (theft first = the nymph stole before dying; 0 hits = she stole before the hero struck):
+
+| hits so far | killed, no theft first | she stole first | share that ended in theft |
+|---|---|---|---|
+| 0 | 1 | 62 | 98.4% |
+| 1 | 266 | 40 | 13.1% |
+| 2 | 192 | 13 | 6.3% |
+| 3 | 76 | 4 | 5.0% |
+| 4+ | 39 | 2 | 4.9% |
+
+### ordinary (289 nymph encounters)
+
+| group | encounters | attack lines by kind (share) | how she died | hits: median [q1-q3] | 1 / 2 / 3 / 4+ hits | one hit or one volley | chases with a miss (misses) | artifact line seen |
+|---|---|---|---|---|---|---|---|---|
+| asleep: killed by the hero, no wake or theft line first | 49 | melee with a weapon (or unknown) 38.0%, thrown 33.7%, spell 9.8%, ray 7.6%, bare-handed melee 4.3%, pet or other monster 4.3%, wand 2.2% | {'melee': 33, 'spell': 7, 'thrown': 7, 'ray': 1, 'wand': 1} | 1 [1-2] | 31 / 12 / 2 / 4 | 61.2% | 6 (10) | 2 |
+| woke: killed by the hero after a wake line, no theft first | 53 | thrown 51.5%, melee with a weapon (or unknown) 17.6%, bare-handed melee 9.7%, spell 7.3%, ray 6.1%, pet or other monster 4.8%, wand 3.0% | {'melee': 29, 'thrown': 16, 'spell': 5, 'wand': 2, 'ray': 1} | 2 [2-3] | 7 / 23 / 12 / 11 | 28.3% | 9 (20) | 3 |
+| killed by the hero after she stole | 30 | melee with a weapon (or unknown) 33.3%, bare-handed melee 24.2%, thrown 21.2%, pet or other monster 9.1%, spell 6.1%, ray 6.1% | {None: 29, 'thrown': 1} | 0.5 [0-1] | 8 / 4 / 1 / 2 | 80.0% | 1 (1) | 0 |
+| all nymph kills by the hero | 132 | thrown 42.4%, melee with a weapon (or unknown) 25.9%, bare-handed melee 9.7%, spell 7.9%, ray 6.6%, pet or other monster 5.2%, wand 2.4% | {'melee': 62, None: 29, 'thrown': 24, 'spell': 12, 'wand': 3, 'ray': 2} | 2.0 [1-2] | 46 / 39 / 15 / 17 | 52.3% | 16 (31) | 5 |
+
+- asleep: killed by the hero, no wake or theft line first: melee kills hits {'n': 33, 'median': 1, 'one': 22, 'two': 7, 'three': 1, 'four_plus': 3}; ranged and other kills hits {'n': 16, 'median': 1.0, 'one': 9, 'two': 5, 'three': 1, 'four_plus': 1}; weapon at the melee kill {'unknown': 13, 'bare hands': 4, 'lamp': 4, 'pick-axe': 4, 'blue gem': 2, 'cockatrice corpse': 2, 'pick-axe named picky': 1, 'pick-axe named pickachu': 1, 'pick-axe named not ?': 1, 'arrow': 1}
+- woke: killed by the hero after a wake line, no theft first: melee kills hits {'n': 29, 'median': 2, 'one': 6, 'two': 14, 'three': 5, 'four_plus': 4}; ranged and other kills hits {'n': 24, 'median': 3.0, 'one': 1, 'two': 9, 'three': 7, 'four_plus': 7}; weapon at the melee kill {'unknown': 9, 'bare hands': 9, 'pick-axe': 4, 'cockatrice corpse': 1, 'brass ring': 1, 'dwarvish mithril-coat': 1, 'dagger': 1, 'lamp': 1, 'lamp called magic': 1, 'sling': 1}
+
+Hits the hero had delivered when the encounter ended, by outcome (theft first = the nymph stole before dying; 0 hits = she stole before the hero struck):
+
+| hits so far | killed, no theft first | she stole first | share that ended in theft |
+|---|---|---|---|
+| 0 | 0 | 63 | 100.0% |
+| 1 | 38 | 33 | 46.5% |
+| 2 | 35 | 9 | 20.5% |
+| 3 | 14 | 4 | 22.2% |
+| 4+ | 15 | 2 | 11.8% |
 
 ## What the data cannot answer
 
