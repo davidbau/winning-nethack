@@ -5,7 +5,9 @@ Same replay, same records.  The 'nb' list of each P record keeps its first 8 ent
 writes them) and gains, in order:
   nb[8:24]   the 16 squares of the 5x5 ring around the hero (rows dy=-2..2, columns dx=-2..2, the inner 3x3 left out)
   nb[24]     [glyph, colour] of the square the hero stands on, from a map of what the screen showed on that square earlier on the
-             same level (cells within 3 of the hero at every sample, monsters and the hero's own '@' skipped); ['',''] if never seen
+             same level (cells within 2 of the hero at every command wait, within 7 when a monster is in view; monsters and the hero's
+             own '@' skipped); ['',''] if never seen
+  mon[i][5:7]  the same map's glyph and colour for the square of each monster letter ('' if never seen), added to each 'mon' entry
   nb[25]     [status conditions joined by spaces, ''] (Blind, Stun, Conf, Hallu, Lev, ...)
 tools/combat_lib.py reads only nb[0:8], so the old analyses read these files unchanged.
 
@@ -16,7 +18,38 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import combat_scan as cs
 
 _orig = cs.neighbours
+_orig_monsters = cs.monsters
 _shadow = {}
+
+
+def _update(ctx, rad):
+    hx, hy = ctx.hero
+    buf = ctx.screen.buffer
+    sh = _shadow.setdefault((ctx.loc, ctx.dlvl), {})
+    for dy in range(-rad, rad + 1):
+        y = hy + dy
+        if not 1 <= y <= 21: continue
+        row = buf[y]
+        for dx in range(-rad, rad + 1):
+            x = hx + dx
+            if (dx == 0 and dy == 0) or not 0 <= x < cs.MAPCOLS: continue
+            ch = row[x]; c = ch.data
+            if c.isalpha() or c in cs.MONCH: continue
+            if c == ' ' and (x, y) in sh: continue
+            sh[(x, y)] = (c, ch.fg)
+    return sh
+
+
+def monsters_x(ctx, rad=cs.RAD):
+    """combat_scan.monsters, with the map memory updated at every command wait (2 squares around the hero, 7 when a monster is in view)
+    and the remembered glyph and colour of each monster's square appended to its entry ('' when never seen)"""
+    mon = _orig_monsters(ctx, rad)
+    sh = _update(ctx, 7 if mon else 2)
+    hx, hy = ctx.hero
+    for m in mon:
+        t = sh.get((hx + m[3], hy + m[4]))
+        m.append(t[0] if t else ''); m.append(t[1] if t else '')
+    return mon
 
 
 def neighbours_x(ctx):
@@ -24,18 +57,6 @@ def neighbours_x(ctx):
     hx, hy = ctx.hero
     buf = ctx.screen.buffer
     sh = _shadow.setdefault((ctx.loc, ctx.dlvl), {})
-    for dy in range(-3, 4):
-        y = hy + dy
-        if not 1 <= y <= 21: continue
-        row = buf[y]
-        for dx in range(-3, 4):
-            x = hx + dx
-            if (dx == 0 and dy == 0) or not 0 <= x < cs.MAPCOLS: continue
-            ch = row[x]; c = ch.data
-            if c.isalpha() or c in cs.MONCH or c == ' ' and (x, y) not in sh: 
-                if c == ' ': sh[(x, y)] = (c, ch.fg)
-                continue
-            sh[(x, y)] = (c, ch.fg)
     ring = []
     for dy in range(-2, 3):
         for dx in range(-2, 3):
@@ -49,6 +70,7 @@ def neighbours_x(ctx):
     return base + ring + [under] + [[' '.join(ctx.conds), '']]
 
 
+cs.monsters = monsters_x
 cs.neighbours = neighbours_x
 
 if __name__ == '__main__':

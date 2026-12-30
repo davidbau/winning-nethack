@@ -15,7 +15,7 @@ an '@' species (soldier, werecreature, ...) is in such an episode.  A crowd = a 
 one level; it ends at the last such sample.
 
 Position.  Read from the screen: the 8 squares around the hero and the 16 of the ring beyond them, and the glyph last shown on the
-hero's own square (the rescan keeps what every cell within 3 of the hero showed before the hero stood on it).  A square is closed when
+hero's own square (the rescan keeps what every cell within 2 of the hero showed at each command wait, within 7 when a monster is in view).  A square is closed when
 blank, a wall ('|' '-' or box drawing, not in a door colour), a closed door or a boulder; everything else (floor, corridor, open
 door, doorway, objects, monsters, stairs) is open.  Blank squares are rock, unlit floor never seen, or dark: a dark room shows the
 squares next to the hero but not the ring, so room labels in the dark rest on the 8 adjacent squares and "next to a doorway" can be
@@ -192,7 +192,7 @@ class Piece:
 
     def hostile(self, s, rad):
         out = []
-        for ch, fg, at, dx, dy in s['mon']:
+        for ch, fg, at, dx, dy in (m[:5] for m in s['mon']):
             if max(abs(dx), abs(dy)) > rad or not (ch.isalpha() or ch in '@&') or ch == 'F': continue
             if 'u' in at or 'r' in at: continue
             if self.engaged(ch, s['t']): out.append((ch, dx, dy))
@@ -241,7 +241,7 @@ class Piece:
         dot = sx * cx + sy * cy
         out.update(stand=lab, base=base, open=op, dist=dist, moves_to=mv, turns_to=S[jj]['t'] - t0, share=top / sum(cnt.values()),
                    dir=('stayed' if dist == 0 else 'toward' if dot > 0 else 'away' if dot < 0 else 'sideways'),
-                   n_squares=len(cnt))
+                   n_squares=len(cnt), h=list(h), jj=jj)
         return out
 
 
