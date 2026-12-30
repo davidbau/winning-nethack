@@ -1,0 +1,10159 @@
+{
+ "n_games": {
+  "ascended": 332,
+  "near": 450,
+  "strong": 782,
+  "ordinary": 291
+ },
+ "pairs": {
+  "luckstone>sacr": {
+   "label": "Mines End luckstone -> first sacrifice at an altar",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 79,
+     "enabler_already": {
+      "k": 4,
+      "n": 79,
+      "pct": 5.1,
+      "ci90": [
+       2,
+       11
+      ]
+     },
+     "gap_enabler_to_activity": [
+      878,
+      1571,
+      2364
+     ],
+     "activity_without_enabler_yet": {
+      "k": 75,
+      "n": 79,
+      "pct": 94.9,
+      "ci90": [
+       89,
+       98
+      ]
+     },
+     "of_which_enabler_never_seen": 11,
+     "gap_activity_to_enabler": [
+      5107,
+      9795,
+      15222
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 79,
+      "pct": 5.1,
+      "ci90": [
+       2,
+       11
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 71,
+     "activity_before": {
+      "k": 64,
+      "n": 71,
+      "pct": 90.1,
+      "ci90": [
+       83,
+       95
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 71,
+      "pct": 2.8,
+      "ci90": [
+       1,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 71,
+      "pct": 7.0,
+      "ci90": [
+       3,
+       14
+      ]
+     },
+     "gap_when_within": [
+      618,
+      748,
+      878
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 28,
+     "enabler_already": {
+      "k": 1,
+      "n": 28,
+      "pct": 3.6,
+      "ci90": [
+       1,
+       15
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1037,
+      1037,
+      1037
+     ],
+     "activity_without_enabler_yet": {
+      "k": 27,
+      "n": 28,
+      "pct": 96.4,
+      "ci90": [
+       85,
+       99
+      ]
+     },
+     "of_which_enabler_never_seen": 4,
+     "gap_activity_to_enabler": [
+      6783,
+      9819,
+      16082
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 1,
+      "n": 59,
+      "pct": 1.7,
+      "ci90": [
+       0,
+       7
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 25,
+     "activity_before": {
+      "k": 23,
+      "n": 25,
+      "pct": 92.0,
+      "ci90": [
+       78,
+       97
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 25,
+      "pct": 4.0,
+      "ci90": [
+       1,
+       16
+      ]
+     },
+     "later_or_never": {
+      "k": 1,
+      "n": 25,
+      "pct": 4.0,
+      "ci90": [
+       1,
+       16
+      ]
+     },
+     "gap_when_within": [
+      1037,
+      1037,
+      1037
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 107,
+     "enabler_already": {
+      "k": 5,
+      "n": 107,
+      "pct": 4.7,
+      "ci90": [
+       2,
+       9
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1007,
+      1037,
+      2135
+     ],
+     "activity_without_enabler_yet": {
+      "k": 102,
+      "n": 107,
+      "pct": 95.3,
+      "ci90": [
+       91,
+       98
+      ]
+     },
+     "of_which_enabler_never_seen": 15,
+     "gap_activity_to_enabler": [
+      5714,
+      9819,
+      15306
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 5,
+      "n": 138,
+      "pct": 3.6,
+      "ci90": [
+       2,
+       7
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 96,
+     "activity_before": {
+      "k": 87,
+      "n": 96,
+      "pct": 90.6,
+      "ci90": [
+       85,
+       94
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 96,
+      "pct": 3.1,
+      "ci90": [
+       1,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 6,
+      "n": 96,
+      "pct": 6.2,
+      "ci90": [
+       3,
+       12
+      ]
+     },
+     "gap_when_within": [
+      748,
+      1007,
+      1022
+     ]
+    }
+   }
+  },
+  "luckstone>camp": {
+   "label": "Mines End luckstone -> start of an altar camp (an altar with 4+ offerings)",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 31,
+     "enabler_already": {
+      "k": 6,
+      "n": 31,
+      "pct": 19.4,
+      "ci90": [
+       10,
+       33
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3349,
+      5877,
+      8075
+     ],
+     "activity_without_enabler_yet": {
+      "k": 25,
+      "n": 31,
+      "pct": 80.6,
+      "ci90": [
+       67,
+       90
+      ]
+     },
+     "of_which_enabler_never_seen": 5,
+     "gap_activity_to_enabler": [
+      5880,
+      9140,
+      12407
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 31,
+      "pct": 19.4,
+      "ci90": [
+       10,
+       33
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 39,
+     "activity_before": {
+      "k": 20,
+      "n": 39,
+      "pct": 51.3,
+      "ci90": [
+       38,
+       64
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 39,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "later_or_never": {
+      "k": 19,
+      "n": 39,
+      "pct": 48.7,
+      "ci90": [
+       36,
+       62
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 9,
+     "enabler_already": {
+      "k": 1,
+      "n": 9,
+      "pct": 11.1,
+      "ci90": [
+       3,
+       38
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3984,
+      3984,
+      3984
+     ],
+     "activity_without_enabler_yet": {
+      "k": 8,
+      "n": 9,
+      "pct": 88.9,
+      "ci90": [
+       62,
+       97
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      5889,
+      9482,
+      13612
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 1,
+      "n": 19,
+      "pct": 5.3,
+      "ci90": [
+       1,
+       20
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 11,
+     "activity_before": {
+      "k": 6,
+      "n": 11,
+      "pct": 54.5,
+      "ci90": [
+       32,
+       76
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 11,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       20
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 11,
+      "pct": 45.5,
+      "ci90": [
+       24,
+       68
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 40,
+     "enabler_already": {
+      "k": 7,
+      "n": 40,
+      "pct": 17.5,
+      "ci90": [
+       10,
+       29
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3518,
+      4237,
+      7889
+     ],
+     "activity_without_enabler_yet": {
+      "k": 33,
+      "n": 40,
+      "pct": 82.5,
+      "ci90": [
+       71,
+       90
+      ]
+     },
+     "of_which_enabler_never_seen": 7,
+     "gap_activity_to_enabler": [
+      5639,
+      9140,
+      13612
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 7,
+      "n": 50,
+      "pct": 14.0,
+      "ci90": [
+       8,
+       24
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 50,
+     "activity_before": {
+      "k": 26,
+      "n": 50,
+      "pct": 52.0,
+      "ci90": [
+       41,
+       63
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 50,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       5
+      ]
+     },
+     "later_or_never": {
+      "k": 24,
+      "n": 50,
+      "pct": 48.0,
+      "ci90": [
+       37,
+       59
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "luckstone>gift": {
+   "label": "Mines End luckstone -> first artifact gift",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 305,
+     "enabler_already": {
+      "k": 144,
+      "n": 305,
+      "pct": 47.2,
+      "ci90": [
+       43,
+       52
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3012,
+      9930,
+      20271
+     ],
+     "activity_without_enabler_yet": {
+      "k": 161,
+      "n": 305,
+      "pct": 52.8,
+      "ci90": [
+       48,
+       57
+      ]
+     },
+     "of_which_enabler_never_seen": 34,
+     "gap_activity_to_enabler": [
+      4168,
+      7833,
+      13570
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 144,
+      "n": 305,
+      "pct": 47.2,
+      "ci90": [
+       43,
+       52
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 295,
+     "activity_before": {
+      "k": 127,
+      "n": 295,
+      "pct": 43.1,
+      "ci90": [
+       38,
+       48
+      ]
+     },
+     "within_2000_after": {
+      "k": 22,
+      "n": 295,
+      "pct": 7.5,
+      "ci90": [
+       5,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 146,
+      "n": 295,
+      "pct": 49.5,
+      "ci90": [
+       45,
+       54
+      ]
+     },
+     "gap_when_within": [
+      692,
+      1135,
+      1565
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 301,
+     "enabler_already": {
+      "k": 106,
+      "n": 301,
+      "pct": 35.2,
+      "ci90": [
+       31,
+       40
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3120,
+      6700,
+      11952
+     ],
+     "activity_without_enabler_yet": {
+      "k": 195,
+      "n": 301,
+      "pct": 64.8,
+      "ci90": [
+       60,
+       69
+      ]
+     },
+     "of_which_enabler_never_seen": 51,
+     "gap_activity_to_enabler": [
+      3147,
+      7119,
+      12374
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 106,
+      "n": 301,
+      "pct": 35.2,
+      "ci90": [
+       31,
+       40
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 301,
+     "activity_before": {
+      "k": 144,
+      "n": 301,
+      "pct": 47.8,
+      "ci90": [
+       43,
+       53
+      ]
+     },
+     "within_2000_after": {
+      "k": 20,
+      "n": 301,
+      "pct": 6.6,
+      "ci90": [
+       5,
+       9
+      ]
+     },
+     "later_or_never": {
+      "k": 137,
+      "n": 301,
+      "pct": 45.5,
+      "ci90": [
+       41,
+       50
+      ]
+     },
+     "gap_when_within": [
+      543,
+      1078,
+      1252
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 606,
+     "enabler_already": {
+      "k": 250,
+      "n": 606,
+      "pct": 41.3,
+      "ci90": [
+       38,
+       45
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3068,
+      8186,
+      14714
+     ],
+     "activity_without_enabler_yet": {
+      "k": 356,
+      "n": 606,
+      "pct": 58.7,
+      "ci90": [
+       55,
+       62
+      ]
+     },
+     "of_which_enabler_never_seen": 85,
+     "gap_activity_to_enabler": [
+      3706,
+      7499,
+      12928
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 250,
+      "n": 606,
+      "pct": 41.3,
+      "ci90": [
+       38,
+       45
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 596,
+     "activity_before": {
+      "k": 271,
+      "n": 596,
+      "pct": 45.5,
+      "ci90": [
+       42,
+       49
+      ]
+     },
+     "within_2000_after": {
+      "k": 42,
+      "n": 596,
+      "pct": 7.0,
+      "ci90": [
+       6,
+       9
+      ]
+     },
+     "later_or_never": {
+      "k": 283,
+      "n": 596,
+      "pct": 47.5,
+      "ci90": [
+       44,
+       51
+      ]
+     },
+     "gap_when_within": [
+      641,
+      1098,
+      1482
+     ]
+    }
+   }
+  },
+  "luckstone>pray": {
+   "label": "Mines End luckstone -> first prayer",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 64,
+     "enabler_already": {
+      "k": 5,
+      "n": 64,
+      "pct": 7.8,
+      "ci90": [
+       4,
+       15
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1007,
+      1298,
+      3276
+     ],
+     "activity_without_enabler_yet": {
+      "k": 59,
+      "n": 64,
+      "pct": 92.2,
+      "ci90": [
+       85,
+       96
+      ]
+     },
+     "of_which_enabler_never_seen": 8,
+     "gap_activity_to_enabler": [
+      4676,
+      9854,
+      13622
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 5,
+      "n": 64,
+      "pct": 7.8,
+      "ci90": [
+       4,
+       15
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 60,
+     "activity_before": {
+      "k": 51,
+      "n": 60,
+      "pct": 85.0,
+      "ci90": [
+       76,
+       91
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 60,
+      "pct": 5.0,
+      "ci90": [
+       2,
+       12
+      ]
+     },
+     "later_or_never": {
+      "k": 6,
+      "n": 60,
+      "pct": 10.0,
+      "ci90": [
+       5,
+       18
+      ]
+     },
+     "gap_when_within": [
+      831,
+      1007,
+      1152
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 26,
+     "enabler_already": {
+      "k": 1,
+      "n": 26,
+      "pct": 3.8,
+      "ci90": [
+       1,
+       16
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1037,
+      1037,
+      1037
+     ],
+     "activity_without_enabler_yet": {
+      "k": 25,
+      "n": 26,
+      "pct": 96.2,
+      "ci90": [
+       84,
+       99
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": [
+      5979,
+      9565,
+      16451
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 1,
+      "n": 50,
+      "pct": 2.0,
+      "ci90": [
+       0,
+       8
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 24,
+     "activity_before": {
+      "k": 22,
+      "n": 24,
+      "pct": 91.7,
+      "ci90": [
+       78,
+       97
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 24,
+      "pct": 4.2,
+      "ci90": [
+       1,
+       17
+      ]
+     },
+     "later_or_never": {
+      "k": 1,
+      "n": 24,
+      "pct": 4.2,
+      "ci90": [
+       1,
+       17
+      ]
+     },
+     "gap_when_within": [
+      1037,
+      1037,
+      1037
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 90,
+     "enabler_already": {
+      "k": 6,
+      "n": 90,
+      "pct": 6.7,
+      "ci90": [
+       3,
+       12
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1014,
+      1168,
+      2782
+     ],
+     "activity_without_enabler_yet": {
+      "k": 84,
+      "n": 90,
+      "pct": 93.3,
+      "ci90": [
+       88,
+       97
+      ]
+     },
+     "of_which_enabler_never_seen": 11,
+     "gap_activity_to_enabler": [
+      5141,
+      9819,
+      14263
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 114,
+      "pct": 5.3,
+      "ci90": [
+       3,
+       10
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 84,
+     "activity_before": {
+      "k": 73,
+      "n": 84,
+      "pct": 86.9,
+      "ci90": [
+       80,
+       92
+      ]
+     },
+     "within_2000_after": {
+      "k": 4,
+      "n": 84,
+      "pct": 4.8,
+      "ci90": [
+       2,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 7,
+      "n": 84,
+      "pct": 8.3,
+      "ci90": [
+       5,
+       15
+      ]
+     },
+     "gap_when_within": [
+      919,
+      1022,
+      1102
+     ]
+    }
+   }
+  },
+  "bag>theft": {
+   "label": "bag or sack -> first pet theft from a shop",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     },
+     "gap_enabler_to_activity": [
+      289,
+      2367,
+      4433
+     ],
+     "activity_without_enabler_yet": {
+      "k": 10,
+      "n": 14,
+      "pct": 71.4,
+      "ci90": [
+       49,
+       86
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      623,
+      1793,
+      8006
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 57,
+     "activity_before": {
+      "k": 7,
+      "n": 57,
+      "pct": 12.3,
+      "ci90": [
+       7,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 57,
+      "pct": 3.5,
+      "ci90": [
+       1,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 48,
+      "n": 57,
+      "pct": 84.2,
+      "ci90": [
+       75,
+       91
+      ]
+     },
+     "gap_when_within": [
+      250,
+      270,
+      289
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 9,
+     "enabler_already": {
+      "k": 3,
+      "n": 9,
+      "pct": 33.3,
+      "ci90": [
+       14,
+       60
+      ]
+     },
+     "gap_enabler_to_activity": [
+      687,
+      1157,
+      1845
+     ],
+     "activity_without_enabler_yet": {
+      "k": 6,
+      "n": 9,
+      "pct": 66.7,
+      "ci90": [
+       40,
+       86
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      949,
+      3516,
+      4725
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 19,
+     "activity_before": {
+      "k": 3,
+      "n": 19,
+      "pct": 15.8,
+      "ci90": [
+       6,
+       34
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 19,
+      "pct": 10.5,
+      "ci90": [
+       4,
+       27
+      ]
+     },
+     "later_or_never": {
+      "k": 14,
+      "n": 19,
+      "pct": 73.7,
+      "ci90": [
+       55,
+       87
+      ]
+     },
+     "gap_when_within": [
+      452,
+      687,
+      922
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 23,
+     "enabler_already": {
+      "k": 7,
+      "n": 23,
+      "pct": 30.4,
+      "ci90": [
+       17,
+       48
+      ]
+     },
+     "gap_enabler_to_activity": [
+      270,
+      1157,
+      3480
+     ],
+     "activity_without_enabler_yet": {
+      "k": 16,
+      "n": 23,
+      "pct": 69.6,
+      "ci90": [
+       52,
+       83
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      704,
+      2654,
+      7694
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 8,
+      "n": 28,
+      "pct": 28.6,
+      "ci90": [
+       17,
+       44
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 76,
+     "activity_before": {
+      "k": 10,
+      "n": 76,
+      "pct": 13.2,
+      "ci90": [
+       8,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 4,
+      "n": 76,
+      "pct": 5.3,
+      "ci90": [
+       2,
+       11
+      ]
+     },
+     "later_or_never": {
+      "k": 62,
+      "n": 76,
+      "pct": 81.6,
+      "ci90": [
+       73,
+       88
+      ]
+     },
+     "gap_when_within": [
+      228,
+      270,
+      520
+     ]
+    }
+   }
+  },
+  "bag>credit": {
+   "label": "bag or sack -> first shop credit trick",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 3,
+     "enabler_already": {
+      "k": 3,
+      "n": 3,
+      "pct": 100.0,
+      "ci90": [
+       53,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      116,
+      203,
+      580
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 3,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       47
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 3,
+      "n": 3,
+      "pct": 100.0,
+      "ci90": [
+       53,
+       100
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 53,
+     "activity_before": {
+      "k": 0,
+      "n": 53,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       5
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 53,
+      "pct": 5.7,
+      "ci90": [
+       2,
+       13
+      ]
+     },
+     "later_or_never": {
+      "k": 50,
+      "n": 53,
+      "pct": 94.3,
+      "ci90": [
+       87,
+       98
+      ]
+     },
+     "gap_when_within": [
+      116,
+      203,
+      580
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 2,
+     "enabler_already": {
+      "k": 1,
+      "n": 2,
+      "pct": 50.0,
+      "ci90": [
+       12,
+       88
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2569,
+      2569,
+      2569
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 2,
+      "pct": 50.0,
+      "ci90": [
+       12,
+       88
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      1168,
+      1168,
+      1168
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 3,
+      "n": 7,
+      "pct": 42.9,
+      "ci90": [
+       19,
+       71
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 19,
+     "activity_before": {
+      "k": 1,
+      "n": 19,
+      "pct": 5.3,
+      "ci90": [
+       1,
+       20
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 19,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       12
+      ]
+     },
+     "later_or_never": {
+      "k": 18,
+      "n": 19,
+      "pct": 94.7,
+      "ci90": [
+       80,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      160,
+      580,
+      1360
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      1168,
+      1168,
+      1168
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 10,
+      "pct": 60.0,
+      "ci90": [
+       35,
+       81
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 72,
+     "activity_before": {
+      "k": 1,
+      "n": 72,
+      "pct": 1.4,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 72,
+      "pct": 4.2,
+      "ci90": [
+       2,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 68,
+      "n": 72,
+      "pct": 94.4,
+      "ci90": [
+       88,
+       97
+      ]
+     },
+     "gap_when_within": [
+      116,
+      203,
+      580
+     ]
+    }
+   }
+  },
+  "bag>heist": {
+   "label": "bag or sack -> first vault heist",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 10,
+      "n": 18,
+      "pct": 55.6,
+      "ci90": [
+       37,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": [
+      6470,
+      9666,
+      21478
+     ],
+     "activity_without_enabler_yet": {
+      "k": 8,
+      "n": 18,
+      "pct": 44.4,
+      "ci90": [
+       27,
+       63
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      1474,
+      3701,
+      6296
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 10,
+      "n": 18,
+      "pct": 55.6,
+      "ci90": [
+       37,
+       73
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 53,
+     "activity_before": {
+      "k": 7,
+      "n": 53,
+      "pct": 13.2,
+      "ci90": [
+       7,
+       23
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 53,
+      "pct": 1.9,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 45,
+      "n": 53,
+      "pct": 84.9,
+      "ci90": [
+       75,
+       91
+      ]
+     },
+     "gap_when_within": [
+      1962,
+      1962,
+      1962
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 6,
+     "enabler_already": {
+      "k": 3,
+      "n": 6,
+      "pct": 50.0,
+      "ci90": [
+       22,
+       78
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4499,
+      4924,
+      9366
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 6,
+      "pct": 50.0,
+      "ci90": [
+       22,
+       78
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      2655,
+      2948,
+      3240
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 11,
+      "pct": 54.5,
+      "ci90": [
+       32,
+       76
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 18,
+     "activity_before": {
+      "k": 2,
+      "n": 18,
+      "pct": 11.1,
+      "ci90": [
+       4,
+       29
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 18,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       13
+      ]
+     },
+     "later_or_never": {
+      "k": 16,
+      "n": 18,
+      "pct": 88.9,
+      "ci90": [
+       71,
+       96
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 24,
+     "enabler_already": {
+      "k": 13,
+      "n": 24,
+      "pct": 54.2,
+      "ci90": [
+       38,
+       70
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4924,
+      7924,
+      16466
+     ],
+     "activity_without_enabler_yet": {
+      "k": 11,
+      "n": 24,
+      "pct": 45.8,
+      "ci90": [
+       30,
+       62
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      1516,
+      3532,
+      4805
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 16,
+      "n": 29,
+      "pct": 55.2,
+      "ci90": [
+       40,
+       69
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 71,
+     "activity_before": {
+      "k": 9,
+      "n": 71,
+      "pct": 12.7,
+      "ci90": [
+       8,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 71,
+      "pct": 1.4,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "later_or_never": {
+      "k": 61,
+      "n": 71,
+      "pct": 85.9,
+      "ci90": [
+       78,
+       91
+      ]
+     },
+     "gap_when_within": [
+      1962,
+      1962,
+      1962
+     ]
+    }
+   }
+  },
+  "bag>prot": {
+   "label": "bag or sack -> first protection purchase",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 29,
+     "enabler_already": {
+      "k": 21,
+      "n": 29,
+      "pct": 72.4,
+      "ci90": [
+       57,
+       84
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2386,
+      7864,
+      10580
+     ],
+     "activity_without_enabler_yet": {
+      "k": 8,
+      "n": 29,
+      "pct": 27.6,
+      "ci90": [
+       16,
+       43
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      534,
+      3552,
+      9168
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 21,
+      "n": 29,
+      "pct": 72.4,
+      "ci90": [
+       57,
+       84
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 52,
+     "activity_before": {
+      "k": 8,
+      "n": 52,
+      "pct": 15.4,
+      "ci90": [
+       9,
+       25
+      ]
+     },
+     "within_2000_after": {
+      "k": 4,
+      "n": 52,
+      "pct": 7.7,
+      "ci90": [
+       3,
+       16
+      ]
+     },
+     "later_or_never": {
+      "k": 40,
+      "n": 52,
+      "pct": 76.9,
+      "ci90": [
+       66,
+       85
+      ]
+     },
+     "gap_when_within": [
+      1031,
+      1264,
+      1560
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 10,
+      "n": 14,
+      "pct": 71.4,
+      "ci90": [
+       49,
+       86
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1094,
+      6127,
+      8078
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      8164,
+      12884,
+      17869
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 15,
+      "n": 23,
+      "pct": 65.2,
+      "ci90": [
+       48,
+       79
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 20,
+     "activity_before": {
+      "k": 1,
+      "n": 20,
+      "pct": 5.0,
+      "ci90": [
+       1,
+       20
+      ]
+     },
+     "within_2000_after": {
+      "k": 4,
+      "n": 20,
+      "pct": 20.0,
+      "ci90": [
+       9,
+       38
+      ]
+     },
+     "later_or_never": {
+      "k": 15,
+      "n": 20,
+      "pct": 75.0,
+      "ci90": [
+       57,
+       87
+      ]
+     },
+     "gap_when_within": [
+      223,
+      632,
+      1094
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 43,
+     "enabler_already": {
+      "k": 31,
+      "n": 43,
+      "pct": 72.1,
+      "ci90": [
+       60,
+       82
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1994,
+      7455,
+      10176
+     ],
+     "activity_without_enabler_yet": {
+      "k": 12,
+      "n": 43,
+      "pct": 27.9,
+      "ci90": [
+       18,
+       40
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      928,
+      5877,
+      13876
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 36,
+      "n": 52,
+      "pct": 69.2,
+      "ci90": [
+       58,
+       79
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 72,
+     "activity_before": {
+      "k": 9,
+      "n": 72,
+      "pct": 12.5,
+      "ci90": [
+       7,
+       20
+      ]
+     },
+     "within_2000_after": {
+      "k": 8,
+      "n": 72,
+      "pct": 11.1,
+      "ci90": [
+       6,
+       19
+      ]
+     },
+     "later_or_never": {
+      "k": 55,
+      "n": 72,
+      "pct": 76.4,
+      "ci90": [
+       67,
+       84
+      ]
+     },
+     "gap_when_within": [
+      809,
+      1020,
+      1434
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 0,
+     "enabler_already": null,
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": null,
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 7,
+      "n": 11,
+      "pct": 63.6,
+      "ci90": [
+       39,
+       82
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 0,
+     "activity_before": null,
+     "within_2000_after": null,
+     "later_or_never": null,
+     "gap_when_within": null
+    }
+   }
+  },
+  "pickaxe>heist": {
+   "label": "pick-axe or mattock -> first vault heist",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 13,
+      "n": 18,
+      "pct": 72.2,
+      "ci90": [
+       53,
+       86
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3556,
+      8147,
+      12927
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 18,
+      "pct": 27.8,
+      "ci90": [
+       14,
+       47
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      1032,
+      1535,
+      4353
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 13,
+      "n": 18,
+      "pct": 72.2,
+      "ci90": [
+       53,
+       86
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 61,
+     "activity_before": {
+      "k": 3,
+      "n": 61,
+      "pct": 4.9,
+      "ci90": [
+       2,
+       12
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 61,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "later_or_never": {
+      "k": 58,
+      "n": 61,
+      "pct": 95.1,
+      "ci90": [
+       88,
+       98
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 11,
+     "enabler_already": {
+      "k": 10,
+      "n": 11,
+      "pct": 90.9,
+      "ci90": [
+       68,
+       98
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1500,
+      4150,
+      9078
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 11,
+      "pct": 9.1,
+      "ci90": [
+       2,
+       32
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      13104,
+      13104,
+      13104
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 10,
+      "n": 11,
+      "pct": 90.9,
+      "ci90": [
+       68,
+       98
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 36,
+     "activity_before": {
+      "k": 1,
+      "n": 36,
+      "pct": 2.8,
+      "ci90": [
+       1,
+       12
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 36,
+      "pct": 8.3,
+      "ci90": [
+       3,
+       19
+      ]
+     },
+     "later_or_never": {
+      "k": 32,
+      "n": 36,
+      "pct": 88.9,
+      "ci90": [
+       77,
+       95
+      ]
+     },
+     "gap_when_within": [
+      282,
+      353,
+      648
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 29,
+     "enabler_already": {
+      "k": 23,
+      "n": 29,
+      "pct": 79.3,
+      "ci90": [
+       65,
+       89
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2975,
+      5337,
+      10450
+     ],
+     "activity_without_enabler_yet": {
+      "k": 6,
+      "n": 29,
+      "pct": 20.7,
+      "ci90": [
+       11,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      1284,
+      4353,
+      8654
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 23,
+      "n": 29,
+      "pct": 79.3,
+      "ci90": [
+       65,
+       89
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 97,
+     "activity_before": {
+      "k": 4,
+      "n": 97,
+      "pct": 4.1,
+      "ci90": [
+       2,
+       9
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 97,
+      "pct": 3.1,
+      "ci90": [
+       1,
+       7
+      ]
+     },
+     "later_or_never": {
+      "k": 90,
+      "n": 97,
+      "pct": 92.8,
+      "ci90": [
+       87,
+       96
+      ]
+     },
+     "gap_when_within": [
+      282,
+      353,
+      648
+     ]
+    }
+   }
+  },
+  "dig>heist": {
+   "label": "any digging tool (incl. wand) -> first vault heist",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 14,
+      "n": 18,
+      "pct": 77.8,
+      "ci90": [
+       59,
+       90
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4329,
+      8247,
+      12374
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 18,
+      "pct": 22.2,
+      "ci90": [
+       10,
+       41
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      423,
+      859,
+      1197
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 14,
+      "n": 18,
+      "pct": 77.8,
+      "ci90": [
+       59,
+       90
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 65,
+     "activity_before": {
+      "k": 4,
+      "n": 65,
+      "pct": 6.2,
+      "ci90": [
+       3,
+       13
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 65,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "later_or_never": {
+      "k": 61,
+      "n": 65,
+      "pct": 93.8,
+      "ci90": [
+       87,
+       97
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 11,
+     "enabler_already": {
+      "k": 10,
+      "n": 11,
+      "pct": 90.9,
+      "ci90": [
+       68,
+       98
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1610,
+      4842,
+      9078
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 11,
+      "pct": 9.1,
+      "ci90": [
+       2,
+       32
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      934,
+      934,
+      934
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 10,
+      "n": 11,
+      "pct": 90.9,
+      "ci90": [
+       68,
+       98
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 41,
+     "activity_before": {
+      "k": 1,
+      "n": 41,
+      "pct": 2.4,
+      "ci90": [
+       1,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 41,
+      "pct": 7.3,
+      "ci90": [
+       3,
+       17
+      ]
+     },
+     "later_or_never": {
+      "k": 37,
+      "n": 41,
+      "pct": 90.2,
+      "ci90": [
+       80,
+       96
+      ]
+     },
+     "gap_when_within": [
+      282,
+      353,
+      648
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 29,
+     "enabler_already": {
+      "k": 24,
+      "n": 29,
+      "pct": 82.8,
+      "ci90": [
+       69,
+       91
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3596,
+      5437,
+      10585
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 29,
+      "pct": 17.2,
+      "ci90": [
+       9,
+       31
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      530,
+      934,
+      1188
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 24,
+      "n": 29,
+      "pct": 82.8,
+      "ci90": [
+       69,
+       91
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 106,
+     "activity_before": {
+      "k": 5,
+      "n": 106,
+      "pct": 4.7,
+      "ci90": [
+       2,
+       9
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 106,
+      "pct": 2.8,
+      "ci90": [
+       1,
+       7
+      ]
+     },
+     "later_or_never": {
+      "k": 98,
+      "n": 106,
+      "pct": 92.5,
+      "ci90": [
+       87,
+       96
+      ]
+     },
+     "gap_when_within": [
+      282,
+      353,
+      648
+     ]
+    }
+   }
+  },
+  "dig>Croesus": {
+   "label": "any digging tool -> Fort Ludios (Croesus killed)",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 5,
+      "n": 5,
+      "pct": 100.0,
+      "ci90": [
+       65,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      22091,
+      35518,
+      36433
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 35,
+      "n": 139,
+      "pct": 25.2,
+      "ci90": [
+       20,
+       32
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 80,
+     "activity_before": {
+      "k": 0,
+      "n": 80,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 80,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "later_or_never": {
+      "k": 80,
+      "n": 80,
+      "pct": 100.0,
+      "ci90": [
+       97,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 0,
+     "enabler_already": null,
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": null,
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 14,
+      "n": 92,
+      "pct": 15.2,
+      "ci90": [
+       10,
+       22
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 30,
+     "activity_before": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 30,
+      "pct": 100.0,
+      "ci90": [
+       92,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 5,
+      "n": 5,
+      "pct": 100.0,
+      "ci90": [
+       65,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      22091,
+      35518,
+      36433
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 49,
+      "n": 231,
+      "pct": 21.2,
+      "ci90": [
+       17,
+       26
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 110,
+     "activity_before": {
+      "k": 0,
+      "n": 110,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       2
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 110,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       2
+      ]
+     },
+     "later_or_never": {
+      "k": 110,
+      "n": 110,
+      "pct": 100.0,
+      "ci90": [
+       98,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "pickaxe>T": {
+   "label": "pick-axe -> reaching Minetown",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 78,
+     "enabler_already": {
+      "k": 40,
+      "n": 78,
+      "pct": 51.3,
+      "ci90": [
+       42,
+       60
+      ]
+     },
+     "gap_enabler_to_activity": [
+      407,
+      1091,
+      1745
+     ],
+     "activity_without_enabler_yet": {
+      "k": 38,
+      "n": 78,
+      "pct": 48.7,
+      "ci90": [
+       40,
+       58
+      ]
+     },
+     "of_which_enabler_never_seen": 16,
+     "gap_activity_to_enabler": [
+      742,
+      2441,
+      7360
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 60,
+      "n": 332,
+      "pct": 18.1,
+      "ci90": [
+       15,
+       22
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 71,
+     "activity_before": {
+      "k": 22,
+      "n": 71,
+      "pct": 31.0,
+      "ci90": [
+       23,
+       41
+      ]
+     },
+     "within_2000_after": {
+      "k": 34,
+      "n": 71,
+      "pct": 47.9,
+      "ci90": [
+       38,
+       58
+      ]
+     },
+     "later_or_never": {
+      "k": 15,
+      "n": 71,
+      "pct": 21.1,
+      "ci90": [
+       14,
+       30
+      ]
+     },
+     "gap_when_within": [
+      350,
+      838,
+      1341
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 30,
+     "enabler_already": {
+      "k": 13,
+      "n": 30,
+      "pct": 43.3,
+      "ci90": [
+       30,
+       58
+      ]
+     },
+     "gap_enabler_to_activity": [
+      493,
+      695,
+      1529
+     ],
+     "activity_without_enabler_yet": {
+      "k": 17,
+      "n": 30,
+      "pct": 56.7,
+      "ci90": [
+       42,
+       70
+      ]
+     },
+     "of_which_enabler_never_seen": 7,
+     "gap_activity_to_enabler": [
+      148,
+      1178,
+      2079
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 35,
+      "n": 363,
+      "pct": 9.6,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 26,
+     "activity_before": {
+      "k": 10,
+      "n": 26,
+      "pct": 38.5,
+      "ci90": [
+       25,
+       55
+      ]
+     },
+     "within_2000_after": {
+      "k": 11,
+      "n": 26,
+      "pct": 42.3,
+      "ci90": [
+       28,
+       58
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 26,
+      "pct": 19.2,
+      "ci90": [
+       10,
+       35
+      ]
+     },
+     "gap_when_within": [
+      488,
+      649,
+      990
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 108,
+     "enabler_already": {
+      "k": 53,
+      "n": 108,
+      "pct": 49.1,
+      "ci90": [
+       41,
+       57
+      ]
+     },
+     "gap_enabler_to_activity": [
+      449,
+      1046,
+      1731
+     ],
+     "activity_without_enabler_yet": {
+      "k": 55,
+      "n": 108,
+      "pct": 50.9,
+      "ci90": [
+       43,
+       59
+      ]
+     },
+     "of_which_enabler_never_seen": 23,
+     "gap_activity_to_enabler": [
+      460,
+      1454,
+      6352
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 95,
+      "n": 695,
+      "pct": 13.7,
+      "ci90": [
+       12,
+       16
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 97,
+     "activity_before": {
+      "k": 32,
+      "n": 97,
+      "pct": 33.0,
+      "ci90": [
+       26,
+       41
+      ]
+     },
+     "within_2000_after": {
+      "k": 45,
+      "n": 97,
+      "pct": 46.4,
+      "ci90": [
+       38,
+       55
+      ]
+     },
+     "later_or_never": {
+      "k": 20,
+      "n": 97,
+      "pct": 20.6,
+      "ci90": [
+       15,
+       28
+      ]
+     },
+     "gap_when_within": [
+      390,
+      779,
+      1249
+     ]
+    }
+   }
+  },
+  "heist>prot": {
+   "label": "vault gold -> first protection purchase",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 29,
+     "enabler_already": {
+      "k": 9,
+      "n": 29,
+      "pct": 31.0,
+      "ci90": [
+       19,
+       46
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1697,
+      3800,
+      5847
+     ],
+     "activity_without_enabler_yet": {
+      "k": 20,
+      "n": 29,
+      "pct": 69.0,
+      "ci90": [
+       54,
+       81
+      ]
+     },
+     "of_which_enabler_never_seen": 15,
+     "gap_activity_to_enabler": [
+      3954,
+      5538,
+      6812
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 9,
+      "n": 29,
+      "pct": 31.0,
+      "ci90": [
+       19,
+       46
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 17,
+     "activity_before": {
+      "k": 5,
+      "n": 17,
+      "pct": 29.4,
+      "ci90": [
+       15,
+       49
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 17,
+      "pct": 17.6,
+      "ci90": [
+       7,
+       37
+      ]
+     },
+     "later_or_never": {
+      "k": 9,
+      "n": 17,
+      "pct": 52.9,
+      "ci90": [
+       34,
+       71
+      ]
+     },
+     "gap_when_within": [
+      910,
+      1303,
+      1500
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 23,
+     "enabler_already": {
+      "k": 6,
+      "n": 23,
+      "pct": 26.1,
+      "ci90": [
+       14,
+       43
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1368,
+      2526,
+      3989
+     ],
+     "activity_without_enabler_yet": {
+      "k": 17,
+      "n": 23,
+      "pct": 73.9,
+      "ci90": [
+       57,
+       86
+      ]
+     },
+     "of_which_enabler_never_seen": 14,
+     "gap_activity_to_enabler": [
+      4370,
+      8098,
+      8802
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 23,
+      "pct": 26.1,
+      "ci90": [
+       14,
+       43
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 10,
+     "activity_before": {
+      "k": 3,
+      "n": 10,
+      "pct": 30.0,
+      "ci90": [
+       13,
+       56
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 10,
+      "pct": 30.0,
+      "ci90": [
+       13,
+       56
+      ]
+     },
+     "later_or_never": {
+      "k": 4,
+      "n": 10,
+      "pct": 40.0,
+      "ci90": [
+       19,
+       65
+      ]
+     },
+     "gap_when_within": [
+      736,
+      1338,
+      1398
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 52,
+     "enabler_already": {
+      "k": 15,
+      "n": 52,
+      "pct": 28.8,
+      "ci90": [
+       20,
+       40
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1398,
+      3592,
+      5363
+     ],
+     "activity_without_enabler_yet": {
+      "k": 37,
+      "n": 52,
+      "pct": 71.2,
+      "ci90": [
+       60,
+       80
+      ]
+     },
+     "of_which_enabler_never_seen": 29,
+     "gap_activity_to_enabler": [
+      3126,
+      6175,
+      8450
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 15,
+      "n": 52,
+      "pct": 28.8,
+      "ci90": [
+       20,
+       40
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 27,
+     "activity_before": {
+      "k": 8,
+      "n": 27,
+      "pct": 29.6,
+      "ci90": [
+       18,
+       45
+      ]
+     },
+     "within_2000_after": {
+      "k": 6,
+      "n": 27,
+      "pct": 22.2,
+      "ci90": [
+       12,
+       38
+      ]
+     },
+     "later_or_never": {
+      "k": 13,
+      "n": 27,
+      "pct": 48.1,
+      "ci90": [
+       33,
+       63
+      ]
+     },
+     "gap_when_within": [
+      714,
+      1320,
+      1429
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 11,
+     "enabler_already": {
+      "k": 0,
+      "n": 11,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       20
+      ]
+     },
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": {
+      "k": 11,
+      "n": 11,
+      "pct": 100.0,
+      "ci90": [
+       80,
+       100
+      ]
+     },
+     "of_which_enabler_never_seen": 11,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 0,
+      "n": 11,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       20
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 0,
+     "activity_before": null,
+     "within_2000_after": null,
+     "later_or_never": null,
+     "gap_when_within": null
+    }
+   }
+  },
+  "uhorn>tainted": {
+   "label": "unicorn horn -> eating tainted meat (an accident)",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 10,
+     "enabler_already": {
+      "k": 9,
+      "n": 10,
+      "pct": 90.0,
+      "ci90": [
+       65,
+       98
+      ]
+     },
+     "gap_enabler_to_activity": [
+      26818,
+      34591,
+      35137
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 10,
+      "pct": 10.0,
+      "ci90": [
+       2,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 9,
+      "n": 10,
+      "pct": 90.0,
+      "ci90": [
+       65,
+       98
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 42,
+     "activity_before": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "later_or_never": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci90": [
+       94,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 4,
+     "enabler_already": {
+      "k": 1,
+      "n": 4,
+      "pct": 25.0,
+      "ci90": [
+       6,
+       64
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3678,
+      3678,
+      3678
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 4,
+      "pct": 75.0,
+      "ci90": [
+       36,
+       94
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      5141,
+      6276,
+      7410
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 1,
+      "n": 4,
+      "pct": 25.0,
+      "ci90": [
+       6,
+       64
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 21,
+     "activity_before": {
+      "k": 2,
+      "n": 21,
+      "pct": 9.5,
+      "ci90": [
+       3,
+       25
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 21,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       11
+      ]
+     },
+     "later_or_never": {
+      "k": 19,
+      "n": 21,
+      "pct": 90.5,
+      "ci90": [
+       75,
+       97
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 10,
+      "n": 14,
+      "pct": 71.4,
+      "ci90": [
+       49,
+       86
+      ]
+     },
+     "gap_enabler_to_activity": [
+      26523,
+      32946,
+      35097
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      5141,
+      6276,
+      7410
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 10,
+      "n": 14,
+      "pct": 71.4,
+      "ci90": [
+       49,
+       86
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 63,
+     "activity_before": {
+      "k": 2,
+      "n": 63,
+      "pct": 3.2,
+      "ci90": [
+       1,
+       9
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 63,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "later_or_never": {
+      "k": 61,
+      "n": 63,
+      "pct": 96.8,
+      "ci90": [
+       91,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 9,
+     "enabler_already": {
+      "k": 0,
+      "n": 9,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       23
+      ]
+     },
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": {
+      "k": 9,
+      "n": 9,
+      "pct": 100.0,
+      "ci90": [
+       77,
+       100
+      ]
+     },
+     "of_which_enabler_never_seen": 9,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 0,
+      "n": 9,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       23
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 10,
+     "activity_before": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       21
+      ]
+     },
+     "later_or_never": {
+      "k": 10,
+      "n": 10,
+      "pct": 100.0,
+      "ci90": [
+       79,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "refl>Med": {
+   "label": "reflection -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 10,
+      "n": 14,
+      "pct": 71.4,
+      "ci90": [
+       49,
+       86
+      ]
+     },
+     "gap_enabler_to_activity": [
+      11310,
+      17232,
+      19510
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 14,
+      "pct": 28.6,
+      "ci90": [
+       14,
+       51
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      11714,
+      15462,
+      19210
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 200,
+      "n": 330,
+      "pct": 60.6,
+      "ci90": [
+       56,
+       65
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 28,
+     "activity_before": {
+      "k": 2,
+      "n": 28,
+      "pct": 7.1,
+      "ci90": [
+       2,
+       19
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 28,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       9
+      ]
+     },
+     "later_or_never": {
+      "k": 26,
+      "n": 28,
+      "pct": 92.9,
+      "ci90": [
+       81,
+       98
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      7143,
+      14940,
+      23207
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 219,
+      "n": 358,
+      "pct": 61.2,
+      "ci90": [
+       57,
+       65
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 10,
+     "activity_before": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       21
+      ]
+     },
+     "later_or_never": {
+      "k": 10,
+      "n": 10,
+      "pct": 100.0,
+      "ci90": [
+       79,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 14,
+      "n": 19,
+      "pct": 73.7,
+      "ci90": [
+       55,
+       87
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8247,
+      17232,
+      21688
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 19,
+      "pct": 26.3,
+      "ci90": [
+       13,
+       45
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": [
+      11714,
+      15462,
+      19210
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 419,
+      "n": 688,
+      "pct": 60.9,
+      "ci90": [
+       58,
+       64
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 38,
+     "activity_before": {
+      "k": 2,
+      "n": 38,
+      "pct": 5.3,
+      "ci90": [
+       2,
+       15
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 38,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       7
+      ]
+     },
+     "later_or_never": {
+      "k": 36,
+      "n": 38,
+      "pct": 94.7,
+      "ci90": [
+       85,
+       98
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "blindfold>Med": {
+   "label": "blindfold or towel -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 14,
+      "n": 14,
+      "pct": 100.0,
+      "ci90": [
+       84,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      20580,
+      25502,
+      30078
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 66,
+      "n": 330,
+      "pct": 20.0,
+      "ci90": [
+       17,
+       24
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 64,
+     "activity_before": {
+      "k": 0,
+      "n": 64,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 64,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "later_or_never": {
+      "k": 64,
+      "n": 64,
+      "pct": 100.0,
+      "ci90": [
+       96,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      16613,
+      22786,
+      25436
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 26,
+      "n": 358,
+      "pct": 7.3,
+      "ci90": [
+       5,
+       10
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 25,
+     "activity_before": {
+      "k": 0,
+      "n": 25,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 25,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 25,
+      "n": 25,
+      "pct": 100.0,
+      "ci90": [
+       90,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 18,
+      "n": 19,
+      "pct": 94.7,
+      "ci90": [
+       80,
+       99
+      ]
+     },
+     "gap_enabler_to_activity": [
+      20292,
+      25228,
+      28354
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 19,
+      "pct": 5.3,
+      "ci90": [
+       1,
+       20
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 92,
+      "n": 688,
+      "pct": 13.4,
+      "ci90": [
+       11,
+       16
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 89,
+     "activity_before": {
+      "k": 0,
+      "n": 89,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 89,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "later_or_never": {
+      "k": 89,
+      "n": 89,
+      "pct": 100.0,
+      "ci90": [
+       97,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "lev>Med": {
+   "label": "levitation item -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 13,
+      "n": 14,
+      "pct": 92.9,
+      "ci90": [
+       73,
+       98
+      ]
+     },
+     "gap_enabler_to_activity": [
+      13318,
+      17337,
+      26746
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 14,
+      "pct": 7.1,
+      "ci90": [
+       2,
+       27
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      4126,
+      4126,
+      4126
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 33,
+      "n": 330,
+      "pct": 10.0,
+      "ci90": [
+       8,
+       13
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 30,
+     "activity_before": {
+      "k": 1,
+      "n": 30,
+      "pct": 3.3,
+      "ci90": [
+       1,
+       14
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 29,
+      "n": 30,
+      "pct": 96.7,
+      "ci90": [
+       86,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      5362,
+      6858,
+      7562
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 14,
+      "n": 358,
+      "pct": 3.9,
+      "ci90": [
+       3,
+       6
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 8,
+     "activity_before": {
+      "k": 0,
+      "n": 8,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       25
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 8,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       25
+      ]
+     },
+     "later_or_never": {
+      "k": 8,
+      "n": 8,
+      "pct": 100.0,
+      "ci90": [
+       75,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 17,
+      "n": 19,
+      "pct": 89.5,
+      "ci90": [
+       73,
+       96
+      ]
+     },
+     "gap_enabler_to_activity": [
+      7948,
+      13491,
+      24328
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 19,
+      "pct": 10.5,
+      "ci90": [
+       4,
+       27
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      4126,
+      4126,
+      4126
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 47,
+      "n": 688,
+      "pct": 6.8,
+      "ci90": [
+       5,
+       9
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 38,
+     "activity_before": {
+      "k": 1,
+      "n": 38,
+      "pct": 2.6,
+      "ci90": [
+       1,
+       11
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 38,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       7
+      ]
+     },
+     "later_or_never": {
+      "k": 37,
+      "n": 38,
+      "pct": 97.4,
+      "ci90": [
+       89,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "medaid>Med": {
+   "label": "any of reflection, blindfold, levitation -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 14,
+      "n": 14,
+      "pct": 100.0,
+      "ci90": [
+       84,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      24529,
+      26214,
+      32177
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 220,
+      "n": 330,
+      "pct": 66.7,
+      "ci90": [
+       62,
+       71
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 69,
+     "activity_before": {
+      "k": 0,
+      "n": 69,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 69,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       4
+      ]
+     },
+     "later_or_never": {
+      "k": 69,
+      "n": 69,
+      "pct": 100.0,
+      "ci90": [
+       96,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 5,
+      "n": 5,
+      "pct": 100.0,
+      "ci90": [
+       65,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      7611,
+      20987,
+      26017
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 231,
+      "n": 358,
+      "pct": 64.5,
+      "ci90": [
+       60,
+       69
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 30,
+     "activity_before": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 30,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 30,
+      "pct": 100.0,
+      "ci90": [
+       92,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 19,
+      "n": 19,
+      "pct": 100.0,
+      "ci90": [
+       88,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      20536,
+      25681,
+      28233
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 19,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       12
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 451,
+      "n": 688,
+      "pct": 65.6,
+      "ci90": [
+       63,
+       68
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 99,
+     "activity_before": {
+      "k": 0,
+      "n": 99,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 99,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       3
+      ]
+     },
+     "later_or_never": {
+      "k": 99,
+      "n": 99,
+      "pct": 100.0,
+      "ci90": [
+       97,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "marker>write": {
+   "label": "magic marker -> first scroll written",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 20,
+     "enabler_already": {
+      "k": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci90": [
+       88,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      399,
+      3764,
+      5869
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 20,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       12
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 20,
+      "n": 20,
+      "pct": 100.0,
+      "ci90": [
+       88,
+       100
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 31,
+     "activity_before": {
+      "k": 1,
+      "n": 31,
+      "pct": 3.2,
+      "ci90": [
+       1,
+       13
+      ]
+     },
+     "within_2000_after": {
+      "k": 7,
+      "n": 31,
+      "pct": 22.6,
+      "ci90": [
+       13,
+       37
+      ]
+     },
+     "later_or_never": {
+      "k": 23,
+      "n": 31,
+      "pct": 74.2,
+      "ci90": [
+       60,
+       85
+      ]
+     },
+     "gap_when_within": [
+      26,
+      359,
+      574
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      322,
+      1116,
+      5887
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 10,
+     "activity_before": {
+      "k": 0,
+      "n": 10,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 3,
+      "n": 10,
+      "pct": 30.0,
+      "ci90": [
+       13,
+       56
+      ]
+     },
+     "later_or_never": {
+      "k": 7,
+      "n": 10,
+      "pct": 70.0,
+      "ci90": [
+       44,
+       87
+      ]
+     },
+     "gap_when_within": [
+      264,
+      381,
+      1116
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 25,
+     "enabler_already": {
+      "k": 24,
+      "n": 25,
+      "pct": 96.0,
+      "ci90": [
+       84,
+       99
+      ]
+     },
+     "gap_enabler_to_activity": [
+      376,
+      3220,
+      5869
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 25,
+      "pct": 4.0,
+      "ci90": [
+       1,
+       16
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 24,
+      "n": 25,
+      "pct": 96.0,
+      "ci90": [
+       84,
+       99
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 41,
+     "activity_before": {
+      "k": 1,
+      "n": 41,
+      "pct": 2.4,
+      "ci90": [
+       1,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 10,
+      "n": 41,
+      "pct": 24.4,
+      "ci90": [
+       15,
+       37
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 41,
+      "pct": 73.2,
+      "ci90": [
+       61,
+       83
+      ]
+     },
+     "gap_when_within": [
+      66,
+      370,
+      656
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 0,
+     "enabler_already": null,
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": null,
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 10,
+      "pct": 60.0,
+      "ci90": [
+       35,
+       81
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 0,
+     "activity_before": null,
+     "within_2000_after": null,
+     "later_or_never": null,
+     "gap_when_within": null
+    }
+   }
+  },
+  "blank>write": {
+   "label": "blank scrolls -> first scroll written",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 20,
+     "enabler_already": {
+      "k": 18,
+      "n": 20,
+      "pct": 90.0,
+      "ci90": [
+       74,
+       97
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1384,
+      3432,
+      9752
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 20,
+      "pct": 10.0,
+      "ci90": [
+       3,
+       26
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      632,
+      1258,
+      1885
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 18,
+      "n": 20,
+      "pct": 90.0,
+      "ci90": [
+       74,
+       97
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 50,
+     "activity_before": {
+      "k": 2,
+      "n": 50,
+      "pct": 4.0,
+      "ci90": [
+       1,
+       11
+      ]
+     },
+     "within_2000_after": {
+      "k": 5,
+      "n": 50,
+      "pct": 10.0,
+      "ci90": [
+       5,
+       19
+      ]
+     },
+     "later_or_never": {
+      "k": 43,
+      "n": 50,
+      "pct": 86.0,
+      "ci90": [
+       76,
+       92
+      ]
+     },
+     "gap_when_within": [
+      19,
+      21,
+      1030
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 2,
+      "n": 5,
+      "pct": 40.0,
+      "ci90": [
+       14,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": [
+      5655,
+      11310,
+      16965
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 5,
+      "pct": 60.0,
+      "ci90": [
+       27,
+       86
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      2804,
+      2864,
+      2923
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 2,
+      "n": 5,
+      "pct": 40.0,
+      "ci90": [
+       14,
+       73
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 33,
+     "activity_before": {
+      "k": 3,
+      "n": 33,
+      "pct": 9.1,
+      "ci90": [
+       4,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 33,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 33,
+      "pct": 90.9,
+      "ci90": [
+       79,
+       96
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 25,
+     "enabler_already": {
+      "k": 20,
+      "n": 25,
+      "pct": 80.0,
+      "ci90": [
+       64,
+       90
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1043,
+      3432,
+      12446
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 25,
+      "pct": 20.0,
+      "ci90": [
+       10,
+       36
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      1885,
+      2628,
+      2804
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 20,
+      "n": 25,
+      "pct": 80.0,
+      "ci90": [
+       64,
+       90
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 83,
+     "activity_before": {
+      "k": 5,
+      "n": 83,
+      "pct": 6.0,
+      "ci90": [
+       3,
+       12
+      ]
+     },
+     "within_2000_after": {
+      "k": 5,
+      "n": 83,
+      "pct": 6.0,
+      "ci90": [
+       3,
+       12
+      ]
+     },
+     "later_or_never": {
+      "k": 73,
+      "n": 83,
+      "pct": 88.0,
+      "ci90": [
+       81,
+       93
+      ]
+     },
+     "gap_when_within": [
+      19,
+      21,
+      1030
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 10,
+     "enabler_already": {
+      "k": 3,
+      "n": 10,
+      "pct": 30.0,
+      "ci90": [
+       13,
+       56
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2764,
+      5528,
+      6200
+     ],
+     "activity_without_enabler_yet": {
+      "k": 7,
+      "n": 10,
+      "pct": 70.0,
+      "ci90": [
+       44,
+       87
+      ]
+     },
+     "of_which_enabler_never_seen": 4,
+     "gap_activity_to_enabler": [
+      1228,
+      1350,
+      1942
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 3,
+      "n": 10,
+      "pct": 30.0,
+      "ci90": [
+       13,
+       56
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 54,
+     "activity_before": {
+      "k": 3,
+      "n": 54,
+      "pct": 5.6,
+      "ci90": [
+       2,
+       13
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 54,
+      "pct": 1.9,
+      "ci90": [
+       0,
+       8
+      ]
+     },
+     "later_or_never": {
+      "k": 50,
+      "n": 54,
+      "pct": 92.6,
+      "ci90": [
+       84,
+       97
+      ]
+     },
+     "gap_when_within": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "marker>Med": {
+   "label": "magic marker -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 12,
+      "n": 14,
+      "pct": 85.7,
+      "ci90": [
+       65,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      17149,
+      26264,
+      30854
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 14,
+      "pct": 14.3,
+      "ci90": [
+       5,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      1629,
+      1724,
+      1818
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 56,
+      "n": 330,
+      "pct": 17.0,
+      "ci90": [
+       14,
+       21
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 37,
+     "activity_before": {
+      "k": 2,
+      "n": 37,
+      "pct": 5.4,
+      "ci90": [
+       2,
+       15
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 37,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       7
+      ]
+     },
+     "later_or_never": {
+      "k": 35,
+      "n": 37,
+      "pct": 94.6,
+      "ci90": [
+       85,
+       98
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 2,
+      "n": 5,
+      "pct": 40.0,
+      "ci90": [
+       14,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": [
+      16889,
+      19614,
+      22338
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 5,
+      "pct": 60.0,
+      "ci90": [
+       27,
+       86
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 34,
+      "n": 358,
+      "pct": 9.5,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 16,
+     "activity_before": {
+      "k": 0,
+      "n": 16,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       14
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 16,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       14
+      ]
+     },
+     "later_or_never": {
+      "k": 16,
+      "n": 16,
+      "pct": 100.0,
+      "ci90": [
+       86,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 14,
+      "n": 19,
+      "pct": 73.7,
+      "ci90": [
+       55,
+       87
+      ]
+     },
+     "gap_enabler_to_activity": [
+      16662,
+      25372,
+      30054
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 19,
+      "pct": 26.3,
+      "ci90": [
+       13,
+       45
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": [
+      1629,
+      1724,
+      1818
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 90,
+      "n": 688,
+      "pct": 13.1,
+      "ci90": [
+       11,
+       15
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 53,
+     "activity_before": {
+      "k": 2,
+      "n": 53,
+      "pct": 3.8,
+      "ci90": [
+       1,
+       11
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 53,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       5
+      ]
+     },
+     "later_or_never": {
+      "k": 51,
+      "n": 53,
+      "pct": 96.2,
+      "ci90": [
+       89,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "altar_seen>altar_drop": {
+   "label": "altar seen -> first drop-test on an altar",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 89,
+     "enabler_already": {
+      "k": 36,
+      "n": 89,
+      "pct": 40.4,
+      "ci90": [
+       32,
+       49
+      ]
+     },
+     "gap_enabler_to_activity": [
+      0,
+      0,
+      26
+     ],
+     "activity_without_enabler_yet": {
+      "k": 53,
+      "n": 89,
+      "pct": 59.6,
+      "ci90": [
+       51,
+       68
+      ]
+     },
+     "of_which_enabler_never_seen": 19,
+     "gap_activity_to_enabler": [
+      278,
+      2734,
+      5390
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 36,
+      "n": 89,
+      "pct": 40.4,
+      "ci90": [
+       32,
+       49
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 72,
+     "activity_before": {
+      "k": 52,
+      "n": 72,
+      "pct": 72.2,
+      "ci90": [
+       63,
+       80
+      ]
+     },
+     "within_2000_after": {
+      "k": 17,
+      "n": 72,
+      "pct": 23.6,
+      "ci90": [
+       16,
+       33
+      ]
+     },
+     "later_or_never": {
+      "k": 3,
+      "n": 72,
+      "pct": 4.2,
+      "ci90": [
+       2,
+       10
+      ]
+     },
+     "gap_when_within": [
+      5,
+      23,
+      285
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 61,
+     "enabler_already": {
+      "k": 17,
+      "n": 61,
+      "pct": 27.9,
+      "ci90": [
+       20,
+       38
+      ]
+     },
+     "gap_enabler_to_activity": [
+      0,
+      2,
+      99
+     ],
+     "activity_without_enabler_yet": {
+      "k": 44,
+      "n": 61,
+      "pct": 72.1,
+      "ci90": [
+       62,
+       80
+      ]
+     },
+     "of_which_enabler_never_seen": 15,
+     "gap_activity_to_enabler": [
+      215,
+      1296,
+      4150
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 17,
+      "n": 61,
+      "pct": 27.9,
+      "ci90": [
+       20,
+       38
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 46,
+     "activity_before": {
+      "k": 33,
+      "n": 46,
+      "pct": 71.7,
+      "ci90": [
+       60,
+       81
+      ]
+     },
+     "within_2000_after": {
+      "k": 12,
+      "n": 46,
+      "pct": 26.1,
+      "ci90": [
+       17,
+       38
+      ]
+     },
+     "later_or_never": {
+      "k": 1,
+      "n": 46,
+      "pct": 2.2,
+      "ci90": [
+       0,
+       9
+      ]
+     },
+     "gap_when_within": [
+      2,
+      10,
+      198
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 150,
+     "enabler_already": {
+      "k": 53,
+      "n": 150,
+      "pct": 35.3,
+      "ci90": [
+       29,
+       42
+      ]
+     },
+     "gap_enabler_to_activity": [
+      0,
+      1,
+      34
+     ],
+     "activity_without_enabler_yet": {
+      "k": 97,
+      "n": 150,
+      "pct": 64.7,
+      "ci90": [
+       58,
+       71
+      ]
+     },
+     "of_which_enabler_never_seen": 34,
+     "gap_activity_to_enabler": [
+      244,
+      1905,
+      4746
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 53,
+      "n": 150,
+      "pct": 35.3,
+      "ci90": [
+       29,
+       42
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 118,
+     "activity_before": {
+      "k": 85,
+      "n": 118,
+      "pct": 72.0,
+      "ci90": [
+       65,
+       78
+      ]
+     },
+     "within_2000_after": {
+      "k": 29,
+      "n": 118,
+      "pct": 24.6,
+      "ci90": [
+       19,
+       32
+      ]
+     },
+     "later_or_never": {
+      "k": 4,
+      "n": 118,
+      "pct": 3.4,
+      "ci90": [
+       2,
+       7
+      ]
+     },
+     "gap_when_within": [
+      3,
+      15,
+      285
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 120,
+     "enabler_already": {
+      "k": 47,
+      "n": 120,
+      "pct": 39.2,
+      "ci90": [
+       32,
+       47
+      ]
+     },
+     "gap_enabler_to_activity": [
+      0,
+      3,
+      184
+     ],
+     "activity_without_enabler_yet": {
+      "k": 73,
+      "n": 120,
+      "pct": 60.8,
+      "ci90": [
+       53,
+       68
+      ]
+     },
+     "of_which_enabler_never_seen": 38,
+     "gap_activity_to_enabler": [
+      6,
+      267,
+      918
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 47,
+      "n": 120,
+      "pct": 39.2,
+      "ci90": [
+       32,
+       47
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 89,
+     "activity_before": {
+      "k": 55,
+      "n": 89,
+      "pct": 61.8,
+      "ci90": [
+       53,
+       70
+      ]
+     },
+     "within_2000_after": {
+      "k": 26,
+      "n": 89,
+      "pct": 29.2,
+      "ci90": [
+       22,
+       38
+      ]
+     },
+     "later_or_never": {
+      "k": 8,
+      "n": 89,
+      "pct": 9.0,
+      "ci90": [
+       5,
+       15
+      ]
+     },
+     "gap_when_within": [
+      4,
+      30,
+      607
+     ]
+    }
+   }
+  },
+  "altar_seen>sacr": {
+   "label": "altar seen -> first sacrifice",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 79,
+     "enabler_already": {
+      "k": 39,
+      "n": 79,
+      "pct": 49.4,
+      "ci90": [
+       40,
+       58
+      ]
+     },
+     "gap_enabler_to_activity": [
+      219,
+      856,
+      2861
+     ],
+     "activity_without_enabler_yet": {
+      "k": 40,
+      "n": 79,
+      "pct": 50.6,
+      "ci90": [
+       42,
+       60
+      ]
+     },
+     "of_which_enabler_never_seen": 20,
+     "gap_activity_to_enabler": [
+      1908,
+      2599,
+      6736
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 39,
+      "n": 79,
+      "pct": 49.4,
+      "ci90": [
+       40,
+       58
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 64,
+     "activity_before": {
+      "k": 22,
+      "n": 64,
+      "pct": 34.4,
+      "ci90": [
+       25,
+       45
+      ]
+     },
+     "within_2000_after": {
+      "k": 23,
+      "n": 64,
+      "pct": 35.9,
+      "ci90": [
+       27,
+       46
+      ]
+     },
+     "later_or_never": {
+      "k": 19,
+      "n": 64,
+      "pct": 29.7,
+      "ci90": [
+       21,
+       40
+      ]
+     },
+     "gap_when_within": [
+      87,
+      466,
+      844
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 59,
+     "enabler_already": {
+      "k": 20,
+      "n": 59,
+      "pct": 33.9,
+      "ci90": [
+       25,
+       45
+      ]
+     },
+     "gap_enabler_to_activity": [
+      364,
+      1420,
+      5178
+     ],
+     "activity_without_enabler_yet": {
+      "k": 39,
+      "n": 59,
+      "pct": 66.1,
+      "ci90": [
+       55,
+       75
+      ]
+     },
+     "of_which_enabler_never_seen": 18,
+     "gap_activity_to_enabler": [
+      886,
+      2169,
+      4953
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 20,
+      "n": 59,
+      "pct": 33.9,
+      "ci90": [
+       25,
+       45
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 42,
+     "activity_before": {
+      "k": 20,
+      "n": 42,
+      "pct": 47.6,
+      "ci90": [
+       35,
+       60
+      ]
+     },
+     "within_2000_after": {
+      "k": 11,
+      "n": 42,
+      "pct": 26.2,
+      "ci90": [
+       17,
+       39
+      ]
+     },
+     "later_or_never": {
+      "k": 11,
+      "n": 42,
+      "pct": 26.2,
+      "ci90": [
+       17,
+       39
+      ]
+     },
+     "gap_when_within": [
+      222,
+      376,
+      730
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 138,
+     "enabler_already": {
+      "k": 59,
+      "n": 138,
+      "pct": 42.8,
+      "ci90": [
+       36,
+       50
+      ]
+     },
+     "gap_enabler_to_activity": [
+      325,
+      912,
+      3561
+     ],
+     "activity_without_enabler_yet": {
+      "k": 79,
+      "n": 138,
+      "pct": 57.2,
+      "ci90": [
+       50,
+       64
+      ]
+     },
+     "of_which_enabler_never_seen": 38,
+     "gap_activity_to_enabler": [
+      1131,
+      2555,
+      5845
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 59,
+      "n": 138,
+      "pct": 42.8,
+      "ci90": [
+       36,
+       50
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 106,
+     "activity_before": {
+      "k": 42,
+      "n": 106,
+      "pct": 39.6,
+      "ci90": [
+       32,
+       48
+      ]
+     },
+     "within_2000_after": {
+      "k": 34,
+      "n": 106,
+      "pct": 32.1,
+      "ci90": [
+       25,
+       40
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 106,
+      "pct": 28.3,
+      "ci90": [
+       22,
+       36
+      ]
+     },
+     "gap_when_within": [
+      108,
+      454,
+      850
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 132,
+     "enabler_already": {
+      "k": 52,
+      "n": 132,
+      "pct": 39.4,
+      "ci90": [
+       33,
+       47
+      ]
+     },
+     "gap_enabler_to_activity": [
+      164,
+      754,
+      1587
+     ],
+     "activity_without_enabler_yet": {
+      "k": 80,
+      "n": 132,
+      "pct": 60.6,
+      "ci90": [
+       53,
+       67
+      ]
+     },
+     "of_which_enabler_never_seen": 58,
+     "gap_activity_to_enabler": [
+      668,
+      1745,
+      4779
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 52,
+      "n": 132,
+      "pct": 39.4,
+      "ci90": [
+       33,
+       47
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 80,
+     "activity_before": {
+      "k": 22,
+      "n": 80,
+      "pct": 27.5,
+      "ci90": [
+       20,
+       36
+      ]
+     },
+     "within_2000_after": {
+      "k": 41,
+      "n": 80,
+      "pct": 51.2,
+      "ci90": [
+       42,
+       60
+      ]
+     },
+     "later_or_never": {
+      "k": 17,
+      "n": 80,
+      "pct": 21.2,
+      "ci90": [
+       15,
+       30
+      ]
+     },
+     "gap_when_within": [
+      130,
+      486,
+      1036
+     ]
+    }
+   }
+  },
+  "speedb>Q": {
+   "label": "speed boots -> entering the Quest",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 8,
+      "n": 18,
+      "pct": 44.4,
+      "ci90": [
+       27,
+       63
+      ]
+     },
+     "gap_enabler_to_activity": [
+      6534,
+      9387,
+      16312
+     ],
+     "activity_without_enabler_yet": {
+      "k": 10,
+      "n": 18,
+      "pct": 55.6,
+      "ci90": [
+       37,
+       73
+      ]
+     },
+     "of_which_enabler_never_seen": 5,
+     "gap_activity_to_enabler": [
+      5971,
+      9847,
+      16492
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 13,
+      "n": 332,
+      "pct": 3.9,
+      "ci90": [
+       3,
+       6
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 18,
+     "activity_before": {
+      "k": 5,
+      "n": 18,
+      "pct": 27.8,
+      "ci90": [
+       14,
+       47
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 18,
+      "pct": 5.6,
+      "ci90": [
+       1,
+       21
+      ]
+     },
+     "later_or_never": {
+      "k": 12,
+      "n": 18,
+      "pct": 66.7,
+      "ci90": [
+       47,
+       82
+      ]
+     },
+     "gap_when_within": [
+      368,
+      368,
+      368
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 4,
+     "enabler_already": {
+      "k": 1,
+      "n": 4,
+      "pct": 25.0,
+      "ci90": [
+       6,
+       64
+      ]
+     },
+     "gap_enabler_to_activity": [
+      12038,
+      12038,
+      12038
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 4,
+      "pct": 75.0,
+      "ci90": [
+       36,
+       94
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 5,
+      "n": 326,
+      "pct": 1.5,
+      "ci90": [
+       1,
+       3
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 6,
+     "activity_before": {
+      "k": 0,
+      "n": 6,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       31
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 6,
+      "pct": 16.7,
+      "ci90": [
+       4,
+       50
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 6,
+      "pct": 83.3,
+      "ci90": [
+       50,
+       96
+      ]
+     },
+     "gap_when_within": [
+      1702,
+      1702,
+      1702
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 22,
+     "enabler_already": {
+      "k": 9,
+      "n": 22,
+      "pct": 40.9,
+      "ci90": [
+       26,
+       58
+      ]
+     },
+     "gap_enabler_to_activity": [
+      6667,
+      9673,
+      15686
+     ],
+     "activity_without_enabler_yet": {
+      "k": 13,
+      "n": 22,
+      "pct": 59.1,
+      "ci90": [
+       42,
+       74
+      ]
+     },
+     "of_which_enabler_never_seen": 8,
+     "gap_activity_to_enabler": [
+      5971,
+      9847,
+      16492
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 18,
+      "n": 658,
+      "pct": 2.7,
+      "ci90": [
+       2,
+       4
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 24,
+     "activity_before": {
+      "k": 5,
+      "n": 24,
+      "pct": 20.8,
+      "ci90": [
+       11,
+       37
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 24,
+      "pct": 8.3,
+      "ci90": [
+       3,
+       22
+      ]
+     },
+     "later_or_never": {
+      "k": 17,
+      "n": 24,
+      "pct": 70.8,
+      "ci90": [
+       54,
+       83
+      ]
+     },
+     "gap_when_within": [
+      702,
+      1035,
+      1368
+     ]
+    }
+   }
+  },
+  "lev>Q": {
+   "label": "levitation item -> entering the Quest",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 16,
+      "n": 18,
+      "pct": 88.9,
+      "ci90": [
+       71,
+       96
+      ]
+     },
+     "gap_enabler_to_activity": [
+      9026,
+      13774,
+      17462
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 18,
+      "pct": 11.1,
+      "ci90": [
+       4,
+       29
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      9684,
+      9738,
+      9793
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 30,
+      "n": 332,
+      "pct": 9.0,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 30,
+     "activity_before": {
+      "k": 2,
+      "n": 30,
+      "pct": 6.7,
+      "ci90": [
+       2,
+       18
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 30,
+      "pct": 3.3,
+      "ci90": [
+       1,
+       14
+      ]
+     },
+     "later_or_never": {
+      "k": 27,
+      "n": 30,
+      "pct": 90.0,
+      "ci90": [
+       77,
+       96
+      ]
+     },
+     "gap_when_within": [
+      1528,
+      1528,
+      1528
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 4,
+     "enabler_already": {
+      "k": 1,
+      "n": 4,
+      "pct": 25.0,
+      "ci90": [
+       6,
+       64
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4594,
+      4594,
+      4594
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 4,
+      "pct": 75.0,
+      "ci90": [
+       36,
+       94
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      6929,
+      9168,
+      11406
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 5,
+      "n": 326,
+      "pct": 1.5,
+      "ci90": [
+       1,
+       3
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 8,
+     "activity_before": {
+      "k": 2,
+      "n": 8,
+      "pct": 25.0,
+      "ci90": [
+       9,
+       54
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 8,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       25
+      ]
+     },
+     "later_or_never": {
+      "k": 6,
+      "n": 8,
+      "pct": 75.0,
+      "ci90": [
+       46,
+       91
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 22,
+     "enabler_already": {
+      "k": 17,
+      "n": 22,
+      "pct": 77.3,
+      "ci90": [
+       60,
+       88
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8801,
+      13384,
+      17386
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 22,
+      "pct": 22.7,
+      "ci90": [
+       12,
+       40
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      8395,
+      9738,
+      10796
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 35,
+      "n": 658,
+      "pct": 5.3,
+      "ci90": [
+       4,
+       7
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 38,
+     "activity_before": {
+      "k": 4,
+      "n": 38,
+      "pct": 10.5,
+      "ci90": [
+       5,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 38,
+      "pct": 2.6,
+      "ci90": [
+       1,
+       11
+      ]
+     },
+     "later_or_never": {
+      "k": 33,
+      "n": 38,
+      "pct": 86.8,
+      "ci90": [
+       75,
+       93
+      ]
+     },
+     "gap_when_within": [
+      1528,
+      1528,
+      1528
+     ]
+    }
+   }
+  },
+  "speedb>castle": {
+   "label": "speed boots -> reaching the Castle",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 7,
+     "enabler_already": {
+      "k": 4,
+      "n": 7,
+      "pct": 57.1,
+      "ci90": [
+       29,
+       81
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3227,
+      4778,
+      14328
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 7,
+      "pct": 42.9,
+      "ci90": [
+       19,
+       71
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      3756,
+      5936,
+      8115
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 7,
+      "pct": 57.1,
+      "ci90": [
+       29,
+       81
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 12,
+     "activity_before": {
+      "k": 2,
+      "n": 12,
+      "pct": 16.7,
+      "ci90": [
+       6,
+       40
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 12,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       18
+      ]
+     },
+     "later_or_never": {
+      "k": 10,
+      "n": 12,
+      "pct": 83.3,
+      "ci90": [
+       60,
+       94
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 1,
+     "enabler_already": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 1,
+     "activity_before": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "later_or_never": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 8,
+     "enabler_already": {
+      "k": 4,
+      "n": 8,
+      "pct": 50.0,
+      "ci90": [
+       25,
+       75
+      ]
+     },
+     "gap_enabler_to_activity": [
+      3227,
+      4778,
+      14328
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 8,
+      "pct": 50.0,
+      "ci90": [
+       25,
+       75
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      3756,
+      5936,
+      8115
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 8,
+      "pct": 50.0,
+      "ci90": [
+       25,
+       75
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 13,
+     "activity_before": {
+      "k": 2,
+      "n": 13,
+      "pct": 15.4,
+      "ci90": [
+       5,
+       37
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 13,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       17
+      ]
+     },
+     "later_or_never": {
+      "k": 11,
+      "n": 13,
+      "pct": 84.6,
+      "ci90": [
+       63,
+       95
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "lev>castle": {
+   "label": "levitation item -> reaching the Castle",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 7,
+     "enabler_already": {
+      "k": 6,
+      "n": 7,
+      "pct": 85.7,
+      "ci90": [
+       55,
+       97
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8880,
+      12824,
+      28847
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 7,
+      "pct": 14.3,
+      "ci90": [
+       3,
+       45
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      3433,
+      3433,
+      3433
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 7,
+      "pct": 85.7,
+      "ci90": [
+       55,
+       97
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 16,
+     "activity_before": {
+      "k": 1,
+      "n": 16,
+      "pct": 6.2,
+      "ci90": [
+       1,
+       24
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 16,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       14
+      ]
+     },
+     "later_or_never": {
+      "k": 15,
+      "n": 16,
+      "pct": 93.8,
+      "ci90": [
+       76,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 1,
+     "enabler_already": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8077,
+      8077,
+      8077
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 2,
+     "activity_before": {
+      "k": 0,
+      "n": 2,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       58
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 2,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       58
+      ]
+     },
+     "later_or_never": {
+      "k": 2,
+      "n": 2,
+      "pct": 100.0,
+      "ci90": [
+       42,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 8,
+     "enabler_already": {
+      "k": 7,
+      "n": 8,
+      "pct": 87.5,
+      "ci90": [
+       59,
+       97
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8122,
+      11023,
+      24106
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 8,
+      "pct": 12.5,
+      "ci90": [
+       3,
+       41
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      3433,
+      3433,
+      3433
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 7,
+      "n": 8,
+      "pct": 87.5,
+      "ci90": [
+       59,
+       97
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 18,
+     "activity_before": {
+      "k": 1,
+      "n": 18,
+      "pct": 5.6,
+      "ci90": [
+       1,
+       21
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 18,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       13
+      ]
+     },
+     "later_or_never": {
+      "k": 17,
+      "n": 18,
+      "pct": 94.4,
+      "ci90": [
+       79,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "fireres>Gom": {
+   "label": "fire resistance gained -> entering Gehennom",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 13,
+     "enabler_already": {
+      "k": 11,
+      "n": 13,
+      "pct": 84.6,
+      "ci90": [
+       63,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8828,
+      13383,
+      18626
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 13,
+      "pct": 15.4,
+      "ci90": [
+       5,
+       37
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 20,
+      "n": 332,
+      "pct": 6.0,
+      "ci90": [
+       4,
+       9
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 19,
+     "activity_before": {
+      "k": 0,
+      "n": 19,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       12
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 19,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       12
+      ]
+     },
+     "later_or_never": {
+      "k": 19,
+      "n": 19,
+      "pct": 100.0,
+      "ci90": [
+       88,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 1,
+     "enabler_already": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 235,
+      "pct": 1.7,
+      "ci90": [
+       1,
+       4
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 5,
+     "activity_before": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       35
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       35
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 5,
+      "pct": 100.0,
+      "ci90": [
+       65,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 11,
+      "n": 14,
+      "pct": 78.6,
+      "ci90": [
+       57,
+       91
+      ]
+     },
+     "gap_enabler_to_activity": [
+      8828,
+      13383,
+      18626
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 14,
+      "pct": 21.4,
+      "ci90": [
+       9,
+       43
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 24,
+      "n": 567,
+      "pct": 4.2,
+      "ci90": [
+       3,
+       6
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 24,
+     "activity_before": {
+      "k": 0,
+      "n": 24,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 24,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       10
+      ]
+     },
+     "later_or_never": {
+      "k": 24,
+      "n": 24,
+      "pct": 100.0,
+      "ci90": [
+       90,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "telepathy>blind_on": {
+   "label": "telepathy gained -> first time blinding yourself",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 50,
+     "enabler_already": {
+      "k": 33,
+      "n": 50,
+      "pct": 66.0,
+      "ci90": [
+       54,
+       76
+      ]
+     },
+     "gap_enabler_to_activity": [
+      746,
+      2387,
+      4956
+     ],
+     "activity_without_enabler_yet": {
+      "k": 17,
+      "n": 50,
+      "pct": 34.0,
+      "ci90": [
+       24,
+       46
+      ]
+     },
+     "of_which_enabler_never_seen": 5,
+     "gap_activity_to_enabler": [
+      9,
+      814,
+      5780
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 33,
+      "n": 50,
+      "pct": 66.0,
+      "ci90": [
+       54,
+       76
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 54,
+     "activity_before": {
+      "k": 12,
+      "n": 54,
+      "pct": 22.2,
+      "ci90": [
+       14,
+       33
+      ]
+     },
+     "within_2000_after": {
+      "k": 14,
+      "n": 54,
+      "pct": 25.9,
+      "ci90": [
+       17,
+       37
+      ]
+     },
+     "later_or_never": {
+      "k": 28,
+      "n": 54,
+      "pct": 51.9,
+      "ci90": [
+       41,
+       63
+      ]
+     },
+     "gap_when_within": [
+      99,
+      429,
+      1070
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 22,
+     "enabler_already": {
+      "k": 13,
+      "n": 22,
+      "pct": 59.1,
+      "ci90": [
+       42,
+       74
+      ]
+     },
+     "gap_enabler_to_activity": [
+      230,
+      1332,
+      3297
+     ],
+     "activity_without_enabler_yet": {
+      "k": 9,
+      "n": 22,
+      "pct": 40.9,
+      "ci90": [
+       26,
+       58
+      ]
+     },
+     "of_which_enabler_never_seen": 9,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 13,
+      "n": 22,
+      "pct": 59.1,
+      "ci90": [
+       42,
+       74
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 32,
+     "activity_before": {
+      "k": 1,
+      "n": 32,
+      "pct": 3.1,
+      "ci90": [
+       1,
+       13
+      ]
+     },
+     "within_2000_after": {
+      "k": 8,
+      "n": 32,
+      "pct": 25.0,
+      "ci90": [
+       15,
+       39
+      ]
+     },
+     "later_or_never": {
+      "k": 23,
+      "n": 32,
+      "pct": 71.9,
+      "ci90": [
+       57,
+       83
+      ]
+     },
+     "gap_when_within": [
+      173,
+      868,
+      1392
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 72,
+     "enabler_already": {
+      "k": 46,
+      "n": 72,
+      "pct": 63.9,
+      "ci90": [
+       54,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": [
+      561,
+      1952,
+      4797
+     ],
+     "activity_without_enabler_yet": {
+      "k": 26,
+      "n": 72,
+      "pct": 36.1,
+      "ci90": [
+       27,
+       46
+      ]
+     },
+     "of_which_enabler_never_seen": 14,
+     "gap_activity_to_enabler": [
+      9,
+      814,
+      5780
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 46,
+      "n": 72,
+      "pct": 63.9,
+      "ci90": [
+       54,
+       73
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 86,
+     "activity_before": {
+      "k": 13,
+      "n": 86,
+      "pct": 15.1,
+      "ci90": [
+       10,
+       23
+      ]
+     },
+     "within_2000_after": {
+      "k": 22,
+      "n": 86,
+      "pct": 25.6,
+      "ci90": [
+       19,
+       34
+      ]
+     },
+     "later_or_never": {
+      "k": 51,
+      "n": 86,
+      "pct": 59.3,
+      "ci90": [
+       50,
+       68
+      ]
+     },
+     "gap_when_within": [
+      99,
+      568,
+      1295
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 33,
+     "enabler_already": {
+      "k": 23,
+      "n": 33,
+      "pct": 69.7,
+      "ci90": [
+       55,
+       81
+      ]
+     },
+     "gap_enabler_to_activity": [
+      265,
+      886,
+      1998
+     ],
+     "activity_without_enabler_yet": {
+      "k": 10,
+      "n": 33,
+      "pct": 30.3,
+      "ci90": [
+       19,
+       45
+      ]
+     },
+     "of_which_enabler_never_seen": 6,
+     "gap_activity_to_enabler": [
+      12,
+      15,
+      70
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 23,
+      "n": 33,
+      "pct": 69.7,
+      "ci90": [
+       55,
+       81
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 65,
+     "activity_before": {
+      "k": 4,
+      "n": 65,
+      "pct": 6.2,
+      "ci90": [
+       3,
+       13
+      ]
+     },
+     "within_2000_after": {
+      "k": 17,
+      "n": 65,
+      "pct": 26.2,
+      "ci90": [
+       18,
+       36
+      ]
+     },
+     "later_or_never": {
+      "k": 44,
+      "n": 65,
+      "pct": 67.7,
+      "ci90": [
+       58,
+       76
+      ]
+     },
+     "gap_when_within": [
+      112,
+      400,
+      1046
+     ]
+    }
+   }
+  },
+  "prot>d10": {
+   "label": "priest protection -> first Dlvl 10",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 48,
+     "enabler_already": {
+      "k": 9,
+      "n": 48,
+      "pct": 18.8,
+      "ci90": [
+       11,
+       30
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2522,
+      3796,
+      4809
+     ],
+     "activity_without_enabler_yet": {
+      "k": 39,
+      "n": 48,
+      "pct": 81.2,
+      "ci90": [
+       70,
+       89
+      ]
+     },
+     "of_which_enabler_never_seen": 21,
+     "gap_activity_to_enabler": [
+      5225,
+      6863,
+      9921
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 9,
+      "n": 48,
+      "pct": 18.8,
+      "ci90": [
+       11,
+       30
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 28,
+     "activity_before": {
+      "k": 18,
+      "n": 28,
+      "pct": 64.3,
+      "ci90": [
+       49,
+       77
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 28,
+      "pct": 3.6,
+      "ci90": [
+       1,
+       15
+      ]
+     },
+     "later_or_never": {
+      "k": 9,
+      "n": 28,
+      "pct": 32.1,
+      "ci90": [
+       20,
+       48
+      ]
+     },
+     "gap_when_within": [
+      364,
+      364,
+      364
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 36,
+     "enabler_already": {
+      "k": 6,
+      "n": 36,
+      "pct": 16.7,
+      "ci90": [
+       9,
+       29
+      ]
+     },
+     "gap_enabler_to_activity": [
+      728,
+      992,
+      1457
+     ],
+     "activity_without_enabler_yet": {
+      "k": 30,
+      "n": 36,
+      "pct": 83.3,
+      "ci90": [
+       71,
+       91
+      ]
+     },
+     "of_which_enabler_never_seen": 20,
+     "gap_activity_to_enabler": [
+      1341,
+      5314,
+      7961
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 6,
+      "n": 36,
+      "pct": 16.7,
+      "ci90": [
+       9,
+       29
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 17,
+     "activity_before": {
+      "k": 10,
+      "n": 17,
+      "pct": 58.8,
+      "ci90": [
+       39,
+       76
+      ]
+     },
+     "within_2000_after": {
+      "k": 6,
+      "n": 17,
+      "pct": 35.3,
+      "ci90": [
+       19,
+       55
+      ]
+     },
+     "later_or_never": {
+      "k": 1,
+      "n": 17,
+      "pct": 5.9,
+      "ci90": [
+       1,
+       23
+      ]
+     },
+     "gap_when_within": [
+      728,
+      992,
+      1457
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 84,
+     "enabler_already": {
+      "k": 15,
+      "n": 84,
+      "pct": 17.9,
+      "ci90": [
+       12,
+       26
+      ]
+     },
+     "gap_enabler_to_activity": [
+      992,
+      2142,
+      4004
+     ],
+     "activity_without_enabler_yet": {
+      "k": 69,
+      "n": 84,
+      "pct": 82.1,
+      "ci90": [
+       74,
+       88
+      ]
+     },
+     "of_which_enabler_never_seen": 41,
+     "gap_activity_to_enabler": [
+      4238,
+      6468,
+      9686
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 15,
+      "n": 84,
+      "pct": 17.9,
+      "ci90": [
+       12,
+       26
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 45,
+     "activity_before": {
+      "k": 28,
+      "n": 45,
+      "pct": 62.2,
+      "ci90": [
+       50,
+       73
+      ]
+     },
+     "within_2000_after": {
+      "k": 7,
+      "n": 45,
+      "pct": 15.6,
+      "ci90": [
+       9,
+       26
+      ]
+     },
+     "later_or_never": {
+      "k": 10,
+      "n": 45,
+      "pct": 22.2,
+      "ci90": [
+       14,
+       34
+      ]
+     },
+     "gap_when_within": [
+      674,
+      839,
+      1354
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 26,
+     "enabler_already": {
+      "k": 3,
+      "n": 26,
+      "pct": 11.5,
+      "ci90": [
+       5,
+       26
+      ]
+     },
+     "gap_enabler_to_activity": [
+      644,
+      687,
+      2967
+     ],
+     "activity_without_enabler_yet": {
+      "k": 23,
+      "n": 26,
+      "pct": 88.5,
+      "ci90": [
+       74,
+       95
+      ]
+     },
+     "of_which_enabler_never_seen": 22,
+     "gap_activity_to_enabler": [
+      3343,
+      3343,
+      3343
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 3,
+      "n": 26,
+      "pct": 11.5,
+      "ci90": [
+       5,
+       26
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 8,
+     "activity_before": {
+      "k": 1,
+      "n": 8,
+      "pct": 12.5,
+      "ci90": [
+       3,
+       41
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 8,
+      "pct": 25.0,
+      "ci90": [
+       9,
+       54
+      ]
+     },
+     "later_or_never": {
+      "k": 5,
+      "n": 8,
+      "pct": 62.5,
+      "ci90": [
+       35,
+       84
+      ]
+     },
+     "gap_when_within": [
+      622,
+      644,
+      665
+     ]
+    }
+   }
+  },
+  "prot>d14": {
+   "label": "priest protection -> first Dlvl 14",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 21,
+     "enabler_already": {
+      "k": 16,
+      "n": 21,
+      "pct": 76.2,
+      "ci90": [
+       59,
+       88
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1781,
+      4300,
+      11438
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 21,
+      "pct": 23.8,
+      "ci90": [
+       12,
+       41
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": [
+      7313,
+      13427,
+      19541
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 16,
+      "n": 21,
+      "pct": 76.2,
+      "ci90": [
+       59,
+       88
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 28,
+     "activity_before": {
+      "k": 2,
+      "n": 28,
+      "pct": 7.1,
+      "ci90": [
+       2,
+       19
+      ]
+     },
+     "within_2000_after": {
+      "k": 6,
+      "n": 28,
+      "pct": 21.4,
+      "ci90": [
+       12,
+       36
+      ]
+     },
+     "later_or_never": {
+      "k": 20,
+      "n": 28,
+      "pct": 71.4,
+      "ci90": [
+       56,
+       83
+      ]
+     },
+     "gap_when_within": [
+      541,
+      1461,
+      1781
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 13,
+     "enabler_already": {
+      "k": 3,
+      "n": 13,
+      "pct": 23.1,
+      "ci90": [
+       10,
+       46
+      ]
+     },
+     "gap_enabler_to_activity": [
+      2792,
+      4093,
+      4893
+     ],
+     "activity_without_enabler_yet": {
+      "k": 10,
+      "n": 13,
+      "pct": 76.9,
+      "ci90": [
+       54,
+       90
+      ]
+     },
+     "of_which_enabler_never_seen": 6,
+     "gap_activity_to_enabler": [
+      189,
+      1988,
+      3768
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 3,
+      "n": 13,
+      "pct": 23.1,
+      "ci90": [
+       10,
+       46
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 15,
+     "activity_before": {
+      "k": 4,
+      "n": 15,
+      "pct": 26.7,
+      "ci90": [
+       13,
+       48
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 15,
+      "pct": 6.7,
+      "ci90": [
+       2,
+       25
+      ]
+     },
+     "later_or_never": {
+      "k": 10,
+      "n": 15,
+      "pct": 66.7,
+      "ci90": [
+       46,
+       83
+      ]
+     },
+     "gap_when_within": [
+      1492,
+      1492,
+      1492
+     ]
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 34,
+     "enabler_already": {
+      "k": 19,
+      "n": 34,
+      "pct": 55.9,
+      "ci90": [
+       42,
+       69
+      ]
+     },
+     "gap_enabler_to_activity": [
+      1698,
+      4093,
+      9196
+     ],
+     "activity_without_enabler_yet": {
+      "k": 15,
+      "n": 34,
+      "pct": 44.1,
+      "ci90": [
+       31,
+       58
+      ]
+     },
+     "of_which_enabler_never_seen": 9,
+     "gap_activity_to_enabler": [
+      474,
+      2471,
+      3817
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 19,
+      "n": 34,
+      "pct": 55.9,
+      "ci90": [
+       42,
+       69
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 43,
+     "activity_before": {
+      "k": 6,
+      "n": 43,
+      "pct": 14.0,
+      "ci90": [
+       7,
+       25
+      ]
+     },
+     "within_2000_after": {
+      "k": 7,
+      "n": 43,
+      "pct": 16.3,
+      "ci90": [
+       9,
+       27
+      ]
+     },
+     "later_or_never": {
+      "k": 30,
+      "n": 43,
+      "pct": 69.8,
+      "ci90": [
+       57,
+       80
+      ]
+     },
+     "gap_when_within": [
+      824,
+      1492,
+      1698
+     ]
+    }
+   },
+   "ordinary": {
+    "table_activity": {
+     "decided_games_with_activity": 1,
+     "enabler_already": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "gap_enabler_to_activity": null,
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 8,
+     "activity_before": {
+      "k": 0,
+      "n": 8,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       25
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 8,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       25
+      ]
+     },
+     "later_or_never": {
+      "k": 8,
+      "n": 8,
+      "pct": 100.0,
+      "ci90": [
+       75,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "prot>Med": {
+   "label": "priest protection -> killing Medusa",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 12,
+      "n": 14,
+      "pct": 85.7,
+      "ci90": [
+       65,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      12335,
+      14580,
+      19938
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 14,
+      "pct": 14.3,
+      "ci90": [
+       5,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      7779,
+      7779,
+      7779
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 31,
+      "n": 330,
+      "pct": 9.4,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 29,
+     "activity_before": {
+      "k": 1,
+      "n": 29,
+      "pct": 3.4,
+      "ci90": [
+       1,
+       14
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 29,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       9
+      ]
+     },
+     "later_or_never": {
+      "k": 28,
+      "n": 29,
+      "pct": 96.6,
+      "ci90": [
+       86,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 5,
+     "enabler_already": {
+      "k": 4,
+      "n": 5,
+      "pct": 80.0,
+      "ci90": [
+       44,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4459,
+      10727,
+      17130
+     ],
+     "activity_without_enabler_yet": {
+      "k": 1,
+      "n": 5,
+      "pct": 20.0,
+      "ci90": [
+       5,
+       56
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 14,
+      "n": 358,
+      "pct": 3.9,
+      "ci90": [
+       3,
+       6
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 14,
+     "activity_before": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "later_or_never": {
+      "k": 14,
+      "n": 14,
+      "pct": 100.0,
+      "ci90": [
+       84,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 19,
+     "enabler_already": {
+      "k": 16,
+      "n": 19,
+      "pct": 84.2,
+      "ci90": [
+       66,
+       94
+      ]
+     },
+     "gap_enabler_to_activity": [
+      10747,
+      14580,
+      19744
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 19,
+      "pct": 15.8,
+      "ci90": [
+       6,
+       34
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      7779,
+      7779,
+      7779
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 45,
+      "n": 688,
+      "pct": 6.5,
+      "ci90": [
+       5,
+       8
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 43,
+     "activity_before": {
+      "k": 1,
+      "n": 43,
+      "pct": 2.3,
+      "ci90": [
+       1,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 43,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "later_or_never": {
+      "k": 42,
+      "n": 43,
+      "pct": 97.7,
+      "ci90": [
+       90,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  },
+  "prot>Q": {
+   "label": "priest protection -> entering the Quest",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 18,
+     "enabler_already": {
+      "k": 14,
+      "n": 18,
+      "pct": 77.8,
+      "ci90": [
+       59,
+       90
+      ]
+     },
+     "gap_enabler_to_activity": [
+      5522,
+      8642,
+      12661
+     ],
+     "activity_without_enabler_yet": {
+      "k": 4,
+      "n": 18,
+      "pct": 22.2,
+      "ci90": [
+       10,
+       41
+      ]
+     },
+     "of_which_enabler_never_seen": 2,
+     "gap_activity_to_enabler": [
+      1612,
+      2960,
+      4309
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 30,
+      "n": 332,
+      "pct": 9.0,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 29,
+     "activity_before": {
+      "k": 2,
+      "n": 29,
+      "pct": 6.9,
+      "ci90": [
+       2,
+       19
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 29,
+      "pct": 6.9,
+      "ci90": [
+       2,
+       19
+      ]
+     },
+     "later_or_never": {
+      "k": 25,
+      "n": 29,
+      "pct": 86.2,
+      "ci90": [
+       73,
+       94
+      ]
+     },
+     "gap_when_within": [
+      636,
+      756,
+      876
+     ]
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 4,
+     "enabler_already": {
+      "k": 1,
+      "n": 4,
+      "pct": 25.0,
+      "ci90": [
+       6,
+       64
+      ]
+     },
+     "gap_enabler_to_activity": [
+      13514,
+      13514,
+      13514
+     ],
+     "activity_without_enabler_yet": {
+      "k": 3,
+      "n": 4,
+      "pct": 75.0,
+      "ci90": [
+       36,
+       94
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      2184,
+      2356,
+      2529
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 10,
+      "n": 326,
+      "pct": 3.1,
+      "ci90": [
+       2,
+       5
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 14,
+     "activity_before": {
+      "k": 2,
+      "n": 14,
+      "pct": 14.3,
+      "ci90": [
+       5,
+       35
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "later_or_never": {
+      "k": 12,
+      "n": 14,
+      "pct": 85.7,
+      "ci90": [
+       65,
+       95
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 22,
+     "enabler_already": {
+      "k": 15,
+      "n": 22,
+      "pct": 68.2,
+      "ci90": [
+       51,
+       82
+      ]
+     },
+     "gap_enabler_to_activity": [
+      5612,
+      9014,
+      13122
+     ],
+     "activity_without_enabler_yet": {
+      "k": 7,
+      "n": 22,
+      "pct": 31.8,
+      "ci90": [
+       18,
+       49
+      ]
+     },
+     "of_which_enabler_never_seen": 3,
+     "gap_activity_to_enabler": [
+      1575,
+      2356,
+      3440
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 40,
+      "n": 658,
+      "pct": 6.1,
+      "ci90": [
+       5,
+       8
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 43,
+     "activity_before": {
+      "k": 4,
+      "n": 43,
+      "pct": 9.3,
+      "ci90": [
+       4,
+       19
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 43,
+      "pct": 4.7,
+      "ci90": [
+       2,
+       13
+      ]
+     },
+     "later_or_never": {
+      "k": 37,
+      "n": 43,
+      "pct": 86.0,
+      "ci90": [
+       75,
+       93
+      ]
+     },
+     "gap_when_within": [
+      636,
+      756,
+      876
+     ]
+    }
+   }
+  },
+  "prot>Gom": {
+   "label": "priest protection -> entering Gehennom",
+   "ascended": {
+    "table_activity": {
+     "decided_games_with_activity": 13,
+     "enabler_already": {
+      "k": 11,
+      "n": 13,
+      "pct": 84.6,
+      "ci90": [
+       63,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      16904,
+      21637,
+      24566
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 13,
+      "pct": 15.4,
+      "ci90": [
+       5,
+       37
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      2636,
+      2636,
+      2636
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 31,
+      "n": 332,
+      "pct": 9.3,
+      "ci90": [
+       7,
+       12
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 29,
+     "activity_before": {
+      "k": 1,
+      "n": 29,
+      "pct": 3.4,
+      "ci90": [
+       1,
+       14
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 29,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       9
+      ]
+     },
+     "later_or_never": {
+      "k": 28,
+      "n": 29,
+      "pct": 96.6,
+      "ci90": [
+       86,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "near": {
+    "table_activity": {
+     "decided_games_with_activity": 1,
+     "enabler_already": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "ci90": [
+       27,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      17469,
+      17469,
+      17469
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       73
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 8,
+      "n": 235,
+      "pct": 3.4,
+      "ci90": [
+       2,
+       6
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 14,
+     "activity_before": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 14,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       16
+      ]
+     },
+     "later_or_never": {
+      "k": 14,
+      "n": 14,
+      "pct": 100.0,
+      "ci90": [
+       84,
+       100
+      ]
+     },
+     "gap_when_within": null
+    }
+   },
+   "strong": {
+    "table_activity": {
+     "decided_games_with_activity": 14,
+     "enabler_already": {
+      "k": 12,
+      "n": 14,
+      "pct": 85.7,
+      "ci90": [
+       65,
+       95
+      ]
+     },
+     "gap_enabler_to_activity": [
+      16403,
+      21299,
+      24141
+     ],
+     "activity_without_enabler_yet": {
+      "k": 2,
+      "n": 14,
+      "pct": 14.3,
+      "ci90": [
+       5,
+       35
+      ]
+     },
+     "of_which_enabler_never_seen": 1,
+     "gap_activity_to_enabler": [
+      2636,
+      2636,
+      2636
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 39,
+      "n": 567,
+      "pct": 6.9,
+      "ci90": [
+       5,
+       9
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 43,
+     "activity_before": {
+      "k": 1,
+      "n": 43,
+      "pct": 2.3,
+      "ci90": [
+       1,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 0,
+      "n": 43,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       6
+      ]
+     },
+     "later_or_never": {
+      "k": 42,
+      "n": 43,
+      "pct": 97.7,
+      "ci90": [
+       90,
+       99
+      ]
+     },
+     "gap_when_within": null
+    }
+   }
+  }
+ },
+ "n_start_covered": {
+  "ascended": 115,
+  "near": 91,
+  "strong": 206,
+  "ordinary": 228
+ },
+ "n_with_dumplog": {
+  "ascended": 332,
+  "near": 366,
+  "strong": 698,
+  "ordinary": 0
+ },
+ "protection": {
+  "ascended": {
+   "decided_games": 29,
+   "orders": [
+    {
+     "order": "pick-axe > Minetown > PROTECTION",
+     "games": 5,
+     "pct": 17.2
+    },
+    {
+     "order": "pick-axe > Minetown > luckstone > PROTECTION",
+     "games": 3,
+     "pct": 10.3
+    },
+    {
+     "order": "Minetown > PROTECTION",
+     "games": 3,
+     "pct": 10.3
+    },
+    {
+     "order": "pick-axe > Minetown > luckstone > Sokoban > PROTECTION",
+     "games": 2,
+     "pct": 6.9
+    },
+    {
+     "order": "Minetown > pick-axe > luckstone > Sokoban > vault gold > PROTECTION",
+     "games": 2,
+     "pct": 6.9
+    },
+    {
+     "order": "Minetown > pick-axe > Sokoban > vault gold > luckstone > PROTECTION",
+     "games": 2,
+     "pct": 6.9
+    },
+    {
+     "order": "Minetown > Sokoban > pick-axe > luckstone > PROTECTION",
+     "games": 1,
+     "pct": 3.4
+    },
+    {
+     "order": "pick-axe > Sokoban > Minetown > PROTECTION",
+     "games": 1,
+     "pct": 3.4
+    }
+   ],
+   "routes": [
+    {
+     "route": "bought on a later visit, digging tool in hand, no vault seen",
+     "games": 15,
+     "pct": 51.7
+    },
+    {
+     "route": "bought on the first Minetown visit (within 1,000 turns of arriving)",
+     "games": 7,
+     "pct": 24.1
+    },
+    {
+     "route": "bought on a later visit, after robbing a vault",
+     "games": 6,
+     "pct": 20.7
+    },
+    {
+     "route": "bought on a later visit, no vault and no digging tool seen",
+     "games": 1,
+     "pct": 3.4
+    }
+   ],
+   "had_before_first_purchase": {
+    "Mines": {
+     "k": 29,
+     "n": 29,
+     "pct": 100.0,
+     "ci90": [
+      91,
+      100
+     ]
+    },
+    "Minetown": {
+     "k": 29,
+     "n": 29,
+     "pct": 100.0,
+     "ci90": [
+      91,
+      100
+     ]
+    },
+    "Sokoban": {
+     "k": 15,
+     "n": 29,
+     "pct": 51.7,
+     "ci90": [
+      37,
+      66
+     ]
+    },
+    "pick-axe": {
+     "k": 22,
+     "n": 29,
+     "pct": 75.9,
+     "ci90": [
+      61,
+      86
+     ]
+    },
+    "luckstone": {
+     "k": 14,
+     "n": 29,
+     "pct": 48.3,
+     "ci90": [
+      34,
+      63
+     ]
+    },
+    "vault gold": {
+     "k": 9,
+     "n": 29,
+     "pct": 31.0,
+     "ci90": [
+      19,
+      46
+     ]
+    }
+   },
+   "first_purchase_in_unbroken_recording": {
+    "n": 29,
+    "turn": [
+     7031,
+     12057,
+     18167
+    ],
+    "xl": [
+     7,
+     9,
+     11
+    ],
+    "dlvl": [
+     6,
+     6,
+     7
+    ],
+    "gold_on_status_line": [
+     1380,
+     2194,
+     3714
+    ]
+   },
+   "first_purchase_minus_first_minetown_arrival": {
+    "n": 29,
+    "turns": [
+     1799,
+     9919,
+     14818
+    ]
+   },
+   "where_first_purchase_seen_any_recording": {
+    "Minetown": 30,
+    "main-dungeon temple": 4,
+    "other": 8
+   },
+   "recorded_purchases_by_xl": {
+    "XL 9-11": 41,
+    "XL 15+": 109,
+    "XL 12-14": 30,
+    "XL 6-8": 18,
+    "XL 1-5": 29
+   },
+   "recorded_purchases_per_buyer": [
+    2,
+    3,
+    8
+   ],
+   "dlvl10_before_first_purchase": {
+    "k": 18,
+    "n": 29,
+    "pct": 62.1,
+    "ci90": [
+     47,
+     75
+    ]
+   }
+  },
+  "near": {
+   "decided_games": 14,
+   "orders": [
+    {
+     "order": "pick-axe > Minetown > PROTECTION",
+     "games": 4,
+     "pct": 28.6
+    },
+    {
+     "order": "pick-axe > vault gold > Minetown > PROTECTION",
+     "games": 2,
+     "pct": 14.3
+    },
+    {
+     "order": "Minetown > pick-axe > Sokoban > vault gold > PROTECTION",
+     "games": 2,
+     "pct": 14.3
+    },
+    {
+     "order": "Minetown > Sokoban > PROTECTION",
+     "games": 1,
+     "pct": 7.1
+    },
+    {
+     "order": "Sokoban > pick-axe > Minetown > luckstone > PROTECTION",
+     "games": 1,
+     "pct": 7.1
+    },
+    {
+     "order": "pick-axe > luckstone > Minetown > PROTECTION",
+     "games": 1,
+     "pct": 7.1
+    },
+    {
+     "order": "Sokoban > Minetown > pick-axe > luckstone > vault gold > PROTECTION",
+     "games": 1,
+     "pct": 7.1
+    },
+    {
+     "order": "pick-axe > Minetown > Sokoban > PROTECTION",
+     "games": 1,
+     "pct": 7.1
+    }
+   ],
+   "routes": [
+    {
+     "route": "bought on a later visit, after robbing a vault",
+     "games": 5,
+     "pct": 35.7
+    },
+    {
+     "route": "bought on a later visit, digging tool in hand, no vault seen",
+     "games": 4,
+     "pct": 28.6
+    },
+    {
+     "route": "bought on the first Minetown visit (within 1,000 turns of arriving)",
+     "games": 4,
+     "pct": 28.6
+    },
+    {
+     "route": "bought on a later visit, no vault and no digging tool seen",
+     "games": 1,
+     "pct": 7.1
+    }
+   ],
+   "had_before_first_purchase": {
+    "Mines": {
+     "k": 14,
+     "n": 14,
+     "pct": 100.0,
+     "ci90": [
+      84,
+      100
+     ]
+    },
+    "pick-axe": {
+     "k": 13,
+     "n": 14,
+     "pct": 92.9,
+     "ci90": [
+      73,
+      98
+     ]
+    },
+    "Minetown": {
+     "k": 14,
+     "n": 14,
+     "pct": 100.0,
+     "ci90": [
+      84,
+      100
+     ]
+    },
+    "vault gold": {
+     "k": 5,
+     "n": 14,
+     "pct": 35.7,
+     "ci90": [
+      19,
+      57
+     ]
+    },
+    "Sokoban": {
+     "k": 7,
+     "n": 14,
+     "pct": 50.0,
+     "ci90": [
+      30,
+      70
+     ]
+    },
+    "luckstone": {
+     "k": 3,
+     "n": 14,
+     "pct": 21.4,
+     "ci90": [
+      9,
+      43
+     ]
+    }
+   },
+   "first_purchase_in_unbroken_recording": {
+    "n": 14,
+    "turn": [
+     3802,
+     7410,
+     13917
+    ],
+    "xl": [
+     7,
+     8,
+     10
+    ],
+    "dlvl": [
+     6,
+     7,
+     9
+    ],
+    "gold_on_status_line": [
+     1212,
+     2076,
+     4182
+    ]
+   },
+   "first_purchase_minus_first_minetown_arrival": {
+    "n": 14,
+    "turns": [
+     1017,
+     5279,
+     8876
+    ]
+   },
+   "where_first_purchase_seen_any_recording": {
+    "other": 2,
+    "Minetown": 12,
+    "main-dungeon temple": 6
+   },
+   "recorded_purchases_by_xl": {
+    "XL 15+": 11,
+    "XL 6-8": 22,
+    "XL 1-5": 103,
+    "XL 9-11": 29,
+    "XL 12-14": 11
+   },
+   "recorded_purchases_per_buyer": [
+    1,
+    2,
+    6
+   ],
+   "dlvl10_before_first_purchase": {
+    "k": 9,
+    "n": 14,
+    "pct": 64.3,
+    "ci90": [
+     43,
+     81
+    ]
+   }
+  },
+  "strong": {
+   "decided_games": 43,
+   "orders": [
+    {
+     "order": "pick-axe > Minetown > PROTECTION",
+     "games": 9,
+     "pct": 20.9
+    },
+    {
+     "order": "pick-axe > vault gold > Minetown > PROTECTION",
+     "games": 3,
+     "pct": 7.0
+    },
+    {
+     "order": "pick-axe > Minetown > luckstone > PROTECTION",
+     "games": 3,
+     "pct": 7.0
+    },
+    {
+     "order": "Minetown > PROTECTION",
+     "games": 3,
+     "pct": 7.0
+    },
+    {
+     "order": "Minetown > pick-axe > Sokoban > vault gold > PROTECTION",
+     "games": 2,
+     "pct": 4.7
+    },
+    {
+     "order": "pick-axe > Minetown > luckstone > Sokoban > PROTECTION",
+     "games": 2,
+     "pct": 4.7
+    },
+    {
+     "order": "Minetown > pick-axe > luckstone > Sokoban > vault gold > PROTECTION",
+     "games": 2,
+     "pct": 4.7
+    },
+    {
+     "order": "Minetown > pick-axe > Sokoban > vault gold > luckstone > PROTECTION",
+     "games": 2,
+     "pct": 4.7
+    }
+   ],
+   "routes": [
+    {
+     "route": "bought on a later visit, digging tool in hand, no vault seen",
+     "games": 19,
+     "pct": 44.2
+    },
+    {
+     "route": "bought on a later visit, after robbing a vault",
+     "games": 11,
+     "pct": 25.6
+    },
+    {
+     "route": "bought on the first Minetown visit (within 1,000 turns of arriving)",
+     "games": 11,
+     "pct": 25.6
+    },
+    {
+     "route": "bought on a later visit, no vault and no digging tool seen",
+     "games": 2,
+     "pct": 4.7
+    }
+   ],
+   "had_before_first_purchase": {
+    "Mines": {
+     "k": 43,
+     "n": 43,
+     "pct": 100.0,
+     "ci90": [
+      94,
+      100
+     ]
+    },
+    "pick-axe": {
+     "k": 35,
+     "n": 43,
+     "pct": 81.4,
+     "ci90": [
+      70,
+      89
+     ]
+    },
+    "Minetown": {
+     "k": 43,
+     "n": 43,
+     "pct": 100.0,
+     "ci90": [
+      94,
+      100
+     ]
+    },
+    "vault gold": {
+     "k": 14,
+     "n": 43,
+     "pct": 32.6,
+     "ci90": [
+      22,
+      45
+     ]
+    },
+    "Sokoban": {
+     "k": 22,
+     "n": 43,
+     "pct": 51.2,
+     "ci90": [
+      39,
+      63
+     ]
+    },
+    "luckstone": {
+     "k": 17,
+     "n": 43,
+     "pct": 39.5,
+     "ci90": [
+      28,
+      52
+     ]
+    }
+   },
+   "first_purchase_in_unbroken_recording": {
+    "n": 43,
+    "turn": [
+     5600,
+     10117,
+     16211
+    ],
+    "xl": [
+     7,
+     9,
+     11
+    ],
+    "dlvl": [
+     6,
+     6,
+     7
+    ],
+    "gold_on_status_line": [
+     1366,
+     2125,
+     4070
+    ]
+   },
+   "first_purchase_minus_first_minetown_arrival": {
+    "n": 43,
+    "turns": [
+     1036,
+     6502,
+     14206
+    ]
+   },
+   "where_first_purchase_seen_any_recording": {
+    "other": 10,
+    "Minetown": 42,
+    "main-dungeon temple": 10
+   },
+   "recorded_purchases_by_xl": {
+    "XL 15+": 120,
+    "XL 6-8": 40,
+    "XL 9-11": 70,
+    "XL 1-5": 132,
+    "XL 12-14": 41
+   },
+   "recorded_purchases_per_buyer": [
+    1,
+    3,
+    7
+   ],
+   "dlvl10_before_first_purchase": {
+    "k": 27,
+    "n": 43,
+    "pct": 62.8,
+    "ci90": [
+     50,
+     74
+    ]
+   }
+  },
+  "ordinary": {
+   "decided_games": 11,
+   "orders": [
+    {
+     "order": "pick-axe > PROTECTION",
+     "games": 8,
+     "pct": 72.7
+    },
+    {
+     "order": "PROTECTION",
+     "games": 3,
+     "pct": 27.3
+    }
+   ],
+   "routes": [
+    {
+     "route": "bought on a later visit, digging tool in hand, no vault seen",
+     "games": 8,
+     "pct": 72.7
+    },
+    {
+     "route": "bought on a later visit, no vault and no digging tool seen",
+     "games": 3,
+     "pct": 27.3
+    }
+   ],
+   "had_before_first_purchase": {
+    "pick-axe": {
+     "k": 8,
+     "n": 11,
+     "pct": 72.7,
+     "ci90": [
+      48,
+      89
+     ]
+    }
+   },
+   "first_purchase_in_unbroken_recording": {
+    "n": 11,
+    "turn": [
+     3213,
+     3798,
+     5342
+    ],
+    "xl": [
+     1,
+     2,
+     6
+    ],
+    "dlvl": [
+     6,
+     6,
+     7
+    ],
+    "gold_on_status_line": [
+     148,
+     636,
+     840
+    ]
+   },
+   "first_purchase_minus_first_minetown_arrival": {
+    "n": 0,
+    "turns": null
+   },
+   "where_first_purchase_seen_any_recording": {},
+   "recorded_purchases_by_xl": {
+    "XL 6-8": 2,
+    "XL 1-5": 140,
+    "XL 9-11": 10,
+    "XL 12-14": 1
+   },
+   "recorded_purchases_per_buyer": [
+    1,
+    2,
+    14
+   ],
+   "dlvl10_before_first_purchase": {
+    "k": 1,
+    "n": 11,
+    "pct": 9.1,
+    "ci90": [
+     2,
+     32
+    ]
+   }
+  }
+ },
+ "exact_events": {
+  "ascended": {
+   "games": 332,
+   "excalibur": {
+    "games": 45,
+    "roles": {
+     "Val": 12,
+     "Sam": 12,
+     "Kni": 17,
+     "Mon": 1,
+     "Pri": 3
+    },
+    "turn": [
+     6201,
+     13071,
+     27316
+    ],
+    "Minetown": {
+     "before": {
+      "k": 6,
+      "n": 45,
+      "pct": 13.3,
+      "ci90": [
+       7,
+       24
+      ]
+     },
+     "gap_to": [
+      -25571,
+      -11211,
+      -2734
+     ]
+    },
+    "Sokoban entry": {
+     "before": {
+      "k": 18,
+      "n": 45,
+      "pct": 40.0,
+      "ci90": [
+       29,
+       52
+      ]
+     },
+     "gap_to": [
+      -16070,
+      -4997,
+      1151
+     ]
+    },
+    "Sokoban prize": {
+     "before": {
+      "k": 18,
+      "n": 35,
+      "pct": 51.4,
+      "ci90": [
+       38,
+       65
+      ]
+     },
+     "gap_to": [
+      -8580,
+      1947,
+      6282
+     ]
+    },
+    "luckstone": {
+     "before": {
+      "k": 18,
+      "n": 40,
+      "pct": 45.0,
+      "ci90": [
+       33,
+       58
+      ]
+     },
+     "gap_to": [
+      -14619,
+      -1396,
+      6063
+     ]
+    },
+    "Medusa": {
+     "before": {
+      "k": 36,
+      "n": 45,
+      "pct": 80.0,
+      "ci90": [
+       69,
+       88
+      ]
+     },
+     "gap_to": [
+      3548,
+      13036,
+      22239
+     ]
+    },
+    "Quest entry": {
+     "before": {
+      "k": 33,
+      "n": 45,
+      "pct": 73.3,
+      "ci90": [
+       61,
+       83
+      ]
+     },
+     "gap_to": [
+      -518,
+      10791,
+      16923
+     ]
+    }
+   },
+   "wishes": {
+    "games_with_a_wish": 306,
+    "first_wish_turn": [
+     9812,
+     25273,
+     37774
+    ],
+    "marker_wished": {
+     "k": 213,
+     "n": 306,
+     "pct": 69.6,
+     "ci90": [
+      65,
+      74
+     ]
+    },
+    "first_marker_wish_turn": [
+     30714,
+     40178,
+     53670
+    ],
+    "first_wish_is_marker": {
+     "k": 23,
+     "n": 306,
+     "pct": 7.5,
+     "ci90": [
+      5,
+      10
+     ]
+    },
+    "marker_wish_before_medusa": {
+     "k": 25,
+     "n": 211,
+     "pct": 11.8,
+     "ci90": [
+      9,
+      16
+     ]
+    },
+    "first_wish_before_medusa": {
+     "k": 185,
+     "n": 304,
+     "pct": 60.9,
+     "ci90": [
+      56,
+      65
+     ]
+    }
+   },
+   "sokoban_prize": {
+    "games": 295,
+    "bag": {
+     "k": 137,
+     "n": 295,
+     "pct": 46.4,
+     "ci90": [
+      42,
+      51
+     ]
+    },
+    "bag_turn": [
+     10962,
+     14793,
+     21876
+    ],
+    "bag_before_minetown": {
+     "k": 2,
+     "n": 137,
+     "pct": 1.5,
+     "ci90": [
+      0,
+      4
+     ]
+    },
+    "amulet_turn": [
+     11252,
+     14508,
+     20510
+    ],
+    "amulet_before_minetown": {
+     "k": 8,
+     "n": 158,
+     "pct": 5.1,
+     "ci90": [
+      3,
+      9
+     ]
+    }
+   }
+  },
+  "near": {
+   "games": 366,
+   "excalibur": {
+    "games": 66,
+    "roles": {
+     "Kni": 26,
+     "Val": 25,
+     "Sam": 11,
+     "Mon": 2,
+     "Rog": 1,
+     "Arc": 1
+    },
+    "turn": [
+     3348,
+     10602,
+     22902
+    ],
+    "Minetown": {
+     "before": {
+      "k": 17,
+      "n": 66,
+      "pct": 25.8,
+      "ci90": [
+       18,
+       35
+      ]
+     },
+     "gap_to": [
+      -20437,
+      -5940,
+      31
+     ]
+    },
+    "Sokoban entry": {
+     "before": {
+      "k": 30,
+      "n": 66,
+      "pct": 45.5,
+      "ci90": [
+       36,
+       56
+      ]
+     },
+     "gap_to": [
+      -13821,
+      -3364,
+      1869
+     ]
+    },
+    "Sokoban prize": {
+     "before": {
+      "k": 31,
+      "n": 58,
+      "pct": 53.4,
+      "ci90": [
+       43,
+       64
+      ]
+     },
+     "gap_to": [
+      -6956,
+      2030,
+      6912
+     ]
+    },
+    "luckstone": {
+     "before": {
+      "k": 30,
+      "n": 55,
+      "pct": 54.5,
+      "ci90": [
+       44,
+       65
+      ]
+     },
+     "gap_to": [
+      -10735,
+      3470,
+      6384
+     ]
+    },
+    "Medusa": {
+     "before": {
+      "k": 54,
+      "n": 65,
+      "pct": 83.1,
+      "ci90": [
+       74,
+       89
+      ]
+     },
+     "gap_to": [
+      4923,
+      14824,
+      20642
+     ]
+    },
+    "Quest entry": {
+     "before": {
+      "k": 41,
+      "n": 61,
+      "pct": 67.2,
+      "ci90": [
+       57,
+       76
+      ]
+     },
+     "gap_to": [
+      -2289,
+      5305,
+      12506
+     ]
+    }
+   },
+   "wishes": {
+    "games_with_a_wish": 270,
+    "first_wish_turn": [
+     8652,
+     19201,
+     30060
+    ],
+    "marker_wished": {
+     "k": 106,
+     "n": 270,
+     "pct": 39.3,
+     "ci90": [
+      35,
+      44
+     ]
+    },
+    "first_marker_wish_turn": [
+     26088,
+     32734,
+     43140
+    ],
+    "first_wish_is_marker": {
+     "k": 15,
+     "n": 270,
+     "pct": 5.6,
+     "ci90": [
+      4,
+      8
+     ]
+    },
+    "marker_wish_before_medusa": {
+     "k": 16,
+     "n": 105,
+     "pct": 15.2,
+     "ci90": [
+      10,
+      22
+     ]
+    },
+    "first_wish_before_medusa": {
+     "k": 181,
+     "n": 266,
+     "pct": 68.0,
+     "ci90": [
+      63,
+      73
+     ]
+    }
+   },
+   "sokoban_prize": {
+    "games": 310,
+    "bag": {
+     "k": 143,
+     "n": 310,
+     "pct": 46.1,
+     "ci90": [
+      42,
+      51
+     ]
+    },
+    "bag_turn": [
+     9665,
+     12849,
+     16419
+    ],
+    "bag_before_minetown": {
+     "k": 6,
+     "n": 143,
+     "pct": 4.2,
+     "ci90": [
+      2,
+      8
+     ]
+    },
+    "amulet_turn": [
+     9752,
+     13493,
+     17638
+    ],
+    "amulet_before_minetown": {
+     "k": 9,
+     "n": 167,
+     "pct": 5.4,
+     "ci90": [
+      3,
+      9
+     ]
+    }
+   }
+  },
+  "strong": {
+   "games": 698,
+   "excalibur": {
+    "games": 111,
+    "roles": {
+     "Val": 37,
+     "Sam": 23,
+     "Kni": 43,
+     "Mon": 3,
+     "Pri": 3,
+     "Rog": 1,
+     "Arc": 1
+    },
+    "turn": [
+     4270,
+     11799,
+     23970
+    ],
+    "Minetown": {
+     "before": {
+      "k": 23,
+      "n": 111,
+      "pct": 20.7,
+      "ci90": [
+       15,
+       28
+      ]
+     },
+     "gap_to": [
+      -20908,
+      -7900,
+      -986
+     ]
+    },
+    "Sokoban entry": {
+     "before": {
+      "k": 48,
+      "n": 111,
+      "pct": 43.2,
+      "ci90": [
+       36,
+       51
+      ]
+     },
+     "gap_to": [
+      -15945,
+      -3526,
+      1814
+     ]
+    },
+    "Sokoban prize": {
+     "before": {
+      "k": 49,
+      "n": 93,
+      "pct": 52.7,
+      "ci90": [
+       44,
+       61
+      ]
+     },
+     "gap_to": [
+      -7810,
+      1947,
+      6478
+     ]
+    },
+    "luckstone": {
+     "before": {
+      "k": 48,
+      "n": 95,
+      "pct": 50.5,
+      "ci90": [
+       42,
+       59
+      ]
+     },
+     "gap_to": [
+      -10948,
+      1327,
+      6348
+     ]
+    },
+    "Medusa": {
+     "before": {
+      "k": 90,
+      "n": 110,
+      "pct": 81.8,
+      "ci90": [
+       75,
+       87
+      ]
+     },
+     "gap_to": [
+      4782,
+      14378,
+      21707
+     ]
+    },
+    "Quest entry": {
+     "before": {
+      "k": 74,
+      "n": 106,
+      "pct": 69.8,
+      "ci90": [
+       62,
+       77
+      ]
+     },
+     "gap_to": [
+      -2161,
+      7864,
+      13236
+     ]
+    }
+   },
+   "wishes": {
+    "games_with_a_wish": 576,
+    "first_wish_turn": [
+     9247,
+     21862,
+     34281
+    ],
+    "marker_wished": {
+     "k": 319,
+     "n": 576,
+     "pct": 55.4,
+     "ci90": [
+      52,
+      59
+     ]
+    },
+    "first_marker_wish_turn": [
+     28689,
+     37814,
+     49469
+    ],
+    "first_wish_is_marker": {
+     "k": 38,
+     "n": 576,
+     "pct": 6.6,
+     "ci90": [
+      5,
+      9
+     ]
+    },
+    "marker_wish_before_medusa": {
+     "k": 41,
+     "n": 316,
+     "pct": 13.0,
+     "ci90": [
+      10,
+      16
+     ]
+    },
+    "first_wish_before_medusa": {
+     "k": 366,
+     "n": 570,
+     "pct": 64.2,
+     "ci90": [
+      61,
+      67
+     ]
+    }
+   },
+   "sokoban_prize": {
+    "games": 605,
+    "bag": {
+     "k": 280,
+     "n": 605,
+     "pct": 46.3,
+     "ci90": [
+      43,
+      50
+     ]
+    },
+    "bag_turn": [
+     10248,
+     14063,
+     18665
+    ],
+    "bag_before_minetown": {
+     "k": 8,
+     "n": 280,
+     "pct": 2.9,
+     "ci90": [
+      2,
+      5
+     ]
+    },
+    "amulet_turn": [
+     10383,
+     13873,
+     18886
+    ],
+    "amulet_before_minetown": {
+     "k": 17,
+     "n": 325,
+     "pct": 5.2,
+     "ci90": [
+      4,
+      8
+     ]
+    }
+   }
+  }
+ },
+ "timing_true_first": {
+  "ascended": {
+   "pickaxe": {
+    "n": 71,
+    "turn": [
+     1228,
+     2478,
+     3961
+    ]
+   },
+   "dig": {
+    "n": 80,
+    "turn": [
+     1322,
+     2461,
+     3886
+    ]
+   },
+   "bag": {
+    "n": 71,
+    "turn": [
+     1102,
+     2983,
+     5802
+    ]
+   },
+   "marker": {
+    "n": 37,
+    "turn": [
+     3406,
+     4589,
+     8368
+    ]
+   },
+   "refl": {
+    "n": 28,
+    "turn": [
+     6408,
+     12310,
+     17297
+    ]
+   },
+   "uhorn": {
+    "n": 49,
+    "turn": [
+     5896,
+     6722,
+     9250
+    ]
+   },
+   "heist": {
+    "n": 18,
+    "turn": [
+     3998,
+     10642,
+     17267
+    ]
+   },
+   "prot": {
+    "n": 29,
+    "turn": [
+     7031,
+     12057,
+     18167
+    ]
+   },
+   "theft": {
+    "n": 14,
+    "turn": [
+     528,
+     887,
+     3242
+    ]
+   },
+   "sacr": {
+    "n": 79,
+    "turn": [
+     1173,
+     2108,
+     4804
+    ]
+   },
+   "gift": {
+    "n": 305,
+    "turn": [
+     6225,
+     13654,
+     24277
+    ]
+   },
+   "E": {
+    "n": 295,
+    "turn": [
+     9552,
+     13990,
+     19543
+    ]
+   },
+   "P": {
+    "n": 295,
+    "turn": [
+     11170,
+     14552,
+     21188
+    ]
+   },
+   "Excalibur": {
+    "n": 45,
+    "turn": [
+     6201,
+     13071,
+     27316
+    ]
+   },
+   "Med": {
+    "n": 330,
+    "turn": [
+     26029,
+     31942,
+     40200
+    ]
+   },
+   "Q": {
+    "n": 332,
+    "turn": [
+     18259,
+     24462,
+     32849
+    ]
+   },
+   "M": {
+    "n": 332,
+    "turn": [
+     717,
+     1128,
+     1693
+    ]
+   },
+   "T": {
+    "n": 332,
+    "turn": [
+     2339,
+     3420,
+     5111
+    ]
+   },
+   "S": {
+    "n": 330,
+    "turn": [
+     6326,
+     9202,
+     12946
+    ]
+   }
+  },
+  "near": {
+   "pickaxe": {
+    "n": 49,
+    "turn": [
+     1351,
+     2321,
+     3673
+    ]
+   },
+   "dig": {
+    "n": 54,
+    "turn": [
+     1260,
+     2176,
+     3655
+    ]
+   },
+   "bag": {
+    "n": 46,
+    "turn": [
+     988,
+     2318,
+     3655
+    ]
+   },
+   "marker": {
+    "n": 26,
+    "turn": [
+     1872,
+     3372,
+     5786
+    ]
+   },
+   "refl": {
+    "n": 16,
+    "turn": [
+     4760,
+     7698,
+     10220
+    ]
+   },
+   "uhorn": {
+    "n": 30,
+    "turn": [
+     4153,
+     6051,
+     8240
+    ]
+   },
+   "heist": {
+    "n": 11,
+    "turn": [
+     3092,
+     5780,
+     11654
+    ]
+   },
+   "prot": {
+    "n": 23,
+    "turn": [
+     3240,
+     4703,
+     7948
+    ]
+   },
+   "theft": {
+    "n": 14,
+    "turn": [
+     769,
+     1013,
+     1896
+    ]
+   },
+   "sacr": {
+    "n": 59,
+    "turn": [
+     884,
+     2095,
+     3474
+    ]
+   },
+   "gift": {
+    "n": 301,
+    "turn": [
+     5242,
+     10082,
+     17290
+    ]
+   },
+   "E": {
+    "n": 301,
+    "turn": [
+     8517,
+     12252,
+     18022
+    ]
+   },
+   "P": {
+    "n": 310,
+    "turn": [
+     9694,
+     13470,
+     17070
+    ]
+   },
+   "Excalibur": {
+    "n": 66,
+    "turn": [
+     3348,
+     10602,
+     22902
+    ]
+   },
+   "Med": {
+    "n": 358,
+    "turn": [
+     22467,
+     29120,
+     35129
+    ]
+   },
+   "Q": {
+    "n": 326,
+    "turn": [
+     15124,
+     21214,
+     28302
+    ]
+   },
+   "M": {
+    "n": 364,
+    "turn": [
+     715,
+     1259,
+     1972
+    ]
+   },
+   "T": {
+    "n": 363,
+    "turn": [
+     2324,
+     3578,
+     5399
+    ]
+   },
+   "S": {
+    "n": 358,
+    "turn": [
+     5158,
+     7772,
+     11373
+    ]
+   }
+  },
+  "ordinary": {
+   "pickaxe": {
+    "n": 96,
+    "turn": [
+     1177,
+     2372,
+     3862
+    ]
+   },
+   "dig": {
+    "n": 112,
+    "turn": [
+     1116,
+     2298,
+     4180
+    ]
+   },
+   "bag": {
+    "n": 84,
+    "turn": [
+     497,
+     1612,
+     3886
+    ]
+   },
+   "marker": {
+    "n": 53,
+    "turn": [
+     2003,
+     2803,
+     4832
+    ]
+   },
+   "refl": {
+    "n": 6,
+    "turn": [
+     1537,
+     4264,
+     6823
+    ]
+   },
+   "uhorn": {
+    "n": 22,
+    "turn": [
+     5301,
+     6296,
+     7937
+    ]
+   },
+   "prot": {
+    "n": 11,
+    "turn": [
+     3213,
+     3798,
+     5342
+    ]
+   },
+   "sacr": {
+    "n": 132,
+    "turn": [
+     941,
+     1689,
+     3408
+    ]
+   }
+  }
+ },
+ "bag_sources_strong_dumplog": {
+  "bag seen in messages": 223,
+  "Sokoban bag of holding prize": 280
+ },
+ "by_role": {
+  "pickaxe_to_heist_by_arc": {
+   "Arc": {
+    "table_activity": {
+     "decided_games_with_activity": 4,
+     "enabler_already": {
+      "k": 4,
+      "n": 4,
+      "pct": 100.0,
+      "ci90": [
+       60,
+       100
+      ]
+     },
+     "gap_enabler_to_activity": [
+      318,
+      1344,
+      5302
+     ],
+     "activity_without_enabler_yet": {
+      "k": 0,
+      "n": 4,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       40
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": null,
+     "lower_bound_enabler_seen_before": {
+      "k": 4,
+      "n": 4,
+      "pct": 100.0,
+      "ci90": [
+       60,
+       100
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 11,
+     "activity_before": {
+      "k": 0,
+      "n": 11,
+      "pct": 0.0,
+      "ci90": [
+       0,
+       20
+      ]
+     },
+     "within_2000_after": {
+      "k": 2,
+      "n": 11,
+      "pct": 18.2,
+      "ci90": [
+       6,
+       43
+      ]
+     },
+     "later_or_never": {
+      "k": 9,
+      "n": 11,
+      "pct": 81.8,
+      "ci90": [
+       57,
+       94
+      ]
+     },
+     "gap_when_within": [
+      246,
+      282,
+      318
+     ]
+    }
+   },
+   "other roles": {
+    "table_activity": {
+     "decided_games_with_activity": 25,
+     "enabler_already": {
+      "k": 20,
+      "n": 25,
+      "pct": 80.0,
+      "ci90": [
+       64,
+       90
+      ]
+     },
+     "gap_enabler_to_activity": [
+      4518,
+      6842,
+      10585
+     ],
+     "activity_without_enabler_yet": {
+      "k": 5,
+      "n": 25,
+      "pct": 20.0,
+      "ci90": [
+       10,
+       36
+      ]
+     },
+     "of_which_enabler_never_seen": 0,
+     "gap_activity_to_enabler": [
+      530,
+      934,
+      1188
+     ],
+     "lower_bound_enabler_seen_before": {
+      "k": 20,
+      "n": 25,
+      "pct": 80.0,
+      "ci90": [
+       64,
+       90
+      ]
+     }
+    },
+    "table_enabler": {
+     "games_with_enabler": 95,
+     "activity_before": {
+      "k": 5,
+      "n": 95,
+      "pct": 5.3,
+      "ci90": [
+       3,
+       10
+      ]
+     },
+     "within_2000_after": {
+      "k": 1,
+      "n": 95,
+      "pct": 1.1,
+      "ci90": [
+       0,
+       5
+      ]
+     },
+     "later_or_never": {
+      "k": 89,
+      "n": 95,
+      "pct": 93.7,
+      "ci90": [
+       88,
+       97
+      ]
+     },
+     "gap_when_within": [
+      943,
+      943,
+      943
+     ]
+    }
+   }
+  },
+  "luckstone_to_sacr_by_role_class": {}
+ }
+}
