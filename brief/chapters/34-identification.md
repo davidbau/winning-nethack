@@ -73,7 +73,7 @@ For rings, a sink names many types and costs you the ring ([Fountains and sinks]
 
 {{figure:identify-habits}}
 
-*Ascenders look at and name more things per turn, and more of them do it at all. The two gray-stone shares overlap fully.*
+*Ascenders look at and name more things per turn, and more of them do it at all.*
 
 Ascenders examine objects on the floor about twice as often as near-ascenders and three times as often as ordinary players. Call a scroll by its price and you’ll recognize the next one you see.
 
