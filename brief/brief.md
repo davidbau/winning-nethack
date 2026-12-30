@@ -897,6 +897,40 @@ Some monsters hurt you for hitting them. Strong players still hit most of them: 
 
 **The cockatrice is the one that still ends games.** 4.5% of strong games end petrified by a cockatrice or chickatrice, about a third of those from the corpse. Hit it with a wielded weapon, wear gloves before you touch anything of it, and keep a lizard corpse (see [Food](#food-corpses-and-cures)).
 
+### Use your resources {#use-your-resources}
+
+<!-- 2026-12-30 data/combat-actions-summary.md (tools/combat_actions_scan.py, combat_actions_tab.py, combat_actions_report.py; 203 strong accounts, 123,289 fights, 186 ordinary accounts, 51,745 fights; 90% intervals by account; items read from prompts and messages, no key logs). Per 100 fights strong vs ordinary: apply 23.5 vs 2.6 (bag 4.24 vs 0.43, stethoscope 4.36 vs 0.37, unicorn horn 3.51 vs 0.13, whistle 2.16 vs 0.32, polearm 0.30 vs 0), zap 10.3 vs 2.2, quaff healing 0.87 vs 0.42, pray 0.31 vs 0.94, fire 4.3 vs 9.2, throw 2.2 vs 6.4 (per 1,000 turns the missile rates overlap), Elbereth 0.39 vs 0.96. Wand zaps per 1,000 turns strong vs ordinary: death 0.13 vs 0.00, teleportation 0.08 vs 0.00, fire 0.06 vs 0.01, lightning 0.05 vs 0.01, cold 0.04 vs 0.01, magic missile 0.12 vs 0.05, striking 0.09 vs 0.03, sleep 0.06 vs 0.03 (overlap), create monster 0.35 vs 0.04. Timing (strong): unicorn horn 78% in the first 3 turns, 81% above 2/3 HP; stethoscope 76% first 3 turns, 79% with a hostile adjacent (ordinary 36% first 3 turns); healing 42% at or below 1/3 HP (ordinary 71%), 14% above 2/3 (ordinary 8%), hero died within 5 turns after 1% vs 5%; wand of death 96% first 3 turns, 74% with a hostile adjacent, monster killed within 5 turns 84%; striking kill within 5 turns 78%, magic missile 59%, sleep 43% with 24% leaving; teleportation zapped with a hostile adjacent 78%; ray wands in line 83-91%; bag 72% in first 3 turns, 82% above 2/3 HP. Missiles: first ranged attack median 2 squares strong vs 1 ordinary; hostile in line, none adjacent, next key is a ranged attack 16% strong vs 28% ordinary, melee 37% vs 30%. Equipment per 1,000 turns: put on 0.34 vs 0.04 (9x), remove 0.32 vs 0.02 (16x), wear 0.21 vs 0.07 (3x), take off 0.15 vs 0.05 (3x), drop 0.31 vs 0.12, dip 0.14 vs 0.02; blindfold or towel applied 0.09 vs 0.01. Wielded in fights (strong n): Excalibur 101, cockatrice corpse 89 (ordinary 3), pick-axe 55, Magicbane 53, Stormbringer 82, Grayswandir 48, Mjollnir 42. Caveats kept out of the prose: stethoscope 37% from one account, Excalibur 57% and pick-axe 82% from one account each; cast rows follow role (force bolt is a beginner Wizard row); create monster zaps are often identification by use; the unicorn horn row also catches other tools' no-effect message; outcome columns (killed, left, died) describe why the item was chosen, not what it did; peaceful and sleeping monsters are not told apart from hostile ones; the whistle is assumed to be a magic whistle (a tin whistle would only be told apart by its message). Not verified against C: unicorn horn cures confusion, stun, blindness, sickness (standard); stethoscope first use each turn is free (standard). -->
+Strong players do more with their pack in the same fights. Per hundred fights they apply something 23 times against 3, zap a wand 10 times against 2 and quaff healing potions twice as often. They do not shoot more: ordinary players fire and throw about twice as often per fight, and per hour of play the two groups shoot equally. What differs is the tool, and when it comes out: usually in the first three turns, while the hero is still healthy.
+
+**Cure yourself at once.** The unicorn horn is the biggest single difference: strong players apply one 3.5 times per hundred fights, ordinary players once in 800. Four applications in five come above two thirds HP, so it is not a healing item: it clears confusion, stun, blindness and sickness before they cost you a turn. Carry one from the first chance and apply it as soon as a status shows on the bottom line.
+
+**Use the free look.** The first stethoscope use each turn takes no time. Strong players apply it 12 times as often, and three times in four the monster is already adjacent and the fight is young. Look before you choose between fighting and leaving.
+
+**Drink early.** Strong players quaff healing at one third HP or lower in 42% of cases and while still above two thirds in 14%. Ordinary players wait until one third in 71%, and 5% of them are dead within five turns of drinking, against 1%. A potion at half HP does more than the same potion at the edge. Prayer is the opposite kind of resource: strong players pray a third as often per fight, so it is still there when nothing else works.
+
+**Know your wands.** The wands strong players zap far more than ordinary players:
+
+| wand | strong, per 1,000 turns | ordinary | what the fights look like |
+|---|---|---|---|
+| death | 0.13 | 0.00 | opening move on the dangerous monster beside you: 84% of targets are dead within five turns |
+| teleportation | 0.08 | 0.00 | zapped at an adjacent monster in 78% of uses: you send away what you cannot beat |
+| fire, lightning, cold | 0.04 to 0.06 | 0.01 | rays: the target is in line 83% to 91% of the time; they bounce, so mind what is behind it |
+| magic missile | 0.12 | 0.05 | 59% of targets dead within five turns |
+| striking | 0.09 | 0.03 | 78% dead within five turns; the cheap one |
+| sleep | 0.06 | 0.03 | stops a fight rather than winning it: 43% die within five turns, and in 24% the hero leaves |
+
+Engrave-test unknown wands early, so the one you need in a bad fight is already known. Strong players also zap create monster about nine times as often, nearly always at the start of a fight with the hero healthy: that is identification by use, not a tactic.
+
+**Cast the strong spell.** Ordinary players' spell is force bolt, 12 casts per hundred fights, mostly early Wizards. Strong players cast magic missile (9 against 1), and a few reach finger of death. A spell works like a wand that costs only Pw: once you can, move past force bolt.
+
+**Fire when you see it, not when it arrives.** A strong player's first ranged attack in a fight is at a median of 2 squares; an ordinary player's is at 1, which is a melee blow with extra steps. With a monster in line and none adjacent, strong players fire 16% of the time, close in 37% and step 36%; ordinary players fire 28% and close in 30%. Both groups line shots up well: about nine ranged attacks in ten go along a line with a hostile in it.
+
+**Change equipment in the fight.** Strong players put on and take off rings, amulets and armor during fights 3 to 16 times as often, and wear a blindfold or towel to meet a floating eye. They open a bag mid-fight ten times as often, early and while healthy: they are fetching what they want before they need it. Ascending players wield Excalibur, Magicbane, Stormbringer, Grayswandir or Mjollnir when they have them; a pick-axe turns up 55 times in strong fights, and a cockatrice corpse (with gloves on) 89 times against 3.
+
+**Bring the pet and the polearm.** Strong players apply a whistle about four times as often per hour, mostly in the first three turns, to pull the pet into the fight. A polearm user applies one at two squares: 94% of those targets die within five turns because they never reach you.
+
+**Elbereth is not a first resort.** Ordinary players engrave it two and a half times as often per fight. Strong players do it 0.4 times per hundred fights, mostly at full health, and in a third of those fights they end by walking away. Use it to buy a turn or a prayer.
+
 ## Luck {#luck}
 
 <!-- audit
