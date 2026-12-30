@@ -50,9 +50,12 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
 
 {{scene:holy-water-altar}}
 
-### One holy water blesses a whole stack {#using-it}
+### Spend holy water on stacks {#using-it}
 
-One bottle changes a whole stack. An amber glow means you’ve uncursed it. A light blue aura means you’ve blessed it. Starting with a cursed stack? You need two dips.
+<!-- 2026-12-30 data/holydip-summary.md (tools/holydip_scan.py; 546 strong games, lower bounds): 2,379 holy dips in 40% of games; share of bottles: scrolls 31.5% (median stack 2), other potions 23.8%, tools 14.2%, water stacks 6.2% of bottles (19% of items; median stack 8, quartiles 5 to 13), rings 5.6%, armor 3.3%, gems and stones 3.2%, weapons 2.5%, invocation items 2.4%. potion.c potion_dip/H2Opotion_dip: holy water changes the whole dipped stack and uses one bottle; cursed becomes uncursed, otherwise blessed. -->
+One bottle blesses everything in the stack you dip: ten scrolls, twenty potions, a hundred shuriken. Strong players spend it on stacks. About a third of their holy water goes on scrolls: identify, enchant armor, enchant weapon, remove curse, charging, genocide. A quarter goes on potions: healing, gain ability, gain level. The rest goes on single items they keep: a bag of holding, unicorn horn, lamp, luckstone, rings, amulets and the Bell, Book and Candelabrum. Plain water goes in as stacks of about eight, so each bottle makes seven more holy waters.
+
+An amber glow means the item was cursed and is now uncursed. A cursed stack needs a second dip to become blessed. Dip only into water you know is holy: plain water blanks scrolls and dilutes potions.
 
 **Test the bottle on an altar first.** Amber means holy, black means unholy. If it just “lands on the altar,” it’s plain water. Dip a scroll in that and you’ve made blank paper.
 
