@@ -1,0 +1,4917 @@
+{
+ "excluded": {
+  "strong capped account": 318,
+  "strong failed status piece": 27,
+  "strong not tty": 288,
+  "strong under 1000 turns": 1,
+  "strong no xlog row": 181,
+  "ordinary not tty": 141
+ },
+ "capped_accounts": 79,
+ "definitions": {
+  "peaceful": [
+   "P_tracked",
+   "P_rule",
+   "P_race"
+  ],
+  "likely": [
+   "P_species"
+  ],
+  "hostile": [
+   "H_tracked",
+   "H_rule",
+   "H_angry"
+  ],
+  "window": 20
+ },
+ "overview": {
+  "strong": {
+   "games": 342,
+   "accounts": 156,
+   "observed_turns": 2635163,
+   "game_turns": 16725857,
+   "games_with_highlighted_pet": 279,
+   "pet_visible_turns": 410534,
+   "pet_kills": 8175,
+   "hero_kills": 77345,
+   "tracked_kills": 4329,
+   "killer_named_pet": 3250,
+   "killer_named": 7860,
+   "median_game_turns": 44887.5
+  },
+  "ordinary": {
+   "games": 229,
+   "accounts": 137,
+   "observed_turns": 1018212,
+   "game_turns": 2200479,
+   "games_with_highlighted_pet": 202,
+   "pet_visible_turns": 393111,
+   "pet_kills": 3042,
+   "hero_kills": 17773,
+   "tracked_kills": 2266,
+   "killer_named_pet": 2518,
+   "killer_named": 2869,
+   "median_game_turns": 7794
+  },
+  "ordinary_with_capped": {
+   "games": 515,
+   "accounts": 186,
+   "observed_turns": 2664492,
+   "game_turns": 5012053,
+   "games_with_highlighted_pet": 438,
+   "pet_visible_turns": 820328,
+   "pet_kills": 5570,
+   "hero_kills": 49124,
+   "tracked_kills": 4035,
+   "killer_named_pet": 4555,
+   "killer_named": 5246,
+   "median_game_turns": 7947
+  }
+ },
+ "rates": {
+  "strong": {
+   "pet_kills_per_1000_turns": [
+    3.102,
+    1.871,
+    4.966,
+    156
+   ],
+   "hero_kills_per_1000_turns": [
+    29.351,
+    18.191,
+    43.392,
+    156
+   ],
+   "pet_kill_share_of_kills": [
+    9.559,
+    7.776,
+    11.858,
+    156
+   ],
+   "pet_kills_per_1000_pet_visible_turns": [
+    19.0,
+    15.281,
+    23.183,
+    130
+   ],
+   "pet_visible_share_of_observed": [
+    16.197,
+    9.839,
+    26.606,
+    130
+   ],
+   "games_with_pet_kill": [
+    77.485,
+    72.524,
+    81.918,
+    156
+   ],
+   "classes": {
+    "P_tracked": [
+     1.125,
+     0.788,
+     1.522,
+     156
+    ],
+    "P_rule": [
+     0.55,
+     0.286,
+     0.855,
+     156
+    ],
+    "P_race": [
+     2.312,
+     1.15,
+     3.905,
+     156
+    ],
+    "P_species": [
+     1.015,
+     0.489,
+     1.768,
+     156
+    ],
+    "A_angered": [
+     0.245,
+     0.12,
+     0.377,
+     156
+    ],
+    "H_tracked": [
+     13.627,
+     11.311,
+     16.248,
+     156
+    ],
+    "H_angry": [
+     0.024,
+     0.0,
+     0.065,
+     156
+    ],
+    "H_rule": [
+     71.645,
+     67.98,
+     74.794,
+     156
+    ],
+    "U": [
+     9.456,
+     8.581,
+     10.338,
+     156
+    ]
+   },
+   "class_counts": {
+    "P_tracked": 92,
+    "P_rule": 45,
+    "P_race": 189,
+    "P_species": 83,
+    "A_angered": 20,
+    "H_tracked": 1114,
+    "H_angry": 2,
+    "H_rule": 5857,
+    "U": 773
+   },
+   "peaceful_confident_share": [
+    3.988,
+    2.624,
+    5.943,
+    156
+   ],
+   "peaceful_or_likely_share": [
+    5.003,
+    3.424,
+    7.268,
+    156
+   ],
+   "angered_share": [
+    0.245,
+    0.12,
+    0.377,
+    156
+   ],
+   "hostile_share": [
+    85.297,
+    83.144,
+    87.044,
+    156
+   ],
+   "unknown_share": [
+    9.456,
+    8.581,
+    10.338,
+    156
+   ],
+   "classified_share": [
+    90.544,
+    89.666,
+    91.431,
+    156
+   ],
+   "peaceful_per_1000_turns": [
+    0.124,
+    0.066,
+    0.236,
+    156
+   ],
+   "peaceful_or_likely_per_1000_turns": [
+    0.155,
+    0.087,
+    0.281,
+    156
+   ],
+   "angered_per_1000_turns": [
+    0.008,
+    0.003,
+    0.014,
+    156
+   ],
+   "peaceful_or_angered_per_1000_turns": [
+    0.131,
+    0.072,
+    0.245,
+    156
+   ],
+   "peaceful_per_1000_pet_visible_turns": [
+    0.787,
+    0.541,
+    1.095,
+    130
+   ],
+   "games_with_peaceful_pet_kill": [
+    20.175,
+    16.432,
+    24.058,
+    156
+   ],
+   "games_with_peaceful_or_likely": [
+    23.684,
+    19.677,
+    28.0,
+    156
+   ],
+   "games_with_angered": [
+    3.801,
+    2.077,
+    5.618,
+    156
+   ],
+   "unknown_expected": {
+    "unknown_with_table": 443,
+    "expected_peaceful": 307.1,
+    "no_table": 330
+   }
+  },
+  "ordinary": {
+   "pet_kills_per_1000_turns": [
+    2.988,
+    2.498,
+    3.519,
+    137
+   ],
+   "hero_kills_per_1000_turns": [
+    17.455,
+    16.062,
+    18.82,
+    137
+   ],
+   "pet_kill_share_of_kills": [
+    14.614,
+    12.048,
+    17.614,
+    137
+   ],
+   "pet_kills_per_1000_pet_visible_turns": [
+    7.357,
+    6.643,
+    8.059,
+    127
+   ],
+   "pet_visible_share_of_observed": [
+    42.073,
+    37.16,
+    46.722,
+    127
+   ],
+   "games_with_pet_kill": [
+    87.773,
+    83.534,
+    91.739,
+    137
+   ],
+   "classes": {
+    "P_tracked": [
+     1.709,
+     1.161,
+     2.357,
+     137
+    ],
+    "P_rule": [
+     1.118,
+     0.755,
+     1.487,
+     137
+    ],
+    "P_race": [
+     5.49,
+     2.854,
+     8.382,
+     137
+    ],
+    "P_species": [
+     0.559,
+     0.329,
+     0.795,
+     137
+    ],
+    "A_angered": [
+     0.033,
+     0.0,
+     0.094,
+     137
+    ],
+    "H_tracked": [
+     26.594,
+     23.507,
+     29.881,
+     137
+    ],
+    "H_angry": [
+     0.033,
+     0.0,
+     0.101,
+     137
+    ],
+    "H_rule": [
+     58.12,
+     54.861,
+     61.639,
+     137
+    ],
+    "U": [
+     6.345,
+     5.15,
+     7.428,
+     137
+    ]
+   },
+   "class_counts": {
+    "P_tracked": 52,
+    "P_rule": 34,
+    "P_race": 167,
+    "P_species": 17,
+    "A_angered": 1,
+    "H_tracked": 809,
+    "H_angry": 1,
+    "H_rule": 1768,
+    "U": 193
+   },
+   "peaceful_confident_share": [
+    8.317,
+    5.438,
+    11.5,
+    137
+   ],
+   "peaceful_or_likely_share": [
+    8.876,
+    6.056,
+    12.039,
+    137
+   ],
+   "angered_share": [
+    0.033,
+    0.0,
+    0.094,
+    137
+   ],
+   "hostile_share": [
+    84.747,
+    81.702,
+    87.767,
+    137
+   ],
+   "unknown_share": [
+    6.345,
+    5.15,
+    7.428,
+    137
+   ],
+   "classified_share": [
+    93.655,
+    92.581,
+    94.852,
+    137
+   ],
+   "peaceful_per_1000_turns": [
+    0.248,
+    0.152,
+    0.371,
+    137
+   ],
+   "peaceful_or_likely_per_1000_turns": [
+    0.265,
+    0.167,
+    0.39,
+    137
+   ],
+   "angered_per_1000_turns": [
+    0.001,
+    0.0,
+    0.003,
+    137
+   ],
+   "peaceful_or_angered_per_1000_turns": [
+    0.249,
+    0.153,
+    0.372,
+    137
+   ],
+   "peaceful_per_1000_pet_visible_turns": [
+    0.575,
+    0.348,
+    0.842,
+    127
+   ],
+   "games_with_peaceful_pet_kill": [
+    23.581,
+    17.826,
+    29.464,
+    137
+   ],
+   "games_with_peaceful_or_likely": [
+    26.638,
+    20.968,
+    32.227,
+    137
+   ],
+   "games_with_angered": [
+    0.437,
+    0.0,
+    1.293,
+    137
+   ],
+   "unknown_expected": {
+    "unknown_with_table": 143,
+    "expected_peaceful": 87.1,
+    "no_table": 50
+   }
+  },
+  "ordinary_with_capped": {
+   "pet_kills_per_1000_turns": [
+    2.09,
+    1.749,
+    2.52,
+    186
+   ],
+   "hero_kills_per_1000_turns": [
+    18.437,
+    17.152,
+    19.649,
+    186
+   ],
+   "pet_kill_share_of_kills": [
+    10.184,
+    8.754,
+    11.944,
+    186
+   ],
+   "pet_kills_per_1000_pet_visible_turns": [
+    6.315,
+    5.458,
+    7.204,
+    174
+   ],
+   "pet_visible_share_of_observed": [
+    36.02,
+    32.677,
+    40.272,
+    174
+   ],
+   "games_with_pet_kill": [
+    82.718,
+    77.031,
+    87.623,
+    186
+   ],
+   "classes": {
+    "P_tracked": [
+     2.118,
+     1.57,
+     2.741,
+     186
+    ],
+    "P_rule": [
+     0.952,
+     0.704,
+     1.217,
+     186
+    ],
+    "P_race": [
+     4.452,
+     2.674,
+     6.29,
+     186
+    ],
+    "P_species": [
+     0.772,
+     0.503,
+     1.044,
+     186
+    ],
+    "A_angered": [
+     0.018,
+     0.0,
+     0.053,
+     186
+    ],
+    "H_tracked": [
+     25.476,
+     23.41,
+     27.745,
+     186
+    ],
+    "H_angry": [
+     0.018,
+     0.0,
+     0.054,
+     186
+    ],
+    "H_rule": [
+     59.048,
+     56.713,
+     61.335,
+     186
+    ],
+    "U": [
+     7.145,
+     6.318,
+     7.971,
+     186
+    ]
+   },
+   "class_counts": {
+    "P_tracked": 118,
+    "P_rule": 53,
+    "P_race": 248,
+    "P_species": 43,
+    "A_angered": 1,
+    "H_tracked": 1419,
+    "H_angry": 1,
+    "H_rule": 3289,
+    "U": 398
+   },
+   "peaceful_confident_share": [
+    7.522,
+    5.545,
+    9.641,
+    186
+   ],
+   "peaceful_or_likely_share": [
+    8.294,
+    6.314,
+    10.4,
+    186
+   ],
+   "angered_share": [
+    0.018,
+    0.0,
+    0.053,
+    186
+   ],
+   "hostile_share": [
+    84.542,
+    82.54,
+    86.498,
+    186
+   ],
+   "unknown_share": [
+    7.145,
+    6.318,
+    7.971,
+    186
+   ],
+   "classified_share": [
+    92.855,
+    92.034,
+    93.685,
+    186
+   ],
+   "peaceful_per_1000_turns": [
+    0.157,
+    0.108,
+    0.225,
+    186
+   ],
+   "peaceful_or_likely_per_1000_turns": [
+    0.173,
+    0.122,
+    0.242,
+    186
+   ],
+   "angered_per_1000_turns": [
+    0.0,
+    0.0,
+    0.001,
+    186
+   ],
+   "peaceful_or_angered_per_1000_turns": [
+    0.158,
+    0.108,
+    0.225,
+    186
+   ],
+   "peaceful_per_1000_pet_visible_turns": [
+    0.471,
+    0.324,
+    0.64,
+    174
+   ],
+   "games_with_peaceful_pet_kill": [
+    19.223,
+    15.369,
+    23.417,
+    186
+   ],
+   "games_with_peaceful_or_likely": [
+    22.524,
+    18.623,
+    26.815,
+    186
+   ],
+   "games_with_angered": [
+    0.194,
+    0.0,
+    0.577,
+    186
+   ],
+   "unknown_expected": {
+    "unknown_with_table": 314,
+    "expected_peaceful": 201.1,
+    "no_table": 84
+   }
+  }
+ },
+ "verdicts": {
+  "pet_kills_per_1000_turns": "NOT DIFFERENT",
+  "pet_kills_per_1000_pet_visible_turns": "strong higher",
+  "peaceful_per_1000_turns": "NOT DIFFERENT",
+  "peaceful_or_likely_per_1000_turns": "NOT DIFFERENT",
+  "angered_per_1000_turns": "NOT DIFFERENT",
+  "peaceful_or_angered_per_1000_turns": "NOT DIFFERENT",
+  "peaceful_per_1000_pet_visible_turns": "NOT DIFFERENT",
+  "games_with_pet_kill": "strong lower",
+  "games_with_peaceful_pet_kill": "NOT DIFFERENT",
+  "games_with_peaceful_or_likely": "NOT DIFFERENT",
+  "games_with_angered": "strong higher",
+  "peaceful_confident_share": "NOT DIFFERENT",
+  "peaceful_or_likely_share": "NOT DIFFERENT",
+  "angered_share": "strong higher",
+  "hostile_share": "NOT DIFFERENT",
+  "unknown_share": "strong higher",
+  "classified_share": "strong lower",
+  "pet_visible_share_of_observed": "strong lower",
+  "pet_kill_share_of_kills": "strong lower",
+  "hero_kills_per_1000_turns": "NOT DIFFERENT",
+  "hero_kills_angered_per_1000_turns": "NOT DIFFERENT",
+  "hero_kills_angered_share_of_hero_kills": "NOT DIFFERENT",
+  "games_with_hero_kill_angered": "NOT DIFFERENT",
+  "murderer_per_1000_turns": "NOT DIFFERENT",
+  "petmurder_per_1000_turns": "NOT DIFFERENT",
+  "loot_peaceful_visited_within_20": "NOT DIFFERENT",
+  "loot_peaceful_picked_up_within_20": "NOT DIFFERENT",
+  "loot_peaceful_picked_up_non_gold_within_20": "NOT DIFFERENT",
+  "loot_peaceful_or_likely_visited_within_20": "NOT DIFFERENT",
+  "loot_peaceful_or_likely_picked_up_within_20": "NOT DIFFERENT",
+  "loot_peaceful_or_likely_picked_up_non_gold_within_20": "NOT DIFFERENT",
+  "loot_angered_visited_within_20": "NOT DIFFERENT",
+  "loot_angered_picked_up_within_20": "NOT DIFFERENT",
+  "loot_angered_picked_up_non_gold_within_20": "NOT DIFFERENT",
+  "pattern_peaceful_per_1000_observed_turns": "NOT DIFFERENT",
+  "pattern_peaceful_per_1000_pet_visible_turns": "NOT DIFFERENT",
+  "pattern_peaceful_games_with": "NOT DIFFERENT",
+  "pattern_peaceful_or_likely_per_1000_observed_turns": "NOT DIFFERENT",
+  "pattern_peaceful_or_likely_per_1000_pet_visible_turns": "NOT DIFFERENT",
+  "pattern_peaceful_or_likely_games_with": "NOT DIFFERENT",
+  "pattern_peaceful_or_angered_per_1000_observed_turns": "NOT DIFFERENT",
+  "pattern_peaceful_or_angered_per_1000_pet_visible_turns": "NOT DIFFERENT",
+  "pattern_peaceful_or_angered_games_with": "NOT DIFFERENT",
+  "pattern_peaceful_likely_or_angered_per_1000_observed_turns": "NOT DIFFERENT",
+  "pattern_peaceful_likely_or_angered_per_1000_pet_visible_turns": "strong higher",
+  "pattern_peaceful_likely_or_angered_games_with": "NOT DIFFERENT",
+  "nongd_peaceful_per_1000_turns": "NOT DIFFERENT",
+  "nongd_peaceful_or_angered_per_1000_turns": "NOT DIFFERENT",
+  "nongd_pattern_per_1000_turns": "NOT DIFFERENT",
+  "nongd_pattern_games": "NOT DIFFERENT",
+  "lure_episodes_per_1000_turns": "NOT DIFFERENT",
+  "lure_long_episodes_per_1000_turns": "NOT DIFFERENT",
+  "lure_games_with_long": "NOT DIFFERENT"
+ },
+ "hero_own": {
+  "strong": {
+   "hero_kills_angered_per_1000_turns": [
+    0.097,
+    0.032,
+    0.197,
+    156
+   ],
+   "hero_kills_angered_share_of_hero_kills": [
+    0.33,
+    0.135,
+    0.591,
+    156
+   ],
+   "games_with_hero_kill_angered": [
+    12.281,
+    8.414,
+    16.402,
+    156
+   ],
+   "murderer_per_1000_turns": [
+    0.006,
+    0.002,
+    0.013,
+    156
+   ],
+   "games_with_murderer": [
+    2.047,
+    0.993,
+    3.216,
+    156
+   ],
+   "murderer_count": 16,
+   "petmurder_per_1000_turns": [
+    0.013,
+    0.007,
+    0.025,
+    156
+   ],
+   "games_with_petmurder": [
+    7.018,
+    4.775,
+    9.538,
+    156
+   ],
+   "petmurder_count": 34,
+   "hypocrite_per_1000_turns": [
+    0.012,
+    0.004,
+    0.026,
+    156
+   ],
+   "games_with_hypocrite": [
+    4.678,
+    2.174,
+    7.297,
+    156
+   ],
+   "hypocrite_count": 31,
+   "hero_kills_angered_count": 255,
+   "pet_peaceful_over_hero_angered": 1.36
+  },
+  "ordinary": {
+   "hero_kills_angered_per_1000_turns": [
+    0.028,
+    0.015,
+    0.043,
+    137
+   ],
+   "hero_kills_angered_share_of_hero_kills": [
+    0.163,
+    0.089,
+    0.244,
+    137
+   ],
+   "games_with_hero_kill_angered": [
+    6.55,
+    3.93,
+    9.174,
+    137
+   ],
+   "murderer_per_1000_turns": [
+    0.005,
+    0.0,
+    0.014,
+    137
+   ],
+   "games_with_murderer": [
+    0.437,
+    0.0,
+    1.23,
+    137
+   ],
+   "murderer_count": 5,
+   "petmurder_per_1000_turns": [
+    0.007,
+    0.002,
+    0.013,
+    137
+   ],
+   "games_with_petmurder": [
+    3.057,
+    0.889,
+    5.668,
+    137
+   ],
+   "petmurder_count": 7,
+   "hypocrite_per_1000_turns": [
+    0.05,
+    0.005,
+    0.129,
+    137
+   ],
+   "games_with_hypocrite": [
+    3.493,
+    1.402,
+    5.983,
+    137
+   ],
+   "hypocrite_count": 51,
+   "hero_kills_angered_count": 29,
+   "pet_peaceful_over_hero_angered": 8.76
+  },
+  "ordinary_with_capped": {
+   "hero_kills_angered_per_1000_turns": [
+    0.026,
+    0.013,
+    0.041,
+    186
+   ],
+   "hero_kills_angered_share_of_hero_kills": [
+    0.142,
+    0.072,
+    0.215,
+    186
+   ],
+   "games_with_hero_kill_angered": [
+    6.602,
+    3.882,
+    9.722,
+    186
+   ],
+   "murderer_per_1000_turns": [
+    0.003,
+    0.0,
+    0.006,
+    186
+   ],
+   "games_with_murderer": [
+    0.583,
+    0.0,
+    1.097,
+    186
+   ],
+   "murderer_count": 7,
+   "petmurder_per_1000_turns": [
+    0.006,
+    0.003,
+    0.01,
+    186
+   ],
+   "games_with_petmurder": [
+    3.301,
+    1.613,
+    5.212,
+    186
+   ],
+   "petmurder_count": 17,
+   "hypocrite_per_1000_turns": [
+    0.021,
+    0.004,
+    0.052,
+    186
+   ],
+   "games_with_hypocrite": [
+    2.33,
+    1.277,
+    3.6,
+    186
+   ],
+   "hypocrite_count": 55,
+   "hero_kills_angered_count": 70,
+   "pet_peaceful_over_hero_angered": 6.0
+  }
+ },
+ "loot": {
+  "strong": {
+   "peaceful": {
+    "kills": 326,
+    "located": 237,
+    "visited_within_20": [
+     52.321,
+     47.447,
+     58.667,
+     43
+    ],
+    "picked_up_within_20": [
+     19.831,
+     14.336,
+     26.104,
+     43
+    ],
+    "picked_up_non_gold_within_20": [
+     19.409,
+     13.714,
+     25.781,
+     43
+    ],
+    "picked_up_given_visit": [
+     37.903,
+     28.485,
+     46.721,
+     35
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     50.806,
+     42.342,
+     60.465,
+     35
+    ],
+    "item_classes_kills": {
+     "armor": 27,
+     "weapon": 16,
+     "tool": 9,
+     "gold": 5,
+     "food": 5,
+     "other": 4,
+     "scroll": 4,
+     "wand": 3,
+     "gem": 3,
+     "potion": 1
+    }
+   },
+   "peaceful_or_likely": {
+    "kills": 409,
+    "located": 270,
+    "visited_within_20": [
+     49.63,
+     45.104,
+     54.709,
+     46
+    ],
+    "picked_up_within_20": [
+     20.0,
+     14.559,
+     25.439,
+     46
+    ],
+    "picked_up_non_gold_within_20": [
+     19.259,
+     13.978,
+     24.425,
+     46
+    ],
+    "picked_up_given_visit": [
+     40.299,
+     31.193,
+     48.387,
+     36
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 4.0,
+    "saw_objects_here": [
+     50.746,
+     41.6,
+     59.732,
+     36
+    ],
+    "item_classes_kills": {
+     "armor": 29,
+     "weapon": 20,
+     "tool": 10,
+     "gold": 6,
+     "food": 5,
+     "other": 4,
+     "scroll": 4,
+     "wand": 3,
+     "gem": 3,
+     "potion": 1
+    }
+   },
+   "angered": {
+    "kills": 20,
+    "located": 6,
+    "visited_within_20": [
+     100.0,
+     100.0,
+     100.0,
+     5
+    ],
+    "picked_up_within_20": [
+     33.333,
+     0.0,
+     60.0,
+     5
+    ],
+    "picked_up_non_gold_within_20": [
+     16.667,
+     0.0,
+     40.0,
+     5
+    ],
+    "picked_up_given_visit": [
+     33.333,
+     0.0,
+     60.0,
+     5
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 2.0,
+    "saw_objects_here": [
+     50.0,
+     0.0,
+     85.714,
+     5
+    ],
+    "item_classes_kills": {
+     "gold": 1,
+     "weapon": 1,
+     "armor": 1
+    }
+   },
+   "hostile_rule_or_tracked": {
+    "kills": 6973,
+    "located": 3830,
+    "visited_within_20": [
+     33.943,
+     30.081,
+     37.603,
+     114
+    ],
+    "picked_up_within_20": [
+     6.684,
+     5.265,
+     8.097,
+     114
+    ],
+    "picked_up_non_gold_within_20": [
+     6.319,
+     5.043,
+     7.57,
+     114
+    ],
+    "picked_up_given_visit": [
+     19.692,
+     16.561,
+     22.23,
+     98
+    ],
+    "median_turns_to_visit": 3.0,
+    "median_turns_to_first_pickup": 4.0,
+    "saw_objects_here": [
+     37.769,
+     34.737,
+     40.987,
+     98
+    ],
+    "item_classes_kills": {
+     "food": 60,
+     "weapon": 45,
+     "wand": 35,
+     "tool": 35,
+     "gold": 32,
+     "armor": 31,
+     "other": 29,
+     "potion": 28,
+     "scroll": 20,
+     "gem": 17,
+     "amulet": 6,
+     "ring": 4
+    }
+   },
+   "hostile_dlvl_1_9": {
+    "kills": 4364,
+    "located": 2552,
+    "visited_within_20": [
+     36.834,
+     32.066,
+     40.809,
+     104
+    ],
+    "picked_up_within_20": [
+     8.386,
+     6.682,
+     9.941,
+     104
+    ],
+    "picked_up_non_gold_within_20": [
+     7.915,
+     6.34,
+     9.324,
+     104
+    ],
+    "picked_up_given_visit": [
+     22.766,
+     19.851,
+     25.461,
+     88
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 4.0,
+    "saw_objects_here": [
+     37.66,
+     34.104,
+     41.58,
+     88
+    ],
+    "item_classes_kills": {
+     "food": 57,
+     "weapon": 44,
+     "armor": 31,
+     "gold": 29,
+     "tool": 25,
+     "wand": 22,
+     "potion": 21,
+     "other": 21,
+     "gem": 16,
+     "scroll": 14,
+     "ring": 3,
+     "amulet": 1
+    }
+   },
+   "unknown": {
+    "kills": 773,
+    "located": 223,
+    "visited_within_20": [
+     35.426,
+     28.07,
+     41.975,
+     54
+    ],
+    "picked_up_within_20": [
+     13.004,
+     8.734,
+     17.341,
+     54
+    ],
+    "picked_up_non_gold_within_20": [
+     11.659,
+     7.729,
+     15.646,
+     54
+    ],
+    "picked_up_given_visit": [
+     36.709,
+     28.0,
+     46.875,
+     29
+    ],
+    "median_turns_to_visit": 4,
+    "median_turns_to_first_pickup": 6,
+    "saw_objects_here": [
+     40.506,
+     32.727,
+     46.988,
+     29
+    ],
+    "item_classes_kills": {
+     "weapon": 12,
+     "armor": 8,
+     "gold": 4,
+     "potion": 4,
+     "scroll": 3,
+     "gem": 2,
+     "other": 2,
+     "food": 2,
+     "ring": 1,
+     "tool": 1,
+     "spellbook": 1,
+     "wand": 1
+    }
+   }
+  },
+  "ordinary": {
+   "peaceful": {
+    "kills": 253,
+    "located": 173,
+    "visited_within_20": [
+     45.665,
+     40.0,
+     53.509,
+     40
+    ],
+    "picked_up_within_20": [
+     14.451,
+     10.169,
+     20.0,
+     40
+    ],
+    "picked_up_non_gold_within_20": [
+     13.873,
+     9.623,
+     19.444,
+     40
+    ],
+    "picked_up_given_visit": [
+     31.646,
+     23.596,
+     40.506,
+     28
+    ],
+    "median_turns_to_visit": 2,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     43.038,
+     35.897,
+     51.25,
+     28
+    ],
+    "item_classes_kills": {
+     "armor": 14,
+     "weapon": 7,
+     "tool": 6,
+     "wand": 1,
+     "other": 1,
+     "food": 1,
+     "potion": 1,
+     "gem": 1,
+     "gold": 1
+    }
+   },
+   "peaceful_or_likely": {
+    "kills": 270,
+    "located": 184,
+    "visited_within_20": [
+     44.022,
+     38.636,
+     50.388,
+     44
+    ],
+    "picked_up_within_20": [
+     13.587,
+     9.615,
+     18.667,
+     44
+    ],
+    "picked_up_non_gold_within_20": [
+     13.043,
+     8.861,
+     18.354,
+     44
+    ],
+    "picked_up_given_visit": [
+     30.864,
+     22.581,
+     39.062,
+     29
+    ],
+    "median_turns_to_visit": 2,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     43.21,
+     36.364,
+     50.769,
+     29
+    ],
+    "item_classes_kills": {
+     "armor": 14,
+     "weapon": 7,
+     "tool": 6,
+     "wand": 1,
+     "other": 1,
+     "food": 1,
+     "potion": 1,
+     "gem": 1,
+     "gold": 1
+    }
+   },
+   "angered": {
+    "kills": 1,
+    "located": 1,
+    "visited_within_20": [
+     100.0,
+     100.0,
+     100.0,
+     1
+    ],
+    "picked_up_within_20": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "picked_up_non_gold_within_20": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "picked_up_given_visit": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "median_turns_to_visit": 4,
+    "median_turns_to_first_pickup": null,
+    "saw_objects_here": [
+     100.0,
+     100.0,
+     100.0,
+     1
+    ],
+    "item_classes_kills": {}
+   },
+   "hostile_rule_or_tracked": {
+    "kills": 2578,
+    "located": 1989,
+    "visited_within_20": [
+     47.914,
+     45.416,
+     50.414,
+     120
+    ],
+    "picked_up_within_20": [
+     8.849,
+     7.57,
+     10.179,
+     120
+    ],
+    "picked_up_non_gold_within_20": [
+     8.044,
+     6.942,
+     9.219,
+     120
+    ],
+    "picked_up_given_visit": [
+     18.468,
+     16.153,
+     20.985,
+     114
+    ],
+    "median_turns_to_visit": 2,
+    "median_turns_to_first_pickup": 4.0,
+    "saw_objects_here": [
+     37.251,
+     34.866,
+     39.828,
+     114
+    ],
+    "item_classes_kills": {
+     "food": 48,
+     "weapon": 47,
+     "armor": 30,
+     "gold": 25,
+     "tool": 22,
+     "potion": 19,
+     "other": 18,
+     "scroll": 11,
+     "gem": 9,
+     "wand": 4,
+     "ring": 1,
+     "spellbook": 1
+    }
+   },
+   "hostile_dlvl_1_9": {
+    "kills": 2530,
+    "located": 1952,
+    "visited_within_20": [
+     47.951,
+     45.296,
+     50.684,
+     119
+    ],
+    "picked_up_within_20": [
+     8.76,
+     7.536,
+     10.021,
+     119
+    ],
+    "picked_up_non_gold_within_20": [
+     7.941,
+     6.789,
+     9.129,
+     119
+    ],
+    "picked_up_given_visit": [
+     18.269,
+     15.976,
+     20.873,
+     114
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     36.859,
+     34.388,
+     39.261,
+     114
+    ],
+    "item_classes_kills": {
+     "food": 48,
+     "weapon": 47,
+     "armor": 30,
+     "gold": 25,
+     "tool": 22,
+     "potion": 19,
+     "other": 18,
+     "scroll": 10,
+     "gem": 7,
+     "wand": 3,
+     "spellbook": 1
+    }
+   },
+   "unknown": {
+    "kills": 193,
+    "located": 92,
+    "visited_within_20": [
+     36.957,
+     29.412,
+     45.902,
+     41
+    ],
+    "picked_up_within_20": [
+     5.435,
+     0.833,
+     12.15,
+     41
+    ],
+    "picked_up_non_gold_within_20": [
+     5.435,
+     0.833,
+     12.15,
+     41
+    ],
+    "picked_up_given_visit": [
+     14.706,
+     2.703,
+     30.556,
+     19
+    ],
+    "median_turns_to_visit": 2.5,
+    "median_turns_to_first_pickup": 10,
+    "saw_objects_here": [
+     32.353,
+     17.647,
+     46.875,
+     19
+    ],
+    "item_classes_kills": {
+     "weapon": 3,
+     "armor": 1,
+     "potion": 1,
+     "wand": 1,
+     "tool": 1
+    }
+   }
+  },
+  "ordinary_with_capped": {
+   "peaceful": {
+    "kills": 419,
+    "located": 311,
+    "visited_within_20": [
+     45.338,
+     40.0,
+     51.327,
+     63
+    ],
+    "picked_up_within_20": [
+     12.54,
+     9.065,
+     16.988,
+     63
+    ],
+    "picked_up_non_gold_within_20": [
+     11.576,
+     8.187,
+     16.165,
+     63
+    ],
+    "picked_up_given_visit": [
+     27.66,
+     20.588,
+     36.634,
+     43
+    ],
+    "median_turns_to_visit": 3,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     41.135,
+     35.338,
+     48.696,
+     43
+    ],
+    "item_classes_kills": {
+     "armor": 24,
+     "weapon": 8,
+     "tool": 8,
+     "gold": 4,
+     "wand": 3,
+     "gem": 2,
+     "food": 2,
+     "other": 1,
+     "potion": 1
+    }
+   },
+   "peaceful_or_likely": {
+    "kills": 462,
+    "located": 340,
+    "visited_within_20": [
+     43.529,
+     38.42,
+     48.657,
+     70
+    ],
+    "picked_up_within_20": [
+     12.059,
+     8.709,
+     16.142,
+     70
+    ],
+    "picked_up_non_gold_within_20": [
+     11.176,
+     7.797,
+     15.455,
+     70
+    ],
+    "picked_up_given_visit": [
+     27.703,
+     20.833,
+     36.508,
+     44
+    ],
+    "median_turns_to_visit": 3.0,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     41.216,
+     35.256,
+     48.98,
+     44
+    ],
+    "item_classes_kills": {
+     "armor": 25,
+     "tool": 9,
+     "weapon": 8,
+     "gold": 4,
+     "wand": 3,
+     "gem": 2,
+     "food": 2,
+     "other": 1,
+     "potion": 1
+    }
+   },
+   "angered": {
+    "kills": 1,
+    "located": 1,
+    "visited_within_20": [
+     100.0,
+     100.0,
+     100.0,
+     1
+    ],
+    "picked_up_within_20": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "picked_up_non_gold_within_20": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "picked_up_given_visit": [
+     0.0,
+     0.0,
+     0.0,
+     1
+    ],
+    "median_turns_to_visit": 4,
+    "median_turns_to_first_pickup": null,
+    "saw_objects_here": [
+     100.0,
+     100.0,
+     100.0,
+     1
+    ],
+    "item_classes_kills": {}
+   },
+   "hostile_rule_or_tracked": {
+    "kills": 4709,
+    "located": 3507,
+    "visited_within_20": [
+     47.248,
+     45.452,
+     49.022,
+     165
+    ],
+    "picked_up_within_20": [
+     8.355,
+     7.459,
+     9.241,
+     165
+    ],
+    "picked_up_non_gold_within_20": [
+     7.642,
+     6.817,
+     8.481,
+     165
+    ],
+    "picked_up_given_visit": [
+     17.683,
+     15.936,
+     19.477,
+     158
+    ],
+    "median_turns_to_visit": 2,
+    "median_turns_to_first_pickup": 4,
+    "saw_objects_here": [
+     35.788,
+     33.734,
+     37.884,
+     158
+    ],
+    "item_classes_kills": {
+     "food": 80,
+     "weapon": 78,
+     "armor": 45,
+     "gold": 38,
+     "tool": 33,
+     "potion": 30,
+     "other": 23,
+     "scroll": 21,
+     "gem": 18,
+     "wand": 11,
+     "spellbook": 4,
+     "ring": 3,
+     "amulet": 1
+    }
+   },
+   "hostile_dlvl_1_9": {
+    "kills": 4539,
+    "located": 3381,
+    "visited_within_20": [
+     47.205,
+     45.457,
+     49.16,
+     164
+    ],
+    "picked_up_within_20": [
+     8.341,
+     7.446,
+     9.283,
+     164
+    ],
+    "picked_up_non_gold_within_20": [
+     7.631,
+     6.807,
+     8.473,
+     164
+    ],
+    "picked_up_given_visit": [
+     17.669,
+     15.886,
+     19.353,
+     158
+    ],
+    "median_turns_to_visit": 2.0,
+    "median_turns_to_first_pickup": 4.0,
+    "saw_objects_here": [
+     35.088,
+     32.982,
+     37.299,
+     158
+    ],
+    "item_classes_kills": {
+     "weapon": 78,
+     "food": 78,
+     "armor": 45,
+     "gold": 37,
+     "tool": 32,
+     "potion": 30,
+     "other": 22,
+     "scroll": 19,
+     "gem": 16,
+     "wand": 9,
+     "spellbook": 4,
+     "ring": 2,
+     "amulet": 1
+    }
+   },
+   "unknown": {
+    "kills": 398,
+    "located": 187,
+    "visited_within_20": [
+     37.433,
+     31.034,
+     44.565,
+     69
+    ],
+    "picked_up_within_20": [
+     8.556,
+     4.301,
+     13.714,
+     69
+    ],
+    "picked_up_non_gold_within_20": [
+     8.556,
+     4.301,
+     13.714,
+     69
+    ],
+    "picked_up_given_visit": [
+     22.857,
+     12.727,
+     34.328,
+     37
+    ],
+    "median_turns_to_visit": 3.0,
+    "median_turns_to_first_pickup": 6.0,
+    "saw_objects_here": [
+     34.286,
+     24.286,
+     44.776,
+     37
+    ],
+    "item_classes_kills": {
+     "weapon": 8,
+     "armor": 4,
+     "potion": 3,
+     "gem": 2,
+     "tool": 2,
+     "wand": 1,
+     "other": 1
+    }
+   }
+  }
+ },
+ "loot_control": {
+  "strong": {
+   "peaceful_vs_hostile_pickup": [
+    [
+     19.831,
+     14.336,
+     26.104,
+     43
+    ],
+    [
+     6.684,
+     5.265,
+     8.097,
+     114
+    ]
+   ]
+  },
+  "ordinary": {
+   "peaceful_vs_hostile_pickup": [
+    [
+     14.451,
+     10.169,
+     20.0,
+     40
+    ],
+    [
+     8.849,
+     7.57,
+     10.179,
+     120
+    ]
+   ]
+  },
+  "ordinary_with_capped": {
+   "peaceful_vs_hostile_pickup": [
+    [
+     12.54,
+     9.065,
+     16.988,
+     63
+    ],
+    [
+     8.355,
+     7.459,
+     9.241,
+     165
+    ]
+   ]
+  }
+ },
+ "pattern": {
+  "strong": {
+   "peaceful": {
+    "per_1000_observed_turns": [
+     0.018,
+     0.009,
+     0.034,
+     156
+    ],
+    "per_1000_pet_visible_turns": [
+     0.114,
+     0.077,
+     0.155,
+     130
+    ],
+    "games_with": [
+     7.31,
+     4.695,
+     10.465,
+     156
+    ],
+    "events": 47,
+    "events_per_game_with": null,
+    "games_with_n": 25,
+    "concentration": {
+     "events": 47,
+     "accounts": 19,
+     "top1": 12.8,
+     "top3": 36.2,
+     "top_account": "beginnerplayer"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.016,
+     0.008,
+     0.032,
+     155
+    ],
+    "accounts_with_3_or_more": 7
+   },
+   "peaceful_or_likely": {
+    "per_1000_observed_turns": [
+     0.02,
+     0.011,
+     0.039,
+     156
+    ],
+    "per_1000_pet_visible_turns": [
+     0.132,
+     0.092,
+     0.173,
+     130
+    ],
+    "games_with": [
+     8.187,
+     5.479,
+     11.268,
+     156
+    ],
+    "events": 54,
+    "events_per_game_with": null,
+    "games_with_n": 28,
+    "concentration": {
+     "events": 54,
+     "accounts": 22,
+     "top1": 13.0,
+     "top3": 35.2,
+     "top_account": "beginnerplayer"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.018,
+     0.01,
+     0.036,
+     155
+    ],
+    "accounts_with_3_or_more": 7
+   },
+   "peaceful_or_angered": {
+    "per_1000_observed_turns": [
+     0.019,
+     0.01,
+     0.034,
+     156
+    ],
+    "per_1000_pet_visible_turns": [
+     0.119,
+     0.084,
+     0.16,
+     130
+    ],
+    "games_with": [
+     7.895,
+     5.229,
+     10.826,
+     156
+    ],
+    "events": 49,
+    "events_per_game_with": null,
+    "games_with_n": 27,
+    "concentration": {
+     "events": 49,
+     "accounts": 21,
+     "top1": 12.2,
+     "top3": 34.7,
+     "top_account": "beginnerplayer"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.017,
+     0.009,
+     0.033,
+     155
+    ],
+    "accounts_with_3_or_more": 7
+   },
+   "peaceful_likely_or_angered": {
+    "per_1000_observed_turns": [
+     0.021,
+     0.011,
+     0.039,
+     156
+    ],
+    "per_1000_pet_visible_turns": [
+     0.136,
+     0.099,
+     0.176,
+     130
+    ],
+    "games_with": [
+     8.772,
+     6.154,
+     11.765,
+     156
+    ],
+    "events": 56,
+    "events_per_game_with": null,
+    "games_with_n": 30,
+    "concentration": {
+     "events": 56,
+     "accounts": 24,
+     "top1": 12.5,
+     "top3": 33.9,
+     "top_account": "beginnerplayer"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.019,
+     0.01,
+     0.037,
+     155
+    ],
+    "accounts_with_3_or_more": 7
+   }
+  },
+  "ordinary": {
+   "peaceful": {
+    "per_1000_observed_turns": [
+     0.025,
+     0.014,
+     0.037,
+     137
+    ],
+    "per_1000_pet_visible_turns": [
+     0.064,
+     0.037,
+     0.092,
+     127
+    ],
+    "games_with": [
+     8.297,
+     5.023,
+     11.765,
+     137
+    ],
+    "events": 25,
+    "events_per_game_with": null,
+    "games_with_n": 19,
+    "concentration": {
+     "events": 25,
+     "accounts": 16,
+     "top1": 20.0,
+     "top3": 40.0,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.02,
+     0.012,
+     0.029,
+     136
+    ],
+    "accounts_with_3_or_more": 2
+   },
+   "peaceful_or_likely": {
+    "per_1000_observed_turns": [
+     0.025,
+     0.014,
+     0.037,
+     137
+    ],
+    "per_1000_pet_visible_turns": [
+     0.064,
+     0.037,
+     0.092,
+     127
+    ],
+    "games_with": [
+     8.297,
+     5.023,
+     11.765,
+     137
+    ],
+    "events": 25,
+    "events_per_game_with": null,
+    "games_with_n": 19,
+    "concentration": {
+     "events": 25,
+     "accounts": 16,
+     "top1": 20.0,
+     "top3": 40.0,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.02,
+     0.012,
+     0.029,
+     136
+    ],
+    "accounts_with_3_or_more": 2
+   },
+   "peaceful_or_angered": {
+    "per_1000_observed_turns": [
+     0.025,
+     0.014,
+     0.037,
+     137
+    ],
+    "per_1000_pet_visible_turns": [
+     0.064,
+     0.037,
+     0.092,
+     127
+    ],
+    "games_with": [
+     8.297,
+     5.023,
+     11.765,
+     137
+    ],
+    "events": 25,
+    "events_per_game_with": null,
+    "games_with_n": 19,
+    "concentration": {
+     "events": 25,
+     "accounts": 16,
+     "top1": 20.0,
+     "top3": 40.0,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.02,
+     0.012,
+     0.029,
+     136
+    ],
+    "accounts_with_3_or_more": 2
+   },
+   "peaceful_likely_or_angered": {
+    "per_1000_observed_turns": [
+     0.025,
+     0.014,
+     0.037,
+     137
+    ],
+    "per_1000_pet_visible_turns": [
+     0.064,
+     0.037,
+     0.092,
+     127
+    ],
+    "games_with": [
+     8.297,
+     5.023,
+     11.765,
+     137
+    ],
+    "events": 25,
+    "events_per_game_with": null,
+    "games_with_n": 19,
+    "concentration": {
+     "events": 25,
+     "accounts": 16,
+     "top1": 20.0,
+     "top3": 40.0,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.02,
+     0.012,
+     0.029,
+     136
+    ],
+    "accounts_with_3_or_more": 2
+   }
+  },
+  "ordinary_with_capped": {
+   "peaceful": {
+    "per_1000_observed_turns": [
+     0.015,
+     0.009,
+     0.021,
+     186
+    ],
+    "per_1000_pet_visible_turns": [
+     0.045,
+     0.03,
+     0.064,
+     174
+    ],
+    "games_with": [
+     5.825,
+     3.782,
+     8.065,
+     186
+    ],
+    "events": 39,
+    "events_per_game_with": null,
+    "games_with_n": 30,
+    "concentration": {
+     "events": 39,
+     "accounts": 23,
+     "top1": 12.8,
+     "top3": 30.8,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.013,
+     0.008,
+     0.018,
+     185
+    ],
+    "accounts_with_3_or_more": 4
+   },
+   "peaceful_or_likely": {
+    "per_1000_observed_turns": [
+     0.015,
+     0.01,
+     0.022,
+     186
+    ],
+    "per_1000_pet_visible_turns": [
+     0.048,
+     0.032,
+     0.067,
+     174
+    ],
+    "games_with": [
+     6.019,
+     3.992,
+     8.263,
+     186
+    ],
+    "events": 41,
+    "events_per_game_with": null,
+    "games_with_n": 31,
+    "concentration": {
+     "events": 41,
+     "accounts": 23,
+     "top1": 12.2,
+     "top3": 31.7,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.014,
+     0.009,
+     0.019,
+     185
+    ],
+    "accounts_with_3_or_more": 4
+   },
+   "peaceful_or_angered": {
+    "per_1000_observed_turns": [
+     0.015,
+     0.009,
+     0.021,
+     186
+    ],
+    "per_1000_pet_visible_turns": [
+     0.045,
+     0.03,
+     0.064,
+     174
+    ],
+    "games_with": [
+     5.825,
+     3.782,
+     8.065,
+     186
+    ],
+    "events": 39,
+    "events_per_game_with": null,
+    "games_with_n": 30,
+    "concentration": {
+     "events": 39,
+     "accounts": 23,
+     "top1": 12.8,
+     "top3": 30.8,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.013,
+     0.008,
+     0.018,
+     185
+    ],
+    "accounts_with_3_or_more": 4
+   },
+   "peaceful_likely_or_angered": {
+    "per_1000_observed_turns": [
+     0.015,
+     0.01,
+     0.022,
+     186
+    ],
+    "per_1000_pet_visible_turns": [
+     0.048,
+     0.032,
+     0.067,
+     174
+    ],
+    "games_with": [
+     6.019,
+     3.992,
+     8.263,
+     186
+    ],
+    "events": 41,
+    "events_per_game_with": null,
+    "games_with_n": 31,
+    "concentration": {
+     "events": 41,
+     "accounts": 23,
+     "top1": 12.2,
+     "top3": 31.7,
+     "top_account": "Gabzu"
+    },
+    "per_1000_observed_turns_without_top_account": [
+     0.014,
+     0.009,
+     0.019,
+     185
+    ],
+    "accounts_with_3_or_more": 4
+   }
+  }
+ },
+ "splits": {
+  "strong": {
+   "by_turn_band": {
+    "0-2k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.371,
+      0.211,
+      0.55,
+      86
+     ],
+     "pattern_per_1000_turns": [
+      0.059,
+      0.03,
+      0.093,
+      86
+     ],
+     "accounts": 86,
+     "observed_turns": 269309
+    },
+    "2-5k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.422,
+      0.221,
+      0.686,
+      65
+     ],
+     "pattern_per_1000_turns": [
+      0.064,
+      0.033,
+      0.099,
+      65
+     ],
+     "accounts": 65,
+     "observed_turns": 251212
+    },
+    "5-15k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.208,
+      0.107,
+      0.325,
+      46
+     ],
+     "pattern_per_1000_turns": [
+      0.028,
+      0.011,
+      0.045,
+      46
+     ],
+     "accounts": 46,
+     "observed_turns": 395061
+    },
+    "15-30k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.04,
+      0.012,
+      0.071,
+      40
+     ],
+     "pattern_per_1000_turns": [
+      0.014,
+      0.0,
+      0.032,
+      40
+     ],
+     "accounts": 40,
+     "observed_turns": 276806
+    },
+    "30k+": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.033,
+      0.013,
+      0.085,
+      92
+     ],
+     "pattern_per_1000_turns": [
+      0.001,
+      0.0,
+      0.005,
+      92
+     ],
+     "accounts": 92,
+     "observed_turns": 1442775
+    }
+   },
+   "by_dlvl_band": {
+    "Dlvl 1-4": {
+     "pet_kills": 1857,
+     "peaceful_or_angered": 80,
+     "classes": {
+      "P_tracked": 35,
+      "P_rule": 0,
+      "P_race": 42,
+      "P_species": 23,
+      "A_angered": 3,
+      "H_tracked": 448,
+      "H_angry": 0,
+      "H_rule": 1153,
+      "U": 153
+     },
+     "pattern": 11
+    },
+    "Dlvl 5-9": {
+     "pet_kills": 1547,
+     "peaceful_or_angered": 213,
+     "classes": {
+      "P_tracked": 44,
+      "P_rule": 44,
+      "P_race": 123,
+      "P_species": 16,
+      "A_angered": 2,
+      "H_tracked": 314,
+      "H_angry": 0,
+      "H_rule": 830,
+      "U": 174
+     },
+     "pattern": 38
+    },
+    "Dlvl 10-24": {
+     "pet_kills": 480,
+     "peaceful_or_angered": 28,
+     "classes": {
+      "P_tracked": 9,
+      "P_rule": 0,
+      "P_race": 19,
+      "P_species": 33,
+      "A_angered": 0,
+      "H_tracked": 66,
+      "H_angry": 0,
+      "H_rule": 292,
+      "U": 61
+     },
+     "pattern": 0
+    },
+    "Dlvl 25+": {
+     "pet_kills": 2400,
+     "peaceful_or_angered": 13,
+     "classes": {
+      "P_tracked": 4,
+      "P_rule": 0,
+      "P_race": 3,
+      "P_species": 7,
+      "A_angered": 6,
+      "H_tracked": 201,
+      "H_angry": 0,
+      "H_rule": 2050,
+      "U": 129
+     },
+     "pattern": 0
+    }
+   },
+   "by_role": {
+    "Val": {
+     "games": 80,
+     "accounts": 49,
+     "observed_turns": 538800,
+     "pet_kills": 1291,
+     "peaceful_or_angered_kills": 110,
+     "pattern": 14,
+     "pattern_per_1000_turns": [
+      0.026,
+      0.011,
+      0.046,
+      49
+     ]
+    },
+    "Wiz": {
+     "games": 59,
+     "accounts": 46,
+     "observed_turns": 1083181,
+     "pet_kills": 1522,
+     "peaceful_or_angered_kills": 44,
+     "pattern": 10,
+     "pattern_per_1000_turns": [
+      0.009,
+      0.002,
+      0.047,
+      46
+     ]
+    },
+    "Bar": {
+     "games": 30,
+     "accounts": 20,
+     "observed_turns": 123639,
+     "pet_kills": 710,
+     "peaceful_or_angered_kills": 6,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.008,
+      0.0,
+      0.033,
+      20
+     ]
+    },
+    "Tou": {
+     "games": 29,
+     "accounts": 21,
+     "observed_turns": 112052,
+     "pet_kills": 618,
+     "peaceful_or_angered_kills": 8,
+     "pattern": 3,
+     "pattern_per_1000_turns": [
+      0.027,
+      0.0,
+      0.048,
+      21
+     ]
+    },
+    "Sam": {
+     "games": 21,
+     "accounts": 18,
+     "observed_turns": 164203,
+     "pet_kills": 360,
+     "peaceful_or_angered_kills": 6,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      18
+     ]
+    },
+    "Rog": {
+     "games": 19,
+     "accounts": 14,
+     "observed_turns": 70789,
+     "pet_kills": 430,
+     "peaceful_or_angered_kills": 2,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      14
+     ]
+    },
+    "Kni": {
+     "games": 19,
+     "accounts": 18,
+     "observed_turns": 60719,
+     "pet_kills": 537,
+     "peaceful_or_angered_kills": 8,
+     "pattern": 2,
+     "pattern_per_1000_turns": [
+      0.033,
+      0.0,
+      0.078,
+      18
+     ]
+    },
+    "Arc": {
+     "games": 18,
+     "accounts": 16,
+     "observed_turns": 86226,
+     "pet_kills": 681,
+     "peaceful_or_angered_kills": 75,
+     "pattern": 7,
+     "pattern_per_1000_turns": [
+      0.081,
+      0.0,
+      0.185,
+      16
+     ]
+    },
+    "Mon": {
+     "games": 17,
+     "accounts": 14,
+     "observed_turns": 129876,
+     "pet_kills": 520,
+     "peaceful_or_angered_kills": 16,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      14
+     ]
+    },
+    "Ran": {
+     "games": 14,
+     "accounts": 13,
+     "observed_turns": 115053,
+     "pet_kills": 602,
+     "peaceful_or_angered_kills": 7,
+     "pattern": 3,
+     "pattern_per_1000_turns": [
+      0.026,
+      0.0,
+      0.068,
+      13
+     ]
+    },
+    "Pri": {
+     "games": 14,
+     "accounts": 12,
+     "observed_turns": 62505,
+     "pet_kills": 219,
+     "peaceful_or_angered_kills": 3,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      12
+     ]
+    },
+    "Hea": {
+     "games": 13,
+     "accounts": 11,
+     "observed_turns": 61361,
+     "pet_kills": 583,
+     "peaceful_or_angered_kills": 21,
+     "pattern": 4,
+     "pattern_per_1000_turns": [
+      0.065,
+      0.0,
+      0.094,
+      11
+     ]
+    },
+    "Cav": {
+     "games": 9,
+     "accounts": 9,
+     "observed_turns": 26759,
+     "pet_kills": 102,
+     "peaceful_or_angered_kills": 40,
+     "pattern": 5,
+     "pattern_per_1000_turns": [
+      0.187,
+      0.0,
+      0.333,
+      9
+     ]
+    }
+   },
+   "by_race": {
+    "Hum": {
+     "games": 245,
+     "accounts": 115,
+     "observed_turns": 2104733,
+     "pet_kills": 4957,
+     "peaceful_kills": 78,
+     "peaceful_or_angered_kills": 90,
+     "pattern": 19,
+     "pattern_per_1000_turns": [
+      0.009,
+      0.004,
+      0.02,
+      115
+     ]
+    },
+    "Elf": {
+     "games": 34,
+     "accounts": 27,
+     "observed_turns": 123977,
+     "pet_kills": 595,
+     "peaceful_kills": 16,
+     "peaceful_or_angered_kills": 19,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.008,
+      0.0,
+      0.022,
+      27
+     ]
+    },
+    "Dwa": {
+     "games": 31,
+     "accounts": 25,
+     "observed_turns": 181511,
+     "pet_kills": 589,
+     "peaceful_kills": 155,
+     "peaceful_or_angered_kills": 157,
+     "pattern": 12,
+     "pattern_per_1000_turns": [
+      0.066,
+      0.032,
+      0.121,
+      25
+     ]
+    },
+    "Gno": {
+     "games": 20,
+     "accounts": 15,
+     "observed_turns": 55589,
+     "pet_kills": 703,
+     "peaceful_kills": 65,
+     "peaceful_or_angered_kills": 66,
+     "pattern": 12,
+     "pattern_per_1000_turns": [
+      0.216,
+      0.049,
+      0.34,
+      15
+     ]
+    },
+    "Orc": {
+     "games": 12,
+     "accounts": 10,
+     "observed_turns": 169353,
+     "pet_kills": 1331,
+     "peaceful_kills": 12,
+     "peaceful_or_angered_kills": 14,
+     "pattern": 5,
+     "pattern_per_1000_turns": [
+      0.03,
+      0.0,
+      0.083,
+      10
+     ]
+    }
+   }
+  },
+  "ordinary": {
+   "by_turn_band": {
+    "0-2k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.199,
+      0.086,
+      0.328,
+      114
+     ],
+     "pattern_per_1000_turns": [
+      0.018,
+      0.006,
+      0.034,
+      114
+     ],
+     "accounts": 114,
+     "observed_turns": 332347
+    },
+    "2-5k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.28,
+      0.119,
+      0.483,
+      97
+     ],
+     "pattern_per_1000_turns": [
+      0.023,
+      0.008,
+      0.043,
+      97
+     ],
+     "accounts": 97,
+     "observed_turns": 349422
+    },
+    "5-15k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.302,
+      0.18,
+      0.448,
+      88
+     ],
+     "pattern_per_1000_turns": [
+      0.037,
+      0.016,
+      0.065,
+      88
+     ],
+     "accounts": 88,
+     "observed_turns": 294781
+    },
+    "15-30k": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.025,
+      0.0,
+      0.075,
+      12
+     ],
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      12
+     ],
+     "accounts": 12,
+     "observed_turns": 39708
+    },
+    "30k+": {
+     "peaceful_or_angered_kills_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      1
+     ],
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      1
+     ],
+     "accounts": 1,
+     "observed_turns": 1954
+    }
+   },
+   "by_dlvl_band": {
+    "Dlvl 1-4": {
+     "pet_kills": 1676,
+     "peaceful_or_angered": 77,
+     "classes": {
+      "P_tracked": 23,
+      "P_rule": 0,
+      "P_race": 54,
+      "P_species": 4,
+      "A_angered": 0,
+      "H_tracked": 508,
+      "H_angry": 0,
+      "H_rule": 999,
+      "U": 88
+     },
+     "pattern": 8
+    },
+    "Dlvl 5-9": {
+     "pet_kills": 1308,
+     "peaceful_or_angered": 174,
+     "classes": {
+      "P_tracked": 29,
+      "P_rule": 34,
+      "P_race": 110,
+      "P_species": 11,
+      "A_angered": 1,
+      "H_tracked": 288,
+      "H_angry": 1,
+      "H_rule": 734,
+      "U": 100
+     },
+     "pattern": 17
+    },
+    "Dlvl 10-24": {
+     "pet_kills": 58,
+     "peaceful_or_angered": 3,
+     "classes": {
+      "P_tracked": 0,
+      "P_rule": 0,
+      "P_race": 3,
+      "P_species": 2,
+      "A_angered": 0,
+      "H_tracked": 13,
+      "H_angry": 0,
+      "H_rule": 35,
+      "U": 5
+     },
+     "pattern": 0
+    },
+    "Dlvl 25+": {
+     "pet_kills": 0,
+     "peaceful_or_angered": 0,
+     "classes": {
+      "P_tracked": 0,
+      "P_rule": 0,
+      "P_race": 0,
+      "P_species": 0,
+      "A_angered": 0,
+      "H_tracked": 0,
+      "H_angry": 0,
+      "H_rule": 0,
+      "U": 0
+     },
+     "pattern": 0
+    }
+   },
+   "by_role": {
+    "Wiz": {
+     "games": 69,
+     "accounts": 43,
+     "observed_turns": 368538,
+     "pet_kills": 924,
+     "peaceful_or_angered_kills": 44,
+     "pattern": 6,
+     "pattern_per_1000_turns": [
+      0.016,
+      0.005,
+      0.031,
+      43
+     ]
+    },
+    "Val": {
+     "games": 47,
+     "accounts": 30,
+     "observed_turns": 214403,
+     "pet_kills": 480,
+     "peaceful_or_angered_kills": 115,
+     "pattern": 4,
+     "pattern_per_1000_turns": [
+      0.019,
+      0.004,
+      0.042,
+      30
+     ]
+    },
+    "Bar": {
+     "games": 19,
+     "accounts": 13,
+     "observed_turns": 52403,
+     "pet_kills": 55,
+     "peaceful_or_angered_kills": 5,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.019,
+      0.0,
+      0.052,
+      13
+     ]
+    },
+    "Tou": {
+     "games": 18,
+     "accounts": 12,
+     "observed_turns": 60139,
+     "pet_kills": 348,
+     "peaceful_or_angered_kills": 10,
+     "pattern": 5,
+     "pattern_per_1000_turns": [
+      0.083,
+      0.022,
+      0.12,
+      12
+     ]
+    },
+    "Arc": {
+     "games": 17,
+     "accounts": 10,
+     "observed_turns": 73161,
+     "pet_kills": 478,
+     "peaceful_or_angered_kills": 56,
+     "pattern": 6,
+     "pattern_per_1000_turns": [
+      0.082,
+      0.0,
+      0.177,
+      10
+     ]
+    },
+    "Pri": {
+     "games": 15,
+     "accounts": 12,
+     "observed_turns": 62843,
+     "pet_kills": 145,
+     "peaceful_or_angered_kills": 0,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      12
+     ]
+    },
+    "Rog": {
+     "games": 11,
+     "accounts": 9,
+     "observed_turns": 39974,
+     "pet_kills": 172,
+     "peaceful_or_angered_kills": 5,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      9
+     ]
+    },
+    "Ran": {
+     "games": 10,
+     "accounts": 8,
+     "observed_turns": 52643,
+     "pet_kills": 103,
+     "peaceful_or_angered_kills": 9,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.019,
+      0.0,
+      0.05,
+      8
+     ]
+    },
+    "Hea": {
+     "games": 8,
+     "accounts": 5,
+     "observed_turns": 42247,
+     "pet_kills": 162,
+     "peaceful_or_angered_kills": 6,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.024,
+      0.0,
+      0.079,
+      5
+     ]
+    },
+    "Mon": {
+     "games": 7,
+     "accounts": 7,
+     "observed_turns": 24782,
+     "pet_kills": 120,
+     "peaceful_or_angered_kills": 3,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      7
+     ]
+    },
+    "Kni": {
+     "games": 4,
+     "accounts": 4,
+     "observed_turns": 18432,
+     "pet_kills": 14,
+     "peaceful_or_angered_kills": 1,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.054,
+      0.0,
+      0.254,
+      4
+     ]
+    },
+    "Sam": {
+     "games": 4,
+     "accounts": 4,
+     "observed_turns": 8647,
+     "pet_kills": 41,
+     "peaceful_or_angered_kills": 0,
+     "pattern": 0,
+     "pattern_per_1000_turns": [
+      0.0,
+      0.0,
+      0.0,
+      4
+     ]
+    }
+   },
+   "by_race": {
+    "Hum": {
+     "games": 141,
+     "accounts": 90,
+     "observed_turns": 609054,
+     "pet_kills": 1805,
+     "peaceful_kills": 42,
+     "peaceful_or_angered_kills": 42,
+     "pattern": 9,
+     "pattern_per_1000_turns": [
+      0.015,
+      0.005,
+      0.026,
+      90
+     ]
+    },
+    "Elf": {
+     "games": 42,
+     "accounts": 29,
+     "observed_turns": 172240,
+     "pet_kills": 345,
+     "peaceful_kills": 12,
+     "peaceful_or_angered_kills": 12,
+     "pattern": 2,
+     "pattern_per_1000_turns": [
+      0.012,
+      0.0,
+      0.027,
+      29
+     ]
+    },
+    "Dwa": {
+     "games": 26,
+     "accounts": 18,
+     "observed_turns": 126008,
+     "pet_kills": 509,
+     "peaceful_kills": 156,
+     "peaceful_or_angered_kills": 157,
+     "pattern": 9,
+     "pattern_per_1000_turns": [
+      0.071,
+      0.014,
+      0.137,
+      18
+     ]
+    },
+    "Orc": {
+     "games": 11,
+     "accounts": 7,
+     "observed_turns": 49216,
+     "pet_kills": 87,
+     "peaceful_kills": 8,
+     "peaceful_or_angered_kills": 8,
+     "pattern": 1,
+     "pattern_per_1000_turns": [
+      0.02,
+      0.0,
+      0.069,
+      7
+     ]
+    },
+    "Gno": {
+     "games": 9,
+     "accounts": 6,
+     "observed_turns": 61694,
+     "pet_kills": 296,
+     "peaceful_kills": 35,
+     "peaceful_or_angered_kills": 35,
+     "pattern": 4,
+     "pattern_per_1000_turns": [
+      0.065,
+      0.02,
+      0.124,
+      6
+     ]
+    }
+   }
+  }
+ },
+ "non_gnome_dwarf": {
+  "strong": {
+   "games": 291,
+   "peaceful_per_1000_turns": [
+    0.044,
+    0.024,
+    0.085,
+    134
+   ],
+   "peaceful_or_angered_per_1000_turns": [
+    0.051,
+    0.029,
+    0.094,
+    134
+   ],
+   "pattern_per_1000_turns": [
+    0.01,
+    0.005,
+    0.022,
+    134
+   ],
+   "pattern_games": [
+    5.155,
+    2.867,
+    7.778,
+    134
+   ]
+  },
+  "ordinary": {
+   "games": 194,
+   "peaceful_per_1000_turns": [
+    0.075,
+    0.051,
+    0.104,
+    119
+   ],
+   "peaceful_or_angered_per_1000_turns": [
+    0.075,
+    0.051,
+    0.104,
+    119
+   ],
+   "pattern_per_1000_turns": [
+    0.014,
+    0.007,
+    0.024,
+    119
+   ],
+   "pattern_games": [
+    5.155,
+    2.604,
+    8.122,
+    119
+   ]
+  }
+ },
+ "species_items": {
+  "strong": {
+   "species": {
+    "gnome": {
+     "kills": 139,
+     "with_pickup": 5
+    },
+    "dwarf": {
+     "kills": 66,
+     "with_pickup": 23
+    },
+    "watchman": {
+     "kills": 48,
+     "with_pickup": 16
+    },
+    "gremlin": {
+     "kills": 38,
+     "with_pickup": 0
+    },
+    "gnome lord": {
+     "kills": 19,
+     "with_pickup": 0
+    },
+    "hobbit": {
+     "kills": 13,
+     "with_pickup": 3
+    },
+    "gnomish wizard": {
+     "kills": 10,
+     "with_pickup": 1
+    },
+    "garter snake": {
+     "kills": 7,
+     "with_pickup": 0
+    },
+    "angel of moloch": {
+     "kills": 7,
+     "with_pickup": 0
+    },
+    "watch captain": {
+     "kills": 5,
+     "with_pickup": 1
+    },
+    "water elemental": {
+     "kills": 5,
+     "with_pickup": 0
+    },
+    "goblin": {
+     "kills": 5,
+     "with_pickup": 3
+    },
+    "bat": {
+     "kills": 4,
+     "with_pickup": 1
+    },
+    "kitten": {
+     "kills": 4,
+     "with_pickup": 1
+    },
+    "horse": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "pony": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "stone giant": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "elvenking": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "little dog": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "green-elf": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "storm giant": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "acid blob": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "elf-lady": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "grey-elf": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "red naga": {
+     "kills": 2,
+     "with_pickup": 0
+    }
+   },
+   "pickup_item_classes": {
+    "armor": 43,
+    "weapon": 28,
+    "tool": 10,
+    "gold": 7,
+    "other": 5,
+    "food": 5,
+    "gem": 4,
+    "scroll": 4,
+    "wand": 3,
+    "potion": 1
+   },
+   "top_items": {
+    "a pair of iron shoes": 7,
+    "a dwarvish iron helm": 5,
+    "a dwarvish cloak": 5,
+    "a whistle called tin": 4,
+    "a dwarvish short sword": 3,
+    "a whistle": 3,
+    "a dented pot": 3,
+    "a pair of hard shoes": 3,
+    "a bow": 3,
+    "a pick-axe": 3,
+    "an axe": 2,
+    "a dwarvish roundshield": 2,
+    "3 topaz stones": 2,
+    "a short sword": 2,
+    "a pair of low boots": 2,
+    "an orcish dagger": 2,
+    "a pair of walking shoes": 2,
+    "a pair of leather gloves": 2,
+    "an orcish helm": 2,
+    "a studded leather armor": 2,
+    "a dwarvish mithril-coat": 2,
+    "a hooded cloak": 2,
+    "30 gold pieces": 1,
+    "a short wand": 1,
+    "an elven dagger": 1
+   },
+   "notable": {
+    "gold": 7,
+    "dwarvish iron helm": 6,
+    "pick-axe": 3,
+    "mithril": 2
+   },
+   "watchmen_kills": 55,
+   "shopkeeper_kills": 0,
+   "priest_kills": 1,
+   "all_species_all_classes": {
+    "giant ant": 533,
+    "gnome": 451,
+    "giant beetle": 447,
+    "soldier ant": 353,
+    "killer bee": 302,
+    "fire ant": 259,
+    "dwarf": 144,
+    "newt": 141,
+    "grid bug": 136,
+    "jackal": 123,
+    "gremlin": 113,
+    "lichen": 97,
+    "soldier": 92,
+    "gnome lord": 79,
+    "angel of moloch": 78
+   }
+  },
+  "ordinary": {
+   "species": {
+    "gnome": {
+     "kills": 121,
+     "with_pickup": 3
+    },
+    "watchman": {
+     "kills": 35,
+     "with_pickup": 9
+    },
+    "dwarf": {
+     "kills": 27,
+     "with_pickup": 8
+    },
+    "gnome lord": {
+     "kills": 25,
+     "with_pickup": 0
+    },
+    "hobbit": {
+     "kills": 9,
+     "with_pickup": 3
+    },
+    "gnomish wizard": {
+     "kills": 6,
+     "with_pickup": 0
+    },
+    "goblin": {
+     "kills": 6,
+     "with_pickup": 1
+    },
+    "bugbear": {
+     "kills": 4,
+     "with_pickup": 0
+    },
+    "homunculus": {
+     "kills": 4,
+     "with_pickup": 0
+    },
+    "bat": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "acid blob": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "kitten": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "gnome king": {
+     "kills": 3,
+     "with_pickup": 0
+    },
+    "gnome lady": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "grey-elf": {
+     "kills": 2,
+     "with_pickup": 1
+    },
+    "garter snake": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "dog": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "watch captain": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "monkey": {
+     "kills": 2,
+     "with_pickup": 0
+    },
+    "forest centaur": {
+     "kills": 1,
+     "with_pickup": 0
+    },
+    "green-elf": {
+     "kills": 1,
+     "with_pickup": 0
+    },
+    "horse": {
+     "kills": 1,
+     "with_pickup": 0
+    },
+    "hill orc": {
+     "kills": 1,
+     "with_pickup": 0
+    },
+    "quasit": {
+     "kills": 1,
+     "with_pickup": 0
+    },
+    "little dog": {
+     "kills": 1,
+     "with_pickup": 0
+    }
+   },
+   "pickup_item_classes": {
+    "armor": 20,
+    "weapon": 7,
+    "tool": 6,
+    "gem": 2,
+    "wand": 1,
+    "other": 1,
+    "food": 1,
+    "potion": 1,
+    "gold": 1
+   },
+   "top_items": {
+    "a dwarvish cloak": 5,
+    "a pair of leather gloves": 2,
+    "a pair of walking shoes": 2,
+    "a candle": 2,
+    "a wooden shield": 2,
+    "a pair of iron shoes": 2,
+    "a sling": 1,
+    "a hexagonal wand": 1,
+    "a crested helmet": 1,
+    "2 uncursed pancakes": 1,
+    "a whistle called tin": 1,
+    "a leather armor": 1,
+    "9 +0 elven arrows": 1,
+    "an elven shield": 1,
+    "an elven dagger": 1,
+    "a pair of fencing gloves": 1,
+    "a pink potion": 1,
+    "a whistle": 1,
+    "a pick-axe": 1,
+    "a runed dagger": 1,
+    "a rusty pair of hard shoes": 1,
+    "an orcish dagger": 1,
+    "an expensive camera": 1,
+    "a white gem": 1,
+    "a worthless piece of white glass": 1
+   },
+   "notable": {
+    "pick-axe": 1,
+    "gold": 1,
+    "dwarvish mattock": 1
+   },
+   "watchmen_kills": 42,
+   "shopkeeper_kills": 0,
+   "priest_kills": 0,
+   "all_species_all_classes": {
+    "gnome": 372,
+    "grid bug": 187,
+    "jackal": 179,
+    "newt": 177,
+    "lichen": 104,
+    "dwarf": 103,
+    "gecko": 84,
+    "goblin": 72,
+    "giant rat": 72,
+    "sewer rat": 70,
+    "gnome lord": 69,
+    "hobbit": 61,
+    "yellow mold": 54,
+    "hill orc": 51,
+    "iguana": 48
+   }
+  }
+ },
+ "lure": {
+  "strong": {
+   "episodes": 518,
+   "episodes_3plus_turns": 63,
+   "turns": 573,
+   "still_turns": 444,
+   "still_share": 77.5,
+   "episodes_ending_in_pet_kill": 122,
+   "episodes_per_1000_turns": [
+    0.197,
+    0.115,
+    0.338,
+    156
+   ],
+   "long_episodes_per_1000_turns": [
+    0.024,
+    0.014,
+    0.041,
+    156
+   ],
+   "games_with_long": [
+    11.111,
+    8.306,
+    14.121,
+    156
+   ]
+  },
+  "ordinary": {
+   "episodes": 193,
+   "episodes_3plus_turns": 19,
+   "turns": 159,
+   "still_turns": 130,
+   "still_share": 81.8,
+   "episodes_ending_in_pet_kill": 45,
+   "episodes_per_1000_turns": [
+    0.19,
+    0.127,
+    0.253,
+    137
+   ],
+   "long_episodes_per_1000_turns": [
+    0.019,
+    0.011,
+    0.028,
+    137
+   ],
+   "games_with_long": [
+    6.114,
+    3.571,
+    8.811,
+    137
+   ]
+  },
+  "ordinary_with_capped": {
+   "episodes": 532,
+   "episodes_3plus_turns": 68,
+   "turns": 567,
+   "still_turns": 464,
+   "still_share": 81.8,
+   "episodes_ending_in_pet_kill": 118,
+   "episodes_per_1000_turns": [
+    0.2,
+    0.138,
+    0.28,
+    186
+   ],
+   "long_episodes_per_1000_turns": [
+    0.026,
+    0.016,
+    0.039,
+    186
+   ],
+   "games_with_long": [
+    7.573,
+    5.455,
+    10.0,
+    186
+   ]
+  }
+ },
+ "selection": {
+  "strong": {
+   "games_with_highlighted_pet": [
+    81.579,
+    76.61,
+    86.236,
+    156
+   ],
+   "pet_visible_share": [
+    16.197,
+    9.839,
+    26.606,
+    130
+   ],
+   "pet_kills_per_1000_turns_first_5k": [
+    3.389,
+    2.664,
+    4.16,
+    86
+   ],
+   "peaceful_or_angered_per_1000_turns_first_5k": [
+    0.396,
+    0.236,
+    0.598,
+    86
+   ]
+  },
+  "ordinary": {
+   "games_with_highlighted_pet": [
+    88.21,
+    82.833,
+    93.488,
+    137
+   ],
+   "pet_visible_share": [
+    42.073,
+    37.16,
+    46.722,
+    127
+   ],
+   "pet_kills_per_1000_turns_first_5k": [
+    2.997,
+    2.554,
+    3.5,
+    120
+   ],
+   "peaceful_or_angered_per_1000_turns_first_5k": [
+    0.241,
+    0.12,
+    0.386,
+    120
+   ]
+  },
+  "ordinary_with_capped": {
+   "games_with_highlighted_pet": [
+    85.049,
+    78.728,
+    90.73,
+    186
+   ],
+   "pet_visible_share": [
+    36.02,
+    32.677,
+    40.272,
+    174
+   ],
+   "pet_kills_per_1000_turns_first_5k": [
+    2.264,
+    1.919,
+    2.67,
+    168
+   ],
+   "peaceful_or_angered_per_1000_turns_first_5k": [
+    0.165,
+    0.103,
+    0.242,
+    168
+   ]
+  }
+ },
+ "examples": [
+  {
+   "cohort": "strong",
+   "name": "Arakanox",
+   "start": "1794332898",
+   "piece": "Arakanox-1794332898.ttyrec",
+   "t": 4643,
+   "d": 9,
+   "sp": "dwarf",
+   "cls": "A_angered",
+   "why": "gets angry",
+   "att": "sirius",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "30 gold pieces (675 in total)"
+    ],
+    [
+     4,
+     "2 +0 crossbow bolts (in quiver pouch) (31 in total)"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "BaeHund",
+   "start": "1780276322",
+   "piece": "BaeHund-1780276322-2026-06-01.01_11_58.ttyrec",
+   "t": 3117,
+   "d": 6,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a short wand"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "BaeHund",
+   "start": "1781228197",
+   "piece": "BaeHund-1781228197-2026-06-12.01_36_07.ttyrec",
+   "t": 1338,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "little dog",
+   "visit": 0,
+   "pick": [
+    [
+     2,
+     "a pair of iron shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Chickenmagic",
+   "start": "1792866947",
+   "piece": "Chickenmagic-1792866947.ttyrec",
+   "t": 2502,
+   "d": 4,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "gibbity bibbity",
+   "visit": 2,
+   "pick": [
+    [
+     9,
+     "a pair of iron shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Chickenmagic",
+   "start": "1792866947",
+   "piece": "Chickenmagic-1792866947.ttyrec",
+   "t": 3688,
+   "d": 7,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "o poppo",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a dwarvish iron helm"
+    ],
+    [
+     7,
+     "an axe"
+    ],
+    [
+     7,
+     "a dwarvish short sword"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Jinnora",
+   "start": "1784239012",
+   "piece": "Jinnora-1784239012.ttyrec",
+   "t": 57491,
+   "d": 4,
+   "sp": "kitten",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "large cat",
+   "visit": 2,
+   "pick": [
+    [
+     18,
+     "3 topaz stones"
+    ],
+    [
+     18,
+     "3 topaz stones"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Langmuir",
+   "start": "1784236997",
+   "piece": "Langmuir-1784236997.ttyrec",
+   "t": 1979,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "pony",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a short sword"
+    ],
+    [
+     5,
+     "a pair of low boots"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "MalcolmMasher",
+   "start": "1780142971",
+   "piece": "MalcolmMasher-1780142971-2026-05-30.12_08_53.ttyrec",
+   "t": 8670,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "bowser",
+   "visit": 1,
+   "pick": [
+    [
+     5,
+     "a knife"
+    ],
+    [
+     5,
+     "a short sword"
+    ],
+    [
+     5,
+     "a pair of walking shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "MalcolmMasher",
+   "start": "1780142971",
+   "piece": "MalcolmMasher-1780142971-2026-05-30.12_08_53.ttyrec",
+   "t": 9165,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "bowser",
+   "visit": 2,
+   "pick": [
+    [
+     5,
+     "a dented pot"
+    ],
+    [
+     5,
+     "a pair of padded gloves"
+    ],
+    [
+     8,
+     "2 tins"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "MalcolmMasher",
+   "start": "1780354856",
+   "piece": "MalcolmMasher-1780354856-2026-06-01.23_00_50.ttyrec",
+   "t": 2255,
+   "d": 6,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "bowser",
+   "visit": 3,
+   "pick": [
+    [
+     3,
+     "a candle called Candle Type A"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "MalcolmMasher",
+   "start": "1780354856",
+   "piece": "MalcolmMasher-1780354856-2026-06-01.23_00_50.ttyrec",
+   "t": 2286,
+   "d": 6,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "bowser",
+   "visit": 1,
+   "pick": [
+    [
+     3,
+     "12 darts"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Mushroomi",
+   "start": "1784759860",
+   "piece": "Mushroomi-1784759860.ttyrec",
+   "t": 44097,
+   "d": 9,
+   "sp": "forest centaur",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "it",
+   "visit": 1,
+   "pick": [
+    [
+     1,
+     "59 gold pieces"
+    ],
+    [
+     4,
+     "a blessed bag of holding containing 76 items"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Perugi",
+   "start": "1796640244",
+   "piece": "Perugi-1796640244.ttyrec",
+   "t": 4543,
+   "d": 6,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a blessed dagger"
+    ],
+    [
+     2,
+     "an uncursed elven dagger"
+    ],
+    [
+     2,
+     "an uncursed dented pot"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "SlipperyJim",
+   "start": "1780167992",
+   "piece": "SlipperyJim-1780167992-2026-05-30.19_06_07.ttyrec",
+   "t": 7981,
+   "d": 6,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 1,
+   "pick": [
+    [
+     4,
+     "a wooden shield"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Supper",
+   "start": "1784217834",
+   "piece": "Supper-1784217834.ttyrec",
+   "t": 802,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "slasher",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "18 gold pieces (113 in total)"
+    ],
+    [
+     2,
+     "a dagger"
+    ],
+    [
+     3,
+     "a pair of hard shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Supper",
+   "start": "1784217834",
+   "piece": "Supper-1784217834.ttyrec",
+   "t": 819,
+   "d": 5,
+   "sp": "hobbit",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "slasher",
+   "visit": 3,
+   "pick": [
+    [
+     5,
+     "a runed dagger"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Supper",
+   "start": "1784217834",
+   "piece": "Supper-1784217834.ttyrec",
+   "t": 1474,
+   "d": 4,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "slasher",
+   "visit": 2,
+   "pick": [
+    [
+     2,
+     "a dwarvish iron helm"
+    ],
+    [
+     2,
+     "a dwarvish roundshield"
+    ],
+    [
+     2,
+     "a dwarvish cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Yurla",
+   "start": "1783871445",
+   "piece": "Yurla-1783871445-2026-07-12.15_50_39.ttyrec",
+   "t": 1144,
+   "d": 4,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "kitten",
+   "visit": 16,
+   "pick": [
+    [
+     17,
+     "13 gold pieces (23 in total)"
+    ],
+    [
+     17,
+     "a dwarvish iron helm"
+    ],
+    [
+     17,
+     "a pair of iron shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Yurla",
+   "start": "1783871445",
+   "piece": "Yurla-1783871445-2026-07-12.15_50_39.ttyrec",
+   "t": 1813,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "kitten",
+   "visit": 0,
+   "pick": [
+    [
+     1,
+     "12 gold pieces (133 in total)"
+    ],
+    [
+     1,
+     "a +0 dagger (alternate weapon; not wielded) (6 in total)"
+    ],
+    [
+     1,
+     "a dwarvish cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Yurla",
+   "start": "1783871445",
+   "piece": "Yurla-1783871445-2026-07-12.15_50_39.ttyrec",
+   "t": 2448,
+   "d": 6,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "housecat",
+   "visit": 8,
+   "pick": [
+    [
+     20,
+     "a pair of iron shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Yurla",
+   "start": "1783871445",
+   "piece": "Yurla-1783871445-2026-07-12.15_50_39.ttyrec",
+   "t": 17480,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "flump",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a dented pot"
+    ],
+    [
+     2,
+     "a pair of leather gloves"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "Yurla",
+   "start": "1783871445",
+   "piece": "Yurla-1783871445-2026-07-12.15_50_39.ttyrec",
+   "t": 17678,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "flump",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a dented pot"
+    ],
+    [
+     2,
+     "a pair of leather gloves"
+    ],
+    [
+     2,
+     "a pair of low boots"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "piece": "beginnerplayer-1786740578.ttyrec",
+   "t": 9600,
+   "d": 6,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "minotaur",
+   "visit": 2,
+   "pick": [
+    [
+     2,
+     "a whistle called tin"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "piece": "beginnerplayer-1786740578.ttyrec",
+   "t": 10588,
+   "d": 6,
+   "sp": "watch captain",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "minotaur",
+   "visit": 2,
+   "pick": [
+    [
+     2,
+     "a whistle called tin"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1786740578",
+   "piece": "beginnerplayer-1786740578.ttyrec",
+   "t": 19168,
+   "d": 2,
+   "sp": "hill orc",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "minotaur",
+   "visit": 2,
+   "pick": [
+    [
+     3,
+     "an orcish helm"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1787381954",
+   "piece": "beginnerplayer-1787381954.ttyrec",
+   "t": 3687,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 8,
+   "pick": [
+    [
+     8,
+     "a scroll labeled LOREM IPSUM"
+    ],
+    [
+     9,
+     "a spear"
+    ],
+    [
+     9,
+     "a visored helmet"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1787381954",
+   "piece": "beginnerplayer-1787381954.ttyrec",
+   "t": 17174,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 4,
+   "pick": [
+    [
+     4,
+     "a whistle called tin"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "beginnerplayer",
+   "start": "1788732515",
+   "piece": "beginnerplayer-1788732515.ttyrec",
+   "t": 3501,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "large cat",
+   "visit": 6,
+   "pick": [
+    [
+     6,
+     "a whistle called tin"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "eddiesitnik18",
+   "start": "1791663235",
+   "piece": "eddiesitnik18-1791663235.ttyrec",
+   "t": 5616,
+   "d": 6,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "little dog",
+   "visit": 0,
+   "pick": [
+    [
+     1,
+     "a dwarvish cloak"
+    ],
+    [
+     1,
+     "a pick-axe"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "inakilbss",
+   "start": "1793536772",
+   "piece": "inakilbss-1793536772.ttyrec",
+   "t": 1669,
+   "d": 5,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "little dog",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "an aklys"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "mvanity",
+   "start": "1783875956",
+   "piece": "mvanity-1783875956.ttyrec",
+   "t": 1725,
+   "d": 4,
+   "sp": "bat",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "little dog",
+   "visit": 4,
+   "pick": [
+    [
+     5,
+     "7 gold pieces (129 in total)"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "nnnet",
+   "start": "1785161421",
+   "piece": "nnnet-1785161421.ttyrec",
+   "t": 1852,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "large cat",
+   "visit": 1,
+   "pick": [
+    [
+     10,
+     "a pair of riding gloves"
+    ],
+    [
+     10,
+     "a studded leather armor"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "nnnet",
+   "start": "1785161421",
+   "piece": "nnnet-1785161421.ttyrec",
+   "t": 2424,
+   "d": 6,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large cat",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "10 arrows"
+    ],
+    [
+     2,
+     "a bow"
+    ],
+    [
+     2,
+     "a candle"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "nnnet",
+   "start": "1785161421",
+   "piece": "nnnet-1785161421.ttyrec",
+   "t": 2462,
+   "d": 6,
+   "sp": "gnome",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "large cat",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "6 arrows (16 in total)"
+    ],
+    [
+     2,
+     "a bow"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "nnnet",
+   "start": "1785161421",
+   "piece": "nnnet-1785161421.ttyrec",
+   "t": 2536,
+   "d": 6,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large cat",
+   "visit": 4,
+   "pick": [
+    [
+     5,
+     "a hard hat"
+    ],
+    [
+     5,
+     "a pair of hard shoes"
+    ],
+    [
+     5,
+     "a dwarvish mithril-coat"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "nowis",
+   "start": "1780342807",
+   "piece": "nowis-1780342807-2026-06-01.19_40_01.ttyrec",
+   "t": 1149,
+   "d": 3,
+   "sp": "dwarf",
+   "cls": "A_angered",
+   "why": "gets angry",
+   "att": "pony",
+   "visit": 1,
+   "pick": [
+    [
+     0,
+     "a dart (12 in total)"
+    ],
+    [
+     1,
+     "a pair of iron shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "pugman",
+   "start": "1778540033",
+   "piece": "pugman-1778540033-2026-05-11.22_53_28.ttyrec",
+   "t": 6037,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "archon",
+   "visit": 1,
+   "pick": [
+    [
+     5,
+     "a whistle"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "pugman",
+   "start": "1778540033",
+   "piece": "pugman-1778540033-2026-05-11.22_53_28.ttyrec",
+   "t": 6266,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "archon",
+   "visit": 7,
+   "pick": [
+    [
+     13,
+     "a whistle"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "pugman",
+   "start": "1778540033",
+   "piece": "pugman-1778540033-2026-05-11.22_53_28.ttyrec",
+   "t": 6502,
+   "d": 7,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "archon",
+   "visit": 1,
+   "pick": [
+    [
+     3,
+     "a scroll labeled LEP GEX VEN ZEA"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "pugman",
+   "start": "1779031988",
+   "piece": "pugman-1779031988-2026-05-17.15_33_00.ttyrec",
+   "t": 3254,
+   "d": 7,
+   "sp": "gnomish wizard",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "housecat",
+   "visit": 3,
+   "pick": [
+    [
+     5,
+     "a scroll of teleportation"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "rphoffm",
+   "start": "1786916860",
+   "piece": "rphoffm-1786916860.ttyrec",
+   "t": 420,
+   "d": 3,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "kitten",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a pair of hard shoes"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "samic",
+   "start": "1790730631",
+   "piece": "samic-1790730631.ttyrec",
+   "t": 675,
+   "d": 3,
+   "sp": "hobbit",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "kitten",
+   "visit": 11,
+   "pick": [
+    [
+     11,
+     "a sling"
+    ],
+    [
+     11,
+     "8 rocks"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "samic",
+   "start": "1795267357",
+   "piece": "samic-1795267357.ttyrec",
+   "t": 1765,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "little dog",
+   "visit": 1,
+   "pick": [
+    [
+     15,
+     "a dwarvish iron helm"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 1409,
+   "d": 4,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "dog",
+   "visit": 2,
+   "pick": [
+    [
+     3,
+     "a hooded cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 1444,
+   "d": 4,
+   "sp": "dwarf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "dog",
+   "visit": 5,
+   "pick": [
+    [
+     18,
+     "a burnt hooded cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 2174,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large dog",
+   "visit": 6,
+   "pick": [
+    [
+     6,
+     "a hooded cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 2238,
+   "d": 5,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large dog",
+   "visit": 4,
+   "pick": [
+    [
+     6,
+     "a dwarvish mithril-coat"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 5277,
+   "d": 7,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large dog",
+   "visit": 1,
+   "pick": [
+    [
+     20,
+     "a dwarvish short sword"
+    ],
+    [
+     20,
+     "a pair of iron shoes"
+    ],
+    [
+     20,
+     "a dwarvish cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "strong",
+   "name": "vikingjs",
+   "start": "1784403180",
+   "piece": "vikingjs-1784403180.ttyrec",
+   "t": 12942,
+   "d": 7,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "housecat",
+   "visit": 4,
+   "pick": [
+    [
+     7,
+     "a pick-axe"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Spelric",
+   "start": "1785365384",
+   "piece": "Spelric-1785365384.ttyrec",
+   "t": 2759,
+   "d": 4,
+   "sp": "hobbit",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "it",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a sling"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Dimond",
+   "start": "1795251150",
+   "piece": "Dimond-1795251150.ttyrec",
+   "t": 807,
+   "d": 4,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "little dog",
+   "visit": 12,
+   "pick": [
+    [
+     14,
+     "a hexagonal wand"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "badday",
+   "start": "1784057369",
+   "piece": "badday-1784057369.ttyrec",
+   "t": 5189,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "stupid",
+   "visit": 7,
+   "pick": [
+    [
+     9,
+     "a crested helmet"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "badday",
+   "start": "1784057369",
+   "piece": "badday-1784057369.ttyrec",
+   "t": 5228,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "stupid",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a pair of leather gloves"
+    ],
+    [
+     4,
+     "2 uncursed pancakes"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "badday",
+   "start": "1784057369",
+   "piece": "badday-1784057369.ttyrec",
+   "t": 5298,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "stupid",
+   "visit": 1,
+   "pick": [
+    [
+     2,
+     "a whistle called tin"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Gabzu",
+   "start": "1790702538",
+   "piece": "Gabzu-1790702538.ttyrec",
+   "t": 2851,
+   "d": 6,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "large cat",
+   "visit": 4,
+   "pick": [
+    [
+     5,
+     "a pair of walking shoes"
+    ],
+    [
+     5,
+     "a leather armor"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "newcomer",
+   "start": "1783331203",
+   "piece": "newcomer-1783331203.ttyrec",
+   "t": 9237,
+   "d": 8,
+   "sp": "grey-elf",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "sirius",
+   "visit": 0,
+   "pick": [
+    [
+     2,
+     "9 +0 elven arrows (48 in total)"
+    ],
+    [
+     2,
+     "an elven shield"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Spelric",
+   "start": "1789218469",
+   "piece": "Spelric-1789218469.ttyrec",
+   "t": 1668,
+   "d": 3,
+   "sp": "hobbit",
+   "cls": "P_tracked",
+   "why": "swap",
+   "att": "it",
+   "visit": 1,
+   "pick": [
+    [
+     13,
+     "an elven dagger"
+    ],
+    [
+     13,
+     "a dwarvish cloak"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Hamfist",
+   "start": "1793694812",
+   "piece": "Hamfist-1793694812.ttyrec",
+   "t": 2254,
+   "d": 5,
+   "sp": "watchman",
+   "cls": "P_rule",
+   "why": "M2_PEACEFUL",
+   "att": "watch captain",
+   "visit": 14,
+   "pick": [
+    [
+     15,
+     "a pair of fencing gloves"
+    ],
+    [
+     15,
+     "a pink potion"
+    ],
+    [
+     15,
+     "a whistle"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Ayzee",
+   "start": "1797219251",
+   "piece": "Ayzee-1797219251.ttyrec",
+   "t": 5267,
+   "d": 6,
+   "sp": "gnome",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large cat",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a candle"
+    ]
+   ]
+  },
+  {
+   "cohort": "ordinary",
+   "name": "Ayzee",
+   "start": "1797219251",
+   "piece": "Ayzee-1797219251.ttyrec",
+   "t": 5511,
+   "d": 6,
+   "sp": "dwarf",
+   "cls": "P_race",
+   "why": "race",
+   "att": "large cat",
+   "visit": 2,
+   "pick": [
+    [
+     4,
+     "a pick-axe"
+    ]
+   ]
+  }
+ ]
+}
