@@ -97,7 +97,7 @@ def scan_game(S):
             if rx.search(x):
                 tech[k].append(s['t']); tbins[k].add(s['t'] // 300)
         if 'nymph' in x and not re.search(r'corpse|statue|figurine|egg|tin of|for sale', x):
-            nyl.append([s['t'], s['d'], x[:120]] + [S[j]['x'][:110] for j in (i - 2, i - 1) if j >= 0 and s['t'] - S[j]['t'] <= 1])
+            nyl.append([s['t'], s['d'], x[:120], s['xl']] + [S[j]['x'][:110] for j in (i - 2, i - 1) if j >= 0 and s['t'] - S[j]['t'] <= 1])
         if WIELD.search(x):
             if not wield or wield[-1][1] != x[:100]:
                 wield.append([s['t'], x[:100]])

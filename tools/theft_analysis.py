@@ -422,20 +422,28 @@ def nymph_chases(g):
                     woke = l[0] if woke is None else woke
             hits = misses = 0
             kinds = collections.Counter(); turns = set(); art = False
-            kmode = None; first_att = None
+            kmode = None; first_att = None; first_xl = first_d = None; first_kind = None; mel = ran = 0
             for l in k:
                 if end is not None and l[0] > end: break
-                x = l[2]; pre = l[3:]
+                x = l[2]; pre = l[4:]
                 if ARTIFACT.match(x):
                     art = True; continue
                 kind, hit = classify(x, pre)
                 if kind is None: continue
                 if kind == 'kill':
                     kmode = killing_mode(pre)
+                    if first_att is None:
+                        first_xl, first_d = l[3], l[1]; first_kind = 'melee' if kmode == 'melee' else 'pet' if kmode == 'pet or other monster' else 'ranged'
+                    if kmode == 'melee': mel += 1
+                    elif kmode != 'pet or other monster': ran += 1
                     if kmode == 'melee':
                         hits += 1; kinds['melee with a weapon (or unknown)' if weapon_at(wield, l[0]) != 'bare hands' else 'bare-handed melee'] += 1
                     turns.add(l[0]); first_att = first_att if first_att is not None else l[0]
                     continue
+                if first_att is None:
+                    first_xl, first_d = l[3], l[1]; first_kind = 'melee' if kind in ('melee', 'kick') else 'pet' if kind == 'pet or other monster' else 'ranged'
+                if kind in ('melee', 'kick'): mel += 1
+                elif kind != 'pet or other monster': ran += 1
                 if kind == 'melee':
                     kinds['bare-handed melee' if weapon_at(wield, l[0]) == 'bare hands' else 'melee with a weapon (or unknown)'] += 1
                 else:
@@ -446,7 +454,7 @@ def nymph_chases(g):
             wp = weapon_at(wield, kill_t) if (hero_kill and kmode == 'melee') else None
             out.append(dict(name=g['name'], kind=g['kind'], hero_kill=hero_kill, kill_t=kill_t, theft_t=theft_t, first_theft=(theft_t is not None and (kill_t is None or theft_t <= kill_t)),
                             woke_before_end=woke is not None, hits=hits, misses=misses, volleys=len(turns), kinds=dict(kinds), kmode=kmode, weapon=wp, artifact=art,
-                            attacked=bool(turns)))
+                            attacked=bool(turns), xl=first_xl, dl=first_d, first_kind=first_kind, mel=mel, ran=ran, first_att=first_att))
     return out
 
 
@@ -496,6 +504,74 @@ def section8(C, games):
         r['encounters'] = len(xs)
         R8[c] = r
     return R8
+
+
+def p_one_hit(level, dmg_fn):
+    """chance one hit does at least the monster's hit points (hp = level d8), dmg_fn = list of (damage, probability)"""
+    hp = {0: 1.0}
+    for _ in range(level):
+        nh = collections.defaultdict(float)
+        for v, p in hp.items():
+            for f in range(1, 9): nh[v + f] += p / 8.0
+        hp = nh
+    return sum(p * sum(q for d, q in dmg_fn if d >= v) for v, p in hp.items())
+
+
+def dice(n, sides, bonus=0):
+    dist = {0: 1.0}
+    for _ in range(n):
+        nd = collections.defaultdict(float)
+        for v, p in dist.items():
+            for f in range(1, sides + 1): nd[v + f] += p / sides
+        dist = nd
+    return [(v + bonus, p) for v, p in dist.items()]
+
+
+XL_BANDS = [('XL 1-4', 1, 4), ('XL 5-8', 5, 8), ('XL 9-13', 9, 13), ('XL 14+', 14, 99)]
+DL_BANDS = [('Dlvl 1-4', 1, 4), ('Dlvl 5-9', 5, 9), ('Dlvl 10+', 10, 99)]
+
+
+def section9(C):
+    out = {}
+    chases = {c: [x for g in gs for x in nymph_chases(g)] for c, gs in C.items()}
+    for c in chases:
+        for x in chases[c]:
+            x['asleep'] = x['hero_kill'] and not x['first_theft'] and not x['woke_before_end']
+    def dist(v):
+        s_ = sorted(v)
+        return dict(n=len(v), median=med(v), q1=s_[int(.25 * (len(s_) - 1))] if s_ else None, q3=s_[int(.75 * (len(s_) - 1))] if s_ else None,
+                    one=pct(sum(1 for a in v if a == 1), len(v)), two=pct(sum(1 for a in v if a == 2), len(v)), three=pct(sum(1 for a in v if a == 3), len(v)), four_plus=pct(sum(1 for a in v if a >= 4), len(v)))
+    def stratum(xs):
+        k = [x for x in xs if x['hero_kill'] and not x['first_theft']]
+        att = [x for x in xs if x['attacked'] and x['first_kind'] in ('melee', 'ranged') and (x['theft_t'] is None or x['theft_t'] >= x['first_att'])]   # she had not stolen before the first blow
+        tot = sum(sum(x['kinds'].values()) for x in k)
+        kinds = collections.Counter()
+        for x in k:
+            for a, v in x['kinds'].items(): kinds[a] += v
+        def mix(x): return 'melee only' if x['mel'] and not x['ran'] else 'ranged only' if x['ran'] and not x['mel'] else 'mixed' if x['mel'] and x['ran'] else 'other'
+        hq = {m: dist([x['hits'] for x in k if mix(x) == m]) for m in ('melee only', 'ranged only', 'mixed')}
+        r = dict(stole_before_first_attack=sum(1 for x in xs if x['attacked'] and x['theft_t'] is not None and x['theft_t'] < x['first_att']), encounters_attacked=len(att), kills_before_theft=len(k), asleep_share=pct(sum(1 for x in k if x['asleep']), len(k)), woke_share_of_kills=pct(sum(1 for x in k if x['woke_before_end']), len(k)),
+                 hits_to_kill=dist([x['hits'] for x in k]), one_hit_share=pct(sum(1 for x in k if x['hits'] == 1), len(k)), one_volley_share=pct(sum(1 for x in k if x['volleys'] <= 1), len(k)),
+                 attack_mix={a: round(100.0 * v / tot, 1) for a, v in kinds.most_common()} if tot else {}, hits_by_mix=hq,
+                 asleep_hits=dist([x['hits'] for x in k if x['asleep']]), woke_hits=dist([x['hits'] for x in k if x['woke_before_end']]))
+        for fk in ('melee', 'ranged'):
+            f = [x for x in att if x['first_kind'] == fk]
+            r['first_attack_' + fk] = dict(n=len(f), stole_before_kill=pct(sum(1 for x in f if x['first_theft']), len(f)), killed_no_theft=pct(sum(1 for x in f if x['hero_kill'] and not x['first_theft']), len(f)))
+        rr = [x for x in att if x['woke_before_end'] and x['ran'] >= 2]
+        r['woke_and_2plus_ranged'] = dict(n=len(rr), killed_no_theft=pct(sum(1 for x in rr if x['hero_kill'] and not x['first_theft']), len(rr)), stole_first=pct(sum(1 for x in rr if x['first_theft']), len(rr)),
+                                          hits_median=med([x['hits'] for x in rr if x['hero_kill'] and not x['first_theft']]))
+        return r
+    for c, xs in chases.items():
+        out[c] = dict(by_xl={n: stratum([x for x in xs if x['xl'] is not None and lo <= x['xl'] <= hi]) for n, lo, hi in XL_BANDS},
+                      by_dlvl={n: stratum([x for x in xs if x['dl'] is not None and lo <= x['dl'] <= hi]) for n, lo, hi in DL_BANDS})
+    # the C rule: one-hit chance by monster level and damage
+    chance = {}
+    for lvl in (2, 3, 4):
+        chance['monster level %d (%dd8 hp, mean %.1f)' % (lvl, lvl, 4.5 * lvl)] = {
+            'd4+1': round(100 * p_one_hit(lvl, dice(1, 4, 1)), 1), 'd6+1': round(100 * p_one_hit(lvl, dice(1, 6, 1)), 1), 'd8': round(100 * p_one_hit(lvl, dice(1, 8)), 1),
+            'd8+2': round(100 * p_one_hit(lvl, dice(1, 8, 2)), 1), 'd8+4': round(100 * p_one_hit(lvl, dice(1, 8, 4)), 1), '2d6+2': round(100 * p_one_hit(lvl, dice(2, 6, 2)), 1)}
+    out['one_hit_chance_percent'] = chance
+    return out
 
 
 # ------------------------------------------------------------------ analysis
@@ -854,6 +930,7 @@ def analyze(inf, outj, outm):
     R['q7_leprechaun_amount'] = q7
 
     R['q8_nymph_kills'] = section8(C, games)
+    R['q9_by_experience'] = section9(C)
 
     # ---------------- verbatim examples
     ex = collections.OrderedDict()
@@ -1037,6 +1114,30 @@ def write_md(R, outm):
         for hh, v in r['hits_before_end_by_outcome'].items():
             P('| %s | %d | %d | %s%% |' % (hh, v['kills_no_theft'], v['thefts_first'], v['share_theft']))
         P('')
+    P('## 9. Nymph kills by experience level and depth\n')
+    P('Strata use the XL and Dlvl on the status line at the first attack (hit, miss, throw or the killing blow). Kills = hero killed her with no theft first. Melee only, ranged only and mixed refer to the attack lines before the kill (ranged = thrown, fired, spell, wand, ray). First attack melee or ranged = the type of the first attack on her; "stole" = she stole before dying. Encounters where she stole before the first blow are left out of the first-attack comparison (counted in the stole_before_first_attack field of the JSON). Strata with fewer than 20 kills are marked and cannot be read.\n')
+    P('C rule: a monster of level L has L d8 hit points (makemon.c); a nymph is level 3 but adj_lev() lowers it by one when the level difficulty is under 3 (Dlvl 1 and 2: level 2, mean 9 hit points) and raises it by one per five levels of difficulty over 3 (Dlvl 8 to 12: level 4, mean 18) and by (XL - 3)/4 when your level is over 3. Chance that one hit does at least her hit points, by damage per hit (weapon die plus Strength and enchantment):\n')
+    P('| nymph | d4+1 | d6+1 | d8 | d8+2 | d8+4 | 2d6+2 |')
+    P('|---|---|---|---|---|---|---|')
+    for k, v in R['q9_by_experience']['one_hit_chance_percent'].items():
+        P('| %s | %s%% | %s%% | %s%% | %s%% | %s%% | %s%% |' % (k, v['d4+1'], v['d6+1'], v['d8'], v['d8+2'], v['d8+4'], v['2d6+2']))
+    P('\nA sleeping monster needs no extra damage, only the +2 to hit, so at XL 1 to 3 with a d6 or d8 weapon and a Strength bonus of 0 to 2 a one-hit kill is a minority outcome: about 1 in 6 to 1 in 3 on Dlvl 1 and 2 where she is level 2, and about 1 in 30 to 1 in 12 on Dlvl 3 to 7 where she is level 3.\n')
+    for dim, key in (('experience level', 'by_xl'), ('depth', 'by_dlvl')):
+        for c in ('strong', 'ordinary'):
+            P('### %s, %s\n' % (c, dim))
+            P('| stratum | attacked | kills before theft | asleep | woke | hits median [q1-q3] | one hit | 1/2/3/4+ hits (%) | one volley | attack mix | hits: melee only / ranged only / mixed (median, n) | stole, first attack melee | stole, first attack ranged | woke and 2+ ranged: killed / stole (n) |')
+            P('|---|---|---|---|---|---|---|---|---|---|---|---|---|---|')
+            for name, r in R['q9_by_experience'][c][key].items():
+                h = r['hits_to_kill']
+                hm = r['hits_by_mix']
+                fm, fr = r['first_attack_melee'], r['first_attack_ranged']
+                w2 = r['woke_and_2plus_ranged']
+                note = '' if r['kills_before_theft'] >= 20 else ' (too few)'
+                P('| %s | %d | %d%s | %s%% | %s%% | %s [%s-%s] | %s%% | %s/%s/%s/%s | %s%% | %s | %s (%d) / %s (%d) / %s (%d) | %s%% of %d | %s%% of %d | %s%% / %s%% (%d) |' % (
+                    name, r['encounters_attacked'], r['kills_before_theft'], note, r['asleep_share'], r['woke_share_of_kills'], h['median'], h['q1'], h['q3'], r['one_hit_share'], h['one'], h['two'], h['three'], h['four_plus'],
+                    r['one_volley_share'], ', '.join('%s %s%%' % kv for kv in r['attack_mix'].items()), hm['melee only']['median'], hm['melee only']['n'], hm['ranged only']['median'], hm['ranged only']['n'], hm['mixed']['median'], hm['mixed']['n'],
+                    fm['stole_before_kill'], fm['n'], fr['stole_before_kill'], fr['n'], w2['killed_no_theft'], w2['stole_first'], w2['n']))
+            P('')
     P('## What the data cannot answer\n')
     P('- Intent. A kill after a theft may be the hero chasing her, the nymph returning to steal again, or an unrelated fight; the messages do not say which. "Killed within 300 turns" credits any nymph of the same kind on the same level, not necessarily the thief.')
     P('- Telepathy. Telepathy shows monsters on the map, not as a message; only the blindfold line and the Blind status are visible, and the data cannot show that a blinded hero saw her. Intrinsic telepathy while blind from other causes counts the same.')

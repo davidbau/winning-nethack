@@ -11446,16 +11446,6 @@
      "four_plus": 6
     },
     "kill_mode_hits": {
-     "wand": {
-      "n": 1,
-      "median": 1,
-      "q1": 1,
-      "q3": 1,
-      "one": 1,
-      "two": 0,
-      "three": 0,
-      "four_plus": 0
-     },
      "pet or other monster": {
       "n": 1,
       "median": 1,
@@ -11465,16 +11455,6 @@
       "two": 0,
       "three": 0,
       "four_plus": 0
-     },
-     "thrown": {
-      "n": 51,
-      "median": 2,
-      "q1": 2,
-      "q3": 3,
-      "one": 8,
-      "two": 25,
-      "three": 12,
-      "four_plus": 6
      },
      "melee": {
       "n": 271,
@@ -11493,6 +11473,26 @@
       "q3": 1,
       "one": 6,
       "two": 1,
+      "three": 0,
+      "four_plus": 0
+     },
+     "thrown": {
+      "n": 51,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 8,
+      "two": 25,
+      "three": 12,
+      "four_plus": 6
+     },
+     "wand": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
       "three": 0,
       "four_plus": 0
      }
@@ -11606,16 +11606,6 @@
       "three": 0,
       "four_plus": 0
      },
-     "thrown": {
-      "n": 69,
-      "median": 2,
-      "q1": 2,
-      "q3": 3,
-      "one": 2,
-      "two": 36,
-      "three": 18,
-      "four_plus": 13
-     },
      "melee": {
       "n": 163,
       "median": 2,
@@ -11635,6 +11625,16 @@
       "two": 2,
       "three": 0,
       "four_plus": 0
+     },
+     "thrown": {
+      "n": 69,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 2,
+      "two": 36,
+      "three": 18,
+      "four_plus": 13
      }
     }
    },
@@ -11711,16 +11711,6 @@
      "four_plus": 0
     },
     "kill_mode_hits": {
-     "thrown": {
-      "n": 1,
-      "median": 3,
-      "q1": 3,
-      "q3": 3,
-      "one": 0,
-      "two": 0,
-      "three": 1,
-      "four_plus": 0
-     },
      "melee": {
       "n": 4,
       "median": 1.5,
@@ -11730,6 +11720,16 @@
       "two": 1,
       "three": 0,
       "four_plus": 1
+     },
+     "thrown": {
+      "n": 1,
+      "median": 3,
+      "q1": 3,
+      "q3": 3,
+      "one": 0,
+      "two": 0,
+      "three": 1,
+      "four_plus": 0
      }
     }
    },
@@ -11825,16 +11825,6 @@
      "four_plus": 19
     },
     "kill_mode_hits": {
-     "wand": {
-      "n": 1,
-      "median": 1,
-      "q1": 1,
-      "q3": 1,
-      "one": 1,
-      "two": 0,
-      "three": 0,
-      "four_plus": 0
-     },
      "ray": {
       "n": 6,
       "median": 2.0,
@@ -11855,16 +11845,6 @@
       "three": 0,
       "four_plus": 0
      },
-     "thrown": {
-      "n": 121,
-      "median": 2,
-      "q1": 2,
-      "q3": 3,
-      "one": 10,
-      "two": 61,
-      "three": 31,
-      "four_plus": 19
-     },
      "melee": {
       "n": 438,
       "median": 1.0,
@@ -11875,6 +11855,16 @@
       "three": 46,
       "four_plus": 21
      },
+     "thrown": {
+      "n": 121,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 10,
+      "two": 61,
+      "three": 31,
+      "four_plus": 19
+     },
      "spell": {
       "n": 9,
       "median": 1,
@@ -11882,6 +11872,16 @@
       "q3": 2,
       "one": 6,
       "two": 3,
+      "three": 0,
+      "four_plus": 0
+     },
+     "wand": {
+      "n": 1,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 1,
+      "two": 0,
       "three": 0,
       "four_plus": 0
      }
@@ -12003,16 +12003,6 @@
      "four_plus": 1
     },
     "kill_mode_hits": {
-     "wand": {
-      "n": 1,
-      "median": 2,
-      "q1": 2,
-      "q3": 2,
-      "one": 0,
-      "two": 1,
-      "three": 0,
-      "four_plus": 0
-     },
      "ray": {
       "n": 1,
       "median": 1,
@@ -12022,16 +12012,6 @@
       "two": 0,
       "three": 0,
       "four_plus": 0
-     },
-     "thrown": {
-      "n": 7,
-      "median": 2,
-      "q1": 1,
-      "q3": 2,
-      "one": 2,
-      "two": 3,
-      "three": 1,
-      "four_plus": 1
      },
      "melee": {
       "n": 33,
@@ -12043,12 +12023,32 @@
       "three": 1,
       "four_plus": 3
      },
+     "thrown": {
+      "n": 7,
+      "median": 2,
+      "q1": 1,
+      "q3": 2,
+      "one": 2,
+      "two": 3,
+      "three": 1,
+      "four_plus": 1
+     },
      "spell": {
       "n": 7,
       "median": 1,
       "q1": 1,
       "q3": 1,
       "one": 6,
+      "two": 1,
+      "three": 0,
+      "four_plus": 0
+     },
+     "wand": {
+      "n": 1,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
       "two": 1,
       "three": 0,
       "four_plus": 0
@@ -12141,16 +12141,6 @@
      "four_plus": 7
     },
     "kill_mode_hits": {
-     "wand": {
-      "n": 2,
-      "median": 2.0,
-      "q1": 2,
-      "q3": 2,
-      "one": 0,
-      "two": 2,
-      "three": 0,
-      "four_plus": 0
-     },
      "ray": {
       "n": 1,
       "median": 1,
@@ -12160,16 +12150,6 @@
       "two": 0,
       "three": 0,
       "four_plus": 0
-     },
-     "thrown": {
-      "n": 16,
-      "median": 3.0,
-      "q1": 2,
-      "q3": 4,
-      "one": 0,
-      "two": 4,
-      "three": 6,
-      "four_plus": 6
      },
      "melee": {
       "n": 29,
@@ -12190,6 +12170,26 @@
       "two": 3,
       "three": 1,
       "four_plus": 1
+     },
+     "thrown": {
+      "n": 16,
+      "median": 3.0,
+      "q1": 2,
+      "q3": 4,
+      "one": 0,
+      "two": 4,
+      "three": 6,
+      "four_plus": 6
+     },
+     "wand": {
+      "n": 2,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 2,
+      "three": 0,
+      "four_plus": 0
      }
     }
    },
@@ -12366,16 +12366,6 @@
      "four_plus": 9
     },
     "kill_mode_hits": {
-     "wand": {
-      "n": 3,
-      "median": 2,
-      "q1": 2,
-      "q3": 2,
-      "one": 0,
-      "two": 3,
-      "three": 0,
-      "four_plus": 0
-     },
      "ray": {
       "n": 2,
       "median": 1.0,
@@ -12385,16 +12375,6 @@
       "two": 0,
       "three": 0,
       "four_plus": 0
-     },
-     "thrown": {
-      "n": 24,
-      "median": 3.0,
-      "q1": 2,
-      "q3": 4,
-      "one": 2,
-      "two": 7,
-      "three": 7,
-      "four_plus": 8
      },
      "melee": {
       "n": 62,
@@ -12415,6 +12395,26 @@
       "two": 4,
       "three": 1,
       "four_plus": 1
+     },
+     "thrown": {
+      "n": 24,
+      "median": 3.0,
+      "q1": 2,
+      "q3": 4,
+      "one": 2,
+      "two": 7,
+      "three": 7,
+      "four_plus": 8
+     },
+     "wand": {
+      "n": 3,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "one": 0,
+      "two": 3,
+      "three": 0,
+      "four_plus": 0
      }
     }
    },
@@ -12446,6 +12446,1364 @@
     }
    },
    "encounters": 289
+  }
+ },
+ "q9_by_experience": {
+  "strong": {
+   "by_xl": {
+    "XL 1-4": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 12,
+     "kills_before_theft": 8,
+     "asleep_share": 25.0,
+     "woke_share_of_kills": 75.0,
+     "hits_to_kill": {
+      "n": 8,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 3,
+      "one": 12.5,
+      "two": 50.0,
+      "three": 12.5,
+      "four_plus": 25.0
+     },
+     "one_hit_share": 12.5,
+     "one_volley_share": 12.5,
+     "attack_mix": {
+      "thrown": 46.4,
+      "pet or other monster": 28.6,
+      "melee with a weapon (or unknown)": 17.9,
+      "bare-handed melee": 3.6,
+      "spell": 3.6
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 2,
+       "median": 3.5,
+       "q1": 3,
+       "q3": 3,
+       "one": 0.0,
+       "two": 0.0,
+       "three": 50.0,
+       "four_plus": 50.0
+      },
+      "ranged only": {
+       "n": 4,
+       "median": 2.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 25.0,
+       "two": 50.0,
+       "three": 0.0,
+       "four_plus": 25.0
+      },
+      "mixed": {
+       "n": 2,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 2,
+       "one": 0.0,
+       "two": 100.0,
+       "three": 0.0,
+       "four_plus": 0.0
+      }
+     },
+     "asleep_hits": {
+      "n": 2,
+      "median": 1.5,
+      "q1": 1,
+      "q3": 1,
+      "one": 50.0,
+      "two": 50.0,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "woke_hits": {
+      "n": 6,
+      "median": 2.5,
+      "q1": 2,
+      "q3": 3,
+      "one": 0.0,
+      "two": 50.0,
+      "three": 16.7,
+      "four_plus": 33.3
+     },
+     "first_attack_melee": {
+      "n": 5,
+      "stole_before_kill": 60.0,
+      "killed_no_theft": 20.0
+     },
+     "first_attack_ranged": {
+      "n": 7,
+      "stole_before_kill": 14.3,
+      "killed_no_theft": 71.4
+     },
+     "woke_and_2plus_ranged": {
+      "n": 3,
+      "killed_no_theft": 66.7,
+      "stole_first": 0.0,
+      "hits_median": 3.5
+     }
+    },
+    "XL 5-8": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 181,
+     "kills_before_theft": 133,
+     "asleep_share": 39.8,
+     "woke_share_of_kills": 60.2,
+     "hits_to_kill": {
+      "n": 133,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 24.8,
+      "two": 38.3,
+      "three": 24.1,
+      "four_plus": 12.8
+     },
+     "one_hit_share": 24.8,
+     "one_volley_share": 30.8,
+     "attack_mix": {
+      "thrown": 50.7,
+      "melee with a weapon (or unknown)": 23.9,
+      "bare-handed melee": 12.5,
+      "pet or other monster": 7.4,
+      "spell": 2.8,
+      "ray": 2.6
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 47,
+       "median": 1,
+       "q1": 1,
+       "q3": 2,
+       "one": 57.4,
+       "two": 29.8,
+       "three": 10.6,
+       "four_plus": 2.1
+      },
+      "ranged only": {
+       "n": 43,
+       "median": 2,
+       "q1": 2,
+       "q3": 3,
+       "one": 14.0,
+       "two": 46.5,
+       "three": 23.3,
+       "four_plus": 16.3
+      },
+      "mixed": {
+       "n": 43,
+       "median": 3,
+       "q1": 2,
+       "q3": 3,
+       "one": 0.0,
+       "two": 39.5,
+       "three": 39.5,
+       "four_plus": 20.9
+      }
+     },
+     "asleep_hits": {
+      "n": 53,
+      "median": 1,
+      "q1": 1,
+      "q3": 3,
+      "one": 50.9,
+      "two": 22.6,
+      "three": 20.8,
+      "four_plus": 5.7
+     },
+     "woke_hits": {
+      "n": 80,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 3,
+      "one": 7.5,
+      "two": 48.8,
+      "three": 26.2,
+      "four_plus": 17.5
+     },
+     "first_attack_melee": {
+      "n": 70,
+      "stole_before_kill": 35.7,
+      "killed_no_theft": 58.6
+     },
+     "first_attack_ranged": {
+      "n": 111,
+      "stole_before_kill": 4.5,
+      "killed_no_theft": 73.9
+     },
+     "woke_and_2plus_ranged": {
+      "n": 53,
+      "killed_no_theft": 73.6,
+      "stole_first": 5.7,
+      "hits_median": 3
+     }
+    },
+    "XL 9-13": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 241,
+     "kills_before_theft": 208,
+     "asleep_share": 56.2,
+     "woke_share_of_kills": 43.8,
+     "hits_to_kill": {
+      "n": 208,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 42.3,
+      "two": 36.1,
+      "three": 14.9,
+      "four_plus": 6.7
+     },
+     "one_hit_share": 42.3,
+     "one_volley_share": 54.8,
+     "attack_mix": {
+      "thrown": 40.6,
+      "melee with a weapon (or unknown)": 31.8,
+      "bare-handed melee": 19.5,
+      "ray": 3.9,
+      "pet or other monster": 3.2,
+      "wand": 0.5,
+      "spell": 0.5
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 120,
+       "median": 1.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 65.0,
+       "two": 25.0,
+       "three": 8.3,
+       "four_plus": 1.7
+      },
+      "ranged only": {
+       "n": 55,
+       "median": 2,
+       "q1": 2,
+       "q3": 3,
+       "one": 14.5,
+       "two": 47.3,
+       "three": 25.5,
+       "four_plus": 12.7
+      },
+      "mixed": {
+       "n": 31,
+       "median": 2,
+       "q1": 2,
+       "q3": 3,
+       "one": 0.0,
+       "two": 61.3,
+       "three": 22.6,
+       "four_plus": 16.1
+      }
+     },
+     "asleep_hits": {
+      "n": 117,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 58.1,
+      "two": 29.9,
+      "three": 9.4,
+      "four_plus": 2.6
+     },
+     "woke_hits": {
+      "n": 91,
+      "median": 2,
+      "q1": 2,
+      "q3": 3,
+      "one": 22.0,
+      "two": 44.0,
+      "three": 22.0,
+      "four_plus": 12.1
+     },
+     "first_attack_melee": {
+      "n": 136,
+      "stole_before_kill": 8.8,
+      "killed_no_theft": 88.2
+     },
+     "first_attack_ranged": {
+      "n": 105,
+      "stole_before_kill": 4.8,
+      "killed_no_theft": 77.1
+     },
+     "woke_and_2plus_ranged": {
+      "n": 46,
+      "killed_no_theft": 82.6,
+      "stole_first": 6.5,
+      "hits_median": 2.5
+     }
+    },
+    "XL 14+": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 233,
+     "kills_before_theft": 224,
+     "asleep_share": 71.0,
+     "woke_share_of_kills": 29.0,
+     "hits_to_kill": {
+      "n": 224,
+      "median": 1.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 64.3,
+      "two": 27.7,
+      "three": 5.4,
+      "four_plus": 2.7
+     },
+     "one_hit_share": 64.3,
+     "one_volley_share": 79.9,
+     "attack_mix": {
+      "melee with a weapon (or unknown)": 45.0,
+      "bare-handed melee": 26.0,
+      "thrown": 24.8,
+      "ray": 3.6,
+      "pet or other monster": 0.6
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 175,
+       "median": 1,
+       "q1": 1,
+       "q3": 1,
+       "one": 80.0,
+       "two": 18.3,
+       "three": 0.6,
+       "four_plus": 1.1
+      },
+      "ranged only": {
+       "n": 31,
+       "median": 2,
+       "q1": 2,
+       "q3": 3,
+       "one": 12.9,
+       "two": 58.1,
+       "three": 19.4,
+       "four_plus": 9.7
+      },
+      "mixed": {
+       "n": 18,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 3,
+       "one": 0.0,
+       "two": 66.7,
+       "three": 27.8,
+       "four_plus": 5.6
+      }
+     },
+     "asleep_hits": {
+      "n": 159,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 73.0,
+      "two": 20.8,
+      "three": 3.8,
+      "four_plus": 2.5
+     },
+     "woke_hits": {
+      "n": 65,
+      "median": 2,
+      "q1": 1,
+      "q3": 2,
+      "one": 43.1,
+      "two": 44.6,
+      "three": 9.2,
+      "four_plus": 3.1
+     },
+     "first_attack_melee": {
+      "n": 181,
+      "stole_before_kill": 3.3,
+      "killed_no_theft": 96.1
+     },
+     "first_attack_ranged": {
+      "n": 52,
+      "stole_before_kill": 0.0,
+      "killed_no_theft": 92.3
+     },
+     "woke_and_2plus_ranged": {
+      "n": 17,
+      "killed_no_theft": 88.2,
+      "stole_first": 0.0,
+      "hits_median": 2
+     }
+    }
+   },
+   "by_dlvl": {
+    "Dlvl 1-4": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 102,
+     "kills_before_theft": 86,
+     "asleep_share": 46.5,
+     "woke_share_of_kills": 53.5,
+     "hits_to_kill": {
+      "n": 86,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 3,
+      "one": 39.5,
+      "two": 31.4,
+      "three": 18.6,
+      "four_plus": 10.5
+     },
+     "one_hit_share": 39.5,
+     "one_volley_share": 51.2,
+     "attack_mix": {
+      "thrown": 39.2,
+      "melee with a weapon (or unknown)": 36.1,
+      "bare-handed melee": 12.9,
+      "pet or other monster": 7.7,
+      "ray": 2.6,
+      "spell": 1.5
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 50,
+       "median": 1.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 58.0,
+       "two": 28.0,
+       "three": 10.0,
+       "four_plus": 4.0
+      },
+      "ranged only": {
+       "n": 23,
+       "median": 2,
+       "q1": 2,
+       "q3": 3,
+       "one": 21.7,
+       "two": 43.5,
+       "three": 26.1,
+       "four_plus": 8.7
+      },
+      "mixed": {
+       "n": 13,
+       "median": 3,
+       "q1": 3,
+       "q3": 4,
+       "one": 0.0,
+       "two": 23.1,
+       "three": 38.5,
+       "four_plus": 38.5
+      }
+     },
+     "asleep_hits": {
+      "n": 40,
+      "median": 1.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 57.5,
+      "two": 30.0,
+      "three": 10.0,
+      "four_plus": 2.5
+     },
+     "woke_hits": {
+      "n": 46,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 3,
+      "one": 23.9,
+      "two": 32.6,
+      "three": 26.1,
+      "four_plus": 17.4
+     },
+     "first_attack_melee": {
+      "n": 60,
+      "stole_before_kill": 16.7,
+      "killed_no_theft": 81.7
+     },
+     "first_attack_ranged": {
+      "n": 42,
+      "stole_before_kill": 7.1,
+      "killed_no_theft": 78.6
+     },
+     "woke_and_2plus_ranged": {
+      "n": 27,
+      "killed_no_theft": 88.9,
+      "stole_first": 3.7,
+      "hits_median": 2.5
+     }
+    },
+    "Dlvl 5-9": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 278,
+     "kills_before_theft": 217,
+     "asleep_share": 53.0,
+     "woke_share_of_kills": 47.0,
+     "hits_to_kill": {
+      "n": 217,
+      "median": 2,
+      "q1": 1,
+      "q3": 3,
+      "one": 31.8,
+      "two": 39.2,
+      "three": 18.4,
+      "four_plus": 10.6
+     },
+     "one_hit_share": 31.8,
+     "one_volley_share": 43.8,
+     "attack_mix": {
+      "thrown": 48.9,
+      "melee with a weapon (or unknown)": 24.6,
+      "bare-handed melee": 17.6,
+      "pet or other monster": 4.0,
+      "ray": 2.8,
+      "spell": 2.0
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 100,
+       "median": 1.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 62.0,
+       "two": 27.0,
+       "three": 9.0,
+       "four_plus": 2.0
+      },
+      "ranged only": {
+       "n": 66,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 3,
+       "one": 10.6,
+       "two": 50.0,
+       "three": 19.7,
+       "four_plus": 19.7
+      },
+      "mixed": {
+       "n": 51,
+       "median": 3,
+       "q1": 2,
+       "q3": 3,
+       "one": 0.0,
+       "two": 49.0,
+       "three": 35.3,
+       "four_plus": 15.7
+      }
+     },
+     "asleep_hits": {
+      "n": 115,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 52.2,
+      "two": 29.6,
+      "three": 12.2,
+      "four_plus": 6.1
+     },
+     "woke_hits": {
+      "n": 102,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 3,
+      "one": 8.8,
+      "two": 50.0,
+      "three": 25.5,
+      "four_plus": 15.7
+     },
+     "first_attack_melee": {
+      "n": 131,
+      "stole_before_kill": 22.1,
+      "killed_no_theft": 74.0
+     },
+     "first_attack_ranged": {
+      "n": 147,
+      "stole_before_kill": 5.4,
+      "killed_no_theft": 76.2
+     },
+     "woke_and_2plus_ranged": {
+      "n": 68,
+      "killed_no_theft": 73.5,
+      "stole_first": 7.4,
+      "hits_median": 3.0
+     }
+    },
+    "Dlvl 10+": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 268,
+     "kills_before_theft": 253,
+     "asleep_share": 64.4,
+     "woke_share_of_kills": 35.6,
+     "hits_to_kill": {
+      "n": 253,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 62.5,
+      "two": 27.7,
+      "three": 7.5,
+      "four_plus": 2.4
+     },
+     "one_hit_share": 62.5,
+     "one_volley_share": 73.9,
+     "attack_mix": {
+      "melee with a weapon (or unknown)": 41.9,
+      "thrown": 26.1,
+      "bare-handed melee": 23.5,
+      "ray": 4.3,
+      "pet or other monster": 3.6,
+      "wand": 0.5
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 185,
+       "median": 1,
+       "q1": 1,
+       "q3": 1,
+       "one": 80.5,
+       "two": 16.8,
+       "three": 1.6,
+       "four_plus": 1.1
+      },
+      "ranged only": {
+       "n": 38,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 3,
+       "one": 18.4,
+       "two": 47.4,
+       "three": 26.3,
+       "four_plus": 7.9
+      },
+      "mixed": {
+       "n": 28,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 2,
+       "one": 0.0,
+       "two": 75.0,
+       "three": 21.4,
+       "four_plus": 3.6
+      }
+     },
+     "asleep_hits": {
+      "n": 163,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 76.1,
+      "two": 17.2,
+      "three": 6.1,
+      "four_plus": 0.6
+     },
+     "woke_hits": {
+      "n": 90,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 37.8,
+      "two": 46.7,
+      "three": 10.0,
+      "four_plus": 5.6
+     },
+     "first_attack_melee": {
+      "n": 192,
+      "stole_before_kill": 3.6,
+      "killed_no_theft": 94.3
+     },
+     "first_attack_ranged": {
+      "n": 76,
+      "stole_before_kill": 0.0,
+      "killed_no_theft": 82.9
+     },
+     "woke_and_2plus_ranged": {
+      "n": 23,
+      "killed_no_theft": 82.6,
+      "stole_first": 0.0,
+      "hits_median": 2
+     }
+    }
+   }
+  },
+  "ordinary": {
+   "by_xl": {
+    "XL 1-4": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 5,
+     "kills_before_theft": 3,
+     "asleep_share": 100.0,
+     "woke_share_of_kills": 0.0,
+     "hits_to_kill": {
+      "n": 3,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 66.7,
+      "two": 33.3,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "one_hit_share": 66.7,
+     "one_volley_share": 66.7,
+     "attack_mix": {
+      "pet or other monster": 50.0,
+      "melee with a weapon (or unknown)": 33.3,
+      "bare-handed melee": 16.7
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 3,
+       "median": 1,
+       "q1": 1,
+       "q3": 1,
+       "one": 66.7,
+       "two": 33.3,
+       "three": 0.0,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      },
+      "mixed": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      }
+     },
+     "asleep_hits": {
+      "n": 3,
+      "median": 1,
+      "q1": 1,
+      "q3": 1,
+      "one": 66.7,
+      "two": 33.3,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "woke_hits": {
+      "n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "one": null,
+      "two": null,
+      "three": null,
+      "four_plus": null
+     },
+     "first_attack_melee": {
+      "n": 3,
+      "stole_before_kill": 33.3,
+      "killed_no_theft": 66.7
+     },
+     "first_attack_ranged": {
+      "n": 2,
+      "stole_before_kill": 0.0,
+      "killed_no_theft": 0.0
+     },
+     "woke_and_2plus_ranged": {
+      "n": 1,
+      "killed_no_theft": 0.0,
+      "stole_first": 0.0,
+      "hits_median": null
+     }
+    },
+    "XL 5-8": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 118,
+     "kills_before_theft": 75,
+     "asleep_share": 49.3,
+     "woke_share_of_kills": 50.7,
+     "hits_to_kill": {
+      "n": 75,
+      "median": 2,
+      "q1": 1,
+      "q3": 3,
+      "one": 36.0,
+      "two": 32.0,
+      "three": 16.0,
+      "four_plus": 16.0
+     },
+     "one_hit_share": 36.0,
+     "one_volley_share": 40.0,
+     "attack_mix": {
+      "thrown": 48.2,
+      "melee with a weapon (or unknown)": 21.1,
+      "spell": 10.6,
+      "bare-handed melee": 6.5,
+      "ray": 6.0,
+      "pet or other monster": 4.0,
+      "wand": 3.5
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 23,
+       "median": 1,
+       "q1": 1,
+       "q3": 1,
+       "one": 73.9,
+       "two": 17.4,
+       "three": 8.7,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 34,
+       "median": 2.0,
+       "q1": 1,
+       "q3": 3,
+       "one": 26.5,
+       "two": 32.4,
+       "three": 20.6,
+       "four_plus": 20.6
+      },
+      "mixed": {
+       "n": 18,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 3,
+       "one": 5.6,
+       "two": 50.0,
+       "three": 16.7,
+       "four_plus": 27.8
+      }
+     },
+     "asleep_hits": {
+      "n": 37,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 62.2,
+      "two": 24.3,
+      "three": 5.4,
+      "four_plus": 8.1
+     },
+     "woke_hits": {
+      "n": 38,
+      "median": 2.5,
+      "q1": 2,
+      "q3": 3,
+      "one": 10.5,
+      "two": 39.5,
+      "three": 26.3,
+      "four_plus": 23.7
+     },
+     "first_attack_melee": {
+      "n": 53,
+      "stole_before_kill": 49.1,
+      "killed_no_theft": 41.5
+     },
+     "first_attack_ranged": {
+      "n": 65,
+      "stole_before_kill": 15.4,
+      "killed_no_theft": 73.8
+     },
+     "woke_and_2plus_ranged": {
+      "n": 25,
+      "killed_no_theft": 80.0,
+      "stole_first": 16.0,
+      "hits_median": 3.0
+     }
+    },
+    "XL 9-13": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 39,
+     "kills_before_theft": 24,
+     "asleep_share": 37.5,
+     "woke_share_of_kills": 62.5,
+     "hits_to_kill": {
+      "n": 24,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 37.5,
+      "two": 41.7,
+      "three": 8.3,
+      "four_plus": 12.5
+     },
+     "one_hit_share": 37.5,
+     "one_volley_share": 54.2,
+     "attack_mix": {
+      "thrown": 38.5,
+      "melee with a weapon (or unknown)": 38.5,
+      "bare-handed melee": 11.5,
+      "ray": 9.6,
+      "pet or other monster": 1.9
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 15,
+       "median": 1,
+       "q1": 1,
+       "q3": 2,
+       "one": 53.3,
+       "two": 40.0,
+       "three": 6.7,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 6,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 2,
+       "one": 16.7,
+       "two": 50.0,
+       "three": 16.7,
+       "four_plus": 16.7
+      },
+      "mixed": {
+       "n": 3,
+       "median": 4,
+       "q1": 2,
+       "q3": 4,
+       "one": 0.0,
+       "two": 33.3,
+       "three": 0.0,
+       "four_plus": 66.7
+      }
+     },
+     "asleep_hits": {
+      "n": 9,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 66.7,
+      "two": 22.2,
+      "three": 0.0,
+      "four_plus": 11.1
+     },
+     "woke_hits": {
+      "n": 15,
+      "median": 2,
+      "q1": 2,
+      "q3": 2,
+      "one": 20.0,
+      "two": 53.3,
+      "three": 13.3,
+      "four_plus": 13.3
+     },
+     "first_attack_melee": {
+      "n": 26,
+      "stole_before_kill": 34.6,
+      "killed_no_theft": 57.7
+     },
+     "first_attack_ranged": {
+      "n": 13,
+      "stole_before_kill": 15.4,
+      "killed_no_theft": 69.2
+     },
+     "woke_and_2plus_ranged": {
+      "n": 8,
+      "killed_no_theft": 87.5,
+      "stole_first": 12.5,
+      "hits_median": 2
+     }
+    },
+    "XL 14+": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 0,
+     "kills_before_theft": 0,
+     "asleep_share": null,
+     "woke_share_of_kills": null,
+     "hits_to_kill": {
+      "n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "one": null,
+      "two": null,
+      "three": null,
+      "four_plus": null
+     },
+     "one_hit_share": null,
+     "one_volley_share": null,
+     "attack_mix": {},
+     "hits_by_mix": {
+      "melee only": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      },
+      "ranged only": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      },
+      "mixed": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      }
+     },
+     "asleep_hits": {
+      "n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "one": null,
+      "two": null,
+      "three": null,
+      "four_plus": null
+     },
+     "woke_hits": {
+      "n": 0,
+      "median": null,
+      "q1": null,
+      "q3": null,
+      "one": null,
+      "two": null,
+      "three": null,
+      "four_plus": null
+     },
+     "first_attack_melee": {
+      "n": 0,
+      "stole_before_kill": null,
+      "killed_no_theft": null
+     },
+     "first_attack_ranged": {
+      "n": 0,
+      "stole_before_kill": null,
+      "killed_no_theft": null
+     },
+     "woke_and_2plus_ranged": {
+      "n": 0,
+      "killed_no_theft": null,
+      "stole_first": null,
+      "hits_median": null
+     }
+    }
+   },
+   "by_dlvl": {
+    "Dlvl 1-4": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 42,
+     "kills_before_theft": 26,
+     "asleep_share": 53.8,
+     "woke_share_of_kills": 46.2,
+     "hits_to_kill": {
+      "n": 26,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 38.5,
+      "two": 42.3,
+      "three": 3.8,
+      "four_plus": 15.4
+     },
+     "one_hit_share": 38.5,
+     "one_volley_share": 46.2,
+     "attack_mix": {
+      "thrown": 31.1,
+      "melee with a weapon (or unknown)": 24.6,
+      "spell": 19.7,
+      "ray": 14.8,
+      "bare-handed melee": 4.9,
+      "pet or other monster": 4.9
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 8,
+       "median": 1.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 62.5,
+       "two": 37.5,
+       "three": 0.0,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 11,
+       "median": 2,
+       "q1": 1,
+       "q3": 2,
+       "one": 45.5,
+       "two": 36.4,
+       "three": 9.1,
+       "four_plus": 9.1
+      },
+      "mixed": {
+       "n": 7,
+       "median": 2,
+       "q1": 2,
+       "q3": 4,
+       "one": 0.0,
+       "two": 57.1,
+       "three": 0.0,
+       "four_plus": 42.9
+      }
+     },
+     "asleep_hits": {
+      "n": 14,
+      "median": 1.0,
+      "q1": 1,
+      "q3": 2,
+      "one": 57.1,
+      "two": 35.7,
+      "three": 7.1,
+      "four_plus": 0.0
+     },
+     "woke_hits": {
+      "n": 12,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 4,
+      "one": 16.7,
+      "two": 50.0,
+      "three": 0.0,
+      "four_plus": 33.3
+     },
+     "first_attack_melee": {
+      "n": 19,
+      "stole_before_kill": 57.9,
+      "killed_no_theft": 36.8
+     },
+     "first_attack_ranged": {
+      "n": 23,
+      "stole_before_kill": 13.0,
+      "killed_no_theft": 78.3
+     },
+     "woke_and_2plus_ranged": {
+      "n": 9,
+      "killed_no_theft": 88.9,
+      "stole_first": 11.1,
+      "hits_median": 3.0
+     }
+    },
+    "Dlvl 5-9": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 111,
+     "kills_before_theft": 70,
+     "asleep_share": 47.1,
+     "woke_share_of_kills": 52.9,
+     "hits_to_kill": {
+      "n": 70,
+      "median": 2.0,
+      "q1": 1,
+      "q3": 3,
+      "one": 38.6,
+      "two": 27.1,
+      "three": 18.6,
+      "four_plus": 15.7
+     },
+     "one_hit_share": 38.6,
+     "one_volley_share": 42.9,
+     "attack_mix": {
+      "thrown": 51.4,
+      "melee with a weapon (or unknown)": 24.9,
+      "bare-handed melee": 7.0,
+      "pet or other monster": 4.9,
+      "spell": 4.9,
+      "ray": 4.3,
+      "wand": 2.7
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 29,
+       "median": 1,
+       "q1": 1,
+       "q3": 2,
+       "one": 72.4,
+       "two": 17.2,
+       "three": 10.3,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 27,
+       "median": 3,
+       "q1": 2,
+       "q3": 3,
+       "one": 18.5,
+       "two": 29.6,
+       "three": 25.9,
+       "four_plus": 25.9
+      },
+      "mixed": {
+       "n": 14,
+       "median": 2.5,
+       "q1": 2,
+       "q3": 3,
+       "one": 7.1,
+       "two": 42.9,
+       "three": 21.4,
+       "four_plus": 28.6
+      }
+     },
+     "asleep_hits": {
+      "n": 33,
+      "median": 1,
+      "q1": 1,
+      "q3": 2,
+      "one": 66.7,
+      "two": 18.2,
+      "three": 3.0,
+      "four_plus": 12.1
+     },
+     "woke_hits": {
+      "n": 37,
+      "median": 3,
+      "q1": 2,
+      "q3": 3,
+      "one": 13.5,
+      "two": 35.1,
+      "three": 32.4,
+      "four_plus": 18.9
+     },
+     "first_attack_melee": {
+      "n": 57,
+      "stole_before_kill": 42.1,
+      "killed_no_theft": 49.1
+     },
+     "first_attack_ranged": {
+      "n": 54,
+      "stole_before_kill": 14.8,
+      "killed_no_theft": 68.5
+     },
+     "woke_and_2plus_ranged": {
+      "n": 24,
+      "killed_no_theft": 75.0,
+      "stole_first": 16.7,
+      "hits_median": 3.0
+     }
+    },
+    "Dlvl 10+": {
+     "stole_before_first_attack": 0,
+     "encounters_attacked": 9,
+     "kills_before_theft": 6,
+     "asleep_share": 33.3,
+     "woke_share_of_kills": 66.7,
+     "hits_to_kill": {
+      "n": 6,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 2,
+      "one": 16.7,
+      "two": 83.3,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "one_hit_share": 16.7,
+     "one_volley_share": 50.0,
+     "attack_mix": {
+      "bare-handed melee": 36.4,
+      "melee with a weapon (or unknown)": 27.3,
+      "wand": 18.2,
+      "thrown": 18.2
+     },
+     "hits_by_mix": {
+      "melee only": {
+       "n": 4,
+       "median": 2.0,
+       "q1": 1,
+       "q3": 2,
+       "one": 25.0,
+       "two": 75.0,
+       "three": 0.0,
+       "four_plus": 0.0
+      },
+      "ranged only": {
+       "n": 2,
+       "median": 2.0,
+       "q1": 2,
+       "q3": 2,
+       "one": 0.0,
+       "two": 100.0,
+       "three": 0.0,
+       "four_plus": 0.0
+      },
+      "mixed": {
+       "n": 0,
+       "median": null,
+       "q1": null,
+       "q3": null,
+       "one": null,
+       "two": null,
+       "three": null,
+       "four_plus": null
+      }
+     },
+     "asleep_hits": {
+      "n": 2,
+      "median": 1.5,
+      "q1": 1,
+      "q3": 1,
+      "one": 50.0,
+      "two": 50.0,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "woke_hits": {
+      "n": 4,
+      "median": 2.0,
+      "q1": 2,
+      "q3": 2,
+      "one": 0.0,
+      "two": 100.0,
+      "three": 0.0,
+      "four_plus": 0.0
+     },
+     "first_attack_melee": {
+      "n": 6,
+      "stole_before_kill": 16.7,
+      "killed_no_theft": 66.7
+     },
+     "first_attack_ranged": {
+      "n": 3,
+      "stole_before_kill": 33.3,
+      "killed_no_theft": 66.7
+     },
+     "woke_and_2plus_ranged": {
+      "n": 1,
+      "killed_no_theft": 100.0,
+      "stole_first": 0.0,
+      "hits_median": 2
+     }
+    }
+   }
+  },
+  "one_hit_chance_percent": {
+   "monster level 2 (2d8 hp, mean 9.0)": {
+    "d4+1": 7.8,
+    "d6+1": 14.6,
+    "d8": 16.4,
+    "d8+2": 31.6,
+    "d8+4": 50.0,
+    "2d6+2": 54.7
+   },
+   "monster level 3 (3d8 hp, mean 13.5)": {
+    "d4+1": 0.7,
+    "d6+1": 2.3,
+    "d8": 3.1,
+    "d8+2": 8.1,
+    "d8+4": 17.0,
+    "2d6+2": 20.1
+   },
+   "monster level 4 (4d8 hp, mean 18.0)": {
+    "d4+1": 0.0,
+    "d6+1": 0.2,
+    "d8": 0.4,
+    "d8+2": 1.4,
+    "d8+4": 3.9,
+    "2d6+2": 5.1
+   }
   }
  },
  "examples": {

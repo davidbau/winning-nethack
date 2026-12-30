@@ -33,8 +33,8 @@ Incidents and theft lines: strong nymph: 186 incidents, 231 lines; ordinary nymp
 | scroll | 24 (7.5%) | 37 (13.4%) |
 | wand | 23 (7.2%) | 22 (7.9%) |
 | food | 16 (5.0%) | 16 (5.8%) |
-| ring | 15 (4.7%) | 14 (5.1%) |
 | potion | 15 (4.7%) | 20 (7.2%) |
+| ring | 15 (4.7%) | 14 (5.1%) |
 | amulet | 11 (3.4%) | 6 (2.2%) |
 | gem | 7 (2.2%) | 12 (4.3%) |
 | spellbook | 2 (0.6%) | 3 (1.1%) |
@@ -458,6 +458,54 @@ Hits the hero had delivered when the encounter ended, by outcome (theft first = 
 | 2 | 35 | 9 | 20.5% |
 | 3 | 14 | 4 | 22.2% |
 | 4+ | 15 | 2 | 11.8% |
+
+## 9. Nymph kills by experience level and depth
+
+Strata use the XL and Dlvl on the status line at the first attack (hit, miss, throw or the killing blow). Kills = hero killed her with no theft first. Melee only, ranged only and mixed refer to the attack lines before the kill (ranged = thrown, fired, spell, wand, ray). First attack melee or ranged = the type of the first attack on her; "stole" = she stole before dying. Encounters where she stole before the first blow are left out of the first-attack comparison (counted in the stole_before_first_attack field of the JSON). Strata with fewer than 20 kills are marked and cannot be read.
+
+C rule: a monster of level L has L d8 hit points (makemon.c); a nymph is level 3 but adj_lev() lowers it by one when the level difficulty is under 3 (Dlvl 1 and 2: level 2, mean 9 hit points) and raises it by one per five levels of difficulty over 3 (Dlvl 8 to 12: level 4, mean 18) and by (XL - 3)/4 when your level is over 3. Chance that one hit does at least her hit points, by damage per hit (weapon die plus Strength and enchantment):
+
+| nymph | d4+1 | d6+1 | d8 | d8+2 | d8+4 | 2d6+2 |
+|---|---|---|---|---|---|---|
+| monster level 2 (2d8 hp, mean 9.0) | 7.8% | 14.6% | 16.4% | 31.6% | 50.0% | 54.7% |
+| monster level 3 (3d8 hp, mean 13.5) | 0.7% | 2.3% | 3.1% | 8.1% | 17.0% | 20.1% |
+| monster level 4 (4d8 hp, mean 18.0) | 0.0% | 0.2% | 0.4% | 1.4% | 3.9% | 5.1% |
+
+A sleeping monster needs no extra damage, only the +2 to hit, so at XL 1 to 3 with a d6 or d8 weapon and a Strength bonus of 0 to 2 a one-hit kill is a minority outcome: about 1 in 6 to 1 in 3 on Dlvl 1 and 2 where she is level 2, and about 1 in 30 to 1 in 12 on Dlvl 3 to 7 where she is level 3.
+
+### strong, experience level
+
+| stratum | attacked | kills before theft | asleep | woke | hits median [q1-q3] | one hit | 1/2/3/4+ hits (%) | one volley | attack mix | hits: melee only / ranged only / mixed (median, n) | stole, first attack melee | stole, first attack ranged | woke and 2+ ranged: killed / stole (n) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| XL 1-4 | 12 | 8 (too few) | 25.0% | 75.0% | 2.0 [2-3] | 12.5% | 12.5/50.0/12.5/25.0 | 12.5% | thrown 46.4%, pet or other monster 28.6%, melee with a weapon (or unknown) 17.9%, bare-handed melee 3.6%, spell 3.6% | 3.5 (2) / 2.0 (4) / 2.0 (2) | 60.0% of 5 | 14.3% of 7 | 66.7% / 0.0% (3) |
+| XL 5-8 | 181 | 133 | 39.8% | 60.2% | 2 [2-3] | 24.8% | 24.8/38.3/24.1/12.8 | 30.8% | thrown 50.7%, melee with a weapon (or unknown) 23.9%, bare-handed melee 12.5%, pet or other monster 7.4%, spell 2.8%, ray 2.6% | 1 (47) / 2 (43) / 3 (43) | 35.7% of 70 | 4.5% of 111 | 73.6% / 5.7% (53) |
+| XL 9-13 | 241 | 208 | 56.2% | 43.8% | 2.0 [1-2] | 42.3% | 42.3/36.1/14.9/6.7 | 54.8% | thrown 40.6%, melee with a weapon (or unknown) 31.8%, bare-handed melee 19.5%, ray 3.9%, pet or other monster 3.2%, wand 0.5%, spell 0.5% | 1.0 (120) / 2 (55) / 2 (31) | 8.8% of 136 | 4.8% of 105 | 82.6% / 6.5% (46) |
+| XL 14+ | 233 | 224 | 71.0% | 29.0% | 1.0 [1-2] | 64.3% | 64.3/27.7/5.4/2.7 | 79.9% | melee with a weapon (or unknown) 45.0%, bare-handed melee 26.0%, thrown 24.8%, ray 3.6%, pet or other monster 0.6% | 1 (175) / 2 (31) / 2.0 (18) | 3.3% of 181 | 0.0% of 52 | 88.2% / 0.0% (17) |
+
+### ordinary, experience level
+
+| stratum | attacked | kills before theft | asleep | woke | hits median [q1-q3] | one hit | 1/2/3/4+ hits (%) | one volley | attack mix | hits: melee only / ranged only / mixed (median, n) | stole, first attack melee | stole, first attack ranged | woke and 2+ ranged: killed / stole (n) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| XL 1-4 | 5 | 3 (too few) | 100.0% | 0.0% | 1 [1-1] | 66.7% | 66.7/33.3/0.0/0.0 | 66.7% | pet or other monster 50.0%, melee with a weapon (or unknown) 33.3%, bare-handed melee 16.7% | 1 (3) / None (0) / None (0) | 33.3% of 3 | 0.0% of 2 | 0.0% / 0.0% (1) |
+| XL 5-8 | 118 | 75 | 49.3% | 50.7% | 2 [1-3] | 36.0% | 36.0/32.0/16.0/16.0 | 40.0% | thrown 48.2%, melee with a weapon (or unknown) 21.1%, spell 10.6%, bare-handed melee 6.5%, ray 6.0%, pet or other monster 4.0%, wand 3.5% | 1 (23) / 2.0 (34) / 2.0 (18) | 49.1% of 53 | 15.4% of 65 | 80.0% / 16.0% (25) |
+| XL 9-13 | 39 | 24 | 37.5% | 62.5% | 2.0 [1-2] | 37.5% | 37.5/41.7/8.3/12.5 | 54.2% | thrown 38.5%, melee with a weapon (or unknown) 38.5%, bare-handed melee 11.5%, ray 9.6%, pet or other monster 1.9% | 1 (15) / 2.0 (6) / 4 (3) | 34.6% of 26 | 15.4% of 13 | 87.5% / 12.5% (8) |
+| XL 14+ | 0 | 0 (too few) | None% | None% | None [None-None] | None% | None/None/None/None | None% |  | None (0) / None (0) / None (0) | None% of 0 | None% of 0 | None% / None% (0) |
+
+### strong, depth
+
+| stratum | attacked | kills before theft | asleep | woke | hits median [q1-q3] | one hit | 1/2/3/4+ hits (%) | one volley | attack mix | hits: melee only / ranged only / mixed (median, n) | stole, first attack melee | stole, first attack ranged | woke and 2+ ranged: killed / stole (n) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dlvl 1-4 | 102 | 86 | 46.5% | 53.5% | 2.0 [1-3] | 39.5% | 39.5/31.4/18.6/10.5 | 51.2% | thrown 39.2%, melee with a weapon (or unknown) 36.1%, bare-handed melee 12.9%, pet or other monster 7.7%, ray 2.6%, spell 1.5% | 1.0 (50) / 2 (23) / 3 (13) | 16.7% of 60 | 7.1% of 42 | 88.9% / 3.7% (27) |
+| Dlvl 5-9 | 278 | 217 | 53.0% | 47.0% | 2 [1-3] | 31.8% | 31.8/39.2/18.4/10.6 | 43.8% | thrown 48.9%, melee with a weapon (or unknown) 24.6%, bare-handed melee 17.6%, pet or other monster 4.0%, ray 2.8%, spell 2.0% | 1.0 (100) / 2.0 (66) / 3 (51) | 22.1% of 131 | 5.4% of 147 | 73.5% / 7.4% (68) |
+| Dlvl 10+ | 268 | 253 | 64.4% | 35.6% | 1 [1-2] | 62.5% | 62.5/27.7/7.5/2.4 | 73.9% | melee with a weapon (or unknown) 41.9%, thrown 26.1%, bare-handed melee 23.5%, ray 4.3%, pet or other monster 3.6%, wand 0.5% | 1 (185) / 2.0 (38) / 2.0 (28) | 3.6% of 192 | 0.0% of 76 | 82.6% / 0.0% (23) |
+
+### ordinary, depth
+
+| stratum | attacked | kills before theft | asleep | woke | hits median [q1-q3] | one hit | 1/2/3/4+ hits (%) | one volley | attack mix | hits: melee only / ranged only / mixed (median, n) | stole, first attack melee | stole, first attack ranged | woke and 2+ ranged: killed / stole (n) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dlvl 1-4 | 42 | 26 | 53.8% | 46.2% | 2.0 [1-2] | 38.5% | 38.5/42.3/3.8/15.4 | 46.2% | thrown 31.1%, melee with a weapon (or unknown) 24.6%, spell 19.7%, ray 14.8%, bare-handed melee 4.9%, pet or other monster 4.9% | 1.0 (8) / 2 (11) / 2 (7) | 57.9% of 19 | 13.0% of 23 | 88.9% / 11.1% (9) |
+| Dlvl 5-9 | 111 | 70 | 47.1% | 52.9% | 2.0 [1-3] | 38.6% | 38.6/27.1/18.6/15.7 | 42.9% | thrown 51.4%, melee with a weapon (or unknown) 24.9%, bare-handed melee 7.0%, pet or other monster 4.9%, spell 4.9%, ray 4.3%, wand 2.7% | 1 (29) / 3 (27) / 2.5 (14) | 42.1% of 57 | 14.8% of 54 | 75.0% / 16.7% (24) |
+| Dlvl 10+ | 9 | 6 (too few) | 33.3% | 66.7% | 2.0 [2-2] | 16.7% | 16.7/83.3/0.0/0.0 | 50.0% | bare-handed melee 36.4%, melee with a weapon (or unknown) 27.3%, wand 18.2%, thrown 18.2% | 2.0 (4) / 2.0 (2) / None (0) | 16.7% of 6 | 33.3% of 3 | 100.0% / 0.0% (1) |
 
 ## What the data cannot answer
 
