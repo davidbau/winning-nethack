@@ -576,6 +576,95 @@ Hostile letters adjacent at the peak, by position:
 | corridor beside the door | 4 or more | 21.7 (7.7 to 36.4); n=23 | 0.0 (0.0 to 0.0); n=7 | strong higher |
 
 
+## Backing into tighter squares during a fight
+
+**Verdict.** Heroes seldom back into a tighter square mid-fight: 7.9% of strong decisions and 6.9% of ordinary ones. Falling HP does not raise the rate (strong above 0.75 HP 7.8%, below 0.33 HP 8.5%; the cells are within each other's intervals or too thin to separate). A bigger crowd raises it a little (strong, full health: 2 hostiles 6.5%, 6+ hostiles 10.1%). A tighter square is within 3 steps in most decisions (strong 72.3%, ordinary 80.8%), so geography is not the limit; where one exists the rate is 9.3% strong, 8.1% ordinary, and a corridor square is within 3 steps in only 12.5% of strong and 27.1% of ordinary decisions. Most retreats are one square, to room floor with fewer open neighbours (a wall or corner) rather than into a doorway or corridor. Retreaters have about 0.2 to 0.3 fewer adjacent hostiles 5 turns later than stayers of the same HP band and crowd size, and the same minimum HP and death rate; this is selection (the hero chooses the moment) and partly mechanical (the hero has moved), so it does not show that retreating works.
+
+Decisions: screens with 2 or more engaged hostile letters within 2 squares and 1 or more adjacent, hero on a room, doorway or stairs square (cave levels left out); n = decisions (strong / ordinary), intervals are account resamples. "Tighter" = the hero's next screen (at most 2 turns later) shows the hero on a square with fewer open neighbours than before. Definitions, the reach test (3 steps on the 9x9 grid the rescan stores on fight screens) and the action order are in the `tools/crowds_retreat.py` docstring.
+
+### Rate of retreat to a tighter square (% of decisions, strong / ordinary)
+
+| HP band \ hostiles within 2 | 2 | 3 | 4-5 | 6+ |
+|---|---|---|---|---|
+| above 0.75 | 6.5 / 5.6; n 21561 / 5451 | 8.1 / 10.7 (strong lower); n 9180 / 1050 | 8.7 / 5.7 (strong higher); n 8540 / 562 | 10.1 / 12.0; n 8927 / 158 |
+| 0.5 to 0.75 | 5.6 / 6.6; n 3579 / 1707 | 7.8 / 10.1; n 1732 / 396 | 9.3 / 11.2; n 1967 / 178 | 8.8 / 9.4; n 3028 / 32 |
+| 0.33 to 0.5 | 7.1 / 7.0; n 875 / 610 | 9.8 / 10.8; n 419 / 148 | 9.0 / 4.8; n 565 / 62 | 9.6 / 0.0 (strong higher); n 1134 / 13 |
+| below 0.33 | 10.5 / 6.6; n 468 / 409 | 9.3 / 8.3; n 183 / 84 | 9.5 / 18.4; n 283 / 38 | 6.3 / 0.0 (strong higher); n 603 / 7 |
+
+### What the hero does next (% of decisions, strong / ordinary)
+
+| decisions | n s/o | stay and fight | tighter square | elsewhere | stairs, item, Elbereth, prayer |
+|---|---|---|---|---|---|
+| all decisions | 63044 / 10905 | 68.7 / 77.2 (strong lower) | 7.9 / 6.9 | 17.3 / 10.4 (strong higher) | 6.1 / 5.4 |
+| HP above 0.75 | 48208 / 7221 | 69.7 / 79.2 (strong lower) | 7.8 / 6.5 (strong higher) | 17.3 / 10.1 (strong higher) | 5.2 / 4.2 |
+| HP 0.5 to 0.75 | 10306 / 2313 | 68.1 / 77.0 (strong lower) | 7.6 / 7.6 | 16.7 / 10.1 (strong higher) | 7.6 / 5.3 |
+| HP 0.33 to 0.5 | 2993 / 833 | 61.4 / 70.1 | 8.8 / 7.4 | 19.3 / 13.0 (strong higher) | 10.5 / 9.5 |
+| HP below 0.33 | 1537 / 538 | 57.8 / 62.6 | 8.5 / 7.6 | 17.0 / 13.0 | 16.7 / 16.7 |
+| hostiles within 2: 2 | 26483 / 8177 | 74.2 / 78.9 (strong lower) | 6.4 / 6.0 | 15.0 / 10.2 (strong higher) | 4.3 / 5.0 |
+| hostiles within 2: 3 | 11514 / 1678 | 69.8 / 71.9 | 8.1 / 10.4 (strong lower) | 16.6 / 11.7 (strong higher) | 5.5 / 6.0 |
+| hostiles within 2: 4-5 | 11355 / 840 | 65.9 / 73.5 (strong lower) | 8.8 / 7.4 | 18.6 / 10.6 (strong higher) | 6.7 / 8.6 |
+| hostiles within 2: 6+ | 13692 / 210 | 59.5 / 71.4 (strong lower) | 9.6 / 10.5 | 21.4 / 10.5 (strong higher) | 9.4 / 7.6 |
+| hero in a doorway | 16362 / 2480 | 73.9 / 77.0 | 7.3 / 10.6 (strong lower) | 12.7 / 7.4 (strong higher) | 6.1 / 5.0 |
+| hero in a room | 46682 / 8425 | 66.9 / 77.3 (strong lower) | 8.1 / 5.8 (strong higher) | 18.9 / 11.3 (strong higher) | 6.1 / 5.6 |
+
+### Is geography the limit? Reachable tighter squares and the retreat rate
+
+|  | strong % | ordinary % | verdict |
+|---|---|---|---|
+| a tighter square within 3 steps (share of decisions) | 72.3 (69.0 to 74.9); n=63044 | 80.8 (76.4 to 84.8); n=10905 | strong lower |
+|   retreat rate among decisions with one | 9.3 (8.9 to 9.9); n=45573 | 8.1 (7.5 to 8.7); n=8815 | strong higher |
+|   retreat rate among decisions without one | 4.0 (3.2 to 5.1); n=17471 | 1.6 (1.2 to 2.1); n=2090 | strong higher |
+| a tighter square 1 step away (share of decisions) | 53.1 (50.3 to 55.3); n=63044 | 60.8 (57.2 to 64.1); n=10905 | strong lower |
+|   retreat rate among decisions with one | 11.9 (11.2 to 12.6); n=33445 | 10.6 (9.9 to 11.3); n=6630 | NOT DIFFERENT |
+|   retreat rate among decisions without one | 3.3 (2.8 to 4.2); n=29599 | 1.1 (0.8 to 1.4); n=4275 | strong higher |
+| a corridor square within 3 steps (share of decisions) | 12.5 (10.6 to 15.0); n=63044 | 27.1 (23.1 to 31.0); n=10905 | strong lower |
+|   retreat rate among decisions with one | 9.9 (9.0 to 10.8); n=7891 | 11.0 (10.0 to 12.3); n=2957 | NOT DIFFERENT |
+|   retreat rate among decisions without one | 7.6 (7.1 to 8.2); n=55153 | 5.3 (4.8 to 5.9); n=7948 | strong higher |
+
+### Retreat rate when a tighter square is within 3 steps (% of decisions, strong / ordinary)
+
+| HP band \ hostiles within 2 | 2 | 3 | 4-5 | 6+ |
+|---|---|---|---|---|
+| above 0.75 | 7.7 / 6.7; n 16872 / 4431 | 9.4 / 12.2; n 7303 / 879 | 9.8 / 6.5 (strong higher); n 6613 / 464 | 13.1 / 14.3; n 5482 / 126 |
+| 0.5 to 0.75 | 7.0 / 8.0; n 2680 / 1357 | 9.1 / 12.1; n 1262 / 323 | 10.6 / 13.8; n 1326 / 138 | 12.0 / 12.5; n 1493 / 16 |
+| 0.33 to 0.5 | 8.5 / 8.3; n 633 / 481 | 11.4 / 14.4; n 289 / 104 | 14.0 / 4.9 (strong higher); n 342 / 41 | 13.3 / 0.0 (strong higher); n 465 / 10 |
+| below 0.33 | 12.3 / 7.1; n 333 / 340 | 8.6 / 9.9; n 128 / 71 | 13.9 / 24.1; n 151 / 29 | 9.0 / 0.0; n 201 / 5 |
+
+### What a retreat looks like
+
+| cohort | retreat decisions | squares moved | open neighbours new (old) | new square is | runs |
+|---|---|---|---|---|---|
+| strong | 4960 | 89% one square, 11% two | mean 4.25 (old 6.12) | 27% to a doorway, 4% to a corridor square, 68% to room floor | 5% are the 2nd or later tighter step in a row |
+| ordinary | 749 | 99% one square, 1% two | mean 3.84 (old 5.69) | 21% to a doorway, 23% to a corridor square, 55% to room floor | 8% are the 2nd or later tighter step in a row |
+
+### Outcome of retreating against staying, matched on HP band and crowd size
+
+Each decision's outcome minus the mean outcome of stayers of its own cohort in its HP band x crowd size cell, averaged over the group (cells with 10 or more stayers). Mean difference with an account-resampled interval. This is selection: a hero retreats after seeing how the fight is going, so a retreat that follows a bad turn looks worse and one that follows a good turn looks better; the matched cell holds HP band and crowd size fixed, not the unseen reason.
+
+| cohort | action | decisions | adjacent hostiles 5 turns later minus now | min HP fraction in the next 20 turns | min HP fraction in the next 20 turns minus HP now | died within 50 turns |
+|---|---|---|---|---|---|---|
+| strong | tighter | 4960 | -0.279 (-0.343 to -0.208); n=4706 | -0.001 (-0.017 to 0.012); n=4960 | -0.000 (-0.013 to 0.01); n=4960 | -0.004 (-0.01 to 0.003); n=4960 |
+| strong | elsewhere | 10917 | 0.180 (0.099 to 0.257); n=10256 | 0.003 (-0.012 to 0.017); n=10917 | 0.004 (-0.009 to 0.016); n=10917 | 0.000 (-0.007 to 0.009); n=10917 |
+| strong | escape | 3837 | -0.131 (-0.235 to -0.045); n=3575 | -0.020 (-0.037 to -0.005); n=3837 | -0.009 (-0.023 to 0.005); n=3837 | 0.027 (0.01 to 0.053); n=3837 |
+| ordinary | tighter | 749 | -0.181 (-0.267 to -0.109); n=686 | 0.003 (-0.021 to 0.028); n=749 | 0.005 (-0.017 to 0.028); n=749 | 0.005 (-0.016 to 0.024); n=749 |
+| ordinary | elsewhere | 1139 | 0.051 (-0.014 to 0.115); n=1017 | 0.005 (-0.015 to 0.026); n=1138 | 0.002 (-0.018 to 0.019); n=1138 | 0.001 (-0.016 to 0.02); n=1138 |
+| ordinary | escape | 594 | -0.085 (-0.202 to 0.02); n=497 | -0.008 (-0.032 to 0.011); n=588 | 0.009 (-0.013 to 0.028); n=588 | -0.020 (-0.039 to 0.001); n=588 |
+
+### Where a crowd starts and where it ends (hero place at the first and the last screen of the crowd, first 30 turns; share of crowds starting in each place)
+
+| start -> end | strong % | ordinary % | verdict |
+|---|---|---|---|
+| room -> room | 91.7 (90.5 to 92.9); n=2245 | 92.7 (90.2 to 95.0); n=522 | NOT DIFFERENT |
+| room -> doorway | 7.5 (6.3 to 8.8); n=2245 | 6.7 (4.7 to 9.0); n=522 | NOT DIFFERENT |
+| room -> corridor | 0.8 (0.5 to 1.1); n=2245 | 0.6 (0.0 to 1.1); n=522 | NOT DIFFERENT |
+| doorway -> room | 28.9 (26.1 to 32.2); n=1156 | 13.2 (8.5 to 18.2); n=204 | strong higher |
+| doorway -> doorway | 70.1 (66.3 to 73.1); n=1156 | 84.8 (78.9 to 89.3); n=204 | strong lower |
+| doorway -> corridor | 1.0 (0.6 to 1.6); n=1156 | 2.0 (0.5 to 3.8); n=204 | NOT DIFFERENT |
+| corridor -> room | 16.9 (11.9 to 22.8); n=124 | 5.1 (0.0 to 10.6); n=59 | strong higher |
+| corridor -> doorway | 5.6 (1.6 to 9.1); n=124 | 8.5 (3.0 to 14.5); n=59 | NOT DIFFERENT |
+| corridor -> corridor | 77.4 (71.5 to 84.0); n=124 | 86.4 (78.1 to 93.7); n=59 | NOT DIFFERENT |
+
+
 ## Caveats
 
 - Recordings are partial and ascender pieces are weighted toward later play: strong crowds are mostly Dlvl 10+ (2,984 of 3,804), ordinary mostly Dlvl 1-9 (801 of 923), so cohort rows pooled over stage mix depth with skill; the stage rows and the by-group rows are the fair comparison.

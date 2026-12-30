@@ -8,7 +8,8 @@ writes them) and gains, in order:
              same level (cells within 2 of the hero at every command wait, within 7 when a monster is in view; monsters and the hero's
              own '@' skipped); ['',''] if never seen
   mon[i][5:7]  the same map's glyph and colour for the square of each monster letter ('' if never seen), added to each 'mon' entry
-  nb[25]     [status conditions joined by spaces, ''] (Blind, Stun, Conf, Hallu, Lev, ...)
+  nb[25]     [status conditions joined by spaces, '']
+  nb[26]     only on fight screens (2 or more monster letters within 2 squares): the 56 squares of the 9x9 ring beyond the 5x5, rows -4..4, columns -4..4 (Blind, Stun, Conf, Hallu, Lev, ...)
 tools/combat_lib.py reads only nb[0:8], so the old analyses read these files unchanged.
 
 usage: crowds_rescan.py LIST OUTDIR SHARD NSHARDS     (LIST: one ttyrec path per line)
@@ -67,7 +68,29 @@ def neighbours_x(ctx):
             else:
                 ring.append([' ', 'default'])
     under = list(sh.get((hx, hy), ('', '')))
-    return base + ring + [under] + [[' '.join(ctx.conds), '']]
+    out = base + ring + [under] + [[' '.join(ctx.conds), '']]
+    # a fight screen (2 or more monster letters within 2 squares): the 56 squares of the 9x9 ring beyond the 5x5 (rows -4..4, columns -4..4)
+    near = 0
+    for dy in range(-2, 3):
+        y = hy + dy
+        if not 1 <= y <= 21: continue
+        for dx in range(-2, 3):
+            x = hx + dx
+            if (dx or dy) and 0 <= x < cs.MAPCOLS:
+                c = buf[y][x].data
+                if c.isalpha() or c in cs.MONCH: near += 1
+    if near >= 2:
+        r4 = []
+        for dy in range(-4, 5):
+            for dx in range(-4, 5):
+                if abs(dx) <= 2 and abs(dy) <= 2: continue
+                x, y = hx + dx, hy + dy
+                if 1 <= y <= 21 and 0 <= x < cs.MAPCOLS:
+                    ch = buf[y][x]; r4.append([ch.data, ch.fg])
+                else:
+                    r4.append([' ', 'default'])
+        out.append(r4)
+    return out
 
 
 cs.monsters = monsters_x
