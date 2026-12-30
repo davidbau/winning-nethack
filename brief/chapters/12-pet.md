@@ -44,4 +44,6 @@ Kill the nymph before she wakes. Strong players kill her before she steals in tw
 
 Gold is different. Strong players get back only about 3 in 10 of the gold a leprechaun takes, however much it was. Keep your gold in a container before you meet one (see [Shops](#shops)).
 
+{{scene:thief-recovery}}
+
 {{scenegroup:pet-wait,pet-buc,pet-steal,pet-between}}
