@@ -1,0 +1,3344 @@
+{
+"abbot": {
+"at": [
+"AT_CLAW",
+"AT_KICK",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"acid blob": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_BLOB",
+"lvl": 1,
+"speed": 3
+},
+"acolyte": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"air elemental": {
+"at": [
+"AT_ENGL"
+],
+"cls": "S_ELEMENTAL",
+"lvl": 8,
+"speed": 36
+},
+"aleax": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_KICK"
+],
+"cls": "S_ANGEL",
+"lvl": 10,
+"speed": 8
+},
+"angel": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_ANGEL",
+"lvl": 14,
+"speed": 10
+},
+"ape": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_YETI",
+"lvl": 4,
+"speed": 12
+},
+"apprentice": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"arch priest": {
+"at": [
+"AT_WEAP",
+"AT_KICK",
+"AT_MAGC",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 25,
+"speed": 15
+},
+"arch-lich": {
+"at": [
+"AT_TUCH",
+"AT_MAGC"
+],
+"cls": "S_LICH",
+"lvl": 25,
+"speed": 9
+},
+"archeologist": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"archon": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_GAZE",
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_ANGEL",
+"lvl": 19,
+"speed": 16
+},
+"ashikaga takauji": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 15,
+"speed": 12
+},
+"asmodeus": {
+"at": [
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_DEMON",
+"lvl": 105,
+"speed": 12
+},
+"attendant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"baalzebub": {
+"at": [
+"AT_BITE",
+"AT_GAZE"
+],
+"cls": "S_DEMON",
+"lvl": 89,
+"speed": 9
+},
+"baby black dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby blue dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby crocodile": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 3,
+"speed": 6
+},
+"baby gold dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby gray dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby green dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby long worm": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_WORM",
+"lvl": 5,
+"speed": 3
+},
+"baby orange dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby purple worm": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_WORM",
+"lvl": 8,
+"speed": 3
+},
+"baby red dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby shimmering dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby silver dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby white dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"baby yellow dragon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DRAGON",
+"lvl": 12,
+"speed": 9
+},
+"balrog": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_DEMON",
+"lvl": 16,
+"speed": 5
+},
+"baluchitherium": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_QUADRUPED",
+"lvl": 14,
+"speed": 12
+},
+"barbarian": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"barbed devil": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_STNG"
+],
+"cls": "S_DEMON",
+"lvl": 8,
+"speed": 12
+},
+"barrow wight": {
+"at": [
+"AT_WEAP",
+"AT_MAGC",
+"AT_CLAW",
+"AT_TUCH"
+],
+"cls": "S_WRAITH",
+"lvl": 3,
+"speed": 12
+},
+"bat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_BAT",
+"lvl": 0,
+"speed": 22
+},
+"beholder": {
+"at": [
+"AT_GAZE",
+"AT_GAZE",
+"AT_GAZE",
+"AT_GAZE",
+"AT_GAZE",
+"AT_BITE"
+],
+"cls": "S_EYE",
+"lvl": 6,
+"speed": 3
+},
+"black dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"black light": {
+"at": [
+"AT_EXPL"
+],
+"cls": "S_LIGHT",
+"lvl": 5,
+"speed": 15
+},
+"black naga": {
+"at": [
+"AT_BITE",
+"AT_SPIT"
+],
+"cls": "S_NAGA",
+"lvl": 8,
+"speed": 14
+},
+"black naga hatchling": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_NAGA",
+"lvl": 3,
+"speed": 10
+},
+"black pudding": {
+"at": [
+"AT_BITE",
+"AT_NONE"
+],
+"cls": "S_PUDDING",
+"lvl": 10,
+"speed": 6
+},
+"black unicorn": {
+"at": [
+"AT_BUTT",
+"AT_KICK"
+],
+"cls": "S_UNICORN",
+"lvl": 4,
+"speed": 24
+},
+"blue dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"blue jelly": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_JELLY",
+"lvl": 4,
+"speed": 0
+},
+"bone devil": {
+"at": [
+"AT_WEAP",
+"AT_STNG"
+],
+"cls": "S_DEMON",
+"lvl": 9,
+"speed": 15
+},
+"brown mold": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_FUNGUS",
+"lvl": 1,
+"speed": 0
+},
+"brown pudding": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_PUDDING",
+"lvl": 5,
+"speed": 3
+},
+"bugbear": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMANOID",
+"lvl": 3,
+"speed": 9
+},
+"captain": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 12,
+"speed": 10
+},
+"carnivorous ape": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_HUGS"
+],
+"cls": "S_YETI",
+"lvl": 6,
+"speed": 12
+},
+"cave spider": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SPIDER",
+"lvl": 1,
+"speed": 12
+},
+"centipede": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SPIDER",
+"lvl": 2,
+"speed": 4
+},
+"cerberus": {
+"at": [
+"AT_BITE",
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 12,
+"speed": 10
+},
+"chameleon": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 6,
+"speed": 5
+},
+"charon": {
+"at": [
+"AT_WEAP",
+"AT_TUCH"
+],
+"cls": "S_HUMAN",
+"lvl": 76,
+"speed": 18
+},
+"chickatrice": {
+"at": [
+"AT_BITE",
+"AT_TUCH",
+"AT_NONE"
+],
+"cls": "S_COCKATRICE",
+"lvl": 4,
+"speed": 4
+},
+"chieftain": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"chromatic dragon": {
+"at": [
+"AT_BREA",
+"AT_MAGC",
+"AT_CLAW",
+"AT_BITE",
+"AT_BITE",
+"AT_STNG"
+],
+"cls": "S_DRAGON",
+"lvl": 16,
+"speed": 12
+},
+"clay golem": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 11,
+"speed": 7
+},
+"cobra": {
+"at": [
+"AT_BITE",
+"AT_SPIT"
+],
+"cls": "S_SNAKE",
+"lvl": 6,
+"speed": 18
+},
+"cockatrice": {
+"at": [
+"AT_BITE",
+"AT_TUCH",
+"AT_NONE"
+],
+"cls": "S_COCKATRICE",
+"lvl": 5,
+"speed": 6
+},
+"couatl": {
+"at": [
+"AT_BITE",
+"AT_BITE",
+"AT_HUGS"
+],
+"cls": "S_ANGEL",
+"lvl": 8,
+"speed": 10
+},
+"coyote": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 1,
+"speed": 12
+},
+"crocodile": {
+"at": [
+"AT_BITE",
+"AT_CLAW"
+],
+"cls": "S_LIZARD",
+"lvl": 6,
+"speed": 9
+},
+"croesus": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"cyclops": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_GIANT",
+"lvl": 18,
+"speed": 12
+},
+"dark one": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 15,
+"speed": 12
+},
+"death": {
+"at": [
+"AT_TUCH",
+"AT_TUCH"
+],
+"cls": "S_DEMON",
+"lvl": 30,
+"speed": 12
+},
+"demilich": {
+"at": [
+"AT_TUCH",
+"AT_MAGC"
+],
+"cls": "S_LICH",
+"lvl": 14,
+"speed": 9
+},
+"demogorgon": {
+"at": [
+"AT_MAGC",
+"AT_STNG",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DEMON",
+"lvl": 106,
+"speed": 15
+},
+"dingo": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 4,
+"speed": 16
+},
+"disenchanter": {
+"at": [
+"AT_CLAW",
+"AT_NONE"
+],
+"cls": "S_RUSTMONST",
+"lvl": 12,
+"speed": 12
+},
+"dispater": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_DEMON",
+"lvl": 78,
+"speed": 15
+},
+"displacer beast": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 12,
+"speed": 12
+},
+"djinni": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_DEMON",
+"lvl": 7,
+"speed": 12
+},
+"dog": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 4,
+"speed": 16
+},
+"doppelganger": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 9,
+"speed": 12
+},
+"dust vortex": {
+"at": [
+"AT_ENGL"
+],
+"cls": "S_VORTEX",
+"lvl": 4,
+"speed": 20
+},
+"dwarf": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMANOID",
+"lvl": 2,
+"speed": 6
+},
+"dwarf mummy": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 5,
+"speed": 10
+},
+"dwarf zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 2,
+"speed": 6
+},
+"earendil": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 12
+},
+"earth elemental": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ELEMENTAL",
+"lvl": 8,
+"speed": 6
+},
+"electric eel": {
+"at": [
+"AT_BITE",
+"AT_TUCH"
+],
+"cls": "S_EEL",
+"lvl": 7,
+"speed": 10
+},
+"elf mummy": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 6,
+"speed": 12
+},
+"elf zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 3,
+"speed": 6
+},
+"elwing": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 12
+},
+"energy vortex": {
+"at": [
+"AT_ENGL",
+"AT_ENGL",
+"AT_NONE"
+],
+"cls": "S_VORTEX",
+"lvl": 6,
+"speed": 20
+},
+"erinys": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_DEMON",
+"lvl": 7,
+"speed": 12
+},
+"ettin": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 10,
+"speed": 12
+},
+"ettin mummy": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 7,
+"speed": 12
+},
+"ettin zombie": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 6,
+"speed": 8
+},
+"famine": {
+"at": [
+"AT_TUCH",
+"AT_TUCH"
+],
+"cls": "S_DEMON",
+"lvl": 30,
+"speed": 12
+},
+"fire ant": {
+"at": [
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_ANT",
+"lvl": 3,
+"speed": 18
+},
+"fire elemental": {
+"at": [
+"AT_CLAW",
+"AT_NONE"
+],
+"cls": "S_ELEMENTAL",
+"lvl": 8,
+"speed": 12
+},
+"fire giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 9,
+"speed": 12
+},
+"fire vortex": {
+"at": [
+"AT_ENGL",
+"AT_NONE"
+],
+"cls": "S_VORTEX",
+"lvl": 8,
+"speed": 22
+},
+"flaming sphere": {
+"at": [
+"AT_EXPL"
+],
+"cls": "S_EYE",
+"lvl": 6,
+"speed": 13
+},
+"flesh golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 9,
+"speed": 8
+},
+"floating eye": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_EYE",
+"lvl": 2,
+"speed": 1
+},
+"fog cloud": {
+"at": [
+"AT_ENGL"
+],
+"cls": "S_VORTEX",
+"lvl": 3,
+"speed": 1
+},
+"forest centaur": {
+"at": [
+"AT_WEAP",
+"AT_KICK"
+],
+"cls": "S_CENTAUR",
+"lvl": 5,
+"speed": 18
+},
+"fox": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 0,
+"speed": 15
+},
+"freezing sphere": {
+"at": [
+"AT_EXPL"
+],
+"cls": "S_EYE",
+"lvl": 6,
+"speed": 13
+},
+"frost giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 10,
+"speed": 12
+},
+"gargoyle": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_GREMLIN",
+"lvl": 6,
+"speed": 10
+},
+"garter snake": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SNAKE",
+"lvl": 1,
+"speed": 8
+},
+"gas spore": {
+"at": [
+"AT_BOOM"
+],
+"cls": "S_EYE",
+"lvl": 1,
+"speed": 3
+},
+"gecko": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 1,
+"speed": 6
+},
+"gelatinous cube": {
+"at": [
+"AT_TUCH",
+"AT_NONE"
+],
+"cls": "S_BLOB",
+"lvl": 6,
+"speed": 6
+},
+"genetic engineer": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_QUANTMECH",
+"lvl": 12,
+"speed": 12
+},
+"geryon": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_STNG"
+],
+"cls": "S_DEMON",
+"lvl": 72,
+"speed": 3
+},
+"ghost": {
+"at": [
+"AT_TUCH"
+],
+"cls": "S_GHOST",
+"lvl": 10,
+"speed": 3
+},
+"ghoul": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 3,
+"speed": 6
+},
+"giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 6,
+"speed": 6
+},
+"giant ant": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_ANT",
+"lvl": 2,
+"speed": 18
+},
+"giant bat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_BAT",
+"lvl": 2,
+"speed": 22
+},
+"giant beetle": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_ANT",
+"lvl": 5,
+"speed": 6
+},
+"giant eel": {
+"at": [
+"AT_BITE",
+"AT_TUCH"
+],
+"cls": "S_EEL",
+"lvl": 5,
+"speed": 9
+},
+"giant mimic": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_MIMIC",
+"lvl": 9,
+"speed": 3
+},
+"giant mummy": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 8,
+"speed": 14
+},
+"giant rat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_RODENT",
+"lvl": 1,
+"speed": 10
+},
+"giant spider": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SPIDER",
+"lvl": 5,
+"speed": 15
+},
+"giant zombie": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 8,
+"speed": 8
+},
+"glass golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 16,
+"speed": 6
+},
+"glass piercer": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_PIERCER",
+"lvl": 7,
+"speed": 1
+},
+"gnome": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GNOME",
+"lvl": 1,
+"speed": 6
+},
+"gnome mummy": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 4,
+"speed": 10
+},
+"gnome zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 1,
+"speed": 6
+},
+"gnomish wizard": {
+"at": [
+"AT_MAGC"
+],
+"cls": "S_GNOME",
+"lvl": 3,
+"speed": 10
+},
+"goblin": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 0,
+"speed": 6
+},
+"goblin king": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_ORC",
+"lvl": 15,
+"speed": 12
+},
+"gold dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"gold golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 5,
+"speed": 9
+},
+"golden naga": {
+"at": [
+"AT_BITE",
+"AT_MAGC"
+],
+"cls": "S_NAGA",
+"lvl": 10,
+"speed": 14
+},
+"golden naga hatchling": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_NAGA",
+"lvl": 3,
+"speed": 10
+},
+"grand master": {
+"at": [
+"AT_CLAW",
+"AT_KICK",
+"AT_MAGC",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 25,
+"speed": 15
+},
+"gray dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"gray ooze": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_PUDDING",
+"lvl": 3,
+"speed": 1
+},
+"gray unicorn": {
+"at": [
+"AT_BUTT",
+"AT_KICK"
+],
+"cls": "S_UNICORN",
+"lvl": 4,
+"speed": 24
+},
+"green dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"green mold": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_FUNGUS",
+"lvl": 1,
+"speed": 0
+},
+"green slime": {
+"at": [
+"AT_TUCH",
+"AT_NONE"
+],
+"cls": "S_PUDDING",
+"lvl": 6,
+"speed": 6
+},
+"green-elf": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"gremlin": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE",
+"AT_CLAW"
+],
+"cls": "S_GREMLIN",
+"lvl": 5,
+"speed": 12
+},
+"grey-elf": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 6,
+"speed": 12
+},
+"grid bug": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_XAN",
+"lvl": 0,
+"speed": 12
+},
+"guard": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 12,
+"speed": 12
+},
+"guardian naga": {
+"at": [
+"AT_SPIT",
+"AT_BITE",
+"AT_TUCH",
+"AT_HUGS"
+],
+"cls": "S_NAGA",
+"lvl": 12,
+"speed": 16
+},
+"guardian naga hatchling": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_NAGA",
+"lvl": 3,
+"speed": 10
+},
+"guide": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"healer": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"hell hound": {
+"at": [
+"AT_BITE",
+"AT_BREA"
+],
+"cls": "S_DOG",
+"lvl": 12,
+"speed": 14
+},
+"hell hound pup": {
+"at": [
+"AT_BITE",
+"AT_BREA"
+],
+"cls": "S_DOG",
+"lvl": 7,
+"speed": 12
+},
+"hezrou": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_DEMON",
+"lvl": 9,
+"speed": 6
+},
+"high-elf": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"hill giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 8,
+"speed": 10
+},
+"hill orc": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 2,
+"speed": 9
+},
+"hippocrates": {
+"at": [
+"AT_WEAP",
+"AT_MAGC",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"hobbit": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMANOID",
+"lvl": 1,
+"speed": 9
+},
+"hobgoblin": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 1,
+"speed": 9
+},
+"homunculus": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_IMP",
+"lvl": 2,
+"speed": 12
+},
+"horned devil": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE",
+"AT_STNG"
+],
+"cls": "S_DEMON",
+"lvl": 6,
+"speed": 9
+},
+"horse": {
+"at": [
+"AT_KICK",
+"AT_BITE"
+],
+"cls": "S_UNICORN",
+"lvl": 5,
+"speed": 20
+},
+"housecat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 4,
+"speed": 16
+},
+"human mummy": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 6,
+"speed": 12
+},
+"human zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 4,
+"speed": 6
+},
+"hunter": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"ice devil": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE",
+"AT_STNG",
+"AT_TUCH"
+],
+"cls": "S_DEMON",
+"lvl": 11,
+"speed": 6
+},
+"ice troll": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_TROLL",
+"lvl": 9,
+"speed": 10
+},
+"ice vortex": {
+"at": [
+"AT_ENGL"
+],
+"cls": "S_VORTEX",
+"lvl": 5,
+"speed": 20
+},
+"iguana": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 2,
+"speed": 6
+},
+"imp": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_IMP",
+"lvl": 3,
+"speed": 12
+},
+"iron golem": {
+"at": [
+"AT_WEAP",
+"AT_BREA"
+],
+"cls": "S_GOLEM",
+"lvl": 18,
+"speed": 6
+},
+"iron piercer": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_PIERCER",
+"lvl": 5,
+"speed": 1
+},
+"ixoth": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_MAGC",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 12
+},
+"jabberwock": {
+"at": [
+"AT_BITE",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_JABBERWOCK",
+"lvl": 15,
+"speed": 12
+},
+"jackal": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 0,
+"speed": 12
+},
+"jaguar": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 4,
+"speed": 15
+},
+"jellyfish": {
+"at": [
+"AT_STNG"
+],
+"cls": "S_EEL",
+"lvl": 3,
+"speed": 3
+},
+"juiblex": {
+"at": [
+"AT_ENGL",
+"AT_SPIT"
+],
+"cls": "S_DEMON",
+"lvl": 50,
+"speed": 3
+},
+"keystone kop": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOP",
+"lvl": 1,
+"speed": 6
+},
+"ki-rin": {
+"at": [
+"AT_KICK",
+"AT_KICK",
+"AT_BUTT",
+"AT_MAGC"
+],
+"cls": "S_ANGEL",
+"lvl": 16,
+"speed": 18
+},
+"killer bee": {
+"at": [
+"AT_STNG"
+],
+"cls": "S_ANT",
+"lvl": 1,
+"speed": 18
+},
+"king arthur": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"kitten": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 2,
+"speed": 18
+},
+"knight": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"kobold": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOBOLD",
+"lvl": 0,
+"speed": 6
+},
+"kobold mummy": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 3,
+"speed": 8
+},
+"kobold shaman": {
+"at": [
+"AT_MAGC"
+],
+"cls": "S_KOBOLD",
+"lvl": 2,
+"speed": 6
+},
+"kobold zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 0,
+"speed": 6
+},
+"kop kaptain": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOP",
+"lvl": 4,
+"speed": 12
+},
+"kop lieutenant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOP",
+"lvl": 3,
+"speed": 10
+},
+"kop sergeant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOP",
+"lvl": 2,
+"speed": 8
+},
+"kraken": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_HUGS",
+"AT_BITE"
+],
+"cls": "S_EEL",
+"lvl": 20,
+"speed": 3
+},
+"large cat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 6,
+"speed": 15
+},
+"large dog": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 6,
+"speed": 15
+},
+"large kobold": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_KOBOLD",
+"lvl": 1,
+"speed": 6
+},
+"large mimic": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MIMIC",
+"lvl": 8,
+"speed": 3
+},
+"leather golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 6,
+"speed": 6
+},
+"lemure": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_IMP",
+"lvl": 3,
+"speed": 3
+},
+"leocrotta": {
+"at": [
+"AT_CLAW",
+"AT_BITE",
+"AT_CLAW"
+],
+"cls": "S_QUADRUPED",
+"lvl": 6,
+"speed": 18
+},
+"leprechaun": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_LEPRECHAUN",
+"lvl": 5,
+"speed": 15
+},
+"lich": {
+"at": [
+"AT_TUCH",
+"AT_MAGC"
+],
+"cls": "S_LICH",
+"lvl": 11,
+"speed": 6
+},
+"lichen": {
+"at": [
+"AT_TUCH"
+],
+"cls": "S_FUNGUS",
+"lvl": 0,
+"speed": 1
+},
+"lieutenant": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 10
+},
+"little dog": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 2,
+"speed": 18
+},
+"lizard": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 5,
+"speed": 6
+},
+"long worm": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_WORM",
+"lvl": 9,
+"speed": 3
+},
+"long worm tail": {
+"at": [],
+"cls": "S_WORM_TAIL",
+"lvl": 0,
+"speed": 0
+},
+"lord carnarvon": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"lord sato": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"lord surtur": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_GIANT",
+"lvl": 15,
+"speed": 12
+},
+"lurker above": {
+"at": [
+"AT_ENGL",
+"AT_ENGL"
+],
+"cls": "S_TRAPPER",
+"lvl": 10,
+"speed": 3
+},
+"lynx": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 5,
+"speed": 15
+},
+"mail daemon": {
+"at": [],
+"cls": "S_DEMON",
+"lvl": 56,
+"speed": 24
+},
+"manes": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_IMP",
+"lvl": 1,
+"speed": 3
+},
+"marilith": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW",
+"AT_CLAW",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DEMON",
+"lvl": 7,
+"speed": 12
+},
+"master assassin": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 15,
+"speed": 12
+},
+"master kaen": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_MAGC",
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 25,
+"speed": 12
+},
+"master lich": {
+"at": [
+"AT_TUCH",
+"AT_MAGC"
+],
+"cls": "S_LICH",
+"lvl": 17,
+"speed": 9
+},
+"master mind flayer": {
+"at": [
+"AT_WEAP",
+"AT_TENT",
+"AT_TENT",
+"AT_TENT",
+"AT_TENT",
+"AT_TENT"
+],
+"cls": "S_HUMANOID",
+"lvl": 13,
+"speed": 12
+},
+"master of thieves": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"mastodon": {
+"at": [
+"AT_BUTT",
+"AT_BUTT"
+],
+"cls": "S_QUADRUPED",
+"lvl": 20,
+"speed": 12
+},
+"medusa": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_GAZE",
+"AT_BITE"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 12
+},
+"mind flayer": {
+"at": [
+"AT_WEAP",
+"AT_TENT",
+"AT_TENT",
+"AT_TENT"
+],
+"cls": "S_HUMANOID",
+"lvl": 9,
+"speed": 12
+},
+"minion of huhetotl": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_MAGC",
+"AT_CLAW"
+],
+"cls": "S_DEMON",
+"lvl": 16,
+"speed": 12
+},
+"minotaur": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BUTT"
+],
+"cls": "S_GIANT",
+"lvl": 15,
+"speed": 15
+},
+"monk": {
+"at": [
+"AT_CLAW",
+"AT_KICK"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"monkey": {
+"at": [
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_YETI",
+"lvl": 2,
+"speed": 12
+},
+"mordor orc": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 3,
+"speed": 5
+},
+"mountain centaur": {
+"at": [
+"AT_WEAP",
+"AT_KICK",
+"AT_KICK"
+],
+"cls": "S_CENTAUR",
+"lvl": 6,
+"speed": 20
+},
+"mountain nymph": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_NYMPH",
+"lvl": 3,
+"speed": 12
+},
+"mumak": {
+"at": [
+"AT_BUTT",
+"AT_BITE"
+],
+"cls": "S_QUADRUPED",
+"lvl": 5,
+"speed": 9
+},
+"nalfeshnee": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE",
+"AT_MAGC"
+],
+"cls": "S_DEMON",
+"lvl": 11,
+"speed": 9
+},
+"nalzok": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_MAGC",
+"AT_CLAW"
+],
+"cls": "S_DEMON",
+"lvl": 16,
+"speed": 12
+},
+"nazgul": {
+"at": [
+"AT_WEAP",
+"AT_BREA"
+],
+"cls": "S_WRAITH",
+"lvl": 13,
+"speed": 12
+},
+"neanderthal": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"neferet the green": {
+"at": [
+"AT_WEAP",
+"AT_MAGC",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"newt": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_LIZARD",
+"lvl": 0,
+"speed": 6
+},
+"ninja": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"norn": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"nurse": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 11,
+"speed": 6
+},
+"ochre jelly": {
+"at": [
+"AT_ENGL",
+"AT_NONE"
+],
+"cls": "S_JELLY",
+"lvl": 6,
+"speed": 3
+},
+"ogre": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_OGRE",
+"lvl": 5,
+"speed": 10
+},
+"olog-hai": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_TROLL",
+"lvl": 13,
+"speed": 12
+},
+"oracle": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_HUMAN",
+"lvl": 12,
+"speed": 0
+},
+"orange dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"orc": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 1,
+"speed": 9
+},
+"orc mummy": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MUMMY",
+"lvl": 5,
+"speed": 10
+},
+"orc shaman": {
+"at": [
+"AT_MAGC"
+],
+"cls": "S_ORC",
+"lvl": 3,
+"speed": 9
+},
+"orc zombie": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ZOMBIE",
+"lvl": 2,
+"speed": 6
+},
+"orc-captain": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 5,
+"speed": 5
+},
+"orcus": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_CLAW",
+"AT_MAGC",
+"AT_STNG"
+],
+"cls": "S_DEMON",
+"lvl": 66,
+"speed": 9
+},
+"orion": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"owlbear": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_HUGS"
+],
+"cls": "S_YETI",
+"lvl": 5,
+"speed": 12
+},
+"page": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"panther": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 5,
+"speed": 15
+},
+"paper golem": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 3,
+"speed": 12
+},
+"pelias": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"pestilence": {
+"at": [
+"AT_TUCH",
+"AT_TUCH"
+],
+"cls": "S_DEMON",
+"lvl": 30,
+"speed": 12
+},
+"piranha": {
+"at": [
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_EEL",
+"lvl": 5,
+"speed": 18
+},
+"pit fiend": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_HUGS"
+],
+"cls": "S_DEMON",
+"lvl": 13,
+"speed": 6
+},
+"pit viper": {
+"at": [
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_SNAKE",
+"lvl": 6,
+"speed": 15
+},
+"plains centaur": {
+"at": [
+"AT_WEAP",
+"AT_KICK"
+],
+"cls": "S_CENTAUR",
+"lvl": 4,
+"speed": 18
+},
+"pony": {
+"at": [
+"AT_KICK",
+"AT_BITE"
+],
+"cls": "S_UNICORN",
+"lvl": 3,
+"speed": 16
+},
+"prisoner": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 12,
+"speed": 12
+},
+"purple worm": {
+"at": [
+"AT_BITE",
+"AT_ENGL"
+],
+"cls": "S_WORM",
+"lvl": 15,
+"speed": 9
+},
+"pyrolisk": {
+"at": [
+"AT_GAZE",
+"AT_BITE"
+],
+"cls": "S_COCKATRICE",
+"lvl": 6,
+"speed": 6
+},
+"python": {
+"at": [
+"AT_BITE",
+"AT_TUCH",
+"AT_HUGS",
+"AT_HUGS"
+],
+"cls": "S_SNAKE",
+"lvl": 6,
+"speed": 3
+},
+"quantum mechanic": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_QUANTMECH",
+"lvl": 7,
+"speed": 12
+},
+"quasit": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_IMP",
+"lvl": 3,
+"speed": 15
+},
+"queen bee": {
+"at": [
+"AT_STNG"
+],
+"cls": "S_ANT",
+"lvl": 9,
+"speed": 24
+},
+"quivering blob": {
+"at": [
+"AT_TUCH"
+],
+"cls": "S_BLOB",
+"lvl": 5,
+"speed": 1
+},
+"rabid rat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_RODENT",
+"lvl": 2,
+"speed": 12
+},
+"ranger": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"raven": {
+"at": [
+"AT_BITE",
+"AT_CLAW"
+],
+"cls": "S_BAT",
+"lvl": 4,
+"speed": 20
+},
+"red dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"red mold": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_FUNGUS",
+"lvl": 1,
+"speed": 0
+},
+"red naga": {
+"at": [
+"AT_BITE",
+"AT_BREA"
+],
+"cls": "S_NAGA",
+"lvl": 6,
+"speed": 12
+},
+"red naga hatchling": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_NAGA",
+"lvl": 3,
+"speed": 10
+},
+"rock mole": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_RODENT",
+"lvl": 3,
+"speed": 3
+},
+"rock piercer": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_PIERCER",
+"lvl": 3,
+"speed": 1
+},
+"rock troll": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_TROLL",
+"lvl": 9,
+"speed": 12
+},
+"rogue": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"rope golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_HUGS"
+],
+"cls": "S_GOLEM",
+"lvl": 4,
+"speed": 9
+},
+"roshi": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"rothe": {
+"at": [
+"AT_CLAW",
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_QUADRUPED",
+"lvl": 2,
+"speed": 9
+},
+"rust monster": {
+"at": [
+"AT_TUCH",
+"AT_TUCH",
+"AT_NONE"
+],
+"cls": "S_RUSTMONST",
+"lvl": 5,
+"speed": 18
+},
+"salamander": {
+"at": [
+"AT_WEAP",
+"AT_TUCH",
+"AT_HUGS",
+"AT_HUGS"
+],
+"cls": "S_LIZARD",
+"lvl": 8,
+"speed": 12
+},
+"samurai": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"sandestin": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_DEMON",
+"lvl": 13,
+"speed": 12
+},
+"sasquatch": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_KICK"
+],
+"cls": "S_YETI",
+"lvl": 7,
+"speed": 15
+},
+"scorpion": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_STNG"
+],
+"cls": "S_SPIDER",
+"lvl": 5,
+"speed": 15
+},
+"scorpius": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_STNG"
+],
+"cls": "S_SPIDER",
+"lvl": 15,
+"speed": 12
+},
+"sergeant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 8,
+"speed": 10
+},
+"sewer rat": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_RODENT",
+"lvl": 0,
+"speed": 12
+},
+"shade": {
+"at": [
+"AT_TUCH",
+"AT_TUCH"
+],
+"cls": "S_GHOST",
+"lvl": 12,
+"speed": 10
+},
+"shaman karnov": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"shark": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_EEL",
+"lvl": 7,
+"speed": 12
+},
+"shimmering dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"shocking sphere": {
+"at": [
+"AT_EXPL"
+],
+"cls": "S_EYE",
+"lvl": 6,
+"speed": 13
+},
+"shopkeeper": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 12,
+"speed": 16
+},
+"shrieker": {
+"at": [],
+"cls": "S_FUNGUS",
+"lvl": 3,
+"speed": 1
+},
+"silver dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"skeleton": {
+"at": [
+"AT_WEAP",
+"AT_TUCH"
+],
+"cls": "S_ZOMBIE",
+"lvl": 12,
+"speed": 8
+},
+"small mimic": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_MIMIC",
+"lvl": 7,
+"speed": 3
+},
+"snake": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SNAKE",
+"lvl": 4,
+"speed": 15
+},
+"soldier": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 6,
+"speed": 10
+},
+"soldier ant": {
+"at": [
+"AT_BITE",
+"AT_STNG"
+],
+"cls": "S_ANT",
+"lvl": 3,
+"speed": 18
+},
+"spotted jelly": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_JELLY",
+"lvl": 5,
+"speed": 0
+},
+"stalker": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ELEMENTAL",
+"lvl": 8,
+"speed": 12
+},
+"steam vortex": {
+"at": [
+"AT_ENGL"
+],
+"cls": "S_VORTEX",
+"lvl": 7,
+"speed": 22
+},
+"stone giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 6,
+"speed": 6
+},
+"stone golem": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 14,
+"speed": 6
+},
+"storm giant": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_GIANT",
+"lvl": 16,
+"speed": 12
+},
+"straw golem": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 3,
+"speed": 12
+},
+"student": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"tengu": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_IMP",
+"lvl": 6,
+"speed": 13
+},
+"thoth amon": {
+"at": [
+"AT_WEAP",
+"AT_MAGC",
+"AT_MAGC",
+"AT_CLAW"
+],
+"cls": "S_HUMAN",
+"lvl": 16,
+"speed": 12
+},
+"thug": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"tiger": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_FELINE",
+"lvl": 6,
+"speed": 12
+},
+"titan": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_GIANT",
+"lvl": 16,
+"speed": 18
+},
+"titanothere": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_QUADRUPED",
+"lvl": 12,
+"speed": 12
+},
+"tourist": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"trapper": {
+"at": [
+"AT_ENGL",
+"AT_ENGL"
+],
+"cls": "S_TRAPPER",
+"lvl": 12,
+"speed": 3
+},
+"troll": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_TROLL",
+"lvl": 7,
+"speed": 12
+},
+"twoflower": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 20,
+"speed": 15
+},
+"umber hulk": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE",
+"AT_GAZE"
+],
+"cls": "S_UMBER",
+"lvl": 9,
+"speed": 6
+},
+"uruk-hai": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_ORC",
+"lvl": 3,
+"speed": 7
+},
+"valkyrie": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"vampire": {
+"at": [
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_VAMPIRE",
+"lvl": 10,
+"speed": 12
+},
+"vampire bat": {
+"at": [
+"AT_BITE",
+"AT_BITE"
+],
+"cls": "S_BAT",
+"lvl": 5,
+"speed": 20
+},
+"vampire mage": {
+"at": [
+"AT_CLAW",
+"AT_BITE",
+"AT_MAGC"
+],
+"cls": "S_VAMPIRE",
+"lvl": 20,
+"speed": 14
+},
+"violet fungus": {
+"at": [
+"AT_TUCH",
+"AT_TUCH"
+],
+"cls": "S_FUNGUS",
+"lvl": 3,
+"speed": 1
+},
+"vlad the impaler": {
+"at": [
+"AT_WEAP",
+"AT_BITE"
+],
+"cls": "S_VAMPIRE",
+"lvl": 28,
+"speed": 26
+},
+"vorpal jabberwock": {
+"at": [
+"AT_BITE",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_JABBERWOCK",
+"lvl": 20,
+"speed": 12
+},
+"vrock": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_DEMON",
+"lvl": 8,
+"speed": 12
+},
+"warg": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 7,
+"speed": 12
+},
+"warhorse": {
+"at": [
+"AT_KICK",
+"AT_BITE"
+],
+"cls": "S_UNICORN",
+"lvl": 7,
+"speed": 24
+},
+"warrior": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"watch captain": {
+"at": [
+"AT_WEAP",
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 10
+},
+"watchman": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 6,
+"speed": 10
+},
+"water demon": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_DEMON",
+"lvl": 8,
+"speed": 12
+},
+"water elemental": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_ELEMENTAL",
+"lvl": 8,
+"speed": 5
+},
+"water moccasin": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_SNAKE",
+"lvl": 4,
+"speed": 15
+},
+"water nymph": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_NYMPH",
+"lvl": 3,
+"speed": 12
+},
+"water troll": {
+"at": [
+"AT_WEAP",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_TROLL",
+"lvl": 11,
+"speed": 14
+},
+"werejackal": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 2,
+"speed": 12
+},
+"wererat": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 2,
+"speed": 12
+},
+"werewolf": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 5,
+"speed": 12
+},
+"white dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"white unicorn": {
+"at": [
+"AT_BUTT",
+"AT_KICK"
+],
+"cls": "S_UNICORN",
+"lvl": 4,
+"speed": 24
+},
+"winged gargoyle": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_GREMLIN",
+"lvl": 9,
+"speed": 15
+},
+"winter wolf": {
+"at": [
+"AT_BITE",
+"AT_BREA"
+],
+"cls": "S_DOG",
+"lvl": 7,
+"speed": 12
+},
+"winter wolf cub": {
+"at": [
+"AT_BITE",
+"AT_BREA"
+],
+"cls": "S_DOG",
+"lvl": 5,
+"speed": 12
+},
+"wizard": {
+"at": [
+"AT_WEAP",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 10,
+"speed": 12
+},
+"wizard of yendor": {
+"at": [
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_HUMAN",
+"lvl": 30,
+"speed": 12
+},
+"wolf": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_DOG",
+"lvl": 5,
+"speed": 12
+},
+"wood golem": {
+"at": [
+"AT_CLAW"
+],
+"cls": "S_GOLEM",
+"lvl": 7,
+"speed": 3
+},
+"wood nymph": {
+"at": [
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_NYMPH",
+"lvl": 3,
+"speed": 12
+},
+"woodchuck": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_RODENT",
+"lvl": 3,
+"speed": 3
+},
+"woodland-elf": {
+"at": [
+"AT_WEAP"
+],
+"cls": "S_HUMAN",
+"lvl": 4,
+"speed": 12
+},
+"wraith": {
+"at": [
+"AT_TUCH"
+],
+"cls": "S_WRAITH",
+"lvl": 6,
+"speed": 12
+},
+"wumpus": {
+"at": [
+"AT_BITE"
+],
+"cls": "S_QUADRUPED",
+"lvl": 8,
+"speed": 3
+},
+"xan": {
+"at": [
+"AT_STNG"
+],
+"cls": "S_XAN",
+"lvl": 7,
+"speed": 18
+},
+"xorn": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_XORN",
+"lvl": 8,
+"speed": 9
+},
+"yeenoghu": {
+"at": [
+"AT_WEAP",
+"AT_WEAP",
+"AT_CLAW",
+"AT_MAGC"
+],
+"cls": "S_DEMON",
+"lvl": 56,
+"speed": 18
+},
+"yellow dragon": {
+"at": [
+"AT_BREA",
+"AT_BITE",
+"AT_CLAW",
+"AT_CLAW"
+],
+"cls": "S_DRAGON",
+"lvl": 15,
+"speed": 9
+},
+"yellow light": {
+"at": [
+"AT_EXPL"
+],
+"cls": "S_LIGHT",
+"lvl": 3,
+"speed": 15
+},
+"yellow mold": {
+"at": [
+"AT_NONE"
+],
+"cls": "S_FUNGUS",
+"lvl": 1,
+"speed": 0
+},
+"yeti": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_YETI",
+"lvl": 5,
+"speed": 15
+},
+"zruty": {
+"at": [
+"AT_CLAW",
+"AT_CLAW",
+"AT_BITE"
+],
+"cls": "S_ZRUTY",
+"lvl": 9,
+"speed": 8
+}
+}
