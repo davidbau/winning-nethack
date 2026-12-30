@@ -1,4 +1,4 @@
-## The dungeon {#the-dungeon}
+## The Mazes of Menace {#the-dungeon}
 
 <!-- audit
 2026-12-26 sources and checks:

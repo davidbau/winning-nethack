@@ -858,7 +858,7 @@ The horn can also clear hallucination, vomiting, confusion, stun and deafness. N
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
 
-## The dungeon {#the-dungeon}
+## The Mazes of Menace {#the-dungeon}
 
 <!-- audit
 2026-12-26 sources and checks:
