@@ -1,0 +1,343 @@
+{
+ "strong (ascended + near)": {
+  "n": 463,
+  "sources": {
+   "wand": 187,
+   "none": 74,
+   "carried": 86,
+   "dwarf": 53,
+   "start": 26,
+   "floor": 37
+  },
+  "exact_sources": {
+   "dwarf": 49,
+   "wand": 28,
+   "start": 26,
+   "floor": 23
+  },
+  "dwarf_place": {
+   "below Minetown": 2,
+   "Minetown": 5,
+   "Mines level 2": 12,
+   "Mines level 1": 26,
+   "main dungeon": 7,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 1
+  },
+  "floor_place": {
+   "main dungeon": 23,
+   "Minetown": 2,
+   "Mines level 1": 7,
+   "below Minetown": 1,
+   "Mines level 2": 2,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 1,
+   "unknown": 1
+  },
+  "decided": 303,
+  "mines_dwarf": 46,
+  "mines_any": 59,
+  "mines_level": {
+   "below Minetown": 3,
+   "Minetown": 7,
+   "Mines level 2": 14,
+   "Mines level 1": 33,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 2
+  },
+  "dig_5000": {
+   "ok": 167,
+   "dug": 32,
+   "first_in_mines": 5,
+   "any_in_mines": 9,
+   "delay_median": 410
+  },
+  "dig_20000": {
+   "ok": 111,
+   "dug": 27,
+   "first_in_mines": 2,
+   "any_in_mines": 4,
+   "delay_median": 410
+  },
+  "vault": {
+   "pick_games": 239,
+   "heist_games": 37,
+   "after_pick": 32,
+   "dug_in": 16
+  }
+ },
+ "ascended": {
+  "n": 231,
+  "sources": {
+   "wand": 106,
+   "none": 23,
+   "start": 16,
+   "dwarf": 26,
+   "carried": 43,
+   "floor": 17
+  },
+  "exact_sources": {
+   "wand": 17,
+   "start": 16,
+   "dwarf": 24,
+   "floor": 11
+  },
+  "dwarf_place": {
+   "Mines level 2": 7,
+   "Mines level 1": 14,
+   "below Minetown": 1,
+   "main dungeon": 2,
+   "Minetown": 2
+  },
+  "floor_place": {
+   "Mines level 1": 4,
+   "main dungeon": 11,
+   "Minetown": 1,
+   "Mines level 2": 1
+  },
+  "decided": 165,
+  "mines_dwarf": 24,
+  "mines_any": 30,
+  "mines_level": {
+   "Mines level 2": 8,
+   "Mines level 1": 18,
+   "Minetown": 3,
+   "below Minetown": 1
+  },
+  "dig_5000": {
+   "ok": 97,
+   "dug": 15,
+   "first_in_mines": 2,
+   "any_in_mines": 4,
+   "delay_median": 288
+  },
+  "dig_20000": {
+   "ok": 64,
+   "dug": 15,
+   "first_in_mines": 1,
+   "any_in_mines": 3,
+   "delay_median": 633
+  },
+  "vault": {
+   "pick_games": 138,
+   "heist_games": 19,
+   "after_pick": 15,
+   "dug_in": 7
+  }
+ },
+ "near-ascended": {
+  "n": 232,
+  "sources": {
+   "wand": 81,
+   "none": 51,
+   "carried": 43,
+   "dwarf": 27,
+   "start": 10,
+   "floor": 20
+  },
+  "exact_sources": {
+   "dwarf": 25,
+   "wand": 11,
+   "start": 10,
+   "floor": 12
+  },
+  "dwarf_place": {
+   "below Minetown": 1,
+   "Minetown": 3,
+   "Mines level 1": 12,
+   "main dungeon": 5,
+   "Mines level 2": 5,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 1
+  },
+  "floor_place": {
+   "main dungeon": 12,
+   "Minetown": 1,
+   "Mines level 1": 3,
+   "below Minetown": 1,
+   "Mines level 2": 1,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 1,
+   "unknown": 1
+  },
+  "decided": 138,
+  "mines_dwarf": 22,
+  "mines_any": 29,
+  "mines_level": {
+   "below Minetown": 2,
+   "Minetown": 4,
+   "Mines level 1": 15,
+   "Mines level 2": 6,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 2
+  },
+  "dig_5000": {
+   "ok": 70,
+   "dug": 17,
+   "first_in_mines": 3,
+   "any_in_mines": 5,
+   "delay_median": 432.5
+  },
+  "dig_20000": {
+   "ok": 47,
+   "dug": 12,
+   "first_in_mines": 1,
+   "any_in_mines": 1,
+   "delay_median": 334.5
+  },
+  "vault": {
+   "pick_games": 101,
+   "heist_games": 18,
+   "after_pick": 17,
+   "dug_in": 9
+  }
+ },
+ "ordinary": {
+  "n": 279,
+  "sources": {
+   "none": 93,
+   "carried": 55,
+   "floor": 23,
+   "start": 19,
+   "dwarf": 52,
+   "wand": 33,
+   "shop": 4
+  },
+  "exact_sources": {
+   "floor": 16,
+   "start": 19,
+   "dwarf": 49,
+   "wand": 28,
+   "shop": 4
+  },
+  "dwarf_place": {
+   "Mines level 2": 13,
+   "Mines level 1": 12,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 10,
+   "main dungeon": 12,
+   "Minetown": 3,
+   "below Minetown": 2
+  },
+  "floor_place": {
+   "main dungeon": 10,
+   "Mines level 1": 5,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 3,
+   "Minetown": 1,
+   "Mines level 2": 4
+  },
+  "decided": 131,
+  "mines_dwarf": 40,
+  "mines_any": 53,
+  "mines_level": {
+   "Mines level 2": 17,
+   "Mines level 1": 17,
+   "Mines level 3 or deeper, above or at Minetown (Minetown level not seen)": 13,
+   "Minetown": 4,
+   "below Minetown": 2
+  },
+  "dig_5000": {
+   "ok": 70,
+   "dug": 5,
+   "first_in_mines": 3,
+   "any_in_mines": 3,
+   "delay_median": 3218
+  },
+  "dig_20000": {
+   "ok": 59,
+   "dug": 4,
+   "first_in_mines": 2,
+   "any_in_mines": 2,
+   "delay_median": 1703.5
+  }
+ },
+ "end_ascended": {
+  "n": 335,
+  "any": 264,
+  "pick": 83
+ },
+ "end_near": {
+  "n": 370,
+  "any": 344,
+  "pick": 220
+ },
+ "not_mines": {
+  "n": 404,
+  "of": 463,
+  "parts": {
+   "wand": 187,
+   "none seen": 74,
+   "carried": 86,
+   "start": 26,
+   "floor outside the Mines": 24,
+   "dwarf outside the Mines": 7
+  },
+  "ever": {
+   "pick-axe or mattock at some point (seen, or in the final inventory)": 315,
+   "any digging tool at some point (adds wands)": 375,
+   "no digging tool seen, none in the final inventory (dumplog games only)": 6,
+   "no digging tool seen, no dumplog to check": 23
+  }
+ },
+ "gnome_cue": {
+  "tp": 698,
+  "fn": 701,
+  "fp": 933,
+  "tn": 6026
+ },
+ "window": {
+  "3000": {
+   "ascended": {
+    "n": 59,
+    "has": 39,
+    "mines": 17,
+    "start": 5
+   },
+   "near-ascended": {
+    "n": 56,
+    "has": 31,
+    "mines": 17,
+    "start": 3
+   },
+   "ordinary": {
+    "n": 140,
+    "has": 69,
+    "mines": 23,
+    "start": 11
+   }
+  },
+  "5000": {
+   "ascended": {
+    "n": 49,
+    "has": 41,
+    "mines": 17,
+    "start": 5
+   },
+   "near-ascended": {
+    "n": 45,
+    "has": 36,
+    "mines": 18,
+    "start": 3
+   },
+   "ordinary": {
+    "n": 108,
+    "has": 82,
+    "mines": 30,
+    "start": 6
+   }
+  },
+  "10000": {
+   "ascended": {
+    "n": 29,
+    "has": 25,
+    "mines": 11,
+    "start": 3
+   },
+   "near-ascended": {
+    "n": 18,
+    "has": 17,
+    "mines": 9,
+    "start": 2
+   },
+   "ordinary": {
+    "n": 13,
+    "has": 11,
+    "mines": 5,
+    "start": 0
+   }
+  }
+ }
+}
