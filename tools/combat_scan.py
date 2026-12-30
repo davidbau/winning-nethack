@@ -16,6 +16,11 @@ waits for a key:
                                 [[char, fg], ...] (terrain where the hero might step: '#' corridor, brown '|' '-' door)
   {"k":"L","t","from","to","h"}  a change of Dlvl (or other location label)
   {"k":"W","t","w"}             a window title seen (spell menu, farlook, travel)
+  {"k":"I","t","title","pr","items"}  a menu or list drawn on the right of the screen with "x - name" lines
+                                (inventory, the "?" list at an item prompt, spell menu, pickup menus): title = its
+                                first line, pr = the prompt on the top line when it was drawn, items = [[letter, text]].
+                                Added for tools/combat_actions_scan.py; older readers ignore it.
+  m records also carry "pw" (the Pw on the status line).
 
 A sample is taken when a ttyrec record ends with the cursor on an '@' in the map area and the turn counter or
 the hero's square changed since the last sample.  In tty the cursor rests on the hero while the game waits for a
@@ -38,6 +43,7 @@ MORE = re.compile(r'\s*--More--\s*')
 WINDOWS = {'cast': 'Choose which spell to cast', 'farlook': 'Pick an object', 'travel': 'Where do you want to travel to?',
            'enhance': 'Pick a skill to advance', 'pray_conf': 'Are you sure you want to pray?'}
 MONCH = set('&;\':@I')
+MENU_ITEM = re.compile(r'(?:^|\s)([a-zA-Z$#]) - (\S.*?)\s*$')
 
 
 def monsters(ctx, rad=RAD):
@@ -88,6 +94,7 @@ def process(path, outdir):
     last_had_mon = False
     n_samples = 0
     present = {k: False for k in WINDOWS}
+    last_menu = None
     for ts, chunk in ee.records(path):
         ctx.stream.feed(chunk)
         dirty = ctx.screen.dirty
@@ -95,6 +102,19 @@ def process(path, outdir):
             if ctx.find_status(dirty): ctx.status()
         elif any(ctx.srow - 2 <= r_ <= ctx.srow for r_ in dirty):
             ctx.status()
+        if len(dirty) >= 3:
+            ml = [ctx.line(r) for r in sorted(dirty) if r < rows]
+            items = []
+            for ln in ml:
+                mi = MENU_ITEM.search(ln)
+                if mi: items.append([mi.group(1), mi.group(2)])
+            if len(items) >= 2 and items != last_menu and ctx.T is not None:
+                last_menu = items
+                first = ml[0]
+                col = min(MENU_ITEM.search(l).start() for l in ml if MENU_ITEM.search(l))
+                title = '' if MENU_ITEM.search(first) else first[col:].strip()
+                out.append({'k': 'I', 't': ctx.T, 'title': title, 'pr': lastrow0_raw if 'What do you want' in lastrow0_raw else '',
+                            'items': items})
         if dirty:
             text = '\n'.join(ctx.line(r) for r in dirty if r < rows)
             for k, s_ in WINDOWS.items():
@@ -128,7 +148,7 @@ def process(path, outdir):
                 else:
                     ctx.find_hero()
                     rec = {'k': 'm', 't': ctx.T, 'x': txt, 'hp': ctx.hp, 'mhp': ctx.mhp, 'xl': ctx.xl, 'd': ctx.dlvl,
-                           'h': list(ctx.hero) if ctx.hero else None}
+                           'pw': ctx.pw, 'h': list(ctx.hero) if ctx.hero else None}
                     out.append(rec); pend = (txt, rec)
                 lastrow0 = txt
                 if pend: pend = (pend[1]['x'], pend[1])
