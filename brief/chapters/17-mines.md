@@ -28,7 +28,7 @@ A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine ca
 
 ### A pick-axe from the dwarves {#a-pickaxe-from-the-dwarves}
 
-Only the Archeologist starts with a pick-axe, but more than a third of the dwarves in the Gnomish Mines carry a pick-axe or a dwarvish mattock. They let you:
+Only the Archeologist starts with a pick-axe, but more than a third of the dwarves in the Gnomish Mines carry a pick-axe or a dwarvish mattock. By turn 5,000, 80% of strong players have a digging tool, and almost half took it in the Mines, mostly from a dwarf on the first two levels. A digging tool lets you:
 
 - dig down for a fast descent and an escape from a bad fight (apply, direction `>`);
 - dig through walls to shortcut a level;
@@ -77,6 +77,10 @@ priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusiv
 Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
 
 Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
+
+Three in four strong players buy protection on a later visit, not their first. They return a median of about 6,500 turns after first arriving in Minetown, at about experience level 9. Their gold is mostly ordinary: 37% floor piles, 22% monster drops, 13% gems sold to shopkeepers and 15% from a vault. They wait for the gold, not for the level.
+
+<!-- 2026-12-30 data/digtool-summary.md (tools/digtool_scan.py; 94 strong games recorded from the start: 82% have a digging tool by turn 5,000, 45% of those picked up in the Mines, 56% of Mines pick-ups on Mines level 1 and 24% on level 2, 10% Archeologist starts, wands about 22%). data/ordering-summary.md section 1 (43 strong games where the first purchase is seen from the start: 26% bought on the first Minetown visit, 74% on a later visit; median 6,500 turns after first arrival, quartiles 1,000 to 14,200; XL 9). data/protgold-summary.md (tools/protgold_scan.py, 42 games: floor gold 37%, monster drops 22%, vault 15%, selling 13%; gold first covers the price at about XL 9, a median 717 turns before the offer: they wait for gold). -->
 
 ### Mines' End: where the luckstone hides {#mines-end}
 
