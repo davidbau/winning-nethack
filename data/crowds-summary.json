@@ -1,0 +1,8708 @@
+{
+ "meta": {
+  "pieces_strong": 868,
+  "pieces_ordinary": 515,
+  "accounts_strong": 186,
+  "accounts_ordinary": 186,
+  "crowds_strong": 3804,
+  "crowds_ordinary": 923,
+  "observed_turns_strong": 3005047,
+  "observed_turns_ordinary": 2582129,
+  "errors": 0,
+  "dropped_as_endgame": {
+   "crowds": 1442,
+   "fights": 672,
+   "elbereth": 0,
+   "decisions": 17587
+  }
+ },
+ "source_checks": {
+  "Elbereth scares (onscary)": "nethack-c/upstream/src/monmove.c:241-302. Humans (S_HUMAN, so @) and unique monsters ignore magical scaring at monmove.c:259-261; shopkeepers in their shop and priests in their temple at 266-268; the Elbereth rule itself (sengr_at strict, hero on the square, not shopkeeper, guard, blind, peaceful, minotaur, Gehennom, endgame) at 295-302 (minotaur at 301).",
+  "strict Elbereth text": "engrave.c:251-262 (sengr_at: the engraving must be exactly Elbereth, case-insensitive, engr_time reached).",
+  "monster scared and flees": "monmove.c:535-567 (distfleeck: a nearby monster that sees onscary(u.ux,u.uy) gets scared=1 and monflee(rnd(10) or rnd(100))); dochug skips its melee attack when scared, monmove.c:968.",
+  "attacking erases Elbereth": "mon.c:4262-4285 (setmangry via_attack: hero standing on Elbereth who attacks a monster vulnerable to it loses alignment and \"The engraving beneath you fades\", del_engr_at); also u_wipe_engr at uhitm.c:553, dothrow.c:138, dokick.c:1384, apply.c:3561, dig.c:1335; monsters wipe dust under their own feet at monmove.c:734.",
+  "no scuff when a monster flees": "every sengr_at(\"Elbereth\") call in src: mon.c:4267, monmove.c:295, teleport.c:75 (none erases on a monster fleeing); the user note that 5.0 scuffs on flee is not in this tree.",
+  "diagonal attacks into doorways": "monnear, mon.c:2476-2483: a monster attacks any square at distance 1 or diagonal except grid-bug forms (NODIAG); the hero attacks before the movement test, hack.c:1987 (do_attack) against test_move at hack.c:2843; so a doorway does not remove the diagonal room-side attackers and the open-square count, not the doorway label, is what limits attackers.",
+  "ray and scroll messages used as flags": "zap.c:71-77 (flash_types: \"sleep ray\", \"bolt of fire\", \"bolt of cold\", \"death ray\", \"bolt of lightning\", \"magic missile\"); zap.c:2860 (\"The sleep ray hits you!\"); read.c:1476-1486 (scare monster read: \"You hear maniacal laughter in the distance\" or \"sad wailing\" when confused or cursed)."
+ },
+ "caveats": [
+  "Recordings are partial and ascender pieces are weighted toward later play: strong crowds are mostly Dlvl 10+ (2,984 of 3,804), ordinary mostly Dlvl 1-9 (801 of 923), so cohort rows pooled over stage mix depth with skill; the stage rows and the by-group rows are the fair comparison.",
+  "The stand square is the square with most of the hero's attacks in the first 30 turns of the crowd, read from the screen before each key; a hero who moves while fighting has several squares and the mode is taken. The recordings hold output only, so keys are inferred from the next screen (as in the combat analysis).",
+  "Position classes are read from the glyphs the screen shows. A square is closed when blank, wall or boulder; unlit floor never displayed reads as closed, so dark rooms can look narrower, and the ring two squares out (used for \"next to a doorway\") is not shown in the dark. The glyph under the hero comes from what that square showed earlier on the level (cells within 3 of the hero at every sample); a square first reached by teleport or falling, or one covered by an object, has no known glyph and falls back to geometry (corridor when only # and no floor around). Monsters standing next to the hero hide the terrain under them, so a doorway or wall behind a monster is read as open or not a wall. Doorway = a door glyph under the hero, or walls on two opposite sides with an open square on a third; this also catches gaps in a wall that are not doors.",
+  "Cave levels (the Gnomish Mines and the like) have no rooms or corridors: a stay on a level with 30 or more screens and no corridor or door glyph beside the hero is labelled \"cave level\" and its position classes are folded into that label (stairs kept); this is a heuristic and can mislabel a very short Mines visit as a room.",
+  "The scan has no branch, so the elemental planes and the Astral Plane, which the status parse reads as Dlvl 1-4, are removed (Dlvl 1-4 at XL 14 or more, or elemental and vortex plane monsters in the crowd): 1,442 crowds, 672 single fights and 17,587 decisions dropped.",
+  "\"Hostile\" is an inference: a letter not drawn underlined or reversed (the pet highlight) whose species has an open combat episode; peaceful monsters of an engaged species and a pet drawn without highlight count as hostile. F is left out.",
+  "Crowd measures (stand square, minimum HP, kills, actions) cover the first 30 turns of a crowd; hero kills include kills in the 3 turns after, and kills per crowd are skewed by a few long wipe-outs (the mean is above the median).",
+  "Moving to a stand is chosen with knowledge of how the fight is going: the comparison with crowds that never moved is selection-prone. Ordinary players move mostly when already hurt (min HP 0.13 lower, deaths 7 points higher than comparable stayers); strong players move at no cost (min HP unchanged, deaths 1 point lower). Neither is the effect of the square.",
+  "First-3-turn tactics are chosen in response to the crowd: stairs, Elbereth, prayer and items are used when the fight is already going badly, so their lower minimum HP does not show they cause it; step-away and stand-and-melee are the only tactics chosen about equally often at all HP levels. Holding stage, start HP and monster group fixed does not remove this selection.",
+  "Elbereth: the action is read from the engrave prompt ending in Elbereth; about 3 in 4 engravings are made with no engaged hostile within 2 squares (resting or precaution), and about two thirds are followed by another within 30 turns, so a count of engravings is not a count of emergencies. \"Fled or killed\" is no hostile letter next to the hero 5 turns later. Elbereth scuffing by monsters fleeing is not in this source (SOURCE_CHECKS); the engraving is erased by the hero's own attacks, which 44% of strong engravings in a low-HP fight are followed by within 10 turns.",
+  "Unseen-target volleys: a throw or fire counts as unseen when the status line shows Blind, the result line names \"it\", or no monster letter is on the screen at the last sample; a throw at a monster beyond the 7-square window or around a corner is counted only if no letter is drawn. Melee at \"it\" counts \"You hit/miss/kill it\".",
+  "Intervals are 5th to 95th percentile of 400 account resamples; ordinary has 186 accounts and 923 crowds, so group-by-stage cells for ordinary are small (soldier ant, soldier, beetle cells have 4 to 11 crowds and are not evidence)."
+ ],
+ "book_sentences": [
+  "Strong players start moving 45% of the time when a crowd arrives, against 30% for ordinary players, and walk 5 or more squares to their stand in 5% of crowds against 1%.",
+  "Doorways and the room squares beside them hold 42% of strong stands and 39% of ordinary stands; corridors hold 3% of strong stands and 6% of ordinary stands.",
+  "Ordinary players stand on or beside stairs in 10% of crowds against 4% for strong players, and 75% of their stair stands end by taking the stairs.",
+  "The square does not decide the outcome inside a cohort: strong crowds bottom out at 85% of HP and ordinary crowds at 71% whether the stand is a doorway, a wall or open floor.",
+  "No opening move beats standing and fighting: stepping away ties it on minimum HP, and Elbereth, stairs, prayer and items all end lower because they are used when the crowd is already winning."
+ ],
+ "stand_crowds": {
+  "label": {
+   "cave level": {
+    "strong": {
+     "n": 3500,
+     "v": 0.14685714285714285,
+     "lo": 0.12870731014994224,
+     "hi": 0.1691692767007342
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.13541666666666666,
+     "lo": 0.11109512390087929,
+     "hi": 0.1561587622335286
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs": {
+    "strong": {
+     "n": 3500,
+     "v": 0.022,
+     "lo": 0.013570069481972863,
+     "hi": 0.029961218615064764
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.06640625,
+     "lo": 0.03671175315912158,
+     "hi": 0.10129579490003518
+    },
+    "verdict": "strong lower"
+   },
+   "next to stairs": {
+    "strong": {
+     "n": 3500,
+     "v": 0.017142857142857144,
+     "lo": 0.013956632668162364,
+     "hi": 0.021174019560972396
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.029947916666666668,
+     "lo": 0.018734953157728794,
+     "hi": 0.04200344685829933
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 3500,
+     "v": 0.2397142857142857,
+     "lo": 0.21311210924153604,
+     "hi": 0.2625427670677392
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.20963541666666666,
+     "lo": 0.1835143461544919,
+     "hi": 0.24137480684654697
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 3500,
+     "v": 0.17914285714285713,
+     "lo": 0.16610258434448827,
+     "hi": 0.1928390756295756
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.17838541666666666,
+     "lo": 0.1464917446673433,
+     "hi": 0.21801296583542137
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "corridor next to opening": {
+    "strong": {
+     "n": 3500,
+     "v": 0.0025714285714285713,
+     "lo": 0.0009863960544630953,
+     "hi": 0.004402025477960964
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.0078125,
+     "lo": 0.003118439552396911,
+     "hi": 0.012196778897136796
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room corner": {
+    "strong": {
+     "n": 3500,
+     "v": 0.009714285714285713,
+     "lo": 0.0066931043976240735,
+     "hi": 0.013440829974542894
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.009114583333333334,
+     "lo": 0.004442163571195829,
+     "hi": 0.014723926380368098
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall": {
+    "strong": {
+     "n": 3500,
+     "v": 0.13257142857142856,
+     "lo": 0.11578933945422086,
+     "hi": 0.15053058967436642
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.1328125,
+     "lo": 0.10700003129939437,
+     "hi": 0.15857349510966953
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 3500,
+     "v": 0.22657142857142856,
+     "lo": 0.2056796411290143,
+     "hi": 0.24824111234809787
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.1796875,
+     "lo": 0.14932441604530072,
+     "hi": 0.2079229825637431
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "corridor dead end": {
+    "strong": {
+     "n": 3500,
+     "v": 0.00028571428571428574,
+     "lo": 0.0,
+     "hi": 0.0009345349374043772
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "corridor straight": {
+    "strong": {
+     "n": 3500,
+     "v": 0.003142857142857143,
+     "lo": 0.0018574203074901094,
+     "hi": 0.004771590324611418
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.00390625,
+     "lo": 0.0010737130673164788,
+     "hi": 0.008252877526558624
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "corridor bend": {
+    "strong": {
+     "n": 3500,
+     "v": 0.002,
+     "lo": 0.0006242471027752364,
+     "hi": 0.003370720719194528
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.0026041666666666665,
+     "lo": 0.0,
+     "hi": 0.005253766411427149
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "corridor junction": {
+    "strong": {
+     "n": 3500,
+     "v": 0.018285714285714287,
+     "lo": 0.013258342045616805,
+     "hi": 0.02408343096738467
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.044270833333333336,
+     "lo": 0.03100485633681633,
+     "hi": 0.058865084495336555
+    },
+    "verdict": "strong lower"
+   },
+   "any corridor class": {
+    "strong": {
+     "n": 3500,
+     "v": 0.026285714285714287,
+     "lo": 0.020021532988605286,
+     "hi": 0.033644305014386505
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.05859375,
+     "lo": 0.04038648151246445,
+     "hi": 0.07651310048887772
+    },
+    "verdict": "strong lower"
+   },
+   "doorway or room next to doorway": {
+    "strong": {
+     "n": 3500,
+     "v": 0.4188571428571429,
+     "lo": 0.38529791528546314,
+     "hi": 0.446053060003987
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.3880208333333333,
+     "lo": 0.3522350394100335,
+     "hi": 0.4348011574417569
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 3500,
+     "v": 0.039142857142857146,
+     "lo": 0.030898668526604653,
+     "hi": 0.04882955803041115
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.09635416666666667,
+     "lo": 0.06593211357170749,
+     "hi": 0.13499169222903884
+    },
+    "verdict": "strong lower"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 3500,
+     "v": 0.1422857142857143,
+     "lo": 0.12423393934720578,
+     "hi": 0.1635796404936217
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.14192708333333334,
+     "lo": 0.11123054114158637,
+     "hi": 0.16416749600879102
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "open8": {
+   "2 or fewer open squares": {
+    "strong": {
+     "n": 3500,
+     "v": 0.07,
+     "lo": 0.05915008808490525,
+     "hi": 0.08120071056435509
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.041666666666666664,
+     "lo": 0.026387182396129888,
+     "hi": 0.05821265203735322
+    },
+    "verdict": "strong higher"
+   },
+   "3": {
+    "strong": {
+     "n": 3500,
+     "v": 0.13257142857142856,
+     "lo": 0.11396169070406766,
+     "hi": 0.15034968976864893
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.10677083333333333,
+     "lo": 0.0886900034234851,
+     "hi": 0.1254593554731047
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "4 to 5": {
+    "strong": {
+     "n": 3500,
+     "v": 0.3,
+     "lo": 0.2760177960577241,
+     "hi": 0.32539528673908097
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.3645833333333333,
+     "lo": 0.3278460023249807,
+     "hi": 0.39906624383368566
+    },
+    "verdict": "strong lower"
+   },
+   "6 to 8": {
+    "strong": {
+     "n": 3500,
+     "v": 0.49742857142857144,
+     "lo": 0.4701734874177153,
+     "hi": 0.5199610759811655
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 0.4869791666666667,
+     "lo": 0.4443840579710145,
+     "hi": 0.5290869209294515
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "mean": {
+    "strong": {
+     "n": 3500,
+     "v": 5.496571428571428,
+     "lo": 5.393273679206941,
+     "hi": 5.605235289600832
+    },
+    "ordinary": {
+     "n": 768,
+     "v": 5.654947916666667,
+     "lo": 5.508834851663592,
+     "hi": 5.794229471643833
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  }
+ },
+ "move_crowds": {
+  "never moved (stood where the crowd found them)": {
+   "strong": {
+    "n": 3804,
+    "v": 0.544689800210305,
+    "lo": 0.5283044358810861,
+    "hi": 0.5642735813513025
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.6988082340195017,
+    "lo": 0.6686156266707028,
+    "hi": 0.7227791231279267
+   },
+   "verdict": "strong lower"
+  },
+  "moved, stand square 0 moves from start (stand = start square)": {
+   "strong": {
+    "n": 3804,
+    "v": 0.12355415352260778,
+    "lo": 0.11076321887009509,
+    "hi": 0.13749740871149135
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.08125677139761647,
+    "lo": 0.0680727220465651,
+    "hi": 0.09534555232922123
+   },
+   "verdict": "strong higher"
+  },
+  "stand 1 to 4 moves from the start": {
+   "strong": {
+    "n": 3804,
+    "v": 0.2502628811777077,
+    "lo": 0.23855801062114626,
+    "hi": 0.26159153849287176
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.15059588299024917,
+    "lo": 0.1251326815642458,
+    "hi": 0.17312878799562015
+   },
+   "verdict": "strong higher"
+  },
+  "walked 5 or more moves to the stand": {
+   "strong": {
+    "n": 3804,
+    "v": 0.054153522607781286,
+    "lo": 0.047419996100810005,
+    "hi": 0.06252063067831762
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.009750812567713976,
+    "lo": 0.004839432887546611,
+    "hi": 0.014988346384656423
+   },
+   "verdict": "strong higher"
+  },
+  "dir toward": {
+   "strong": {
+    "n": 1158,
+    "v": 0.690846286701209,
+    "lo": 0.67007245186806,
+    "hi": 0.7118700457562673
+   },
+   "ordinary": {
+    "n": 148,
+    "v": 0.6081081081081081,
+    "lo": 0.5160578747628083,
+    "hi": 0.687352119618797
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "dir away": {
+   "strong": {
+    "n": 1158,
+    "v": 0.25215889464594127,
+    "lo": 0.22751762394147312,
+    "hi": 0.2753208032769058
+   },
+   "ordinary": {
+    "n": 148,
+    "v": 0.32432432432432434,
+    "lo": 0.263125,
+    "hi": 0.4074074074074074
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "dir sideways": {
+   "strong": {
+    "n": 1158,
+    "v": 0.05699481865284974,
+    "lo": 0.04378088899438824,
+    "hi": 0.07153275923907793
+   },
+   "ordinary": {
+    "n": 148,
+    "v": 0.06756756756756757,
+    "lo": 0.03189147598019537,
+    "hi": 0.1111111111111111
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "moves to the stand, median": {
+   "strong": {
+    "n": 1158,
+    "q25": 1.0,
+    "q50": 2.0,
+    "q75": 3.0,
+    "med_lo": 1.0,
+    "med_hi": 2.0
+   },
+   "ordinary": {
+    "n": 148,
+    "q25": 1.0,
+    "q50": 1.0,
+    "q75": 2.0,
+    "med_lo": 1.0,
+    "med_hi": 1.0
+   }
+  },
+  "turns to the first attack at the stand, median": {
+   "strong": {
+    "n": 1158,
+    "q25": 1.0,
+    "q50": 2.0,
+    "q75": 5.0,
+    "med_lo": 2.0,
+    "med_hi": 3.0
+   },
+   "ordinary": {
+    "n": 148,
+    "q25": 1.0,
+    "q50": 2.0,
+    "q75": 3.0,
+    "med_lo": 1.0,
+    "med_hi": 2.0
+   }
+  },
+  "distance of stand from start, median (squares)": {
+   "strong": {
+    "n": 1158,
+    "q25": 1.0,
+    "q50": 1.0,
+    "q75": 2.0,
+    "med_lo": 1.0,
+    "med_hi": 1.0
+   },
+   "ordinary": {
+    "n": 148,
+    "q25": 1.0,
+    "q50": 1.0,
+    "q75": 2.0,
+    "med_lo": 1.0,
+    "med_hi": 1.0
+   }
+  }
+ },
+ "stairs": {
+  "stand on stairs": {
+   "strong": {
+    "n": 3500,
+    "v": 0.022,
+    "lo": 0.015274461284895706,
+    "hi": 0.03044880135004491
+   },
+   "ordinary": {
+    "n": 768,
+    "v": 0.06640625,
+    "lo": 0.04201324551244934,
+    "hi": 0.09768837133742908
+   },
+   "verdict": "strong lower"
+  },
+  "stand on stairs ends in stairs": {
+   "strong": {
+    "n": 77,
+    "v": 0.44155844155844154,
+    "lo": 0.35935496794871796,
+    "hi": 0.5285714285714286
+   },
+   "ordinary": {
+    "n": 51,
+    "v": 0.7450980392156863,
+    "lo": 0.5712885154061624,
+    "hi": 0.8666666666666667
+   },
+   "verdict": "strong lower"
+  },
+  "stand next to stairs": {
+   "strong": {
+    "n": 3500,
+    "v": 0.017142857142857144,
+    "lo": 0.013517023909793681,
+    "hi": 0.020955604096679233
+   },
+   "ordinary": {
+    "n": 768,
+    "v": 0.029947916666666668,
+    "lo": 0.019155702535885853,
+    "hi": 0.04287821415222532
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "stand next to stairs ends in stairs": {
+   "strong": {
+    "n": 60,
+    "v": 0.21666666666666667,
+    "lo": 0.15241525423728816,
+    "hi": 0.2833333333333333
+   },
+   "ordinary": {
+    "n": 23,
+    "v": 0.13043478260869565,
+    "lo": 0.037037037037037035,
+    "hi": 0.2608695652173913
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "stand on or next to stairs": {
+   "strong": {
+    "n": 3500,
+    "v": 0.039142857142857146,
+    "lo": 0.030650839734615135,
+    "hi": 0.04828935851311964
+   },
+   "ordinary": {
+    "n": 768,
+    "v": 0.09635416666666667,
+    "lo": 0.06371940057872245,
+    "hi": 0.1305662220738185
+   },
+   "verdict": "strong lower"
+  },
+  "stand on or next to stairs ends in stairs": {
+   "strong": {
+    "n": 137,
+    "v": 0.34306569343065696,
+    "lo": 0.2806666666666667,
+    "hi": 0.4079081632653061
+   },
+   "ordinary": {
+    "n": 74,
+    "v": 0.5540540540540541,
+    "lo": 0.3928088803088803,
+    "hi": 0.7013483642793986
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "any stairs": {
+   "strong": {
+    "n": 3804,
+    "v": 0.04022082018927445,
+    "lo": 0.03364476603665198,
+    "hi": 0.05033377603058732
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.0866738894907909,
+    "lo": 0.059695984040246335,
+    "hi": 0.1192956443473119
+   },
+   "verdict": "strong lower"
+  }
+ },
+ "position": {
+  "cave level": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.15141955835962145,
+     "lo": 0.13308607516638093,
+     "hi": 0.17429538779250922
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.13651137594799567,
+     "lo": 0.11373533811461085,
+     "hi": 0.15866866196958312
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.06177707676130389,
+     "lo": 0.05177239066213042,
+     "hi": 0.07432568440623404
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.03791982665222102,
+     "lo": 0.027219772956153288,
+     "hi": 0.04726138536383702
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.14873743016759777,
+     "lo": 0.11657458900239051,
+     "hi": 0.17945403359277148
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.126,
+     "lo": 0.09900732928562753,
+     "hi": 0.1523330787305464
+    }
+   }
+  },
+  "stairs": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.02024185068349106,
+     "lo": 0.014330976661098048,
+     "hi": 0.02718459912491613
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.06067172264355363,
+     "lo": 0.03387455612922902,
+     "hi": 0.08969902351278412
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.009200841219768665,
+     "lo": 0.006304307065062746,
+     "hi": 0.012643613660548019
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.013001083423618635,
+     "lo": 0.0075656007324765165,
+     "hi": 0.019116792457597447
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.020960893854748603,
+     "lo": 0.01412069294223846,
+     "hi": 0.02876077058875154
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.06857142857142857,
+     "lo": 0.035036853961076336,
+     "hi": 0.1113450041809646
+    }
+   }
+  },
+  "next to stairs": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.016035751840168245,
+     "lo": 0.012652190183101873,
+     "hi": 0.019640193827152812
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.032502708559046585,
+     "lo": 0.021222450086038232,
+     "hi": 0.04559851581382628
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.01840168243953733,
+     "lo": 0.01546570476367216,
+     "hi": 0.022762394533788005
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.014084507042253521,
+     "lo": 0.007647369107310077,
+     "hi": 0.022731365273382077
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.011575418994413408,
+     "lo": 0.00945975486444784,
+     "hi": 0.014093883251776004
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.022857142857142857,
+     "lo": 0.014855351225208764,
+     "hi": 0.031160748438097664
+    }
+   }
+  },
+  "doorway": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.27103049421661407,
+     "lo": 0.24513256646495485,
+     "hi": 0.29488531895981396
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.21560130010834236,
+     "lo": 0.19238532410683862,
+     "hi": 0.24006356566643258
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.12039957939011567,
+     "lo": 0.10516202778081576,
+     "hi": 0.13439724869294425
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.06825568797399784,
+     "lo": 0.05262148337595908,
+     "hi": 0.08517752944469563
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.23235754189944133,
+     "lo": 0.19829496911189307,
+     "hi": 0.2634111144778892
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.20971428571428571,
+     "lo": 0.18307728856509345,
+     "hi": 0.24004328797720578
+    }
+   }
+  },
+  "room next to doorway": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.16219768664563616,
+     "lo": 0.14876369029510192,
+     "hi": 0.17679834345955844
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.1744312026002167,
+     "lo": 0.15053270763571192,
+     "hi": 0.20409183673469386
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.19400630914826497,
+     "lo": 0.17317804976673717,
+     "hi": 0.21151607558469573
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.1094257854821235,
+     "lo": 0.09184814651570139,
+     "hi": 0.13241276000422342
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.18525139664804469,
+     "lo": 0.1680924709203735,
+     "hi": 0.20480255611288176
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.1677142857142857,
+     "lo": 0.13647106775037468,
+     "hi": 0.21048954184984878
+    }
+   }
+  },
+  "corridor next to opening": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.004206098843322818,
+     "lo": 0.0022335369904431116,
+     "hi": 0.006547670811246549
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.007583965330444204,
+     "lo": 0.003626479513533625,
+     "hi": 0.01184124705976159
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.008937960042060988,
+     "lo": 0.005356546638998051,
+     "hi": 0.012975705919942378
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0065005417118093175,
+     "lo": 0.0023779140426472218,
+     "hi": 0.011139096769208693
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.001877094972067039,
+     "lo": 0.0008001756849570122,
+     "hi": 0.00326908709948119
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.005142857142857143,
+     "lo": 0.002199146203857379,
+     "hi": 0.00792130466534872
+    }
+   }
+  },
+  "room corner": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.008412197686645636,
+     "lo": 0.005846631816459402,
+     "hi": 0.011394663262262062
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.007583965330444204,
+     "lo": 0.003911088249674055,
+     "hi": 0.011128304706381563
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.027602523659305992,
+     "lo": 0.022975782127860903,
+     "hi": 0.032482757070433126
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.004333694474539545,
+     "lo": 0.0,
+     "hi": 0.009095248944872982
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0111731843575419,
+     "lo": 0.007991885466392424,
+     "hi": 0.014295083746380118
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.010285714285714285,
+     "lo": 0.004742696589827828,
+     "hi": 0.016150676542733104
+    }
+   }
+  },
+  "room wall": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.12618296529968454,
+     "lo": 0.11175386028364892,
+     "hi": 0.14157458338009118
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.12351029252437704,
+     "lo": 0.10065066689241305,
+     "hi": 0.1445322727791082
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.14458464773922186,
+     "lo": 0.13247630692826257,
+     "hi": 0.158112744221442
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.07150595882990249,
+     "lo": 0.05681060606060606,
+     "hi": 0.08493919274013871
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.12817877094972066,
+     "lo": 0.11744208844789558,
+     "hi": 0.14071740178707962
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.136,
+     "lo": 0.10384791327171876,
+     "hi": 0.16451709140699877
+    }
+   }
+  },
+  "room open floor": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.21661409043112514,
+     "lo": 0.2014882777872419,
+     "hi": 0.23760408896104845
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.19501625135427952,
+     "lo": 0.16608484750162233,
+     "hi": 0.2255503643871222
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.18953732912723448,
+     "lo": 0.17040445080303804,
+     "hi": 0.2082961898986966
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.09750812567713976,
+     "lo": 0.07881908237747653,
+     "hi": 0.1217638102361363
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.2376759776536313,
+     "lo": 0.21834141105617835,
+     "hi": 0.2611922021603463
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.20257142857142857,
+     "lo": 0.17035566534600993,
+     "hi": 0.23108963318364342
+    }
+   }
+  },
+  "corridor dead end": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0010834236186348862,
+     "lo": 0.0,
+     "hi": 0.0032938106712397893
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0010515247108307045,
+     "lo": 0.0003038938192970168,
+     "hi": 0.001975951259342187
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 4.46927374301676e-05,
+     "lo": 0.0,
+     "hi": 0.0001370323596660766
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "corridor straight": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.003943217665615142,
+     "lo": 0.0023996172248803827,
+     "hi": 0.005413584723229393
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.004333694474539545,
+     "lo": 0.0010539231761439408,
+     "hi": 0.008286985774837611
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.003680336487907466,
+     "lo": 0.0020718573791199493,
+     "hi": 0.005356493085798978
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0021668472372697724,
+     "lo": 0.0,
+     "hi": 0.004740119613365011
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.002189944134078212,
+     "lo": 0.001225189724533662,
+     "hi": 0.0036102341733613265
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.004,
+     "lo": 0.001625863118349529,
+     "hi": 0.006729038099914395
+    }
+   }
+  },
+  "corridor bend": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0013144058885383807,
+     "lo": 0.0,
+     "hi": 0.002642450799589519
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0021668472372697724,
+     "lo": 0.0,
+     "hi": 0.004361502329386369
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0028916929547844372,
+     "lo": 0.0014839660537462422,
+     "hi": 0.004540719632081204
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0010834236186348862,
+     "lo": 0.0,
+     "hi": 0.0035015344367862306
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.0018324022346368715,
+     "lo": 0.000679110027846636,
+     "hi": 0.0034900702564497
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.002,
+     "lo": 0.0,
+     "hi": 0.004167028985507246
+    }
+   }
+  },
+  "corridor junction": {
+   "start": {
+    "strong": {
+     "n": 3804,
+     "v": 0.01840168243953733,
+     "lo": 0.01429126020061622,
+     "hi": 0.023156482338122675
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.0390032502708559,
+     "lo": 0.02678273146675151,
+     "hi": 0.05383073493308943
+    }
+   },
+   "moved_into": {
+    "strong": {
+     "n": 3804,
+     "v": 0.014721345951629864,
+     "lo": 0.011183604748180873,
+     "hi": 0.01831686868176662
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.013001083423618635,
+     "lo": 0.007514801882495825,
+     "hi": 0.019162952537336766
+    }
+   },
+   "decisions": {
+    "strong": {
+     "n": 3804,
+     "v": 0.018145251396648045,
+     "lo": 0.013019512602491968,
+     "hi": 0.025222226360855724
+    },
+    "ordinary": {
+     "n": 923,
+     "v": 0.045142857142857144,
+     "lo": 0.026948733193840124,
+     "hi": 0.06668001525553012
+    }
+   }
+  }
+ },
+ "outcome_by_stand": {
+  "cave level": {
+   "strong": {
+    "n": 514,
+    "hpmin": {
+     "n": 514,
+     "v": 0.8423432573104592,
+     "lo": 0.8191438371547745,
+     "hi": 0.8667081462218447
+    },
+    "kills": {
+     "n": 514,
+     "v": 3.649805447470817,
+     "lo": 3.2205927943024717,
+     "hi": 4.086893448167763
+    },
+    "died50": {
+     "n": 514,
+     "v": 0.02529182879377432,
+     "lo": 0.012035560327811905,
+     "hi": 0.044075351154369516
+    },
+    "cleared": {
+     "n": 514,
+     "v": 0.019455252918287938,
+     "lo": 0.009757190199136278,
+     "hi": 0.03017284742940401
+    },
+    "left": {
+     "n": 514,
+     "v": 0.033073929961089495,
+     "lo": 0.02031065637607672,
+     "hi": 0.04709719684806878
+    }
+   },
+   "ordinary": {
+    "n": 104,
+    "hpmin": {
+     "n": 104,
+     "v": 0.7157795664757663,
+     "lo": 0.6765732739946568,
+     "hi": 0.7530400323813748
+    },
+    "kills": {
+     "n": 104,
+     "v": 2.144230769230769,
+     "lo": 1.8358510801286962,
+     "hi": 2.419872835497835
+    },
+    "died50": {
+     "n": 104,
+     "v": 0.038461538461538464,
+     "lo": 0.011897759103641456,
+     "hi": 0.06666666666666667
+    },
+    "cleared": {
+     "n": 104,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 104,
+     "v": 0.038461538461538464,
+     "lo": 0.011614693446088795,
+     "hi": 0.06594314776132958
+    }
+   }
+  },
+  "stairs": {
+   "strong": {
+    "n": 77,
+    "hpmin": {
+     "n": 77,
+     "v": 0.7208968763394151,
+     "lo": 0.6624649296517926,
+     "hi": 0.7752537654989762
+    },
+    "kills": {
+     "n": 77,
+     "v": 3.220779220779221,
+     "lo": 2.5819324430479185,
+     "hi": 3.8850654664484447
+    },
+    "died50": {
+     "n": 77,
+     "v": 0.03896103896103896,
+     "lo": 0.010156840513983374,
+     "hi": 0.08224885844748853
+    },
+    "cleared": {
+     "n": 77,
+     "v": 0.025974025974025976,
+     "lo": 0.0,
+     "hi": 0.05497557997557995
+    },
+    "left": {
+     "n": 77,
+     "v": 0.44155844155844154,
+     "lo": 0.36118171315398584,
+     "hi": 0.5238095238095238
+    }
+   },
+   "ordinary": {
+    "n": 51,
+    "hpmin": {
+     "n": 51,
+     "v": 0.48278146066741084,
+     "lo": 0.37880794386483624,
+     "hi": 0.6032416443138812
+    },
+    "kills": {
+     "n": 51,
+     "v": 1.7647058823529411,
+     "lo": 1.144824016563147,
+     "hi": 2.5423970944309926
+    },
+    "died50": {
+     "n": 51,
+     "v": 0.058823529411764705,
+     "lo": 0.02,
+     "hi": 0.10422149122807013
+    },
+    "cleared": {
+     "n": 51,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 51,
+     "v": 0.7647058823529411,
+     "lo": 0.6427655677655678,
+     "hi": 0.8591796392389424
+    }
+   }
+  },
+  "next to stairs": {
+   "strong": {
+    "n": 60,
+    "hpmin": {
+     "n": 60,
+     "v": 0.8544740361389569,
+     "lo": 0.8134679750911696,
+     "hi": 0.8988474291060736
+    },
+    "kills": {
+     "n": 60,
+     "v": 2.6666666666666665,
+     "lo": 2.2921153846153843,
+     "hi": 3.0984004127966975
+    },
+    "died50": {
+     "n": 60,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 60,
+     "v": 0.06666666666666667,
+     "lo": 0.01694915254237288,
+     "hi": 0.12317307692307684
+    },
+    "left": {
+     "n": 60,
+     "v": 0.23333333333333334,
+     "lo": 0.15868838763575605,
+     "hi": 0.2985820895522387
+    }
+   },
+   "ordinary": {
+    "n": 23,
+    "hpmin": {
+     "n": 23,
+     "v": 0.7293622737543638,
+     "lo": 0.6347157019489452,
+     "hi": 0.8161289141637355
+    },
+    "kills": {
+     "n": 23,
+     "v": 2.260869565217391,
+     "lo": 1.7912137681159421,
+     "hi": 2.8189393939393934
+    },
+    "died50": {
+     "n": 23,
+     "v": 0.043478260869565216,
+     "lo": 0.0,
+     "hi": 0.1111111111111111
+    },
+    "cleared": {
+     "n": 23,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 23,
+     "v": 0.13043478260869565,
+     "lo": 0.037037037037037035,
+     "hi": 0.2634615384615382
+    }
+   }
+  },
+  "doorway": {
+   "strong": {
+    "n": 839,
+    "hpmin": {
+     "n": 839,
+     "v": 0.8490074520012432,
+     "lo": 0.8218607040629763,
+     "hi": 0.8686102182957269
+    },
+    "kills": {
+     "n": 839,
+     "v": 5.117997616209774,
+     "lo": 4.482839380845005,
+     "hi": 5.640470228631994
+    },
+    "died50": {
+     "n": 839,
+     "v": 0.007151370679380214,
+     "lo": 0.003010949174022606,
+     "hi": 0.013968681818626537
+    },
+    "cleared": {
+     "n": 839,
+     "v": 0.02264600715137068,
+     "lo": 0.01580248065698385,
+     "hi": 0.030281237813410408
+    },
+    "left": {
+     "n": 839,
+     "v": 0.014302741358760428,
+     "lo": 0.007916842568423305,
+     "hi": 0.02372451287929058
+    }
+   },
+   "ordinary": {
+    "n": 161,
+    "hpmin": {
+     "n": 161,
+     "v": 0.7353514059455897,
+     "lo": 0.7048822437022333,
+     "hi": 0.7636976476884348
+    },
+    "kills": {
+     "n": 161,
+     "v": 2.8633540372670807,
+     "lo": 2.3907075857961737,
+     "hi": 3.459331685174677
+    },
+    "died50": {
+     "n": 161,
+     "v": 0.08074534161490683,
+     "lo": 0.04250886524822695,
+     "hi": 0.12806526038233354
+    },
+    "cleared": {
+     "n": 161,
+     "v": 0.024844720496894408,
+     "lo": 0.0060957132298595715,
+     "hi": 0.047638095238095216
+    },
+    "left": {
+     "n": 161,
+     "v": 0.006211180124223602,
+     "lo": 0.0,
+     "hi": 0.01789596273291922
+    }
+   }
+  },
+  "room next to doorway": {
+   "strong": {
+    "n": 627,
+    "hpmin": {
+     "n": 627,
+     "v": 0.8597175519785918,
+     "lo": 0.8348588149723292,
+     "hi": 0.8834479770086366
+    },
+    "kills": {
+     "n": 627,
+     "v": 5.1977671451355665,
+     "lo": 4.6242229635807615,
+     "hi": 5.672410932356376
+    },
+    "died50": {
+     "n": 627,
+     "v": 0.012759170653907496,
+     "lo": 0.005146686836827682,
+     "hi": 0.0234410318716094
+    },
+    "cleared": {
+     "n": 627,
+     "v": 0.022328548644338118,
+     "lo": 0.012020700507705765,
+     "hi": 0.038777615026493836
+    },
+    "left": {
+     "n": 627,
+     "v": 0.022328548644338118,
+     "lo": 0.013442752100840337,
+     "hi": 0.0346952947845805
+    }
+   },
+   "ordinary": {
+    "n": 137,
+    "hpmin": {
+     "n": 137,
+     "v": 0.7140223084094537,
+     "lo": 0.6706253615554981,
+     "hi": 0.7571523180547785
+    },
+    "kills": {
+     "n": 137,
+     "v": 2.5839416058394162,
+     "lo": 2.2130833333333335,
+     "hi": 2.948905109489051
+    },
+    "died50": {
+     "n": 137,
+     "v": 0.051094890510948905,
+     "lo": 0.024,
+     "hi": 0.07875051802735183
+    },
+    "cleared": {
+     "n": 137,
+     "v": 0.06569343065693431,
+     "lo": 0.032457059069962296,
+     "hi": 0.10401739130434781
+    },
+    "left": {
+     "n": 137,
+     "v": 0.021897810218978103,
+     "lo": 0.00625,
+     "hi": 0.044477861319966554
+    }
+   }
+  },
+  "corridor next to opening": {
+   "strong": {
+    "n": 9,
+    "hpmin": {
+     "n": 9,
+     "v": 0.9312187406634322,
+     "lo": 0.8750327387967838,
+     "hi": 0.9788774932435005
+    },
+    "kills": {
+     "n": 9,
+     "v": 2.4444444444444446,
+     "lo": 1.6666666666666667,
+     "hi": 3.0
+    },
+    "died50": {
+     "n": 9,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 9,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 9,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "ordinary": {
+    "n": 6,
+    "hpmin": {
+     "n": 6,
+     "v": 0.7605088148566409,
+     "lo": 0.49393939393939396,
+     "hi": 0.9366213151927437
+    },
+    "kills": {
+     "n": 6,
+     "v": 2.0,
+     "lo": 1.2,
+     "hi": 2.5714285714285716
+    },
+    "died50": {
+     "n": 6,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 6,
+     "v": 0.16666666666666666,
+     "lo": 0.0,
+     "hi": 0.42857142857142855
+    },
+    "left": {
+     "n": 6,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "room corner": {
+   "strong": {
+    "n": 34,
+    "hpmin": {
+     "n": 34,
+     "v": 0.7080450946220089,
+     "lo": 0.6035350585597553,
+     "hi": 0.8179786472271542
+    },
+    "kills": {
+     "n": 34,
+     "v": 3.5294117647058822,
+     "lo": 2.733205128205128,
+     "hi": 4.200227272727273
+    },
+    "died50": {
+     "n": 34,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.1623873873873872
+    },
+    "cleared": {
+     "n": 34,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.11764705882352941
+    },
+    "left": {
+     "n": 34,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "ordinary": {
+    "n": 7,
+    "hpmin": {
+     "n": 7,
+     "v": 0.5878044602464507,
+     "lo": 0.39944350636061565,
+     "hi": 0.7426887391601187
+    },
+    "kills": {
+     "n": 7,
+     "v": 2.5714285714285716,
+     "lo": 0.9916666666666671,
+     "hi": 4.666666666666667
+    },
+    "died50": {
+     "n": 7,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 7,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 7,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "room wall": {
+   "strong": {
+    "n": 464,
+    "hpmin": {
+     "n": 464,
+     "v": 0.8604225230599505,
+     "lo": 0.8357115159213003,
+     "hi": 0.8782888009270942
+    },
+    "kills": {
+     "n": 464,
+     "v": 4.758620689655173,
+     "lo": 4.311939862255976,
+     "hi": 5.341699536957639
+    },
+    "died50": {
+     "n": 464,
+     "v": 0.01293103448275862,
+     "lo": 0.0049437682715828424,
+     "hi": 0.02481389578163772
+    },
+    "cleared": {
+     "n": 464,
+     "v": 0.04310344827586207,
+     "lo": 0.02374471158220362,
+     "hi": 0.06519478389239726
+    },
+    "left": {
+     "n": 464,
+     "v": 0.034482758620689655,
+     "lo": 0.02334422086591646,
+     "hi": 0.046441962032487655
+    }
+   },
+   "ordinary": {
+    "n": 102,
+    "hpmin": {
+     "n": 102,
+     "v": 0.7199581124939007,
+     "lo": 0.6679808727338468,
+     "hi": 0.7612119996097013
+    },
+    "kills": {
+     "n": 102,
+     "v": 1.9901960784313726,
+     "lo": 1.6938457269700333,
+     "hi": 2.2403138044126414
+    },
+    "died50": {
+     "n": 102,
+     "v": 0.058823529411764705,
+     "lo": 0.028557951482479783,
+     "hi": 0.10305727554179556
+    },
+    "cleared": {
+     "n": 102,
+     "v": 0.0392156862745098,
+     "lo": 0.00900498712998713,
+     "hi": 0.07786616161616154
+    },
+    "left": {
+     "n": 102,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.1579999999999999
+    }
+   }
+  },
+  "room open floor": {
+   "strong": {
+    "n": 793,
+    "hpmin": {
+     "n": 793,
+     "v": 0.8652023100573839,
+     "lo": 0.8421099097923397,
+     "hi": 0.8843634004195278
+    },
+    "kills": {
+     "n": 793,
+     "v": 3.9331651954602775,
+     "lo": 3.55065122867119,
+     "hi": 4.277087227442652
+    },
+    "died50": {
+     "n": 793,
+     "v": 0.01639344262295082,
+     "lo": 0.008506602694885994,
+     "hi": 0.02440096017831882
+    },
+    "cleared": {
+     "n": 793,
+     "v": 0.02648171500630517,
+     "lo": 0.015150083061236181,
+     "hi": 0.034921915002560165
+    },
+    "left": {
+     "n": 793,
+     "v": 0.0605296343001261,
+     "lo": 0.04506884144704867,
+     "hi": 0.0801984388225336
+    }
+   },
+   "ordinary": {
+    "n": 138,
+    "hpmin": {
+     "n": 138,
+     "v": 0.7424137304000444,
+     "lo": 0.7016871121615332,
+     "hi": 0.7768610069999717
+    },
+    "kills": {
+     "n": 138,
+     "v": 2.4782608695652173,
+     "lo": 2.1693425324675326,
+     "hi": 2.769824375793483
+    },
+    "died50": {
+     "n": 138,
+     "v": 0.043478260869565216,
+     "lo": 0.02,
+     "hi": 0.07407407407407407
+    },
+    "cleared": {
+     "n": 138,
+     "v": 0.014492753623188406,
+     "lo": 0.0,
+     "hi": 0.030501876172607866
+    },
+    "left": {
+     "n": 138,
+     "v": 0.06521739130434782,
+     "lo": 0.032679738562091505,
+     "hi": 0.10688386041439475
+    }
+   }
+  },
+  "corridor dead end": {
+   "strong": {
+    "n": 1,
+    "hpmin": {
+     "n": 1,
+     "v": 0.8714285714285714,
+     "lo": null,
+     "hi": null
+    },
+    "kills": {
+     "n": 1,
+     "v": 2.0,
+     "lo": null,
+     "hi": null
+    },
+    "died50": {
+     "n": 1,
+     "v": 1.0,
+     "lo": null,
+     "hi": null
+    },
+    "cleared": {
+     "n": 1,
+     "v": 0.0,
+     "lo": null,
+     "hi": null
+    },
+    "left": {
+     "n": 1,
+     "v": 0.0,
+     "lo": null,
+     "hi": null
+    }
+   },
+   "ordinary": {
+    "n": 0,
+    "hpmin": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "kills": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "died50": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "cleared": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "left": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    }
+   }
+  },
+  "corridor straight": {
+   "strong": {
+    "n": 11,
+    "hpmin": {
+     "n": 11,
+     "v": 0.7753546319632822,
+     "lo": 0.5980736394326244,
+     "hi": 0.9079008061004556
+    },
+    "kills": {
+     "n": 11,
+     "v": 3.8181818181818183,
+     "lo": 2.5384615384615383,
+     "hi": 5.5049999999999955
+    },
+    "died50": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 11,
+     "v": 0.09090909090909091,
+     "lo": 0.0,
+     "hi": 0.2727272727272727
+    },
+    "left": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "ordinary": {
+    "n": 3,
+    "hpmin": {
+     "n": 3,
+     "v": 0.7851440329218106,
+     "lo": 0.7551440329218106,
+     "hi": 0.84
+    },
+    "kills": {
+     "n": 3,
+     "v": 2.6666666666666665,
+     "lo": 2.3333333333333335,
+     "hi": 3.0
+    },
+    "died50": {
+     "n": 3,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 3,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 3,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "corridor bend": {
+   "strong": {
+    "n": 7,
+    "hpmin": {
+     "n": 7,
+     "v": 0.5681901914094906,
+     "lo": 0.26876876876876876,
+     "hi": 0.8184910649296633
+    },
+    "kills": {
+     "n": 7,
+     "v": 5.142857142857143,
+     "lo": 2.8,
+     "hi": 6.555555555555555
+    },
+    "died50": {
+     "n": 7,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 7,
+     "v": 0.14285714285714285,
+     "lo": 0.0,
+     "hi": 0.3333333333333333
+    },
+    "left": {
+     "n": 7,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "ordinary": {
+    "n": 2,
+    "hpmin": {
+     "n": 2,
+     "v": 0.7778374507697816,
+     "lo": 0.5964912280701754,
+     "hi": 0.9591836734693877
+    },
+    "kills": {
+     "n": 2,
+     "v": 3.5,
+     "lo": 3.0,
+     "hi": 4.0
+    },
+    "died50": {
+     "n": 2,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "cleared": {
+     "n": 2,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "left": {
+     "n": 2,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "corridor junction": {
+   "strong": {
+    "n": 64,
+    "hpmin": {
+     "n": 64,
+     "v": 0.8813905418152411,
+     "lo": 0.853651378569291,
+     "hi": 0.9092649003912946
+    },
+    "kills": {
+     "n": 64,
+     "v": 4.234375,
+     "lo": 3.206260720411664,
+     "hi": 5.013857142857143
+    },
+    "died50": {
+     "n": 64,
+     "v": 0.015625,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    "cleared": {
+     "n": 64,
+     "v": 0.03125,
+     "lo": 0.0,
+     "hi": 0.0678314371952635
+    },
+    "left": {
+     "n": 64,
+     "v": 0.015625,
+     "lo": 0.0,
+     "hi": 0.045454545454545456
+    }
+   },
+   "ordinary": {
+    "n": 34,
+    "hpmin": {
+     "n": 34,
+     "v": 0.7796401631116793,
+     "lo": 0.7105959688996649,
+     "hi": 0.8471277719653991
+    },
+    "kills": {
+     "n": 34,
+     "v": 1.9705882352941178,
+     "lo": 1.5777350427350427,
+     "hi": 2.4575
+    },
+    "died50": {
+     "n": 34,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.13333333333333333
+    },
+    "cleared": {
+     "n": 34,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.1388888888888889
+    },
+    "left": {
+     "n": 34,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "no attack": {
+   "strong": {
+    "n": 304,
+    "hpmin": {
+     "n": 304,
+     "v": 0.8315115568381489,
+     "lo": 0.7972429320596099,
+     "hi": 0.857192848396951
+    },
+    "kills": {
+     "n": 304,
+     "v": 0.4868421052631579,
+     "lo": 0.3579051689429837,
+     "hi": 0.6298941566676421
+    },
+    "died50": {
+     "n": 304,
+     "v": 0.03618421052631579,
+     "lo": 0.01871618809821057,
+     "hi": 0.057194805194805146
+    },
+    "cleared": {
+     "n": 304,
+     "v": 0.023026315789473683,
+     "lo": 0.0040799801702057345,
+     "hi": 0.04225948913821914
+    },
+    "left": {
+     "n": 304,
+     "v": 0.13157894736842105,
+     "lo": 0.09604489002983417,
+     "hi": 0.1744212962962962
+    }
+   },
+   "ordinary": {
+    "n": 155,
+    "hpmin": {
+     "n": 155,
+     "v": 0.7190278323163236,
+     "lo": 0.6785153704477684,
+     "hi": 0.7592894407142761
+    },
+    "kills": {
+     "n": 155,
+     "v": 0.3548387096774194,
+     "lo": 0.2693683056422367,
+     "hi": 0.43793176154878277
+    },
+    "died50": {
+     "n": 155,
+     "v": 0.03225806451612903,
+     "lo": 0.013605442176870748,
+     "hi": 0.05263157894736842
+    },
+    "cleared": {
+     "n": 155,
+     "v": 0.012903225806451613,
+     "lo": 0.0,
+     "hi": 0.03184713375796178
+    },
+    "left": {
+     "n": 155,
+     "v": 0.13548387096774195,
+     "lo": 0.08944444444444445,
+     "hi": 0.18402341020265542
+    }
+   }
+  }
+ },
+ "stand_vs_stay": {
+  "cave level": {
+   "strong": {
+    "d_hpmin": {
+     "n": 209,
+     "v": 0.005134363786932479,
+     "lo": -0.02580073109408919,
+     "hi": 0.029958079075292254
+    },
+    "d_died50": {
+     "n": 209,
+     "v": -0.01258182555103758,
+     "lo": -0.029748123399569528,
+     "hi": 0.012162553039054188
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 24,
+     "v": -0.13500561327256203,
+     "lo": -0.21917913419076154,
+     "hi": -0.04515790314042332
+    },
+    "d_died50": {
+     "n": 24,
+     "v": 0.062024774906170387,
+     "lo": -0.019149837723648127,
+     "hi": 0.14424160141503248
+    }
+   }
+  },
+  "stairs": {
+   "strong": {
+    "d_hpmin": {
+     "n": 25,
+     "v": -0.13831775269033528,
+     "lo": -0.24298229031839938,
+     "hi": -0.008371583622896068
+    },
+    "d_died50": {
+     "n": 25,
+     "v": 0.0423128293779981,
+     "lo": -0.03618550405478784,
+     "hi": 0.1294393962509472
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 9,
+     "v": -0.07758204466110924,
+     "lo": -0.1834332485108595,
+     "hi": 0.036613855326975454
+    },
+    "d_died50": {
+     "n": 9,
+     "v": -0.04702923063578801,
+     "lo": -0.05573192239858907,
+     "hi": -0.03859108913753723
+    }
+   }
+  },
+  "next to stairs": {
+   "strong": {
+    "d_hpmin": {
+     "n": 29,
+     "v": 0.02544618312510674,
+     "lo": -0.04243230380513174,
+     "hi": 0.09859460569798628
+    },
+    "d_died50": {
+     "n": 29,
+     "v": -0.027872446637432182,
+     "lo": -0.037333348116993396,
+     "hi": -0.020385500346464625
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 3,
+     "v": -0.20729333475082998,
+     "lo": -0.42546324330563,
+     "hi": 0.010876573803970039
+    },
+    "d_died50": {
+     "n": 3,
+     "v": -0.019794584500466852,
+     "lo": -0.035667600373482725,
+     "hi": -0.00392156862745098
+    }
+   }
+  },
+  "doorway": {
+   "strong": {
+    "d_hpmin": {
+     "n": 342,
+     "v": -0.026081950905915627,
+     "lo": -0.06339865364476735,
+     "hi": -0.0049426765862767875
+    },
+    "d_died50": {
+     "n": 342,
+     "v": -0.010595947020549185,
+     "lo": -0.016479926542999852,
+     "hi": -0.0021321365825125167
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 46,
+     "v": -0.17631986661645033,
+     "lo": -0.23460112743316072,
+     "hi": -0.12020153841540439
+    },
+    "d_died50": {
+     "n": 46,
+     "v": 0.13181760363090947,
+     "lo": 0.028253205262657198,
+     "hi": 0.2521163938612181
+    }
+   }
+  },
+  "room next to doorway": {
+   "strong": {
+    "d_hpmin": {
+     "n": 329,
+     "v": -0.0050221328757765185,
+     "lo": -0.03234081729570859,
+     "hi": 0.01674865659301897
+    },
+    "d_died50": {
+     "n": 329,
+     "v": -0.007290427141071849,
+     "lo": -0.016158283862124312,
+     "hi": 0.003266106654598805
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 47,
+     "v": -0.10212973543329598,
+     "lo": -0.1679521606105902,
+     "hi": -0.018995323620203664
+    },
+    "d_died50": {
+     "n": 47,
+     "v": 0.07266502107232335,
+     "lo": 0.013928171254004272,
+     "hi": 0.12996779222932697
+    }
+   }
+  },
+  "corridor next to opening": {
+   "strong": {
+    "d_hpmin": {
+     "n": 2,
+     "v": 0.14868329659098195,
+     "lo": 0.1347772922597451,
+     "hi": 0.1625893009222188
+    },
+    "d_died50": {
+     "n": 2,
+     "v": -0.009782700959171548,
+     "lo": -0.013071895424836602,
+     "hi": -0.006493506493506494
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 2,
+     "v": -0.1809609777172464,
+     "lo": -0.5697104440648082,
+     "hi": 0.2077884886303154
+    },
+    "d_died50": {
+     "n": 2,
+     "v": -0.007936507936507936,
+     "lo": -0.015873015873015872,
+     "hi": 0.0
+    }
+   }
+  },
+  "room corner": {
+   "strong": {
+    "d_hpmin": {
+     "n": 13,
+     "v": -0.1647063900770991,
+     "lo": -0.29741093237586025,
+     "hi": -0.04221326727005052
+    },
+    "d_died50": {
+     "n": 13,
+     "v": -0.027388925088945644,
+     "lo": -0.04388314240900208,
+     "hi": -0.01650240932670104
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 2,
+     "v": -0.18336899888250513,
+     "lo": null,
+     "hi": null
+    },
+    "d_died50": {
+     "n": 2,
+     "v": -0.0058823529411764705,
+     "lo": null,
+     "hi": null
+    }
+   }
+  },
+  "room wall": {
+   "strong": {
+    "d_hpmin": {
+     "n": 226,
+     "v": 0.004173594905246426,
+     "lo": -0.021716464056895778,
+     "hi": 0.02833947788791861
+    },
+    "d_died50": {
+     "n": 226,
+     "v": -0.020721309155394156,
+     "lo": -0.029883058463678818,
+     "hi": -0.008540210205809869
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 29,
+     "v": -0.11448394890826993,
+     "lo": -0.21491982245130273,
+     "hi": -0.015383762558354688
+    },
+    "d_died50": {
+     "n": 29,
+     "v": 0.09246827465623082,
+     "lo": 0.01952485765834105,
+     "hi": 0.20489051708426187
+    }
+   }
+  },
+  "room open floor": {
+   "strong": {
+    "d_hpmin": {
+     "n": 407,
+     "v": 0.015749886019355674,
+     "lo": -0.012083938628908636,
+     "hi": 0.037668343087692346
+    },
+    "d_died50": {
+     "n": 407,
+     "v": -0.016031965423360436,
+     "lo": -0.024010572613969907,
+     "hi": -0.003195878627676233
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 47,
+     "v": -0.1445026001730415,
+     "lo": -0.24255846769175077,
+     "hi": -0.0738223424445986
+    },
+    "d_died50": {
+     "n": 47,
+     "v": 0.0703721659047197,
+     "lo": 0.010750479593522842,
+     "hi": 0.1528430584140606
+    }
+   }
+  },
+  "corridor straight": {
+   "strong": {
+    "d_hpmin": {
+     "n": 3,
+     "v": -0.2766045645458386,
+     "lo": -0.4303897197539685,
+     "hi": -0.12281940933770874
+    },
+    "d_died50": {
+     "n": 3,
+     "v": -0.017778720237329123,
+     "lo": -0.02512573045833079,
+     "hi": -0.010431710016327462
+    }
+   }
+  },
+  "corridor bend": {
+   "strong": {
+    "d_hpmin": {
+     "n": 3,
+     "v": -0.23278685139683666,
+     "lo": -0.8557786144906846,
+     "hi": 0.07870903015008729
+    },
+    "d_died50": {
+     "n": 3,
+     "v": -0.03433110243857907,
+     "lo": -0.03592032967032967,
+     "hi": -0.03115264797507788
+    }
+   }
+  },
+  "corridor junction": {
+   "strong": {
+    "d_hpmin": {
+     "n": 21,
+     "v": 0.026518893762591405,
+     "lo": -0.02257566121459024,
+     "hi": 0.07950397034972906
+    },
+    "d_died50": {
+     "n": 21,
+     "v": -0.034053532549570206,
+     "lo": -0.043000424005134374,
+     "hi": -0.025078924725049356
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 9,
+     "v": -0.0361345514320324,
+     "lo": -0.21406563991572364,
+     "hi": 0.11719899186262718
+    },
+    "d_died50": {
+     "n": 9,
+     "v": -0.05908717754412554,
+     "lo": -0.07326742130024314,
+     "hi": -0.045318745855830254
+    }
+   }
+  },
+  "ALL": {
+   "strong": {
+    "d_hpmin": {
+     "n": 1609,
+     "v": -0.0047737037285801726,
+     "lo": -0.027126761566835775,
+     "hi": 0.011445512568480474
+    },
+    "d_died50": {
+     "n": 1609,
+     "v": -0.012963049748112505,
+     "lo": -0.017804828610631204,
+     "hi": -0.0068802860788646095
+    }
+   },
+   "ordinary": {
+    "d_hpmin": {
+     "n": 218,
+     "v": -0.1313605146652576,
+     "lo": -0.16635930503558924,
+     "hi": -0.09911879156756417
+    },
+    "d_died50": {
+     "n": 218,
+     "v": 0.07300212371030117,
+     "lo": 0.039384328852628575,
+     "hi": 0.10751824440863875
+    }
+   }
+  }
+ },
+ "by_stage": {
+  "Dlvl 1-4": {
+   "crowds": [
+    220,
+    341
+   ],
+   "corridor": {
+    "strong": {
+     "n": 195,
+     "v": 0.035897435897435895,
+     "lo": 0.012711666925586455,
+     "hi": 0.06075082091437231
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.09747292418772563,
+     "lo": 0.06069743935309973,
+     "hi": 0.13390591789538409
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 195,
+     "v": 0.20512820512820512,
+     "lo": 0.14922347720855184,
+     "hi": 0.2546597118728265
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.23104693140794225,
+     "lo": 0.18091211484593836,
+     "hi": 0.28304974271012
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 195,
+     "v": 0.06153846153846154,
+     "lo": 0.036585365853658534,
+     "hi": 0.09340350877192977
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.11191335740072202,
+     "lo": 0.06568944099378882,
+     "hi": 0.16434672922014693
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 195,
+     "v": 0.16923076923076924,
+     "lo": 0.12021065558284527,
+     "hi": 0.21438873626373617
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.1407942238267148,
+     "lo": 0.09452202506779407,
+     "hi": 0.18609533108467952
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 195,
+     "v": 0.2358974358974359,
+     "lo": 0.17221766848816028,
+     "hi": 0.28884191525745767
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.1263537906137184,
+     "lo": 0.09054593257036807,
+     "hi": 0.15751151313852277
+    },
+    "verdict": "strong higher"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 195,
+     "v": 0.14871794871794872,
+     "lo": 0.11196071848245762,
+     "hi": 0.1891891891891892
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 0.1407942238267148,
+     "lo": 0.10697613122310624,
+     "hi": 0.18424170616113741
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 195,
+     "v": 5.6,
+     "lo": 5.29480223880597,
+     "hi": 5.8667948717948715
+    },
+    "ordinary": {
+     "n": 277,
+     "v": 5.216606498194946,
+     "lo": 5.013573740500985,
+     "hi": 5.390380658436214
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 220,
+     "v": 0.6818181818181818,
+     "lo": 0.6201255476912706,
+     "hi": 0.754330301777594
+    },
+    "ordinary": {
+     "n": 341,
+     "v": 0.7038123167155426,
+     "lo": 0.6648990768806834,
+     "hi": 0.7473801916932907
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 220,
+     "v": 0.8167065202623549,
+     "lo": 0.7870271165372492,
+     "hi": 0.8451332990583502
+    },
+    "ordinary": {
+     "n": 341,
+     "v": 0.715519550033532,
+     "lo": 0.6879562824063237,
+     "hi": 0.7419225310478068
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 220,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 341,
+     "v": 0.05278592375366569,
+     "lo": 0.027209035788228333,
+     "hi": 0.07908833352095758
+    }
+   }
+  },
+  "Dlvl 5-9": {
+   "crowds": [
+    600,
+    460
+   ],
+   "corridor": {
+    "strong": {
+     "n": 524,
+     "v": 0.04770992366412214,
+     "lo": 0.030762300762300764,
+     "hi": 0.06079118280328968
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.041237113402061855,
+     "lo": 0.023674934725848567,
+     "hi": 0.05743307601956439
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 524,
+     "v": 0.19083969465648856,
+     "lo": 0.14927620937837702,
+     "hi": 0.2302442703682658
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.21649484536082475,
+     "lo": 0.17999705014749262,
+     "hi": 0.25290402994144295
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 524,
+     "v": 0.04580152671755725,
+     "lo": 0.028628979172700703,
+     "hi": 0.06648089212130992
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.05670103092783505,
+     "lo": 0.037521241971254934,
+     "hi": 0.08222583818966166
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 524,
+     "v": 0.14885496183206107,
+     "lo": 0.11512423737043215,
+     "hi": 0.18005722482904468
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.13917525773195877,
+     "lo": 0.10404393063583815,
+     "hi": 0.17033740156010896
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 524,
+     "v": 0.2786259541984733,
+     "lo": 0.23781403781403782,
+     "hi": 0.33109619686800895
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.20618556701030927,
+     "lo": 0.15961840994551452,
+     "hi": 0.25219330400782014
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 524,
+     "v": 0.18702290076335878,
+     "lo": 0.15928197908286404,
+     "hi": 0.21556209150326797
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 0.21649484536082475,
+     "lo": 0.17233146286337775,
+     "hi": 0.2678228944790459
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 524,
+     "v": 5.998091603053435,
+     "lo": 5.855046915773694,
+     "hi": 6.199355550212727
+    },
+    "ordinary": {
+     "n": 388,
+     "v": 5.788659793814433,
+     "lo": 5.552683383916281,
+     "hi": 6.02092803030303
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 600,
+     "v": 0.6316666666666667,
+     "lo": 0.5939989251868005,
+     "hi": 0.6666973039215686
+    },
+    "ordinary": {
+     "n": 460,
+     "v": 0.6826086956521739,
+     "lo": 0.6392198453831736,
+     "hi": 0.7207267496942449
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 600,
+     "v": 0.8463781612572877,
+     "lo": 0.8223563410191427,
+     "hi": 0.8724512777991816
+    },
+    "ordinary": {
+     "n": 460,
+     "v": 0.7410183508399388,
+     "lo": 0.7185594552210521,
+     "hi": 0.7641325960452923
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 600,
+     "v": 0.0016666666666666668,
+     "lo": 0.0,
+     "hi": 0.005166659670039039
+    },
+    "ordinary": {
+     "n": 460,
+     "v": 0.03695652173913044,
+     "lo": 0.022591059510412376,
+     "hi": 0.05545880740824659
+    }
+   }
+  },
+  "Dlvl 10+": {
+   "crowds": [
+    2984,
+    122
+   ],
+   "corridor": {
+    "strong": {
+     "n": 2781,
+     "v": 0.021574973031283712,
+     "lo": 0.014793707989299213,
+     "hi": 0.028991197242025632
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.019417475728155338,
+     "lo": 0.0,
+     "hi": 0.044461028192371466
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 2781,
+     "v": 0.2513484358144552,
+     "lo": 0.22169152317093999,
+     "hi": 0.27301629918985465
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.1262135922330097,
+     "lo": 0.07142857142857142,
+     "hi": 0.20181169241890293
+    },
+    "verdict": "strong higher"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 2781,
+     "v": 0.03631787126932758,
+     "lo": 0.02729917349625461,
+     "hi": 0.04669540083895145
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.20388349514563106,
+     "lo": 0.06051693404634582,
+     "hi": 0.37311507936507926
+    },
+    "verdict": "strong lower"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 2781,
+     "v": 0.13915857605177995,
+     "lo": 0.11972048171042686,
+     "hi": 0.16341475012806217
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.1553398058252427,
+     "lo": 0.08076767676767678,
+     "hi": 0.2522833178005591
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 2781,
+     "v": 0.21610931319669183,
+     "lo": 0.19527349781784342,
+     "hi": 0.23720976353928297
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.22330097087378642,
+     "lo": 0.16754449388209122,
+     "hi": 0.29756401137980065
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 2781,
+     "v": 0.17979144192736426,
+     "lo": 0.16424216527646465,
+     "hi": 0.19595165052482125
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 0.13592233009708737,
+     "lo": 0.06836635586635588,
+     "hi": 0.233395061728395
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 2781,
+     "v": 5.394822006472492,
+     "lo": 5.283975307640846,
+     "hi": 5.511772523739076
+    },
+    "ordinary": {
+     "n": 103,
+     "v": 6.330097087378641,
+     "lo": 5.851954022988506,
+     "hi": 6.765930706521739
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 2984,
+     "v": 0.5170911528150134,
+     "lo": 0.49745108315863035,
+     "hi": 0.5359615473561278
+    },
+    "ordinary": {
+     "n": 122,
+     "v": 0.7459016393442623,
+     "lo": 0.6803917525773197,
+     "hi": 0.8046903967371153
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 2984,
+     "v": 0.8525341539168505,
+     "lo": 0.8280758641341245,
+     "hi": 0.8708842666312651
+    },
+    "ordinary": {
+     "n": 122,
+     "v": 0.6034834368932644,
+     "lo": 0.5186698795412333,
+     "hi": 0.6856135753889449
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 2984,
+     "v": 0.02111260053619303,
+     "lo": 0.013643831974477136,
+     "hi": 0.03200192230676812
+    },
+    "ordinary": {
+     "n": 122,
+     "v": 0.09836065573770492,
+     "lo": 0.05552503052503052,
+     "hi": 0.13827755719417653
+    }
+   }
+  }
+ },
+ "by_group": {
+  "jackal": {
+   "crowds": [
+    47,
+    90
+   ],
+   "corridor": {
+    "strong": {
+     "n": 44,
+     "v": 0.045454545454545456,
+     "lo": 0.0,
+     "hi": 0.0975609756097561
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.07042253521126761,
+     "lo": 0.015151515151515152,
+     "hi": 0.1310085354896675
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 44,
+     "v": 0.2727272727272727,
+     "lo": 0.18358070500927645,
+     "hi": 0.40540540540540543
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.36619718309859156,
+     "lo": 0.2691838649155722,
+     "hi": 0.4769899665551839
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 44,
+     "v": 0.09090909090909091,
+     "lo": 0.02857142857142857,
+     "hi": 0.1623873873873872
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.08450704225352113,
+     "lo": 0.022222222222222223,
+     "hi": 0.14468273092369469
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 44,
+     "v": 0.1590909090909091,
+     "lo": 0.040775510204081634,
+     "hi": 0.2861344537815122
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.15492957746478872,
+     "lo": 0.08135783945986498,
+     "hi": 0.2191780821917808
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 44,
+     "v": 0.25,
+     "lo": 0.14705882352941177,
+     "hi": 0.35728571428571415
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.11267605633802817,
+     "lo": 0.04805585980284777,
+     "hi": 0.193010752688172
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 44,
+     "v": 0.09090909090909091,
+     "lo": 0.023781838316722037,
+     "hi": 0.16279069767441862
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 0.11267605633802817,
+     "lo": 0.047619047619047616,
+     "hi": 0.18464387464387463
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 44,
+     "v": 5.590909090909091,
+     "lo": 5.0964809384164225,
+     "hi": 6.091769041769041
+    },
+    "ordinary": {
+     "n": 71,
+     "v": 5.098591549295775,
+     "lo": 4.753253424657534,
+     "hi": 5.444902634593356
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 47,
+     "v": 0.7021276595744681,
+     "lo": 0.5526315789473685,
+     "hi": 0.803610248447205
+    },
+    "ordinary": {
+     "n": 90,
+     "v": 0.7444444444444445,
+     "lo": 0.653298245614035,
+     "hi": 0.8115266393442623
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 47,
+     "v": 0.8350943014502075,
+     "lo": 0.7848844768668595,
+     "hi": 0.882267711481306
+    },
+    "ordinary": {
+     "n": 90,
+     "v": 0.775144247007276,
+     "lo": 0.7353598554679978,
+     "hi": 0.8091202699207491
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 47,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 90,
+     "v": 0.022222222222222223,
+     "lo": 0.0,
+     "hi": 0.04881671093938659
+    }
+   }
+  },
+  "gnome/dwarf/orc pack": {
+   "crowds": [
+    417,
+    335
+   ],
+   "corridor": {
+    "strong": {
+     "n": 385,
+     "v": 0.04155844155844156,
+     "lo": 0.013732044406105839,
+     "hi": 0.07323039422670914
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.031578947368421054,
+     "lo": 0.014921678735037682,
+     "hi": 0.04728063241106718
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 385,
+     "v": 0.16363636363636364,
+     "lo": 0.12697484639016898,
+     "hi": 0.20468646206988175
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.13333333333333333,
+     "lo": 0.09842196979475927,
+     "hi": 0.1716534514925373
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 385,
+     "v": 0.05974025974025974,
+     "lo": 0.03924864016389167,
+     "hi": 0.080624151541546
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.12280701754385964,
+     "lo": 0.07348330421277423,
+     "hi": 0.1815841340231584
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 385,
+     "v": 0.14025974025974025,
+     "lo": 0.09521475256769374,
+     "hi": 0.1801813234554351
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.11228070175438597,
+     "lo": 0.08012231089521166,
+     "hi": 0.14187385193728907
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 385,
+     "v": 0.24675324675324675,
+     "lo": 0.21263746491780744,
+     "hi": 0.29160636294426406
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.18596491228070175,
+     "lo": 0.14597358077957384,
+     "hi": 0.229475802419758
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 385,
+     "v": 0.2,
+     "lo": 0.16626461066793063,
+     "hi": 0.23809523809523808
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 0.17192982456140352,
+     "lo": 0.13603136169722127,
+     "hi": 0.21255876068376062
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 385,
+     "v": 6.025974025974026,
+     "lo": 5.79991935483871,
+     "hi": 6.260627132831112
+    },
+    "ordinary": {
+     "n": 285,
+     "v": 6.03859649122807,
+     "lo": 5.850623360315716,
+     "hi": 6.259405670665212
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 417,
+     "v": 0.6378896882494005,
+     "lo": 0.585534370551149,
+     "hi": 0.6874638780898524
+    },
+    "ordinary": {
+     "n": 335,
+     "v": 0.7343283582089553,
+     "lo": 0.6996648400533829,
+     "hi": 0.7744550708683087
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 417,
+     "v": 0.8205789724469835,
+     "lo": 0.7993703797907351,
+     "hi": 0.8423833095392426
+    },
+    "ordinary": {
+     "n": 335,
+     "v": 0.714497862867122,
+     "lo": 0.684369025062025,
+     "hi": 0.7415240860665709
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 417,
+     "v": 0.007194244604316547,
+     "lo": 0.0,
+     "hi": 0.018525925925925918
+    },
+    "ordinary": {
+     "n": 335,
+     "v": 0.01791044776119403,
+     "lo": 0.0061672278338945,
+     "hi": 0.03226241196417702
+    }
+   }
+  },
+  "soldier ant": {
+   "crowds": [
+    156,
+    11
+   ],
+   "corridor": {
+    "strong": {
+     "n": 151,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 151,
+     "v": 0.2913907284768212,
+     "lo": 0.1946331715672281,
+     "hi": 0.35714285714285715
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.18181818181818182,
+     "lo": 0.0,
+     "hi": 0.36363636363636365
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 151,
+     "v": 0.006622516556291391,
+     "lo": 0.0,
+     "hi": 0.02258241758241756
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 151,
+     "v": 0.09271523178807947,
+     "lo": 0.056895229329651784,
+     "hi": 0.13529632905793895
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 151,
+     "v": 0.31788079470198677,
+     "lo": 0.24313465250965252,
+     "hi": 0.3770563704342824
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.36363636363636365,
+     "lo": 0.09090909090909091,
+     "hi": 0.6363636363636364
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 151,
+     "v": 0.15894039735099338,
+     "lo": 0.10222160834868017,
+     "hi": 0.23783890290037818
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.36363636363636365,
+     "lo": 0.17727272727272753,
+     "hi": 0.6363636363636364
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 151,
+     "v": 5.324503311258278,
+     "lo": 5.022756511652431,
+     "hi": 5.644323527566957
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 6.454545454545454,
+     "lo": 5.363636363636363,
+     "hi": 7.549999999999996
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 156,
+     "v": 0.391025641025641,
+     "lo": 0.29091561423650975,
+     "hi": 0.4575396825396825
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.36363636363636365,
+     "lo": 0.09090909090909091,
+     "hi": 0.6363636363636364
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 156,
+     "v": 0.7948562502178768,
+     "lo": 0.7150001052212699,
+     "hi": 0.8562379885304837
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.14970576020104323,
+     "lo": 0.07436905861434162,
+     "hi": 0.2486360145145521
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 156,
+     "v": 0.01282051282051282,
+     "lo": 0.0,
+     "hi": 0.03289835164835164
+    },
+    "ordinary": {
+     "n": 11,
+     "v": 0.8181818181818182,
+     "lo": 0.6363636363636364,
+     "hi": 1.0
+    }
+   }
+  },
+  "killer bee": {
+   "crowds": [
+    209,
+    31
+   ],
+   "corridor": {
+    "strong": {
+     "n": 199,
+     "v": 0.035175879396984924,
+     "lo": 0.017241379310344827,
+     "hi": 0.05849673202614377
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.038461538461538464,
+     "lo": 0.0,
+     "hi": 0.12
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 199,
+     "v": 0.2663316582914573,
+     "lo": 0.2216222866911879,
+     "hi": 0.30867379406898304
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.3076923076923077,
+     "lo": 0.16,
+     "hi": 0.46153846153846156
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 199,
+     "v": 0.010050251256281407,
+     "lo": 0.0,
+     "hi": 0.024547451336817384
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.11538461538461539,
+     "lo": 0.037037037037037035,
+     "hi": 0.2222222222222222
+    },
+    "verdict": "strong lower"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 199,
+     "v": 0.1457286432160804,
+     "lo": 0.0981907894736842,
+     "hi": 0.2
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.11538461538461539,
+     "lo": 0.029330065359477128,
+     "hi": 0.25046296296296255
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 199,
+     "v": 0.23115577889447236,
+     "lo": 0.18229532898041187,
+     "hi": 0.2770790612895876
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.15384615384615385,
+     "lo": 0.045454545454545456,
+     "hi": 0.25
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 199,
+     "v": 0.21608040201005024,
+     "lo": 0.16349569168536834,
+     "hi": 0.26115449860768813
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 0.19230769230769232,
+     "lo": 0.06896551724137931,
+     "hi": 0.3333333333333333
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 199,
+     "v": 5.673366834170854,
+     "lo": 5.424571782736083,
+     "hi": 5.849820854954286
+    },
+    "ordinary": {
+     "n": 26,
+     "v": 5.461538461538462,
+     "lo": 4.826086956521739,
+     "hi": 6.080166666666667
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 209,
+     "v": 0.3875598086124402,
+     "lo": 0.34575568226196984,
+     "hi": 0.4474215246636771
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.7096774193548387,
+     "lo": 0.5748214285714285,
+     "hi": 0.8387741935483871
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 209,
+     "v": 0.8933719334649022,
+     "lo": 0.8650516832670087,
+     "hi": 0.914867426118705
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.7887415721385246,
+     "lo": 0.71976234674204,
+     "hi": 0.8538181102343603
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 209,
+     "v": 0.009569377990430622,
+     "lo": 0.0,
+     "hi": 0.022124418640946383
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.06451612903225806,
+     "lo": 0.0,
+     "hi": 0.1541538461538459
+    }
+   }
+  },
+  "giant beetle": {
+   "crowds": [
+    91,
+    10
+   ],
+   "corridor": {
+    "strong": {
+     "n": 84,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 84,
+     "v": 0.39285714285714285,
+     "lo": 0.32350678733031674,
+     "hi": 0.460576923076923
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.5,
+     "lo": 0.25,
+     "hi": 0.75
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 84,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 84,
+     "v": 0.05952380952380952,
+     "lo": 0.03259116409537167,
+     "hi": 0.09215116279069763
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 84,
+     "v": 0.21428571428571427,
+     "lo": 0.10522388059701492,
+     "hi": 0.2876944508938936
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.3,
+     "lo": 0.0,
+     "hi": 0.5
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 84,
+     "v": 0.2261904761904762,
+     "lo": 0.1486075205640423,
+     "hi": 0.32509615384615376
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.1,
+     "lo": 0.0,
+     "hi": 0.3
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 84,
+     "v": 4.964285714285714,
+     "lo": 4.629512459371615,
+     "hi": 5.273168578993821
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 5.3,
+     "lo": 4.11875,
+     "hi": 6.214285714285714
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 91,
+     "v": 0.37362637362637363,
+     "lo": 0.25,
+     "hi": 0.5333333333333333
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.9,
+     "lo": 0.7857142857142857,
+     "hi": 1.0
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 91,
+     "v": 0.8405803678380898,
+     "lo": 0.7845644439557217,
+     "hi": 0.8814453483369507
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.7868815757997688,
+     "lo": 0.7274754367061296,
+     "hi": 0.8549489354589612
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 91,
+     "v": 0.02197802197802198,
+     "lo": 0.0,
+     "hi": 0.06785505552308586
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "zombie": {
+   "crowds": [
+    548,
+    45
+   ],
+   "corridor": {
+    "strong": {
+     "n": 528,
+     "v": 0.017045454545454544,
+     "lo": 0.005029203208982209,
+     "hi": 0.02684925072488641
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.02857142857142857,
+     "lo": 0.0,
+     "hi": 0.0811936936936936
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 528,
+     "v": 0.2897727272727273,
+     "lo": 0.2142297357814599,
+     "hi": 0.3493647758897662
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.34285714285714286,
+     "lo": 0.2220486111111111,
+     "hi": 0.47242063492063474
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 528,
+     "v": 0.015151515151515152,
+     "lo": 0.0050242867090041195,
+     "hi": 0.027337972353106373
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 528,
+     "v": 0.17803030303030304,
+     "lo": 0.15314422070796008,
+     "hi": 0.2124109371454504
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.22857142857142856,
+     "lo": 0.10810810810810811,
+     "hi": 0.344209558823529
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 528,
+     "v": 0.13068181818181818,
+     "lo": 0.10055147756154927,
+     "hi": 0.17436967839244877
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.11428571428571428,
+     "lo": 0.032207661290322584,
+     "hi": 0.2
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 528,
+     "v": 0.25757575757575757,
+     "lo": 0.22568053105187263,
+     "hi": 0.30435431537962365
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 0.17142857142857143,
+     "lo": 0.08333333333333333,
+     "hi": 0.2759578544061302
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 528,
+     "v": 5.232954545454546,
+     "lo": 5.040578242335272,
+     "hi": 5.526102863575599
+    },
+    "ordinary": {
+     "n": 35,
+     "v": 5.257142857142857,
+     "lo": 4.868333333333333,
+     "hi": 5.657619047619048
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 548,
+     "v": 0.4744525547445255,
+     "lo": 0.44217674163582493,
+     "hi": 0.5073966286697493
+    },
+    "ordinary": {
+     "n": 45,
+     "v": 0.6666666666666666,
+     "lo": 0.5641025641025641,
+     "hi": 0.7719696969696969
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 548,
+     "v": 0.8964101849710698,
+     "lo": 0.8697456715962704,
+     "hi": 0.9154070501714988
+    },
+    "ordinary": {
+     "n": 45,
+     "v": 0.7112576343569996,
+     "lo": 0.6469809460453432,
+     "hi": 0.7682475138701914
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 548,
+     "v": 0.0036496350364963502,
+     "lo": 0.0,
+     "hi": 0.009176001486812982
+    },
+    "ordinary": {
+     "n": 45,
+     "v": 0.022222222222222223,
+     "lo": 0.0,
+     "hi": 0.06389916743755775
+    }
+   }
+  },
+  "werecreature": {
+   "crowds": [
+    70,
+    68
+   ],
+   "corridor": {
+    "strong": {
+     "n": 66,
+     "v": 0.09090909090909091,
+     "lo": 0.03333333333333333,
+     "hi": 0.16430348258706456
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.19047619047619047,
+     "lo": 0.10708874458874458,
+     "hi": 0.2833457711442786
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "doorway": {
+    "strong": {
+     "n": 66,
+     "v": 0.19696969696969696,
+     "lo": 0.08333333333333333,
+     "hi": 0.3151484018264839
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.23809523809523808,
+     "lo": 0.13876262626262628,
+     "hi": 0.3389830508474576
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 66,
+     "v": 0.030303030303030304,
+     "lo": 0.0,
+     "hi": 0.09097902097902091
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.07936507936507936,
+     "lo": 0.017543859649122806,
+     "hi": 0.13930973101265814
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 66,
+     "v": 0.21212121212121213,
+     "lo": 0.1199322033898305,
+     "hi": 0.300151515151515
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.1111111111111111,
+     "lo": 0.053524436090225565,
+     "hi": 0.16417910447761194
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 66,
+     "v": 0.2878787878787879,
+     "lo": 0.2,
+     "hi": 0.37322761194029846
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.1111111111111111,
+     "lo": 0.05555555555555555,
+     "hi": 0.16666666666666666
+    },
+    "verdict": "strong higher"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 66,
+     "v": 0.07575757575757576,
+     "lo": 0.03074592074592075,
+     "hi": 0.11909523809523805
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 0.19047619047619047,
+     "lo": 0.10167346063076593,
+     "hi": 0.2833457711442786
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 66,
+     "v": 5.333333333333333,
+     "lo": 4.723349056603774,
+     "hi": 5.8252767828069025
+    },
+    "ordinary": {
+     "n": 63,
+     "v": 4.888888888888889,
+     "lo": 4.468176145480478,
+     "hi": 5.344827586206897
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 70,
+     "v": 0.5714285714285714,
+     "lo": 0.4943295880149813,
+     "hi": 0.682579365079365
+    },
+    "ordinary": {
+     "n": 68,
+     "v": 0.6617647058823529,
+     "lo": 0.5714285714285714,
+     "hi": 0.75
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 70,
+     "v": 0.7811284624993109,
+     "lo": 0.7287287189324364,
+     "hi": 0.8303129201799261
+    },
+    "ordinary": {
+     "n": 68,
+     "v": 0.6712431133666511,
+     "lo": 0.6067683610030299,
+     "hi": 0.7288556409239019
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 70,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 68,
+     "v": 0.058823529411764705,
+     "lo": 0.014695225916453539,
+     "hi": 0.11290322580645161
+    }
+   }
+  },
+  "soldier": {
+   "crowds": [
+    342,
+    4
+   ],
+   "corridor": {
+    "strong": {
+     "n": 309,
+     "v": 0.05177993527508091,
+     "lo": 0.03147405487357559,
+     "hi": 0.07582960766968702
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   },
+   "doorway": {
+    "strong": {
+     "n": 309,
+     "v": 0.3300970873786408,
+     "lo": 0.2799344262295082,
+     "hi": 0.3826232422822046
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.25,
+     "lo": 0.0,
+     "hi": 0.5
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 309,
+     "v": 0.03559870550161812,
+     "lo": 0.01574494364675004,
+     "hi": 0.061832534371983085
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.25,
+     "lo": 0.0,
+     "hi": 0.6666666666666666
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 309,
+     "v": 0.10355987055016182,
+     "lo": 0.07523152416661545,
+     "hi": 0.13657099423106905
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.25,
+     "lo": 0.0,
+     "hi": 0.6666666666666666
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 309,
+     "v": 0.18446601941747573,
+     "lo": 0.13466519494068996,
+     "hi": 0.24098315094667355
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 309,
+     "v": 0.14563106796116504,
+     "lo": 0.10779426385406761,
+     "hi": 0.1810089484584424
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.25,
+     "lo": 0.0,
+     "hi": 0.4
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 309,
+     "v": 4.880258899676376,
+     "lo": 4.58950628794,
+     "hi": 5.222644763911887
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 4.25,
+     "lo": 2.6,
+     "hi": 7.0
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 342,
+     "v": 0.43567251461988304,
+     "lo": 0.3860029211295034,
+     "hi": 0.483608478628219
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 342,
+     "v": 0.7747674549558049,
+     "lo": 0.7313644810077861,
+     "hi": 0.8099029724119299
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.45487458853672313,
+     "lo": 0.31034643627661207,
+     "hi": 0.6534496431403648
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 342,
+     "v": 0.038011695906432746,
+     "lo": 0.017993319274048306,
+     "hi": 0.06797092483761208
+    },
+    "ordinary": {
+     "n": 4,
+     "v": 0.25,
+     "lo": 0.0,
+     "hi": 0.6666666666666666
+    }
+   }
+  },
+  "other": {
+   "crowds": [
+    1924,
+    329
+   ],
+   "corridor": {
+    "strong": {
+     "n": 1734,
+     "v": 0.020761245674740483,
+     "lo": 0.013336028181811203,
+     "hi": 0.027938572073341446
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.06463878326996197,
+     "lo": 0.03601994851994852,
+     "hi": 0.09125633056182257
+    },
+    "verdict": "strong lower"
+   },
+   "doorway": {
+    "strong": {
+     "n": 1734,
+     "v": 0.21107266435986158,
+     "lo": 0.18655761837627888,
+     "hi": 0.24165358147995605
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.20532319391634982,
+     "lo": 0.1576905751905752,
+     "hi": 0.2551598049837486
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "stairs or next to stairs": {
+    "strong": {
+     "n": 1734,
+     "v": 0.049596309111880045,
+     "lo": 0.0392352385632814,
+     "hi": 0.06135909942305205
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.09125475285171103,
+     "lo": 0.04108191221694157,
+     "hi": 0.15319208202453624
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room wall or corner": {
+    "strong": {
+     "n": 1734,
+     "v": 0.14359861591695502,
+     "lo": 0.11777124183006535,
+     "hi": 0.17031507189051032
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.17870722433460076,
+     "lo": 0.12375840771606245,
+     "hi": 0.2362311542452542
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room open floor": {
+    "strong": {
+     "n": 1734,
+     "v": 0.24798154555940022,
+     "lo": 0.2213657106904214,
+     "hi": 0.27705080215329464
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.20912547528517111,
+     "lo": 0.1532296918767507,
+     "hi": 0.25593070104754223
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "room next to doorway": {
+    "strong": {
+     "n": 1734,
+     "v": 0.1580161476355248,
+     "lo": 0.143036989275775,
+     "hi": 0.17209497259122877
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 0.19391634980988592,
+     "lo": 0.13502380196762934,
+     "hi": 0.26270990221422946
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "open": {
+    "strong": {
+     "n": 1734,
+     "v": 5.593425605536332,
+     "lo": 5.459418447785843,
+     "hi": 5.710624982617574
+    },
+    "ordinary": {
+     "n": 263,
+     "v": 5.64638783269962,
+     "lo": 5.419564516129032,
+     "hi": 5.887280934678704
+    }
+   },
+   "never_moved": {
+    "strong": {
+     "n": 1924,
+     "v": 0.5966735966735967,
+     "lo": 0.5779467573759259,
+     "hi": 0.6164186707226081
+    },
+    "ordinary": {
+     "n": 329,
+     "v": 0.6747720364741642,
+     "lo": 0.614671306737175,
+     "hi": 0.7302099334357398
+    }
+   },
+   "hpmin": {
+    "strong": {
+     "n": 1924,
+     "v": 0.8585998008763094,
+     "lo": 0.8422430291257293,
+     "hi": 0.8734669766050969
+    },
+    "ordinary": {
+     "n": 329,
+     "v": 0.7171082963282558,
+     "lo": 0.6673303058388708,
+     "hi": 0.7545499597321632
+    }
+   },
+   "died": {
+    "strong": {
+     "n": 1924,
+     "v": 0.02079002079002079,
+     "lo": 0.013200754801867137,
+     "hi": 0.03114156320082122
+    },
+    "ordinary": {
+     "n": 329,
+     "v": 0.0668693009118541,
+     "lo": 0.04150865106083144,
+     "hi": 0.09186804235677436
+    }
+   }
+  }
+ },
+ "fights": {
+  "strong": 9482,
+  "ordinary": 7934
+ },
+ "fights_single": {
+  "cave level": {
+   "strong": {
+    "n": 9077,
+    "v": 0.1684477250192795,
+    "lo": 0.14820622572281927,
+    "hi": 0.18736949637725647
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.11080550098231827,
+    "lo": 0.09061405591659659,
+    "hi": 0.12901705253450485
+   },
+   "verdict": "strong higher"
+  },
+  "stairs": {
+   "strong": {
+    "n": 9077,
+    "v": 0.019830340420843893,
+    "lo": 0.016453394280725207,
+    "hi": 0.02359077194760608
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.020956123117223315,
+    "lo": 0.015232158097741222,
+    "hi": 0.02701052553919782
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "next to stairs": {
+   "strong": {
+    "n": 9077,
+    "v": 0.025448936873416327,
+    "lo": 0.022620976277819164,
+    "hi": 0.02878732207405494
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.034053700065487885,
+    "lo": 0.029490913327120224,
+    "hi": 0.03848702842313063
+   },
+   "verdict": "strong lower"
+  },
+  "doorway": {
+   "strong": {
+    "n": 9077,
+    "v": 0.15511732951415666,
+    "lo": 0.139572538090908,
+    "hi": 0.16870366720442273
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.1203667321545514,
+    "lo": 0.10847029717487917,
+    "hi": 0.13217801382811842
+   },
+   "verdict": "strong higher"
+  },
+  "room next to doorway": {
+   "strong": {
+    "n": 9077,
+    "v": 0.1819984576401895,
+    "lo": 0.1691332994427537,
+    "hi": 0.19784625610967263
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.19790438768827767,
+    "lo": 0.18288202954625943,
+    "hi": 0.21510735571736705
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor next to opening": {
+   "strong": {
+    "n": 9077,
+    "v": 0.01663545224193015,
+    "lo": 0.012914155812132564,
+    "hi": 0.02011134907196796
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.024230517354289455,
+    "lo": 0.020921987550911965,
+    "hi": 0.028109305990805782
+   },
+   "verdict": "strong lower"
+  },
+  "room corner": {
+   "strong": {
+    "n": 9077,
+    "v": 0.011016855789357717,
+    "lo": 0.008823884320619315,
+    "hi": 0.01326833806561154
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.01309757694826457,
+    "lo": 0.010540709692107957,
+    "hi": 0.015367467716372261
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room wall": {
+   "strong": {
+    "n": 9077,
+    "v": 0.12845653850391098,
+    "lo": 0.11808783539502803,
+    "hi": 0.14032731531867132
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.12324819908316961,
+    "lo": 0.1128929071586645,
+    "hi": 0.13259472610565332
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room open floor": {
+   "strong": {
+    "n": 9077,
+    "v": 0.19896441555580038,
+    "lo": 0.18772060728168996,
+    "hi": 0.20940702782399606
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.19607072691552063,
+    "lo": 0.1821598523726516,
+    "hi": 0.20708637149330147
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor dead end": {
+   "strong": {
+    "n": 9077,
+    "v": 0.0015423598105100804,
+    "lo": 0.0008488339076526962,
+    "hi": 0.0025038284828772365
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.002357563850687623,
+    "lo": 0.0012571125295514954,
+    "hi": 0.003405219536963532
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor straight": {
+   "strong": {
+    "n": 9077,
+    "v": 0.025228599757629172,
+    "lo": 0.021074858909165096,
+    "hi": 0.029602520783959113
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.0518664047151277,
+    "lo": 0.044927651263101755,
+    "hi": 0.058219383697263746
+   },
+   "verdict": "strong lower"
+  },
+  "corridor bend": {
+   "strong": {
+    "n": 9077,
+    "v": 0.006499944915721053,
+    "lo": 0.004730371647772708,
+    "hi": 0.00906567166379889
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.01493123772102161,
+    "lo": 0.011642112768121386,
+    "hi": 0.018463342382126578
+   },
+   "verdict": "strong lower"
+  },
+  "corridor junction": {
+   "strong": {
+    "n": 9077,
+    "v": 0.0608130439572546,
+    "lo": 0.051881585651774996,
+    "hi": 0.06879168333048558
+   },
+   "ordinary": {
+    "n": 7635,
+    "v": 0.09011132940406025,
+    "lo": 0.08017233200287902,
+    "hi": 0.09988318316844007
+   },
+   "verdict": "strong lower"
+  },
+  "never moved": {
+   "strong": {
+    "n": 9482,
+    "v": 0.30310061168529845,
+    "lo": 0.26975423775351676,
+    "hi": 0.33240847530026635
+   },
+   "ordinary": {
+    "n": 7934,
+    "v": 0.4371061255356693,
+    "lo": 0.41496707580060715,
+    "hi": 0.45693573246970065
+   }
+  }
+ },
+ "fights_seriou": {
+  "cave level": {
+   "strong": {
+    "n": 865,
+    "v": 0.14219653179190753,
+    "lo": 0.11545541465378421,
+    "hi": 0.1737547078564415
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.12697448359659783,
+    "lo": 0.10144010273344341,
+    "hi": 0.15034162470141763
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "stairs": {
+   "strong": {
+    "n": 865,
+    "v": 0.03930635838150289,
+    "lo": 0.024445001170343497,
+    "hi": 0.057591462138806934
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.035844471445929525,
+    "lo": 0.020954894595282762,
+    "hi": 0.05342504811137828
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "next to stairs": {
+   "strong": {
+    "n": 865,
+    "v": 0.04161849710982659,
+    "lo": 0.02737496517300164,
+    "hi": 0.05773060655819275
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.035844471445929525,
+    "lo": 0.028751714366545406,
+    "hi": 0.04310477617014044
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "doorway": {
+   "strong": {
+    "n": 865,
+    "v": 0.15028901734104047,
+    "lo": 0.11564711839719616,
+    "hi": 0.1800077071290944
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.11117861482381532,
+    "lo": 0.09473720253866419,
+    "hi": 0.12781472835483174
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room next to doorway": {
+   "strong": {
+    "n": 865,
+    "v": 0.1976878612716763,
+    "lo": 0.16933649200577774,
+    "hi": 0.2306940602200589
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.19015795868772783,
+    "lo": 0.1685256672920845,
+    "hi": 0.21269919588655278
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor next to opening": {
+   "strong": {
+    "n": 865,
+    "v": 0.019653179190751446,
+    "lo": 0.013387348481346725,
+    "hi": 0.028523265503026037
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.02551640340218712,
+    "lo": 0.01664102357999654,
+    "hi": 0.035620787325690045
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room corner": {
+   "strong": {
+    "n": 865,
+    "v": 0.005780346820809248,
+    "lo": 0.0018861926904057385,
+    "hi": 0.0114418112831996
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.016403402187120292,
+    "lo": 0.01007816183930383,
+    "hi": 0.024122200240277048
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room wall": {
+   "strong": {
+    "n": 865,
+    "v": 0.10635838150289018,
+    "lo": 0.0894016081252645,
+    "hi": 0.12626368302240393
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.10571081409477522,
+    "lo": 0.09383606350383025,
+    "hi": 0.11880041620247277
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "room open floor": {
+   "strong": {
+    "n": 865,
+    "v": 0.15375722543352602,
+    "lo": 0.13509611333473773,
+    "hi": 0.1766386299490616
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.19805589307411908,
+    "lo": 0.17349153210305587,
+    "hi": 0.22031396232862085
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor dead end": {
+   "strong": {
+    "n": 865,
+    "v": 0.004624277456647399,
+    "lo": 0.0011676834544825198,
+    "hi": 0.009537435272163592
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.003037667071688943,
+    "lo": 0.0006350760072486222,
+    "hi": 0.0057643637976021915
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor straight": {
+   "strong": {
+    "n": 865,
+    "v": 0.03815028901734104,
+    "lo": 0.026107858527286996,
+    "hi": 0.05011671559601366
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.046172539489671933,
+    "lo": 0.034855256609283486,
+    "hi": 0.056765282824709766
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "corridor bend": {
+   "strong": {
+    "n": 865,
+    "v": 0.005780346820809248,
+    "lo": 0.0013143500643500645,
+    "hi": 0.011040066684625432
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.018833535844471446,
+    "lo": 0.012727211837057785,
+    "hi": 0.02442164595798704
+   },
+   "verdict": "strong lower"
+  },
+  "corridor junction": {
+   "strong": {
+    "n": 865,
+    "v": 0.09479768786127167,
+    "lo": 0.07122007327255687,
+    "hi": 0.11952423507383286
+   },
+   "ordinary": {
+    "n": 1646,
+    "v": 0.08626974483596597,
+    "lo": 0.07130981240831105,
+    "hi": 0.10678730436849333
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "never moved": {
+   "strong": {
+    "n": 910,
+    "v": 0.36923076923076925,
+    "lo": 0.3240353525127771,
+    "hi": 0.4139507462200369
+   },
+   "ordinary": {
+    "n": 1715,
+    "v": 0.41690962099125367,
+    "lo": 0.3896585508361657,
+    "hi": 0.4438037186509754
+   }
+  }
+ },
+ "measures": {
+  "hero at a choke point (2 or fewer open squares) at the start": {
+   "strong": {
+    "n": 3804,
+    "v": 0.07202944269190326,
+    "lo": 0.06168835488579641,
+    "hi": 0.08348549135692815
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.032502708559046585,
+    "lo": 0.021532967032967032,
+    "hi": 0.045480668756530805
+   },
+   "verdict": "strong higher"
+  },
+  "reached a choke point later (start was not one)": {
+   "strong": {
+    "n": 3804,
+    "v": 0.04942166140904311,
+    "lo": 0.042940825578620855,
+    "hi": 0.05575534027272915
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.02275189599133261,
+    "lo": 0.014676222903616197,
+    "hi": 0.03260092356840071
+   },
+   "verdict": "strong higher"
+  },
+  "moved to a square with fewer open squares during the crowd": {
+   "strong": {
+    "n": 3804,
+    "v": 0.2689274447949527,
+    "lo": 0.255015761309151,
+    "hi": 0.2857142857142857
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.1657638136511376,
+    "lo": 0.14636989831661962,
+    "hi": 0.1868391231096313
+   },
+   "verdict": "strong higher"
+  },
+  "stair use ends the crowd": {
+   "strong": {
+    "n": 3804,
+    "v": 0.04022082018927445,
+    "lo": 0.03279110577991026,
+    "hi": 0.050445045405982894
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.0866738894907909,
+    "lo": 0.05632661304485266,
+    "hi": 0.11697524911603982
+   },
+   "verdict": "strong lower"
+  },
+  "Elbereth engraved": {
+   "strong": {
+    "n": 3804,
+    "v": 0.008675078864353312,
+    "lo": 0.0038784163279527613,
+    "hi": 0.01362268975767571
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.0314192849404117,
+    "lo": 0.017955541073820646,
+    "hi": 0.04567462813255814
+   },
+   "verdict": "strong lower"
+  },
+  "first attack ranged": {
+   "strong": {
+    "n": 3804,
+    "v": 0.12434279705573081,
+    "lo": 0.0995471007655107,
+    "hi": 0.15534806564441256
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.14084507042253522,
+    "lo": 0.11170130473254082,
+    "hi": 0.1863894171086618
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "any wand zap": {
+   "strong": {
+    "n": 3804,
+    "v": 0.09595162986330179,
+    "lo": 0.08171892757084383,
+    "hi": 0.11252179791922592
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.05742145178764897,
+    "lo": 0.04449903516146528,
+    "hi": 0.07599797365754811
+   },
+   "verdict": "strong higher"
+  },
+  "any scroll read": {
+   "strong": {
+    "n": 3804,
+    "v": 0.024710830704521555,
+    "lo": 0.017856021459073456,
+    "hi": 0.03175150519978105
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.021668472372697724,
+    "lo": 0.014186679766149965,
+    "hi": 0.02976848234077995
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "any potion quaffed": {
+   "strong": {
+    "n": 3804,
+    "v": 0.017613038906414302,
+    "lo": 0.01395897815178237,
+    "hi": 0.021896256378588795
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.01950162513542795,
+    "lo": 0.011929294494370416,
+    "hi": 0.02721673689718802
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "any spell cast": {
+   "strong": {
+    "n": 3804,
+    "v": 0.10436382754994743,
+    "lo": 0.07514366146518607,
+    "hi": 0.14194056743407676
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.11700975081256772,
+    "lo": 0.07479003143087783,
+    "hi": 0.17142790515598857
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "sleep ray message": {
+   "strong": {
+    "n": 3804,
+    "v": 0.012618296529968454,
+    "lo": 0.009719343497586208,
+    "hi": 0.016704077139329598
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.007583965330444204,
+    "lo": 0.002025628951011031,
+    "hi": 0.01438084995058426
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "fire, cold, lightning or death ray message": {
+   "strong": {
+    "n": 3804,
+    "v": 0.08753943217665615,
+    "lo": 0.07215663300859443,
+    "hi": 0.10104513356633565
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.016251354279523293,
+    "lo": 0.00884868906701868,
+    "hi": 0.02472494229264026
+   },
+   "verdict": "strong higher"
+  },
+  "scare monster read message": {
+   "strong": {
+    "n": 3804,
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "prayer": {
+   "strong": {
+    "n": 3804,
+    "v": 0.0031545741324921135,
+    "lo": 0.001606248677338084,
+    "hi": 0.005282297093193804
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.013001083423618635,
+    "lo": 0.006874547490239233,
+    "hi": 0.021542509967241417
+   },
+   "verdict": "strong lower"
+  },
+  "pet within 2 squares at the start": {
+   "strong": {
+    "n": 3804,
+    "v": 0.08149316508937961,
+    "lo": 0.06180920525082882,
+    "hi": 0.11087565180240709
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.20910075839653305,
+    "lo": 0.16606170598911071,
+    "hi": 0.25682657967931743
+   },
+   "verdict": "strong lower"
+  },
+  "pet in view (7 squares) at the start": {
+   "strong": {
+    "n": 3804,
+    "v": 0.12460567823343849,
+    "lo": 0.0963472763412473,
+    "hi": 0.15718024788097512
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.27302275189599134,
+    "lo": 0.2215572154787841,
+    "hi": 0.32617427615626554
+   },
+   "verdict": "strong lower"
+  },
+  "hero HP at or below 1/2 at the start": {
+   "strong": {
+    "n": 3804,
+    "v": 0.036540483701366984,
+    "lo": 0.027291253922014133,
+    "hi": 0.04843379221960395
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.07583965330444203,
+    "lo": 0.0607175177763413,
+    "hi": 0.09300886363065693
+   },
+   "verdict": "strong lower"
+  },
+  "HP fraction at the start, mean": {
+   "strong": {
+    "n": 3804,
+    "v": 0.9050040881677159,
+    "lo": 0.8913747247680814,
+    "hi": 0.9169687618297162
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.8468730323504454,
+    "lo": 0.8366400501668484,
+    "hi": 0.858930683578918
+   },
+   "verdict": "strong higher"
+  },
+  "minimum HP fraction, mean": {
+   "strong": {
+    "n": 3804,
+    "v": 0.8494911268401614,
+    "lo": 0.830985630989242,
+    "hi": 0.8679681304443438
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.7134188377559959,
+    "lo": 0.6926510103949238,
+    "hi": 0.7317977538554278
+   },
+   "verdict": "strong higher"
+  },
+  "hero kills per crowd": {
+   "strong": {
+    "n": 3804,
+    "v": 4.154837013669821,
+    "lo": 3.78002299695063,
+    "hi": 4.4777853184665695
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 2.049837486457205,
+    "lo": 1.8750989253203603,
+    "hi": 2.2228650762832
+   },
+   "verdict": "strong higher"
+  },
+  "monsters within 2 at the start, mean": {
+   "strong": {
+    "n": 3804,
+    "v": 3.7097791798107256,
+    "lo": 3.6584945205307875,
+    "hi": 3.7561341719691588
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 3.348862405200433,
+    "lo": 3.3001218763903504,
+    "hi": 3.4017871017871015
+   },
+   "verdict": "strong higher"
+  },
+  "peak monsters within 2, mean": {
+   "strong": {
+    "n": 3804,
+    "v": 4.499737118822292,
+    "lo": 4.4166824747198214,
+    "hi": 4.5742772932122415
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 3.6587215601300107,
+    "lo": 3.5671659075814963,
+    "hi": 3.7422465655980863
+   },
+   "verdict": "strong higher"
+  },
+  "turns from first to last crowd screen, mean": {
+   "strong": {
+    "n": 3804,
+    "v": 5.474500525762355,
+    "lo": 5.165247979938702,
+    "hi": 5.730342354579651
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 3.0227518959913326,
+    "lo": 2.7850522799551563,
+    "hi": 3.300743971486067
+   },
+   "verdict": "strong higher"
+  },
+  "outcome cleared": {
+   "strong": {
+    "n": 3804,
+    "v": 0.027076761303890643,
+    "lo": 0.021684294183266777,
+    "hi": 0.03156043897077775
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.02600216684723727,
+    "lo": 0.01823558424477364,
+    "hi": 0.03379431130847561
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "outcome left level": {
+   "strong": {
+    "n": 3804,
+    "v": 0.05152471083070452,
+    "lo": 0.04382323854075449,
+    "hi": 0.06271454169025988
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.09317443120260022,
+    "lo": 0.06353791083761999,
+    "hi": 0.12339508317769185
+   },
+   "verdict": "strong lower"
+  },
+  "outcome dispersed": {
+   "strong": {
+    "n": 3804,
+    "v": 0.9045741324921136,
+    "lo": 0.8877658724700215,
+    "hi": 0.9163083135678761
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.8299024918743229,
+    "lo": 0.7940155234763179,
+    "hi": 0.861551426101988
+   },
+   "verdict": "strong higher"
+  },
+  "outcome died": {
+   "strong": {
+    "n": 3804,
+    "v": 0.016824395373291272,
+    "lo": 0.011132115999916528,
+    "hi": 0.024375762195121952
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.050920910075839654,
+    "lo": 0.03849627599859973,
+    "hi": 0.06435275502208067
+   },
+   "verdict": "strong lower"
+  }
+ },
+ "crowds_per_1000_turns": {
+  "strong": 1.265870384057221,
+  "ordinary": 0.3574569667123525
+ },
+ "group_stage": {
+  "jackal | Dlvl 1-4": {
+   "hpmin": {
+    "strong": {
+     "n": 16,
+     "v": 0.7955835950810383,
+     "lo": 0.7118819497655032,
+     "hi": 0.8724998011616836
+    },
+    "ordinary": {
+     "n": 58,
+     "v": 0.7764472392919946,
+     "lo": 0.711512643095851,
+     "hi": 0.8284751953158461
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 16,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 58,
+     "v": 0.034482758620689655,
+     "lo": 0.0,
+     "hi": 0.06902601330913485
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 16,
+     "v": 3.1875,
+     "lo": 2.066666666666667,
+     "hi": 4.466862745098039
+    },
+    "ordinary": {
+     "n": 58,
+     "v": 2.3793103448275863,
+     "lo": 1.7998148148148148,
+     "hi": 3.1803921568627413
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 16,
+     "v": 0.1875,
+     "lo": 0.05263157894736842,
+     "hi": 0.35714285714285715
+    },
+    "ordinary": {
+     "n": 58,
+     "v": 0.017241379310344827,
+     "lo": 0.0,
+     "hi": 0.05467532467532456
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "jackal | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 23,
+     "v": 0.8725026438476114,
+     "lo": 0.8012905560291315,
+     "hi": 0.9553686911333363
+    },
+    "ordinary": {
+     "n": 23,
+     "v": 0.8125071010033776,
+     "lo": 0.7486188002607448,
+     "hi": 0.8721677220422276
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 23,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 23,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 23,
+     "v": 2.8260869565217392,
+     "lo": 2.3043478260869565,
+     "hi": 3.381135531135531
+    },
+    "ordinary": {
+     "n": 23,
+     "v": 2.1739130434782608,
+     "lo": 1.5703571428571428,
+     "hi": 2.690589080459769
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 23,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 23,
+     "v": 0.043478260869565216,
+     "lo": 0.0,
+     "hi": 0.12
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "jackal | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 8,
+     "v": 0.8065667297960102,
+     "lo": 0.6775505050505051,
+     "hi": 0.8993356528817327
+    },
+    "ordinary": {
+     "n": 9,
+     "v": 0.6712643365157216,
+     "lo": 0.5842335412327809,
+     "hi": 0.9846938775510203
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 8,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 9,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 8,
+     "v": 5.875,
+     "lo": 2.857142857142857,
+     "hi": 9.716071428571427
+    },
+    "ordinary": {
+     "n": 9,
+     "v": 0.8888888888888888,
+     "lo": 0.5714285714285714,
+     "hi": 2.0
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 8,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 9,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "gnome/dwarf/orc pack | Dlvl 1-4": {
+   "hpmin": {
+    "strong": {
+     "n": 59,
+     "v": 0.7882195858525197,
+     "lo": 0.7385149597416812,
+     "hi": 0.8304281891324958
+    },
+    "ordinary": {
+     "n": 94,
+     "v": 0.6962274070022314,
+     "lo": 0.6467010685945379,
+     "hi": 0.7548103199310686
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 59,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 94,
+     "v": 0.031914893617021274,
+     "lo": 0.0,
+     "hi": 0.0800229885057471
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 59,
+     "v": 2.6610169491525424,
+     "lo": 2.2305944055944056,
+     "hi": 2.9422489648033125
+    },
+    "ordinary": {
+     "n": 94,
+     "v": 1.9680851063829787,
+     "lo": 1.7285064935064935,
+     "hi": 2.1944660194174754
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 59,
+     "v": 0.03389830508474576,
+     "lo": 0.0,
+     "hi": 0.06898946360153255
+    },
+    "ordinary": {
+     "n": 94,
+     "v": 0.0425531914893617,
+     "lo": 0.010741369552914546,
+     "hi": 0.0789772727272727
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "gnome/dwarf/orc pack | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 201,
+     "v": 0.7950757627629605,
+     "lo": 0.7571495085462571,
+     "hi": 0.828191717732146
+    },
+    "ordinary": {
+     "n": 201,
+     "v": 0.7423421803443659,
+     "lo": 0.7056350955204398,
+     "hi": 0.7719642687434205
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 201,
+     "v": 0.004975124378109453,
+     "lo": 0.0,
+     "hi": 0.013084967320261426
+    },
+    "ordinary": {
+     "n": 201,
+     "v": 0.014925373134328358,
+     "lo": 0.0,
+     "hi": 0.03062802440563853
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 201,
+     "v": 3.417910447761194,
+     "lo": 3.0325823040435824,
+     "hi": 3.7609625668449196
+    },
+    "ordinary": {
+     "n": 201,
+     "v": 2.228855721393035,
+     "lo": 1.9353753753753753,
+     "hi": 2.4977699530516433
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 201,
+     "v": 0.014925373134328358,
+     "lo": 0.0,
+     "hi": 0.03079326923076921
+    },
+    "ordinary": {
+     "n": 201,
+     "v": 0.03482587064676617,
+     "lo": 0.012899090157154673,
+     "hi": 0.06080306387898637
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "gnome/dwarf/orc pack | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 157,
+     "v": 0.8653901122913271,
+     "lo": 0.8355979691381208,
+     "hi": 0.8916439505794062
+    },
+    "ordinary": {
+     "n": 40,
+     "v": 0.6175157388264636,
+     "lo": 0.5297262616459845,
+     "hi": 0.7051047815380487
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 157,
+     "v": 0.012738853503184714,
+     "lo": 0.0,
+     "hi": 0.03553503956655019
+    },
+    "ordinary": {
+     "n": 40,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 157,
+     "v": 4.407643312101911,
+     "lo": 3.813691553544495,
+     "hi": 4.944568045213958
+    },
+    "ordinary": {
+     "n": 40,
+     "v": 2.65,
+     "lo": 1.8222222222222222,
+     "hi": 3.3966340269277833
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 157,
+     "v": 0.025477707006369428,
+     "lo": 0.004750000000000015,
+     "hi": 0.05740674744594913
+    },
+    "ordinary": {
+     "n": 40,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   }
+  },
+  "soldier ant | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 11,
+     "v": 0.9047511736865942,
+     "lo": 0.8210418423216759,
+     "hi": 0.957750023138997
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.15711711711711712,
+     "lo": 0.0,
+     "hi": 0.31423423423423424
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.8,
+     "lo": 0.4,
+     "hi": 1.0
+    },
+    "verdict": "strong lower"
+   },
+   "kills": {
+    "strong": {
+     "n": 11,
+     "v": 4.0,
+     "lo": 3.272727272727273,
+     "hi": 4.60181818181818
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 2.4,
+     "lo": 0.6,
+     "hi": 4.209999999999991
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 11,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "soldier ant | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 138,
+     "v": 0.789672794636543,
+     "lo": 0.6914742181600019,
+     "hi": 0.8531882365905258
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.09931888865851131,
+     "lo": 0.009615384615384616,
+     "hi": 0.1901185465477918
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 138,
+     "v": 0.014492753623188406,
+     "lo": 0.0,
+     "hi": 0.040841625906560944
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.8,
+     "lo": 0.6,
+     "hi": 1.0
+    },
+    "verdict": "strong lower"
+   },
+   "kills": {
+    "strong": {
+     "n": 138,
+     "v": 8.681159420289855,
+     "lo": 7.7663640225124775,
+     "hi": 10.224026773349747
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 1.4,
+     "lo": 0.4,
+     "hi": 2.4
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 138,
+     "v": 0.10869565217391304,
+     "lo": 0.06336442075878695,
+     "hi": 0.171173469387755
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   }
+  },
+  "killer bee | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 24,
+     "v": 0.9120691867003884,
+     "lo": 0.8510742867431457,
+     "hi": 0.9561744815930089
+    },
+    "ordinary": {
+     "n": 17,
+     "v": 0.7484174320979106,
+     "lo": 0.6532629722439638,
+     "hi": 0.8685783020346795
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 24,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 17,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.17647058823529413
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 24,
+     "v": 4.833333333333333,
+     "lo": 3.7266233766233765,
+     "hi": 6.625231481481482
+    },
+    "ordinary": {
+     "n": 17,
+     "v": 2.764705882352941,
+     "lo": 2.0523809523809526,
+     "hi": 3.7152380952380946
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 24,
+     "v": 0.08333333333333333,
+     "lo": 0.0,
+     "hi": 0.18764880952380938
+    },
+    "ordinary": {
+     "n": 17,
+     "v": 0.058823529411764705,
+     "lo": 0.0,
+     "hi": 0.15789473684210525
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "killer bee | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 180,
+     "v": 0.8948716121283927,
+     "lo": 0.8691515910125069,
+     "hi": 0.9163230173357063
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.8043378955626146,
+     "lo": 0.6800350376215544,
+     "hi": 0.9013687727170874
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 180,
+     "v": 0.011111111111111112,
+     "lo": 0.0,
+     "hi": 0.02631578947368421
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 180,
+     "v": 7.283333333333333,
+     "lo": 6.289102564102564,
+     "hi": 8.135490543735225
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 4.5,
+     "lo": 1.75,
+     "hi": 6.849999999999996
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 180,
+     "v": 0.03333333333333333,
+     "lo": 0.013032329988851728,
+     "hi": 0.05185666185666185
+    },
+    "ordinary": {
+     "n": 10,
+     "v": 0.1,
+     "lo": 0.0,
+     "hi": 0.2857142857142857
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "giant beetle | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 4,
+     "v": 0.9201573386851086,
+     "lo": 0.884362593000367,
+     "hi": 0.9416767061157962
+    },
+    "ordinary": {
+     "n": 8,
+     "v": 0.8112544985161011,
+     "lo": 0.7263548352988008,
+     "hi": 0.8792667748917747
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 4,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 8,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 4,
+     "v": 6.5,
+     "lo": 4.316666666666667,
+     "hi": 7.8
+    },
+    "ordinary": {
+     "n": 8,
+     "v": 3.5,
+     "lo": 1.2857142857142858,
+     "hi": 7.125
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 4,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 8,
+     "v": 0.125,
+     "lo": 0.0,
+     "hi": 0.375
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "giant beetle | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 84,
+     "v": 0.8409985303724642,
+     "lo": 0.7857351762354938,
+     "hi": 0.8802983270397456
+    },
+    "ordinary": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "died": {
+    "strong": {
+     "n": 84,
+     "v": 0.023809523809523808,
+     "lo": 0.0,
+     "hi": 0.07149350649350643
+    },
+    "ordinary": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "kills": {
+    "strong": {
+     "n": 84,
+     "v": 6.357142857142857,
+     "lo": 4.581081081081081,
+     "hi": 7.692877492877493
+    },
+    "ordinary": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "choke": {
+    "strong": {
+     "n": 84,
+     "v": 0.13095238095238096,
+     "lo": 0.06890707188778493,
+     "hi": 0.19570563079116177
+    },
+    "ordinary": {
+     "n": 0,
+     "v": null,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   }
+  },
+  "zombie | Dlvl 1-4": {
+   "hpmin": {
+    "strong": {
+     "n": 15,
+     "v": 0.7297184100097087,
+     "lo": 0.6177817989838331,
+     "hi": 0.8698448181244001
+    },
+    "ordinary": {
+     "n": 27,
+     "v": 0.7211411745005775,
+     "lo": 0.6403300213764541,
+     "hi": 0.7978381437258575
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 15,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 27,
+     "v": 0.037037037037037035,
+     "lo": 0.0,
+     "hi": 0.10714285714285714
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 15,
+     "v": 3.2666666666666666,
+     "lo": 2.533137254901961,
+     "hi": 4.232867132867131
+    },
+    "ordinary": {
+     "n": 27,
+     "v": 1.4814814814814814,
+     "lo": 1.0357142857142858,
+     "hi": 1.914404761904762
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 15,
+     "v": 0.06666666666666667,
+     "lo": 0.0,
+     "hi": 0.15833333333333294
+    },
+    "ordinary": {
+     "n": 27,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "zombie | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 18,
+     "v": 0.9273108264036861,
+     "lo": 0.8904169606945247,
+     "hi": 0.9568537477085807
+    },
+    "ordinary": {
+     "n": 13,
+     "v": 0.7147399471391467,
+     "lo": 0.617086870910891,
+     "hi": 0.8330195560695757
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 18,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 13,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 18,
+     "v": 2.0555555555555554,
+     "lo": 1.5226190476190475,
+     "hi": 2.7227777777777775
+    },
+    "ordinary": {
+     "n": 13,
+     "v": 2.5384615384615383,
+     "lo": 0.8455128205128205,
+     "hi": 5.182727272727272
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 18,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 13,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "zombie | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 515,
+     "v": 0.9001852627936588,
+     "lo": 0.8760727336433356,
+     "hi": 0.9191624157655897
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.6488325043480954,
+     "lo": 0.4482252350871718,
+     "hi": 0.8281840885584195
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 515,
+     "v": 0.003883495145631068,
+     "lo": 0.0,
+     "hi": 0.009639251988649579
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 515,
+     "v": 7.520388349514563,
+     "lo": 6.947015310560808,
+     "hi": 8.262018858800774
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 1.8,
+     "lo": 0.4,
+     "hi": 3.4
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 515,
+     "v": 0.05825242718446602,
+     "lo": 0.036889486251912434,
+     "hi": 0.0894776119402985
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   }
+  },
+  "werecreature | Dlvl 1-4": {
+   "hpmin": {
+    "strong": {
+     "n": 15,
+     "v": 0.7973843187797175,
+     "lo": 0.6871610671093529,
+     "hi": 0.8957005775456613
+    },
+    "ordinary": {
+     "n": 32,
+     "v": 0.6553802103371104,
+     "lo": 0.5719829517530554,
+     "hi": 0.741982298043365
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 15,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 32,
+     "v": 0.0625,
+     "lo": 0.0,
+     "hi": 0.13793103448275862
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 15,
+     "v": 3.933333333333333,
+     "lo": 2.25,
+     "hi": 5.401052631578946
+    },
+    "ordinary": {
+     "n": 32,
+     "v": 2.1875,
+     "lo": 1.6666666666666667,
+     "hi": 2.740846560846561
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 15,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 32,
+     "v": 0.09375,
+     "lo": 0.030303030303030304,
+     "hi": 0.16666666666666666
+    },
+    "verdict": "strong lower"
+   }
+  },
+  "werecreature | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 33,
+     "v": 0.7582668464442394,
+     "lo": 0.6747786338177989,
+     "hi": 0.821360931657819
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.6718090359827888,
+     "lo": 0.5862667621201731,
+     "hi": 0.7772804054606731
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 33,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.03225806451612903,
+     "lo": 0.0,
+     "hi": 0.07905405405405395
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 33,
+     "v": 2.8181818181818183,
+     "lo": 2.0966973886328724,
+     "hi": 3.4519489247311825
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 2.2580645161290325,
+     "lo": 1.6864583333333334,
+     "hi": 2.913687600644122
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 33,
+     "v": 0.09090909090909091,
+     "lo": 0.022677865612648226,
+     "hi": 0.20833333333333334
+    },
+    "ordinary": {
+     "n": 31,
+     "v": 0.06451612903225806,
+     "lo": 0.0,
+     "hi": 0.14843304843304816
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "werecreature | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 22,
+     "v": 0.8043373482089137,
+     "lo": 0.7274208620121893,
+     "hi": 0.8750317644899057
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.769256972535661,
+     "lo": 0.3922077922077922,
+     "hi": 0.9844155844155844
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "died": {
+    "strong": {
+     "n": 22,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.2,
+     "lo": 0.0,
+     "hi": 0.4
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "kills": {
+    "strong": {
+     "n": 22,
+     "v": 3.909090909090909,
+     "lo": 3.0,
+     "hi": 4.58630831643002
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 1.6,
+     "lo": 0.6,
+     "hi": 2.6
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 22,
+     "v": 0.13636363636363635,
+     "lo": 0.03571428571428571,
+     "hi": 0.22727272727272727
+    },
+    "ordinary": {
+     "n": 5,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   }
+  },
+  "soldier | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 337,
+     "v": 0.7717191509161071,
+     "lo": 0.73033472525339,
+     "hi": 0.8072977227381642
+    },
+    "ordinary": {
+     "n": 1,
+     "v": 0.8461538461538461,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "died": {
+    "strong": {
+     "n": 337,
+     "v": 0.03857566765578635,
+     "lo": 0.019203810208483107,
+     "hi": 0.06552857654217874
+    },
+    "ordinary": {
+     "n": 1,
+     "v": 1.0,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "kills": {
+    "strong": {
+     "n": 337,
+     "v": 4.293768545994065,
+     "lo": 3.711578003038399,
+     "hi": 4.904857142857143
+    },
+    "ordinary": {
+     "n": 1,
+     "v": 0.0,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   },
+   "choke": {
+    "strong": {
+     "n": 337,
+     "v": 0.1543026706231454,
+     "lo": 0.11658654505241416,
+     "hi": 0.19641700234978177
+    },
+    "ordinary": {
+     "n": 1,
+     "v": 0.0,
+     "lo": null,
+     "hi": null
+    },
+    "verdict": "too few"
+   }
+  },
+  "other | Dlvl 1-4": {
+   "hpmin": {
+    "strong": {
+     "n": 100,
+     "v": 0.8654764297820478,
+     "lo": 0.8382726951787642,
+     "hi": 0.89322092662449
+    },
+    "ordinary": {
+     "n": 121,
+     "v": 0.7184850592801676,
+     "lo": 0.6653347882555635,
+     "hi": 0.7631594023960003
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 100,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 121,
+     "v": 0.06611570247933884,
+     "lo": 0.021265397536394177,
+     "hi": 0.1111499611499611
+    },
+    "verdict": "strong lower"
+   },
+   "kills": {
+    "strong": {
+     "n": 100,
+     "v": 2.14,
+     "lo": 1.719145444255801,
+     "hi": 2.5523263993568475
+    },
+    "ordinary": {
+     "n": 121,
+     "v": 1.8264462809917354,
+     "lo": 1.454911666159001,
+     "hi": 2.1141528925619832
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 100,
+     "v": 0.03,
+     "lo": 0.00847457627118644,
+     "hi": 0.0577488687782805
+    },
+    "ordinary": {
+     "n": 121,
+     "v": 0.024793388429752067,
+     "lo": 0.0,
+     "hi": 0.06088731144631764
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "other | Dlvl 5-9": {
+   "hpmin": {
+    "strong": {
+     "n": 281,
+     "v": 0.8747723784353617,
+     "lo": 0.8456668635239916,
+     "hi": 0.9052760509497872
+    },
+    "ordinary": {
+     "n": 161,
+     "v": 0.7614008772006766,
+     "lo": 0.7209600699987798,
+     "hi": 0.8001644991804991
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 281,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "ordinary": {
+     "n": 161,
+     "v": 0.049689440993788817,
+     "lo": 0.016240805265195512,
+     "hi": 0.08382580601736553
+    },
+    "verdict": "strong lower"
+   },
+   "kills": {
+    "strong": {
+     "n": 281,
+     "v": 1.893238434163701,
+     "lo": 1.589985465116279,
+     "hi": 2.202547619047619
+    },
+    "ordinary": {
+     "n": 161,
+     "v": 1.7577639751552796,
+     "lo": 1.4860559674718967,
+     "hi": 1.9710550495365926
+    },
+    "verdict": "NOT DIFFERENT"
+   },
+   "choke": {
+    "strong": {
+     "n": 281,
+     "v": 0.03914590747330961,
+     "lo": 0.021645021645021644,
+     "hi": 0.05751720324404029
+    },
+    "ordinary": {
+     "n": 161,
+     "v": 0.024844720496894408,
+     "lo": 0.0,
+     "hi": 0.06335238873009387
+    },
+    "verdict": "NOT DIFFERENT"
+   }
+  },
+  "other | Dlvl 10+": {
+   "hpmin": {
+    "strong": {
+     "n": 1543,
+     "v": 0.8552089018583785,
+     "lo": 0.8351711132801882,
+     "hi": 0.8722146009977495
+    },
+    "ordinary": {
+     "n": 47,
+     "v": 0.5618382146763169,
+     "lo": 0.43832840919731114,
+     "hi": 0.7118676355348648
+    },
+    "verdict": "strong higher"
+   },
+   "died": {
+    "strong": {
+     "n": 1543,
+     "v": 0.02592352559948153,
+     "lo": 0.017010740702314647,
+     "hi": 0.03858090866738665
+    },
+    "ordinary": {
+     "n": 47,
+     "v": 0.1276595744680851,
+     "lo": 0.03981818181818183,
+     "hi": 0.21052631578947367
+    },
+    "verdict": "strong lower"
+   },
+   "kills": {
+    "strong": {
+     "n": 1543,
+     "v": 2.8548282566429033,
+     "lo": 2.6410496988796335,
+     "hi": 3.041489218948678
+    },
+    "ordinary": {
+     "n": 47,
+     "v": 0.9574468085106383,
+     "lo": 0.5223103233830846,
+     "hi": 1.5406874265569916
+    },
+    "verdict": "strong higher"
+   },
+   "choke": {
+    "strong": {
+     "n": 1543,
+     "v": 0.07906675307841866,
+     "lo": 0.06400397902436723,
+     "hi": 0.09209529589520314
+    },
+    "ordinary": {
+     "n": 47,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "verdict": "strong higher"
+   }
+  }
+ },
+ "fight_flee": {
+  "crowd (3+ within 2) | above 2/3 | fight": {
+   "strong": {
+    "n": 26112,
+    "v": 0.5947074142156863,
+    "lo": 0.54285974150694,
+    "hi": 0.6562987383401363
+   },
+   "ordinary": {
+    "n": 1787,
+    "v": 0.6608841634023503,
+    "lo": 0.6153037904124861,
+    "hi": 0.6970600717487804
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "crowd (3+ within 2) | above 2/3 | flee": {
+   "strong": {
+    "n": 26112,
+    "v": 0.13568474264705882,
+    "lo": 0.12241869845241166,
+    "hi": 0.149750349198043
+   },
+   "ordinary": {
+    "n": 1787,
+    "v": 0.17627308337996642,
+    "lo": 0.14727951039570758,
+    "hi": 0.20927778441365397
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "crowd (3+ within 2) | 1/3 to 2/3 | fight": {
+   "strong": {
+    "n": 5343,
+    "v": 0.5627924387048474,
+    "lo": 0.5192040809014341,
+    "hi": 0.598936033485765
+   },
+   "ordinary": {
+    "n": 621,
+    "v": 0.5619967793880838,
+    "lo": 0.49527293336571937,
+    "hi": 0.6199903787282427
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "crowd (3+ within 2) | 1/3 to 2/3 | flee": {
+   "strong": {
+    "n": 5343,
+    "v": 0.19090398652442447,
+    "lo": 0.16836639920605134,
+    "hi": 0.21573942254712877
+   },
+   "ordinary": {
+    "n": 621,
+    "v": 0.23993558776167473,
+    "lo": 0.20213623681846124,
+    "hi": 0.2802792690481107
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "crowd (3+ within 2) | at or below 1/3 | fight": {
+   "strong": {
+    "n": 1032,
+    "v": 0.42054263565891475,
+    "lo": 0.3519139299519047,
+    "hi": 0.4766660636163284
+   },
+   "ordinary": {
+    "n": 192,
+    "v": 0.296875,
+    "lo": 0.18671629445822996,
+    "hi": 0.39440979208584837
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "crowd (3+ within 2) | at or below 1/3 | flee": {
+   "strong": {
+    "n": 1032,
+    "v": 0.29651162790697677,
+    "lo": 0.2595486859009338,
+    "hi": 0.3494265046052908
+   },
+   "ordinary": {
+    "n": 192,
+    "v": 0.390625,
+    "lo": 0.3030692907376111,
+    "hi": 0.508210614059461
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "single monster in view | above 2/3 | fight": {
+   "strong": {
+    "n": 85471,
+    "v": 0.6587497513776602,
+    "lo": 0.6394850128343802,
+    "hi": 0.6740956671446513
+   },
+   "ordinary": {
+    "n": 46221,
+    "v": 0.7641980917764652,
+    "lo": 0.7461591583779992,
+    "hi": 0.7824318602756404
+   },
+   "verdict": "strong lower"
+  },
+  "single monster in view | above 2/3 | flee": {
+   "strong": {
+    "n": 85471,
+    "v": 0.09011243579693698,
+    "lo": 0.0816859735620075,
+    "hi": 0.1009957562710612
+   },
+   "ordinary": {
+    "n": 46221,
+    "v": 0.09229570974232491,
+    "lo": 0.07874362235363462,
+    "hi": 0.10808594581039811
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "single monster in view | 1/3 to 2/3 | fight": {
+   "strong": {
+    "n": 8671,
+    "v": 0.7084534655749049,
+    "lo": 0.6644587975742796,
+    "hi": 0.7337387108536522
+   },
+   "ordinary": {
+    "n": 10533,
+    "v": 0.7127124276084686,
+    "lo": 0.6845759165995153,
+    "hi": 0.7382861517374003
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "single monster in view | 1/3 to 2/3 | flee": {
+   "strong": {
+    "n": 8671,
+    "v": 0.13793103448275862,
+    "lo": 0.11698088998532585,
+    "hi": 0.16439075363681824
+   },
+   "ordinary": {
+    "n": 10533,
+    "v": 0.16737871451628217,
+    "lo": 0.14389546045563564,
+    "hi": 0.19419791032076156
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "single monster in view | at or below 1/3 | fight": {
+   "strong": {
+    "n": 1480,
+    "v": 0.5074324324324324,
+    "lo": 0.4420514927060374,
+    "hi": 0.5537025602209651
+   },
+   "ordinary": {
+    "n": 2644,
+    "v": 0.47276853252647505,
+    "lo": 0.4295617978374145,
+    "hi": 0.5101057914893004
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "single monster in view | at or below 1/3 | flee": {
+   "strong": {
+    "n": 1480,
+    "v": 0.31756756756756754,
+    "lo": 0.28260661945789683,
+    "hi": 0.3562520750532664
+   },
+   "ordinary": {
+    "n": 2644,
+    "v": 0.3664901664145234,
+    "lo": 0.3229256512603624,
+    "hi": 0.4169975034512029
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "two monsters in view | above 2/3 | fight": {
+   "strong": {
+    "n": 23306,
+    "v": 0.6852741783231786,
+    "lo": 0.6662929510820308,
+    "hi": 0.7024731534818289
+   },
+   "ordinary": {
+    "n": 8353,
+    "v": 0.7482341673650186,
+    "lo": 0.7225928688798373,
+    "hi": 0.7683230501218802
+   },
+   "verdict": "strong lower"
+  },
+  "two monsters in view | above 2/3 | flee": {
+   "strong": {
+    "n": 23306,
+    "v": 0.11215995880889042,
+    "lo": 0.1035584781268139,
+    "hi": 0.12220111585546188
+   },
+   "ordinary": {
+    "n": 8353,
+    "v": 0.11983718424518137,
+    "lo": 0.10278687154301121,
+    "hi": 0.14194943796329454
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "two monsters in view | 1/3 to 2/3 | fight": {
+   "strong": {
+    "n": 2770,
+    "v": 0.6938628158844765,
+    "lo": 0.6514515758560154,
+    "hi": 0.7251069296912489
+   },
+   "ordinary": {
+    "n": 2365,
+    "v": 0.678646934460888,
+    "lo": 0.6410836929859969,
+    "hi": 0.7217832977129023
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "two monsters in view | 1/3 to 2/3 | flee": {
+   "strong": {
+    "n": 2770,
+    "v": 0.16534296028880865,
+    "lo": 0.14548768226101458,
+    "hi": 0.19058067024360706
+   },
+   "ordinary": {
+    "n": 2365,
+    "v": 0.20084566596194503,
+    "lo": 0.17026703919703645,
+    "hi": 0.23303504734217573
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "two monsters in view | at or below 1/3 | fight": {
+   "strong": {
+    "n": 546,
+    "v": 0.5293040293040293,
+    "lo": 0.446082657702195,
+    "hi": 0.5890561257353889
+   },
+   "ordinary": {
+    "n": 708,
+    "v": 0.4844632768361582,
+    "lo": 0.43316707879060357,
+    "hi": 0.5217194528403921
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "two monsters in view | at or below 1/3 | flee": {
+   "strong": {
+    "n": 546,
+    "v": 0.28205128205128205,
+    "lo": 0.2423001508295626,
+    "hi": 0.3441207477550404
+   },
+   "ordinary": {
+    "n": 708,
+    "v": 0.3248587570621469,
+    "lo": 0.289150014692918,
+    "hi": 0.36740403270509975
+   },
+   "verdict": "NOT DIFFERENT"
+  }
+ },
+ "first3": {
+  "stand and melee": {
+   "strong": {
+    "n": 3804,
+    "v": 0.5741324921135647,
+    "lo": 0.542784273220343,
+    "hi": 0.6006067503636634
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.5330444203683641,
+    "lo": 0.48730486230195874,
+    "hi": 0.5727785621635273
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "step away or to fewer open squares": {
+   "strong": {
+    "n": 3804,
+    "v": 0.22108307045215564,
+    "lo": 0.19724983424974288,
+    "hi": 0.24656599067154963
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.19393282773564463,
+    "lo": 0.17309092420108113,
+    "hi": 0.21523724006308728
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "throw or fire": {
+   "strong": {
+    "n": 3804,
+    "v": 0.008937960042060988,
+    "lo": 0.006018538826612481,
+    "hi": 0.013007231587738729
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.03791982665222102,
+    "lo": 0.020951792996915908,
+    "hi": 0.06450129737055213
+   },
+   "verdict": "strong lower"
+  },
+  "wand, scroll, potion or spell": {
+   "strong": {
+    "n": 3804,
+    "v": 0.16167192429022081,
+    "lo": 0.1325686985155989,
+    "hi": 0.19231494920174166
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.13651137594799567,
+    "lo": 0.10129470354386376,
+    "hi": 0.17901916126832593
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "Elbereth": {
+   "strong": {
+    "n": 3804,
+    "v": 0.0057833859095688745,
+    "lo": 0.0023173651794678395,
+    "hi": 0.009535898530847908
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.02275189599133261,
+    "lo": 0.011362606593918379,
+    "hi": 0.03263073367542794
+   },
+   "verdict": "strong lower"
+  },
+  "stairs": {
+   "strong": {
+    "n": 3804,
+    "v": 0.026813880126182965,
+    "lo": 0.02163200967906166,
+    "hi": 0.03436572161003977
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.06825568797399784,
+    "lo": 0.04481046480060583,
+    "hi": 0.09623983942701553
+   },
+   "verdict": "strong lower"
+  },
+  "prayer": {
+   "strong": {
+    "n": 3804,
+    "v": 0.0015772870662460567,
+    "lo": 0.0006602680360396244,
+    "hi": 0.0029423305649022577
+   },
+   "ordinary": {
+    "n": 923,
+    "v": 0.007583965330444204,
+    "lo": 0.00237741852966889,
+    "hi": 0.012897524033087412
+   },
+   "verdict": "NOT DIFFERENT"
+  }
+ },
+ "tactic_outcomes": {
+  "stand and melee": {
+   "n": 2676,
+   "hpmin_raw": {
+    "n": 2676,
+    "v": 0.8396388834186979,
+    "lo": 0.822851264882492,
+    "hi": 0.8559032193808198
+   },
+   "died_raw": {
+    "n": 2676,
+    "v": 0.01943198804185351,
+    "lo": 0.013121998351757652,
+    "hi": 0.027030563692951357
+   },
+   "hp0": {
+    "n": 2676,
+    "v": 0.8975059249554457,
+    "lo": 0.8851336830560322,
+    "hi": 0.9071414954736561
+   },
+   "start_below_third": {
+    "n": 2676,
+    "v": 0.01233183856502242,
+    "lo": 0.007818294300397335,
+    "hi": 0.01762659011650946
+   },
+   "hpmin_minus_melee stage": {
+    "v": -6.638104781017378e-18,
+    "n": 2676,
+    "lo": -0.01554056663003206,
+    "hi": 0.01246241213550928
+   },
+   "died_minus_melee stage": {
+    "v": 2.9249149191357823e-18,
+    "n": 2676,
+    "lo": -0.006241806409298576,
+    "hi": 0.007271232305232342
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": 2.5419247701855437e-17,
+    "n": 2673,
+    "lo": -0.010795439980271262,
+    "hi": 0.007862201996799897
+   },
+   "died_minus_melee stage x start HP": {
+    "v": 7.019367420937204e-18,
+    "n": 2673,
+    "lo": -0.005661058284744766,
+    "hi": 0.007176647881074211
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -9.356281321145036e-18,
+    "n": 2658,
+    "lo": -0.01603142720614033,
+    "hi": 0.012450018900360956
+   },
+   "died_minus_melee stage x monster group": {
+    "v": -4.511064208409214e-18,
+    "n": 2658,
+    "lo": -0.005149444523052288,
+    "hi": 0.007734614807741366
+   }
+  },
+  "step away or to fewer open squares": {
+   "n": 1020,
+   "hpmin_raw": {
+    "n": 1020,
+    "v": 0.845527484928201,
+    "lo": 0.8168405540103566,
+    "hi": 0.8685903539739325
+   },
+   "died_raw": {
+    "n": 1020,
+    "v": 0.01764705882352941,
+    "lo": 0.00981281328320802,
+    "hi": 0.02925192970065592
+   },
+   "hp0": {
+    "n": 1020,
+    "v": 0.9088136306447575,
+    "lo": 0.8905850057123801,
+    "hi": 0.9215045344133469
+   },
+   "start_below_third": {
+    "n": 1020,
+    "v": 0.012745098039215686,
+    "lo": 0.007879086503110633,
+    "hi": 0.019040895324815975
+   },
+   "hpmin_minus_melee stage": {
+    "v": 0.005862904881502516,
+    "n": 1020,
+    "lo": -0.016177001667193245,
+    "hi": 0.026474229229602495
+   },
+   "died_minus_melee stage": {
+    "v": -0.0020332111127069905,
+    "n": 1020,
+    "lo": -0.010537657125577552,
+    "hi": 0.009494620292897204
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.0002220366161674532,
+    "n": 1017,
+    "lo": -0.01529564333412708,
+    "hi": 0.012328409334351784
+   },
+   "died_minus_melee stage x start HP": {
+    "v": -0.0012111826032144377,
+    "n": 1017,
+    "lo": -0.008956239765876417,
+    "hi": 0.010175492313481763
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": 0.00917959026548592,
+    "n": 1007,
+    "lo": -0.013956292140243501,
+    "hi": 0.027997656794622388
+   },
+   "died_minus_melee stage x monster group": {
+    "v": -0.0030914974090760937,
+    "n": 1007,
+    "lo": -0.009652206233119293,
+    "hi": 0.006316688513266632
+   }
+  },
+  "throw or fire": {
+   "n": 69,
+   "hpmin_raw": {
+    "n": 69,
+    "v": 0.749736143873349,
+    "lo": 0.6877177720533533,
+    "hi": 0.8104113354186275
+   },
+   "died_raw": {
+    "n": 69,
+    "v": 0.014492753623188406,
+    "lo": 0.0,
+    "hi": 0.048426758328926456
+   },
+   "hp0": {
+    "n": 69,
+    "v": 0.8324747356384286,
+    "lo": 0.7867464774526174,
+    "hi": 0.8755963021354846
+   },
+   "start_below_third": {
+    "n": 69,
+    "v": 0.043478260869565216,
+    "lo": 0.0,
+    "hi": 0.1
+   },
+   "hpmin_minus_melee stage": {
+    "v": -0.07924346734277694,
+    "n": 69,
+    "lo": -0.14786759739611896,
+    "hi": -0.019594561090072325
+   },
+   "died_minus_melee stage": {
+    "v": -0.0024876034481312675,
+    "n": 69,
+    "lo": -0.01809885860513432,
+    "hi": 0.022485724477434955
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.022963448737045068,
+    "n": 69,
+    "lo": -0.05418378223129603,
+    "hi": 0.014662877774244748
+   },
+   "died_minus_melee stage x start HP": {
+    "v": -0.007092544191296281,
+    "n": 69,
+    "lo": -0.0266958013112994,
+    "hi": 0.020758290068362332
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -0.06834098468651276,
+    "n": 69,
+    "lo": -0.13055456486534722,
+    "hi": -0.012394569032679123
+   },
+   "died_minus_melee stage x monster group": {
+    "v": -0.0057548925835478005,
+    "n": 69,
+    "lo": -0.023012157018127505,
+    "hi": 0.030189567739538178
+   }
+  },
+  "wand, scroll, potion or spell": {
+   "n": 741,
+   "hpmin_raw": {
+    "n": 741,
+    "v": 0.7993090699426824,
+    "lo": 0.7698566832719449,
+    "hi": 0.8266406076935493
+   },
+   "died_raw": {
+    "n": 741,
+    "v": 0.0310391363022942,
+    "lo": 0.017211782349248583,
+    "hi": 0.04632503835565758
+   },
+   "hp0": {
+    "n": 741,
+    "v": 0.8857404096101044,
+    "lo": 0.8646253654671715,
+    "hi": 0.9046386339337579
+   },
+   "start_below_third": {
+    "n": 741,
+    "v": 0.033738191632928474,
+    "lo": 0.02108334972785101,
+    "hi": 0.046809222230128796
+   },
+   "hpmin_minus_melee stage": {
+    "v": -0.040227697412677316,
+    "n": 741,
+    "lo": -0.07005027133531887,
+    "hi": -0.01788813904194433
+   },
+   "died_minus_melee stage": {
+    "v": 0.011685631020956485,
+    "n": 741,
+    "lo": -0.0016251502587979539,
+    "hi": 0.03126506557665501
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.023054193357082538,
+    "n": 741,
+    "lo": -0.04243684561158782,
+    "hi": -0.005585825788011351
+   },
+   "died_minus_melee stage x start HP": {
+    "v": 0.009162840634020416,
+    "n": 741,
+    "lo": -0.0034501020855073877,
+    "hi": 0.024761861426151097
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -0.03543562759374084,
+    "n": 731,
+    "lo": -0.06127410738853692,
+    "hi": -0.013702256621954473
+   },
+   "died_minus_melee stage x monster group": {
+    "v": 0.00980537866021596,
+    "n": 731,
+    "lo": -0.0036653876795453423,
+    "hi": 0.02726522300347124
+   }
+  },
+  "Elbereth": {
+   "n": 43,
+   "hpmin_raw": {
+    "n": 43,
+    "v": 0.4985002730362805,
+    "lo": 0.42447107488205565,
+    "hi": 0.5797706403244759
+   },
+   "died_raw": {
+    "n": 43,
+    "v": 0.06976744186046512,
+    "lo": 0.015372960372960374,
+    "hi": 0.16216216216216217
+   },
+   "hp0": {
+    "n": 43,
+    "v": 0.7226473652487772,
+    "lo": 0.6477151539012934,
+    "hi": 0.8159227798144068
+   },
+   "start_below_third": {
+    "n": 43,
+    "v": 0.046511627906976744,
+    "lo": 0.0,
+    "hi": 0.10256410256410256
+   },
+   "hpmin_minus_melee stage": {
+    "v": -0.3240752460051356,
+    "n": 43,
+    "lo": -0.39269222724599945,
+    "hi": -0.2479982163396975
+   },
+   "died_minus_melee stage": {
+    "v": 0.05163712775582589,
+    "n": 43,
+    "lo": -0.00023386067422214024,
+    "hi": 0.13458035336791033
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.23020002740332154,
+    "n": 43,
+    "lo": -0.3060183523963328,
+    "hi": -0.17283377579657686
+   },
+   "died_minus_melee stage x start HP": {
+    "v": 0.048977367900976704,
+    "n": 43,
+    "lo": -0.006939559601123329,
+    "hi": 0.13962812791371915
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -0.3248636840880118,
+    "n": 39,
+    "lo": -0.40782099289485113,
+    "hi": -0.22383795783373098
+   },
+   "died_minus_melee stage x monster group": {
+    "v": 0.03492517669561013,
+    "n": 39,
+    "lo": -0.016195620897498462,
+    "hi": 0.108255483305522
+   }
+  },
+  "stairs": {
+   "n": 165,
+   "hpmin_raw": {
+    "n": 165,
+    "v": 0.6834009580547461,
+    "lo": 0.6225337842940675,
+    "hi": 0.7372799792799131
+   },
+   "died_raw": {
+    "n": 165,
+    "v": 0.06666666666666667,
+    "lo": 0.03841346153846154,
+    "hi": 0.10089285714285712
+   },
+   "hp0": {
+    "n": 165,
+    "v": 0.8742853944574243,
+    "lo": 0.8547390516869532,
+    "hi": 0.8968869815457723
+   },
+   "start_below_third": {
+    "n": 165,
+    "v": 0.012121212121212121,
+    "lo": 0.0,
+    "hi": 0.028437911725955178
+   },
+   "hpmin_minus_melee stage": {
+    "v": -0.15447050849902272,
+    "n": 165,
+    "lo": -0.21159864174436172,
+    "hi": -0.09158601097627059
+   },
+   "died_minus_melee stage": {
+    "v": 0.045830125289241935,
+    "n": 165,
+    "lo": 0.013455483460741565,
+    "hi": 0.08209433680028785
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.1489116271229941,
+    "n": 163,
+    "lo": -0.1982473537463111,
+    "hi": -0.08703919142275657
+   },
+   "died_minus_melee stage x start HP": {
+    "v": 0.047926352238537556,
+    "n": 163,
+    "lo": 0.014262671508180731,
+    "hi": 0.0800638413237584
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -0.1526483764400208,
+    "n": 164,
+    "lo": -0.2167941952819869,
+    "hi": -0.08164511046580593
+   },
+   "died_minus_melee stage x monster group": {
+    "v": 0.04528216213989785,
+    "n": 164,
+    "lo": 0.01119335813484867,
+    "hi": 0.07950563523339056
+   }
+  },
+  "prayer": {
+   "n": 13,
+   "hpmin_raw": {
+    "n": 13,
+    "v": 0.1862817322442033,
+    "lo": 0.06216359535599612,
+    "hi": 0.29403343375446545
+   },
+   "died_raw": {
+    "n": 13,
+    "v": 0.23076923076923078,
+    "lo": 0.07142857142857142,
+    "hi": 0.4166666666666667
+   },
+   "hp0": {
+    "n": 13,
+    "v": 0.4983288261321048,
+    "lo": 0.3900726683221275,
+    "hi": 0.608707421589985
+   },
+   "start_below_third": {
+    "n": 13,
+    "v": 0.3076923076923077,
+    "lo": 0.125,
+    "hi": 0.5
+   },
+   "hpmin_minus_melee stage": {
+    "v": -0.6442763018191386,
+    "n": 13,
+    "lo": -0.7681547537088064,
+    "hi": -0.5445687803783048
+   },
+   "died_minus_melee stage": {
+    "v": 0.21477295171866245,
+    "n": 13,
+    "lo": 0.05245898121932941,
+    "hi": 0.41225328756040375
+   },
+   "hpmin_minus_melee stage x start HP": {
+    "v": -0.3369691905721188,
+    "n": 12,
+    "lo": -0.4978923494543686,
+    "hi": -0.21590631304186714
+   },
+   "died_minus_melee stage x start HP": {
+    "v": 0.23203325608917527,
+    "n": 12,
+    "lo": 0.06105952647121595,
+    "hi": 0.432771953736515
+   },
+   "hpmin_minus_melee stage x monster group": {
+    "v": -0.6575363641134182,
+    "n": 13,
+    "lo": -0.7629379386588027,
+    "hi": -0.5487029574563632
+   },
+   "died_minus_melee stage x monster group": {
+    "v": 0.22033397371122967,
+    "n": 13,
+    "lo": 0.06255506115652311,
+    "hi": 0.4083953690959563
+   }
+  }
+ },
+ "tactic_by_cohort": {
+  "stand and melee": {
+   "strong": {
+    "hpmin": {
+     "n": 2184,
+     "v": 0.8571618099861552,
+     "lo": 0.8407506764385477,
+     "hi": 0.8712533630644794
+    },
+    "died": {
+     "n": 2184,
+     "v": 0.014652014652014652,
+     "lo": 0.008884092725819345,
+     "hi": 0.023103005241304188
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 492,
+     "v": 0.7618541849973018,
+     "lo": 0.7414626453641003,
+     "hi": 0.7823716056446921
+    },
+    "died": {
+     "n": 492,
+     "v": 0.04065040650406504,
+     "lo": 0.025509481412961787,
+     "hi": 0.054278797786720324
+    }
+   }
+  },
+  "step away or to fewer open squares": {
+   "strong": {
+    "hpmin": {
+     "n": 841,
+     "v": 0.8641240980246958,
+     "lo": 0.8358650804854614,
+     "hi": 0.8841894314977692
+    },
+    "died": {
+     "n": 841,
+     "v": 0.011890606420927468,
+     "lo": 0.006161521614114941,
+     "hi": 0.02019582741096983
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 179,
+     "v": 0.7581545708826581,
+     "lo": 0.7286567350355807,
+     "hi": 0.7934338063992069
+    },
+    "died": {
+     "n": 179,
+     "v": 0.0446927374301676,
+     "lo": 0.02109781979548524,
+     "hi": 0.07560667340748228
+    }
+   }
+  },
+  "throw or fire": {
+   "strong": {
+    "hpmin": {
+     "n": 34,
+     "v": 0.8065913945385955,
+     "lo": 0.7214260476331433,
+     "hi": 0.884181278563728
+    },
+    "died": {
+     "n": 34,
+     "v": 0.029411764705882353,
+     "lo": 0.0,
+     "hi": 0.08823529411764706
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 35,
+     "v": 0.6945053289413957,
+     "lo": 0.5878500538891667,
+     "hi": 0.7787786086424808
+    },
+    "died": {
+     "n": 35,
+     "v": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "wand, scroll, potion or spell": {
+   "strong": {
+    "hpmin": {
+     "n": 615,
+     "v": 0.8315755938695452,
+     "lo": 0.8026238408801267,
+     "hi": 0.8601039262226622
+    },
+    "died": {
+     "n": 615,
+     "v": 0.01951219512195122,
+     "lo": 0.008264462809917356,
+     "hi": 0.034141421249545514
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 126,
+     "v": 0.6418177031568049,
+     "lo": 0.590437493590981,
+     "hi": 0.6891212567600303
+    },
+    "died": {
+     "n": 126,
+     "v": 0.0873015873015873,
+     "lo": 0.049586776859504134,
+     "hi": 0.1360569066615398
+    }
+   }
+  },
+  "Elbereth": {
+   "strong": {
+    "hpmin": {
+     "n": 22,
+     "v": 0.532810445975022,
+     "lo": 0.4324455009707706,
+     "hi": 0.6008545382981241
+    },
+    "died": {
+     "n": 22,
+     "v": 0.045454545454545456,
+     "lo": 0.0,
+     "hi": 0.18210227272727247
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 21,
+     "v": 0.46255628233855123,
+     "lo": 0.37435699769231456,
+     "hi": 0.5805531136555031
+    },
+    "died": {
+     "n": 21,
+     "v": 0.09523809523809523,
+     "lo": 0.0,
+     "hi": 0.25
+    }
+   }
+  },
+  "stairs": {
+   "strong": {
+    "hpmin": {
+     "n": 102,
+     "v": 0.7918945312660491,
+     "lo": 0.7491350749747065,
+     "hi": 0.8359908897214615
+    },
+    "died": {
+     "n": 102,
+     "v": 0.06862745098039216,
+     "lo": 0.022163742690058483,
+     "hi": 0.125
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 63,
+     "v": 0.5077446966650175,
+     "lo": 0.4356862099430474,
+     "hi": 0.6127255193085057
+    },
+    "died": {
+     "n": 63,
+     "v": 0.06349206349206349,
+     "lo": 0.0,
+     "hi": 0.0962072649572649
+    }
+   }
+  },
+  "prayer": {
+   "strong": {
+    "hpmin": {
+     "n": 6,
+     "v": 0.2260529011284511,
+     "lo": 0.06011554571358397,
+     "hi": 0.5276347557141652
+    },
+    "died": {
+     "n": 6,
+     "v": 0.16666666666666666,
+     "lo": 0.0,
+     "hi": 0.5
+    }
+   },
+   "ordinary": {
+    "hpmin": {
+     "n": 7,
+     "v": 0.152192158914848,
+     "lo": 0.04603653427182839,
+     "hi": 0.26940194881371354
+    },
+    "died": {
+     "n": 7,
+     "v": 0.2857142857142857,
+     "lo": 0.0,
+     "hi": 0.5027777777777752
+    }
+   }
+  }
+ },
+ "unseen": {
+  "melee attacks on an unseen monster (\"You hit it\") per melee attack": {
+   "strong": {
+    "n": 868,
+    "v": 0.020604311343993854,
+    "lo": 0.016025129282598534,
+    "hi": 0.027355047137817716
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.01832240984082911,
+    "lo": 0.014335569399389887,
+    "hi": 0.023661491056841552
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "thrown or fired volleys that are at an unseen target (blind, result names \"it\", or no monster letter on screen) per volley": {
+   "strong": {
+    "n": 868,
+    "v": 0.1112841399137518,
+    "lo": 0.09823459434858008,
+    "hi": 0.12757939195079682
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.11206185567010309,
+    "lo": 0.08985210766920783,
+    "hi": 0.13479745998296866
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "  of volleys: hero Blind": {
+   "strong": {
+    "n": 868,
+    "v": 0.03090560613320556,
+    "lo": 0.02128711375217498,
+    "hi": 0.04111700929492919
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.021443298969072166,
+    "lo": 0.015042974532321403,
+    "hi": 0.026878350995988908
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "  of volleys: result names \"it\"": {
+   "strong": {
+    "n": 868,
+    "v": 0.02958792525155726,
+    "lo": 0.02272685312268885,
+    "hi": 0.03565113697274587
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.024742268041237112,
+    "lo": 0.01910458138061872,
+    "hi": 0.0339793969142127
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "  of volleys: no monster letter on screen": {
+   "strong": {
+    "n": 868,
+    "v": 0.06181121226641112,
+    "lo": 0.05109594339622642,
+    "hi": 0.07520034353817243
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.07484536082474227,
+    "lo": 0.056081420317413574,
+    "hi": 0.09265870720434584
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "volleys fired from a corridor square per volley": {
+   "strong": {
+    "n": 868,
+    "v": 0.09032103497843795,
+    "lo": 0.07335865441334193,
+    "hi": 0.10918649278493271
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.10824742268041238,
+    "lo": 0.0848627902005274,
+    "hi": 0.12700609849200478
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "unseen-target volleys fired from a corridor square per unseen volley": {
+   "strong": {
+    "n": 868,
+    "v": 0.15715823466092574,
+    "lo": 0.12697497827180823,
+    "hi": 0.18686623532773028
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.16927322907083717,
+    "lo": 0.12794285162375796,
+    "hi": 0.22092710856639508
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "volleys thrown or fired per 1,000 observed turns": {
+   "strong": {
+    "n": 868,
+    "v": 2.7779931561802527,
+    "lo": 2.0710702403024603,
+    "hi": 3.5517576039626033
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 3.756590007702947,
+    "lo": 2.7686178183867343,
+    "hi": 5.030275018348121
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "unseen-target volleys per 1,000 observed turns": {
+   "strong": {
+    "n": 868,
+    "v": 0.3091465790718082,
+    "lo": 0.23225987306608717,
+    "hi": 0.3922003155296838
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.4209704472549591,
+    "lo": 0.28501400932952725,
+    "hi": 0.6298533112185903
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "melee attacks on an unseen monster per 1,000 observed turns": {
+   "strong": {
+    "n": 868,
+    "v": 2.1237604603189233,
+    "lo": 1.6429481089655424,
+    "hi": 2.782735862451593
+   },
+   "ordinary": {
+    "n": 515,
+    "v": 0.8791195172665659,
+    "lo": 0.6673632022760428,
+    "hi": 1.1224360463388103
+   },
+   "verdict": "strong higher"
+  }
+ },
+ "unseen_counts": {
+  "strong": {
+   "melee": 309741,
+   "melee_it": 6382,
+   "ranged": 8348,
+   "ranged_unseen": 929,
+   "ranged_blind": 258,
+   "ranged_it": 247,
+   "ranged_noletter": 516,
+   "ranged_corridor": 754,
+   "ranged_unseen_corridor": 146
+  },
+  "ordinary": {
+   "melee": 123892,
+   "melee_it": 2270,
+   "ranged": 9700,
+   "ranged_unseen": 1087,
+   "ranged_blind": 208,
+   "ranged_it": 240,
+   "ranged_noletter": 726,
+   "ranged_corridor": 1050,
+   "ranged_unseen_corridor": 184
+  }
+ },
+ "elbereth_when": {
+  "all engravings | HP fraction": {
+   "strong": {
+    "n": 1883,
+    "q25": 0.6326530612244898,
+    "q50": 0.9436619718309859,
+    "q75": 1.0,
+    "med_lo": 0.8125,
+    "med_hi": 1.0
+   },
+   "ordinary": {
+    "n": 1805,
+    "q25": 0.631578947368421,
+    "q50": 1.0,
+    "q75": 1.0,
+    "med_lo": 0.7154166666666667,
+    "med_hi": 1.0
+   }
+  },
+  "all engravings | absolute HP": {
+   "strong": {
+    "n": 1883,
+    "q25": 16.0,
+    "q50": 26.0,
+    "q75": 54.0,
+    "med_lo": 21.0,
+    "med_hi": 49.0
+   },
+   "ordinary": {
+    "n": 1805,
+    "q25": 17.0,
+    "q50": 24.0,
+    "q75": 28.0,
+    "med_lo": 18.0,
+    "med_hi": 24.0
+   }
+  },
+  "all engravings | turns since the fight began": {
+   "strong": {
+    "n": 508,
+    "q25": 2.0,
+    "q50": 3.0,
+    "q75": 8.0,
+    "med_lo": 3.0,
+    "med_hi": 4.0
+   },
+   "ordinary": {
+    "n": 546,
+    "q25": 1.0,
+    "q50": 4.0,
+    "q75": 8.75,
+    "med_lo": 3.0,
+    "med_hi": 4.0
+   }
+  },
+  "all engravings | hostiles adjacent": {
+   "strong": {
+    "n": 1883,
+    "q25": 0.0,
+    "q50": 0.0,
+    "q75": 0.0,
+    "med_lo": 0.0,
+    "med_hi": 0.0
+   },
+   "ordinary": {
+    "n": 1805,
+    "q25": 0.0,
+    "q50": 0.0,
+    "q75": 0.0,
+    "med_lo": 0.0,
+    "med_hi": 0.0
+   }
+  },
+  "in a crowd (3+ within 2) | HP fraction": {
+   "strong": {
+    "n": 51,
+    "q25": 0.3025521207764198,
+    "q50": 0.5625,
+    "q75": 0.7888888888888889,
+    "med_lo": 0.3611111111111111,
+    "med_hi": 0.7394927536231882
+   },
+   "ordinary": {
+    "n": 28,
+    "q25": 0.23649068322981368,
+    "q50": 0.5065050266114725,
+    "q75": 0.7444444444444445,
+    "med_lo": 0.3230985915492959,
+    "med_hi": 0.6840335051546389
+   }
+  },
+  "in a crowd (3+ within 2) | absolute HP": {
+   "strong": {
+    "n": 51,
+    "q25": 31.0,
+    "q50": 46.0,
+    "q75": 78.5,
+    "med_lo": 41.0,
+    "med_hi": 71.0
+   },
+   "ordinary": {
+    "n": 28,
+    "q25": 13.5,
+    "q50": 26.0,
+    "q75": 42.25,
+    "med_lo": 14.975000000000001,
+    "med_hi": 38.5
+   }
+  },
+  "in a crowd (3+ within 2) | turns since the fight began": {
+   "strong": {
+    "n": 47,
+    "q25": 2.0,
+    "q50": 6.0,
+    "q75": 11.5,
+    "med_lo": 4.0,
+    "med_hi": 6.5249999999999915
+   },
+   "ordinary": {
+    "n": 26,
+    "q25": 2.0,
+    "q50": 4.5,
+    "q75": 12.5,
+    "med_lo": 2.0,
+    "med_hi": 9.0
+   }
+  },
+  "in a crowd (3+ within 2) | hostiles adjacent": {
+   "strong": {
+    "n": 51,
+    "q25": 2.0,
+    "q50": 3.0,
+    "q75": 4.0,
+    "med_lo": 2.0,
+    "med_hi": 4.0
+   },
+   "ordinary": {
+    "n": 28,
+    "q25": 2.0,
+    "q50": 2.0,
+    "q75": 3.0,
+    "med_lo": 2.0,
+    "med_hi": 3.0
+   }
+  },
+  "in a fight with 1 to 2 within 2 | HP fraction": {
+   "strong": {
+    "n": 376,
+    "q25": 0.4690126050420168,
+    "q50": 0.75,
+    "q75": 0.97277567846101,
+    "med_lo": 0.6659420289855073,
+    "med_hi": 0.8110863095238096
+   },
+   "ordinary": {
+    "n": 452,
+    "q25": 0.33645833333333336,
+    "q50": 0.6095426312817618,
+    "q75": 0.8888888888888888,
+    "med_lo": 0.47058823529411764,
+    "med_hi": 0.6906174476864132
+   }
+  },
+  "in a fight with 1 to 2 within 2 | absolute HP": {
+   "strong": {
+    "n": 376,
+    "q25": 16.0,
+    "q50": 32.0,
+    "q75": 56.0,
+    "med_lo": 19.0,
+    "med_hi": 40.0
+   },
+   "ordinary": {
+    "n": 452,
+    "q25": 11.75,
+    "q50": 19.0,
+    "q75": 37.0,
+    "med_lo": 16.0,
+    "med_hi": 25.0
+   }
+  },
+  "in a fight with 1 to 2 within 2 | turns since the fight began": {
+   "strong": {
+    "n": 289,
+    "q25": 1.0,
+    "q50": 3.0,
+    "q75": 7.0,
+    "med_lo": 2.0,
+    "med_hi": 3.0
+   },
+   "ordinary": {
+    "n": 401,
+    "q25": 1.0,
+    "q50": 4.0,
+    "q75": 8.0,
+    "med_lo": 3.0,
+    "med_hi": 4.0
+   }
+  },
+  "in a fight with 1 to 2 within 2 | hostiles adjacent": {
+   "strong": {
+    "n": 376,
+    "q25": 0.0,
+    "q50": 1.0,
+    "q75": 1.0,
+    "med_lo": 0.0,
+    "med_hi": 1.0
+   },
+   "ordinary": {
+    "n": 452,
+    "q25": 1.0,
+    "q50": 1.0,
+    "q75": 1.0,
+    "med_lo": 1.0,
+    "med_hi": 1.0
+   }
+  },
+  "no engaged hostile within 2 (precaution or rest) | HP fraction": {
+   "strong": {
+    "n": 1456,
+    "q25": 0.7384615384615385,
+    "q50": 1.0,
+    "q75": 1.0,
+    "med_lo": 0.901102282554979,
+    "med_hi": 1.0
+   },
+   "ordinary": {
+    "n": 1325,
+    "q25": 0.896551724137931,
+    "q50": 1.0,
+    "q75": 1.0,
+    "med_lo": 0.8461538461538461,
+    "med_hi": 1.0
+   }
+  },
+  "no engaged hostile within 2 (precaution or rest) | absolute HP": {
+   "strong": {
+    "n": 1456,
+    "q25": 17.0,
+    "q50": 24.0,
+    "q75": 53.0,
+    "med_lo": 21.0,
+    "med_hi": 52.0
+   },
+   "ordinary": {
+    "n": 1325,
+    "q25": 21.0,
+    "q50": 24.0,
+    "q75": 24.0,
+    "med_lo": 19.0,
+    "med_hi": 24.0
+   }
+  },
+  "no engaged hostile within 2 (precaution or rest) | turns since the fight began": {
+   "strong": {
+    "n": 172,
+    "q25": 2.0,
+    "q50": 4.0,
+    "q75": 8.0,
+    "med_lo": 3.0,
+    "med_hi": 5.0
+   },
+   "ordinary": {
+    "n": 119,
+    "q25": 2.0,
+    "q50": 4.0,
+    "q75": 9.0,
+    "med_lo": 3.0,
+    "med_hi": 5.0
+   }
+  },
+  "no engaged hostile within 2 (precaution or rest) | hostiles adjacent": {
+   "strong": {
+    "n": 1456,
+    "q25": 0.0,
+    "q50": 0.0,
+    "q75": 0.0,
+    "med_lo": 0.0,
+    "med_hi": 0.0
+   },
+   "ordinary": {
+    "n": 1325,
+    "q25": 0.0,
+    "q50": 0.0,
+    "q75": 0.0,
+    "med_lo": 0.0,
+    "med_hi": 0.0
+   }
+  }
+ },
+ "elbereth_after": {
+  "all engravings | died within 50 turns": {
+   "strong": {
+    "n": 1883,
+    "v": 0.004248539564524694,
+    "lo": 0.0015012487234709456,
+    "hi": 0.016752408362313603
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.016066481994459834,
+    "lo": 0.007660813958493761,
+    "hi": 0.03587367379102606
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "all engravings | engraved again within 30 turns": {
+   "strong": {
+    "n": 1883,
+    "v": 0.6702071163037706,
+    "lo": 0.3362639949937112,
+    "hi": 0.8066237561608546
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.6459833795013851,
+    "lo": 0.4020735492676627,
+    "hi": 0.7977840462548386
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "all engravings | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 1883,
+    "v": 0.272437599575146,
+    "lo": 0.11098340773061963,
+    "hi": 0.5075767447676767
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.13739612188365652,
+    "lo": 0.06966714692955334,
+    "hi": 0.2464541083493319
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "all engravings | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 1883,
+    "v": 0.4788732394366197,
+    "lo": 0.3590513077839804,
+    "hi": 0.506638380676916
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.7133220910623946,
+    "lo": 0.5081895747149632,
+    "hi": 0.8370569183395188
+   },
+   "verdict": "strong lower"
+  },
+  "all engravings | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 1883,
+    "v": 0.8985754985754986,
+    "lo": 0.7988301517376407,
+    "hi": 0.9565895241683127
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.9250302297460702,
+    "lo": 0.8531911256525255,
+    "hi": 0.9651378244025968
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "all engravings | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 1883,
+    "v": 0.013807753584705257,
+    "lo": 0.005808237290157535,
+    "hi": 0.038762003933819275
+   },
+   "ordinary": {
+    "n": 1805,
+    "v": 0.0033240997229916896,
+    "lo": 0.0010467236248276098,
+    "hi": 0.00805058673581505
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "all engravings | hp change": {
+   "strong": {
+    "n": 1607,
+    "v": 0.00545298612371016,
+    "lo": -0.004788337442878147,
+    "hi": 0.022132841874294432
+   },
+   "ordinary": {
+    "n": 1589,
+    "v": 0.02103097789754291,
+    "lo": 0.008293287185887371,
+    "hi": 0.04610761147498028
+   }
+  },
+  "in a crowd (3+ within 2) | died within 50 turns": {
+   "strong": {
+    "n": 51,
+    "v": 0.09803921568627451,
+    "lo": 0.025495337995338003,
+    "hi": 0.23814699792960656
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.07142857142857142,
+    "lo": 0.0,
+    "hi": 0.19047619047619047
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a crowd (3+ within 2) | engraved again within 30 turns": {
+   "strong": {
+    "n": 51,
+    "v": 0.5294117647058824,
+    "lo": 0.32087438423645326,
+    "hi": 0.6136688311688312
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.5,
+    "lo": 0.2777777777777778,
+    "hi": 0.6087486744432662
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a crowd (3+ within 2) | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 51,
+    "v": 0.6666666666666666,
+    "lo": 0.5714285714285714,
+    "hi": 0.8056003584229391
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.32142857142857145,
+    "lo": 0.19047619047619047,
+    "hi": 0.4707430340557274
+   },
+   "verdict": "strong higher"
+  },
+  "in a crowd (3+ within 2) | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 51,
+    "v": 0.425531914893617,
+    "lo": 0.27255244755244756,
+    "hi": 0.6132104454685097
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.48148148148148145,
+    "lo": 0.3199574468085106,
+    "hi": 0.7142857142857143
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a crowd (3+ within 2) | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 51,
+    "v": 0.30952380952380953,
+    "lo": 0.13579545454545458,
+    "hi": 0.40848271446862994
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.6086956521739131,
+    "lo": 0.4059375,
+    "hi": 0.8666666666666667
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a crowd (3+ within 2) | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 51,
+    "v": 0.21568627450980393,
+    "lo": 0.09764066496163684,
+    "hi": 0.4394869638351552
+   },
+   "ordinary": {
+    "n": 28,
+    "v": 0.10714285714285714,
+    "lo": 0.02695772695772696,
+    "hi": 0.26940559440559425
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a crowd (3+ within 2) | hp change": {
+   "strong": {
+    "n": 23,
+    "v": 0.051884244644758416,
+    "lo": -0.019779482216340644,
+    "hi": 0.26694416481311717
+   },
+   "ordinary": {
+    "n": 17,
+    "v": 0.1328201463570209,
+    "lo": -0.0096013997885656,
+    "hi": 0.2901385282373816
+   }
+  },
+  "in a fight with 1 to 2 within 2 | died within 50 turns": {
+   "strong": {
+    "n": 376,
+    "v": 0.005319148936170213,
+    "lo": 0.0,
+    "hi": 0.02190788446526147
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.035398230088495575,
+    "lo": 0.01838869556047664,
+    "hi": 0.06000353356890459
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight with 1 to 2 within 2 | engraved again within 30 turns": {
+   "strong": {
+    "n": 376,
+    "v": 0.5718085106382979,
+    "lo": 0.3983013349332533,
+    "hi": 0.6256680632680471
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.5221238938053098,
+    "lo": 0.46011308009662044,
+    "hi": 0.5607830413151633
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight with 1 to 2 within 2 | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 376,
+    "v": 0.5797872340425532,
+    "lo": 0.3017924528301887,
+    "hi": 0.6881552593586694
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.32079646017699115,
+    "lo": 0.2167122495719654,
+    "hi": 0.4164165037941755
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight with 1 to 2 within 2 | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 376,
+    "v": 0.4919786096256685,
+    "lo": 0.4200164204422178,
+    "hi": 0.5702295617457579
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.5959821428571429,
+    "lo": 0.5534654686398872,
+    "hi": 0.6514886637144643
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight with 1 to 2 within 2 | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 376,
+    "v": 0.7566765578635015,
+    "lo": 0.7145684523809523,
+    "hi": 0.839281635449977
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.7571059431524548,
+    "lo": 0.7146476190476191,
+    "hi": 0.8104930107526881
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight with 1 to 2 within 2 | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 376,
+    "v": 0.0398936170212766,
+    "lo": 0.017721048182586647,
+    "hi": 0.07887684729064035
+   },
+   "ordinary": {
+    "n": 452,
+    "v": 0.00663716814159292,
+    "lo": 0.0,
+    "hi": 0.017063059930268944
+   },
+   "verdict": "strong higher"
+  },
+  "in a fight with 1 to 2 within 2 | hp change": {
+   "strong": {
+    "n": 295,
+    "v": 0.01012787148719763,
+    "lo": -0.004560481658224264,
+    "hi": 0.05925789904655922
+   },
+   "ordinary": {
+    "n": 361,
+    "v": 0.047457439881762736,
+    "lo": 0.020053130766814458,
+    "hi": 0.08006266216553788
+   }
+  },
+  "no engaged hostile within 2 (precaution or rest) | died within 50 turns": {
+   "strong": {
+    "n": 1456,
+    "v": 0.0006868131868131869,
+    "lo": 0.0,
+    "hi": 0.003513986013985998
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.00830188679245283,
+    "lo": 0.002181878434340348,
+    "hi": 0.02510360625492643
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | engraved again within 30 turns": {
+   "strong": {
+    "n": 1456,
+    "v": 0.7005494505494505,
+    "lo": 0.29947881789892467,
+    "hi": 0.8299265247648082
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.6913207547169812,
+    "lo": 0.3399070512820513,
+    "hi": 0.8412568669971959
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 1456,
+    "v": 0.17925824175824176,
+    "lo": 0.07912008322491787,
+    "hi": 0.4006162038082335
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.0709433962264151,
+    "lo": 0.03142446867977048,
+    "hi": 0.1748462004410498
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 1456,
+    "v": 0.47719298245614034,
+    "lo": 0.31282689656591434,
+    "hi": 0.5155516897790304
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.7584355828220859,
+    "lo": 0.47349840155634937,
+    "hi": 0.8776165734519301
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 1456,
+    "v": 0.9513081395348837,
+    "lo": 0.8806189980330904,
+    "hi": 0.9815100635452394
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.9831189710610932,
+    "lo": 0.9529899639655737,
+    "hi": 0.9940743690271991
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 1456,
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "ordinary": {
+    "n": 1325,
+    "v": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "no engaged hostile within 2 (precaution or rest) | hp change": {
+   "strong": {
+    "n": 1289,
+    "v": 0.003554607436190443,
+    "lo": -0.01024448056718988,
+    "hi": 0.011292781841832869
+   },
+   "ordinary": {
+    "n": 1211,
+    "v": 0.011583935255004098,
+    "lo": 0.0035602957806802884,
+    "hi": 0.03419519741776047
+   }
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | died within 50 turns": {
+   "strong": {
+    "n": 61,
+    "v": 0.06557377049180328,
+    "lo": 0.017226767971946232,
+    "hi": 0.20696839080459764
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.08196721311475409,
+    "lo": 0.04723506401137981,
+    "hi": 0.13756944444444438
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | engraved again within 30 turns": {
+   "strong": {
+    "n": 61,
+    "v": 0.39344262295081966,
+    "lo": 0.09752163650668766,
+    "hi": 0.519257486878666
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.4262295081967213,
+    "lo": 0.3358666666666667,
+    "hi": 0.5056617539763607
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 61,
+    "v": 0.4426229508196721,
+    "lo": 0.31030377668308706,
+    "hi": 0.5557438794726929
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.19672131147540983,
+    "lo": 0.12379188712522046,
+    "hi": 0.2796779661016949
+   },
+   "verdict": "strong higher"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 61,
+    "v": 0.5833333333333334,
+    "lo": 0.4665217391304348,
+    "hi": 0.7396739130434777
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.6666666666666666,
+    "lo": 0.5898709070127076,
+    "hi": 0.7579518072289156
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 61,
+    "v": 0.6666666666666666,
+    "lo": 0.5288671023965142,
+    "hi": 0.7860119047619045
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.8279569892473119,
+    "lo": 0.7567567567567568,
+    "hi": 0.8877789749114975
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 61,
+    "v": 0.11475409836065574,
+    "lo": 0.03571428571428571,
+    "hi": 0.3333333333333333
+   },
+   "ordinary": {
+    "n": 122,
+    "v": 0.01639344262295082,
+    "lo": 0.0,
+    "hi": 0.040824690531950474
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP at or below 1/3 | hp change": {
+   "strong": {
+    "n": 37,
+    "v": 0.23635646564374987,
+    "lo": 0.1717525076744317,
+    "hi": 0.32450825079965007
+   },
+   "ordinary": {
+    "n": 85,
+    "v": 0.24520486083093654,
+    "lo": 0.1870518568512744,
+    "hi": 0.3292692543215991
+   }
+  },
+  "in a fight (1+ within 2), HP above 1/3 | died within 50 turns": {
+   "strong": {
+    "n": 366,
+    "v": 0.00819672131147541,
+    "lo": 0.0016040183062750284,
+    "hi": 0.028453066930341966
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.0223463687150838,
+    "lo": 0.010185893931109897,
+    "hi": 0.046307062876830306
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | engraved again within 30 turns": {
+   "strong": {
+    "n": 366,
+    "v": 0.5956284153005464,
+    "lo": 0.4694933754893104,
+    "hi": 0.6351130467669688
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.553072625698324,
+    "lo": 0.49628996163682865,
+    "hi": 0.5918538365066697
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | hero attacks within 10 turns (Elbereth erased by the hero's attack)": {
+   "strong": {
+    "n": 366,
+    "v": 0.6147540983606558,
+    "lo": 0.36082589285714284,
+    "hi": 0.7220711669283099
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.36312849162011174,
+    "lo": 0.23250741376619322,
+    "hi": 0.4680998233958456
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | hero stays on the square 5 turns": {
+   "strong": {
+    "n": 366,
+    "v": 0.46814404432132967,
+    "lo": 0.3823224310471076,
+    "hi": 0.5437634213471251
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.5642458100558659,
+    "lo": 0.5110937160252228,
+    "hi": 0.6363636363636364
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | no hostile adjacent 5 turns later (fled or killed)": {
+   "strong": {
+    "n": 366,
+    "v": 0.7138461538461538,
+    "lo": 0.6356117397454031,
+    "hi": 0.7865275041269504
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.7255520504731862,
+    "lo": 0.6736670911996803,
+    "hi": 0.8006794858768542
+   },
+   "verdict": "NOT DIFFERENT"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | hostile letter is @ or H (humans and minotaurs ignore it; other H do not)": {
+   "strong": {
+    "n": 366,
+    "v": 0.05191256830601093,
+    "lo": 0.028165057762304165,
+    "hi": 0.1011621534493874
+   },
+   "ordinary": {
+    "n": 358,
+    "v": 0.0111731843575419,
+    "lo": 0.0030175832598098194,
+    "hi": 0.02353777529969333
+   },
+   "verdict": "strong higher"
+  },
+  "in a fight (1+ within 2), HP above 1/3 | hp change": {
+   "strong": {
+    "n": 281,
+    "v": -0.01624245378386479,
+    "lo": -0.03325839431808088,
+    "hi": 0.02664810719688558
+   },
+   "ordinary": {
+    "n": 293,
+    "v": -0.004956774352368259,
+    "lo": -0.03800428064432319,
+    "hi": 0.026373424315668866
+   }
+  }
+ },
+ "elbereth_counts": {
+  "strong": 1883,
+  "ordinary": 1805,
+  "strong_crowd": 51,
+  "ordinary_crowd": 28
+ }
+}
