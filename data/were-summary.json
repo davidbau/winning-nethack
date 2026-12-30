@@ -1,0 +1,3995 @@
+{
+ "results": {
+  "cohort": {
+   "strong": {
+    "games": 342,
+    "accounts": 156,
+    "recorded_turns": 1879318,
+    "early_turns": 769645,
+    "median_game_turns": 44887.5,
+    "early_encounters": 175,
+    "all_encounters": 329,
+    "early_decisions": 460
+   },
+   "ordinary": {
+    "games": 229,
+    "accounts": 137,
+    "recorded_turns": 1002698,
+    "early_turns": 952951,
+    "median_game_turns": 7794,
+    "early_encounters": 211,
+    "all_encounters": 220,
+    "early_decisions": 816
+   }
+  },
+  "encounters": {
+   "strong": {
+    "games_with_1000_early_turns": 138,
+    "games_with_early_encounter": {
+     "pct": 57.2,
+     "lo": 50.4,
+     "hi": 65.3,
+     "n": 79,
+     "N": 138
+    },
+    "per_10000_early_turns": [
+     2.27,
+     1.94,
+     2.63
+    ],
+    "species": {
+     "werejackal": {
+      "pct": 39.4,
+      "lo": 32.9,
+      "hi": 46.4,
+      "n": 69,
+      "N": 175
+     },
+     "wererat": {
+      "pct": 48.6,
+      "lo": 42.7,
+      "hi": 54.6,
+      "n": 85,
+      "N": 175
+     },
+     "werewolf": {
+      "pct": 12.0,
+      "lo": 7.4,
+      "hi": 16.6,
+      "n": 21,
+      "N": 175
+     }
+    },
+    "first_seen_dlvl": {
+     "median": 5.0,
+     "q1": 4.0,
+     "q3": 11.0,
+     "n": 118
+    },
+    "first_seen_xl": {
+     "median": 7,
+     "q1": 4.0,
+     "q3": 12.0,
+     "n": 123
+    },
+    "first_seen_xl_le4": {
+     "pct": 32.5,
+     "lo": 25.6,
+     "hi": 40.2,
+     "n": 40,
+     "N": 123
+    },
+    "first_seen_dlvl_le4": {
+     "pct": 41.5,
+     "lo": 35.1,
+     "hi": 48.5,
+     "n": 49,
+     "N": 118
+    },
+    "xl_at_encounter": {
+     "median": 6,
+     "q1": 4.0,
+     "q3": 8.0,
+     "n": 175
+    },
+    "dlvl_at_encounter": {
+     "median": 5,
+     "q1": 4.0,
+     "q3": 6.0,
+     "n": 175
+    },
+    "first_form_animal": {
+     "pct": 36.6,
+     "lo": 28.8,
+     "hi": 43.2,
+     "n": 52,
+     "N": 142
+    },
+    "howls_per_10000_turns": [
+     2.45,
+     1.76,
+     3.33
+    ]
+   },
+   "ordinary": {
+    "games_with_1000_early_turns": 190,
+    "games_with_early_encounter": {
+     "pct": 51.1,
+     "lo": 45.6,
+     "hi": 56.7,
+     "n": 97,
+     "N": 190
+    },
+    "per_10000_early_turns": [
+     2.21,
+     1.94,
+     2.51
+    ],
+    "species": {
+     "werejackal": {
+      "pct": 43.6,
+      "lo": 37.3,
+      "hi": 50.0,
+      "n": 92,
+      "N": 211
+     },
+     "wererat": {
+      "pct": 39.8,
+      "lo": 33.8,
+      "hi": 46.0,
+      "n": 84,
+      "N": 211
+     },
+     "werewolf": {
+      "pct": 16.6,
+      "lo": 12.4,
+      "hi": 20.8,
+      "n": 35,
+      "N": 211
+     }
+    },
+    "first_seen_dlvl": {
+     "median": 5,
+     "q1": 3.0,
+     "q3": 6.0,
+     "n": 107
+    },
+    "first_seen_xl": {
+     "median": 5,
+     "q1": 4.0,
+     "q3": 7.0,
+     "n": 107
+    },
+    "first_seen_xl_le4": {
+     "pct": 40.2,
+     "lo": 32.1,
+     "hi": 47.6,
+     "n": 43,
+     "N": 107
+    },
+    "first_seen_dlvl_le4": {
+     "pct": 47.7,
+     "lo": 40.4,
+     "hi": 54.4,
+     "n": 51,
+     "N": 107
+    },
+    "xl_at_encounter": {
+     "median": 5,
+     "q1": 4.0,
+     "q3": 7.0,
+     "n": 211
+    },
+    "dlvl_at_encounter": {
+     "median": 5,
+     "q1": 3.0,
+     "q3": 6.0,
+     "n": 211
+    },
+    "first_form_animal": {
+     "pct": 48.6,
+     "lo": 42.3,
+     "hi": 55.1,
+     "n": 85,
+     "N": 175
+    },
+    "howls_per_10000_turns": [
+     2.94,
+     1.83,
+     4.14
+    ]
+   }
+  },
+  "outcome": {
+   "strong": {
+    "n": 175,
+    "hero_kill": {
+     "pct": 68.0,
+     "lo": 59.7,
+     "hi": 75.4,
+     "n": 119,
+     "N": 175
+    },
+    "hero_kill_melee": {
+     "pct": 57.1,
+     "lo": 46.7,
+     "hi": 66.2,
+     "n": 100,
+     "N": 175
+    },
+    "hero_kill_ranged": {
+     "pct": 10.9,
+     "lo": 6.3,
+     "hi": 16.4,
+     "n": 19,
+     "N": 175
+    },
+    "pet_or_other_kill": {
+     "pct": 14.9,
+     "lo": 9.5,
+     "hi": 21.4,
+     "n": 26,
+     "N": 175
+    },
+    "no_kill_seen": {
+     "pct": 17.1,
+     "lo": 11.9,
+     "hi": 22.8,
+     "n": 30,
+     "N": 175
+    },
+    "left_level": {
+     "pct": 4.6,
+     "lo": 1.9,
+     "hi": 7.2,
+     "n": 8,
+     "N": 175
+    },
+    "hero_died_within_30": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 175
+    },
+    "hp_start": {
+     "median": 1.0,
+     "q1": 0.87,
+     "q3": 1.0,
+     "n": 175
+    },
+    "hp_end": {
+     "median": 0.92,
+     "q1": 0.7,
+     "q3": 1.0,
+     "n": 175
+    },
+    "hp_min": {
+     "median": 0.89,
+     "q1": 0.67,
+     "q3": 1.0,
+     "n": 175
+    },
+    "min_below_half": {
+     "pct": 11.4,
+     "lo": 7.6,
+     "hi": 16.1,
+     "n": 20,
+     "N": 175
+    },
+    "min_below_third": {
+     "pct": 5.7,
+     "lo": 2.8,
+     "hi": 8.8,
+     "n": 10,
+     "N": 175
+    },
+    "start_below_half": {
+     "pct": 4.6,
+     "lo": 2.1,
+     "hi": 8.1,
+     "n": 8,
+     "N": 175
+    },
+    "pet_strikes": {
+     "pct": 33.7,
+     "lo": 27.0,
+     "hi": 41.2,
+     "n": 59,
+     "N": 175
+    },
+    "hero_blows_per_encounter": {
+     "val": 1.011,
+     "lo": 0.7,
+     "hi": 1.345,
+     "num": 177,
+     "den": 175
+    },
+    "hits_per_hero_kill": {
+     "val": 2.04,
+     "lo": 1.763,
+     "hi": 2.333,
+     "num": 204,
+     "den": 100
+    },
+    "death_xlog": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 342
+    },
+    "death_summoned": {
+     "pct": 0.3,
+     "lo": 0.0,
+     "hi": 0.9,
+     "n": 1,
+     "N": 342
+    }
+   },
+   "ordinary": {
+    "n": 211,
+    "hero_kill": {
+     "pct": 69.2,
+     "lo": 63.0,
+     "hi": 76.1,
+     "n": 146,
+     "N": 211
+    },
+    "hero_kill_melee": {
+     "pct": 48.3,
+     "lo": 39.8,
+     "hi": 57.4,
+     "n": 102,
+     "N": 211
+    },
+    "hero_kill_ranged": {
+     "pct": 20.9,
+     "lo": 14.4,
+     "hi": 27.3,
+     "n": 44,
+     "N": 211
+    },
+    "pet_or_other_kill": {
+     "pct": 8.1,
+     "lo": 4.4,
+     "hi": 12.3,
+     "n": 17,
+     "N": 211
+    },
+    "no_kill_seen": {
+     "pct": 22.7,
+     "lo": 16.3,
+     "hi": 28.6,
+     "n": 48,
+     "N": 211
+    },
+    "left_level": {
+     "pct": 1.9,
+     "lo": 0.4,
+     "hi": 3.8,
+     "n": 4,
+     "N": 211
+    },
+    "hero_died_within_30": {
+     "pct": 1.4,
+     "lo": 0.4,
+     "hi": 2.9,
+     "n": 3,
+     "N": 211
+    },
+    "hp_start": {
+     "median": 1.0,
+     "q1": 0.9,
+     "q3": 1.0,
+     "n": 211
+    },
+    "hp_end": {
+     "median": 0.92,
+     "q1": 0.72,
+     "q3": 1.0,
+     "n": 211
+    },
+    "hp_min": {
+     "median": 0.88,
+     "q1": 0.65,
+     "q3": 1.0,
+     "n": 211
+    },
+    "min_below_half": {
+     "pct": 17.1,
+     "lo": 12.5,
+     "hi": 22.4,
+     "n": 36,
+     "N": 211
+    },
+    "min_below_third": {
+     "pct": 10.9,
+     "lo": 6.7,
+     "hi": 15.8,
+     "n": 23,
+     "N": 211
+    },
+    "start_below_half": {
+     "pct": 4.3,
+     "lo": 2.1,
+     "hi": 6.9,
+     "n": 9,
+     "N": 211
+    },
+    "pet_strikes": {
+     "pct": 28.4,
+     "lo": 21.6,
+     "hi": 36.3,
+     "n": 60,
+     "N": 211
+    },
+    "hero_blows_per_encounter": {
+     "val": 1.455,
+     "lo": 1.122,
+     "hi": 1.832,
+     "num": 307,
+     "den": 211
+    },
+    "hits_per_hero_kill": {
+     "val": 2.255,
+     "lo": 1.934,
+     "hi": 2.616,
+     "num": 230,
+     "den": 102
+    },
+    "death_xlog": {
+     "pct": 1.3,
+     "lo": 0.4,
+     "hi": 2.6,
+     "n": 3,
+     "N": 229
+    },
+    "death_summoned": {
+     "pct": 4.8,
+     "lo": 2.7,
+     "hi": 7.2,
+     "n": 11,
+     "N": 229
+    }
+   }
+  },
+  "form": {
+   "strong": {
+    "kill_in_human": {
+     "pct": 64.0,
+     "lo": 57.8,
+     "hi": 70.8,
+     "n": 73,
+     "N": 114
+    },
+    "kill_in_animal": {
+     "pct": 36.0,
+     "lo": 29.2,
+     "hi": 42.2,
+     "n": 41,
+     "N": 114
+    },
+    "kills_form_known": 114,
+    "kills_form_unknown": 5,
+    "seen_in_both_forms": {
+     "pct": 17.1,
+     "lo": 11.6,
+     "hi": 23.6,
+     "n": 30,
+     "N": 175
+    },
+    "animal_decisions": {
+     "pct": 45.9,
+     "lo": 35.8,
+     "hi": 55.2,
+     "n": 211,
+     "N": 460
+    }
+   },
+   "ordinary": {
+    "kill_in_human": {
+     "pct": 48.6,
+     "lo": 41.8,
+     "hi": 56.3,
+     "n": 69,
+     "N": 142
+    },
+    "kill_in_animal": {
+     "pct": 51.4,
+     "lo": 43.7,
+     "hi": 58.2,
+     "n": 73,
+     "N": 142
+    },
+    "kills_form_known": 142,
+    "kills_form_unknown": 4,
+    "seen_in_both_forms": {
+     "pct": 24.2,
+     "lo": 19.6,
+     "hi": 29.2,
+     "n": 51,
+     "N": 211
+    },
+    "animal_decisions": {
+     "pct": 55.1,
+     "lo": 48.7,
+     "hi": 61.5,
+     "n": 450,
+     "N": 816
+    }
+   }
+  },
+  "decisions": {
+   "strong": {
+    "all": {
+     "n": 460,
+     "melee": {
+      "pct": 47.4,
+      "lo": 35.0,
+      "hi": 59.3,
+      "n": 218,
+      "N": 460
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 15.2,
+      "lo": 8.4,
+      "hi": 22.5,
+      "n": 70,
+      "N": 460
+     },
+     "move, still next to it": {
+      "pct": 8.3,
+      "lo": 5.9,
+      "hi": 11.5,
+      "n": 38,
+      "N": 460
+     },
+     "stairs or fall": {
+      "pct": 0.4,
+      "lo": 0.0,
+      "hi": 0.9,
+      "n": 2,
+      "N": 460
+     },
+     "Elbereth": {
+      "pct": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n": 1,
+      "N": 460
+     },
+     "pray": {
+      "pct": 0.4,
+      "lo": 0.0,
+      "hi": 0.9,
+      "n": 2,
+      "N": 460
+     },
+     "zap a wand or cast a spell": {
+      "pct": 3.9,
+      "lo": 1.8,
+      "hi": 6.7,
+      "n": 18,
+      "N": 460
+     },
+     "quaff, read or apply": {
+      "pct": 0.9,
+      "lo": 0.2,
+      "hi": 1.8,
+      "n": 4,
+      "N": 460
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 460
+     },
+     "stethoscope (free action)": {
+      "pct": 1.7,
+      "lo": 0.0,
+      "hi": 4.4,
+      "n": 8,
+      "N": 460
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 460
+     },
+     "other (wait, search, unread)": {
+      "pct": 21.5,
+      "lo": 15.4,
+      "hi": 28.9,
+      "n": 99,
+      "N": 460
+     }
+    },
+    "human": {
+     "n": 249,
+     "melee": {
+      "pct": 42.2,
+      "lo": 30.4,
+      "hi": 56.5,
+      "n": 105,
+      "N": 249
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 15.7,
+      "lo": 5.9,
+      "hi": 25.9,
+      "n": 39,
+      "N": 249
+     },
+     "move, still next to it": {
+      "pct": 10.4,
+      "lo": 7.0,
+      "hi": 14.7,
+      "n": 26,
+      "N": 249
+     },
+     "stairs or fall": {
+      "pct": 0.4,
+      "lo": 0.0,
+      "hi": 1.0,
+      "n": 1,
+      "N": 249
+     },
+     "Elbereth": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 249
+     },
+     "pray": {
+      "pct": 0.8,
+      "lo": 0.0,
+      "hi": 1.5,
+      "n": 2,
+      "N": 249
+     },
+     "zap a wand or cast a spell": {
+      "pct": 6.0,
+      "lo": 2.9,
+      "hi": 10.5,
+      "n": 15,
+      "N": 249
+     },
+     "quaff, read or apply": {
+      "pct": 0.8,
+      "lo": 0.0,
+      "hi": 1.8,
+      "n": 2,
+      "N": 249
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 249
+     },
+     "stethoscope (free action)": {
+      "pct": 1.2,
+      "lo": 0.0,
+      "hi": 3.4,
+      "n": 3,
+      "N": 249
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 249
+     },
+     "other (wait, search, unread)": {
+      "pct": 22.5,
+      "lo": 13.2,
+      "hi": 31.8,
+      "n": 56,
+      "N": 249
+     }
+    },
+    "animal": {
+     "n": 211,
+     "melee": {
+      "pct": 53.6,
+      "lo": 38.6,
+      "hi": 65.7,
+      "n": 113,
+      "N": 211
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 14.7,
+      "lo": 9.1,
+      "hi": 22.5,
+      "n": 31,
+      "N": 211
+     },
+     "move, still next to it": {
+      "pct": 5.7,
+      "lo": 3.3,
+      "hi": 9.0,
+      "n": 12,
+      "N": 211
+     },
+     "stairs or fall": {
+      "pct": 0.5,
+      "lo": 0.0,
+      "hi": 1.4,
+      "n": 1,
+      "N": 211
+     },
+     "Elbereth": {
+      "pct": 0.5,
+      "lo": 0.0,
+      "hi": 1.3,
+      "n": 1,
+      "N": 211
+     },
+     "pray": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 211
+     },
+     "zap a wand or cast a spell": {
+      "pct": 1.4,
+      "lo": 0.0,
+      "hi": 4.2,
+      "n": 3,
+      "N": 211
+     },
+     "quaff, read or apply": {
+      "pct": 0.9,
+      "lo": 0.0,
+      "hi": 2.3,
+      "n": 2,
+      "N": 211
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 211
+     },
+     "stethoscope (free action)": {
+      "pct": 2.4,
+      "lo": 0.0,
+      "hi": 5.9,
+      "n": 5,
+      "N": 211
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 211
+     },
+     "other (wait, search, unread)": {
+      "pct": 20.4,
+      "lo": 14.2,
+      "hi": 27.6,
+      "n": 43,
+      "N": 211
+     }
+    },
+    "hp_low": {
+     "n": 14,
+     "melee": {
+      "pct": 28.6,
+      "lo": 0.0,
+      "hi": 57.1,
+      "n": 4,
+      "N": 14
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 21.4,
+      "lo": 0.0,
+      "hi": 50.0,
+      "n": 3,
+      "N": 14
+     },
+     "move, still next to it": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "stairs or fall": {
+      "pct": 7.1,
+      "lo": 0.0,
+      "hi": 18.8,
+      "n": 1,
+      "N": 14
+     },
+     "Elbereth": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "pray": {
+      "pct": 14.3,
+      "lo": 0.0,
+      "hi": 30.0,
+      "n": 2,
+      "N": 14
+     },
+     "zap a wand or cast a spell": {
+      "pct": 7.1,
+      "lo": 0.0,
+      "hi": 15.8,
+      "n": 1,
+      "N": 14
+     },
+     "quaff, read or apply": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "stethoscope (free action)": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 14
+     },
+     "other (wait, search, unread)": {
+      "pct": 21.4,
+      "lo": 7.1,
+      "hi": 35.7,
+      "n": 3,
+      "N": 14
+     }
+    },
+    "hp_mid_high": {
+     "n": 446,
+     "melee": {
+      "pct": 48.0,
+      "lo": 35.7,
+      "hi": 60.0,
+      "n": 214,
+      "N": 446
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 15.0,
+      "lo": 8.2,
+      "hi": 22.5,
+      "n": 67,
+      "N": 446
+     },
+     "move, still next to it": {
+      "pct": 8.5,
+      "lo": 6.1,
+      "hi": 11.7,
+      "n": 38,
+      "N": 446
+     },
+     "stairs or fall": {
+      "pct": 0.2,
+      "lo": 0.0,
+      "hi": 0.5,
+      "n": 1,
+      "N": 446
+     },
+     "Elbereth": {
+      "pct": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n": 1,
+      "N": 446
+     },
+     "pray": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 446
+     },
+     "zap a wand or cast a spell": {
+      "pct": 3.8,
+      "lo": 1.6,
+      "hi": 6.7,
+      "n": 17,
+      "N": 446
+     },
+     "quaff, read or apply": {
+      "pct": 0.9,
+      "lo": 0.2,
+      "hi": 1.9,
+      "n": 4,
+      "N": 446
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 446
+     },
+     "stethoscope (free action)": {
+      "pct": 1.8,
+      "lo": 0.0,
+      "hi": 4.6,
+      "n": 8,
+      "N": 446
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 446
+     },
+     "other (wait, search, unread)": {
+      "pct": 21.5,
+      "lo": 15.3,
+      "hi": 28.9,
+      "n": 96,
+      "N": 446
+     }
+    }
+   },
+   "ordinary": {
+    "all": {
+     "n": 816,
+     "melee": {
+      "pct": 46.3,
+      "lo": 39.1,
+      "hi": 54.7,
+      "n": 378,
+      "N": 816
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 14.3,
+      "lo": 9.7,
+      "hi": 19.1,
+      "n": 117,
+      "N": 816
+     },
+     "move, still next to it": {
+      "pct": 5.9,
+      "lo": 3.8,
+      "hi": 7.7,
+      "n": 48,
+      "N": 816
+     },
+     "stairs or fall": {
+      "pct": 0.1,
+      "lo": 0.0,
+      "hi": 0.4,
+      "n": 1,
+      "N": 816
+     },
+     "Elbereth": {
+      "pct": 1.0,
+      "lo": 0.4,
+      "hi": 1.7,
+      "n": 8,
+      "N": 816
+     },
+     "pray": {
+      "pct": 0.6,
+      "lo": 0.1,
+      "hi": 1.3,
+      "n": 5,
+      "N": 816
+     },
+     "zap a wand or cast a spell": {
+      "pct": 8.6,
+      "lo": 5.2,
+      "hi": 12.5,
+      "n": 70,
+      "N": 816
+     },
+     "quaff, read or apply": {
+      "pct": 1.8,
+      "lo": 1.0,
+      "hi": 2.8,
+      "n": 15,
+      "N": 816
+     },
+     "throw or fire": {
+      "pct": 0.1,
+      "lo": 0.0,
+      "hi": 0.4,
+      "n": 1,
+      "N": 816
+     },
+     "stethoscope (free action)": {
+      "pct": 0.2,
+      "lo": 0.0,
+      "hi": 0.7,
+      "n": 2,
+      "N": 816
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 816
+     },
+     "other (wait, search, unread)": {
+      "pct": 21.0,
+      "lo": 16.2,
+      "hi": 26.1,
+      "n": 171,
+      "N": 816
+     }
+    },
+    "human": {
+     "n": 366,
+     "melee": {
+      "pct": 43.4,
+      "lo": 34.4,
+      "hi": 53.2,
+      "n": 159,
+      "N": 366
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 12.3,
+      "lo": 8.0,
+      "hi": 17.5,
+      "n": 45,
+      "N": 366
+     },
+     "move, still next to it": {
+      "pct": 8.2,
+      "lo": 4.7,
+      "hi": 11.1,
+      "n": 30,
+      "N": 366
+     },
+     "stairs or fall": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 366
+     },
+     "Elbereth": {
+      "pct": 0.3,
+      "lo": 0.0,
+      "hi": 0.8,
+      "n": 1,
+      "N": 366
+     },
+     "pray": {
+      "pct": 1.4,
+      "lo": 0.2,
+      "hi": 2.9,
+      "n": 5,
+      "N": 366
+     },
+     "zap a wand or cast a spell": {
+      "pct": 9.6,
+      "lo": 5.1,
+      "hi": 15.5,
+      "n": 35,
+      "N": 366
+     },
+     "quaff, read or apply": {
+      "pct": 2.5,
+      "lo": 1.3,
+      "hi": 3.7,
+      "n": 9,
+      "N": 366
+     },
+     "throw or fire": {
+      "pct": 0.3,
+      "lo": 0.0,
+      "hi": 0.8,
+      "n": 1,
+      "N": 366
+     },
+     "stethoscope (free action)": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 366
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 366
+     },
+     "other (wait, search, unread)": {
+      "pct": 22.1,
+      "lo": 13.4,
+      "hi": 31.7,
+      "n": 81,
+      "N": 366
+     }
+    },
+    "animal": {
+     "n": 450,
+     "melee": {
+      "pct": 48.7,
+      "lo": 38.5,
+      "hi": 58.9,
+      "n": 219,
+      "N": 450
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 16.0,
+      "lo": 8.9,
+      "hi": 23.3,
+      "n": 72,
+      "N": 450
+     },
+     "move, still next to it": {
+      "pct": 4.0,
+      "lo": 1.9,
+      "hi": 6.0,
+      "n": 18,
+      "N": 450
+     },
+     "stairs or fall": {
+      "pct": 0.2,
+      "lo": 0.0,
+      "hi": 0.6,
+      "n": 1,
+      "N": 450
+     },
+     "Elbereth": {
+      "pct": 1.6,
+      "lo": 0.7,
+      "hi": 2.5,
+      "n": 7,
+      "N": 450
+     },
+     "pray": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 450
+     },
+     "zap a wand or cast a spell": {
+      "pct": 7.8,
+      "lo": 4.6,
+      "hi": 12.1,
+      "n": 35,
+      "N": 450
+     },
+     "quaff, read or apply": {
+      "pct": 1.3,
+      "lo": 0.5,
+      "hi": 2.3,
+      "n": 6,
+      "N": 450
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 450
+     },
+     "stethoscope (free action)": {
+      "pct": 0.4,
+      "lo": 0.0,
+      "hi": 1.3,
+      "n": 2,
+      "N": 450
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 450
+     },
+     "other (wait, search, unread)": {
+      "pct": 20.0,
+      "lo": 16.1,
+      "hi": 23.9,
+      "n": 90,
+      "N": 450
+     }
+    },
+    "hp_low": {
+     "n": 53,
+     "melee": {
+      "pct": 28.3,
+      "lo": 17.7,
+      "hi": 42.6,
+      "n": 15,
+      "N": 53
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 20.8,
+      "lo": 8.8,
+      "hi": 28.8,
+      "n": 11,
+      "N": 53
+     },
+     "move, still next to it": {
+      "pct": 3.8,
+      "lo": 0.0,
+      "hi": 9.1,
+      "n": 2,
+      "N": 53
+     },
+     "stairs or fall": {
+      "pct": 1.9,
+      "lo": 0.0,
+      "hi": 6.5,
+      "n": 1,
+      "N": 53
+     },
+     "Elbereth": {
+      "pct": 1.9,
+      "lo": 0.0,
+      "hi": 6.1,
+      "n": 1,
+      "N": 53
+     },
+     "pray": {
+      "pct": 7.5,
+      "lo": 0.0,
+      "hi": 16.7,
+      "n": 4,
+      "N": 53
+     },
+     "zap a wand or cast a spell": {
+      "pct": 5.7,
+      "lo": 0.0,
+      "hi": 15.2,
+      "n": 3,
+      "N": 53
+     },
+     "quaff, read or apply": {
+      "pct": 7.5,
+      "lo": 2.5,
+      "hi": 15.0,
+      "n": 4,
+      "N": 53
+     },
+     "throw or fire": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 53
+     },
+     "stethoscope (free action)": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 53
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 53
+     },
+     "other (wait, search, unread)": {
+      "pct": 22.6,
+      "lo": 15.0,
+      "hi": 29.5,
+      "n": 12,
+      "N": 53
+     }
+    },
+    "hp_mid_high": {
+     "n": 763,
+     "melee": {
+      "pct": 47.6,
+      "lo": 40.0,
+      "hi": 57.4,
+      "n": 363,
+      "N": 763
+     },
+     "step away (all engaged letters 2+ squares off)": {
+      "pct": 13.9,
+      "lo": 9.0,
+      "hi": 18.7,
+      "n": 106,
+      "N": 763
+     },
+     "move, still next to it": {
+      "pct": 6.0,
+      "lo": 3.8,
+      "hi": 7.9,
+      "n": 46,
+      "N": 763
+     },
+     "stairs or fall": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 763
+     },
+     "Elbereth": {
+      "pct": 0.9,
+      "lo": 0.3,
+      "hi": 1.6,
+      "n": 7,
+      "N": 763
+     },
+     "pray": {
+      "pct": 0.1,
+      "lo": 0.0,
+      "hi": 0.4,
+      "n": 1,
+      "N": 763
+     },
+     "zap a wand or cast a spell": {
+      "pct": 8.8,
+      "lo": 5.1,
+      "hi": 13.2,
+      "n": 67,
+      "N": 763
+     },
+     "quaff, read or apply": {
+      "pct": 1.4,
+      "lo": 0.6,
+      "hi": 2.4,
+      "n": 11,
+      "N": 763
+     },
+     "throw or fire": {
+      "pct": 0.1,
+      "lo": 0.0,
+      "hi": 0.4,
+      "n": 1,
+      "N": 763
+     },
+     "stethoscope (free action)": {
+      "pct": 0.3,
+      "lo": 0.0,
+      "hi": 0.7,
+      "n": 2,
+      "N": 763
+     },
+     "close a door": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 763
+     },
+     "other (wait, search, unread)": {
+      "pct": 20.8,
+      "lo": 15.3,
+      "hi": 26.3,
+      "n": 159,
+      "N": 763
+     }
+    }
+   }
+  },
+  "disengage": {
+   "strong": {
+    "adjacent_encounters": 126,
+    "any_step_away": {
+     "pct": 26.2,
+     "lo": 18.7,
+     "hi": 34.4,
+     "n": 33,
+     "N": 126
+    },
+    "any_stairs": {
+     "pct": 1.6,
+     "lo": 0.0,
+     "hi": 3.4,
+     "n": 2,
+     "N": 126
+    },
+    "any_item": {
+     "pct": 3.2,
+     "lo": 0.6,
+     "hi": 6.7,
+     "n": 4,
+     "N": 126
+    },
+    "any_zapcast": {
+     "pct": 8.7,
+     "lo": 4.6,
+     "hi": 13.5,
+     "n": 11,
+     "N": 126
+    },
+    "any_pray": {
+     "pct": 1.6,
+     "lo": 0.0,
+     "hi": 3.4,
+     "n": 2,
+     "N": 126
+    },
+    "any_elbereth_prompt": {
+     "pct": 6.3,
+     "lo": 2.2,
+     "hi": 10.5,
+     "n": 11,
+     "N": 175
+    },
+    "elbereth_while_human": 5,
+    "elbereth_while_animal": 1,
+    "elbereth_form_unknown": 9,
+    "step_to_corridor": {
+     "pct": 17.1,
+     "lo": 8.7,
+     "hi": 25.5,
+     "n": 12,
+     "N": 70
+    },
+    "step_to_door": {
+     "pct": 1.4,
+     "lo": 0.0,
+     "hi": 5.0,
+     "n": 1,
+     "N": 70
+    },
+    "door_close": {
+     "pct": 1.7,
+     "lo": 0.5,
+     "hi": 3.4,
+     "n": 3,
+     "N": 175
+    },
+    "first_act_melee": {
+     "pct": 59.5,
+     "lo": 52.5,
+     "hi": 66.4,
+     "n": 75,
+     "N": 126
+    },
+    "first_act_step_away": {
+     "pct": 7.9,
+     "lo": 4.2,
+     "hi": 11.7,
+     "n": 10,
+     "N": 126
+    },
+    "first_hp_median": {
+     "median": 0.99,
+     "q1": 0.81,
+     "q3": 1.0,
+     "n": 126
+    },
+    "turns_adjacent_per_encounter": {
+     "val": 3.651,
+     "lo": 3.026,
+     "hi": 4.361,
+     "num": 460,
+     "den": 126
+    },
+    "stethoscope": {
+     "pct": 2.3,
+     "lo": 0.0,
+     "hi": 5.3,
+     "n": 4,
+     "N": 175
+    },
+    "flee_lines": {
+     "pct": 5.7,
+     "lo": 2.5,
+     "hi": 9.3,
+     "n": 10,
+     "N": 175
+    }
+   },
+   "ordinary": {
+    "adjacent_encounters": 159,
+    "any_step_away": {
+     "pct": 26.4,
+     "lo": 20.4,
+     "hi": 32.2,
+     "n": 42,
+     "N": 159
+    },
+    "any_stairs": {
+     "pct": 0.6,
+     "lo": 0.0,
+     "hi": 1.9,
+     "n": 1,
+     "N": 159
+    },
+    "any_item": {
+     "pct": 8.8,
+     "lo": 4.7,
+     "hi": 13.5,
+     "n": 14,
+     "N": 159
+    },
+    "any_zapcast": {
+     "pct": 23.3,
+     "lo": 16.0,
+     "hi": 30.8,
+     "n": 37,
+     "N": 159
+    },
+    "any_pray": {
+     "pct": 1.9,
+     "lo": 0.5,
+     "hi": 3.6,
+     "n": 3,
+     "N": 159
+    },
+    "any_elbereth_prompt": {
+     "pct": 3.8,
+     "lo": 1.9,
+     "hi": 6.0,
+     "n": 8,
+     "N": 211
+    },
+    "elbereth_while_human": 2,
+    "elbereth_while_animal": 3,
+    "elbereth_form_unknown": 5,
+    "step_to_corridor": {
+     "pct": 38.5,
+     "lo": 20.9,
+     "hi": 54.8,
+     "n": 45,
+     "N": 117
+    },
+    "step_to_door": {
+     "pct": 0.9,
+     "lo": 0.0,
+     "hi": 2.6,
+     "n": 1,
+     "N": 117
+    },
+    "door_close": {
+     "pct": 1.4,
+     "lo": 0.0,
+     "hi": 3.4,
+     "n": 3,
+     "N": 211
+    },
+    "first_act_melee": {
+     "pct": 54.7,
+     "lo": 47.4,
+     "hi": 61.8,
+     "n": 87,
+     "N": 159
+    },
+    "first_act_step_away": {
+     "pct": 11.3,
+     "lo": 7.6,
+     "hi": 14.9,
+     "n": 18,
+     "N": 159
+    },
+    "first_hp_median": {
+     "median": 1.0,
+     "q1": 0.88,
+     "q3": 1.0,
+     "n": 159
+    },
+    "turns_adjacent_per_encounter": {
+     "val": 5.132,
+     "lo": 4.302,
+     "hi": 6.11,
+     "num": 816,
+     "den": 159
+    },
+    "stethoscope": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 211
+    },
+    "flee_lines": {
+     "pct": 11.8,
+     "lo": 7.1,
+     "hi": 17.1,
+     "n": 25,
+     "N": 211
+    }
+   }
+  },
+  "summons": {
+   "strong": {
+    "encounters_with_summon": {
+     "pct": 8.0,
+     "lo": 4.7,
+     "hi": 11.5,
+     "n": 14,
+     "N": 175
+    },
+    "summon_lines": 11,
+    "hemmed_lines": 3,
+    "attack_lines": 267,
+    "summons_per_100_attack_lines": {
+     "val": 5.243,
+     "lo": 3.279,
+     "hi": 7.075,
+     "num": 1400,
+     "den": 267
+    },
+    "after_n": 14,
+    "after_melee": {
+     "pct": 64.3,
+     "lo": 40.0,
+     "hi": 85.7,
+     "n": 9,
+     "N": 14
+    },
+    "after_step_away": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 14
+    },
+    "after_left_level": {
+     "pct": 7.1,
+     "lo": 0.0,
+     "hi": 21.4,
+     "n": 1,
+     "N": 14
+    },
+    "after_pack_kills": {
+     "val": 1.214,
+     "lo": 0.692,
+     "hi": 1.714,
+     "num": 17,
+     "den": 14
+    },
+    "after_hero_killed_were": {
+     "pct": 64.3,
+     "lo": 46.2,
+     "hi": 83.3,
+     "n": 9,
+     "N": 14
+    },
+    "after_hp_at": {
+     "median": 0.79,
+     "q1": 0.67,
+     "q3": 0.95,
+     "n": 14
+    },
+    "after_hp_min": {
+     "median": 0.51,
+     "q1": 0.23,
+     "q3": 0.77,
+     "n": 14
+    },
+    "after_died_60": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 14
+    },
+    "no_summon_died": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 161
+    },
+    "min_below_third_summon": {
+     "pct": 21.4,
+     "lo": 6.7,
+     "hi": 41.7,
+     "n": 3,
+     "N": 14
+    },
+    "min_below_third_nosummon": {
+     "pct": 4.3,
+     "lo": 1.4,
+     "hi": 7.8,
+     "n": 7,
+     "N": 161
+    }
+   },
+   "ordinary": {
+    "encounters_with_summon": {
+     "pct": 17.5,
+     "lo": 13.1,
+     "hi": 22.2,
+     "n": 37,
+     "N": 211
+    },
+    "summon_lines": 40,
+    "hemmed_lines": 4,
+    "attack_lines": 565,
+    "summons_per_100_attack_lines": {
+     "val": 7.788,
+     "lo": 6.032,
+     "hi": 9.899,
+     "num": 4400,
+     "den": 565
+    },
+    "after_n": 37,
+    "after_melee": {
+     "pct": 66.7,
+     "lo": 52.9,
+     "hi": 79.5,
+     "n": 24,
+     "N": 36
+    },
+    "after_step_away": {
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 0,
+     "N": 36
+    },
+    "after_left_level": {
+     "pct": 16.2,
+     "lo": 2.8,
+     "hi": 29.7,
+     "n": 6,
+     "N": 37
+    },
+    "after_pack_kills": {
+     "val": 1.054,
+     "lo": 0.725,
+     "hi": 1.432,
+     "num": 39,
+     "den": 37
+    },
+    "after_hero_killed_were": {
+     "pct": 54.1,
+     "lo": 38.9,
+     "hi": 71.1,
+     "n": 20,
+     "N": 37
+    },
+    "after_hp_at": {
+     "median": 0.92,
+     "q1": 0.73,
+     "q3": 1.0,
+     "n": 37
+    },
+    "after_hp_min": {
+     "median": 0.61,
+     "q1": 0.28,
+     "q3": 0.83,
+     "n": 37
+    },
+    "after_died_60": {
+     "pct": 5.4,
+     "lo": 0.0,
+     "hi": 11.9,
+     "n": 2,
+     "N": 37
+    },
+    "no_summon_died": {
+     "pct": 0.6,
+     "lo": 0.0,
+     "hi": 1.7,
+     "n": 1,
+     "N": 174
+    },
+    "min_below_third_summon": {
+     "pct": 24.3,
+     "lo": 8.6,
+     "hi": 40.0,
+     "n": 9,
+     "N": 37
+    },
+    "min_below_third_nosummon": {
+     "pct": 8.0,
+     "lo": 4.6,
+     "hi": 11.8,
+     "n": 14,
+     "N": 174
+    }
+   }
+  },
+  "lycanthropy": {
+   "strong": {
+    "bites_per_encounter": {
+     "val": 0.434,
+     "lo": 0.274,
+     "hi": 0.626,
+     "num": 76,
+     "den": 175
+    },
+    "encounters_with_bite": {
+     "pct": 22.9,
+     "lo": 16.8,
+     "hi": 28.9,
+     "n": 40,
+     "N": 175
+    },
+    "encounters_with_fever": {
+     "pct": 5.1,
+     "lo": 2.4,
+     "hi": 7.7,
+     "n": 9,
+     "N": 175
+    },
+    "fever_per_clean_bite": [
+     13.48,
+     8.82,
+     18.09
+    ],
+    "bites_clean": 89,
+    "fevers": 12,
+    "games_with_fever": {
+     "pct": 3.2,
+     "lo": 1.8,
+     "hi": 4.7,
+     "n": 11,
+     "N": 342
+    },
+    "fever_by_species": {
+     "werejackal": 5,
+     "wererat": 6,
+     "werewolf": 1
+    },
+    "fever_dlvl": {
+     "median": 4.5,
+     "q1": 4.0,
+     "q3": 7.25,
+     "n": 12
+    },
+    "fever_xl": {
+     "median": 3.5,
+     "q1": 3.0,
+     "q3": 9.0,
+     "n": 12
+    },
+    "cures": {
+     "wolfsbane": 2,
+     "prayer": 16
+    },
+    "infections": 12,
+    "cured_ever": {
+     "pct": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "n": 12,
+     "N": 12
+    },
+    "cured_within_1000_of_long": {
+     "pct": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "n": 12,
+     "N": 12
+    },
+    "time_to_cure": {
+     "median": 10.0,
+     "q1": 4.0,
+     "q3": 142.25,
+     "n": 12
+    },
+    "cure_how": {
+     "wolfsbane": 2,
+     "prayer": 10
+    },
+    "turned_beast": {
+     "pct": 25.0,
+     "lo": 7.1,
+     "hi": 45.5,
+     "n": 3,
+     "N": 12
+    },
+    "infections_by_stage": {
+     "early": 9
+    }
+   },
+   "ordinary": {
+    "bites_per_encounter": {
+     "val": 0.943,
+     "lo": 0.722,
+     "hi": 1.179,
+     "num": 199,
+     "den": 211
+    },
+    "encounters_with_bite": {
+     "pct": 37.0,
+     "lo": 31.1,
+     "hi": 43.2,
+     "n": 78,
+     "N": 211
+    },
+    "encounters_with_fever": {
+     "pct": 10.0,
+     "lo": 6.6,
+     "hi": 13.5,
+     "n": 21,
+     "N": 211
+    },
+    "fever_per_clean_bite": [
+     11.54,
+     7.73,
+     16.92
+    ],
+    "bites_clean": 208,
+    "fevers": 24,
+    "games_with_fever": {
+     "pct": 8.7,
+     "lo": 5.9,
+     "hi": 11.7,
+     "n": 20,
+     "N": 229
+    },
+    "fever_by_species": {
+     "werejackal": 8,
+     "wererat": 7,
+     "werewolf": 6,
+     "null": 3
+    },
+    "fever_dlvl": {
+     "median": 5.0,
+     "q1": 3.0,
+     "q3": 6.0,
+     "n": 24
+    },
+    "fever_xl": {
+     "median": 6.0,
+     "q1": 5.0,
+     "q3": 7.0,
+     "n": 24
+    },
+    "cures": {
+     "prayer": 21,
+     "holy water": 1,
+     "wolfsbane": 1
+    },
+    "infections": 24,
+    "cured_ever": {
+     "pct": 79.2,
+     "lo": 66.7,
+     "hi": 91.3,
+     "n": 19,
+     "N": 24
+    },
+    "cured_within_1000_of_long": {
+     "pct": 94.7,
+     "lo": 84.2,
+     "hi": 100.0,
+     "n": 18,
+     "N": 19
+    },
+    "time_to_cure": {
+     "median": 27,
+     "q1": 8.0,
+     "q3": 192.0,
+     "n": 19
+    },
+    "cure_how": {
+     "prayer": 17,
+     "holy water": 1,
+     "wolfsbane": 1
+    },
+    "turned_beast": {
+     "pct": 54.2,
+     "lo": 39.1,
+     "hi": 69.2,
+     "n": 13,
+     "N": 24
+    },
+    "infections_by_stage": {
+     "early": 23
+    }
+   }
+  },
+  "position": {
+   "strong": {
+    "decisions_confined": {
+     "pct": 12.4,
+     "lo": 7.8,
+     "hi": 18.6,
+     "n": 57,
+     "N": 460
+    },
+    "decisions_mid": {
+     "pct": 42.2,
+     "lo": 30.4,
+     "hi": 54.6,
+     "n": 194,
+     "N": 460
+    },
+    "decisions_open": {
+     "pct": 45.4,
+     "lo": 33.1,
+     "hi": 57.1,
+     "n": 209,
+     "N": 460
+    },
+    "baseline_confined": {
+     "pct": 10.6,
+     "lo": 9.0,
+     "hi": 12.0,
+     "n": 9536,
+     "N": 90375
+    },
+    "baseline_open": {
+     "pct": 46.0,
+     "lo": 43.1,
+     "hi": 50.2,
+     "n": 41565,
+     "N": 90375
+    },
+    "first_confined": {
+     "pct": 16.7,
+     "lo": 11.8,
+     "hi": 21.4,
+     "n": 21,
+     "N": 126
+    },
+    "first_open": {
+     "pct": 36.5,
+     "lo": 27.4,
+     "hi": 46.0,
+     "n": 46,
+     "N": 126
+    },
+    "kill_in_confined": {
+     "pct": 19.6,
+     "lo": 13.2,
+     "hi": 26.5,
+     "n": 18,
+     "N": 92
+    }
+   },
+   "ordinary": {
+    "decisions_confined": {
+     "pct": 19.9,
+     "lo": 12.2,
+     "hi": 29.2,
+     "n": 162,
+     "N": 816
+    },
+    "decisions_mid": {
+     "pct": 44.6,
+     "lo": 36.0,
+     "hi": 54.0,
+     "n": 364,
+     "N": 816
+    },
+    "decisions_open": {
+     "pct": 35.5,
+     "lo": 26.8,
+     "hi": 43.6,
+     "n": 290,
+     "N": 816
+    },
+    "baseline_confined": {
+     "pct": 13.6,
+     "lo": 12.1,
+     "hi": 15.4,
+     "n": 16371,
+     "N": 120612
+    },
+    "baseline_open": {
+     "pct": 40.5,
+     "lo": 37.1,
+     "hi": 43.5,
+     "n": 48904,
+     "N": 120612
+    },
+    "first_confined": {
+     "pct": 14.5,
+     "lo": 10.2,
+     "hi": 19.1,
+     "n": 23,
+     "N": 159
+    },
+    "first_open": {
+     "pct": 34.0,
+     "lo": 27.2,
+     "hi": 40.9,
+     "n": 54,
+     "N": 159
+    },
+    "kill_in_confined": {
+     "pct": 20.4,
+     "lo": 14.5,
+     "hi": 26.5,
+     "n": 23,
+     "N": 113
+    }
+   }
+  },
+  "silver_ranged": {
+   "strong": {
+    "any_ranged": {
+     "pct": 17.1,
+     "lo": 11.6,
+     "hi": 23.3,
+     "n": 30,
+     "N": 175
+    },
+    "ranged_before_adjacent": {
+     "pct": 9.1,
+     "lo": 5.2,
+     "hi": 13.5,
+     "n": 16,
+     "N": 175
+    },
+    "throw_or_fire": {
+     "pct": 4.0,
+     "lo": 0.9,
+     "hi": 7.3,
+     "n": 7,
+     "N": 175
+    },
+    "zap": {
+     "pct": 6.9,
+     "lo": 2.9,
+     "hi": 11.4,
+     "n": 12,
+     "N": 175
+    },
+    "cast": {
+     "pct": 8.0,
+     "lo": 4.3,
+     "hi": 13.3,
+     "n": 14,
+     "N": 175
+    },
+    "silver_sears": {
+     "pct": 4.1,
+     "lo": 0.7,
+     "hi": 8.3,
+     "n": 5,
+     "N": 123
+    },
+    "quaff": {
+     "pct": 2.3,
+     "lo": 0.6,
+     "hi": 4.7,
+     "n": 4,
+     "N": 175
+    },
+    "read": {
+     "pct": 1.1,
+     "lo": 0.0,
+     "hi": 3.3,
+     "n": 2,
+     "N": 175
+    },
+    "apply": {
+     "pct": 13.1,
+     "lo": 9.0,
+     "hi": 17.6,
+     "n": 23,
+     "N": 175
+    },
+    "wield": {
+     "pct": 9.1,
+     "lo": 4.9,
+     "hi": 13.9,
+     "n": 16,
+     "N": 175
+    },
+    "pray": {
+     "pct": 2.3,
+     "lo": 0.6,
+     "hi": 4.2,
+     "n": 4,
+     "N": 175
+    }
+   },
+   "ordinary": {
+    "any_ranged": {
+     "pct": 35.1,
+     "lo": 26.6,
+     "hi": 43.6,
+     "n": 74,
+     "N": 211
+    },
+    "ranged_before_adjacent": {
+     "pct": 16.6,
+     "lo": 10.5,
+     "hi": 22.3,
+     "n": 35,
+     "N": 211
+    },
+    "throw_or_fire": {
+     "pct": 4.3,
+     "lo": 2.1,
+     "hi": 6.6,
+     "n": 9,
+     "N": 211
+    },
+    "zap": {
+     "pct": 6.2,
+     "lo": 3.8,
+     "hi": 9.0,
+     "n": 13,
+     "N": 211
+    },
+    "cast": {
+     "pct": 27.5,
+     "lo": 18.6,
+     "hi": 36.4,
+     "n": 58,
+     "N": 211
+    },
+    "silver_sears": {
+     "pct": 1.4,
+     "lo": 0.0,
+     "hi": 4.5,
+     "n": 2,
+     "N": 141
+    },
+    "quaff": {
+     "pct": 2.8,
+     "lo": 1.1,
+     "hi": 4.6,
+     "n": 6,
+     "N": 211
+    },
+    "read": {
+     "pct": 1.9,
+     "lo": 0.5,
+     "hi": 3.5,
+     "n": 4,
+     "N": 211
+    },
+    "apply": {
+     "pct": 9.5,
+     "lo": 4.9,
+     "hi": 14.4,
+     "n": 20,
+     "N": 211
+    },
+    "wield": {
+     "pct": 6.6,
+     "lo": 3.8,
+     "hi": 10.3,
+     "n": 14,
+     "N": 211
+    },
+    "pray": {
+     "pct": 4.7,
+     "lo": 2.7,
+     "hi": 6.9,
+     "n": 10,
+     "N": 211
+    }
+   }
+  },
+  "cost_by_approach": {
+   "strong": {
+    "all early encounters": {
+     "n": 175,
+     "bites_per_encounter": {
+      "val": 0.434,
+      "lo": 0.274,
+      "hi": 0.626,
+      "num": 76,
+      "den": 175
+     },
+     "fever": {
+      "pct": 5.1,
+      "lo": 2.4,
+      "hi": 7.7,
+      "n": 9,
+      "N": 175
+     },
+     "below_third": {
+      "pct": 5.7,
+      "lo": 2.8,
+      "hi": 8.8,
+      "n": 10,
+      "N": 175
+     },
+     "hero_kill": {
+      "pct": 68.0,
+      "lo": 59.7,
+      "hi": 75.4,
+      "n": 119,
+      "N": 175
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 175
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.11,
+      "n": 175
+     },
+     "summons": {
+      "pct": 8.0,
+      "lo": 4.7,
+      "hi": 11.5,
+      "n": 14,
+      "N": 175
+     }
+    },
+    "first screen next to it: confined": {
+     "n": 21,
+     "bites_per_encounter": {
+      "val": 0.19,
+      "lo": 0.048,
+      "hi": 0.333,
+      "num": 4,
+      "den": 21
+     },
+     "fever": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 21
+     },
+     "below_third": {
+      "pct": 4.8,
+      "lo": 0.0,
+      "hi": 13.0,
+      "n": 1,
+      "N": 21
+     },
+     "hero_kill": {
+      "pct": 76.2,
+      "lo": 61.9,
+      "hi": 90.5,
+      "n": 16,
+      "N": 21
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 21
+     },
+     "hp_lost": {
+      "median": 0.04,
+      "q1": 0.0,
+      "q3": 0.15,
+      "n": 21
+     },
+     "summons": {
+      "pct": 9.5,
+      "lo": 0.0,
+      "hi": 21.7,
+      "n": 2,
+      "N": 21
+     }
+    },
+    "first screen next to it: open (3+)": {
+     "n": 105,
+     "bites_per_encounter": {
+      "val": 0.629,
+      "lo": 0.381,
+      "hi": 0.893,
+      "num": 66,
+      "den": 105
+     },
+     "fever": {
+      "pct": 8.6,
+      "lo": 4.4,
+      "hi": 12.7,
+      "n": 9,
+      "N": 105
+     },
+     "below_third": {
+      "pct": 6.7,
+      "lo": 2.8,
+      "hi": 11.0,
+      "n": 7,
+      "N": 105
+     },
+     "hero_kill": {
+      "pct": 72.4,
+      "lo": 63.0,
+      "hi": 80.5,
+      "n": 76,
+      "N": 105
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 105
+     },
+     "hp_lost": {
+      "median": 0.03,
+      "q1": 0.0,
+      "q3": 0.13,
+      "n": 105
+     },
+     "summons": {
+      "pct": 11.4,
+      "lo": 6.6,
+      "hi": 17.0,
+      "n": 12,
+      "N": 105
+     }
+    },
+    "first screen: attacks": {
+     "n": 75,
+     "bites_per_encounter": {
+      "val": 0.6,
+      "lo": 0.297,
+      "hi": 0.908,
+      "num": 45,
+      "den": 75
+     },
+     "fever": {
+      "pct": 9.3,
+      "lo": 4.1,
+      "hi": 14.3,
+      "n": 7,
+      "N": 75
+     },
+     "below_third": {
+      "pct": 5.3,
+      "lo": 1.4,
+      "hi": 9.7,
+      "n": 4,
+      "N": 75
+     },
+     "hero_kill": {
+      "pct": 82.7,
+      "lo": 74.6,
+      "hi": 90.5,
+      "n": 62,
+      "N": 75
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 75
+     },
+     "hp_lost": {
+      "median": 0.03,
+      "q1": 0.0,
+      "q3": 0.12,
+      "n": 75
+     },
+     "summons": {
+      "pct": 12.0,
+      "lo": 6.4,
+      "hi": 18.5,
+      "n": 9,
+      "N": 75
+     }
+    },
+    "first screen: steps away": {
+     "n": 10,
+     "bites_per_encounter": {
+      "val": 0.3,
+      "lo": 0.0,
+      "hi": 0.7,
+      "num": 3,
+      "den": 10
+     },
+     "fever": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 10
+     },
+     "below_third": {
+      "pct": 20.0,
+      "lo": 0.0,
+      "hi": 44.4,
+      "n": 2,
+      "N": 10
+     },
+     "hero_kill": {
+      "pct": 40.0,
+      "lo": 20.0,
+      "hi": 66.7,
+      "n": 4,
+      "N": 10
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 10
+     },
+     "hp_lost": {
+      "median": 0.02,
+      "q1": 0.0,
+      "q3": 0.21,
+      "n": 10
+     },
+     "summons": {
+      "pct": 10.0,
+      "lo": 0.0,
+      "hi": 30.0,
+      "n": 1,
+      "N": 10
+     }
+    },
+    "missile, wand or spell before it is adjacent": {
+     "n": 16,
+     "bites_per_encounter": {
+      "val": 0.062,
+      "lo": 0.0,
+      "hi": 0.15,
+      "num": 1,
+      "den": 16
+     },
+     "fever": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 16
+     },
+     "below_third": {
+      "pct": 12.5,
+      "lo": 0.0,
+      "hi": 25.0,
+      "n": 2,
+      "N": 16
+     },
+     "hero_kill": {
+      "pct": 75.0,
+      "lo": 53.3,
+      "hi": 92.9,
+      "n": 12,
+      "N": 16
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 16
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.1,
+      "n": 16
+     },
+     "summons": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 16
+     }
+    },
+    "no missile before adjacent": {
+     "n": 159,
+     "bites_per_encounter": {
+      "val": 0.472,
+      "lo": 0.301,
+      "hi": 0.685,
+      "num": 75,
+      "den": 159
+     },
+     "fever": {
+      "pct": 5.7,
+      "lo": 2.8,
+      "hi": 8.9,
+      "n": 9,
+      "N": 159
+     },
+     "below_third": {
+      "pct": 5.0,
+      "lo": 2.3,
+      "hi": 7.8,
+      "n": 8,
+      "N": 159
+     },
+     "hero_kill": {
+      "pct": 67.3,
+      "lo": 59.1,
+      "hi": 75.0,
+      "n": 107,
+      "N": 159
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 159
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.11,
+      "n": 159
+     },
+     "summons": {
+      "pct": 8.8,
+      "lo": 5.3,
+      "hi": 12.8,
+      "n": 14,
+      "N": 159
+     }
+    },
+    "a pet or ally attacks it": {
+     "n": 59,
+     "bites_per_encounter": {
+      "val": 0.288,
+      "lo": 0.141,
+      "hi": 0.474,
+      "num": 17,
+      "den": 59
+     },
+     "fever": {
+      "pct": 3.4,
+      "lo": 0.0,
+      "hi": 7.8,
+      "n": 2,
+      "N": 59
+     },
+     "below_third": {
+      "pct": 5.1,
+      "lo": 0.0,
+      "hi": 11.9,
+      "n": 3,
+      "N": 59
+     },
+     "hero_kill": {
+      "pct": 44.1,
+      "lo": 30.5,
+      "hi": 58.1,
+      "n": 26,
+      "N": 59
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 59
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.11,
+      "n": 59
+     },
+     "summons": {
+      "pct": 3.4,
+      "lo": 0.0,
+      "hi": 7.2,
+      "n": 2,
+      "N": 59
+     }
+    },
+    "no pet or ally attack seen": {
+     "n": 116,
+     "bites_per_encounter": {
+      "val": 0.509,
+      "lo": 0.293,
+      "hi": 0.77,
+      "num": 59,
+      "den": 116
+     },
+     "fever": {
+      "pct": 6.0,
+      "lo": 2.6,
+      "hi": 9.8,
+      "n": 7,
+      "N": 116
+     },
+     "below_third": {
+      "pct": 6.0,
+      "lo": 2.8,
+      "hi": 9.5,
+      "n": 7,
+      "N": 116
+     },
+     "hero_kill": {
+      "pct": 80.2,
+      "lo": 73.2,
+      "hi": 87.1,
+      "n": 93,
+      "N": 116
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 116
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.11,
+      "n": 116
+     },
+     "summons": {
+      "pct": 10.3,
+      "lo": 5.9,
+      "hi": 15.0,
+      "n": 12,
+      "N": 116
+     }
+    },
+    "first form: human": {
+     "n": 90,
+     "bites_per_encounter": {
+      "val": 0.233,
+      "lo": 0.116,
+      "hi": 0.38,
+      "num": 21,
+      "den": 90
+     },
+     "fever": {
+      "pct": 2.2,
+      "lo": 0.0,
+      "hi": 5.1,
+      "n": 2,
+      "N": 90
+     },
+     "below_third": {
+      "pct": 8.9,
+      "lo": 4.4,
+      "hi": 13.5,
+      "n": 8,
+      "N": 90
+     },
+     "hero_kill": {
+      "pct": 71.1,
+      "lo": 62.6,
+      "hi": 79.5,
+      "n": 64,
+      "N": 90
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 90
+     },
+     "hp_lost": {
+      "median": 0.03,
+      "q1": 0.0,
+      "q3": 0.12,
+      "n": 90
+     },
+     "summons": {
+      "pct": 11.1,
+      "lo": 5.1,
+      "hi": 17.6,
+      "n": 10,
+      "N": 90
+     }
+    },
+    "first form: animal": {
+     "n": 52,
+     "bites_per_encounter": {
+      "val": 1.058,
+      "lo": 0.66,
+      "hi": 1.5,
+      "num": 55,
+      "den": 52
+     },
+     "fever": {
+      "pct": 13.5,
+      "lo": 6.4,
+      "hi": 19.7,
+      "n": 7,
+      "N": 52
+     },
+     "below_third": {
+      "pct": 3.8,
+      "lo": 0.0,
+      "hi": 7.8,
+      "n": 2,
+      "N": 52
+     },
+     "hero_kill": {
+      "pct": 69.2,
+      "lo": 58.9,
+      "hi": 78.7,
+      "n": 36,
+      "N": 52
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 52
+     },
+     "hp_lost": {
+      "median": 0.04,
+      "q1": 0.0,
+      "q3": 0.17,
+      "n": 52
+     },
+     "summons": {
+      "pct": 7.7,
+      "lo": 2.0,
+      "hi": 13.3,
+      "n": 4,
+      "N": 52
+     }
+    }
+   },
+   "ordinary": {
+    "all early encounters": {
+     "n": 211,
+     "bites_per_encounter": {
+      "val": 0.943,
+      "lo": 0.722,
+      "hi": 1.179,
+      "num": 199,
+      "den": 211
+     },
+     "fever": {
+      "pct": 10.0,
+      "lo": 6.6,
+      "hi": 13.5,
+      "n": 21,
+      "N": 211
+     },
+     "below_third": {
+      "pct": 10.9,
+      "lo": 6.7,
+      "hi": 15.8,
+      "n": 23,
+      "N": 211
+     },
+     "hero_kill": {
+      "pct": 69.2,
+      "lo": 63.0,
+      "hi": 76.1,
+      "n": 146,
+      "N": 211
+     },
+     "died": {
+      "pct": 1.4,
+      "lo": 0.4,
+      "hi": 2.9,
+      "n": 3,
+      "N": 211
+     },
+     "hp_lost": {
+      "median": 0.04,
+      "q1": 0.0,
+      "q3": 0.19,
+      "n": 211
+     },
+     "summons": {
+      "pct": 17.5,
+      "lo": 13.1,
+      "hi": 22.2,
+      "n": 37,
+      "N": 211
+     }
+    },
+    "first screen next to it: confined": {
+     "n": 23,
+     "bites_per_encounter": {
+      "val": 1.304,
+      "lo": 0.565,
+      "hi": 2.087,
+      "num": 30,
+      "den": 23
+     },
+     "fever": {
+      "pct": 8.7,
+      "lo": 0.0,
+      "hi": 17.4,
+      "n": 2,
+      "N": 23
+     },
+     "below_third": {
+      "pct": 17.4,
+      "lo": 4.3,
+      "hi": 30.4,
+      "n": 4,
+      "N": 23
+     },
+     "hero_kill": {
+      "pct": 56.5,
+      "lo": 39.1,
+      "hi": 73.9,
+      "n": 13,
+      "N": 23
+     },
+     "died": {
+      "pct": 8.7,
+      "lo": 0.0,
+      "hi": 17.4,
+      "n": 2,
+      "N": 23
+     },
+     "hp_lost": {
+      "median": 0.05,
+      "q1": 0.0,
+      "q3": 0.16,
+      "n": 23
+     },
+     "summons": {
+      "pct": 17.4,
+      "lo": 4.3,
+      "hi": 30.4,
+      "n": 4,
+      "N": 23
+     }
+    },
+    "first screen next to it: open (3+)": {
+     "n": 136,
+     "bites_per_encounter": {
+      "val": 1.191,
+      "lo": 0.935,
+      "hi": 1.469,
+      "num": 162,
+      "den": 136
+     },
+     "fever": {
+      "pct": 13.2,
+      "lo": 9.1,
+      "hi": 18.2,
+      "n": 18,
+      "N": 136
+     },
+     "below_third": {
+      "pct": 13.2,
+      "lo": 8.1,
+      "hi": 19.4,
+      "n": 18,
+      "N": 136
+     },
+     "hero_kill": {
+      "pct": 73.5,
+      "lo": 65.5,
+      "hi": 82.0,
+      "n": 100,
+      "N": 136
+     },
+     "died": {
+      "pct": 0.7,
+      "lo": 0.0,
+      "hi": 2.1,
+      "n": 1,
+      "N": 136
+     },
+     "hp_lost": {
+      "median": 0.11,
+      "q1": 0.0,
+      "q3": 0.28,
+      "n": 136
+     },
+     "summons": {
+      "pct": 23.5,
+      "lo": 17.5,
+      "hi": 29.5,
+      "n": 32,
+      "N": 136
+     }
+    },
+    "first screen: attacks": {
+     "n": 87,
+     "bites_per_encounter": {
+      "val": 1.333,
+      "lo": 0.95,
+      "hi": 1.691,
+      "num": 116,
+      "den": 87
+     },
+     "fever": {
+      "pct": 10.3,
+      "lo": 5.6,
+      "hi": 15.2,
+      "n": 9,
+      "N": 87
+     },
+     "below_third": {
+      "pct": 16.1,
+      "lo": 9.1,
+      "hi": 23.9,
+      "n": 14,
+      "N": 87
+     },
+     "hero_kill": {
+      "pct": 78.2,
+      "lo": 70.1,
+      "hi": 86.2,
+      "n": 68,
+      "N": 87
+     },
+     "died": {
+      "pct": 1.1,
+      "lo": 0.0,
+      "hi": 3.5,
+      "n": 1,
+      "N": 87
+     },
+     "hp_lost": {
+      "median": 0.11,
+      "q1": 0.01,
+      "q3": 0.29,
+      "n": 87
+     },
+     "summons": {
+      "pct": 24.1,
+      "lo": 16.5,
+      "hi": 31.9,
+      "n": 21,
+      "N": 87
+     }
+    },
+    "first screen: steps away": {
+     "n": 18,
+     "bites_per_encounter": {
+      "val": 1.056,
+      "lo": 0.368,
+      "hi": 2.0,
+      "num": 19,
+      "den": 18
+     },
+     "fever": {
+      "pct": 5.6,
+      "lo": 0.0,
+      "hi": 16.7,
+      "n": 1,
+      "N": 18
+     },
+     "below_third": {
+      "pct": 16.7,
+      "lo": 4.8,
+      "hi": 33.3,
+      "n": 3,
+      "N": 18
+     },
+     "hero_kill": {
+      "pct": 50.0,
+      "lo": 31.6,
+      "hi": 68.8,
+      "n": 9,
+      "N": 18
+     },
+     "died": {
+      "pct": 5.6,
+      "lo": 0.0,
+      "hi": 16.7,
+      "n": 1,
+      "N": 18
+     },
+     "hp_lost": {
+      "median": 0.11,
+      "q1": 0.0,
+      "q3": 0.24,
+      "n": 18
+     },
+     "summons": {
+      "pct": 16.7,
+      "lo": 5.0,
+      "hi": 33.3,
+      "n": 3,
+      "N": 18
+     }
+    },
+    "missile, wand or spell before it is adjacent": {
+     "n": 35,
+     "bites_per_encounter": {
+      "val": 0.343,
+      "lo": 0.107,
+      "hi": 0.68,
+      "num": 12,
+      "den": 35
+     },
+     "fever": {
+      "pct": 5.7,
+      "lo": 0.0,
+      "hi": 12.9,
+      "n": 2,
+      "N": 35
+     },
+     "below_third": {
+      "pct": 8.6,
+      "lo": 0.0,
+      "hi": 20.7,
+      "n": 3,
+      "N": 35
+     },
+     "hero_kill": {
+      "pct": 68.6,
+      "lo": 52.0,
+      "hi": 83.3,
+      "n": 24,
+      "N": 35
+     },
+     "died": {
+      "pct": 2.9,
+      "lo": 0.0,
+      "hi": 8.1,
+      "n": 1,
+      "N": 35
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.13,
+      "n": 35
+     },
+     "summons": {
+      "pct": 8.6,
+      "lo": 0.0,
+      "hi": 20.7,
+      "n": 3,
+      "N": 35
+     }
+    },
+    "no missile before adjacent": {
+     "n": 176,
+     "bites_per_encounter": {
+      "val": 1.062,
+      "lo": 0.811,
+      "hi": 1.343,
+      "num": 187,
+      "den": 176
+     },
+     "fever": {
+      "pct": 10.8,
+      "lo": 6.9,
+      "hi": 14.7,
+      "n": 19,
+      "N": 176
+     },
+     "below_third": {
+      "pct": 11.4,
+      "lo": 7.1,
+      "hi": 16.4,
+      "n": 20,
+      "N": 176
+     },
+     "hero_kill": {
+      "pct": 69.3,
+      "lo": 62.2,
+      "hi": 77.1,
+      "n": 122,
+      "N": 176
+     },
+     "died": {
+      "pct": 1.1,
+      "lo": 0.0,
+      "hi": 2.6,
+      "n": 2,
+      "N": 176
+     },
+     "hp_lost": {
+      "median": 0.06,
+      "q1": 0.0,
+      "q3": 0.23,
+      "n": 176
+     },
+     "summons": {
+      "pct": 19.3,
+      "lo": 14.2,
+      "hi": 25.2,
+      "n": 34,
+      "N": 176
+     }
+    },
+    "a pet or ally attacks it": {
+     "n": 60,
+     "bites_per_encounter": {
+      "val": 0.733,
+      "lo": 0.48,
+      "hi": 1.042,
+      "num": 44,
+      "den": 60
+     },
+     "fever": {
+      "pct": 10.0,
+      "lo": 4.3,
+      "hi": 17.0,
+      "n": 6,
+      "N": 60
+     },
+     "below_third": {
+      "pct": 8.3,
+      "lo": 3.0,
+      "hi": 15.7,
+      "n": 5,
+      "N": 60
+     },
+     "hero_kill": {
+      "pct": 50.0,
+      "lo": 37.5,
+      "hi": 63.5,
+      "n": 30,
+      "N": 60
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 60
+     },
+     "hp_lost": {
+      "median": 0.09,
+      "q1": 0.0,
+      "q3": 0.25,
+      "n": 60
+     },
+     "summons": {
+      "pct": 18.3,
+      "lo": 11.3,
+      "hi": 26.4,
+      "n": 11,
+      "N": 60
+     }
+    },
+    "no pet or ally attack seen": {
+     "n": 151,
+     "bites_per_encounter": {
+      "val": 1.026,
+      "lo": 0.742,
+      "hi": 1.343,
+      "num": 155,
+      "den": 151
+     },
+     "fever": {
+      "pct": 9.9,
+      "lo": 5.9,
+      "hi": 14.7,
+      "n": 15,
+      "N": 151
+     },
+     "below_third": {
+      "pct": 11.9,
+      "lo": 6.9,
+      "hi": 18.2,
+      "n": 18,
+      "N": 151
+     },
+     "hero_kill": {
+      "pct": 76.8,
+      "lo": 69.9,
+      "hi": 84.3,
+      "n": 116,
+      "N": 151
+     },
+     "died": {
+      "pct": 2.0,
+      "lo": 0.6,
+      "hi": 4.3,
+      "n": 3,
+      "N": 151
+     },
+     "hp_lost": {
+      "median": 0.04,
+      "q1": 0.0,
+      "q3": 0.18,
+      "n": 151
+     },
+     "summons": {
+      "pct": 17.2,
+      "lo": 11.7,
+      "hi": 23.4,
+      "n": 26,
+      "N": 151
+     }
+    },
+    "first form: human": {
+     "n": 90,
+     "bites_per_encounter": {
+      "val": 0.578,
+      "lo": 0.33,
+      "hi": 0.86,
+      "num": 52,
+      "den": 90
+     },
+     "fever": {
+      "pct": 6.7,
+      "lo": 2.5,
+      "hi": 11.5,
+      "n": 6,
+      "N": 90
+     },
+     "below_third": {
+      "pct": 11.1,
+      "lo": 6.2,
+      "hi": 17.1,
+      "n": 10,
+      "N": 90
+     },
+     "hero_kill": {
+      "pct": 64.4,
+      "lo": 54.5,
+      "hi": 74.7,
+      "n": 58,
+      "N": 90
+     },
+     "died": {
+      "pct": 1.1,
+      "lo": 0.0,
+      "hi": 3.3,
+      "n": 1,
+      "N": 90
+     },
+     "hp_lost": {
+      "median": 0.07,
+      "q1": 0.0,
+      "q3": 0.19,
+      "n": 90
+     },
+     "summons": {
+      "pct": 17.8,
+      "lo": 11.8,
+      "hi": 25.0,
+      "n": 16,
+      "N": 90
+     }
+    },
+    "first form: animal": {
+     "n": 85,
+     "bites_per_encounter": {
+      "val": 1.729,
+      "lo": 1.353,
+      "hi": 2.135,
+      "num": 147,
+      "den": 85
+     },
+     "fever": {
+      "pct": 17.6,
+      "lo": 11.2,
+      "hi": 24.4,
+      "n": 15,
+      "N": 85
+     },
+     "below_third": {
+      "pct": 14.1,
+      "lo": 6.9,
+      "hi": 22.4,
+      "n": 12,
+      "N": 85
+     },
+     "hero_kill": {
+      "pct": 72.9,
+      "lo": 64.1,
+      "hi": 81.0,
+      "n": 62,
+      "N": 85
+     },
+     "died": {
+      "pct": 2.4,
+      "lo": 0.0,
+      "hi": 5.2,
+      "n": 2,
+      "N": 85
+     },
+     "hp_lost": {
+      "median": 0.1,
+      "q1": 0.0,
+      "q3": 0.32,
+      "n": 85
+     },
+     "summons": {
+      "pct": 24.7,
+      "lo": 16.5,
+      "hi": 33.8,
+      "n": 21,
+      "N": 85
+     }
+    }
+   },
+   "both": {
+    "all early encounters": {
+     "n": 386,
+     "bites_per_encounter": {
+      "val": 0.712,
+      "lo": 0.574,
+      "hi": 0.866,
+      "num": 275,
+      "den": 386
+     },
+     "fever": {
+      "pct": 7.8,
+      "lo": 5.5,
+      "hi": 10.0,
+      "n": 30,
+      "N": 386
+     },
+     "below_third": {
+      "pct": 8.5,
+      "lo": 5.9,
+      "hi": 11.6,
+      "n": 33,
+      "N": 386
+     },
+     "hero_kill": {
+      "pct": 68.7,
+      "lo": 63.2,
+      "hi": 73.9,
+      "n": 265,
+      "N": 386
+     },
+     "died": {
+      "pct": 0.8,
+      "lo": 0.2,
+      "hi": 1.6,
+      "n": 3,
+      "N": 386
+     },
+     "hp_lost": {
+      "median": 0.03,
+      "q1": 0.0,
+      "q3": 0.15,
+      "n": 386
+     },
+     "summons": {
+      "pct": 13.2,
+      "lo": 10.4,
+      "hi": 16.4,
+      "n": 51,
+      "N": 386
+     }
+    },
+    "first screen next to it: confined": {
+     "n": 44,
+     "bites_per_encounter": {
+      "val": 0.773,
+      "lo": 0.366,
+      "hi": 1.279,
+      "num": 34,
+      "den": 44
+     },
+     "fever": {
+      "pct": 4.5,
+      "lo": 0.0,
+      "hi": 9.8,
+      "n": 2,
+      "N": 44
+     },
+     "below_third": {
+      "pct": 11.4,
+      "lo": 4.3,
+      "hi": 19.6,
+      "n": 5,
+      "N": 44
+     },
+     "hero_kill": {
+      "pct": 65.9,
+      "lo": 53.7,
+      "hi": 77.3,
+      "n": 29,
+      "N": 44
+     },
+     "died": {
+      "pct": 4.5,
+      "lo": 0.0,
+      "hi": 10.0,
+      "n": 2,
+      "N": 44
+     },
+     "hp_lost": {
+      "median": 0.05,
+      "q1": 0.0,
+      "q3": 0.16,
+      "n": 44
+     },
+     "summons": {
+      "pct": 13.6,
+      "lo": 6.5,
+      "hi": 22.7,
+      "n": 6,
+      "N": 44
+     }
+    },
+    "first screen next to it: open (3+)": {
+     "n": 241,
+     "bites_per_encounter": {
+      "val": 0.946,
+      "lo": 0.751,
+      "hi": 1.152,
+      "num": 228,
+      "den": 241
+     },
+     "fever": {
+      "pct": 11.2,
+      "lo": 8.3,
+      "hi": 14.5,
+      "n": 27,
+      "N": 241
+     },
+     "below_third": {
+      "pct": 10.4,
+      "lo": 6.9,
+      "hi": 14.6,
+      "n": 25,
+      "N": 241
+     },
+     "hero_kill": {
+      "pct": 73.0,
+      "lo": 66.5,
+      "hi": 79.2,
+      "n": 176,
+      "N": 241
+     },
+     "died": {
+      "pct": 0.4,
+      "lo": 0.0,
+      "hi": 1.2,
+      "n": 1,
+      "N": 241
+     },
+     "hp_lost": {
+      "median": 0.08,
+      "q1": 0.0,
+      "q3": 0.23,
+      "n": 241
+     },
+     "summons": {
+      "pct": 18.3,
+      "lo": 14.1,
+      "hi": 22.1,
+      "n": 44,
+      "N": 241
+     }
+    },
+    "first screen: attacks": {
+     "n": 162,
+     "bites_per_encounter": {
+      "val": 0.994,
+      "lo": 0.756,
+      "hi": 1.264,
+      "num": 161,
+      "den": 162
+     },
+     "fever": {
+      "pct": 9.9,
+      "lo": 6.7,
+      "hi": 13.5,
+      "n": 16,
+      "N": 162
+     },
+     "below_third": {
+      "pct": 11.1,
+      "lo": 6.7,
+      "hi": 16.4,
+      "n": 18,
+      "N": 162
+     },
+     "hero_kill": {
+      "pct": 80.2,
+      "lo": 73.6,
+      "hi": 85.9,
+      "n": 130,
+      "N": 162
+     },
+     "died": {
+      "pct": 0.6,
+      "lo": 0.0,
+      "hi": 1.9,
+      "n": 1,
+      "N": 162
+     },
+     "hp_lost": {
+      "median": 0.05,
+      "q1": 0.0,
+      "q3": 0.23,
+      "n": 162
+     },
+     "summons": {
+      "pct": 18.5,
+      "lo": 13.5,
+      "hi": 23.7,
+      "n": 30,
+      "N": 162
+     }
+    },
+    "first screen: steps away": {
+     "n": 28,
+     "bites_per_encounter": {
+      "val": 0.786,
+      "lo": 0.333,
+      "hi": 1.346,
+      "num": 22,
+      "den": 28
+     },
+     "fever": {
+      "pct": 3.6,
+      "lo": 0.0,
+      "hi": 10.3,
+      "n": 1,
+      "N": 28
+     },
+     "below_third": {
+      "pct": 17.9,
+      "lo": 6.9,
+      "hi": 30.8,
+      "n": 5,
+      "N": 28
+     },
+     "hero_kill": {
+      "pct": 46.4,
+      "lo": 32.1,
+      "hi": 60.7,
+      "n": 13,
+      "N": 28
+     },
+     "died": {
+      "pct": 3.6,
+      "lo": 0.0,
+      "hi": 10.3,
+      "n": 1,
+      "N": 28
+     },
+     "hp_lost": {
+      "median": 0.08,
+      "q1": 0.0,
+      "q3": 0.23,
+      "n": 28
+     },
+     "summons": {
+      "pct": 14.3,
+      "lo": 3.7,
+      "hi": 26.9,
+      "n": 4,
+      "N": 28
+     }
+    },
+    "missile, wand or spell before it is adjacent": {
+     "n": 51,
+     "bites_per_encounter": {
+      "val": 0.255,
+      "lo": 0.077,
+      "hi": 0.5,
+      "num": 13,
+      "den": 51
+     },
+     "fever": {
+      "pct": 3.9,
+      "lo": 0.0,
+      "hi": 9.3,
+      "n": 2,
+      "N": 51
+     },
+     "below_third": {
+      "pct": 9.8,
+      "lo": 2.2,
+      "hi": 19.0,
+      "n": 5,
+      "N": 51
+     },
+     "hero_kill": {
+      "pct": 70.6,
+      "lo": 58.0,
+      "hi": 82.7,
+      "n": 36,
+      "N": 51
+     },
+     "died": {
+      "pct": 2.0,
+      "lo": 0.0,
+      "hi": 5.8,
+      "n": 1,
+      "N": 51
+     },
+     "hp_lost": {
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.11,
+      "n": 51
+     },
+     "summons": {
+      "pct": 5.9,
+      "lo": 0.0,
+      "hi": 14.0,
+      "n": 3,
+      "N": 51
+     }
+    },
+    "no missile before adjacent": {
+     "n": 335,
+     "bites_per_encounter": {
+      "val": 0.782,
+      "lo": 0.616,
+      "hi": 0.962,
+      "num": 262,
+      "den": 335
+     },
+     "fever": {
+      "pct": 8.4,
+      "lo": 5.9,
+      "hi": 10.8,
+      "n": 28,
+      "N": 335
+     },
+     "below_third": {
+      "pct": 8.4,
+      "lo": 5.6,
+      "hi": 11.3,
+      "n": 28,
+      "N": 335
+     },
+     "hero_kill": {
+      "pct": 68.4,
+      "lo": 62.5,
+      "hi": 73.6,
+      "n": 229,
+      "N": 335
+     },
+     "died": {
+      "pct": 0.6,
+      "lo": 0.0,
+      "hi": 1.4,
+      "n": 2,
+      "N": 335
+     },
+     "hp_lost": {
+      "median": 0.03,
+      "q1": 0.0,
+      "q3": 0.16,
+      "n": 335
+     },
+     "summons": {
+      "pct": 14.3,
+      "lo": 11.0,
+      "hi": 17.7,
+      "n": 48,
+      "N": 335
+     }
+    },
+    "a pet or ally attacks it": {
+     "n": 119,
+     "bites_per_encounter": {
+      "val": 0.513,
+      "lo": 0.356,
+      "hi": 0.681,
+      "num": 61,
+      "den": 119
+     },
+     "fever": {
+      "pct": 6.7,
+      "lo": 3.1,
+      "hi": 10.7,
+      "n": 8,
+      "N": 119
+     },
+     "below_third": {
+      "pct": 6.7,
+      "lo": 2.7,
+      "hi": 11.2,
+      "n": 8,
+      "N": 119
+     },
+     "hero_kill": {
+      "pct": 47.1,
+      "lo": 37.6,
+      "hi": 56.0,
+      "n": 56,
+      "N": 119
+     },
+     "died": {
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 0,
+      "N": 119
+     },
+     "hp_lost": {
+      "median": 0.04,
+      "q1": 0.0,
+      "q3": 0.16,
+      "n": 119
+     },
+     "summons": {
+      "pct": 10.9,
+      "lo": 6.6,
+      "hi": 15.5,
+      "n": 13,
+      "N": 119
+     }
+    },
+    "no pet or ally attack seen": {
+     "n": 267,
+     "bites_per_encounter": {
+      "val": 0.801,
+      "lo": 0.614,
+      "hi": 1.017,
+      "num": 214,
+      "den": 267
+     },
+     "fever": {
+      "pct": 8.2,
+      "lo": 5.4,
+      "hi": 11.1,
+      "n": 22,
+      "N": 267
+     },
+     "below_third": {
+      "pct": 9.4,
+      "lo": 6.2,
+      "hi": 13.3,
+      "n": 25,
+      "N": 267
+     },
+     "hero_kill": {
+      "pct": 78.3,
+      "lo": 73.0,
+      "hi": 83.5,
+      "n": 209,
+      "N": 267
+     },
+     "died": {
+      "pct": 1.1,
+      "lo": 0.3,
+      "hi": 2.2,
+      "n": 3,
+      "N": 267
+     },
+     "hp_lost": {
+      "median": 0.02,
+      "q1": 0.0,
+      "q3": 0.15,
+      "n": 267
+     },
+     "summons": {
+      "pct": 14.2,
+      "lo": 10.5,
+      "hi": 18.3,
+      "n": 38,
+      "N": 267
+     }
+    },
+    "first form: human": {
+     "n": 180,
+     "bites_per_encounter": {
+      "val": 0.406,
+      "lo": 0.268,
+      "hi": 0.562,
+      "num": 73,
+      "den": 180
+     },
+     "fever": {
+      "pct": 4.4,
+      "lo": 2.2,
+      "hi": 7.0,
+      "n": 8,
+      "N": 180
+     },
+     "below_third": {
+      "pct": 10.0,
+      "lo": 6.7,
+      "hi": 13.7,
+      "n": 18,
+      "N": 180
+     },
+     "hero_kill": {
+      "pct": 67.8,
+      "lo": 60.8,
+      "hi": 74.0,
+      "n": 122,
+      "N": 180
+     },
+     "died": {
+      "pct": 0.6,
+      "lo": 0.0,
+      "hi": 1.7,
+      "n": 1,
+      "N": 180
+     },
+     "hp_lost": {
+      "median": 0.05,
+      "q1": 0.0,
+      "q3": 0.16,
+      "n": 180
+     },
+     "summons": {
+      "pct": 14.4,
+      "lo": 10.3,
+      "hi": 19.1,
+      "n": 26,
+      "N": 180
+     }
+    },
+    "first form: animal": {
+     "n": 137,
+     "bites_per_encounter": {
+      "val": 1.474,
+      "lo": 1.212,
+      "hi": 1.775,
+      "num": 202,
+      "den": 137
+     },
+     "fever": {
+      "pct": 16.1,
+      "lo": 11.3,
+      "hi": 20.3,
+      "n": 22,
+      "N": 137
+     },
+     "below_third": {
+      "pct": 10.2,
+      "lo": 5.5,
+      "hi": 15.9,
+      "n": 14,
+      "N": 137
+     },
+     "hero_kill": {
+      "pct": 71.5,
+      "lo": 64.8,
+      "hi": 78.3,
+      "n": 98,
+      "N": 137
+     },
+     "died": {
+      "pct": 1.5,
+      "lo": 0.0,
+      "hi": 3.4,
+      "n": 2,
+      "N": 137
+     },
+     "hp_lost": {
+      "median": 0.08,
+      "q1": 0.0,
+      "q3": 0.25,
+      "n": 137
+     },
+     "summons": {
+      "pct": 18.2,
+      "lo": 12.7,
+      "hi": 23.9,
+      "n": 25,
+      "N": 137
+     }
+    }
+   }
+  }
+ },
+ "c_facts": {
+  "lycanthropy bite": "src/uhitm.c:4265-4290 mhitm_ad_were: only the bite attack (AD_WERE; the animal forms) can infect; 1 in 4 per hit (!rn2(4), line 4279) when u.ulycn is NON_PM, no Protection_from_shape_changers, no weapon that defends against AD_WERE, and magic cancellation does not negate (mhitm_mgc_atk_negated); message \"You feel feverish.\"",
+  "attack of each form": "include/monsters.h:220-228 werejackal d: bite AD_WERE 1d4, level 2; 267-275 werewolf d: bite AD_WERE 2d6, level 5; 911-919 wererat r: bite AD_WERE 1d4, level 2; 2609-2635 the @ forms: weapon attack AD_PHYS 2d4 (levels 2, 2, 5), no lycanthropy; all with M1_REGEN (lines 225, 272, 916, 2614, 2623, 2632)",
+  "regeneration": "src/monmove.c:307-310 mon_regen: a regenerating monster heals 1 hit point every turn (others every 20th turn); src/were.c:127 a form change heals 1/4 of the lost hit points",
+  "summoning": "src/mhitu.c:727-733 summonmu runs when the were creature is adjacent (!range2) and not cancelled; src/mhitu.c:974-1030 either form: 1 in 10 per attack turn (!rn2(10), line 989) \"The X summons help!\"; \"You feel hemmed in.\" when no helper is seen; src/were.c:142-190 rnd(5) helpers placed next to the hero: wererat sewer rat 2/3, giant rat 2/9, rabid rat 1/9; werejackal jackal 6/7, coyote 2/21, fox 1/21; werewolf wolf 4/5, warg 1/10, winter wolf 1/10",
+  "form change": "src/mhitu.c:975-984 when adjacent: @ to animal with chance 1 in 5 (1 in 3 at night), animal to @ 1 in 30; src/were.c:9-45 each turn: @ to animal 1 in 50 by day and 1 in 30 at night (full moon 1 in 10 and 1 in 3), animal to @ 1 in 30; the change prints \"The X changes into a jackal/rat/wolf/human.\" (src/were.c:114)",
+  "Elbereth and scare monster": "src/monmove.c:241-262 onscary: magical scaring (a scroll of scare monster or a written Elbereth, which is tested at the end of the function) does not affect a monster whose mlet is S_HUMAN (line 259-260), so the @ forms (monsters.h:2609-2635 are S_HUMAN) ignore it; the animal forms (S_DOG, S_RODENT) respect Elbereth; src/were.c:135-137 a were that turns into an animal next to a scary square flees 2 to 10 turns",
+  "silver": "src/mondata.c:524-529 hates_silver includes is_were (both forms); src/weapon.c:331-332 a silver weapon adds rnd(20) damage; src/uhitm.c:1663-1691 message \"Your silver <weapon> sears the X's flesh!\"; silver rings and a silver shield of reflection also count (src/uhitm.c:397-413)",
+  "cures": "src/were.c:213-228 you_unwere(TRUE) prints \"You feel purified.\"; callers: prayer fix_worst_trouble TROUBLE_LYCANTHROPE (src/pray.c:84 is a major trouble, priority 6, below stoning, sliming, strangling, lava, sickness, starvation, region danger and low hit points; src/pray.c:2151 safe when the prayer timeout is 200 or less and Luck is not negative; src/pray.c:1126-1157 off an altar action = rn1(Luck+2, 1) capped at 3: action 1 fixes only the worst major trouble, 2 or more fix all major troubles, an alignment record below STRIDENT forces action 1), blessed water quaffed by a hero who is neither chaotic nor undead (src/potion.c:746-754), eating a sprig of wolfsbane (src/eat.c:2513-2516); a chaotic hero quaffing blessed water loses the affinity but takes 2d6 (src/potion.c:725-740)",
+  "what lycanthropy does": "src/allmain.c:326-329 each turn 1 in 80 (1 in 60 at night) the hero turns into the beast form (you_were, src/were.c:192-211; not while a monster is nearby); it gives Drain_resistance (src/attrib.c:885)",
+  "night": "src/calendar.c:215-220 night() is local hours 22 to 5; recordings carry the player real clock, so day or night is not known from the recording"
+ },
+ "excluded": {
+  "strong capped account": 318,
+  "strong failed status piece": 27,
+  "strong not tty": 288,
+  "strong under 1000 turns": 1,
+  "strong no xlog row": 181,
+  "ordinary capped account": 377,
+  "ordinary not tty": 50
+ }
+}
