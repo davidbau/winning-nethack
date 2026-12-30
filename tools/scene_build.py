@@ -9,6 +9,7 @@ Writes OUTDIR/<id>.html and OUTDIR/<id>.json (frames used: record indices, T) fo
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import scene_render as S
+from scene_dec import dec_walls
 out = sys.argv[1]; only = set(sys.argv[2:])
 REAL = os.environ.get('SCENE_REAL_NAMES') == '1'   # keep the player's own name on screen (the book now shows real names)
 specs = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scene_specs.json')))
@@ -74,7 +75,7 @@ def build_range(sp, path, name):
     cap = sp['caption']
     h = (f'<div class="scene anim" id="scene-{sp["id"]}" role="img" aria-label="{H.escape(sp["alt"], quote=True)}" '
          f'data-delays=\'{json.dumps(delays)}\'>' + ''.join(frames) + f'<p class="cap">{H.escape(cap)}</p></div>\n')
-    open(f'{out}/{sp["id"]}.html', 'w').write(h)
+    open(f'{out}/{sp["id"]}.html', 'w').write(dec_walls(h))
     json.dump([(c[0], S.turn_of(c[1])) for c in chosen], open(f'{out}/{sp["id"]}.json', 'w'))
     print(sp['id'], len(chosen), 'frames, walking 1 in', k, [S.turn_of(c[1]) for c in chosen], len(h), 'bytes', flush=True)
 
@@ -157,6 +158,6 @@ for sp in specs:
         h = S.scene_html(sp['id'], frames, sp['caption'], sp['alt'], panels=True, labels=sp.get('labels'), key=key, cols=cols)
     else:
         h = S.scene_html(sp['id'], frames, sp['caption'], sp['alt'], delays=S.delays_from([c[1] for c in chosen]), key=key, cols=cols)
-    open(f'{out}/{sp["id"]}.html', 'w').write(h)
+    open(f'{out}/{sp["id"]}.html', 'w').write(dec_walls(h))
     json.dump([(c[0], S.turn_of(c[2])) for c in chosen], open(f'{out}/{sp["id"]}.json', 'w'))
     print(sp['id'], len(chosen), 'frames', [S.turn_of(c[2]) for c in chosen][:12], flush=True)

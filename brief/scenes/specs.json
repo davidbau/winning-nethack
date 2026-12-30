@@ -1,271 +1,252 @@
 [
- {
-  "id": "holy-water-altar",
-  "chapter": "08-holy-water",
-  "piece": "Eol01-1786861268.ttyrec",
-  "t_lo": 11696,
-  "t_hi": 11712,
-  "mode": "span",
-  "panels": [
-   "land on the altar",
-   "Are you sure you want to pray",
-   "glow light blue"
-  ],
-  "caption": "Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.",
-  "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
-  "max": 80
- },
- {
-  "id": "altar-conversion",
-  "chapter": "06-altars",
-  "piece": "Hugbox-1788792950.ttyrec",
-  "t_lo": 5830,
-  "t_hi": 5845,
-  "mode": "span",
-  "panels": [
-   "What do you want to sacrifice",
-   "sense a conflict",
-   "altar glows"
-  ],
-  "caption": "Offering a corpse on a cross-aligned altar and winning the conflict: the god's power increases and the altar glows white, a change of ownership.",
-  "alt": "Animation of offering a sacrifice on another god's altar, the conflict message, and the altar glowing white.",
-  "max": 80,
-  "before": 4,
-  "after": 1
- },
- {
-  "id": "credit-cloning",
-  "chapter": "03-shops",
-  "piece": "beginnerplayer-1787381954.ttyrec",
-  "t_lo": 3120,
-  "t_hi": 3160,
-  "mode": "span",
-  "panels": [
-   "put 136 gold pieces into the bag",
-   "established 730 zorkmids credit",
-   "large cat picks up a bag",
-   "price is deducted from your credit"
-  ],
-  "caption": "A bag with gold in it counts as credit in a shop, and a pet can carry the bag out and back.",
-  "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
-  "max": 80
- },
- {
-  "id": "pet-theft",
-  "chapter": "03-shops",
-  "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
-  "t_lo": 519,
-  "t_hi": 540,
-  "mode": "span",
-  "panels": [
-   "kitten picks up a scroll",
-   "kitten drops a scroll",
-   "A - a scroll labeled HAPAX"
-  ],
-  "caption": "The hero stands at the door; the kitten carries a scroll out of the shop and drops it.",
-  "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
-  "max": 80
- },
- {
-  "id": "takauji",
-  "chapter": "15-quest",
-  "piece": "KnightLite-1783995100-2026-07-15.05_22_42.ttyrec",
-  "t_lo": 32768,
-  "t_hi": 32912,
-  "mode": "anim",
-  "key": "Takauji",
-  "before": 3,
-  "after": 12,
-  "max": 18,
-  "caption": "A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level.",
-  "alt": "Animation of a Samurai fighting the Quest nemesis."
- },
- {
-  "id": "excalibur",
-  "chapter": "04-fountains",
-  "piece": "rschaff-1783832013-2026-07-12.14_31_56.ttyrec.bz2",
-  "t_lo": 8244,
-  "t_hi": 8260,
-  "mode": "anim",
-  "key": "hand reaches up|murky depths",
-  "before": 2,
-  "after": 2,
-  "max": 6,
-  "caption": "A lawful hero of level 5 or more dips a long sword in a fountain.",
-  "alt": "Animation of a hero dipping a long sword into a fountain and being given Excalibur."
- },
- {
-  "id": "polypile",
-  "chapter": "14-polypiling-and-pipelines",
-  "piece": "MrSnide-1783779138-2026-07-12.08_10_04.ttyrec",
-  "t_lo": 24368,
-  "t_hi": 24386,
-  "mode": "anim",
-  "key": "shuddering vibrations",
-  "before": 8,
-  "after": 2,
-  "max": 14,
-  "caption": "Items dropped in a pile, then a wand of polymorph zapped down at them.",
-  "alt": "Animation of a hero dropping items and zapping a wand downward."
- },
- {
-  "id": "travel",
-  "chapter": "01-nethackrc",
-  "piece": "Drastanta-1793827231.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    2909,
-    2934
-   ],
-   [
-    3123,
-    3133
-   ]
-  ],
-  "max": 45,
-  "d_lead": 0.4,
-  "d_prompt": 1.0,
-  "d_walk": 0.09,
-  "d_end": 1.2,
-  "caption": "To travel to the downstairs, type _ then > then a period. The hero gets there in 17 turns.",
-  "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back."
- },
- {
-  "id": "marker-write",
-  "chapter": "10-marker",
-  "piece": "Eol01-1794597557.ttyrec",
-  "t_lo": 40240,
-  "t_hi": 40262,
-  "mode": "anim",
-  "key": "What type of scroll do you want to write",
-  "before": 1,
-  "after": 13,
-  "max": 18,
-  "caption": "The hero writes magic mapping on a blank scroll, then reads it. The map fills in.",
-  "alt": "Writing and reading a scroll of magic mapping."
- },
- {
-  "id": "vault-guard",
-  "chapter": "05-vaults",
-  "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
-  "t_lo": 3090,
-  "t_hi": 3125,
-  "mode": "anim",
-  "key": "who are you",
-  "before": 9,
-  "after": 0,
-  "max": 14,
-  "caption": "A vault dug into with Elbereth underfoot: the guard arrives and asks who you are.",
-  "alt": "Animation of a vault guard arriving."
- },
- {
-  "id": "elbereth",
-  "chapter": "02-opening",
-  "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
-  "t_lo": 3090,
-  "t_hi": 3094,
-  "mode": "anim",
-  "key": "The kobold turns to flee",
-  "before": 8,
-  "after": 0,
-  "max": 10,
-  "caption": "The hero writes Elbereth in the dust. The kobold turns to flee.",
-  "alt": "The hero engraves Elbereth and the kobold flees."
- },
- {
-  "id": "medusa-reflection",
-  "chapter": "17-medusa",
-  "piece": "Arakanox-1797819077-2026-12-22.03_33_27.976.ttyrec",
-  "t_lo": 46860,
-  "t_hi": 46900,
-  "mode": "anim",
-  "key": "reflected|turned to stone|Medusa",
-  "before": 5,
-  "after": 3,
-  "max": 10,
-  "caption": "Reflection turns Medusa's gaze back on her.",
-  "alt": "Animation of Medusa being turned to stone by her own reflected gaze.",
-  "gap": 0.05
- },
- {
-  "id": "pet-wait",
-  "chapter": "02b-pet",
-  "piece": "Nestorix-1785227214.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    788,
-    808
-   ]
-  ],
-  "max": 30,
-  "d_lead": 0.5,
-  "d_prompt": 0.5,
-  "d_walk": 0.5,
-  "d_end": 1.5,
-  "caption": "The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.",
-  "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog."
- },
- {
-  "id": "pet-buc",
-  "chapter": "02b-pet",
-  "piece": "Dragonsploder-1792816315.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    235,
-    257
-   ],
-   [
-    357,
-    365
-   ]
-  ],
-  "max": 32,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.45,
-  "d_end": 1.5,
-  "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.",
-  "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet."
- },
- {
-  "id": "pet-steal",
-  "chapter": "02b-pet",
-  "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
-  "mode": "range",
-  "ranges": [
-   [
-    511,
-    532
-   ]
-  ],
-  "max": 30,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.45,
-  "d_end": 1.5,
-  "caption": "The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it.",
-  "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero."
- },
- {
-  "id": "pet-between",
-  "chapter": "02b-pet",
-  "piece": "Arakanox-1794332898.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    1404,
-    1432
-   ]
-  ],
-  "max": 32,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.5,
-  "d_end": 1.5,
-  "caption": "The hero meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.",
-  "alt": "Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph."
- }
+  {
+    "id": "holy-water-altar",
+    "chapter": "08-holy-water",
+    "piece": "Eol01-1786861268.ttyrec",
+    "t_lo": 11696,
+    "t_hi": 11712,
+    "mode": "span",
+    "panels": [
+      "land on the altar",
+      "Are you sure you want to pray",
+      "glow light blue"
+    ],
+    "caption": "Nine potions of water on an altar, then a prayer with good Luck: the stack comes out blessed.",
+    "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
+    "max": 80
+  },
+  {
+    "id": "altar-conversion",
+    "chapter": "06-altars",
+    "piece": "Hugbox-1788792950.ttyrec",
+    "t_lo": 5830,
+    "t_hi": 5845,
+    "mode": "span",
+    "panels": [
+      "What do you want to sacrifice",
+      "sense a conflict",
+      "altar glows"
+    ],
+    "caption": "Offering a corpse on a cross-aligned altar and winning the conflict: the god's power increases and the altar glows white, a change of ownership.",
+    "alt": "Animation of offering a sacrifice on another god's altar, the conflict message, and the altar glowing white.",
+    "max": 80,
+    "before": 4,
+    "after": 1
+  },
+  {
+    "id": "credit-cloning",
+    "chapter": "03-shops",
+    "piece": "beginnerplayer-1787381954.ttyrec",
+    "t_lo": 3120,
+    "t_hi": 3160,
+    "mode": "span",
+    "panels": [
+      "put 136 gold pieces into the bag",
+      "established 730 zorkmids credit",
+      "large cat picks up a bag",
+      "price is deducted from your credit"
+    ],
+    "caption": "A bag with gold in it counts as credit in a shop, and a pet can carry the bag out and back.",
+    "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
+    "max": 80
+  },
+  {
+    "id": "pet-theft",
+    "chapter": "03-shops",
+    "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
+    "t_lo": 519,
+    "t_hi": 540,
+    "mode": "span",
+    "panels": [
+      "kitten picks up a scroll",
+      "kitten drops a scroll",
+      "A - a scroll labeled HAPAX"
+    ],
+    "caption": "The hero stands at the door; the kitten carries a scroll out of the shop and drops it.",
+    "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
+    "max": 80
+  },
+  {
+    "id": "takauji",
+    "chapter": "15-quest",
+    "piece": "KnightLite-1783995100-2026-07-15.05_22_42.ttyrec",
+    "t_lo": 32768,
+    "t_hi": 32912,
+    "mode": "anim",
+    "key": "Takauji",
+    "before": 3,
+    "after": 12,
+    "max": 18,
+    "caption": "A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level.",
+    "alt": "Animation of a Samurai fighting the Quest nemesis."
+  },
+  {
+    "id": "excalibur",
+    "chapter": "04-fountains",
+    "piece": "rschaff-1783832013-2026-07-12.14_31_56.ttyrec.bz2",
+    "t_lo": 8244,
+    "t_hi": 8260,
+    "mode": "anim",
+    "key": "hand reaches up|murky depths",
+    "before": 2,
+    "after": 2,
+    "max": 6,
+    "caption": "A lawful hero of level 5 or more dips a long sword in a fountain.",
+    "alt": "Animation of a hero dipping a long sword into a fountain and being given Excalibur."
+  },
+  {
+    "id": "polypile",
+    "chapter": "14-polypiling-and-pipelines",
+    "piece": "MrSnide-1783779138-2026-07-12.08_10_04.ttyrec",
+    "t_lo": 24368,
+    "t_hi": 24386,
+    "mode": "anim",
+    "key": "shuddering vibrations",
+    "before": 8,
+    "after": 2,
+    "max": 14,
+    "caption": "Items dropped in a pile, then a wand of polymorph zapped down at them.",
+    "alt": "Animation of a hero dropping items and zapping a wand downward."
+  },
+  {
+    "id": "travel",
+    "chapter": "01-nethackrc",
+    "piece": "Drastanta-1793827231.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        2909,
+        2934
+      ],
+      [
+        3123,
+        3133
+      ]
+    ],
+    "max": 45,
+    "d_lead": 0.4,
+    "d_prompt": 1.0,
+    "d_walk": 0.09,
+    "d_end": 1.2,
+    "caption": "To travel to the downstairs, type _ then > then a period. The hero gets there in 17 turns.",
+    "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back."
+  },
+  {
+    "id": "marker-write",
+    "chapter": "10-marker",
+    "piece": "Eol01-1794597557.ttyrec",
+    "t_lo": 40240,
+    "t_hi": 40262,
+    "mode": "anim",
+    "key": "What type of scroll do you want to write",
+    "before": 1,
+    "after": 13,
+    "max": 18,
+    "caption": "The hero writes magic mapping on a blank scroll, then reads it. The map fills in.",
+    "alt": "Writing and reading a scroll of magic mapping."
+  },
+  {
+    "id": "vault-guard",
+    "chapter": "05-vaults",
+    "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
+    "t_lo": 3090,
+    "t_hi": 3125,
+    "mode": "anim",
+    "key": "who are you",
+    "before": 9,
+    "after": 0,
+    "max": 14,
+    "caption": "A vault dug into with Elbereth underfoot: the guard arrives and asks who you are.",
+    "alt": "Animation of a vault guard arriving."
+  },
+  {
+    "id": "elbereth",
+    "chapter": "02-opening",
+    "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
+    "t_lo": 3090,
+    "t_hi": 3094,
+    "mode": "anim",
+    "key": "The kobold turns to flee",
+    "before": 8,
+    "after": 0,
+    "max": 10,
+    "caption": "The hero writes Elbereth in the dust. The kobold turns to flee.",
+    "alt": "The hero engraves Elbereth and the kobold flees."
+  },
+  {
+    "id": "medusa-reflection",
+    "chapter": "17-medusa",
+    "piece": "Arakanox-1797819077-2026-12-22.03_33_27.976.ttyrec",
+    "t_lo": 46860,
+    "t_hi": 46900,
+    "mode": "anim",
+    "key": "reflected|turned to stone|Medusa",
+    "before": 5,
+    "after": 3,
+    "max": 10,
+    "caption": "Reflection turns Medusa's gaze back on her.",
+    "alt": "Animation of Medusa being turned to stone by her own reflected gaze.",
+    "gap": 0.05
+  },
+  {
+    "id": "pet-wait",
+    "chapter": "02b-pet",
+    "piece": "Nestorix-1785227214.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        788,
+        808
+      ]
+    ],
+    "max": 30,
+    "d_lead": 0.5,
+    "d_prompt": 0.5,
+    "d_walk": 0.5,
+    "d_end": 1.5,
+    "caption": "The hero stands on the stairs until the dog is next to them, then goes down: the dog arrives on the next level beside the hero.",
+    "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog."
+  },
+  {
+    "id": "pet-buc",
+    "chapter": "02b-pet",
+    "piece": "Dragonsploder-1792816315.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        235,
+        257
+      ],
+      [
+        357,
+        365
+      ]
+    ],
+    "max": 32,
+    "d_lead": 0.5,
+    "d_prompt": 0.7,
+    "d_walk": 0.45,
+    "d_end": 1.5,
+    "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed; later the same dog picks up a crystal helmet, which is not.",
+    "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet."
+  },
+  {
+    "id": "pet-steal",
+    "chapter": "02b-pet",
+    "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
+    "mode": "range",
+    "ranges": [
+      [
+        511,
+        532
+      ]
+    ],
+    "max": 30,
+    "d_lead": 0.5,
+    "d_prompt": 0.7,
+    "d_walk": 0.45,
+    "d_end": 1.5,
+    "caption": "The hero waits at the shop door; the kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it.",
+    "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero."
+  }
 ]

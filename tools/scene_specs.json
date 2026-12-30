@@ -1,374 +1,354 @@
 [
- {
-  "id": "holy-water-altar",
-  "chapter": "08-holy-water",
-  "piece": "Eol01-1786861268.ttyrec",
-  "mode": "range",
-  "caption": "Drop nine potions of water on your god's altar and pray with good Luck: the stack comes out blessed.",
-  "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
-  "max": 9999,
-  "ranges": [
-   [
-    29682,
-    29716
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "altar-conversion",
-  "chapter": "06-altars",
-  "piece": "Hugbox-1788792950.ttyrec",
-  "mode": "range",
-  "caption": "Offer a fresh corpse on another god's altar and win the conflict: your god's power increases and the altar glows white.",
-  "alt": "Animation of offering a sacrifice on another god's altar, the conflict message, and the altar glowing white.",
-  "max": 9999,
-  "ranges": [
-   [
-    13008,
-    13044
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "credit-cloning",
-  "chapter": "03-shops",
-  "piece": "beginnerplayer-1787381954.ttyrec",
-  "mode": "range",
-  "caption": "Put gold in a bag and drop the bag in the shop: the shopkeeper gives you credit for the gold. A pet can carry the bag out and back.",
-  "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
-  "max": 9999,
-  "ranges": [
-   [
-    8721,
-    9031
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "pet-theft",
-  "chapter": "03-shops",
-  "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
-  "mode": "range",
-  "caption": "Drop books at the shop door and wait: the kitten carries a scroll out of the shop and drops it, and you pick it up unpaid.",
-  "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
-  "max": 9999,
-  "ranges": [
-   [
-    504,
-    532
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "takauji",
-  "chapter": "15-quest",
-  "piece": "KnightLite-1783995100-2026-07-15.05_22_42.ttyrec",
-  "mode": "range",
-  "max": 9999,
-  "caption": "A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level. A wand kills him, and the hero takes the Tsurugi of Muramasa.",
-  "alt": "Animation of a Samurai fighting the Quest nemesis.",
-  "ranges": [
-   [
-    1216,
-    1304
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "excalibur",
-  "chapter": "04-fountains",
-  "piece": "rschaff-1783832013-2026-07-12.14_31_56.ttyrec.bz2",
-  "mode": "range",
-  "max": 9999,
-  "caption": "A lawful hero of level 5 or more dips a long sword in a fountain: a hand reaches up to bless the sword.",
-  "alt": "Animation of a hero dipping a long sword into a fountain and being given Excalibur.",
-  "ranges": [
-   [
-    12170,
-    12186
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "polypile",
-  "chapter": "14-polypiling-and-pipelines",
-  "piece": "MrSnide-1783779138-2026-07-12.08_10_04.ttyrec",
-  "mode": "range",
-  "max": 9999,
-  "caption": "Drop the junk in a pile, then zap a wand of polymorph down at it.",
-  "alt": "Animation of a hero dropping items and zapping a wand downward.",
-  "ranges": [
-   [
-    9603,
-    9720
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "travel",
-  "chapter": "01-nethackrc",
-  "piece": "Drastanta-1793827231.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    2904,
-    2935
-   ],
-   [
-    3118,
-    3136
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.4,
-  "d_prompt": 1.0,
-  "d_walk": 0.09,
-  "d_end": 1.2,
-  "caption": "To go to a staircase, type _, then < or >, then a period. The hero walks there by the shortest path and takes the stairs: 17 turns for the second trip.",
-  "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back.",
-  "d_msg": 1.0
- },
- {
-  "id": "marker-write",
-  "chapter": "10-marker",
-  "piece": "Eol01-1794597557.ttyrec",
-  "mode": "range",
-  "max": 9999,
-  "caption": "Take a blank scroll from the bag, write magic mapping on it with the marker, then read it. The map fills in.",
-  "alt": "Writing and reading a scroll of magic mapping.",
-  "ranges": [
-   [
-    5858,
-    5922
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "elbereth",
-  "chapter": "02-opening",
-  "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
-  "mode": "range",
-  "max": 9999,
-  "caption": "The old engraving is scuffed. The hero wipes it out and writes a fresh Elbereth in the dust. The kobold turns to flee.",
-  "alt": "The hero engraves Elbereth and the kobold flees.",
-  "ranges": [
-   [
-    4150,
-    4171
-   ]
-  ],
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.0
- },
- {
-  "id": "pet-wait",
-  "chapter": "02b-pet",
-  "piece": "Nestorix-1785227214.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    772,
-    818
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.5,
-  "d_prompt": 0.5,
-  "d_walk": 0.5,
-  "d_end": 1.5,
-  "caption": "Travel to the stairs, then wait there until the dog is next to you before going down: the dog arrives on the next level beside the hero.",
-  "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog.",
-  "d_msg": 1.0
- },
- {
-  "id": "pet-buc",
-  "chapter": "02b-pet",
-  "piece": "Dragonsploder-1792816315.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    218,
-    258
-   ],
-   [
-    344,
-    372
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.45,
-  "d_end": 1.5,
-  "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed. Later the same dog picks up a dropped crystal helmet, which is not cursed, and the hero wears it.",
-  "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet.",
-  "d_msg": 1.0
- },
- {
-  "id": "pet-steal",
-  "chapter": "02b-pet",
-  "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
-  "mode": "range",
-  "ranges": [
-   [
-    494,
-    548
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.45,
-  "d_end": 1.5,
-  "caption": "The hero drops books and waits at the shop door. The kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.",
-  "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero, then repeats with a spellbook.",
-  "d_msg": 1.0
- },
- {
-  "id": "pet-between",
-  "chapter": "02b-pet",
-  "piece": "Arakanox-1794332898.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    1398,
-    1442
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.5,
-  "d_prompt": 0.7,
-  "d_walk": 0.5,
-  "d_end": 1.5,
-  "caption": "The hero comes down the stairs and meets wood nymphs, steps back into the corridor and swaps places with the dog, so the dog meets them first.",
-  "alt": "Animation of a hero backing into a corridor and swapping places with a dog so that the dog stands between the hero and a wood nymph.",
-  "d_msg": 1.0
- },
- {
-  "id": "astral-altars",
-  "chapter": "57-invocation-and-planes",
-  "piece": "nowis-1794016516.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    20704,
-    20711
-   ],
-   [
-    21314,
-    21346
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.6,
-  "d_prompt": 1.4,
-  "d_walk": 0.45,
-  "d_end": 1.8,
-  "caption": "On the Astral Plane the hero first stands on the high altar of Anu (lawful), the wrong one for a neutral. A few turns later the hero stands on the neutral altar of Ishtar, the right one, and offers the Amulet of Yendor: the hero ascends.",
-  "alt": "Animation of a neutral hero on the Astral Plane: the message says there is a high altar to Anu (lawful), then later the hero is on the high altar to Ishtar (neutral), offers the Amulet of Yendor, and an invisible choir sings.",
-  "d_msg": 1.0
- },
- {
-  "id": "vault-closet",
-  "chapter": "21-vaults",
-  "piece": "levoittiel-1783791977.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    1957,
-    2089
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.35,
-  "d_prompt": 1.6,
-  "d_walk": 0.12,
-  "d_end": 2.5,
-  "caption": "Read the engraving, search beside it, step on the trap, take the gold, then follow the guard out.",
-  "alt": "Animation of a hero reading the dust engraving ad aerarium, finding a hidden door, stepping on a teleportation trap into a closed vault, picking up and dropping the gold, then answering the guard and following him out through his temporary corridor.",
-  "d_msg": 1.0
- },
- {
-  "id": "medusa-blindfold",
-  "chapter": "54-medusa",
-  "piece": "jpohja78-1797792316-2026-12-23.17_52_25.849.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    1323,
-    2060
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.1,
-  "d_msg": 0.9,
-  "d_end": 2.5,
-  "caption": "The blindfold route: the hero comes down to Medusa's level and swaps a reflection amulet for an amulet of flying, flies across the water, puts on a blindfold at the shore of her island, finds Medusa by touch and kills her blind, then takes the blindfold off.",
-  "alt": "Animation of a barbarian arriving on Medusa's level by the stairs, putting on an amulet of flying, flying over the water fighting an eel and a water troll, putting on a blindfold, killing a python, finding Medusa by touch and killing her blind, then removing the blindfold."
- },
- {
-  "id": "thief-recovery",
-  "chapter": "12-pet",
-  "piece": "emmmm-1796771949.ttyrec",
-  "mode": "range",
-  "ranges": [
-   [
-    6282,
-    6380
-   ]
-  ],
-  "max": 9999,
-  "d_lead": 0.35,
-  "d_prompt": 1.4,
-  "d_walk": 0.15,
-  "d_msg": 1.0,
-  "d_end": 2.5,
-  "caption": "A water nymph wakes when hit, steals a spellbook and vanishes. A few turns later she opens a door ahead. The hero casts force bolt at her, kills her, and picks the spellbook up from where she died.",
-  "alt": "Animation: a water nymph steals a spellbook and teleports away; later the hero sees her open a door, casts force bolt, kills her and picks up the stolen spellbook."
- }
+  {
+    "id": "holy-water-altar",
+    "chapter": "08-holy-water",
+    "piece": "Eol01-1786861268.ttyrec",
+    "mode": "range",
+    "caption": "Drop nine potions of water on your god's altar and pray with good Luck: the stack comes out blessed.",
+    "alt": "Animation: potions dropped on an altar, the prayer prompt, and the message that the potions glow light blue.",
+    "max": 9999,
+    "ranges": [
+      [
+        29682,
+        29716
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "altar-conversion",
+    "chapter": "06-altars",
+    "piece": "Hugbox-1788792950.ttyrec",
+    "mode": "range",
+    "caption": "Offer a fresh corpse on another god's altar and win the conflict: your god's power increases and the altar glows white.",
+    "alt": "Animation of offering a sacrifice on another god's altar, the conflict message, and the altar glowing white.",
+    "max": 9999,
+    "ranges": [
+      [
+        13008,
+        13044
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "credit-cloning",
+    "chapter": "03-shops",
+    "piece": "beginnerplayer-1787381954.ttyrec",
+    "mode": "range",
+    "caption": "Put gold in a bag and drop the bag in the shop: the shopkeeper gives you credit for the gold. A pet can carry the bag out and back.",
+    "alt": "Animation of a shop: gold put in a bag, the bag dropped for credit, the cat picking the bag up, and a purchase paid from credit.",
+    "max": 9999,
+    "ranges": [
+      [
+        8721,
+        9031
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "pet-theft",
+    "chapter": "03-shops",
+    "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
+    "mode": "range",
+    "caption": "Drop books at the shop door and wait: the kitten carries a scroll out of the shop and drops it, and you pick it up unpaid.",
+    "alt": "Animation of a bookstore doorway: the kitten picks up a scroll, drops it outside, and the hero takes it.",
+    "max": 9999,
+    "ranges": [
+      [
+        504,
+        532
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "takauji",
+    "chapter": "15-quest",
+    "piece": "KnightLite-1783995100-2026-07-15.05_22_42.ttyrec",
+    "mode": "range",
+    "max": 9999,
+    "caption": "A Samurai at XL 15 with AC -18 meets Ashikaga Takauji on the Quest goal level. A wand kills him, and the hero takes the Tsurugi of Muramasa.",
+    "alt": "Animation of a Samurai fighting the Quest nemesis.",
+    "ranges": [
+      [
+        1216,
+        1304
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "excalibur",
+    "chapter": "04-fountains",
+    "piece": "rschaff-1783832013-2026-07-12.14_31_56.ttyrec.bz2",
+    "mode": "range",
+    "max": 9999,
+    "caption": "A lawful hero of level 5 or more dips a long sword in a fountain: a hand reaches up to bless the sword.",
+    "alt": "Animation of a hero dipping a long sword into a fountain and being given Excalibur.",
+    "ranges": [
+      [
+        12170,
+        12186
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "polypile",
+    "chapter": "14-polypiling-and-pipelines",
+    "piece": "MrSnide-1783779138-2026-07-12.08_10_04.ttyrec",
+    "mode": "range",
+    "max": 9999,
+    "caption": "Drop the junk in a pile, then zap a wand of polymorph down at it.",
+    "alt": "Animation of a hero dropping items and zapping a wand downward.",
+    "ranges": [
+      [
+        9603,
+        9720
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "travel",
+    "chapter": "01-nethackrc",
+    "piece": "Drastanta-1793827231.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        2904,
+        2935
+      ],
+      [
+        3118,
+        3136
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.4,
+    "d_prompt": 1.0,
+    "d_walk": 0.09,
+    "d_end": 1.2,
+    "caption": "To go to a staircase, type _, then < or >, then a period. The hero walks there by the shortest path and takes the stairs: 17 turns for the second trip.",
+    "alt": "Animation of a hero using the travel command twice on one level: after the prompt, the cursor jumps to the up staircase and the hero walks there step by step, then later the cursor jumps to the down staircase and the hero walks back.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "marker-write",
+    "chapter": "10-marker",
+    "piece": "Eol01-1794597557.ttyrec",
+    "mode": "range",
+    "max": 9999,
+    "caption": "Take a blank scroll from the bag, write magic mapping on it with the marker, then read it. The map fills in.",
+    "alt": "Writing and reading a scroll of magic mapping.",
+    "ranges": [
+      [
+        5858,
+        5922
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "elbereth",
+    "chapter": "02-opening",
+    "piece": "walls-1778670836-2026-05-13.11_13_52.ttyrec.bz2",
+    "mode": "range",
+    "max": 9999,
+    "caption": "The old engraving is scuffed. The hero wipes it out and writes a fresh Elbereth in the dust. The kobold turns to flee.",
+    "alt": "The hero engraves Elbereth and the kobold flees.",
+    "ranges": [
+      [
+        4150,
+        4171
+      ]
+    ],
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.0
+  },
+  {
+    "id": "pet-wait",
+    "chapter": "02b-pet",
+    "piece": "Nestorix-1785227214.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        772,
+        818
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.5,
+    "d_prompt": 0.5,
+    "d_walk": 0.5,
+    "d_end": 1.5,
+    "caption": "Travel to the stairs, then wait there until the dog is next to you before going down: the dog arrives on the next level beside the hero.",
+    "alt": "Animation of a hero on a down staircase waiting while a little dog walks up beside them, then descending with the dog.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "pet-buc",
+    "chapter": "02b-pet",
+    "piece": "Dragonsploder-1792816315.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        218,
+        258
+      ],
+      [
+        344,
+        372
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.5,
+    "d_prompt": 0.7,
+    "d_walk": 0.45,
+    "d_end": 1.5,
+    "caption": "A little dog steps reluctantly onto a dropped chain mail, which marks it cursed. Later the same dog picks up a dropped crystal helmet, which is not cursed, and the hero wears it.",
+    "alt": "Animation of a hero dropping a chain mail in a doorway; the dog avoids it and then steps onto it reluctantly. A second leg shows the dog picking up and carrying a crystal helmet.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "pet-steal",
+    "chapter": "02b-pet",
+    "piece": "LJY0408-1780209713-2026-05-31.06_41_48.ttyrec.bz2",
+    "mode": "range",
+    "ranges": [
+      [
+        494,
+        548
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.5,
+    "d_prompt": 0.7,
+    "d_walk": 0.45,
+    "d_end": 1.5,
+    "caption": "The hero drops books and waits at the shop door. The kitten picks up a scroll, carries it out of the shop and drops it, and the hero takes it. A few turns later it does the same with a spellbook.",
+    "alt": "Animation of a bookstore doorway where a kitten picks up a scroll from the shop floor, carries it out and drops it for the hero, then repeats with a spellbook.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "astral-altars",
+    "chapter": "57-invocation-and-planes",
+    "piece": "nowis-1794016516.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        20704,
+        20711
+      ],
+      [
+        21314,
+        21346
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.6,
+    "d_prompt": 1.4,
+    "d_walk": 0.45,
+    "d_end": 1.8,
+    "caption": "On the Astral Plane the hero first stands on the high altar of Anu (lawful), the wrong one for a neutral. A few turns later the hero stands on the neutral altar of Ishtar, the right one, and offers the Amulet of Yendor: the hero ascends.",
+    "alt": "Animation of a neutral hero on the Astral Plane: the message says there is a high altar to Anu (lawful), then later the hero is on the high altar to Ishtar (neutral), offers the Amulet of Yendor, and an invisible choir sings.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "vault-closet",
+    "chapter": "21-vaults",
+    "piece": "levoittiel-1783791977.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        1957,
+        2089
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.35,
+    "d_prompt": 1.6,
+    "d_walk": 0.12,
+    "d_end": 2.5,
+    "caption": "Read the engraving, search beside it, step on the trap, take the gold, then follow the guard out.",
+    "alt": "Animation of a hero reading the dust engraving ad aerarium, finding a hidden door, stepping on a teleportation trap into a closed vault, picking up and dropping the gold, then answering the guard and following him out through his temporary corridor.",
+    "d_msg": 1.0
+  },
+  {
+    "id": "medusa-blindfold",
+    "chapter": "54-medusa",
+    "piece": "jpohja78-1797792316-2026-12-23.17_52_25.849.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        1323,
+        2060
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.1,
+    "d_msg": 0.9,
+    "d_end": 2.5,
+    "caption": "The blindfold route: the hero comes down to Medusa's level and swaps a reflection amulet for an amulet of flying, flies across the water, puts on a blindfold at the shore of her island, finds Medusa by touch and kills her blind, then takes the blindfold off.",
+    "alt": "Animation of a barbarian arriving on Medusa's level by the stairs, putting on an amulet of flying, flying over the water fighting an eel and a water troll, putting on a blindfold, killing a python, finding Medusa by touch and killing her blind, then removing the blindfold."
+  },
+  {
+    "id": "thief-recovery",
+    "chapter": "12-pet",
+    "piece": "emmmm-1796771949.ttyrec",
+    "mode": "range",
+    "ranges": [
+      [
+        6282,
+        6380
+      ]
+    ],
+    "max": 9999,
+    "d_lead": 0.35,
+    "d_prompt": 1.4,
+    "d_walk": 0.15,
+    "d_msg": 1.0,
+    "d_end": 2.5,
+    "caption": "A water nymph wakes when hit, steals a spellbook and vanishes. A few turns later she opens a door ahead. The hero casts force bolt at her, kills her, and picks the spellbook up from where she died.",
+    "alt": "Animation: a water nymph steals a spellbook and teleports away; later the hero sees her open a door, casts force bolt, kills her and picks up the stolen spellbook."
+  }
 ]

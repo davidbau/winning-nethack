@@ -19,6 +19,8 @@ Before you press `>`, look beside you. A pet standing next to you comes along 95
 
 If you can see your pet coming, wait on the stairs with `s`. Even a pet beside you can be left behind if it’s eating, trapped, asleep or paralyzed. Leave it for a thousand turns or so and it may go wild.
 
+{{scene:pet-wait}}
+
 While you are hallucinating, confused or stunned, walking into your pet attacks it and nothing asks you first. Wait it out, or step with `m`, which only bumps.
 
 <!-- 2026-12-29 display.h/uhitm.c: hallucination, confusion and stun skip the Really attack prompt; data/ybccheck-pets.md: rare in human games (one melee pet kill while hallucinating in 1,202 games; 7 melee kills while confused or stunned). -->
@@ -27,13 +29,13 @@ While you are hallucinating, confused or stunned, walking into your pet attacks 
 
 A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes.
 
+{{scene:pet-buc}}
+
 ### Use the pet to steal from a shop
 
 A pet in a shop picks things up and carries them out, most readily when you stand outside the door. Details and odds are in [Shops](#the-pet-walks-out-with-it). Treat it as a bonus.
 
-### Put the pet between you and a monster you do not want to fight
-
-A nymph is coming down the corridor. Your dog is right behind you. Step back into the dog’s square and you trade places. Now the nymph has to get past the dog to steal your armor.
+{{scene:pet-steal}}
 
 ### Handling thieves {#thieves}
 
@@ -45,5 +47,3 @@ Kill the nymph before she wakes. Strong players kill her before she steals in tw
 Gold is different. Strong players get back only about 3 in 10 of the gold a leprechaun takes, however much it was. Keep your gold in a container before you meet one (see [Shops](#shops)).
 
 {{scene:thief-recovery}}
-
-{{scenegroup:pet-wait,pet-buc,pet-steal,pet-between}}
