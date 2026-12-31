@@ -46,9 +46,16 @@ def rebuild(row, cells):
     return ''.join(out)
 
 
+BACK = {**{c: '-' for c in '─┌┐└┘┬┴┼'}, **{c: '|' for c in '│├┤'}}   # what each box glyph was before conversion
+
+
 def dec_frame(body):
     rows = body.split('\n')
     grid = [parse_row(r) for r in rows]
+    for line in grid:                   # unstyled box glyphs go back to '-' and '|', so a rule change can be re-applied
+        for c in line:
+            if not c[0] and c[1] in BACK:
+                c[1] = BACK[c[1]]
     last = len(rows) - 1
     def at(y, x):
         return grid[y][x] if 0 <= y < len(grid) and 0 <= x < len(grid[y]) else None
@@ -59,8 +66,9 @@ def dec_frame(body):
         c = at(y, x)
         return c is not None and c[0] and c[1] in '+|-'
     def doorway(y, x):
+        """A gap in a wall run: floor, or whatever stands in it (the hero, a monster, an item)."""
         c = at(y, x)
-        return c is not None and c[1] == '.'
+        return c is not None and (c[1] == '.' or (c[1] != ' ' and c[1] not in '-|' and not c[1].isspace()))
     def word(y, x):
         c = at(y, x)
         return c is not None and not c[0] and (c[1].isalnum() or c[1] in ':,;\'"')
@@ -69,6 +77,11 @@ def dec_frame(body):
         for x, c in enumerate(grid[y]):
             if not c[0] and c[1] in '-|' and not word(y, x - 1) and not word(y, x + 1):
                 wall[(y, x)] = c[1]
+    def side(y, x, dx):
+        """Is there a horizontal wall piece (or a door in one) next to (y,x) on that side?"""
+        return wall.get((y, x + dx)) == '-' or door(y, x + dx)
+    def step(y, x, ny, nx):
+        return any(side(y, x, a) and not side(y, x, -a) and side(ny, nx, -a) and not side(ny, nx, a) for a in (1, -1))
     def joined(y, x, dy, dx, ch):
         """Does the cell at (y,x) join the wall piece at the neighbour (y+dy, x+dx)?"""
         ny, nx = y + dy, x + dx
@@ -79,7 +92,11 @@ def dec_frame(body):
             if door(ny, nx): return True
             return doorway(ny, nx) and (wall.get((ny, nx + dx)) == '-' or door(ny, nx + dx))
         if w == '|': return True
-        if ch == '-': return False
+        if ch == '-':
+            # a dash joins vertically to another dash only at a diagonal step of the wall (an octagon's corner): it has a
+            # horizontal neighbour on one side and the dash above or below has one on the other side only
+            if w == '-' and step(y, x, ny, nx): return True
+            return doorway(ny, nx) and (wall.get((ny + dy, nx)) == '|' or door(ny + dy, nx))
         if door(ny, nx): return True
         if w == '-' and (wall.get((ny, nx - 1)) == '-' or wall.get((ny, nx + 1)) == '-'): return True   # a bar under or over a wall run
         return doorway(ny, nx) and (wall.get((ny + dy, nx)) == '|' or door(ny + dy, nx))
