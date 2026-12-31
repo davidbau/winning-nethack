@@ -60,7 +60,7 @@ Any one visit pays off only 2 to 7% of the time, so treat it as a bonus.
 
 {{scene:pet-theft}}
 
-### Credit default swap heists {#the-credit-trick}
+### Credit default swaps {#the-credit-trick}
 
 A few players use more devious financial thievery. If you drop a bag with gold in it inside a shop, the shopkeeper counts that gold as credit, even if you refuse to sell the rest. Credit pays for anything in that shop at the normal price. Picking the bag up inside the shop takes the credit away again, and if you have spent some of it, the gold left in the bag beyond your remaining credit becomes a debt: walking out is shoplifting. Pick the bag up only while the credit still covers its gold.
 
