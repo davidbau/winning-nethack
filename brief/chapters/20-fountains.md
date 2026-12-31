@@ -55,7 +55,11 @@ Dipping rusts an ordinary long sword a little each time, but Excalibur comes bac
 
 {{scene:excalibur}}
 
-### Sinks: kick for a ring, rarely {#sinks}
+### Sinks {#sinks}
+
+**Ascenders leave sinks alone.** More than half of their games pass in sight of a sink, and a quarter walk onto one, but only 4% touch one at all: a kick, a ring dropped down it, a potion poured in. Not one drank from one.
+
+<!-- 2026-12-31 per-game sink use (tools/optional_fs.py units in data/v2/optional-fs-units.json, same rules as the fountain figure: sink cell seen on at least 8 distinct turns; used = quaff or dip prompt, a sink result message, or Klunk with the hero within one cell). Ascender games with replays 277: saw a sink 150 (54%), walked onto one 67 (24%), any use 11 (4.0%): kicked 4, poured a potion 3, dropped a ring down it 5 or more, drank 0. Near-ascenders 431 games: saw 167 (39%), used 19 (4.4%; drank 5). All counts are floors (partial recordings). -->
 
 A sink looks like a fountain but is white. It is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
