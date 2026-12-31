@@ -3,7 +3,7 @@
 (function(){
   var D=/*DATA*/null, root=document.getElementById('rolestats'), svg=root.querySelector('svg'), NS='http://www.w3.org/2000/svg';
   var W=640, LW=114, PW=124, GAP=40, X0=LW+8, TOP=74, RH=31, INK='#1a1a1a', ACC='#6b2c2c', MUT='#6b6358', RULE='#d9ccb4';
-  var state={col:'share',dir:-1,mile:'t2000'}, open={};
+  var state={col:'share',dir:-1,mile:'t2000'}, open={Wizard:true,Valkyrie:true};
   function wilson(k,n){if(!n)return [0,0,0];var z=1.96,p=k/n,d=1+z*z/n,c=p+z*z/(2*n),r=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n));return [100*p,100*(c-r)/d,100*(c+r)/d];}
   var CHOICES=D.miles.map(function(m){return {key:'t'+m,label:m.toLocaleString('en-US'),head:'Survives to'};}).concat(D.dlvls.map(function(d){return {key:'d'+d,label:'Dlvl '+d,head:'Reaches'};}));
   function mk(e,parent){
@@ -103,5 +103,13 @@
       a[1].style.display='';a[1].setAttribute('y2',TOP+nvis*RH-12);a[1].setAttribute('x1',c.sx(v));a[1].setAttribute('x2',c.sx(v));a[2].setAttribute('x',c.sx(v));a[2].setAttribute('y',TOP+nvis*RH+10);a[2].textContent='all '+(c.id=='asc'?v.toFixed(1):v.toFixed(0))+'%';});
   }
   render();
+  // Keep the milestone in the printed header when the selector disappears.
+  var saved;
+  window.addEventListener('beforeprint',function(){
+    if(!saved)saved=[state,open];
+    state={col:'share',dir:-1,mile:'t2000'};open={Wizard:true,Valkyrie:true};render();
+    heads.dead.textContent='Alive at turn 2,000';heads.share.textContent='Share of games';
+  });
+  window.addEventListener('afterprint',function(){if(saved){state=saved[0];open=saved[1];saved=null;render();}});
 })();
 </script>

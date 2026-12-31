@@ -9,7 +9,9 @@ Scenes (ttyrec pieces on quadro, built with tools/scene_build.py range mode; fin
 2026-12-26 written for readers: visible text only gives the chart takeaway (rounded from data/pet-accompany.json), the 95% adjacent-trip figure (pet_trip_h), and verified mechanics; cohort sizes, definitions and cut-offs are in the audit comment above.
 -->
 
-About seven in ten ascenders keep a pet with them on the top levels, and more than four in ten still bring one down from Dlvl 5, taming a new pet when the original is lost. Beyond Dlvl 10, three in four ascenders go without a pet, but some keep one to the end: of the games that go below Dlvl 20, about one in twenty still has a pet on the last trip down.
+Lost your pet? Throw a tripe ration to a wild dog or housecat to tame it.
+
+About seven in ten ascenders keep a pet with them on the top levels, and more than four in ten still bring one down from dungeon level 5 (Dlvl 5), taming a new pet when the original is lost. Beyond Dlvl 10, three in four ascenders go without a pet, but some keep one to the end: of the games that go below Dlvl 20, about one in twenty still has a pet on the last trip down.
 
 {{figure:pet-accompany}}
 
@@ -26,6 +28,8 @@ While you are hallucinating, confused or stunned, walking into your pet attacks 
 <!-- 2026-12-29 display.h/uhitm.c: hallucination, confusion and stun skip the Really attack prompt; data/ybccheck-pets.md: rare in human games (one melee pet kill while hallucinating in 1,202 games; 7 melee kills while confused or stunned). -->
 
 ### Use the pet to test for curses
+
+Before you try on a pair of boots, leave them on the floor and watch your dog. If the boots are cursed, you’ll be wearing them until you break the curse.
 
 A pet avoids squares that hold a cursed item. When it has no better square it steps on one anyway and you see "steps reluctantly onto". If it walks over an item with no message, nothing on that square is cursed. A pet also never picks up a cursed item, so anything it carries to you is safe. This does not work on food the pet likes.
 
@@ -47,3 +51,5 @@ Kill the nymph before she wakes. Strong players kill her before she steals in tw
 Gold is different. Strong players get back only about 3 in 10 of the gold a leprechaun takes, however much it was. Keep your gold in a container before you meet one (see [Shops](#shops)).
 
 {{scene:thief-recovery}}
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: dog.c, dothrow.c thitmonst. Taming with tripe. -->

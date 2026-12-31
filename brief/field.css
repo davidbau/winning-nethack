@@ -227,3 +227,28 @@ details.wn,
   padding: 0 2px;
   white-space: nowrap;
 }
+
+@media print {
+  .web-only, #wn-armor-enchanted, #rolestats foreignObject { display: none !important; }
+  #rolestats g { transition: none !important; }
+  #rolestats, #pacechart { break-inside: avoid; break-after: avoid; }
+  .wn.solo { break-inside: avoid; padding-bottom: 6pt; }
+  #looking-and-naming > svg { margin-block: 2pt !important; }
+  #tmaps-end { display: block; break-inside: avoid; }
+  #tmaps-end .tm-bar { display: none; }
+  #tmaps-end .tm-view { overflow: visible; margin: 0; }
+  #tmaps-end pre.tm-frame {
+    border: none; border-radius: 0; box-shadow: none;
+    display: block !important; background: white; color: black; padding: 0;
+    font-size: 6.55pt; line-height: 1.05; overflow: visible;
+  }
+  #tmaps-end pre.tm-frame::before {
+    content: "Mimic of the Mines"; display: block; margin: 4pt 0;
+    font: bold 10pt var(--font-body); color: #672728;
+  }
+  #tmaps-end pre[data-i="1"]::before { content: "Gnome King’s wine cellar"; }
+  #tmaps-end pre[data-i="2"]::before { content: "Catacombs"; }
+  #tmaps-end pre span, #tmaps-end .tm-note span { color: black !important; }
+  #tmaps-end pre span[style*="#67677a"] { color: #858585 !important; }
+  #tmaps-end pre span[style*="#f2e04a"] { outline: 1pt solid black; background: #ffe0a6; print-color-adjust: exact; }
+}

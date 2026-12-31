@@ -2,7 +2,7 @@
 """Build brief/interactive/town-maps.html: tty-style views of the seven Minetown maps
 and three Mines' End maps, one button per map.
 
-Reads NetHack's own level files (dat/minetn-N.lua, dat/minend-N.lua) through
+Reads NetHack's own level files (dat/minetn-N.lua) through
 tools/town_lua.lua (needs `lua`), draws walls with DEC line-drawing characters,
 and adds the monsters you meet on arrival (priest, shopkeepers, watch, gnomes and so on) on
 squares that are not altars, fountains, doors or stairs. Monster squares that the level
@@ -13,7 +13,9 @@ usage: python3 tools/brief_fig_townmaps.py [path/to/nethack-c/upstream/dat]
 import json, os, random, subprocess, sys, html
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-DAT = sys.argv[1] if len(sys.argv) > 1 else '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/dat'
+nethack_root = os.environ.get('NETHACK_ROOT') or os.path.abspath(os.path.join(
+    os.path.dirname(__file__), '../../teleport/maud/nethack-c/upstream'))
+DAT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(nethack_root, 'dat')
 OUT = os.path.join(ROOT, 'brief/interactive/town-maps.html')
 
 GRAY, BROWN, WHITE, RED, CYAN, BLUE, GREEN, YELLOW, MAG, BBLUE = (
@@ -282,32 +284,39 @@ def make_towns():
     return out
 
 def make_ends():
+    """Finished Mines' End levels, including terrain carved after des.map.
+
+    data/mines-end.txt: NetHack 5.0 C harness, NETHACK_SEED 24, 31, 32
+    respectively. Human lawful Valkyrie, #wizlevelport to minend via the
+    menu, mapdump phase mklev. Terrain from levl.typ, floor objects,
+    traps and monsters in display order. Seed 24 reflected vertically
+    to match minend-1.lua. All three trimmed to the nonempty rows, x>=2.
+    S reveals secret doors. Shade solid rock in the diggable eastern
+    part of the wine cellar. Mark every candidate, even under a mimic.
+    """
+    with open(os.path.join(ROOT, 'data/mines-end.txt'), encoding='utf-8') as f:
+        maps = f.read().rstrip().split('\n\n')
+    assert len(maps) == len(ENDS)
+    colors = {**ITEM_COLOR, '=': CYAN, 'G': BROWN, 'h': RED, 'Z': BROWN, 'M': RED,
+              'e': BLUE, 'B': BROWN, 's': MAG, 'S': BROWN, '^': MAG,
+              '{': BLUE, '<': WHITE, '*': CYAN, '░': '#67677a'}
     out = []
-    for title, n in ENDS:
-        L = lua(f'{DAT}/minend-{n}.lua')
-        rnd = random.Random(2000 + n)
-        g = build_map(L, 0, 0)
-        # Mines' End maps draw rock as blank and corridors as dots
-        for f in L['features']:
-            g.put(f['x'], f['y'], '{', BLUE, 1, 'fountain')
-        if n == 3:
-            # the file draws a scaffold that mazewalk later carves into a maze; keep only walls that touch floor
-            keep = {(x, y) for y in range(g.h) for x in range(g.w) if g.kind(x, y) == 'wall' and any(
-                g.kind(x + dx, y + dy) in ('floor', 'door', 'fountain') for dx in (-1, 0, 1) for dy in (-1, 0, 1))}
-            for y in range(g.h):
-                for x in range(g.w):
-                    if g.kind(x, y) == 'wall' and (x, y) not in keep:
-                        g.c[y][x] = None
-        wallify(g)
-        for s in L['stairs']:
-            g.put(s['x'], s['y'], '<' if s['dir'] == 'up' else '>', WHITE, 1, 'stair')
+    for (title, n), level in zip(ENDS, maps):
+        rows = level.splitlines()
+        g = Grid(max(map(len, rows)), len(rows))
+        for y, row in enumerate(rows):
+            for x, ch in enumerate(row):
+                if ch != ' ':
+                    g.put(x, y, ch, colors.get(ch, GRAY), ch in '{<S')
+        # Candidate coordinates in the Lua maps, relative to their up stairs.
         spots = {1: [(8, 16), (13, 7), (21, 8), (41, 14), (50, 4), (50, 16), (66, 1)],
                  2: [(70, 5)], 3: [(1, 15), (68, 6), (1, 13)]}[n]
-        for (x, y) in spots:
+        (sx, sy), = [(row.index('<'), y) for y, row in enumerate(rows) if '<' in row]
+        ax, ay = (42, 8) if n == 3 else (36, 4)
+        for dx, dy in spots:
+            x, y = sx + dx - ax, sy + dy - ay
+            assert rows[y][x] in '·*m^?', (title, x, y, rows[y][x])
             g.put(x, y, '*', YELLOW, 1, 'niche')
-        names = collect_names(L)
-        names = [m for m in names if m in MON][:14]
-        scatter(g, names, rnd, set())
         out.append((title, g))
     return out
 
@@ -405,8 +414,9 @@ def main():
     here = os.path.dirname(OUT)
     town_note = ('<span style="color:#86a6ff">{</span> fountain, _ altar, @ priest, shopkeepers and the watch, + door, and the stock inside the shops. '
                  'Which town you get is random, and cave surrounds it.')
-    end_note = ('<span style="color:#f2e04a">*</span> marks where the luckstone can be: one of seven niches in the first map, the far east chamber in the second, '
-                'one of three spots in the third. The Catacombs fill the gaps with a maze of narrow passages, which is not drawn.')
+    end_note = ('Each highlighted <span style="color:#f2e04a">*</span> marks a possible luckstone. '
+                'S marks a secret door, ^ a trap. The shaded rock around the wine cellar’s gems can be dug out. '
+                'NetHack can flip these maps and carves a fresh maze in the Catacombs each game.')
     open(os.path.join(here, 'town-maps.html'), 'w').write(CSS + widget('tmaps-town', 'Minetown maps', towns, town_note) + JS)
     open(os.path.join(here, 'end-maps.html'), 'w').write(widget('tmaps-end', 'Mines’ End maps', ends, end_note))
     lg = make_ludios()

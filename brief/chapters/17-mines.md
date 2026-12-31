@@ -24,7 +24,7 @@ Take a pick-axe from a dwarf, buy protection in Minetown, and take the luckstone
 
 ### The Mines branch: a second staircase on Dlvl 2 to 4 {#the-branch}
 
-A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, they are peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
+A second down staircase on Dlvl 2, 3 or 4 leads into the Mines: eight or nine cave levels with no rooms. Minetown is the third or fourth of them (Dlvl 5 to 8) and Mines' End is the last (Dlvl 10 to 13). The ordinary levels hold gnomes, gnome lords and dwarves, plus the odd hobbit or dwarf lord. Hill orcs live only in Orcish Town. If you are a gnome or a dwarf, the gnomes and dwarves are generally peaceful, and killing a peaceful costs Luck and alignment. Anyone else faces crowded levels.
 
 ### A pick-axe from the dwarves {#a-pickaxe-from-the-dwarves}
 
@@ -38,7 +38,9 @@ Digging is slow, but dwarvish heroes dig twice as fast.
 
 You cannot dig down on the Sokoban entry level, in the Quest, the Wizard's Tower, Vlad's Tower, the Valley, the Sanctum, the Planes, the Castle or Mines' End. Sokoban walls are undiggable on every level, and so are the Castle's.
 
-A shopkeeper will not let you in with a pick-axe or mattock: leave it outside. Minetown's watchmen warn you once when you dig a wall, door, tree or fountain and arrest you on the next try; a zapped wand of digging gets no warning. When one turns hostile they all do.
+Leave your pick-axe or mattock outside the shop. The shopkeeper won’t let you in with it.
+
+In Minetown, dig into a wall, door, tree or fountain and the watch will warn you once. Try again and you’re under arrest. Zap a wand of digging and you get no warning. (When one watchman turns hostile they all do.)
 
 ### Minetown variants, shops and temple {#minetown}
 
@@ -64,34 +66,45 @@ Dipping in a fountain in town draws the watch. A dip dries a fountain 1 time in 
 
 ### Protection from the priest
 
-A priestess offers two prices, 2,024 or 4,048. The hero pays 4,048. “Thou hast been rewarded for thy devotion.” Next time the hero can only afford the lower price. “Thou art indeed a pious individual.” Then comes a blessing.
+A temple priest can lower your armor class in return for a donation. Buy three points of protection at AC 0 and your AC drops to −3. You keep those three points even when you take off your armor.
 
-Which payment improved AC? Only the first. The second bought temporary clairvoyance.
+**Stand beside a peaceful priest in the temple and type `#chat`.** A priest of another god will do. When the priest asks how much you’ll give, **pay the higher of the two suggested amounts.**
 
-**Type the higher quote.** Any peaceful temple priest can sell protection, even one who serves another god. The first grant is worth 2 to 4 points of AC. A large payment can buy several rolls. Gains slow down at nine points. “Thy selfless generosity is deeply appreciated” does not promise a gain.
+You can buy protection again. Watch what happened when one hero paid the same priestess twice.
 
-Do not give much more than the priest asks. Pay about three times the lower quote and you have gone past the price of protection, so the priest gives you **no AC at all**. And if you pray too soon afterward, you can lose every point of protection you’ve bought.
+- **2,024 or 4,048?** The hero paid 4,048. “Thou hast been rewarded for thy devotion.” Check your AC when you see that message. The first grant lowers it by 2 to 4 points. A large payment can buy several grants at once.
+- **2,387 or 4,774?** With only 4,231 left, the hero paid 2,387. “Thou art indeed a pious individual.” That blessing gives you a glimpse of the surrounding map from time to time. Your AC stays the same.
+
+Don’t round up too far. At three times the lower quote (6,072 for the first offer), you get no protection at all. “Thy selfless generosity is deeply appreciated” means your AC didn’t budge.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 priest.c priest_talk (635–725) displays X and 2X. Only offers from 2X inclusive to 3X exclusive reach the protection loop. Use the displayed X, which includes the loose-gold multiplier. do_wear.c find_ac subtracts u.ublessed. Outside Gehennom, pray.c prayer_done type 0 calls gods_upset then angrygods, which zeros u.ublessed before rolling punishment. A prayer that merely fails to fix a minor trouble is different.
 Cross-check: Companion 3b089ac, Divine Relations, lines 4669 and 4807. -->
 
-Check your purse before you chat. The priest counts loose gold. The higher quote starts at 300 to 500 gold per experience level reached and can scale up with the cash you show. Offering nothing, even by pressing Escape, makes that priest more expensive next time.
+Take the gold out of your bag before you chat. The higher price starts at 300 to 500 gold per experience level you’ve reached. Show more gold and the priest may ask for more. Offering nothing, even by pressing Escape, makes the next visit more expensive.
 
-Three in four strong players buy protection on a later visit, not their first. They return a median of about 6,500 turns after first arriving in Minetown, at about experience level 9. Their gold is mostly ordinary: 37% floor piles, 22% monster drops, 13% gems sold to shopkeepers and 15% from a vault. They wait for the gold, not for the level.
+Short of gold when you reach Minetown? Three in four strong players who buy protection wait for a return trip, usually about 6,500 turns later, around experience level 9.
+
+Of 383 winners, 333 finished with protection. Half of those had nine points or more. Beyond nine, you can pay the higher price many times without gaining another point.
+
+**Mind your prayer timing.** Anger your god by praying too soon and you can lose every point.
 
 <!-- 2026-12-30 data/digtool-summary.md (tools/digtool_scan.py; 94 strong games recorded from the start: 82% have a digging tool by turn 5,000, 45% of those picked up in the Mines, 56% of Mines pick-ups on Mines level 1 and 24% on level 2, 10% Archeologist starts, wands about 22%). data/ordering-summary.md section 1 (43 strong games where the first purchase is seen from the start: 26% bought on the first Minetown visit, 74% on a later visit; median 6,500 turns after first arrival, quartiles 1,000 to 14,200; XL 9). data/protgold-summary.md (tools/protgold_scan.py, 42 games: floor gold 37%, monster drops 22%, vault 15%, selling 13%; gold first covers the price at about XL 9, a median 717 turns before the offer: they wait for gold). -->
 
 ### Mines' End: where the luckstone hides {#mines-end}
 
-Three layouts; the luckstone is in a different place in each:
+Kick each gray stone with `^D` toward open floor. If it won’t budge, leave it. A cursed loadstone is heavy enough to stop you and you can’t drop it.
 
-- Mimic of the Mines: the luckstone is in one of seven niches, some behind locked secret doors, among gems and rubies. Four other niches hold a mimic posing as a luckstone, a loadstone, a flint stone or a touchstone, and one niche holds a real loadstone.
-- Gnome King's wine cellar: the luckstone is in the gem-filled chamber at the far east end. Potions of booze and object detection are stored in the west.
-- Catacombs: magic mapping fails here. The luckstone is at one of three fixed spots, chosen at random; its square, like the flint stone's, holds a level teleporter. Expect scrolls, spellbooks and gems.
+- **Mimic of the Mines.** Search the walls for secret doors. Of seven niches, one holds the luckstone, four hide mimics and one holds a real loadstone.
+- **Gnome King’s wine cellar.** Dig through the rock to the four squares full of gems. In the layout shown, head east. The wine is in the west.
+- **Catacombs.** Magic mapping fails here. Check the three marked spots. Both the luckstone and the flint sit on level teleporters.
 
 {{html:end-maps}}
 
-Kick a gray stone across open floor before you risk picking it up.
-
 <!-- 2026-12-27 revision: data/protbuy-spotcheck.txt lines 12–22 and priest.c 632–712. Two actual transactions at XL 11. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: cmd.c chat, priest.c priest_talk. Protection purchase. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: priest.c priest_talk, do_wear.c find_ac. data/protbuy-summary.md, 333/383 winners retained protection, median nine among holders. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: minend-2.lua non_diggable bounds, minend-3.lua mazewalk. Complete levels in data/mines-end.txt. -->

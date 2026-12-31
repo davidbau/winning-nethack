@@ -47,6 +47,8 @@ def summary(key, title, views, sort, caption, rows):
                     f'<b>{value}</b></span>')
     if key == 'water':       # shown open: no collapsed headline
         return (f'<div class="wn solo" id="wn-{key}"><div class="title">{title}</div>'
+                '<div class="print-only">' + ''.join(bars) +
+                '<span class="key">Median scrolls blessed with one bottle of holy water.</span></div>'
                 '<div class="panel">Enable JavaScript to explore individual items.</div></div>')
     return (f'<details class="wn" id="wn-{key}"><summary>'
             f'<span class="title">{title}<small></small></span>'
@@ -75,7 +77,7 @@ FIGURES = {
     'ink': summary('ink', 'Which scrolls do winners try to write?', 'marker', 'Events',
                    'Requests · Some fail or are cancelled.', top('marker', 1)),
     'saber': summary('saber', 'What goes in the other hand?', 'pair weapon armor', 'Share',
-                     'Of 147 dual wielders · Open for the 107 saber pairings.', shares('offhand')),
+                     'Off-hand weapons of 147 winners fighting with two weapons.', shares('offhand')),
     'spell': summary('spell', 'Which spells are ready to cast?', 'ready cast learn refresh list gone',
                      'Share of wins', 'At ascension · Remembered with at most 30% failure.',
                      [(r[0], 100*r[2]/383, f'{r[2]/383:.0%}')

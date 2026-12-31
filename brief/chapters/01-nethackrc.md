@@ -40,7 +40,7 @@ The file makes many choices for you. Change them to suit your style.
 
 Press `@` to toggle autopickup. With good nethackrc settings, this will scoop up light, useful items as you walk. Two things are worth leaving underfoot. About a quarter of ascenders set autopickup exceptions, against 6% of ordinary players.
 
-**Scare monster scrolls.** Stand on one to keep many monsters at bay. Unlike [Elbereth](#attacking-from-elbereth-erases-it), it works in Gehennom and never scuffs. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
+**Scare monster scrolls.** Stand on one to keep many monsters at bay. It works even in Gehennom, where writing [Elbereth](#attacking-from-elbereth-erases-it) on the floor won’t scare anything. The danger comes when you pick it up. A cursed scroll crumbles immediately, an uncursed one on the second pickup, a blessed one on the third. Carry it in a bag so you do not drop it by mistake.
 
 **Gray stones.** Kick one toward open floor with `^D` before you pick it up. Hear “Thump!”? Leave it alone. A loadstone usually stays put, though a hard kick on ice can move one. A cursed loadstone weighs 500 and you can’t drop it.
 
@@ -70,7 +70,7 @@ Call a **kind of object** “healing?” and the name follows every bottle of th
 
 Press `x` to swap primary and alternate weapons at no cost to your turn; strong players use it to switch between a melee weapon and a bow or a silver weapon. A typical ascender uses `x` four times as often as an ordinary player. You can set the alternate based on what you think you will need next: a silver weapon if facing a werecreature, or a bow before you fire.
 
-`#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. It costs to-hit (minus 9 unskilled down to minus 3 at Expert), so train it with `#enhance` first. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
+`#twoweapon` (`X`) fights with both weapons at once, a specialty for some roles. Only seven can get good at it: Rogues and Samurai reach Expert, Knights, Tourists and Valkyries Skilled, Archeologists and Barbarians Basic. You take a penalty to hit, from −9 at Unskilled to −3 at Expert. Practice on easy monsters, then use `#enhance` to raise the skill. Both weapons must be one-handed melee weapons (a pick-axe counts, a bow or darts do not), you cannot wear a shield, and the second weapon cannot be an artifact or cursed. Starting can cost a turn unless your Dexterity is high.
 
 ### Fire: `f` {#fire}
 
@@ -89,3 +89,5 @@ Mechanics checked in 5.0 source:
 - m/M o/O d/D x/X a/A and z/Z are sorted by distance from the hero (getpos.c gather_locs, cmp_coord_distu); m skips remembered unseen monsters and warning glyphs (gather_locs_interesting GLOC_MONS).
 - Travel (cmd.c dotravel, dotravel_target): up to max(COLNO, ROWNO) = 80 moves per command, nopick set so nothing is picked up on the way, interrupted like a run; farlook (pager.c dolook) returns ECMD_OK, so it takes no time.
 -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: weapon.c use_skill, uhitm.c, cmd.c. Practice precedes advancement. -->

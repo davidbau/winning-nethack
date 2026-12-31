@@ -20,7 +20,7 @@ TODO-data: which escape items still work while carrying the Amulet beyond the tw
 
 *Most games that reached the Astral Plane ascended; of those that did not, the killer is most often one of the Riders.*
 
-Save a charge in the Bell of Opening. Ring it on one particular square of the last floor of Gehennom before the Sanctum.
+At the bottom of Gehennom you’ll run out of stairs. You have to make the last flight yourself. Save a charge in the Bell of Opening.
 
 ### Find the vibrating square {#what-the-game-does-to-you-1}
 
@@ -36,7 +36,7 @@ Stand on that square with the Bell, the Candelabrum and the Book of the Dead out
 
 A cursed Book gives only scrambled runes. It is cursed about 3% of the time, so check before you carry it down.
 
-The invocation opens a way down to Moloch’s temple in the Sanctum. Expect the Wizard to interfere within 12 turns. Kill the high priest and take the Amulet of Yendor. The first time you pick it up, you get a wish.
+The invocation opens a way down to Moloch’s temple in the Sanctum. Expect the Wizard to interfere within 12 turns. Look for a rectangular room with no visible entrance. Search its walls for a secret door. Inside, kill the high priest and take the Amulet of Yendor. The first time you pick it up, you get a wish.
 
 **Cast before you pick it up.** Once you carry the Amulet, even a 10 Pw spell can fail for lack of power when you have 20. The Amulet drains 1 to 20 Pw first. If that leaves you short, you lose the turn too. Budget 30 Pw to cover both costs.
 
@@ -48,7 +48,7 @@ Climb back to the first level of the Dungeons of Doom. The Amulet blocks level t
 
 ### Finding the portals
 
-Each elemental plane has a magic portal to the next. A portal counts as a trap. A **cursed scroll of gold detection** reveals traps disguised as gold. An uncursed one read while confused detects traps too. Bring several scrolls and note the locations before dismissing the map. You can’t teleport on these planes.
+Each elemental plane has a magic portal to the next. A portal counts as a trap. A **cursed scroll of gold detection** reveals traps disguised as gold. An uncursed one read while confused detects traps too. Drink uncursed booze to get confused, read the scroll, then [apply your horn](#cures) to clear your head. Bring several scrolls and note the locations before dismissing the map. You can’t teleport on these planes.
 
 Out of scrolls? **Wield or wear the Amulet.** “Warm” puts the portal within 12 squares in a straight line, “very warm” within eight and “hot” within three. Silence tells you little. The game checks only one turn in 15 on average.
 
@@ -57,7 +57,7 @@ allmain.c calls amulet each turn with the Amulet. wizard.c amulet checks the nec
 Cross-check: Companion 3b089ac, lines 9946–9958. -->
 
 - **Earth.** Dig through the rock from the lower right. You can’t dig down.
-- **Air.** Expect the wind to push you off course.
+- **Air.** Fly or levitate. On foot, three attempts to move in four get you nowhere.
 - **Fire.** Check fire resistance before crossing the lava fields.
 - **Water.** You start in a bubble on the left. The portal moves with a bubble on the right. Watch for [eels](#wishes-and-genocide).
 
@@ -66,6 +66,8 @@ Cross-check: Companion 3b089ac, lines 9946–9958. -->
 ### Expect about 2,100 turns to Astral, then about 120 more {#what-the-numbers-say-2}
 
 The trip from the Amulet to Astral takes about 2,100 turns. After that the median winner needs just 120 more.
+
+On Astral the three Riders stand between you and the altars. A [wand of death](#wand-of-death) can kill Famine or Pestilence, but it heals Death. Keep moving after a kill. The Riders come back to life.
 
 Death can drain maximum HP even through magic resistance. Each hit from Pestilence gives you a deadly illness. Apply a non-cursed unicorn horn, or quaff a non-cursed potion of extra healing or full healing. Each hit from Famine costs 40 to 79 nutrition. Keep a stack of K-rations (one turn each to eat) or lembas wafers (two turns) where you can grab them.
 
@@ -92,3 +94,7 @@ One in six heroes who reached Astral still missed ascension. Take one last look.
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
 
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: dat/sanctum.lua secret temple door, potion.c peffect_booze, read.c gold detection, mkobj.c rider_revival_time, zap.c ZT_DEATH. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: hack.c air movement. -->

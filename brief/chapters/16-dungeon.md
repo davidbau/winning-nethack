@@ -22,7 +22,7 @@ The Dungeons of Doom go down 25 to 29 levels to the Castle. Below it is Gehennom
 
 The Gnomish Mines is the first branch you meet: a second down staircase on Dlvl 2, 3 or 4. The Oracle is on Dlvl 5 to 9. You enter Sokoban by a second up staircase on the level just below the Oracle. Both branches pay out early (Minetown's shops and temple, the Mines' End luckstone, the Sokoban prize), and neither is on the way to Medusa.
 
-The map above also shows the branches you do not have to visit. The Quest portal level is Dlvl 11 to 16. You reach Fort Ludios by a magic portal inside a vault somewhere from Dlvl 11 down to Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
+You can skip the Mines, Sokoban and Fort Ludios. You’ll need the Bell of Opening from [the Quest](#quest) and the Candelabrum from [Vlad’s Tower](#gehennom) to open the way to the Amulet. The Quest portal level is Dlvl 11 to 16. If Fort Ludios exists, its portal is in a vault between Dlvl 11 and the level above Medusa. The Big Room, when it exists, is on Dlvl 10 to 12.
 
 ### Mines first, Sokoban later, Mines later again {#how-ascenders-move-between-branches}
 
@@ -50,3 +50,5 @@ Each search finds a hidden door or passage next to you about one time in seven. 
 On Dlvl 1 and 2 the doors and corridors between the stairs are never hidden. Only dead-end closets are. A scuffed engraving reading "ad aerarium" marks a closet with a teleport trap into the vault: search there.
 
 <!-- 2026-12-29 data/ybccheck-search.md (tools/ybccheck_search.py; 546 strong games, 298 ordinary): dosearch0 chance 1/7 per hidden square at Luck 0 and +-1 (15 searches miss 9.9%, 30 miss 1.0%); Luck +2..+4 28%, +5..+7 42%, -2 or worse 0.4%; lenses 1/5; room doors secret only past depth 2 (1 in 8), corridor squares 1 in 100; closets/niches at any depth; strong players' successful searches found it within 15 counted turns 94% of the time (30 turns 98.5%); among spots that found nothing 43 to 47% of strong players' ran past 30 turns; 'ad aerarium' followed by a find within one square in 69% of sightings. Ordinary players put about 42 search turns per 1,000 into Dlvl 1-2, strong players about 13: not stated in prose. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: dat/dungeon.lua, pray.c and quest.c. Branch goals. -->

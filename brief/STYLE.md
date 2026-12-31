@@ -23,7 +23,7 @@ do, why it works, and what to do differently tomorrow. Each chapter is rewritten
   where the contrast helps; prefer "strong players" or just the behaviour.
 - Labels such as (GOOD)/(BAD), em-dashes (use a colon or a period), stock words ("load-bearing", "notably", "crucially").
 
-- Scenes show every changed screen in the web view, one frame per keystroke or turn, with a lead-in that sets the scene and the result at the end. Only the print version picks one or two frames (`paper` entries in tools/brief_assemble.py). Scene sources keep full frames; the page packs them (tools/scene_pack.py).
+- Scenes show every changed screen in the web view, one frame per keystroke or turn, with a lead-in that sets the scene and the result at the end. For print, tools/scene_print.py selects map details or short message excerpts, or omits the scene. Scene sources keep full frames; the page packs them (tools/scene_pack.py).
 
 ## Voice
 Plain, terse, concrete English. Short paragraphs. Active voice; "you". Understated, no dramatic metaphors. Where the book
@@ -40,12 +40,10 @@ NetHack 5.0 rules; do not add mechanics you have not verified in the C source (n
   polypiling-and-the-other-pipelines, quest, wishes-and-genocide, medusa, castle, gehennom, invocation-and-planes,
   fountains-and-sinks, how-to-read-the-numbers, armor-and-enchantment. Also keep internal `](#...)` links valid
   (grep all brief/chapters for `](#` and check the targets).
-- The audit comments and TODO-data comments at the top and bottom (append a line "2026-12-26 rewritten for readers: ..."
-  noting what you cut from the visible text).
+- The audit comments and TODO-data comments at the top and bottom (date new notes and cite the relevant source).
 - Facts: do not change a fact or number without checking it against the audit comment or the data summary it came from.
   If a number is shaky, drop the sentence from the visible text rather than hedging it.
-- The chapter's length should drop by about a third. Shorter is better if it keeps the advice.
 
-## Output
-Edit the chapter file(s) in place under brief/chapters/. Touch no other file. Do not commit. Report in under 150 words:
-what you cut, what you led with, any claim you dropped as unverified, any heading id you had to add.
+## Checking an edit
+
+Edit the source in `brief/chapters/`. Run `bash build.sh` and `python3 -B tools/check_winning.py` from the repository root. Check figures and terminal scenes in both the browser and the [print edition](../README.md#print-edition).

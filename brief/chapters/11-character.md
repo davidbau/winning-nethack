@@ -21,14 +21,16 @@ The two most popular roles sit near opposite ends of the difficulty scale. Valky
 
 {{html:role-stats}}
 
-*Among games that reached turn 100.*
+*Games that reached turn 100. The rows under Wizard and Valkyrie break down those roles by race.*
 
 ### Watch your armor class, not your level {#pacing-character-growth}
 
 {{html:pace}}
 
-*Typical character, ascenders against everyone else. Median across players; the band is the middle half. Dotted where fewer than ten players contribute.*
+*At experience level 10, the median AC is −9.5 for winners and 0 for average play. The bands show the middle half of players. Dotted lines mark levels with fewer than ten players.*
 
-Watch the armor class. Winners and ordinary players gain experience and descend at much the same pace. Around experience level 7, the typical ordinary player’s armor stalls near AC 0. Winners keep improving by about two points per level. Aim for **AC −10** and keep going.
+Lower armor class (AC) makes you harder to hit. Below zero it also takes some of the damage out of blows that land. Winners and ordinary players gain experience and descend at much the same pace. Around experience level 7, the typical ordinary player’s armor stalls near AC 0. Winners keep improving by about two points per level. Aim for **AC −10** and keep going.
 
-To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they bless scrolls of enchant armor with holy water and read them one piece at a time, pay temple priests for protection, and wear dragon scale mail, which a quarter of them have by XL 8, often the first object that they wish for.
+To improve AC, strong players fill every armor slot early: by turn 3,000 most wear body armor and boots, while half of average players have no boots yet. Later they bless scrolls of enchant armor with holy water and read them one piece at a time, pay temple priests for [protection](#protection-from-the-priest) that lowers AC even in your shirtsleeves, and wear dragon scale mail, which a quarter of them have by experience level 8 (XL 8), often the first object that they wish for.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: mhitu.c mattacku, hitmu. AC below zero and melee damage. -->

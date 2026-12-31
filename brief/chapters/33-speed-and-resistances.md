@@ -17,7 +17,7 @@
 
 {{figure:kit-properties}}
 
-*Ascenders end with speed, magic resistance and free action far more often than near-ascenders do. Reflection almost everyone has. Dot: median turn it first appears; bar: the middle half of games.*
+*Ascenders end with speed, magic resistance and free action far more often than near-ascenders do. Reflection is common in both groups. Dot: median turn it first appears; bar: the middle half of games.*
 
 By the end, 98% of ascenders are very fast, 98% have magic resistance, 83% have reflection and 75% have free action. Near-ascenders: 59%, 75%, 78% and 35%. The set arrives in the middle game, between turns 14,000 and 28,000, before the Castle and Gehennom ask for it.
 
@@ -29,9 +29,9 @@ Very fast comes from speed boots (often the first special piece an ascender puts
 
 ### Get magic resistance before Gehennom {#magic-resistance}
 
-Get it before Gehennom. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
+A reflected death ray goes back the way it came. Magic resistance saves you even when there’s no ray to reflect. It stops the wand of death and the touch of death that liches cast, and blunts magic missile, striking and the monster spells that destroy your armor, stun, weaken or confuse you. Sources are a cloak of magic resistance (Wizards start with one), gray dragon scale mail, and for Wizards the Eye of the Aethiopica from their quest.
 
-It also blocks teleportation and polymorph traps: take the item off before you step on one. Gray dragon scale mail is the second most common first wish, after silver: see [Wishes and genocide](#wishes-and-genocide).
+Magic resistance also blocks teleportation and polymorph traps. To use one on purpose, first take off the gear that gives you resistance. Gray dragon scale mail is the second most common first wish, after silver: see [Wishes and genocide](#wishes-and-genocide).
 
 ### Reflection: scale mail, amulet or shield {#reflection}
 
@@ -40,3 +40,5 @@ The usual sources are silver dragon scale mail, an amulet of reflection and a sh
 ### Free action: hit floating eyes safely {#free-action}
 
 With a ring of free action or orange dragon scale mail, you can hit a floating eye without freezing in place. The same protection works against a gelatinous cube’s paralysis, chest paralysis traps, potions of paralysis or sleeping and a monster’s paralysis spell.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: zap.c death ray, monmove.c and mhitu.c. Reflection and resistance. -->

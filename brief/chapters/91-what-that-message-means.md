@@ -10,7 +10,9 @@
 - Not claimed: that every message in the game is here. Item names, monster names and numbers are matched as any words.
 -->
 
+::: {.web-only}
 Type a sound, a glow or a feeling, or part of one, and the lookup gives the meaning and what to check next. Item names can be left out: `Your armor glows silver` finds every armor.
+:::
 
 {{html:message-lookup}}
 
@@ -19,9 +21,11 @@ Type a sound, a glow or a feeling, or part of one, and the lookup gives the mean
 If you see one of these, act on the first warning. [Check prayer safety](#prayer-and-elbereth) before relying on your god.
 
 <!-- top-list-hand-edited:start -->
-- *You are slowing down.* You are turning to stone. Eat a lizard corpse now. If you have none, try an acidic corpse, a potion of acid or a safe prayer.
+- *You are slowing down.* You are turning to stone. Eat a [lizard corpse](#cures) now. If you have none, try an acidic corpse, a potion of acid or a safe prayer.
 - *You are turning a little green.* You are turning into green slime. Burn it off now. With fire resistance, zap a wand of fire at yourself. Without resistance the blast can kill you. A safe prayer can also cure sliming outside Gehennom.
-- *You feel deathly sick.* You have a fatal illness or food poisoning. Drink a non-cursed potion of extra healing or full healing, or apply a non-cursed unicorn horn. If you’re still sick, try again immediately.
+- *You feel deathly sick.* You have a fatal illness or food poisoning. Drink a non-cursed potion of extra healing or full healing, or apply a non-cursed unicorn horn. Check the status line. If you’re still sick, try again immediately.
 - *Your neck is becoming constricted.* You are strangling. Remove the amulet now. If it’s cursed, read a non-cursed scroll of remove curse while clearheaded, then take it off. A safe prayer can also save you.
 
 <!-- top-list-hand-edited:end -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: timeout.c stoned_dialogue, eat.c and potion.c cures. Added links to remedies. -->

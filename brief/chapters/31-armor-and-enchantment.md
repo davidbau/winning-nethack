@@ -27,13 +27,13 @@ You are wearing mithril over a Hawaiian shirt. Which piece deserves your first s
 
 Every other piece of starting armor gets replaced sooner or later: leather gives way to mithril, and mithril to dragon scales. A Tourist's Hawaiian shirt is never replaced, because it can be worn underneath any other armor. Most Tourists ascend in a Hawaiian shirt at +4 or better.
 
-**Enchant the shirt.** When you trade mithril for dragon scale mail, the shirt stays on underneath. A T-shirt works just as well.
+**Enchant the shirt.** Each +1 lowers your AC by one, just as it would on the mail. A T-shirt works just as well.
+
+The scroll picks a piece you’re wearing. It can’t reach the shirt under your mithril, and even with the mithril off it might pick your boots. Get somewhere safe, strip down to the shirt and read the scroll.
 
 Of 54 scrolls winners read on body armor, 53 went to dragon scale mail. The exception? Cursed banded mail. The scroll let the wearer take it off.
 
 A +4 helm of brilliance gives you four points of Intelligence **and** four of Wisdom while you wear it, up to 25 in each. Gauntlets of dexterity do the same for Dexterity. Speed boots and a cloak of magic resistance are good early investments too.
-
-One hero accounted for 15 of the 44 helm of brilliance enchantments.
 
 <!-- 2026-12-28 armor that ends up enchanted: tools/brief_fig_armor_enchanted.py reads data/armor-worn-lines.txt (end-of-game worn lines from 1,001 dumplogs, 408 of the 410 ascensions on the server list on 2026-12-28 plus near-ascenders) and data/armor-ledger.json (worn pieces seen in recordings); 1,139 games, data/armor-enchanted.json. Per game and armor type: worn = in the end inventory or a kept piece in the ledger; enchanted = +2 or better at the end or at last sight, or seen rising in one wearing. A +1 test would count found armor (about one piece in ten is generated enchanted). Types with 15+ games and 25%+ enchanted are drawn (4+ before 2026-12-28 evening; dropped for thin evidence: dented pot, banded mail). Shuffled appearances (padded gloves, fencing gloves, combat boots, hiking, snow, mud, buckled and riding boots, plumed, etched, crested and visored helmets, old and riding gloves) are dropped; fixed unidentified names are merged (leather hat to elven leather helm, hard shoes to iron shoes, jackboots to high boots, iron skull cap to orcish helm, hard hat to dwarvish iron helm, walking shoes to low boots). The ledger lumps both mithril coats, so mithril comes from dumplogs only. Games with a ledger and no dumplog, and dumplog games with no ledger, each contribute what they have. Below the line (4+ games): kicking boots 24%, helmet 22%, leather armor 21%, dwarvish mithril-coat 15%, iron shoes 11%. Dented pot (6 games) is a real helm. -->
 
@@ -70,10 +70,14 @@ To rustproof armor, read a non-cursed scroll of enchant armor while confused, or
 ### Test cheap armor before you wear it
 
 <!-- 2026-12-29 replaced 'About 2 to 3% of untested pieces ... turned out cursed': that figure (11 of 506, 16 of 509) counted only pieces whose curse had already shown in the log. mkobj.c: about 15.6% of random armor generated cursed (12.3% ordinary types, about 90% fumble boots, levitation boots, gauntlets of fumbling, helm of opposite alignment); random boots 27%; 74% of cursed pieces also have a minus sign. Untested pieces showed a minus on 3.0% (ascenders) and 5.5% (near-ascenders): data/ybccheck-items.md. The agent figure of about 10% (173 of 1,735) sits between. -->
-About one random armor piece in six is cursed, and boots of unknown kind one in four. Most cursed pieces also have a minus sign. Strong players who wore floor pieces untested still found one in twenty or so cursed in plain sight. Drop it on an altar first, or let the pet walk over it: a pet avoids stepping on a cursed object, and when it does you see "steps reluctantly onto". To uncurse armor you have, read a scroll of remove curse with it still on: an uncursed scroll frees everything you wear, so stripping first gains nothing. Strong players rarely bless the scroll or dip armor in [holy water](#holy-water) first.
+About one piece of armor in six is cursed. For unidentified boots the odds are one in four. Drop the piece on an altar or watch your pet walk over it. “Steps reluctantly” warns of a curse.
+
+**Leave your armor on.** An uncursed scroll of remove curse frees everything you’re wearing. Strong players used remove curse 429 times. Only ten times had they taken off three or more pieces in the previous 20 turns.
 
 <!-- 2026-12-29 data/uncurse-summary.md (tools/uncurse_scan.py; 463 strong games, 298 ordinary): remove curse read in 33% of strong games vs 7%; scroll dipped to bless first 11%; armor dipped for uncurse 3% vs 2%, to bless 7%; take-off within 20 turns of a read 9% of reads, AC under 10 at 428 of 429 unconfused strong reads; first cure after a curse was found: 18 plain read, 14 holy water dip, 6 prayer, 4 blessed-first read. read.c seffect_remove_curse: uncursed scroll uncurses worn and wielded items, blessed the whole pack. -->
 
-Ascenders buy little armor and keep few of the pieces. They sell more: orcish helms, iron shoes and dwarvish cloaks out of the Mines. Trying a piece on and taking it off again is the normal routine.
-
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: do_wear.c some_armor and find_ac, read.c seffect_enchant_armor. Covered shirts cannot be selected. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: data/uncurse-summary.md §3. 10/429 unconfused noncursed reads with at least three take-off messages in the preceding 20 turns. An earlier dip need not have blessed this scroll. -->

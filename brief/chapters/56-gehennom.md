@@ -27,11 +27,11 @@ LEFT OUT as unverified: whether level teleport is faster in turns than stairs af
 
 ### Expect about 14,000 turns from the Valley to the invocation {#what-gehennom-does-to-you}
 
-Gehennom is the long middle of the game: about fourteen thousand turns for the median ascender between the Valley and the invocation. The median ascender enters the Valley around turn 37,000.
+The Valley of the Dead is the first level of Gehennom. At the bottom you’ll need the Bell, the Candelabrum and the Book of the Dead for the *invocation*, the ritual that opens the way to the Amulet. Winners typically reach the Valley around turn 37,000 and perform the ritual about 14,000 turns later.
 
 A fire trap can take points off your maximum HP. Fire resistance protects your maximum and cuts the blast to at most one point.
 
-Demons summon help. While a demon lord or prince is on the level you can’t count on teleportation. In the Valley it never works. [Set aside a bribe](#bribing-a-demon-prince) before you meet Asmodeus.
+Demons summon help. While a demon lord or prince is on the level you can’t count on teleportation. In the Valley you can’t teleport at all. [Set aside a bribe](#bribing-a-demon-prince) before you meet Asmodeus.
 
 You can dig down on every Gehennom level except the Valley, the Wizard's and Vlad's tower levels, the level with the vibrating square, and the Sanctum. Bring a pick-axe or a wand of digging for the mazes, and a way over lava.
 
@@ -39,7 +39,9 @@ Keep some gold **outside your bag** for Geryon, Dispater, Baalzebub and Asmodeus
 
 **Visit Vlad before you kill the Wizard.** Look for stairs leading up to Vlad’s tower on the ninth through thirteenth levels of Gehennom, counting the Valley as the first. Get the Candelabrum and search the chests for candles. You need seven. Apply the candles with `a` to attach them. Save the flame for the [vibrating square](#what-the-game-does-to-you-1).
 
-The way into the Wizard’s tower is a magic portal in the upper left of one of the fake Wizard levels. It puts you on the bottom floor. Climb to the top for the Book of the Dead. Leave this errand until last.
+Near the bottom of Gehennom, look for a tiny tower surrounded by a moat. There are two, on different levels, and they look alike. One has a portal on its center square that takes you to the foot of the Wizard’s Tower. If you step there and nothing happens, try the other one.
+
+Climb to the top for the Book of the Dead. I’d find the [vibrating square](#what-the-game-does-to-you-1) first, so you can go straight there with the Book.
 
 Once you kill the Wizard, random monsters appear twice as often. He can curse your gear, summon monsters, wake them up or come back himself. After the first interruption, expect another every 50 to 249 turns. The invocation starts the harassment even if you’ve spared him.
 
@@ -52,3 +54,5 @@ The danger lasts all the way down. Before the invocation, heroes died to cockatr
 Ascenders killed the named demons more often than near-ascenders did: Juiblex, Orcus, Baalzebub, Asmodeus and Yeenoghu. Stairs were the usual way down for both; ascenders used level teleport a little more.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: dat/fakewiz1.lua, fakewiz2.lua and dungeon.lua. Portal (4,4) is relative to the centered 9 by 9 map. -->

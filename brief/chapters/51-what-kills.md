@@ -27,7 +27,9 @@ Of every hundred heroes who enter the Mines, 46 die there. Among all games lasti
 
 {{figure:killers-stage}}
 
-The dangers change as you descend. Heroes who die below Medusa are typically experience level 13. On the planes, they are level 22.
+For comparison, your normal speed is 12. A monster with speed 18 gets three moves for every two of yours.
+
+The typical hero who dies below Medusa has reached experience level 13. For deaths on the Planes, the typical level is 22.
 
 **Dlvl 1 to 4: giant bat, small mimic, rothe, hobbit, homunculus.** The bat has speed 22 and the rothe three attacks, so do not try to run: fight in a corridor beside your pet, or engrave [Elbereth](#prayer-and-elbereth). A mimic has speed 3, so walk away from it. In a shop, a `]` ("strange object" on a farlook) is a mimic. A homunculus bite can put you to sleep unless you resist sleep.
 
@@ -35,14 +37,16 @@ The dangers change as you descend. Heroes who die below Medusa are typically exp
 
 **Sokoban and Dlvl 5 to 9: rothe, giant ant, soldier ant, leocrotta, giant bat.** Same answer for the speed-18 ones: Elbereth, since none of them is human or a minotaur.
 
-**Dlvl 10 to 14: cockatrice, leocrotta, owlbear, troll, invisible stalker.** Never hit a cockatrice bare-handed or eat it. When it hisses and you start to slow down, eat a lizard or an acidic corpse, or pray.
+**Dlvl 10 to 14: cockatrice, leocrotta, owlbear, troll, invisible stalker.** Never hit a cockatrice bare-handed or eat it. “You are slowing down” means you’re turning to stone. Eat a lizard corpse at once. An acidic corpse or a [safe prayer](#prayer-and-elbereth) can save you too.
 
 **Dlvl 15 to 20: cockatrice, rock troll, lieutenant, displacer beast, eel.** Soldiers are human and ignore both Elbereth and scare monster. An eel's grab drowns you on its next hit; a greased or oilskin cloak makes it slip off ([Medusa](#medusa)).
 
 **Medusa to the Castle: minotaur, eel, cockatrice, choking, Medusa.** Elbereth does nothing against a minotaur; a scroll of scare monster does. When the game says "You're having a hard time getting all of it down", stop eating: if you go on while Satiated, choking kills you 19 times in 20. See [Medusa](#medusa) and [the Castle](#castle).
 
-**Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance lets you survive falling into lava. See [Gehennom](#gehennom).
+**Gehennom: cockatrice, lava, choking, Demogorgon, Yeenoghu.** Elbereth does not work here at all. Fire resistance can buy you time to get out of lava. See [Gehennom](#gehennom).
 
 **Any depth: blue jelly.** Never melee one unless you resist cold. Even when you miss, two times in three it freezes you for about 5d6 damage, and a Monk with a double punch gets hit twice a turn. It never moves: throw or shoot at it, or walk around. Blue jellies killed no strong players, but they killed 1 ordinary player in 110, and Monks die to them five times as often as other roles.
 
 **The planes: Death, Famine, Pestilence.** See [the planes](#invocation-and-planes).
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/permonst.h NORMAL_SPEED. eat.c and timeout.c stoning. -->

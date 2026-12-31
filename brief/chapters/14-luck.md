@@ -21,13 +21,15 @@ C source (nethack-c/upstream/src), read for this chapter:
 2026-12-27 first version; written for readers.
 -->
 
-Nine in ten ascenders end with a blessed luck item in the pack, usually the luckstone, against two in three near-ascenders. At the end 80% of ascenders have Luck 10 or more, against 51% of near-ascenders. Two in three ascenders kept every Sokoban rule, against just over half of near-ascenders.
+Luck helps you hit monsters and find secret doors. Let it fall below zero and even a timely prayer will fail.
+
+Nine in ten ascenders end with a blessed luck item in the pack, usually the luckstone, against two in three [near-ascenders](#how-to-read-the-numbers), heroes who got deep and died. At the end 80% of ascenders have Luck 10 or more, against 51% of near-ascenders. Two in three ascenders kept every Sokoban rule, against just over half of near-ascenders.
 
 {{figure:luck}}
 
 ### The luckstone {#the-luckstone}
 
-**[Bless the luckstone](#holy-water) from Mines’ End.** An uncursed stone preserves bad Luck as faithfully as good. Bless it and the penalties wear off while the gains stay. A cursed stone does the reverse.
+**[Bless the luckstone](#holy-water) from Mines’ End.** Without a stone, Luck usually drifts one point toward normal every 600 turns. An uncursed stone preserves bad Luck as faithfully as good. Bless it and the penalties wear off while the gains stay. A cursed stone does the reverse.
 
 The stone works only in the main pack, not in a bag. A luckstone that is not cursed also adds 3 to your Luck, and each three points of Luck add a point to hit.
 
@@ -35,12 +37,12 @@ The stone works only in the main pack, not in a bag. A luckstone that is not cur
 
 ### What changes Luck {#what-changes-luck}
 
-Prayer needs Luck of 0 or more (see [Prayer and Elbereth](#prayer-and-elbereth)).
+A unicorn’s color tells you its alignment. White is lawful, gray neutral and black chaotic. *Co-aligned* means it matches yours.
 
 Up:
 
 - Sacrificing at a co-aligned altar. This is important for ascenders: see [Altars](#altars).
-- Throwing a known gemstone to a co-aligned unicorn: +5. A gem you only named: +2. An unknown one: +1. Glass: nothing. Ascenders do it in 30% of the games where they meet one.
+- Throw an identified gem to a unicorn of your alignment for +5 Luck. A gem you’ve only named gives +2, an unknown gem +1 and glass nothing. Given the chance, strong players threw an identified gem in 37 of 125 games, ordinary players in just 1 of 24.
 - A full moon when the game starts: +1. About 1 game in 8.
 - Archeologists: wearing a fedora, +1 while it is on.
 
@@ -55,12 +57,14 @@ Down:
 - Eating your own race, unless you are an orc or a Caveman: -2 to -5.
 - Breaking a Sokoban rule: -1 each time. That means squeezing past or stepping onto a boulder, breaking one with force bolt or striking, polymorphing it, reading a scroll of earth, or dismounting onto one.
 
-Bad Luck wears off by one point every 600 turns, unless you carry a luckstone that is not blessed.
-
 Sitting on a throne is a gamble. It can grant a wish or a genocide, but a curse costs 1 or 2 Luck when your Luck is positive, and at Luck -5 or worse it never grants a wish. Strong players sit on a throne in about 14% of their games, ordinary players in 2%.
 
 ### Knowing your Luck {#knowing-your-luck}
 
-The game almost never shows your Luck. Only enlightenment does: a potion or wand, or the disclosure at the end of the game. It says "lucky", "very lucky" (5 or more) or "extremely lucky" (10 or more), and "unlucky" if negative. The `^X` screen shows only the moon.
+A potion or wand of enlightenment gives you the same clues as the end-of-game report. Look for “lucky,” “very lucky” (5 or more), “extremely lucky” (10 or more) or “unlucky” (below zero).
 
-One more clue comes from altars. When an offering raises your Luck, you "glimpse a four-leaf clover at your feet", or "think something brushed your foot" if you are blind. The clover also appears when negative Luck is lifted back to zero. No clover means your Luck did not change: it was already as high as the corpse is worth, or the kill was too small to matter.
+When an offering raises Luck, you “glimpse a four-leaf clover at your feet.” If you’re blind, you “think something brushed your foot.” Even a rise from −1 to zero counts.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/monsters.h unicorn alignments, dothrow.c gem gifts. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: timeout.c luck drift, data/luckevents-summary.md identified gem 37/125 strong vs 1/24 ordinary. -->

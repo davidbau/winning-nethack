@@ -26,7 +26,7 @@ I’d spend a second wish on a marker. Start saving blank paper before you find 
 
 ### Winners keep writing scrolls all game {#when-it-starts-and-when-it-matters}
 
-Winners keep writing scrolls all game, often four or more in quick succession.
+Apply a magic marker with `a`, choose a blank scroll and type the name of the scroll you want. Each scroll costs a blank and some ink. Winners often write four or more in a row.
 
 A marker is the most popular [second, third and fourth wish](#wishes-and-genocide).
 
@@ -58,7 +58,7 @@ Use a [blessed blank](#holy-water) with an uncursed marker. Read the scroll of c
 
 ### You can write what you have only seen
 
-You can write a scroll you have identified by its name. You can write one you have only seen by its label, the random title on the scroll, or by a name you gave the type with #name. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. So write the types you have seen by label, and #name a type once you have seen it. Do not write by a guess.
+If you’ve identified the scroll, type its name. If you’ve only seen it, copy the label or use the name you gave that kind of scroll with `#name`. If you have never seen the type, a Luck roll decides, and at Luck 0 it succeeds one time in 15 (one in five for a Wizard). A miss costs the scroll and the ink. Copy the label instead of guessing.
 
 An uncursed marker keeps the blessing on a blank scroll. Think twice before using blessed paper for [genocide](#wishes-and-genocide). Do you want to wipe out a whole class or just one species?
 
@@ -67,3 +67,5 @@ An uncursed marker keeps the blessing on a blank scroll. Think twice before usin
 To make blank paper, dip expendable scrolls in water. One dip blanks the stack. Keep your useful scrolls dry and check the [fountain risks](#holy-water) first.
 
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: apply.c, write.c and read.c. Marker workflow. -->

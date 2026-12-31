@@ -21,13 +21,13 @@ LEFT OUT as unverified: whether the near-ascenders who dug down later came back 
 
 *Winners often put on a blindfold and levitate across. One strong player in six digs down instead.*
 
-Put on a blindfold before you reach her island and cross by levitation or flying. Almost everyone who gets this far kills Medusa, at about turn 30,000, and few die on her level. What matters is how you cross.
+Medusa can turn you to stone the moment you see each other. Put on a blindfold before you reach her island and cross by levitation or flying. If you’ve [eaten a floating eye](#corpses), the blindfold also lets you find her. Almost everyone who gets this far kills Medusa, at about turn 30,000, and few die on her level. What matters is how you cross.
 
 {{scene:medusa-blindfold}}
 
 ### Cross the water and block the gaze {#what-the-game-does-to-you}
 
-Medusa is generated asleep on the down stairs, in all four versions of the level, and a statue of Perseus stands there too. The level does not allow teleporting. You arrive on the up-stairs island and she is across the water. She is level 20 with a weapon, claws, a poisonous bite and the gaze.
+Medusa is generated asleep on the down stairs, in all four versions of the level, and a statue of Perseus stands there too. The level does not allow teleporting. You arrive on the up-stairs island and she is across the water. Keep the blindfold on until she’s dead.
 
 Her gaze turns you to stone if she can see you, you can see her, you are not asleep and you do not resist stoning. A blindfold or being blind stops it, because you cannot see her; so does stone resistance. Reflection turns the gaze back on her and kills her, but only if she can see you: if you are invisible and she cannot see invisible, the gaze bounces harmlessly and she lives. Eating her corpse turns you to stone.
 
@@ -41,3 +41,4 @@ Perseus's statue holds a shield of reflection (3 times in 4 in three versions, 1
 
 You can dig down on the island where you arrive, which skips the crossing. Coming back up, you emerge on Medusa’s island with the water still to cross.
 
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/display.h telepathy and mhitu.c gaze. Medusa starts on stairs per dat/medusa-*.lua. -->

@@ -4,13 +4,17 @@
 2026-12-26 chapter reduced to the companion's Sokoban solutions (mazesofmenace/spoilers/companion.md; credit in the blockquote). The earlier ascender analysis, figure and prose are saved in brief/old/09-sokoban-analysis.md: there was little contrast between ascenders and others. Flip buttons and coordinate hover: template.html sokobanFlip, style.css.
 -->
 
+Climb four levels of boulder puzzles for one of two prizes. An amulet of [reflection](#reflection) sends rays back at whoever fired them. An uncursed bag of holding halves the weight of everything you put in it.
+
 A charged wand of cancellation will blow up your bag of holding **even if you put the wand in a sack first**. Carry that sack separately. Keep unidentified wands, other bags of holding and charged bags of tricks out too.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 pickup.c mbag_explodes checks nested contents. For a charged wand of cancellation rn2(1 << depth) <= depth is certain at depths 0 and 1. Empty wands of cancellation and empty bags of tricks are exempt.
 Cross-check: Companion 3b089ac, lines 7140–7179. -->
 
-Bless the bag to cut the weight of its contents from half to a quarter. If you suddenly stagger under twice their normal weight, suspect a curse. **Uncurse the bag before opening it.** Each time you open a cursed bag, each stack inside has a 1 in 13 chance of vanishing. Keep a remedy outside.
+Bless the bag to cut the weight of its contents from half to a quarter. Of 381 winners who finished with a bag of holding, all but three had a blessed one.
+
+If you suddenly stagger under twice their normal weight, suspect a curse. **Uncurse the bag before opening it.** Each time you open a cursed bag, each stack inside has a 1 in 13 chance of vanishing. Keep a blessed scroll of remove curse outside the bag.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 mkobj.c weight rounds up the reduced contents weight and adds the bag separately. pickup.c use_container calls boh_loss before the menu. is_boh_item_gone rolls once per direct object, including a whole stack or a container.
@@ -49,7 +53,7 @@ Cross-check: Companion 3b089ac, lines 7140–7179. -->
   topten.c:446) — affects the "Sokoban completion" achievement
 -->
 
-Sokoban is four levels of boulder puzzle, going up from its entrance. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#what-changes-luck)), and flying or levitating does not carry you over a pit.
+Take the extra up staircase one level below the Oracle. Each level has two layouts, chosen at random. Push boulders onto pits to fill them. Cheating costs a point of Luck each time ([Luck](#what-changes-luck)), and flying or levitating does not carry you over a pit.
 
 > *Solutions originally compiled by Boudewijn Waijers, with
 > contributions by Jukka Lahtinen and others, for the steelypips.org
@@ -76,7 +80,7 @@ boulders.
 **A note on mirroring.** The level is fully mapped when you arrive.
 Match its outline to the printed version; if it is flipped, swap left
 and right (or up and down) in every step and count columns from the
-opposite edge. The web edition's flip buttons do this visually, and its pager steps through each solution one step at a time.
+opposite edge. [The web edition’s flip buttons do this visually, and its pager steps through each solution one step at a time.]{.web-only}
 
 <!-- The pager below is generated from the solutions that follow (tools/soko_extract.py --build). On screen with scripts it replaces them, with a button to show them; in print and without scripts the full text stays. -->
 
@@ -718,3 +722,9 @@ to the treasure zoo.
 ---
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: dat/soko4-*.lua and soko1-*.lua, zap.c, pickup.c. Prize and bag hazards. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: pickup.c mbag_explodes. At depths zero and one the explosion is certain. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: tools/kit_access.py, 383 ascended and 571 near-ascended final inventories, including container contents. 378 of 381 with a bag of holding had a blessed one. -->

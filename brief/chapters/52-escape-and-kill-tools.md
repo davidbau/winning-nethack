@@ -21,11 +21,11 @@
 
 *Ascenders hold wands, rings and amulets that end or escape a fight far more often than near-ascenders. Polymorphing yourself is the exception: 46% of strong players do it. Dot: median turn it first appears; bar: the middle half of games.*
 
-By the end 88% of ascenders have a wand of death, 85% a wand of teleportation, 76% a ring of conflict and four in five a life saving amulet, or have used one. Near-ascenders: 42%, 64%, 36% and 38%. Except for teleportation and polymorph, ascenders first have them after turn 29,000.
+At the end of the game, 88% of winners have a wand of death outside the bag, 85% a wand of teleportation and 76% a ring of conflict. Among near-ascenders the figures are 42%, 64% and 36%. Four winners in five wear, carry or have used an amulet of life saving, compared with 38% of near-ascenders.
 
 ### Wand of teleportation
 
-Zapped at yourself it moves you to a random square, and half of ascenders have teleport control to choose where. Zapped at a monster it sends that monster elsewhere. Do not zap a Rider or any monster with teleport control: it lands next to you 12 times in 13.
+Zap yourself to get away. You land on a random square unless you have teleport control, as half of winners do. Zap a monster to send it away. Don’t aim it at a monster with teleport control or one of the three Riders on Astral (Death, Famine and Pestilence). The monster lands next to you 12 times in 13.
 
 <!-- 2026-12-29 conflict recognition (data/ybccheck-pets.md): mondata.c resist_conflict (chance = min(19, Cha - mlev + ulev), resists if rnd(20) > chance), guardian angel not resisting (replaced by 2-4 hostile Angels); no distinctive message, ring not identified by wearing; 20% of strong recorded games show it worn, median 121 turns, 76% of episodes in Gehennom, planes or Astral. -->
 
@@ -41,7 +41,9 @@ Ascenders read charging at a median of turn 30,000, mostly on the wand of death,
 
 ### Wand of death
 
-A death ray bounces. Check where it will go if you miss. Monsters with magic resistance survive it. So do demons, undead, golems and vortices. On Astral you can kill **Famine or Pestilence** with it. Hit **Death** and you heal him.
+**Keep a wand of death outside the bag.** Of 368 winners who finished with one, 337 had one handy and 192 had a spare packed away.
+
+One hit kills most living monsters outright. The ray bounces off walls, so check where it will go if you miss. Monsters with magic resistance survive it. So do demons, undead, golems and vortices. On Astral you can kill **Famine or Pestilence** with it. Hit **Death** and you heal him.
 
 <!-- Mechanic check, 2026-12-27. NetHack 5.0.1, 08eef34d84.
 zap.c zhitm, ZT_DEATH (wand, not disintegration breath) calls healmon for Death. include/mondata.h nonliving and is_demon, include/monsters.h Rider entries, mondata.c resists_magm. Famine and Pestilence lack M2_DEMON and intrinsic magic resistance despite their glyph and MR score. The kill bypasses the normal saving throw.
@@ -49,14 +51,20 @@ Cross-check: Companion 3b089ac, lines 9727 and 10046–10089. -->
 
 ### Bribing a demon prince
 
-Asmodeus, Baalzebub, Dispater and Geryon will bargain. Put away Excalibur or Demonbane before you meet them. Bag most of your gold but leave some loose. The price depends on the gold outside your bags, and a demand of zero starts a fight. Pay the full price and the demon vanishes. Orcus, Juiblex, Yeenoghu and Demogorgon fight.
+Asmodeus, Baalzebub, Dispater and Geryon will bargain. Put away Excalibur or Demonbane before you meet them. Bag most of your gold but leave some loose. The price depends on the gold outside your bags, and a demand of zero starts a fight. Pay the full price and the demon vanishes. The median bribe in winning games was 149 gold. A quarter cost 39 gold or less.
+
+Orcus, Juiblex, Yeenoghu and Demogorgon won’t bargain.
 
 ### Wear the amulet of life saving {#life-saving}
 
-The amulet works only when worn. Of the near-ascenders who died with one in their pack, nearly all had not put it on. One ascender in five used one, half of them after turn 50,000.
+Wear it and the next time you die, the amulet crumbles and you come back to life. It can’t save you from genociding yourself. Of the near-ascenders who died with one in their pack, nearly all had not put it on. Of 383 winners, 68 needed the amulet to save them. For half of those heroes the first rescue came after turn 50,000.
 
 ### Polymorphing yourself
 
-Strong players do it, and almost nobody has polymorph control, so the form is random. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. Magic resistance blocks polymorph traps: take it off to use one. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
+Nearly half of strong players polymorph themselves. Few have polymorph control, so the new form usually comes as a surprise. A large form bursts your body armor and cloak; dragon scale mail turns you into that dragon instead. To use a polymorph trap, first remove whatever gives you magic resistance. For objects, see [Polypiling and the other pipelines](#polypiling-and-the-other-pipelines).
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: end.c savelife, teleport.c, zap.c death rays. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: tools/kit_access.py, 383 ascended and 571 near-ascended final inventories, including container contents. Death wand 368 total, 337 loose, 192 both. data/kit-late.json dump, 267 bribes in 165 ascended games, quartiles 39/149/421 gold. -->

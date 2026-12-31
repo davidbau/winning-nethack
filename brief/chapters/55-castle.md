@@ -20,6 +20,8 @@ LEFT OUT as unverified: how ascenders enter the Castle (no detector); which towe
 
 *Near-ascenders who died on the way to the Castle most often met a minotaur, then the drawbridge, a giant eel or a soldier.*
 
+The Castle guards the way into Gehennom. Inside, a locked chest holds a wand of wishing. First you have to get across the moat.
+
 Stand clear of the drawbridge and its portcullis before you start shooting. A single stray force bolt can bring the bridge down on you.
 
 ### Get in: open, destroy or cross the drawbridge {#what-the-castle-does-to-you}
@@ -30,15 +32,13 @@ Destroying the bridge kills you at once if you stand in the portcullis square. O
 
 Two giant eels lie beside the bridge, two at the far end, and a shark sits in each corner. A giant eel grabs you on one hit in ten and drowns you on the next; levitation does not stop it. Stay off the squares beside the water.
 
-Play five notes from A to G on a flute, horn or bugle near the drawbridge. **A gear means the right note in the right place. A tumbler means the right note in the wrong place.** If the tune were ABCDE, a guess of ACBFG would give you one gear and two tumblers. Write down each guess and the reply.
+To open the bridge by ear, apply a flute, horn or bugle near it. Answer no to “Improvise?” and play five notes from A to G. **A gear means the right note in the right place. A tumbler means the right note in the wrong place.** If the tune were ABCDE, a guess of ACBFG would give you one gear and two tumblers. Write down each guess and the reply.
 
 Fight through the entry hall to the throne room. Look for a locked door halfway along each of the north and south walls. Both open onto long halls leading to the corner towers.
 
-One of the four towers holds a locked chest with the [wand of wishing](#wishes-and-genocide) and a potion of gain level. On the floor you’ll find a burned Elbereth and a cursed scroll of scare monster. Stand on the scroll. Pick it up and it crumbles.
+One of the four towers holds a locked chest with the [wand of wishing](#wishes-and-genocide) and a potion of gain level. On the floor you’ll find a burned Elbereth and a cursed scroll of scare monster. Stand on the scroll. It keeps minotaurs away even though Elbereth won’t. Neither stops a soldier. Pick up the scroll and it crumbles.
 
-Five trap doors lie in a hall at the east end of the castle, behind a locked door off the throne room. They drop you to the Valley. Digging down on the Castle floor makes only a pit.
-
-Elbereth does not stop minotaurs or humans, and nothing at all in Gehennom. A scroll of scare monster does stop a minotaur. Minotaurs also fill the maze levels between Medusa and the Castle.
+There’s no down staircase. Five trap doors lie in a hall at the east end of the castle, behind a locked door off the throne room. Stop levitating and step on one to drop into the Valley of the Dead, the first level of Gehennom. Digging down on the Castle floor makes only a pit.
 
 Before you step through a trap door, check fire resistance and your [spell list](#wn-spell). The trip from the Valley to the invocation can take 14,000 turns. If you cast [remove curse](#spells), reread its spellbook before you go: a spell fades from memory after 20,000 turns. In [Gehennom](#gehennom) you lose prayer and Elbereth together.
 
@@ -51,3 +51,7 @@ Near-ascenders who died at the Castle fell to a minotaur, the drawbridge (collap
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
 
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: music.c do_play_instrument, dat/castle.lua. Passtune prompt and trap doors. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: trap.c fall_through and monmove.c onscary. -->

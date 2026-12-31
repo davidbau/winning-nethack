@@ -29,8 +29,10 @@ Of games that last past turn 100, half are over by turn 1,800. Half the winners 
 
 Winning is rare: 1.9% of games that last past turn 1,000 end in an ascension. But the strongest players win far more often. The six strongest players online win more than 40% of the games they play.
 
-This book explains the strategies used by the strongest players through all three phases of NetHack. [Early game tactics](#part-early) covers staying alive while you meet the Mines, Sokoban, shops and altars. [Midgame strategy](#part-mid) builds the hero: armor, weapons, identification, holy water, the marker, polypiling and wishes. [Endgame wisdom](#part-end) takes the gates in order, from the Quest to the invocation.
+To win, go all the way down for the Amulet of Yendor, carry it back up through the dungeon and cross the four Elemental Planes. On the Astral Plane, offer it to your god. That’s an *ascension*.
 
-But before starting a game, let’s begin by covering basic options and commands used by the strongest players.
+[Early game tactics](#part-early) will get you to Minetown and Sokoban. [Midgame strategy](#part-mid) is about building a hero who can survive the trip down. [Endgame wisdom](#part-end) takes you from the Quest to your god’s altar. First, a few ways to save keystrokes.
 
 <!-- 2026-12-27 revision: Median 56,381 turns from the 383 winners in data/late2-timeline.json. Pies use fill, not area. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: end.c, pray.c dosacrifice, do.c. Route and victory condition. -->

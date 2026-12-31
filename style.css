@@ -666,7 +666,6 @@ body { position: relative; }
     border-bottom: none;
     border-radius: 3px;
     text-decoration: none;
-    transition: background 0.15s, color 0.15s;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -710,15 +709,12 @@ body { position: relative; }
     font-size: 12.5px;
   }
 
-  /* Active section highlight */
-  #sidebar-toc-list li.active > a {
-    background: var(--color-accent);
-    color: white;
-  }
-
+  /* Fade in only. A fading old highlight would travel with a moving row. */
+  #sidebar-toc-list li.active > a,
   #sidebar-toc-list li.toc-part.active > a {
     background: var(--color-accent);
     color: white;
+    transition: background-color 60ms, color 60ms;
   }
 }
 

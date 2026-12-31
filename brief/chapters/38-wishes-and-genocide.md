@@ -21,7 +21,7 @@ TODO-data: the source of each wish (lamp, throne, fountain, wand) is not in the 
 
 *Ascenders wish more, spend later wishes on the marker, and genocide liches and sea monsters far more often than weaker players do.*
 
-Spend the first wish on armor, ask for "blessed fixed greased +2", and genocide liches and sea monsters. Ninety percent of ascenders make at least one wish, and the median makes five.
+When the game asks what you wish for, you can name the exact piece of armor you want, right down to its enchantment. Ninety percent of ascenders make at least one wish, and the median makes five.
 
 ### Five wishes, dragon scale mail first {#how-many-what-for}
 
@@ -33,13 +33,13 @@ By the fifth wish, the [magic marker](#the-marker) has taken over. It accounts f
 
 ### Ask for blessed fixed greased +2 {#how-to-ask}
 
-Ask for “blessed fixed greased +2” and the item. Even +2 can come out +0 one time in five. Each point above +2 adds another chance in five of getting zero. Check [Luck](#knowing-your-luck) first. At negative Luck the item can come out cursed and the wand can waste a charge. Every wish also adds 50 to 149 turns to your prayer timeout.
+For example, type `blessed fixed greased +2 gray dragon scale mail`. “Fixed” asks for protection against erosion, such as rust. Grease can make an eel lose its grip. Even +2 can come out +0 one time in five. Each point above +2 adds another chance in five of getting zero. Check [Luck](#knowing-your-luck) first. At negative Luck the item can come out cursed and the wand can waste a charge. Every wish also adds 50 to 149 turns to your prayer timeout.
 
 ### Wish sources: lamp, throne, fountain, wand {#where-wishes-come-from}
 
 About two thirds of winners made their first wish before Medusa died.
 
-- **Magic lamp or smoky potion.** If a djinni appears, the chance of a wish is four in five for a blessed item, one in five uncursed and one in twenty cursed.
+- **Magic lamp or smoky potion.** Bless it first. Use `#rub` on the lamp or drink the potion. If a djinni appears, the chance of a wish is four in five for a blessed item, one in five uncursed and one in twenty cursed.
 - **Throne.** Sitting has an effect one time in three. A wish is one of thirteen possible effects.
 - **Fountain.** A water demon can grant a wish. On Dlvl 5 the chance is about 15%. At level difficulty 20 it’s zero.
 - **Wand of wishing.** There’s one in the Castle.
@@ -58,17 +58,21 @@ Cross-check: Companion 3b089ac, lines 6763–6766 and 6884–6899. -->
 
 ### Genocide liches first, then sea monsters {#genocide-liches-then-sea-monsters-then-h}
 
+A scroll of genocide wipes out a species for the rest of the game. Bless the scroll and you can wipe out a whole class of monsters at once. The class is the symbol you see on the map. I’d start with `L` to get rid of liches before one can cast the touch of death.
+
 **Dwarves, never genocide the class `h`.** It includes you. To get rid of mind flayers, read an uncursed scroll while clearheaded and name one species. Whatever you play, check your race and role before choosing a class.
 
-Nearly 90% of ascenders genocide at least once, a median of four times, and the first is usually about when Medusa dies. Two thirds of first genocides are liches (class L). Over a whole game, ascenders genocide these classes:
+Nine winners in ten use genocide, typically four times. Two thirds start with liches, usually around the time they kill Medusa. Here’s what winners wipe out over a whole game.
 
 - Liches, 85% of ascenders.
-- Sea monsters, 58%, against 13% of weaker players. This is the biggest gap in the chapter.
+- Sea monsters (`;`), 58% of winners and 13% of weaker players.
 - Mind flayers, by class h or by name, 58%.
 - Rust monsters and disenchanters (class R), 47%.
 
-A blessed scroll naming `L` removes all four kinds of lich. The class `;` includes the giant eels, electric eels and krakens waiting at Medusa’s island, in the Castle moat and on the Plane of Water.
+The class `;` includes giant eels, electric eels and krakens.
 
-A blessed scroll genocides a class, an uncursed one a single species, and a cursed one makes the monsters instead. Read an uncursed scroll while confused and it genocides you. Type the class as its symbol: five wrong answers use the scroll up.
+**Read it clearheaded.** In confusion an uncursed scroll genocides you. A cursed scroll summons the monsters instead.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: apply.c dorub, potion.c, objnam.c wish modifiers, mhitu.c slippery armor, read.c genocide, zap.c death. -->

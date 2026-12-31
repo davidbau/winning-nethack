@@ -17,9 +17,13 @@ Validation (tools/price_id_scan.py and price_id_scan_sell.py on rawN, tools/pric
 2026-12-29 dropped the section "Gray stones: kick first" (redundant with other advice in the book; the mines chapter link to it was removed) and the mechanics prose of the price tool section (now "Price identification tool": the widget carries the rules).
 -->
 
-### Price identification tool
+An altar tells you whether a wand is cursed. A shop can tell you it’s worth 500 gold. Only two wands have that base price, wishing and death. I’d spend a scroll of identify on that one.
 
+### Reading shop prices {#price-identification-tool}
+
+::: {.web-only}
 Enter a price from a shop, or part of an item's name or appearance, and the tool lists what could fit: how likely each item is, what the shopkeeper asks and what he offers, and a clue for telling it apart. Choose Buying or Selling to say which price you entered, and set your Charisma and any markup that applies.
+:::
 
 {{html:price-id}}
 
@@ -30,7 +34,7 @@ read.c seffect_earth checks ceiling and level, calls sokoban_guilt and drops on 
 Cross-check: Companion 3b089ac, Practical Identification, lines 5715–5728, including the cursed exception in the audit. -->
 
 ::: print-only
-Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a third more.
+Match the shop’s asking price for one item to the base price below. At Charisma 11 to 15 they usually agree. One object in four costs a third more, so a scroll of identify can cost 27 instead of 20.
 
 <!-- price-table:begin -->
 | Class | Base | Types, commonest first (share of the class) |
@@ -65,16 +69,22 @@ Quote at Charisma 11 to 15 for an ordinary hero. One object in four costs a thir
 
 ### The engrave test
 
-Engrave with each unknown wand over an existing dust engraving. Each test spends a charge. Digging, fire and lightning name themselves. "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a vanishing engraving means cancellation, make invisible or teleportation, and a changing one polymorph. No message: opening, locking, probing, undead turning or nothing.
+Write a few letters in the dust with your fingers. Press `E` again and choose the wand. Watch what happens to the old letters. The test spends a charge, so have a [wish](#how-to-ask) in mind. A wand of wishing asks you for it on the spot.
 
-For rings, a sink names many types and costs you the ring ([Fountains and sinks](#fountains-and-sinks)); without one, price narrows it and an identify scroll settles it.
+Digging, fire and lightning name themselves. "bugs slow down" or "speed up" means slow or speed monster; "bugs stop moving" means sleep or death; "bullet holes" is magic missile, "ice cubes" cold; a changing inscription means polymorph.
+
+**Letters gone? Keep the wand out of your [bag of holding](#sokoban).** Make invisible, teleportation and cancellation all erase writing. A charged wand of cancellation blows up the bag.
+
+No message can mean opening, locking, probing, undead turning or nothing.
+
+A [sink](#fountains-and-sinks) can identify a ring, usually at the cost of the ring.
 
 ### Look at floor objects and name what you see {#looking-and-naming}
 
 {{figure:identify-habits}}
 
-*Ascenders look at and name more things per turn, and more of them do it at all.*
-
-Ascenders examine objects on the floor about twice as often as near-ascenders and three times as often as ordinary players. Call a scroll by its price and you’ll recognize the next one you see.
+*Winners look at floor items three times as often as ordinary players. Use `#name` to label a scroll by its price.*
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/objects.h wand prices, engrave.c and zap.c zapnodir. read.c seffect_identify. -->

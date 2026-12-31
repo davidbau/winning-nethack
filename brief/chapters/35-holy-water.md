@@ -20,7 +20,7 @@ LEFT OUT as unverified: the share of holy water that ascenders find ready-made (
 <!-- 2026-12-29 replaced the first-holy-water figure and caption (turn of first holy water) with production statistics from data/holywater-summary.md (tools/holywater_scan.py; 546 games, 212 accounts, lower bounds): prayer median 4 bottles (quartiles 2 to 8, 137 prayers), 98.5% success (129 of 131), per game median 6 (79 games), dips median 8 per stack (153 dips, 92 games), dip share about 67% gross of waters made holy (1,597 by dip against 790 by altar; altar side a lower bound), median 13 per game with a dip. The old line 'about five bottles' came from data/field/water.json (116 prayers, median 4.5). The figure file brief/figures/holy-water-firsts.svg is no longer used. -->
 <!-- 2026-12-26 rewritten for readers: cut detector caveats, ratios, batch counts, quartiles; 62% (20 of 32 well-covered ascender games) is the recorded-evidence making share, 98% carrying at the end is stated separately and not equated with making. -->
 
-Making holy water is one of the key habits of strong players. The pipeline: dilute spare potions into plain water, make a pile of it on your god's altar, then pray. Once you have a few holy waters, you can dip stacks of plain water to bless them without praying again.
+Holy water is a blessed potion of water. Dip a cursed item into it and the curse lifts. Dip an uncursed item and it becomes blessed. Either way you spend one bottle, even for a whole stack.
 
 A prayer over the pile blesses a median of 4 bottles, and one in eight blesses ten or more. The prayer works nearly every time you set it up: 98% of prayers with water on the altar made holy water. A player who made any this way blessed a median of 6 bottles over the game. About two thirds of all the holy water was made by dipping: the usual dipped stack is 8 bottles, and a game with a dip blessed a median of 13 that way.
 
@@ -53,7 +53,7 @@ On a cross-aligned altar the water goes the other way. It turns unholy, and if t
 ### Spend holy water on stacks {#using-it}
 
 <!-- 2026-12-30 data/holydip-summary.md (tools/holydip_scan.py; 546 strong games, lower bounds): 2,379 holy dips in 40% of games; share of bottles: scrolls 31.5% (median stack 2), other potions 23.8%, tools 14.2%, water stacks 6.2% of bottles (19% of items; median stack 8, quartiles 5 to 13), rings 5.6%, armor 3.3%, gems and stones 3.2%, weapons 2.5%, invocation items 2.4%. potion.c potion_dip/H2Opotion_dip: holy water changes the whole dipped stack and uses one bottle; cursed becomes uncursed, otherwise blessed. -->
-One bottle blesses everything in the stack you dip: ten scrolls, twenty potions, a hundred shuriken. Strong players spend it on stacks. About a third of their holy water goes on scrolls: identify, enchant armor, enchant weapon, remove curse, charging, genocide. A quarter goes on potions: healing, gain ability, gain level. The rest goes on single items they keep: a bag of holding, unicorn horn, lamp, luckstone, rings, amulets and the Bell, Book and Candelabrum. Plain water goes in as stacks of about eight, so each bottle makes seven more holy waters.
+Ten scrolls, twenty potions or a hundred shuriken cost the same to bless if they stack. About a third of their holy water goes on scrolls: identify, enchant armor, enchant weapon, remove curse, charging, genocide. A quarter goes on potions: healing, gain ability, gain level. The rest goes on single items they keep: a bag of holding, unicorn horn, lamp, luckstone, rings, amulets and the Bell, Book and Candelabrum. Plain water goes in as stacks of about eight, so each bottle makes seven more holy waters.
 
 An amber glow means the item was cursed and is now uncursed. A cursed stack needs a second dip to become blessed. Dip only into water you know is holy: plain water blanks scrolls and dilutes potions.
 
@@ -62,3 +62,5 @@ An amber glow means the item was cursed and is now uncursed. A cursed stack need
 Drinking holy water cures sickness (food poisoning and illness) and lycanthropy. It is the one use that depends on your god: chaotic heroes, and anyone undead or a demon, take 2d6 damage from it and get no cure for sickness (lycanthropy is still cured).
 
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: potion.c H2Opotion_dip. Blessing and uncursing. -->

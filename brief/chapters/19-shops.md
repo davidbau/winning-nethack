@@ -36,9 +36,11 @@ A typical visit is small: one item bought, two sold. The median purchase costs 6
 shk.c getprice, FOOD_CLASS, multiplies the food component by u.uhs only when the shop sells. include/hack.h sets HUNGRY to 2 and WEAK to 3. addtobill and add_one_tobill use get_cost on pickup. Other price adjustments can round the final quote.
 Cross-check: Companion 3b089ac, Provisions and Dining, lines 6217–6222. -->
 
-Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Clear potions are water, and worth buying.
+Potions, tools and scrolls are each about a fifth of what players buy, then armor and food. The items are unglamorous: food rations, lamps, keys, scrolls of identify, blindfolds, the odd magic marker or scroll of magic mapping. Buy clear potions. They’re water, and you can [bless a whole pile](#holy-water) with one prayer.
 
-What players sell is weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in identified gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
+Check [shop prices](#price-identification-tool) before you sell. Even an offer you turn down can tell you what you’re holding.
+
+Players sell weapons, armor, spellbooks and gems. The armor is the Mines harvest: orcish helms, iron shoes, dwarvish cloaks. Those sell for pocket change. The gold is in identified gems, which are an eighth of the sales and two thirds of the sale gold, mostly rubies and diamonds.
 
 A shopkeeper pays half the base price for something you have identified. For a gem you have not identified he pays 3 to 8 zorkmids whatever it is, so identify first, or keep it. Other unidentified goods fetch three quarters of the usual offer from one shopkeeper in four, so a low first offer may be the shopkeeper, not the item. He also pays only what he has: a shopkeeper short of cash offers what is left, and one with none offers credit at nine tenths of the price. Sell big items to a rich shop, or take the credit and spend it there.
 
@@ -56,7 +58,7 @@ About one game in four where the pet goes into a shop ends with it carrying some
 
 Almost none of these thefts is staged. In most thefts the hero was standing at the door or outside when the pet picked the item up. That fits how a pet decides: it picks things up more readily when you are far away and drops them more readily when you are close. A pet in the shop with you adjacent mostly leaves things alone. A pet left inside while you wait just outside carries items to you.
 
-Any one visit pays off only 2 to 7% of the time, so treat it as a bonus.
+Expect your pet to bring something out on only 2 to 7 visits in a hundred.
 
 {{scene:pet-theft}}
 
@@ -66,7 +68,7 @@ A few players use more devious financial thievery. If you drop a bag with gold i
 
 The pet version cheats the pick-up. Drop the full bag in the shop, let the pet carry it out through the door, pick it up outside, walk back in and drop it again. The first credit was never taken back, so each round adds another bag's worth. In one game the credit read 8,613 after a drop, when the earlier credit was 4,372 and the bag held 4,241 gold. Players who do this run 8 to 25 rounds early in the game, around Dlvl 2 to 7, and mint 6,000 to 77,000 credit.
 
-It is rare among winners, and it takes dozens of repetitive turns. Most find it not worth the tedium.
+(Few winners bother to run up credit this way. Each trip takes time.)
 
 {{scene:credit-cloning}}
 
@@ -75,3 +77,5 @@ It is rare among winners, and it takes dozens of repetitive turns. Most find it 
 Strong players bought a couple of hundred armor pieces in all. Pets supplied a few more, including gauntlets of power, speed boots and a cloak of displacement.
 
 The better use of a pet is as a curse detector. A pet will not pick up a cursed object, so an item your pet carries is not cursed. A pet also avoids stepping on squares with cursed items, and almost never steps onto one while it has an uncursed square to go to. So if the pet steps onto an item with no message, nothing on that square is cursed. The message "steps reluctantly" means something there is, though the cursed item is not necessarily the item on top of the pile that the pet is seen stepping on. Dropping armor on an altar is a faster test.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: shk.c price quotes, potion.c water. -->

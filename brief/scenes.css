@@ -41,27 +41,39 @@ svg a.ms:hover rect { fill-opacity: .05; fill: #c4a882; }
 .scenegroup .sg-ctl { display: flex; gap: .8em; align-items: center; margin-top: .5em; }
 .scenegroup .sg-ctl input[type=range] { flex: 1; accent-color: #6b2c2c; }
 
+.tty-print { display: none; }
 @media print {
-  /* Ignore the current tab and the live playhead. */
-  .scenegroup .scene { display: none !important; }
-  .scenegroup .scene:has(pre.paper) { display: block !important; }
-  .scene.anim pre.frame:not(.paper), .scene .ctl { display: none !important; }
-  .scene.anim pre.frame.paper {
-    display: block; box-sizing: border-box; width: fit-content;
-    background: white; color: black; border: .45pt solid #adb2b6;
-    border-radius: 0; padding: .55em .8em; font-size: 6.65pt; line-height: 1.15;
-    overflow: visible; white-space: pre; margin: 0 auto .7em;
+  .scene.anim, .scenegroup .sg-tabs, .scenegroup .sg-ctl { display: none !important; }
+  .tty-print {
+    display: block; margin: 10pt auto; padding: 7pt 0;
+    border-block: .55pt solid #a79980; break-inside: avoid; color: #171513;
   }
-  .scene .cap { color: #333; font-size: 9pt; line-height: 1.25; }
-  /* Map the recorded ANSI colors to dark inks. Preserve reverse video
-     with a pale fill so it also works with background printing off. */
-  .scene pre.frame span { color: black !important; background: none !important; }
-  .scene pre.frame span:is([style*="#ff0000"],[style*="#e0554f"],[style*="#ff7070"]) { color: #971928 !important; }
-  .scene pre.frame span:is([style*="#00ff00"],[style*="#00cd00"],[style*="#4fb85a"],[style*="#6fe07a"]) { color: #165b30 !important; }
-  .scene pre.frame span:is([style*="#0000ee"],[style*="#5c5cff"],[style*="#86a6ff"],[style*="#5f84e8"]) { color: #203b91 !important; }
-  .scene pre.frame span:is([style*="#00ffff"],[style*="#00cdcd"],[style*="#4fc0c0"]) { color: #00585e !important; }
-  .scene pre.frame span:is([style*="#ff00ff"],[style*="#c060c0"],[style*="#e282e2"]) { color: #81205f !important; }
-  .scene pre.frame span:is([style*="#ffff00"],[style*="#cdcd00"],[style*="#c89a4f"],[style*="#f2e04a"]) { color: #754000 !important; }
-  .scene pre.frame span[style*="background"] { background: #e7ebee !important; color: black !important; }
-  .scene pre.frame span.cur { outline: .65pt solid black; }
+  .tty-print .tty-row { display: flex; align-items: center; justify-content: space-evenly; gap: 10pt; }
+  .tty-print .tty-row strong { display: block; font-size: 10pt; text-align: center; color: #672728; }
+  .tty-print pre, .tty-print.tty-log {
+    font-family: "DejaVu Sans Mono", Menlo, monospace;
+    letter-spacing: 0; font-variant-ligatures: none; white-space: pre; hyphens: none;
+  }
+  .tty-print pre { font-size: 11pt; line-height: 1.13; margin: 4pt 0; padding: 0; border: none; overflow: visible; }
+  .tty-print.tty-log { font-size: 8.6pt; line-height: 1.5; padding-inline: 6pt; }
+  .tty-print code { font: bold 9pt Menlo, monospace; color: #522022; }
+  .tty-print b, .tty-print mark { color: #751a21; font-weight: bold; }
+  .tty-print mark { outline: 1pt solid black; background: #ffe0a6; print-color-adjust: exact; }
+  .tty-print figcaption { margin: 4pt 2pt 0; text-align: center; font: italic 9.5pt/1.25 var(--font-body); }
+  .tty-marker-write pre { width: 20ch; }
+  .tty-travel pre { font-size: 9pt; }
+  .tty-travel .tty-row > div:first-child strong { font: bold 9pt Menlo, monospace; text-align: left; }
+  .tty-travel .tty-row .tty-keys strong { text-align: left; }
+  .tty-print .tty-keys p { font-size: 9.5pt; line-height: 1.25; margin: 2pt 0 7pt; text-align: left; }
+  .tty-keys { max-width: 137pt; }
+  .scene.ludios-map pre.frame { background: white; color: black; font-size: 6.6pt; overflow: visible; }
+  .scene.ludios-map pre.frame span, .ludios-map + .tm-note span { color: black !important; font-weight: bold; }
+}
+@media print {
+  /* A bare caret, a boxed caret and a reverse-video caret stay distinct in grayscale. */
+  :is(.ludios-map, .ludios-map + .tm-note) span.trap[style*="#5c5cff"] { outline: .7pt solid black; }
+  :is(.ludios-map, .ludios-map + .tm-note) span.trap[style*="#c46fd8"] {
+    color: white !important; background: black; print-color-adjust: exact;
+  }
+  .ludios-map + .tm-note span { font: bold 8pt Menlo, monospace; }
 }

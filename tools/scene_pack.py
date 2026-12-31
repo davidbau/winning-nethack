@@ -2,7 +2,7 @@
 """Pack an animated scene's frames compactly for the book page.
 
 The scene source (brief/scenes/<id>.html) holds one full <pre class="frame"> per frame.  The page gets the first
-frame in full (the no-script view), the print frames in full (class "paper"), and one JSON script with every frame:
+frame in full (the no-script view), and one JSON script with every frame:
 the rows that changed since the previous frame, spans written as one private-use character per distinct style.
 template.html decodes it (nhDecode); decode() below is the same algorithm, used by the check.
 """
@@ -18,7 +18,7 @@ def frames_of(h):
 
 
 def pack(h):
-    """h: padded, paper-marked scene html (as in brief_assemble.clip).  Returns the compact scene html."""
+    """h: padded scene html (as in brief_assemble.clip).  Returns the compact scene html."""
     allf = frames_of(h)
     assert not any('\ue000' <= c <= '\uf8ff' for f in allf for c in f), 'private-use character in a frame'
     table, styles = {}, []
@@ -34,12 +34,11 @@ def pack(h):
         prev = rows
     assert len(styles) < 0x1800
     data = json.dumps({'s': styles, 'f': recs}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    paper = [m[0] for m in re.finditer(r'<pre class="frame paper">.*?</pre>', h, re.S)]
     first = f'<pre class="frame">{allf[0]}</pre>'
     head = FRAME.search(h)
     root = h[:head.start()]
     tail = h[h.rfind('</pre>') + 6:]
-    return root + first + ''.join(paper) + f'<script type="application/json" class="nhd">{data}</script>' + tail
+    return root + first + f'<script type="application/json" class="nhd">{data}</script>' + tail
 
 
 def decode(h):

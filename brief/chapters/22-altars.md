@@ -22,15 +22,19 @@ LEFT OUT as unverified: (1) whether priests turn hostile after the 6 recorded te
 
 *Strong players camp at one altar for about nine offerings, usually a plain altar they return to late, sometimes Minetown's early. Ordinary players try a cross-aligned altar more often, at a lower level, and win fewer of their tries.*
 
+At an altar of your alignment you can offer fresh corpses to your god. An offering can shorten the wait until your next safe prayer. Once the wait is over, your god may reward you with an artifact weapon.
+
 How long should you stay at an altar? In winning games the first offering comes around turn 6,000. The first artifact gift comes around turn 13,100. You can spend the time between them exploring.
 
 ### Start offering on Dlvl 4 at experience level 6 {#who-offers-and-when}
 
-Heroes usually start sacrificing on Dlvl 4 at experience level 6. A typical visit lasts two offerings. Only a quarter of visits reach four.
+Heroes usually start sacrificing on Dlvl 4 at experience level 6. Don’t wait for the luckstone from Mines’ End. In 107 games by strong players, only five heroes already had it when they made their first offering.
+
+A typical visit lasts two offerings. Only a quarter of visits reach four.
 
 ### Camp at one altar for four to ten offerings {#camps}
 
-Half the ascenders who offer have one altar with four or more offerings, and about a third reach ten. The most offerings at one altar over a whole game is 70. Typical heavy camps:
+Those short visits add up. Half the winners who sacrifice make at least four offerings at a single altar over the course of the game. About a third reach ten. The most offerings at one altar over a whole game is 70. Typical heavy camps:
 
 - A plain altar in the main dungeon: most of them, about 11 offerings, begun late (turn 22,200, XL 10 to 11), often on Dlvl 1 to 5 as a return trip.
 - The Minetown temple: about 10 offerings, begun early (turn 4,600, XL 7) and finished in about 4,400 turns.
@@ -44,7 +48,7 @@ Nine in ten winners who made offerings received an artifact. The average was jus
 
 ### Sacrifice well
 
-The corpse must be fresh, killed in the last 50 turns, and the altar must be yours. You cannot offer while confused or stunned, and only corpses and amulets do anything. What an offering does depends on your state, in this order:
+Look at the altar with `;` to check that it matches your alignment. Stand on it with a fresh corpse, type `#offer` and choose the corpse. You have 50 turns from the kill. Acid blobs keep. You cannot offer while confused or stunned, and only corpses and amulets do anything. What an offering does depends on your state, in this order:
 
 1. It placates an angry god.
 2. With a negative alignment record it partly absolves you.
@@ -59,15 +63,18 @@ Three offerings go wrong:
 - A former pet's corpse: "So this is how you repay loyalty?", alignment -3 and permanent aggravate monster.
 - A unicorn of your own alignment on your own altar: an insult, Wisdom -1 and the god upset. A unicorn of another alignment on your altar is worth extra.
 
-Offering a fresh corpse on another god's altar starts a contest instead. You win when `rn2(8 + XL)` comes up above 5: at level 8 that is ten chances in sixteen, and every level helps. Win and your god's power increases, Luck rises by one and the altar turns yours; lose and Luck falls by one. The priest of a temple altar you convert turns hostile, so try it on a lone altar, and never on a high altar. Ordinary players try this earlier, at a median experience level of 4 against 8, and win half of their tries. Strong players win six in ten.
+**On another god’s altar, you may be the one who converts.** If your alignment record is negative, you can change gods and lose your [Quest leader’s help](#what-the-leader-wants).
+
+In good standing, you can convert the altar instead. At experience level 8 you have ten chances in sixteen, and every level helps. Win and your god's power increases, Luck rises by one and the altar turns yours; lose and Luck falls by one. The priest of a temple altar you convert turns hostile, so try it on a lone altar, and never on a high altar. Ordinary players try this earlier, at a median experience level of 4 against 8, and win half of their tries. Strong players win six in ten.
 
 {{scene:altar-conversion}}
 
-An old corpse does nothing. Farlook (`;`) an altar to read its alignment before you step on it.
-
 ### Free information from any altar
 
-Drop an item on any altar, of any god, and it tells you its curse state: amber flash for blessed, black for cursed, a plain "lands on the altar" for uncursed. It does not work blind. Dropping the whole pack with `D` takes one move and one pickup takes it all back: it is a free test that needs no pet. Unlike the pet test, which only tells cursed from not cursed, the altar also separates blessed from uncursed.
+Drop an item on any altar and watch the landing. An amber flash means blessed, a black flash cursed. If the item just “lands on the altar,” it’s uncursed. (You have to be able to see.) Drop a whole pack with `D` and test everything in one turn.
 
 Walking into a temple is a second test, on alignment. "You have a forbidding feeling" means the priest and shrine are not yours, or your alignment record is bad. "You experience a sense of peace" means the temple is yours and you are in good standing.
 
+<!-- 2026-12-31 Reader pass, NetHack 5.0: pray.c dosacrifice, sacrifice_value and cross-aligned altar conversion. cmd.c offer. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: data/ordering-summary.md, Mines’ End luckstone before first sacrifice in 5/107 decided strong games. -->

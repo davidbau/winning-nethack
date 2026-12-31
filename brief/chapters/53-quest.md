@@ -22,15 +22,19 @@ TODO-data: none needed for the text as written. Samurai nemesis question answere
 
 *A quarter of winners got the leader’s permission within 350 turns of entering the Quest. Another quarter took over 13,000.*
 
+Each role has its own Quest. Your leader sends you after an artifact guarded by a particular enemy, your nemesis.
+
 If your leader sends you away, go back to building your character. You can even kill [Medusa](#medusa) first. But you’ll have to return for the Bell of Opening. The Quest nemesis carries it, and you need it for the [invocation](#invocation-and-planes).
 
 ### Return at experience level 14 with alignment 20 {#what-the-leader-wants}
 
-Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Your Quest leader is waiting on the other side.
+Six or seven levels below the Oracle, on Dlvl 11 to 16, you’ll get a faint telepathic message. Search that level for the portal. Find your leader on the other side and use `#chat`.
 
-**Come back at experience level 14 with an alignment record of at least 20.** Fall short on either count and the leader sends you back to the dungeon. The portal stays open. If “a mysterious force prevents you from descending” on the first Quest level, check whether the leader has given you the assignment.
+**Come back at experience level 14 with an alignment record of at least 20.** To check your record, apply a stethoscope to yourself (`.` for direction). “Piously” means you have the 20 points. “Devoutly” is close.
 
-The leader will not forgive one thing. If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. You change alignment by offering a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Never do it.
+Fall short on either count and the leader sends you back to the dungeon. The portal stays open. If “a mysterious force prevents you from descending” on the first Quest level, check whether the leader has given you the assignment.
+
+**Keep your original alignment.** If your alignment has changed, the leader banishes you and never speaks to you again, which closes the Quest unless you kill him. You change alignment by offering a corpse on another god's altar while your alignment record is negative: you join the other side, your Luck drops by three and your prayer timeout rises by 300. Leave another god’s altar alone if your record is poor.
 
 ### Kill the nemesis, take the Bell {#what-the-quest-gives-you}
 
@@ -49,3 +53,5 @@ Winners waited a median of about 7,300 turns from first entry to the leader’s 
 Of the 513 heroes who entered the Quest and later lost the game, 20% never got past the home level. About a third of winners entered the Valley with the Bell still to fetch.
 
 <!-- 2026-12-27: data/late1-summary.md section 2, paired elapsed times in 381 wins and deepest level among 513 near-ascenders. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: quest.c chat_with_leader, apply.c use_stethoscope, insight.c ustatusline, piousness and include/quest.h. -->

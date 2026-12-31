@@ -4,7 +4,8 @@
 Games recorded without DECgraphics show walls as '-' and '|'.  This rewrites each unstyled '-' or '|' that is part of a
 wall into one of the box characters, choosing the glyph from the neighbours (corners, tees, crossings).  It leaves the
 message line and the status lines alone, and anything next to a letter or digit ("--More--", "a - a dagger").  Doors,
-items and other colored glyphs are styled spans, so they are never touched.  Running it twice changes nothing.
+items and other colored glyphs are styled spans, so they are never touched. Keep existing DEC/IBM walls exactly as
+recorded. For ASCII rule changes, regenerate from the original frames, not a previous conversion.
 
     python3 tools/scene_dec.py brief/scenes/pet-buc.html ...      (rewrites in place)
     scene_build.py calls dec_walls(html) before it writes a scene.
@@ -46,16 +47,16 @@ def rebuild(row, cells):
     return ''.join(out)
 
 
-BACK = {**{c: '-' for c in '─┌┐└┘┬┴┼'}, **{c: '|' for c in '│├┤'}}   # what each box glyph was before conversion
+BOX = frozenset(GLYPH.values())
 
 
 def dec_frame(body):
     rows = body.split('\n')
+    # A native corner can lead into unexplored space or behind an object.
+    # Guessing from the visible neighbours would erase that information.
+    if not BOX.isdisjoint(''.join(rows[1:-2])):
+        return body
     grid = [parse_row(r) for r in rows]
-    for line in grid:                   # unstyled box glyphs go back to '-' and '|', so a rule change can be re-applied
-        for c in line:
-            if not c[0] and c[1] in BACK:
-                c[1] = BACK[c[1]]
     last = len(rows) - 1
     def at(y, x):
         return grid[y][x] if 0 <= y < len(grid) and 0 <= x < len(grid[y]) else None

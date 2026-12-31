@@ -37,13 +37,15 @@ At The Lady’s high altar she tried to drink again.
 
 She still had two blessed potions of full healing. Both were in her bag. She offered the Amulet and ascended.
 
-**Keep a rescue bottle outside the bag.** If the healing would take you past your maximum, extra healing raises it by two points uncursed or five blessed. Full healing buys four or eight.
+Nowis had company. Of the 271 winners who finished with full healing, 170 had every bottle in a bag.
+
+**Keep a rescue bottle outside the bag.** When you need it, you may have only one turn. If the healing would take you past your maximum, extra healing raises it by two points uncursed or five blessed. Full healing buys four or eight.
 
 {{field:potion}}
 
 ### Mix potions before you dilute them {#before-you-dilute-a-potion}
 
-Check for a partner first. Winners made these two mixes most often.
+Use `#dip` and choose the potions in the order shown. Winners made these two mixes most often.
 
 | Dip this | Into this | On success |
 |---|---|---|
@@ -56,7 +58,7 @@ Save gain ability for a [holy water dip](#holy-water). Uncursed, it can raise on
 
 ### How a polypile works
 
-Drop what you want to change on the floor, stand on it, and zap a wand of polymorph downward. Down hits the pile at your feet. Zapping yourself polymorphs you: do not, unless you mean to.
+Drop what you want to change on the floor, stand on it, and zap a wand of polymorph downward. Choose `>` for the pile. Choose `.` and you’re aiming at yourself.
 
 A ring can become another ring, a wand another wand. You can’t get a wand of wishing or polymorph this way. Blessing and curse carry over, but a stack can shrink to one. Most ordinary items have a one in twenty chance of resisting the change.
 
@@ -69,7 +71,7 @@ A ring can become another ring, a wand another wand. You can’t get a wand of w
 
 Do not polypile in Sokoban: polymorphing a boulder costs Luck.
 
-Metal and heavy piles carry a risk the message does not mention. Each object lost has about a one in 45 chance of setting a golem material for the pile. A golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. It appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
+Metal and heavy piles carry a risk the message does not mention. Each object lost has about a one in 45 chance of setting a golem material for the pile. A golem of that material then rises from what is left, if more than one object remains: an iron golem from iron, metal or mithril, stone or clay golems from gems and minerals, and so on. The golem appears on or beside your square. Keep clear of other monsters while you zap and leave room to retreat.
 
 {{scene:polypile}}
 
@@ -87,3 +89,7 @@ Set aside your [blank paper](#the-marker) and the spellbooks you mean to reread.
 
 <!-- 2026-12-28 giants replace trolls: data/kitmile-summary.md (eat a giant: 70% of ascenders, median 21,060, quartiles 14,759 to 27,539), data/petsfood-summary.md (giants by 8 to 15 accounts per species), 15-food chapter audit for the half-give-a-point figure. Troll revival farming dropped: 14 of 214 ascender games against 11 of 308 near-ascender games (data/pipelines-summary.md), same revival rate in both groups (data/events-story.md), so no contrast. Nurse dancing has no detector; the paragraph is mechanics only (data/coverage-audit.md). The section came from the pipeline detectors, which cover wraiths and troll farms but not giant meals; the giant figures were measured for the food chapter only. -->
 <!-- 2026-12-27 revision: Updated equipment counts use handedness. Camp episodes, spell sightings and mechanics in data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: cmd.c dip and zap, zap.c bhitpile, potion.c mixtype. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: tools/kit_access.py, 383 ascended and 571 near-ascended final inventories, including container contents. Full healing 271 total, 170 packed only. -->

@@ -29,17 +29,18 @@ If you’re Weak and out of food, check [when you last prayed](#prayer-and-elber
 
 ### Carry lembas or K-rations {#what-they-carry}
 
-At the end of the game, 26% of ascenders are carrying lembas and 24% K-rations, against 7% and 9% of near-ascenders. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. Ascenders who carry K-rations carry a stack: four in five have two or more, and the median is three. One soldier in three carries a K-ration. Fort Ludios and the Castle barracks are real ration farms: they supply well over half of what ascenders pick up from dead soldiers.
+More than half of winners finish with lembas and just over half with K-rations. About a quarter keep each kind outside the bag. A lembas wafer feeds as well as a food ration (800 nutrition) at a quarter of the weight, and lembas and cram never go rotten. A K-ration is 400 nutrition in a single turn, the most any food gives that fast (a food ration takes five turns, lembas two), at weight 10. When winners have K-rations outside the bag, the usual stack is three. One soldier in three carries a K-ration. Fort Ludios and the Castle barracks are real ration farms: they supply well over half of what ascenders pick up from dead soldiers.
 
 <!-- 2026-12-30 data/soldier-summary.md (tools/soldier_scan.py; 463 strong games, 279 ordinary): ascender K-/C-ration pickups after soldier kills 58% at Ludios or the Castle, 13% Gehennom, 17% elsewhere. Strong players do not seek soldiers out beyond those fixed garrisons (barracks entered in the main dungeon in 4% of strong games). -->
 
 ### Eat corpses within 30 turns {#corpses}
 
-Freshness will not save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted, which kills in 10 to 19 turns unless a unicorn horn, prayer or [holy water](#holy-water) cures it. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
+Freshness will not save you from poison or petrification. For an otherwise safe corpse, eat within 30 turns of the kill. By about 60 turns it can be tainted. The resulting food poisoning kills in 10 to 19 turns. [Apply a non-cursed unicorn horn](#cures) at once. Lizards, lichens and acid blobs never rot. Never eat cockatrices (stoned on the first bite), green slime, werecreatures in human form, or dogs and cats.
 
 The corpses ascenders eat on purpose:
 
-- Floating eye, for telepathy. It is always granted, and 96% of ascenders end with it.
+- Floating eye, for telepathy. Eat one, then put on a blindfold. You can sense monsters with minds all over the level, even through walls. Take it off and the effect goes away until you’re blind again.
+- Quivering blob for poison resistance, fire ant for fire, winter wolf for cold. You may need several meals.
 - Giants, for strength. About half of stone and hill giant corpses give a point or more. Seven in ten ascenders eat one, typically around turn 21,000.
 - Wraiths, for a level. Ascenders eat them in 17% of their games, against 2% of ordinary games.
 - Lizard, when stunned or confused: it cuts either to 2 turns.
@@ -52,10 +53,18 @@ Monks lose a point of alignment for every meat meal ("You feel guilty."). Strong
 
 **Apply a non-cursed unicorn horn with `a`. Check what’s still wrong.** One use can cure blindness and leave you sick. If you’re still sick, try again immediately. An uncursed horn cures nothing about a third of the time, a blessed one about a quarter. A cursed horn can make you worse.
 
-The horn can also clear hallucination, vomiting, confusion, stun and deafness. Nearly every winner carries one.
+The horn can also clear hallucination, vomiting, confusion, stun and deafness. Of 383 winners, 381 finished with a horn outside the bag. A blessed horn turned up in 93% of winners’ packs, against 58% of near-ascenders’.
 
-**Keep a lizard corpse handy.** If a cockatrice starts turning you to stone, eat the lizard. A lizard corpse never rots. Six in ten winners still have one at the end.
+**Keep a lizard corpse handy.** If a cockatrice starts turning you to stone, eat the lizard at once. A lizard corpse never rots. Nearly nine winners in ten finished with one. Two thirds of those who kept one outside the bag had a spare inside.
 
-**Try a stethoscope before you swing.** It tells you a monster’s HP and AC, and the first use each turn is free. You can check yourself too. Healers start with one.
+**Try a stethoscope before you swing.** Apply it with `a` and give the direction of an adjacent monster to see its HP and AC. Use `.` to check yourself. The first use each turn is free. Healers start with one.
+
+Strong players use a stethoscope twelve times as often per fight. They make three quarters of their checks in the first three turns. Ordinary players make just over a third that early.
 
 <!-- 2026-12-27 revision: Safety and sequence review against NetHack 5.0. See data/field-notes.md for source checks. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/display.h tp_sensemon, youprop.h, monsters.h, eat.c corpse_intrinsic. Blind telepathy and elemental resistances. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: include/monsters.h quivering blob, eat.c givit. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: tools/kit_access.py, 383 ascended and 571 near-ascended final inventories, including container contents. Lizard 331 total, 237 loose, 156 both. Horn 381 loose, blessed anywhere 357 vs 330. Lembas 221 total, K-rations 200. data/combat-actions-summary.md §§2–3, 4.36 vs 0.37 per 100 episodes, 76% vs 36% in first three turns, 2317 vs 136 checks. -->

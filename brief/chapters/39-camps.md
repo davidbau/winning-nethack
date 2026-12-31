@@ -35,8 +35,14 @@ If you’re hoping for an artifact and can spare the water, keep offering. Prayi
 
 ### Use Elbereth for a five-turn pause {#elbereth-is-for-pausing}
 
-What can you do in five or six turns on Elbereth? Read a scroll, write one or cast a spell. That’s about how long winners typically stayed. Few were below half health when they started.
+Winners typically spent five or six turns on [Elbereth](#attacking-from-elbereth-erases-it). Few were below half health when they started. That’s time to read a scroll, write one or heal yourself. Check the floor with `:` to see if the word is still intact.
 
-It stops most things that walk, but not humans, minotaurs, shopkeepers or guards, nor blind or peaceful monsters, and not at all in Gehennom. Attacking while you stand on it erases it and costs you about five alignment. Use it to pause, not to rest.
+Most monsters that walk will flee from Elbereth. Humans, minotaurs, shopkeepers, guards and blind or peaceful monsters ignore it. In Gehennom the word has no power. Wait for a gap and step away before you attack.
 
 <!-- 2026-12-27 revision: New dip, request and equipment signals supersede the old grouped target counts. See data/field-notes.md. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: monmove.c onscary, see prayer chapter. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: mon.c setmangry. -->
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: allmain.c u_wipe_engr. -->

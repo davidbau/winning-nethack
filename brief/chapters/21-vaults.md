@@ -29,7 +29,7 @@ Hear “someone counting gold coins”? Get out your pick-axe. Strong players ar
 
 ### A vault holds 1,200 to 3,200 gold {#how-much-it-pays}
 
-Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
+Look for a blank patch of map big enough to hide a two-by-two room with walls all around it. Dig in from a nearby corridor. Four squares, four piles. Expect about 1,200 gold on Dlvl 5 and 3,200 on Dlvl 15. Even 3,000 gold weighs just 30.
 
 ### Vault signs and sounds {#hearing-the-vault}
 
@@ -37,13 +37,15 @@ Every turn on a level with a vault there is a one in two hundred chance of a vau
 
 A dust engraving "ad aerarium" ("to the treasury") on a room floor marks a closet with a vault teleporter. Search the wall beside the engraving for a hidden door. Behind it is one more hidden square holding a one-use teleportation trap that drops you inside the vault. This is the way in when you have no digging tool.
 
+{{scene:vault-closet}}
+
 ### The guard: leave within 30 turns, or say Croesus {#the-guard-and-why-a-heist-skips-him}
 
 **Get out before turn 30.** The clock starts when you step inside and resets when you step out. Dig your way in, scoop up the four piles and leave by the same hole.
 
-If the guard catches you, he asks your name. Say “Croesus” only if you have your own way out, such as a pick-axe or a wand of digging. He apologizes and leaves, and you keep the gold, but he leaves you stuck in the vault. There are two catches. A lawful hero loses a point of alignment for lying. And if you’ve already killed Croesus, the guard turns hostile. If you have no way out, give your real name. The guard tells you to drop the gold and follow him, and he digs a corridor out for you.
+When the guard asks your name, give your real name if you need a way out. The guard tells you to drop the gold and follow him, then digs you a corridor.
 
-{{scene:vault-closet}}
+**Have a pick-axe or a wand of digging?** Give the name `Croesus`, the owner of the gold. The guard apologizes and leaves. You keep the gold and dig your own way out. (Lawful heroes lose a point of alignment for lying. If you’ve killed Croesus, the guard turns hostile.)
 
 ### Fort Ludios {#fort-ludios}
 
@@ -58,3 +60,5 @@ The fort allows no teleporting and no digging. You arrive in a small chamber on 
 {{html:ludios-map}}
 
 Inside are about 45,000 gold in the treasury, with a third of the squares trapped and some of those land mines. Croesus sits on a throne in the middle. Four dragons, sleeping monsters near the arrival chamber and a barracks of about 37 soldiers fill the rest. Each soldier carries a K-ration one time in three and a C-ration one time in two, so killing the barracks gives you a dozen K-rations and a score of C-rations. The Castle has a lot too.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: vault.c, dat/knox.lua. Croesus and vault entry. -->

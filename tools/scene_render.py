@@ -52,7 +52,7 @@ def text(snap, r):
     return ''.join(c[0] for c in snap['rows'][r])
 
 
-IBM_FIX = {'\u2591': '#', '\u2592': '#', '\u2593': '#'}
+IBM_FIX = {'⌠': '{', '\u2591': '#', '\u2592': '#', '\u2593': '#'}
 
 
 def charset_of(path, limit=3000):

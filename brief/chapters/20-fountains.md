@@ -35,7 +35,7 @@ In 40% of potion dips the bottle is already diluted. Why dip it again?
 
 ### Dipping potions and scrolls
 
-Dip ten identical potions once and you get ten diluted potions. Dip them again and you have ten bottles of uncursed water, ready for [the altar](#holy-water). Keep acid out of the mix. Water destroys it.
+Stand on the fountain, type `#dip` and choose a stack. Dip ten identical potions once and you get ten diluted potions. Dip them again and you have ten bottles of uncursed water, ready for [the altar](#holy-water). Keep acid out of the mix. Water destroys it.
 
 Ten scrolls take just one dip. Now you have ten blanks for [the marker](#the-marker). Water can erase a spellbook just as easily.
 
@@ -46,6 +46,8 @@ Each dip has a second roll, and that is where the risk is. Half the time a dip t
 The water demon can grant a wish, but the chance is (20 minus the level difficulty) percent: about 15% on Dlvl 5, nothing once the difficulty reaches 20. At the depths where players dip, a demon is a fight that might pay, not a plan.
 
 ### Excalibur
+
+Excalibur is a long sword that does an extra 1 to 10 points of damage per hit and protects you from level drain while you wield it.
 
 **Wait until experience level 5.** If you’re lawful, dip a single ordinary long sword. Each dip gives a Knight one chance in six of drawing Excalibur, anyone else one in thirty. A hand rises from the water, the sword comes back blessed, rustproof and fully repaired, and the fountain vanishes.
 
@@ -64,3 +66,5 @@ Dipping rusts an ordinary long sword a little each time, but Excalibur comes bac
 A sink looks like a fountain but is white. It is not worth much. Kicking one gives only a "Klunk" four times in five. Beyond that you can meet a black pudding or an amorous demon, each once per sink, or see "Flupp" and find one random ring, once per sink: about three kicks in a hundred on a fresh sink. A random ring is a gamble, because it may be cursed.
 
 A ring dropped down a sink is a test: many ring types identify themselves by what the sink does. But you pay for it. One time in twenty the ring comes back, one in five is buried at the sink (you can dig it up), and about three times in four it is gone for good.
+
+<!-- 2026-12-31 Reader pass, NetHack 5.0: cmd.c dip, include/artilist.h Excalibur, artifact.c spec_dbon. -->
