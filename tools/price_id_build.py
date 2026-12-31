@@ -13,7 +13,9 @@ import json, os, re, subprocess, sys, tempfile, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from price_id_hints import H as HINTS, CURSED, SINK, VAPOR, CONFUSED, READ
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream'
+nethack_root = os.environ.get('NETHACK_ROOT') or os.path.abspath(os.path.join(
+    os.path.dirname(__file__), '../../teleport/maud/nethack-c/upstream'))
+SRC = sys.argv[1] if len(sys.argv) > 1 else nethack_root
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 
 C_DUMP = r'''

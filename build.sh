@@ -11,8 +11,8 @@ else
   python3 -IB tools/brief_fig_08.py
 fi
 python3 -IB tools/brief_assemble.py
+trap 'rm -f .scenes-header.html' EXIT
 { echo '<style>'; cat brief/scenes.css brief/field.css; echo '</style>'; } > .scenes-header.html
 pandoc brief/brief.md --from=markdown --to=html5 --template=template.html --section-divs \
   --syntax-highlighting=none --include-in-header=.scenes-header.html --output=index.html
-rm -f .scenes-header.html
 echo "built index.html"

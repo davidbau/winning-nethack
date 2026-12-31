@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # v2 copy of pipelines_analyze.py for the rerun on rawN: only the paths differ (tools/v2_mk.py)
 """Pipelines and camps analysis.  Input ~/nao/events/pipelines/scan.json (from pipelines_scan.py).
-Output ~/nao/events/pipelines/summary.json (copy to nethack-briefing/data/pipelines-summary.json).
+Output ~/nao/events/pipelines/summary.json (copy to winning-nethack/data/pipelines-summary.json).
 """
 import os, json, collections, random, statistics, re
 

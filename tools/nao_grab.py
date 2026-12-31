@@ -15,7 +15,7 @@ session_extract.py uses. Existing files are skipped, so reruns are cheap.
 """
 import argparse, os, re, subprocess, sys, time, calendar, json
 
-UA = 'nethack-briefing-research'
+UA = 'winning-nethack-research'
 
 
 def curl(url, out=None, timeout=300):

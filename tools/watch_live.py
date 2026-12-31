@@ -2,7 +2,7 @@
 """Find NAO accounts with recent ttyrecs and read the tail status line of each account's newest file.
 1 request/s, generic UA. Output data/watch/live.json (per account: files list, tail status)."""
 import re, sys, time, json, os, urllib.request, urllib.parse, datetime, subprocess
-UA = 'nethack-briefing-research'
+UA = 'winning-nethack-research'
 B = 'https://www.alt.org/nethack/userdata/'
 def req(u, rng=None):
     time.sleep(1.0)

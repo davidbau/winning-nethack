@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Armor vocabulary from objects.h: name, appearance, slot, base cost.  usage: armorbuy_vocab.py OUT.json"""
+import os
 import re, json, sys
-SRC = '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/include/objects.h'
+nethack_root = os.environ.get('NETHACK_ROOT') or os.path.abspath(os.path.join(
+    os.path.dirname(__file__), '../../teleport/maud/nethack-c/upstream'))
+SRC = os.path.join(nethack_root, 'include/objects.h')
 txt = open(SRC).read()
 # join each macro call (up to the closing sn) into one string
 calls = re.findall(r'^(HELM|CLOAK|SHIELD|GLOVES|BOOTS|ARMOR|DRGN_ARMR)\(((?:[^;]|\n)*?)\),\n', txt, re.M)

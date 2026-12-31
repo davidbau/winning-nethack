@@ -2,7 +2,7 @@
 """Crawl NAO userdata listings; record accounts whose directory changed recently.
 1 request per second, generic UA. Output data/watch/accounts.json."""
 import re, sys, time, json, urllib.request, datetime
-UA = 'nethack-briefing-research'
+UA = 'winning-nethack-research'
 BASE = 'https://www.alt.org/nethack/userdata/'
 def get(u):
     time.sleep(1.0)

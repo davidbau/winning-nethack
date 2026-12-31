@@ -10,7 +10,7 @@ records).  Output: OUTDIR/events.jsonl (one JSON event per detection), OUTDIR/co
 OUTDIR/lvl.jsonl (level changes with hp/ac and pet-adjacent flag).
 
 Every regular expression below is tied to a C source line (see CATALOG in data/late2-catalog.json); the line numbers refer to
-/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/src.
+the src/ directory of the NetHack 5.0 source tree.
 """
 import json, os, re, sys, glob, collections
 from multiprocessing import Pool

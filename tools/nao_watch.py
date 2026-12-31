@@ -23,11 +23,11 @@ Sidecar: <cache>/GRAB-MANIFEST.jsonl (kind=watch), <cache>/WATCH-STATE.json.
     nao_watch.py [--apply] [--cache DIR] [--top 20] [--max-gb 6] [--max-accounts 30] [--live-hours 6]
                  [--xlog FILE] [--live-json FILE] [--report FILE]
 
-Polite: one request at a time, 1 s apart, user agent 'nethack-briefing-research'.
+Polite: one request at a time, 1 s apart, user agent 'winning-nethack-research'.
 """
 import argparse, collections, datetime, glob, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 
-UA = 'nethack-briefing-research'
+UA = 'winning-nethack-research'
 B = 'https://www.alt.org/nethack/userdata/'
 ANSI = re.compile(r'\x1b\[[0-9;?]*[A-Za-z]|\x1b[()][0-9A-Za-z]|\x1b[=>]|[\x00-\x08\x0b-\x1f]')
 _last = [0.0]

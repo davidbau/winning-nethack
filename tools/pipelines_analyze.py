@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pipelines and camps analysis.  Input ~/nao/events/pipelines/scan.json (from pipelines_scan.py).
-Output ~/nao/events/pipelines/summary.json (copy to nethack-briefing/data/pipelines-summary.json).
+Output ~/nao/events/pipelines/summary.json (copy to winning-nethack/data/pipelines-summary.json).
 """
 import os, json, collections, random, statistics, re
 

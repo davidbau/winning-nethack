@@ -9,7 +9,7 @@
 
 Each entry in the data file: tag, urgent (bool), top (bool), msgs (variants; <x> is a placeholder),
 meaning, next, c (a string that must occur in NetHack's src/*.c), src (file:line, filled in here).
-The C directory is NETHACK_SRC or the teleport checkout; without it the stored src values are kept.
+The C directory is NETHACK_SRC or the src directory under NETHACK_ROOT; without it the stored src values are kept.
 """
 import glob, json, os, re, subprocess, sys
 
@@ -17,7 +17,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 DATA = os.path.join(ROOT, 'data/message-lookup.json')
 OUT = os.path.join(ROOT, 'brief/interactive/message-lookup.html')
 CHAPTER = os.path.join(ROOT, 'brief/chapters/91-what-that-message-means.md')
-CSRC = os.environ.get('NETHACK_SRC', '/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/src')
+nethack_root = os.environ.get('NETHACK_ROOT') or os.path.abspath(os.path.join(
+    os.path.dirname(__file__), '../../teleport/maud/nethack-c/upstream'))
+CSRC = os.environ.get('NETHACK_SRC', os.path.join(nethack_root, 'src'))
 
 TAGS = [  # key, label, order in the top-40 list
     ('danger', 'Danger'), ('level sound', 'Level sound'), ('prayer', 'Prayer'), ('engraving', 'Engraving a wand'),

@@ -23,12 +23,12 @@ Drop-in replacement for nao_grab.py (same options, same cache file names).  Fixe
     nao_grab2.py [--days 8] [--cache DIR] [--dry-run] [--max-gb 8] [--xlog FILE] [--groups asc,near]
                  [--max-files-per-game 400] [--report FILE]
 
-Polite to alt.org: one request at a time, at least 0.5 s apart, user agent 'nethack-briefing-research'.
+Polite to alt.org: one request at a time, at least 0.5 s apart, user agent 'winning-nethack-research'.
 --dry-run downloads nothing and writes nothing into the cache (the plan goes to --report or stdout).
 """
 import argparse, calendar, glob, json, os, re, subprocess, sys, time
 
-UA = 'nethack-briefing-research'
+UA = 'winning-nethack-research'
 PAUSE = 0.5
 BASE = 'https://www.alt.org/nethack/userdata'
 FILE_RE = re.compile(r'href="[^"]+">([^<]+\.ttyrec)</a>\s+(\d{2}-\w{3}-\d{4}) (\d{2}:\d{2})\s+(\d+)')

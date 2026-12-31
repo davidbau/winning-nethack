@@ -1,5 +1,8 @@
+import os
 import re,json,sys
-src=open('/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/dat/quest.lua',errors='replace').read()
+nethack_root = os.environ.get('NETHACK_ROOT') or os.path.abspath(os.path.join(
+    os.path.dirname(__file__), '../../teleport/maud/nethack-c/upstream'))
+src=open(os.path.join(nethack_root, 'dat/quest.lua'),errors='replace').read()
 # split by role blocks at 3-space indent "   Xxx = {"
 blocks={}
 pos=[(m.start(),m.group(1)) for m in re.finditer(r'^   ([A-Za-z]+) = \{',src,re.M)]

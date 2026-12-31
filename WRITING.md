@@ -1,3 +1,5 @@
+> Historical notes for the earlier manuscript. For Winning NetHack, see [the current style guide](brief/STYLE.md).
+
 # Writing the Briefing
 
 The Briefing is a short, self-contained book on how to win NetHack 5.0.1. It is about a third the
@@ -27,8 +29,7 @@ Companion".** You may link to other chapters of the Briefing with `[text](#ancho
 ## Voice
 
 Read the voice samples first: `spoilers/companion.md` lines 71-110 (the opening), 301-360 (roles),
-810-870 (the Golden Rules) in the teleport repo, at
-`/Users/davidbau/git/mazesofmenace/teleport/maud/spoilers/companion.md`. Match their point of view:
+810-870 (the Golden Rules) in the teleport repo. Match their point of view:
 a knowledgeable friend talking to you across the table. Second person ("you"), warm, a little
 dry, with opinions. The Companion's strengths to keep: concrete examples, a sense of the player's
 situation, and short ASCII diagrams where a picture helps. What to change: far fewer words, no
@@ -52,7 +53,7 @@ Rules, from the author's standing corrections:
 
 ## Facts must be checked
 
-The C source for 5.0 is at `/Users/davidbau/git/mazesofmenace/teleport/maud/nethack-c/upstream/`
+The C source for 5.0 is at `$NETHACK_ROOT`
 (`src/`, `include/`, `dat/`). **Every mechanical claim is verified there before it goes in**,
 especially anything that sounds like folklore. Where 5.0 differs from 3.4.3 or 3.6, say so, because
 that is exactly what an experienced reader doesn't know. If you cannot verify a claim, leave it
