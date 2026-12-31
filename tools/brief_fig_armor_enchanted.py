@@ -111,7 +111,7 @@ def main():
             worn[n] += 1
             if m >= 2 or n in rise: ench[n] += 1
     rows = [(n, slot[n], worn[n], ench[n]) for n in worn if worn[n] >= 15]
-    rows.sort(key=lambda r: (-r[3] / r[2], -r[2]))
+    rows.sort(key=lambda r: (-r[3] / r[2], -r[2], r[0]))
     keep = [r for r in rows if r[3] / r[2] >= .25]
     out = dict(games=len(games), with_dumplog=len(dl), with_ledger=len(ledger),
                types=[dict(type=r[0], slot=r[1], games=r[2], enchanted=r[3], pct=round(100 * r[3] / r[2], 1)) for r in rows])
